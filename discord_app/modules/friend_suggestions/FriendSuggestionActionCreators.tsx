@@ -1,6 +1,6 @@
-// === Module 10022: FriendSuggestionActionCreators ===
+// === Module 10020: FriendSuggestionActionCreators ===
 
-// Module 10022 (FriendSuggestionActionCreators)
+// Module 10020 (FriendSuggestionActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;

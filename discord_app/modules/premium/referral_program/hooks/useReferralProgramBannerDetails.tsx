@@ -1,6 +1,6 @@
-// === Module 14542: useReferralProgramBannerDetails ===
+// === Module 14560: useReferralProgramBannerDetails ===
 
-// Module 14542 (useReferralProgramBannerDetails)
+// Module 14560 (useReferralProgramBannerDetails)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1392 */;

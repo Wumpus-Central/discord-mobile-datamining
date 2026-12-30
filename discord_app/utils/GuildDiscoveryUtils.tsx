@@ -1,6 +1,6 @@
-// === Module 9206: GuildDiscoveryUtils ===
+// === Module 9203: GuildDiscoveryUtils ===
 
-// Module 9206 (GuildDiscoveryUtils)
+// Module 9203 (GuildDiscoveryUtils)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;
 import _modDef1496 from "module_1496" /* 1496 */;
@@ -310,21 +310,21 @@ let closure_14 = async function _fetchPublicDiscoveryGuild(arg0) {
             const uRL = new URL(body.seo.canonical_url);
             const pathname = uRL.pathname;
             closure_129_1 = pathname.slice(9);
-            const obj = { guild: body.data.guild, slug: closure_129_1 };
+            const obj7 = { guild: body.data.guild, slug: closure_129_1 };
             c3 = 0;
             c4 = 3;
-            const obj7 = { value: obj, done: true };
-            return obj7;
+            const obj = { value: obj7, done: true };
+            return obj;
           }
         }
         c3 = 0;
         c4 = 3;
         return { value: null, done: true };
       }
-    } catch (tmp21) {
+    } catch (tmp13) {
       if (tmp3 === c3) {
         c4 = tmp2;
-        throw tmp21;
+        throw tmp13;
       } else {
         c2 = tmp;
       }

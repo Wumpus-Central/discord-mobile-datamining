@@ -1,13 +1,13 @@
-// === Module 18693: NotifSettingsActionCreators ===
+// === Module 18748: NotifSettingsActionCreators ===
 
-// Module 18693 (NotifSettingsActionCreators)
+// Module 18748 (NotifSettingsActionCreators)
 import LoggerDefault from "Logger" /* 3 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import settings_NotifSettingsUtils from "settings/NotifSettingsUtils" /* 16128 */;
-import notification_settings from "notification_settings" /* 16130 */;
-import DeclarativeNotificationSettingsRedesignExperiment from "DeclarativeNotificationSettingsRedesignExperiment" /* 16143 */;
+import settings_NotifSettingsUtils from "settings/NotifSettingsUtils" /* 16192 */;
+import notification_settings from "notification_settings" /* 16194 */;
+import DeclarativeNotificationSettingsRedesignExperiment from "DeclarativeNotificationSettingsRedesignExperiment" /* 16207 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import NotifSettingsProtoStore from "NotifSettingsProtoStore" /* 16129 */;
+import NotifSettingsProtoStore from "NotifSettingsProtoStore" /* 16193 */;
 
 const require = globalThis.__r;
 
@@ -452,9 +452,9 @@ export function updateNotifSettingToggleValue(CALLS, toggle) {
     }
   };
 }
-export function updateNotifSettingRadioValue(REACTIONS_CHOICE, scrollLength) {
-  const radio = scrollLength;
-  if (Number.isFinite(scrollLength)) {
+export function updateNotifSettingRadioValue(REACTIONS_CHOICE, NumberResult) {
+  const radio = NumberResult;
+  if (Number.isFinite(NumberResult)) {
     const result = DeclarativeNotificationSettingsRedesignExperiment.isDeclarativeNotificationSettingsRedesignEnabled("updateNotifSettingRadioValue");
     importDefault = result;
     closure_2 = null != NotifSettingsProtoStore.getSetting(REACTIONS_CHOICE);

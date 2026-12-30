@@ -1,16 +1,16 @@
-// === Module 8801: PremiumSubscriptionOfferUtil ===
+// === Module 8798: PremiumSubscriptionOfferUtil ===
 
-// Module 8801 (PremiumSubscriptionOfferUtil)
+// Module 8798 (PremiumSubscriptionOfferUtil)
 import initialize from "initialize" /* 504 */;
 import Server from "Server" /* 2126 */;
 import _modDef2178 from "module_2178" /* 2178 */;
 import PremiumUtils from "PremiumUtils" /* 2183 */;
 import usePremiumTrialOffer from "usePremiumTrialOffer" /* 6219 */;
-import PremiumSubscriptionTrialUtil from "PremiumSubscriptionTrialUtil" /* 8802 */;
-import usePremiumDiscountOffer from "usePremiumDiscountOffer" /* 8803 */;
-import useDiscountOfferDefault from "useDiscountOffer" /* 8808 */;
-import UserOfferActionCreators from "UserOfferActionCreators" /* 8811 */;
-import ReverseTrialUtils from "ReverseTrialUtils" /* 8813 */;
+import PremiumSubscriptionTrialUtil from "PremiumSubscriptionTrialUtil" /* 8799 */;
+import usePremiumDiscountOffer from "usePremiumDiscountOffer" /* 8800 */;
+import useDiscountOfferDefault from "useDiscountOffer" /* 8805 */;
+import UserOfferActionCreators from "UserOfferActionCreators" /* 8808 */;
+import ReverseTrialUtils from "ReverseTrialUtils" /* 8810 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import SubscriptionStore from "SubscriptionStore" /* 2188 */;
@@ -176,11 +176,11 @@ export function useFetchChurnUserDiscountOffer(arg0) {
     const obj3 = { churnUserDiscountOffer: tmp13, isFetchingChurnDiscountOffer: tmp10 };
     return obj3;
   } else {
-    let tmp15 = tmp10;
+    let tmp14 = tmp10;
     if (!tmp10) {
-      tmp15 = tmp8;
+      tmp14 = tmp8;
     }
-    if (!tmp15) {
+    if (!tmp14) {
       tmp11(true);
       const churnDiscountOffer = UserOfferActionCreators.fetchChurnDiscountOffer();
       churnDiscountOffer.then((result) => {

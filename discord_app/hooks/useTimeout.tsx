@@ -1,6 +1,6 @@
-// === Module 14492: useTimeout ===
+// === Module 14510: useTimeout ===
 
-// Module 14492 (useTimeout)
+// Module 14510 (useTimeout)
 import noop from "module_19" /* 19 */;
 import size from "module_2" /* 2 */;
 

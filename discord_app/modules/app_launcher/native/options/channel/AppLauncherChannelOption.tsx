@@ -1,9 +1,9 @@
-// === Module 13733: AppLauncherChannelOption ===
+// === Module 13751: AppLauncherChannelOption ===
 
-// Module 13733 (AppLauncherChannelOption)
+// Module 13751 (AppLauncherChannelOption)
 import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
-import AppLauncherChannelListActionSheet from "AppLauncherChannelListActionSheet" /* 13734 */;
+import AppLauncherChannelListActionSheet from "AppLauncherChannelListActionSheet" /* 13752 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
@@ -62,7 +62,7 @@ export default function AppLauncherChannelOption(option) {
       tmp();
     }
     const obj = ActionSheetActionCreatorsDefault;
-    obj.openLazy(asyncRequireImpl(13734, dependencyMap.paths), AppLauncherChannelListActionSheet.APP_LAUNCHER_CHANNEL_LIST_ACTION_SHEET_KEY, {
+    obj.openLazy(asyncRequireImpl(13752, dependencyMap.paths), AppLauncherChannelListActionSheet.APP_LAUNCHER_CHANNEL_LIST_ACTION_SHEET_KEY, {
       option,
       channel,
       onChannelPress(channel) {

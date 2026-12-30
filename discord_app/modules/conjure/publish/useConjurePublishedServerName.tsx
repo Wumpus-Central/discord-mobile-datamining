@@ -1,6 +1,6 @@
-// === Module 19743: useConjurePublishedServerName ===
+// === Module 19776: useConjurePublishedServerName ===
 
-// Module 19743 (useConjurePublishedServerName)
+// Module 19776 (useConjurePublishedServerName)
 import GuildStore from "GuildStore" /* 5262 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
 

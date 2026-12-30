@@ -1,6 +1,6 @@
-// === Module 14652: BoostingUnavailablePill ===
+// === Module 14670: BoostingUnavailablePill ===
 
-// Module 14652 (BoostingUnavailablePill)
+// Module 14670 (BoostingUnavailablePill)
 import jsxProd from "jsxProd" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
@@ -17,7 +17,7 @@ function handlePress() {
   const obj2 = { aboutText: null };
   const obj = ActionSheetActionCreatorsDefault;
   const intl = util.intl;
-  const tmp = asyncRequireImpl(14653, dependencyMap.paths);
+  const tmp = asyncRequireImpl(14671, dependencyMap.paths);
   obj2.aboutText = intl.formatToPlainString(_modDef3911["5xN/C1"], { premiumGroupProductName: closure_5() });
   obj.openLazy(tmp, "PremiumGroupEducationActionSheet", obj2);
 }

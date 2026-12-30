@@ -1,6 +1,6 @@
-// === Module 9207: transitionToGuild ===
+// === Module 9204: transitionToGuild ===
 
-// Module 9207 (transitionToGuild)
+// Module 9204 (transitionToGuild)
 import router_utils from "router_utils" /* 1100 */;
 import getGuildTransitionRoute from "getGuildTransitionRoute" /* 5550 */;
 import _slicedToArray from "module_32" /* 32 */;

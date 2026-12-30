@@ -1,6 +1,6 @@
-// === Module 12811: getCurrentUserPresenceActivity ===
+// === Module 12829: getCurrentUserPresenceActivity ===
 
-// Module 12811 (getCurrentUserPresenceActivity)
+// Module 12829 (getCurrentUserPresenceActivity)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/activities/utils/getCurrentUserPresenceActivity.tsx");

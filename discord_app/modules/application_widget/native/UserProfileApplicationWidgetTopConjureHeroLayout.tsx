@@ -1,9 +1,9 @@
-// === Module 15524: UserProfileApplicationWidgetTopConjureHeroLayout ===
+// === Module 15599: UserProfileApplicationWidgetTopConjureHeroLayout ===
 
-// Module 15524 (UserProfileApplicationWidgetTopConjureHeroLayout)
+// Module 15599 (UserProfileApplicationWidgetTopConjureHeroLayout)
 import nativeDefault from "native" /* 575 */;
-import resolvedValuesFromUserApplicationIdentityProfile from "resolvedValuesFromUserApplicationIdentityProfile" /* 11090 */;
-import ApplicationWidgetMarkupUtils from "ApplicationWidgetMarkupUtils" /* 15520 */;
+import resolvedValuesFromUserApplicationIdentityProfile from "resolvedValuesFromUserApplicationIdentityProfile" /* 11100 */;
+import ApplicationWidgetMarkupUtils from "ApplicationWidgetMarkupUtils" /* 15595 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;

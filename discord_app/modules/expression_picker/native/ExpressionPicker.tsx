@@ -1,10 +1,10 @@
-// === Module 11542: ExpressionPicker ===
+// === Module 11560: ExpressionPicker ===
 
-// Module 11542 (ExpressionPicker)
+// Module 11560 (ExpressionPicker)
 import nativeDefault from "native" /* 575 */;
 import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5786 */;
-import TopEmojisUtils from "TopEmojisUtils" /* 11544 */;
-import trackOnEmojiPickerOpenedDefault from "trackOnEmojiPickerOpened" /* 11546 */;
+import TopEmojisUtils from "TopEmojisUtils" /* 11562 */;
+import trackOnEmojiPickerOpenedDefault from "trackOnEmojiPickerOpened" /* 11564 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;

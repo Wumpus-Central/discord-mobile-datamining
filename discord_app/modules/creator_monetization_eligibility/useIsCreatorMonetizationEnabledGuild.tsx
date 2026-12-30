@@ -1,6 +1,6 @@
-// === Module 7909: useIsCreatorMonetizationEnabledGuild ===
+// === Module 7911: useIsCreatorMonetizationEnabledGuild ===
 
-// Module 7909 (useIsCreatorMonetizationEnabledGuild)
+// Module 7911 (useIsCreatorMonetizationEnabledGuild)
 import GuildStore from "GuildStore" /* 5262 */;
 
 const require = globalThis.__r;

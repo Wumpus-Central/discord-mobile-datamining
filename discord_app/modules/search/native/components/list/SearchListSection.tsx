@@ -1,10 +1,10 @@
-// === Module 20028: SearchListSection ===
+// === Module 20053: SearchListSection ===
 
-// Module 20028 (SearchListSection)
+// Module 20053 (SearchListSection)
 import Text_Text from "Text/Text" /* 5926 */;
 import Pressables from "Pressables" /* 7032 */;
 import ChevronSmallRightIcon from "ChevronSmallRightIcon" /* 7889 */;
-import ChevronSmallDownIcon2 from "ChevronSmallDownIcon" /* 13500 */;
+import ChevronSmallDownIcon2 from "ChevronSmallDownIcon" /* 13518 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -12,8 +12,8 @@ const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: c3, jsxs: closure_4 } = jsxProd);
 const createStyles = fn(5398);
-let closure_5 = createStyles.createStyles({ section: { flex: 1, display: "flex", flexDirection: "row", alignItems: "center", justifyContent: "space-between", textTransform: "none", paddingTop: fn(9308).SEARCH_LIST_SECTION_TOP_PADDING, paddingHorizontal: 16, paddingBottom: 8 } });
-let obj = { section: { flex: 1, display: "flex", flexDirection: "row", alignItems: "center", justifyContent: "space-between", textTransform: "none", paddingTop: fn(9308).SEARCH_LIST_SECTION_TOP_PADDING, paddingHorizontal: 16, paddingBottom: 8 } };
+let closure_5 = createStyles.createStyles({ section: { flex: 1, display: "flex", flexDirection: "row", alignItems: "center", justifyContent: "space-between", textTransform: "none", paddingTop: fn(9305).SEARCH_LIST_SECTION_TOP_PADDING, paddingHorizontal: 16, paddingBottom: 8 } });
+let obj = { section: { flex: 1, display: "flex", flexDirection: "row", alignItems: "center", justifyContent: "space-between", textTransform: "none", paddingTop: fn(9305).SEARCH_LIST_SECTION_TOP_PADDING, paddingHorizontal: 16, paddingBottom: 8 } };
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/search/native/components/list/SearchListSection.tsx");
 

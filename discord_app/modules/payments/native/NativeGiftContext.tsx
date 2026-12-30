@@ -1,6 +1,6 @@
-// === Module 10681: NativeGiftContext ===
+// === Module 10679: NativeGiftContext ===
 
-// Module 10681 (NativeGiftContext)
+// Module 10679 (NativeGiftContext)
 import LoggerDefault from "Logger" /* 3 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import util from "util" /* 1114 */;
@@ -9,14 +9,14 @@ import BillingUtils from "BillingUtils" /* 5214 */;
 import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5834 */;
 import ContextUtilsDefault from "ContextUtils" /* 6200 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7862 */;
-import PremiumAnalyticsUtils from "PremiumAnalyticsUtils" /* 10493 */;
-import PremiumGiftingIntentActionCreators from "PremiumGiftingIntentActionCreators" /* 10700 */;
+import PremiumAnalyticsUtils from "PremiumAnalyticsUtils" /* 10491 */;
+import PremiumGiftingIntentActionCreators from "PremiumGiftingIntentActionCreators" /* 10698 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import BadgeDirectoryStore from "BadgeDirectoryStore" /* 9098 */;
-import PromotionsStore from "PromotionsStore" /* 9831 */;
-import GiftCodeRecord from "GiftCodeRecord" /* 10682 */;
+import BadgeDirectoryStore from "BadgeDirectoryStore" /* 9095 */;
+import PromotionsStore from "PromotionsStore" /* 9829 */;
+import GiftCodeRecord from "GiftCodeRecord" /* 10680 */;
 import UserStore from "UserStore" /* 1392 */;
 
 const require = globalThis.__r;
@@ -274,7 +274,7 @@ export function NativeGiftContextProvider(basePurchaseAnalytics) {
     closure_130_10 = tmp5;
     closure_130_11 = tmp9;
     closure_130_12 = tmp26;
-    let obj6 = { orderId: "Array", planId: "formatToPlainString", planSelection: "default", giftInfo: "app" };
+    let obj6 = { orderId: "Array", planId: "formatToPlainString", planSelection: "data", giftInfo: "app" };
     let obj7 = { premiumType, planInterval: first1 };
     obj6.planSelection = obj7;
     closure_130_13 = obj.useRef(obj6);

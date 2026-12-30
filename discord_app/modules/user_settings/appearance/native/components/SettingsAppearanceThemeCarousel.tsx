@@ -1,19 +1,19 @@
-// === Module 17920: SettingsAppearanceThemeCarousel ===
+// === Module 17979: SettingsAppearanceThemeCarousel ===
 
-// Module 17920 (SettingsAppearanceThemeCarousel)
+// Module 17979 (SettingsAppearanceThemeCarousel)
 import applyDefault from "apply" /* 12 */;
 import nativeDefault from "native" /* 575 */;
 import HapticUtils from "HapticUtils" /* 5837 */;
 import timing_timing from "timing/timing" /* 5952 */;
 import timingPresets from "timingPresets" /* 6862 */;
-import _modDef10327 from "module_10327" /* 10327 */;
-import PaginationDefault from "Pagination" /* 10714 */;
-import MobileThemesUtils from "MobileThemesUtils" /* 16522 */;
-import HexagonCampaignThemeLegalDefault from "HexagonCampaignThemeLegal" /* 17925 */;
-import _modDef17929 from "module_17929" /* 17929 */;
+import _modDef10325 from "module_10325" /* 10325 */;
+import PaginationDefault from "Pagination" /* 10712 */;
+import MobileThemesUtils from "MobileThemesUtils" /* 16585 */;
+import HexagonCampaignThemeLegalDefault from "HexagonCampaignThemeLegal" /* 17984 */;
+import _modDef17988 from "module_17988" /* 17988 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import SettingsAppearanceConstants from "SettingsAppearanceConstants" /* 17921 */;
+import SettingsAppearanceConstants from "SettingsAppearanceConstants" /* 17980 */;
 import module_1662 from "module_1662" /* 1662 */;
 
 const require = globalThis.__r;
@@ -129,7 +129,7 @@ export default function SettingsAppearanceThemeCarousel(themes) {
     }
     tmp18 = isThumbstickScrollDevice;
   }
-  const trackHexagonCampaignContentViewed = require("HexagonCampaignAnalytics").useTrackHexagonCampaignContentViewed(tmp2(6275).QuestContent.CLIENT_THEME_SETTINGS, tmp2(17096).HexagonCampaignContentSurface.THEME_PICKER, tmp18);
+  const trackHexagonCampaignContentViewed = require("HexagonCampaignAnalytics").useTrackHexagonCampaignContentViewed(tmp2(6275).QuestContent.CLIENT_THEME_SETTINGS, tmp2(17157).HexagonCampaignContentSurface.THEME_PICKER, tmp18);
   const tmp2Result = require("HexagonCampaignAnalytics");
   const hexagonCampaignPerkAvailability = require("HexagonCampaignPerkAvailability").useHexagonCampaignPerkAvailability(constants.CLIENT_THEME, "SettingsAppearanceThemeCarousel");
   const tmp20 = constants;
@@ -239,7 +239,7 @@ export default function SettingsAppearanceThemeCarousel(themes) {
   const tmp2Result10 = require("module_1662");
   let tmp36 = null;
   if (tmp2Result11.isNitroGatedMobileTheme(themes[currentThemeIndex])) {
-    const obj7 = { source: _modDef10327, style: animatedStyles.iconHeaderSecondary, size: tmp2(1189).IconSizes.SMALL_20 };
+    const obj7 = { source: _modDef10325, style: animatedStyles.iconHeaderSecondary, size: tmp2(1189).IconSizes.SMALL_20 };
     tmp36 = sharedValue1(rounded, obj7);
   }
   const items11 = [tmp36, ];
@@ -361,7 +361,7 @@ export default function SettingsAppearanceThemeCarousel(themes) {
       if (tmp40Result6) {
         const obj21 = { theme: ThemeTypes.DARK, children: null };
         const obj22 = { perk: tmp20.CLIENT_THEME, variant: "expressive" };
-        obj21.children = tmp40(tmp53(17218), obj22);
+        obj21.children = tmp40(tmp53(17279), obj22);
         tmp40Result6 = tmp40(tmp2(5431).ThemeContextProvider, obj21);
       }
       const obj23 = { children: null };
@@ -376,7 +376,7 @@ export default function SettingsAppearanceThemeCarousel(themes) {
       obj23.children = items17;
       const obj25 = { style: tmp.container, children: null };
       const obj26 = { style: tmp.floatingNuxContainer, children: null };
-      tmp2Result12 = tmp2(16522);
+      tmp2Result12 = tmp2(16585);
       const obj27 = { style: null, children: null };
       const items19 = [tmp.floatingNux, animatedStyle1, , ];
       ({ bgSurfaceOverlay: arr21[2], borderFaint: arr21[3] } = animatedStyles);
@@ -384,7 +384,7 @@ export default function SettingsAppearanceThemeCarousel(themes) {
       const obj28 = { style: null, source: null, size: null };
       const items20 = [tmp.arrowLeft, animatedStyles.iconInteractive];
       obj28.style = items20;
-      obj28.source = _modDef17929;
+      obj28.source = _modDef17988;
       obj28.size = tmp2(1189).IconSizes.REFRESH_SMALL_16;
       const items21 = [tmp40(rounded, obj28), ];
       const obj29 = { animated: true, style: null, variant: "body-sm/medium", maxFontSizeMultiplier: 1.5, children: null };

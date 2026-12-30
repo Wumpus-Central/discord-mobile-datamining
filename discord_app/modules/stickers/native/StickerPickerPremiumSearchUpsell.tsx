@@ -1,6 +1,6 @@
-// === Module 11693: StickerPickerPremiumSearchUpsell ===
+// === Module 11711: StickerPickerPremiumSearchUpsell ===
 
-// Module 11693 (StickerPickerPremiumSearchUpsell)
+// Module 11711 (StickerPickerPremiumSearchUpsell)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import PremiumUtils from "PremiumUtils" /* 2183 */;

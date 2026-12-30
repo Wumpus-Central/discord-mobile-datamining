@@ -1,8 +1,8 @@
-// === Module 12309: useIsPinotChannelLabelVisible ===
+// === Module 12327: useIsPinotChannelLabelVisible ===
 
-// Module 12309 (useIsPinotChannelLabelVisible)
-import PinotExperiment from "PinotExperiment" /* 9428 */;
-import useIsChannelPinotPromotable from "useIsChannelPinotPromotable" /* 12310 */;
+// Module 12327 (useIsPinotChannelLabelVisible)
+import PinotExperiment from "PinotExperiment" /* 9426 */;
+import useIsChannelPinotPromotable from "useIsChannelPinotPromotable" /* 12328 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/pinot/useIsPinotChannelLabelVisible.tsx");

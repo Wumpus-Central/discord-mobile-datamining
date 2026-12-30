@@ -1,9 +1,9 @@
-// === Module 18971: GuildHomeChannelRow ===
+// === Module 19026: GuildHomeChannelRow ===
 
-// Module 18971 (GuildHomeChannelRow)
+// Module 19026 (GuildHomeChannelRow)
 import nativeDefault from "native" /* 575 */;
 import router_utils from "router_utils" /* 1100 */;
-import BaseChannelItemDefault from "BaseChannelItem" /* 13870 */;
+import BaseChannelItemDefault from "BaseChannelItem" /* 13888 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -23,7 +23,7 @@ export default function GuildHomeChannelRow(selected) {
   const callback = noop.useCallback(() => {
     router_utils.transitionTo(Routes.CHANNEL(id, StaticChannelRoute.GUILD_HOME));
   }, items);
-  const ChannelModes = id(13870).ChannelModes;
+  const ChannelModes = id(13888).ChannelModes;
   if (selected) {
     let DEFAULT = ChannelModes.SELECTED;
     let tmp5 = tmp3;
@@ -41,7 +41,7 @@ export default function GuildHomeChannelRow(selected) {
   const intl2 = tmp5(1114).intl;
   obj2.name = intl2.string(tmp5(1114).t.VbpLyU);
   obj2.mode = DEFAULT;
-  obj.name = jsx(tmp5(13870).BaseChannelName, { name: null, mode: null });
-  obj.icon = jsx(tmp5(13870).BaseChannelIcon, { mode: DEFAULT, IconComponent: tmp5(16507).SignPostIcon });
+  obj.name = jsx(tmp5(13888).BaseChannelName, { name: null, mode: null });
+  obj.icon = jsx(tmp5(13888).BaseChannelIcon, { mode: DEFAULT, IconComponent: tmp5(16570).SignPostIcon });
   return <tmp7 onPress={callback} style={closure_7().container} accessible accessibilityLabel={null} accessibilityState={null} mode={null} name={null} icon={null} />;
 };

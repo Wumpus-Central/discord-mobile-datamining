@@ -1,6 +1,6 @@
-// === Module 21072: GuildSettingsModalIntegrationPlatform ===
+// === Module 21098: GuildSettingsModalIntegrationPlatform ===
 
-// Module 21072 (GuildSettingsModalIntegrationPlatform)
+// Module 21098 (GuildSettingsModalIntegrationPlatform)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import AvatarUtils from "AvatarUtils" /* 1419 */;
@@ -12,12 +12,12 @@ import TableRow from "TableRow" /* 7023 */;
 import TableRowGroup from "TableRowGroup" /* 7114 */;
 import PlatformsDefault from "Platforms" /* 7644 */;
 import TableSwitchRow from "TableSwitchRow" /* 7880 */;
-import openUserSettings from "openUserSettings" /* 8444 */;
-import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9448 */;
-import IntegrationTypes from "IntegrationTypes" /* 20974 */;
-import GuildSettingsModalIntegrations from "GuildSettingsModalIntegrations" /* 21002 */;
+import openUserSettings from "openUserSettings" /* 8441 */;
+import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9446 */;
+import IntegrationTypes from "IntegrationTypes" /* 21000 */;
+import GuildSettingsModalIntegrations from "GuildSettingsModalIntegrations" /* 21028 */;
 import noop from "module_19" /* 19 */;
-import GuildSettingsStore from "GuildSettingsStore" /* 9449 */;
+import GuildSettingsStore from "GuildSettingsStore" /* 9447 */;
 
 require = fn;
 get_ActivityIndicator = fn(17);
@@ -237,7 +237,7 @@ export default function GuildSettingsModalIntegrationPlatform(platformType) {
     items3[1] = closure_11(tmp(5926).Text, obj11);
     obj8.children = items3;
     obj7.children = closure_12(tmp(5925).Stack, obj8);
-    const items4 = [closure_11(tmp(8423).Form, obj7), closure_11(tmp(7576).NavScrim, {})];
+    const items4 = [closure_11(tmp(8420).Form, obj7), closure_11(tmp(7576).NavScrim, {})];
     obj10.children = items4;
     return closure_12(closure_13, obj10);
   }

@@ -1,13 +1,13 @@
-// === Module 14334: ForumChannelEmptyState ===
+// === Module 14352: ForumChannelEmptyState ===
 
-// Module 14334 (ForumChannelEmptyState)
+// Module 14352 (ForumChannelEmptyState)
 import util from "util" /* 1114 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
 import shared from "shared" /* 5405 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import FastImageDefault from "FastImage" /* 6122 */;
-import _modDef14335 from "module_14335" /* 14335 */;
-import _modDef14336 from "module_14336" /* 14336 */;
+import _modDef14353 from "module_14353" /* 14353 */;
+import _modDef14354 from "module_14354" /* 14354 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -33,9 +33,9 @@ export default noop.memo(function ForumChannelEmptyState(topViewHeight) {
   const obj = shared;
   const tmp9 = FastImageDefault;
   if (obj3.isThemeLight(obj.useThemeContext().theme)) {
-    let tmp4Result = _modDef14335;
+    let tmp4Result = _modDef14353;
   } else {
-    tmp4Result = _modDef14336;
+    tmp4Result = _modDef14354;
   }
   const items1 = [React4(tmp9, { source: tmp4Result, style: tmp.image }), , ];
   const obj5 = { style: tmp.title, accessibilityRole: "header", variant: "heading-lg/semibold", color: "mobile-text-heading-primary", children: null };

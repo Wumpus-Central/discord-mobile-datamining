@@ -1,6 +1,6 @@
-// === Module 17021: MediaPlayerManager ===
+// === Module 17084: MediaPlayerManager ===
 
-// Module 17021 (MediaPlayerManager)
+// Module 17084 (MediaPlayerManager)
 import LoggerDefault from "Logger" /* 3 */;
 import discord_common_shallowEqualDefault from "discord_common/shallowEqual" /* 558 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
@@ -13,12 +13,12 @@ import ActivityPanelConstants from "ActivityPanelConstants" /* 5582 */;
 import MessageActionCreatorsDefault from "MessageActionCreators" /* 6229 */;
 import get_ActivityIndicator from "module_17" /* 17 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5249 */;
-import VoicePanelStore from "VoicePanelStore" /* 8182 */;
+import VoicePanelStore from "VoicePanelStore" /* 8179 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import MessageStore from "MessageStore" /* 6334 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
 import AppStateStore from "AppStateStore" /* 2127 */;
-import MediaPlaybackPanelConstants from "MediaPlaybackPanelConstants" /* 17022 */;
+import MediaPlaybackPanelConstants from "MediaPlaybackPanelConstants" /* 17085 */;
 import module_560 from "module_560" /* 560 */;
 import LifecycleManager from "LifecycleManager" /* 2130 */;
 import size from "module_2" /* 2 */;
@@ -36,17 +36,17 @@ const useMediaPlayerManagerStore = module_560.create((arg0) => {
   const obj = {
     activeMediaPlayerSource: "JSON",
     mediaSourceMessage: "String",
-    canAccessMedia: "fileBytes",
+    canAccessMedia: "exports",
     isPlaying: false,
     wasPipClosedByUser: null,
     progress: null,
     rate: "formatToPlainString",
-    showPip: 19,
+    showPip: "enabled",
     closePip() {
       ReactBatchUpdates.batchUpdates(() => closure_1_0({ showPip: false }));
     },
     displayedMediaItemIdsPerChannel: {},
-    currentlyDisplayedChannelId: 1
+    currentlyDisplayedChannelId: "activeCursor"
   };
   return obj;
 });
@@ -286,7 +286,7 @@ prototype["handleMediaPlayerPlaybackSourceChanged"] = function handleMediaPlayer
     closure_16.verbose("Playback source changed: " + id);
     const activeMediaPlayerSource = state.activeMediaPlayerSource;
     if (!tmp6(activeMediaPlayerSource, source)) {
-      const obj2 = { activeMediaPlayerSource: source, mediaSourceMessage: null, progress: "fileBytes", rate: false, isPlaying: false, wasPipClosedByUser: "getAverageCellLength" };
+      const obj2 = { activeMediaPlayerSource: source, mediaSourceMessage: null, progress: "exports", rate: false, isPlaying: false, wasPipClosedByUser: "getOptions" };
       let orFetchMediaSourceMessage;
       if (null != source) {
         orFetchMediaSourceMessage = self.getOrFetchMediaSourceMessage(source);

@@ -1,17 +1,17 @@
-// === Module 12984: OverflowMenuComponentActionSheet ===
+// === Module 13002: OverflowMenuComponentActionSheet ===
 
-// Module 12984 (OverflowMenuComponentActionSheet)
+// Module 13002 (OverflowMenuComponentActionSheet)
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
 import TableRowGroup from "TableRowGroup" /* 7114 */;
-import ComponentStateContext from "ComponentStateContext" /* 8865 */;
-import renderComponents from "renderComponents" /* 12986 */;
+import ComponentStateContext from "ComponentStateContext" /* 8862 */;
+import renderComponents from "renderComponents" /* 13004 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 function OverflowMenuSheetContent(component) {
   component = component.component;
   let obj = component(6338);
-  const overflowMenuComponentActionSheetKey = obj.getOverflowMenuComponentActionSheetKey(component(8865).useComponentContainerId(), component.id);
+  const overflowMenuComponentActionSheetKey = obj.getOverflowMenuComponentActionSheetKey(component(8862).useComponentContainerId(), component.id);
   const groups = component.groups;
   dependencyMap = groups.some((components) => {
     components = components.components;
@@ -28,8 +28,8 @@ function OverflowMenuSheetContent(component) {
     items = [component];
     return items;
   }, items1);
-  const obj2 = component(8865);
-  const isComponentTreeLoading = component(12985).useIsComponentTreeLoading(memo, callback);
+  const obj2 = component(8862);
+  const isComponentTreeLoading = component(13003).useIsComponentTreeLoading(memo, callback);
   const obj4 = { children: null };
   const groups1 = component.groups;
   obj4.children = groups1.map((label, index) => {

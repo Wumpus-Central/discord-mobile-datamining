@@ -1,8 +1,8 @@
-// === Module 11975: SuperReactionLocalImageAnimation ===
+// === Module 11993: SuperReactionLocalImageAnimation ===
 
-// Module 11975 (SuperReactionLocalImageAnimation)
+// Module 11993 (SuperReactionLocalImageAnimation)
 import burst_reactions_BurstReactionEffectUtils from "burst_reactions/BurstReactionEffectUtils" /* 5356 */;
-import FadeOutLottieAnimationDefault from "FadeOutLottieAnimation" /* 11976 */;
+import FadeOutLottieAnimationDefault from "FadeOutLottieAnimation" /* 11994 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

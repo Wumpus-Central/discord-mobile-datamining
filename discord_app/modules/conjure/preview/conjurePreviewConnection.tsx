@@ -1,17 +1,17 @@
-// === Module 8069: conjurePreviewConnection ===
+// === Module 11150: conjurePreviewConnection ===
 
-// Module 8069 (conjurePreviewConnection)
+// Module 11150 (conjurePreviewConnection)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ConjureActionCreators from "ConjureActionCreators" /* 7987 */;
-import conjureProjectSockets from "conjureProjectSockets" /* 7996 */;
-import prefetchConjurePreviewFrame from "prefetchConjurePreviewFrame" /* 7999 */;
-import UserApplicationIdentityActionCreatorsDefault from "UserApplicationIdentityActionCreators" /* 8021 */;
-import conjurePreviewControlLease from "conjurePreviewControlLease" /* 8026 */;
-import conjureChatConnection from "conjureChatConnection" /* 8057 */;
-import ConjurePreviewActionCreators from "ConjurePreviewActionCreators" /* 8070 */;
-import ConjurePlatformUtilsDefault from "ConjurePlatformUtils" /* 8072 */;
-import ConjurePublishActionCreators from "ConjurePublishActionCreators" /* 11057 */;
-import conjurePreviewClaims from "conjurePreviewClaims" /* 15615 */;
+import ConjureActionCreators from "ConjureActionCreators" /* 7989 */;
+import conjureProjectSockets from "conjureProjectSockets" /* 8001 */;
+import prefetchConjurePreviewFrame from "prefetchConjurePreviewFrame" /* 8004 */;
+import UserApplicationIdentityActionCreatorsDefault from "UserApplicationIdentityActionCreators" /* 8030 */;
+import conjurePreviewControlLease from "conjurePreviewControlLease" /* 8038 */;
+import ConjurePlatformUtilsDefault from "ConjurePlatformUtils" /* 8069 */;
+import ConjurePreviewActionCreators from "ConjurePreviewActionCreators" /* 11045 */;
+import ConjurePublishActionCreators from "ConjurePublishActionCreators" /* 11064 */;
+import conjurePreviewClaims from "conjurePreviewClaims" /* 11151 */;
+import conjureChatConnection from "conjureChatConnection" /* 11152 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import UserStore from "UserStore" /* 1392 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
@@ -82,16 +82,32 @@ let closure_6 = async function _refetchWidgetData() {
     }
   }
 };
+function sendPreviewSurfaceOrder(projectId, order) {
+  const conjureSocket = conjureProjectSockets.getConjureSocket(projectId);
+  if (null == conjureSocket) {
+    return false;
+  } else {
+    try {
+      const result = conjureSocket.sendPreviewSurfaceOrder(order);
+      map.delete(projectId);
+      const obj2 = { type: "CONJURE_PREVIEW_SURFACE_ORDER_SET", projectId, order };
+      DispatcherDefault.dispatch(obj2);
+      return true;
+    } catch (err) {
+      return false;
+    }
+  }
+}
 function settleCoverCapture(arg0, arg1) {
-  value = map.get(arg0);
+  value = map1.get(arg0);
   if (null != value) {
-    map.delete(arg0);
+    map1.delete(arg0);
     const _clearTimeout = clearTimeout;
     clearTimeout(value.timeout);
     value.resolve(null);
   }
 }
-let closure_9 = async function _getPreviewScreenshotUrl() {
+let closure_11 = async function _getPreviewScreenshotUrl() {
   closure_2 = tmp2;
   closure_130_0 = closure_1;
   await require("conjureMediaTickets").getMediaTicket(closure_0);
@@ -105,7 +121,7 @@ let closure_9 = async function _getPreviewScreenshotUrl() {
   const _HermesInternal = HermesInternal;
   return "" + baseUrl + "/agent/screenshots/" + encodeURIComponent(closure_130_0) + "?" + closure_130_4;
 };
-let closure_10 = async function _uploadOverlayBackground(arg0) {
+let closure_12 = async function _uploadOverlayBackground(arg0) {
   closure_0 = arg0;
   c3 = 0;
   c4 = 0;
@@ -168,7 +184,7 @@ let closure_10 = async function _uploadOverlayBackground(arg0) {
     }
   })();
 };
-let closure_11 = async function _resetOverlayBackground(arg0) {
+let closure_13 = async function _resetOverlayBackground(arg0) {
   if (c3 === 2) {
     c3 = 3;
     throw new TypeError("Generator functions may not be called on executing generators");
@@ -225,7 +241,7 @@ let closure_11 = async function _resetOverlayBackground(arg0) {
     }
   }
 };
-let closure_12 = async function _getOverlayBackgroundUrl() {
+let closure_14 = async function _getOverlayBackgroundUrl() {
   closure_2 = tmp2;
   closure_130_0 = closure_1;
   await require("conjureMediaTickets").getMediaTicket(closure_0);
@@ -236,7 +252,7 @@ let closure_12 = async function _getOverlayBackgroundUrl() {
   const _HermesInternal = HermesInternal;
   return "" + closure_130_1.baseUrl + "/agent/overlay-background?" + uRLSearchParams;
 };
-let closure_13 = async function _relayCaptureRequest(arg0, arg1, arg2) {
+let closure_15 = async function _relayCaptureRequest(arg0, arg1, arg2) {
   closure_0 = arg0;
   closure_1 = arg1;
   let probe = arg2;
@@ -283,7 +299,7 @@ let closure_13 = async function _relayCaptureRequest(arg0, arg1, arg2) {
     obj7.resolveUploadUrl = function resolveUploadUrl() {
       return (function getClientCaptureUploadUrl() {
         const self = this;
-        const apply = closure_1_15.apply;
+        const apply = closure_1_17.apply;
         if (typeof apply === "unknown") {
           let applyArgumentsResult = HermesBuiltin.applyArguments(self);
         } else {
@@ -308,7 +324,7 @@ let closure_13 = async function _relayCaptureRequest(arg0, arg1, arg2) {
     return value;
   })();
 };
-let closure_14 = async function _relayControlRequest(arg0) {
+let closure_16 = async function _relayControlRequest(arg0) {
   closure_131_0 = closure_0;
   closure_131_1 = closure_1;
   closure_131_2 = user;
@@ -340,7 +356,7 @@ let closure_14 = async function _relayControlRequest(arg0) {
   }
   return value;
 };
-let closure_15 = async function _getClientCaptureUploadUrl() {
+let closure_17 = async function _getClientCaptureUploadUrl() {
   closure_1 = tmp2;
   await require("conjureMediaTickets").getMediaTicket(closure_0);
   closure_129_0 = value;
@@ -351,6 +367,7 @@ let closure_15 = async function _getClientCaptureUploadUrl() {
   return "" + closure_129_0.baseUrl + "/agent/screenshots?" + uRLSearchParams;
 };
 const map = new Map();
+const map1 = new Map();
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/preview/conjurePreviewConnection.tsx");
 
@@ -371,7 +388,7 @@ export const previewFrameHandlers = {
     }
     (function relayCaptureRequest() {
       const self = this;
-      const apply = closure_1_13.apply;
+      const apply = closure_1_15.apply;
       if (typeof apply === "unknown") {
         let applyArgumentsResult = HermesBuiltin.applyArguments(self);
       } else {
@@ -383,7 +400,7 @@ export const previewFrameHandlers = {
     });
     const promise = (function relayCaptureRequest() {
       const self = this;
-      const apply = closure_1_13.apply;
+      const apply = closure_1_15.apply;
       if (typeof apply === "unknown") {
         let applyArgumentsResult = HermesBuiltin.applyArguments(self);
       } else {
@@ -397,7 +414,7 @@ export const previewFrameHandlers = {
     ConjurePreviewActionCreators.wakeConjurePreview(projectId);
     (function relayControlRequest() {
       const self = this;
-      const apply = closure_1_14.apply;
+      const apply = closure_1_16.apply;
       if (typeof apply === "unknown") {
         let applyArgumentsResult = HermesBuiltin.applyArguments(self);
       } else {
@@ -443,6 +460,22 @@ export const previewFrameHandlers = {
   overlay_background(blur, projectId) {
     DispatcherDefault.dispatch({ type: "CONJURE_OVERLAY_BACKGROUND_SET", projectId: projectId.projectId, blur: blur.blur, imageEtag: blur.image_etag });
   },
+  preview_surface_order(order, arg1) {
+    ({ projectId, ws } = arg1);
+    value = map.get(projectId);
+    if (null == value) {
+      const obj3 = { type: "CONJURE_PREVIEW_SURFACE_ORDER_SET", projectId, order: order.order };
+      DispatcherDefault.dispatch(obj3);
+    } else {
+      map.delete(projectId);
+      try {
+        const result = ws.sendPreviewSurfaceOrder(value);
+        const obj5 = { type: "CONJURE_PREVIEW_SURFACE_ORDER_SET", projectId, order: value };
+        DispatcherDefault.dispatch(obj5);
+      } catch (err) {
+      }
+    }
+  },
   game_captures(captures, projectId) {
     DispatcherDefault.dispatch({ type: "CONJURE_GAME_CAPTURES_SET", projectId: projectId.projectId, captures: captures.captures, selectedId: captures.selected_id });
   }
@@ -450,7 +483,7 @@ export const previewFrameHandlers = {
 export const previewStepHandlers = {
   cover_capture(nonce, projectId) {
     projectId = projectId.projectId;
-    value = map.get(projectId);
+    value = map1.get(projectId);
     nonce = undefined;
     if (value != null) {
       nonce = value.nonce;
@@ -464,9 +497,9 @@ export const previewStepHandlers = {
         }
         tmp3 = screenshot_id;
       }
-      const value2 = map.get(projectId);
+      const value2 = map1.get(projectId);
       if (null != value2) {
-        map.delete(projectId);
+        map1.delete(projectId);
         const _clearTimeout = clearTimeout;
         clearTimeout(value2.timeout);
         value2.resolve(tmp3);
@@ -521,15 +554,25 @@ export function sendOverlayBackgroundBlur(projectId, arg1) {
     }
   }
 }
+export { sendPreviewSurfaceOrder };
+export function savePreviewSurfaceOrder(id, order) {
+  if (!sendPreviewSurfaceOrder(id, order)) {
+    items = [];
+    HermesBuiltin.arraySpread(order, 0);
+    const result = map.set(id, items);
+    const obj2 = { type: "CONJURE_PREVIEW_SURFACE_ORDER_SET", projectId: id, order };
+    DispatcherDefault.dispatch(obj2);
+  }
+}
 export function requestConjureCoverCapture(projectId) {
   _require = projectId;
   const conjureSocket = require("conjureProjectSockets").getConjureSocket(projectId);
   if (null == conjureSocket) {
     let resolved = Promise.resolve(null);
   } else {
-    value = map.get(projectId);
+    value = map1.get(projectId);
     if (null != value) {
-      map.delete(projectId);
+      map1.delete(projectId);
       let _clearTimeout = clearTimeout;
       clearTimeout(value.timeout);
       value.resolve(null);
@@ -539,13 +582,13 @@ export function requestConjureCoverCapture(projectId) {
       const str = Math.random();
       const combined = "" + timestamp + "-" + Math.random().toString(36).slice(2);
       const str1 = Math.random().toString(36);
-      const result = map.set(closure_0, {
+      const result = map1.set(closure_0, {
         nonce: combined,
         resolve,
         timeout: setTimeout(() => {
-          value = map.get(projectId);
+          value = map1.get(projectId);
           if (null != value) {
-            map.delete(projectId);
+            map1.delete(projectId);
             const _clearTimeout = clearTimeout;
             clearTimeout(value.timeout);
             value.resolve(null);
@@ -561,9 +604,9 @@ export function requestConjureCoverCapture(projectId) {
         nonce: combined,
         resolve,
         timeout: setTimeout(() => {
-          value = map.get(projectId);
+          value = map1.get(projectId);
           if (null != value) {
-            map.delete(projectId);
+            map1.delete(projectId);
             const _clearTimeout = clearTimeout;
             clearTimeout(value.timeout);
             value.resolve(null);
@@ -576,7 +619,7 @@ export function requestConjureCoverCapture(projectId) {
 }
 export function getPreviewScreenshotUrl() {
   const self = this;
-  const apply = closure_9.apply;
+  const apply = closure_11.apply;
   if (typeof apply === "unknown") {
     let applyArgumentsResult = HermesBuiltin.applyArguments(self);
   } else {
@@ -586,7 +629,7 @@ export function getPreviewScreenshotUrl() {
 }
 export function uploadOverlayBackground() {
   const self = this;
-  const apply = closure_10.apply;
+  const apply = closure_12.apply;
   if (typeof apply === "unknown") {
     let applyArgumentsResult = HermesBuiltin.applyArguments(self);
   } else {
@@ -596,7 +639,7 @@ export function uploadOverlayBackground() {
 }
 export function resetOverlayBackground() {
   const self = this;
-  const apply = closure_11.apply;
+  const apply = closure_13.apply;
   if (typeof apply === "unknown") {
     let applyArgumentsResult = HermesBuiltin.applyArguments(self);
   } else {
@@ -606,7 +649,7 @@ export function resetOverlayBackground() {
 }
 export function getOverlayBackgroundUrl() {
   const self = this;
-  const apply = closure_12.apply;
+  const apply = closure_14.apply;
   if (typeof apply === "unknown") {
     let applyArgumentsResult = HermesBuiltin.applyArguments(self);
   } else {

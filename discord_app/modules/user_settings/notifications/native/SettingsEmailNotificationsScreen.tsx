@@ -1,16 +1,16 @@
-// === Module 18151: SettingsEmailNotificationsScreen ===
+// === Module 18210: SettingsEmailNotificationsScreen ===
 
-// Module 18151 (SettingsEmailNotificationsScreen)
+// Module 18210 (SettingsEmailNotificationsScreen)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import _modDef3395 from "module_3395" /* 3395 */;
-import SettingBuilders from "SettingBuilders" /* 12393 */;
-import EmailSettingsActionCreators from "EmailSettingsActionCreators" /* 18153 */;
+import SettingBuilders from "SettingBuilders" /* 12411 */;
+import EmailSettingsActionCreators from "EmailSettingsActionCreators" /* 18212 */;
 import noop from "module_19" /* 19 */;
-import EmailSettingsStore from "EmailSettingsStore" /* 16236 */;
+import EmailSettingsStore from "EmailSettingsStore" /* 16299 */;
 
 require = fn;
-const MobileUserSettings = fn(8661).MobileUserSettings;
+const MobileUserSettings = fn(8658).MobileUserSettings;
 const jsx = fn(21).jsx;
 const createStyles = fn(5398);
 let obj = { notice: { padding: nativeDefault.space.PX_16 } };

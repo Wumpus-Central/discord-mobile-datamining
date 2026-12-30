@@ -1,6 +1,6 @@
-// === Module 19768: ? ===
+// === Module 19801: ? ===
 
-// Module 19768
+// Module 19801
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/CatIllocon-3x.png.js");

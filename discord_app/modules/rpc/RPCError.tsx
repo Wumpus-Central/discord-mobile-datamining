@@ -1,7 +1,7 @@
-// === Module 7963: RPCError ===
+// === Module 7965: RPCError ===
 
-// Module 7963 (RPCError)
-import shared_RPCError from "shared/RPCError" /* 7964 */;
+// Module 7965 (RPCError)
+import shared_RPCError from "shared/RPCError" /* 7966 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/rpc/RPCError.tsx");

@@ -1,9 +1,9 @@
-// === Module 17619: bountyError ===
+// === Module 17678: bountyError ===
 
-// Module 17619 (bountyError)
+// Module 17678 (bountyError)
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 6117 */;
-import BountiesModalConstants from "BountiesModalConstants" /* 17604 */;
-import BountyRewardClaimErrorUtils from "BountyRewardClaimErrorUtils" /* 17620 */;
+import BountiesModalConstants from "BountiesModalConstants" /* 17663 */;
+import BountyRewardClaimErrorUtils from "BountyRewardClaimErrorUtils" /* 17679 */;
 import size from "module_2" /* 2 */;
 
 const duration = BountiesModalConstants.BOUNTY_REWARD_CLAIM_FAILED_TOAST_DURATION_MS;

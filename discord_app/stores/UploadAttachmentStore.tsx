@@ -1,12 +1,12 @@
-// === Module 8459: UploadAttachmentStore ===
+// === Module 8456: UploadAttachmentStore ===
 
-// Module 8459 (UploadAttachmentStore)
+// Module 8456 (UploadAttachmentStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import CloudUpload from "CloudUpload" /* 6734 */;
 import uploader_UploadUtils from "uploader/UploadUtils" /* 6745 */;
-import DraftStore from "DraftStore" /* 8452 */;
+import DraftStore from "DraftStore" /* 8449 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

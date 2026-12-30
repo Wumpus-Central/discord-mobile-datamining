@@ -1,6 +1,6 @@
-// === Module 18624: SettingsPrivacyAndSafetyGuildSelectActionSheet ===
+// === Module 18679: SettingsPrivacyAndSafetyGuildSelectActionSheet ===
 
-// Module 18624 (SettingsPrivacyAndSafetyGuildSelectActionSheet)
+// Module 18679 (SettingsPrivacyAndSafetyGuildSelectActionSheet)
 import nativeDefault from "native" /* 575 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -8,7 +8,7 @@ import GuildStore from "GuildStore" /* 5262 */;
 import SortedGuildStore from "SortedGuildStore" /* 6263 */;
 
 const require = fn;
-const UserSettingsSafetySelectedGuildStore = fn(18623);
+const UserSettingsSafetySelectedGuildStore = fn(18678);
 ({ GUILD_SELECT_ALL_SERVERS_OPTION_ID: metroImportDefault, setSelectedGuildId: closure_8, useUserSafetySettingsSelectedGuildStore: closure_9 } = UserSettingsSafetySelectedGuildStore);
 const jsx = fn(21).jsx;
 const createStyles = fn(5398);

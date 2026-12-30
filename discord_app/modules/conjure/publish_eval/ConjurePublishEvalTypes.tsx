@@ -1,6 +1,6 @@
-// === Module 11081: ConjurePublishEvalTypes ===
+// === Module 11092: ConjurePublishEvalTypes ===
 
-// Module 11081 (ConjurePublishEvalTypes)
+// Module 11092 (ConjurePublishEvalTypes)
 import size from "module_2" /* 2 */;
 
 let c0 = 120000;

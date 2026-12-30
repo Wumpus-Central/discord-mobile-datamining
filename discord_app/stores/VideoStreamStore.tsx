@@ -1,6 +1,6 @@
-// === Module 10133: VideoStreamStore ===
+// === Module 10131: VideoStreamStore ===
 
-// Module 10133 (VideoStreamStore)
+// Module 10131 (VideoStreamStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;

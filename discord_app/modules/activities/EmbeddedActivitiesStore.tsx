@@ -6,16 +6,16 @@ import DispatcherDefault from "Dispatcher" /* 572 */;
 import Server from "Server" /* 2126 */;
 import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 5320 */;
 import getURLForApplicationDefault from "getURLForApplication" /* 5584 */;
-import ContentClassificationEmbeddedActivityFilterExperiment2 from "ContentClassificationEmbeddedActivityFilterExperiment" /* 10134 */;
-import ContentClassificationReference from "ContentClassificationReference" /* 10135 */;
-import getPlatformDefault from "getPlatform" /* 11207 */;
+import ContentClassificationEmbeddedActivityFilterExperiment2 from "ContentClassificationEmbeddedActivityFilterExperiment" /* 10132 */;
+import ContentClassificationReference from "ContentClassificationReference" /* 10133 */;
+import getPlatformDefault from "getPlatform" /* 11226 */;
 import _slicedToArray from "module_32" /* 32 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;
 import UserStore from "UserStore" /* 1392 */;
 
-const isVoiceEmbeddedActivityDefault = combined(11234);
+const isVoiceEmbeddedActivityDefault = combined(11253);
 require = fn;
 function participantFromServer(userId) {
   return { userId: userId.user_id, sessionId: userId.session_id, nonce: userId.nonce };
@@ -225,7 +225,7 @@ function updateEmbeddedActivities(content_classification) {
                 const ComponentDispatch2 = application_id(1109).ComponentDispatch;
                 const obj8 = { location: _location, applicationId: application_id, isFirstActivityInChannel: 0 === arr2.length, isStart: tmp78, participants: mapped, embeddedActivity: obj7, inviterUserId };
                 ComponentDispatch2.dispatch(constants.OPEN_EMBEDDED_ACTIVITY, obj8);
-                application_id(11223);
+                application_id(11242);
                 if (true === renderInFramePool) {
                   let ACTIVITY_POPOUT_WINDOW = ActivityPanelModes.DISCONNECTED;
                   const _HermesInternal2 = HermesInternal;

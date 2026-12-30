@@ -1,9 +1,9 @@
-// === Module 8079: disclosures ===
+// === Module 8077: disclosures ===
 
-// Module 8079 (disclosures)
+// Module 8077 (disclosures)
 import util from "util" /* 1114 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;
-import applications from "applications" /* 8080 */;
+import applications from "applications" /* 8078 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
@@ -77,7 +77,7 @@ const Endpoints = fn(1071).Endpoints;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/applications/disclosures.tsx");
 
-export const ApplicationDisclosure = fn(8080).ApplicationDisclosureType;
+export const ApplicationDisclosure = fn(8078).ApplicationDisclosureType;
 export function getDisclosures() {
   const self = this;
   const apply = closure_4.apply;

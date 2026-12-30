@@ -1,10 +1,10 @@
-// === Module 16438: UserProfileWidgetOptionConjureButton ===
+// === Module 16501: UserProfileWidgetOptionConjureButton ===
 
-// Module 16438 (UserProfileWidgetOptionConjureButton)
+// Module 16501 (UserProfileWidgetOptionConjureButton)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import Text_Text from "Text/Text" /* 5926 */;
-import MagicWandIcon from "MagicWandIcon" /* 11147 */;
+import MagicWandIcon from "MagicWandIcon" /* 11168 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;

@@ -1,6 +1,6 @@
-// === Module 8043: ConjureUsageTypes ===
+// === Module 8055: ConjureUsageTypes ===
 
-// Module 8043 (ConjureUsageTypes)
+// Module 8055 (ConjureUsageTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/usage/ConjureUsageTypes.tsx");

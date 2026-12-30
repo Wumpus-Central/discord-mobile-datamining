@@ -1,23 +1,23 @@
-// === Module 17903: EchoCancellationSetting ===
+// === Module 17962: EchoCancellationSetting ===
 
-// Module 17903 (EchoCancellationSetting)
+// Module 17962 (EchoCancellationSetting)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1114 */;
 import MediaEngineStore from "MediaEngineStore" /* 2140 */;
 
 require = fn;
-const SettingBuilders = fn(12393);
+const SettingBuilders = fn(12411);
 const toggle = SettingBuilders.createToggle({
   useTitle() {
     const intl = util.intl;
     return intl.string(util.t.iWTwu6);
   },
-  parent: fn(8661).MobileUserSettings.VOICE,
+  parent: fn(8658).MobileUserSettings.VOICE,
   useValue: function useEchoCancellationSettingValue() {
     items = [MediaEngineStore];
     return initialize.useStateFromStores(items, () => echoCancellation.getEchoCancellation());
   },
-  onValueChange: fn(14956).handleEchoCancellationChange
+  onValueChange: fn(14976).handleEchoCancellationChange
 });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_settings/defs/native/EchoCancellationSetting.tsx");

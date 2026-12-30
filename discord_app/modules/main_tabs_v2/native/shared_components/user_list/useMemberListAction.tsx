@@ -1,11 +1,11 @@
-// === Module 12712: useMemberListAction ===
+// === Module 12730: useMemberListAction ===
 
-// Module 12712 (useMemberListAction)
-import isGameOrganizationInviteRecipientDefault from "isGameOrganizationInviteRecipient" /* 12713 */;
-import openGroupDMAddMembersDefault from "openGroupDMAddMembers" /* 12722 */;
+// Module 12730 (useMemberListAction)
+import isGameOrganizationInviteRecipientDefault from "isGameOrganizationInviteRecipient" /* 12731 */;
+import openGroupDMAddMembersDefault from "openGroupDMAddMembers" /* 12740 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import GameOrganizationApplicationConfigStore from "GameOrganizationApplicationConfigStore" /* 12017 */;
+import GameOrganizationApplicationConfigStore from "GameOrganizationApplicationConfigStore" /* 12035 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
@@ -15,13 +15,13 @@ const require = globalThis.__r;
 
 const require = fn;
 const View = fn(17).View;
-const USERS_LIST_PADDING_BETWEEN_SECTIONS = fn(10818).USERS_LIST_PADDING_BETWEEN_SECTIONS;
+const USERS_LIST_PADDING_BETWEEN_SECTIONS = fn(10816).USERS_LIST_PADDING_BETWEEN_SECTIONS;
 const Constants = fn(1071);
 ({ Permissions: closure_12, AnalyticsSections: map1, InstantInviteSources: closure_14 } = Constants);
-let closure_15 = fn(12014).GameOrganizationInviteSources;
+let closure_15 = fn(12032).GameOrganizationInviteSources;
 const jsxProd = fn(21);
 ({ jsx: closure_16, jsxs: closure_17 } = jsxProd);
-let closure_18 = { listActionRenderer: "getCurrentUser", listActionHeight: "fileBytes" };
+let closure_18 = { listActionRenderer: "channelId", listActionHeight: "guildId" };
 let closure_19 = [];
 const createStyles = fn(5398);
 let closure_20 = createStyles.createStyles({ wrapper: { paddingTop: USERS_LIST_PADDING_BETWEEN_SECTIONS } });

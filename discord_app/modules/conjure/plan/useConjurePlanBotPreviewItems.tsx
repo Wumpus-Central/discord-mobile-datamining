@@ -1,10 +1,10 @@
-// === Module 19814: useConjurePlanBotPreviewItems ===
+// === Module 19847: useConjurePlanBotPreviewItems ===
 
-// Module 19814 (useConjurePlanBotPreviewItems)
+// Module 19847 (useConjurePlanBotPreviewItems)
 import util from "util" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
-import UserActionCreators from "UserActionCreators" /* 8039 */;
-import conjurePlanBot from "conjurePlanBot" /* 19815 */;
+import UserActionCreators from "UserActionCreators" /* 8051 */;
+import conjurePlanBot from "conjurePlanBot" /* 19848 */;
 import noop from "module_19" /* 19 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
 import UserRecord from "UserRecord" /* 1411 */;
@@ -251,20 +251,20 @@ export function useConjurePlanBotPreviewItems(projectId, exchanges) {
                 }
                 const obj4 = {};
                 obj3.type = messageType;
-                const merged = Object.assign(exchanges(11218)(obj3));
+                const merged = Object.assign(exchanges(11237)(obj3));
                 obj4.id = StringResult;
                 obj4.state = constants.SENT;
                 if (null != interactionName) {
                   const obj5 = { interaction: null };
-                  obj6 = { id: StringResult, name: interactionName, type: projectId(6343).InteractionTypes.APPLICATION_COMMAND, user: projectId(11218).userRecordToServer(currentUser) };
+                  obj6 = { id: StringResult, name: interactionName, type: projectId(6343).InteractionTypes.APPLICATION_COMMAND, user: projectId(11237).userRecordToServer(currentUser) };
                   obj5.interaction = obj6;
                   let obj7 = obj5;
-                  const tmp2Result = projectId(11218);
+                  const tmp2Result = projectId(11237);
                 } else {
                   obj7 = {};
                 }
                 const merged1 = Object.assign(obj7);
-                const tmp4 = exchanges(11218);
+                const tmp4 = exchanges(11237);
                 items.push({ key: StringResult, record: obj2.createMessageRecord(obj4), isCommandReply: null != interactionName, menu: obj.menu });
                 const obj8 = { key: StringResult, record: obj2.createMessageRecord(obj4), isCommandReply: null != interactionName, menu: obj.menu };
               }

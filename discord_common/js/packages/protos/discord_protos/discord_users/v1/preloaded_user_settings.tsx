@@ -8846,15 +8846,16 @@ class ConjureSettings$Type extends MessageType55 {
                 }
           }
     };
-    items = [];
+    items = [, ];
     items[0] = obj;
+    items[1] = { no: 2, name: "pinned_project_ids", kind: "scalar", repeat: 1, T: 6 };
     tmp1 = new tmp("discord_protos.discord_users.v1.ConjureSettings", items, new.target);
     return tmp1;
   }
 }
 const prototype55 = ConjureSettings$Type.prototype;
 prototype55["create"] = function create(partialSettings) {
-  const obj = { projects: {} };
+  const obj = { projects: {}, pinnedProjectIds: [] };
   const _Object = Object;
   _Object.defineProperty(obj, _mod1199.MESSAGE_TYPE, { enumerable: false, value: this });
   if (undefined !== partialSettings) {
@@ -8876,6 +8877,22 @@ prototype55["internalBinaryRead"] = function internalBinaryRead(pos, arg1, readU
       [tmp5, tmp6] = tmp4;
       if (1 === tmp5) {
         let binaryReadMap1Result = self.binaryReadMap1(obj.projects, pos, readUnknownField);
+      } else if (2 === tmp5) {
+        if (tmp6 === _mod1199.WireType.LengthDelimited) {
+          let sum1 = pos.int32() + pos.pos;
+          if (pos.pos < sum1) {
+            do {
+              let pinnedProjectIds = obj.pinnedProjectIds;
+              let str5 = pos.fixed64();
+              let arr = pinnedProjectIds.push(str5.toString());
+              pos = pos.pos;
+            } while (pos < sum1);
+          }
+        } else {
+          let pinnedProjectIds1 = obj.pinnedProjectIds;
+          let str4 = pos.fixed64();
+          let arr2 = pinnedProjectIds1.push(str4.toString());
+        }
       } else {
         let onRead = readUnknownField.readUnknownField;
         if ("throw" === onRead) {
@@ -8939,6 +8956,7 @@ prototype55["binaryReadMap1"] = function binaryReadMap1(arg0, pos, arg2) {
   arg0[str] = obj;
 };
 prototype55["internalBinaryWrite"] = function internalBinaryWrite(projects, tag, writeUnknownFields) {
+  let length;
   const keys = Object.keys(projects.projects);
   const iter = keys[Symbol.iterator]();
   const nextResult = iter.next();
@@ -8954,6 +8972,19 @@ prototype55["internalBinaryWrite"] = function internalBinaryWrite(projects, tag,
     let joined1 = joined.join();
     continue;
   }
+  if (projects.pinnedProjectIds.length) {
+    tag.tag(2, _mod1199.WireType.LengthDelimited).fork();
+    let num = 0;
+    if (0 < projects.pinnedProjectIds.length) {
+      do {
+        let fixed64Result1 = tag.fixed64(projects.pinnedProjectIds[num]);
+        num = num + 1;
+        length = projects.pinnedProjectIds.length;
+      } while (num < length);
+    }
+    const joined2 = tag.join();
+    const tagResult3 = tag.tag(2, _mod1199.WireType.LengthDelimited);
+  }
   let onWrite = writeUnknownFields.writeUnknownFields;
   if (false !== onWrite) {
     if (1 == onWrite) {
@@ -8964,20 +8995,24 @@ prototype55["internalBinaryWrite"] = function internalBinaryWrite(projects, tag,
   }
   return tag;
 };
-const obj58 = {
-  no: 1,
-  name: "projects",
-  kind: "map",
-  K: 6,
-  V: {
-    kind: "message",
-    T() {
-      return conjureSettingsType;
+const items48 = [
+  {
+    no: 1,
+    name: "projects",
+    kind: "map",
+    K: 6,
+    V: {
+      kind: "message",
+      T() {
+        return conjureSettingsType;
+      }
     }
-  }
-};
-const items48 = [obj58];
-const tmp62 = new "binaryReadMap12"("discord_protos.discord_users.v1.ConjureSettings", items48, tmp6, tmp5, "create", ConjureSettings$Type, "internalBinaryRead", "internalBinaryWrite", "binaryReadMap1", undefined, tmp, fn, dependencyMap, InboxTab, obj2, obj3, obj4, obj5, obj6, obj7, obj8, obj9, obj10, obj11, obj12, obj13, obj14, obj15, obj16, obj17, obj18, obj19, obj20, obj21, obj22, obj23, obj24, obj25, obj26, preloadedUserSettingsType, tmp9, tmp10, tmp11, guildSettingsType, tmp13, tmp14, tmp15, tmp16, tmp17, tmp18, tmp19, tmp20, tmp21, tmp22, tmp23, tmp24, textAndImagesSettingsType, notificationSettingsType, privacySettingsType, tmp28, tmp29, tmp30, tmp31, tmp32, tmp33, appearanceSettingsType, tmp35, tmp36, tmp37, tmp38, tmp39, tmp40, tmp41, tmp42, tmp43, tmp44, tmp45, tmp46, tmp47, tmp48, tmp49, tmp50, tmp51, tmp52, tmp53, tmp54, tmp55, tmp56, tmp57, tmp58, tmp59, tmp60, tmp61, "binaryReadMap12", items48, new.target, exports, obj58, undefined, 8, 4);
+  },
+
+];
+const obj59 = { no: 2, name: "pinned_project_ids", kind: "scalar", repeat: 1, T: 6 };
+items48[1] = obj59;
+const tmp62 = new "binaryReadMap12"("discord_protos.discord_users.v1.ConjureSettings", items48, tmp6, tmp5, "create", ConjureSettings$Type, "internalBinaryRead", "internalBinaryWrite", "binaryReadMap1", undefined, tmp, fn, dependencyMap, InboxTab, obj2, obj3, obj4, obj5, obj6, obj7, obj8, obj9, obj10, obj11, obj12, obj13, obj14, obj15, obj16, obj17, obj18, obj19, obj20, obj21, obj22, obj23, obj24, obj25, obj26, preloadedUserSettingsType, tmp9, tmp10, tmp11, guildSettingsType, tmp13, tmp14, tmp15, tmp16, tmp17, tmp18, tmp19, tmp20, tmp21, tmp22, tmp23, tmp24, textAndImagesSettingsType, notificationSettingsType, privacySettingsType, tmp28, tmp29, tmp30, tmp31, tmp32, tmp33, appearanceSettingsType, tmp35, tmp36, tmp37, tmp38, tmp39, tmp40, tmp41, tmp42, tmp43, tmp44, tmp45, tmp46, tmp47, tmp48, tmp49, tmp50, tmp51, tmp52, tmp53, tmp54, tmp55, tmp56, tmp57, tmp58, tmp59, tmp60, tmp61, "binaryReadMap12", items48, new.target, exports, obj59, undefined, 8, 4);
 let closure_78 = tmp62;
 const MessageType56 = fn(1199).MessageType;
 class ConjureProjectSettings$Type extends MessageType56 {
@@ -9063,9 +9098,9 @@ prototype56["internalBinaryWrite"] = function internalBinaryWrite(muted, tag, wr
   return tag;
 };
 const items49 = [{ no: 1, name: "muted", kind: "scalar", T: 8 }, ];
-const obj59 = { no: 2, name: "sidebar_dismissed_at", kind: "scalar", T: 4 };
-items49[1] = obj59;
-const conjureSettingsType = new ConjureSettings$Type("discord_protos.discord_users.v1.ConjureProjectSettings", items49, tmp6, ConjureProjectSettings$Type, "create", ConjureSettings$Type, "internalBinaryRead", "internalBinaryWrite", "binaryReadMap1", undefined, tmp, fn, dependencyMap, InboxTab, obj2, obj3, obj4, obj5, obj6, obj7, obj8, obj9, obj10, obj11, obj12, obj13, obj14, obj15, obj16, obj17, obj18, obj19, obj20, obj21, obj22, obj23, obj24, obj25, obj26, preloadedUserSettingsType, tmp9, tmp10, tmp11, guildSettingsType, tmp13, tmp14, tmp15, tmp16, tmp17, tmp18, tmp19, tmp20, tmp21, tmp22, tmp23, tmp24, textAndImagesSettingsType, notificationSettingsType, privacySettingsType, tmp28, tmp29, tmp30, tmp31, tmp32, tmp33, appearanceSettingsType, tmp35, tmp36, tmp37, tmp38, tmp39, tmp40, tmp41, tmp42, tmp43, tmp44, tmp45, tmp46, tmp47, tmp48, tmp49, tmp50, tmp51, tmp52, tmp53, tmp54, tmp55, tmp56, tmp57, tmp58, tmp59, tmp60, tmp61, tmp62, items49, new.target, exports, obj59, undefined, 8, 4, 3, 2);
+const obj60 = { no: 2, name: "sidebar_dismissed_at", kind: "scalar", T: 4 };
+items49[1] = obj60;
+const conjureSettingsType = new ConjureSettings$Type("discord_protos.discord_users.v1.ConjureProjectSettings", items49, tmp6, ConjureProjectSettings$Type, "create", ConjureSettings$Type, "internalBinaryRead", "internalBinaryWrite", "binaryReadMap1", undefined, tmp, fn, dependencyMap, InboxTab, obj2, obj3, obj4, obj5, obj6, obj7, obj8, obj9, obj10, obj11, obj12, obj13, obj14, obj15, obj16, obj17, obj18, obj19, obj20, obj21, obj22, obj23, obj24, obj25, obj26, preloadedUserSettingsType, tmp9, tmp10, tmp11, guildSettingsType, tmp13, tmp14, tmp15, tmp16, tmp17, tmp18, tmp19, tmp20, tmp21, tmp22, tmp23, tmp24, textAndImagesSettingsType, notificationSettingsType, privacySettingsType, tmp28, tmp29, tmp30, tmp31, tmp32, tmp33, appearanceSettingsType, tmp35, tmp36, tmp37, tmp38, tmp39, tmp40, tmp41, tmp42, tmp43, tmp44, tmp45, tmp46, tmp47, tmp48, tmp49, tmp50, tmp51, tmp52, tmp53, tmp54, tmp55, tmp56, tmp57, tmp58, tmp59, tmp60, tmp61, tmp62, items49, new.target, exports, obj60, undefined, 8, 4, 3, 2);
 const MessageType57 = fn(1199).MessageType;
 class LabsSettings$Type extends MessageType57 {
   constructor() {
@@ -9198,7 +9233,7 @@ prototype57["internalBinaryWrite"] = function internalBinaryWrite(labs, tag, wri
   }
   return tag;
 };
-const obj60 = {
+const obj61 = {
   no: 1,
   name: "labs",
   kind: "map",
@@ -9210,8 +9245,8 @@ const obj60 = {
     }
   }
 };
-const items50 = [obj60];
-const conjureSettingsType1 = new ConjureSettings$Type("discord_protos.discord_users.v1.LabsSettings", items50, tmp6, LabsSettings$Type, "create", ConjureSettings$Type, "internalBinaryRead", "internalBinaryWrite", items50, undefined, tmp, fn, dependencyMap, InboxTab, obj2, obj3, obj4, obj5, obj6, obj7, obj8, obj9, obj10, obj11, obj12, obj13, obj14, obj15, obj16, obj17, obj18, obj19, obj20, obj21, obj22, obj23, obj24, obj25, obj26, preloadedUserSettingsType, tmp9, tmp10, tmp11, guildSettingsType, tmp13, tmp14, tmp15, tmp16, tmp17, tmp18, tmp19, tmp20, tmp21, tmp22, tmp23, tmp24, textAndImagesSettingsType, notificationSettingsType, privacySettingsType, tmp28, tmp29, tmp30, tmp31, tmp32, tmp33, appearanceSettingsType, tmp35, tmp36, tmp37, tmp38, tmp39, tmp40, tmp41, tmp42, tmp43, tmp44, tmp45, tmp46, tmp47, tmp48, tmp49, tmp50, tmp51, tmp52, tmp53, tmp54, tmp55, tmp56, tmp57, tmp58, tmp59, tmp60, tmp61, tmp62, conjureSettingsType, new.target, exports, obj60, undefined, 8, 4, 3, 2);
+const items50 = [obj61];
+const conjureSettingsType1 = new ConjureSettings$Type("discord_protos.discord_users.v1.LabsSettings", items50, tmp6, LabsSettings$Type, "create", ConjureSettings$Type, "internalBinaryRead", "internalBinaryWrite", items50, undefined, tmp, fn, dependencyMap, InboxTab, obj2, obj3, obj4, obj5, obj6, obj7, obj8, obj9, obj10, obj11, obj12, obj13, obj14, obj15, obj16, obj17, obj18, obj19, obj20, obj21, obj22, obj23, obj24, obj25, obj26, preloadedUserSettingsType, tmp9, tmp10, tmp11, guildSettingsType, tmp13, tmp14, tmp15, tmp16, tmp17, tmp18, tmp19, tmp20, tmp21, tmp22, tmp23, tmp24, textAndImagesSettingsType, notificationSettingsType, privacySettingsType, tmp28, tmp29, tmp30, tmp31, tmp32, tmp33, appearanceSettingsType, tmp35, tmp36, tmp37, tmp38, tmp39, tmp40, tmp41, tmp42, tmp43, tmp44, tmp45, tmp46, tmp47, tmp48, tmp49, tmp50, tmp51, tmp52, tmp53, tmp54, tmp55, tmp56, tmp57, tmp58, tmp59, tmp60, tmp61, tmp62, conjureSettingsType, new.target, exports, obj61, undefined, 8, 4, 3, 2);
 const MessageType58 = fn(1199).MessageType;
 class LabSettings$Type extends MessageType58 {
   constructor() {
@@ -9289,9 +9324,9 @@ prototype58["internalBinaryWrite"] = function internalBinaryWrite(seenAt, tag, w
   return tag;
 };
 const items51 = [];
-const obj61 = { no: 1, name: "seen_at", kind: "scalar", T: 4 };
-items51[0] = obj61;
-const tmp65 = new "internalBinaryRead"("discord_protos.discord_users.v1.LabSettings", items51, tmp6, LabsSettings$Type, "create", LabSettings$Type, "internalBinaryRead", items51, new.target, undefined, tmp, fn, dependencyMap, InboxTab, obj2, obj3, obj4, obj5, obj6, obj7, obj8, obj9, obj10, obj11, obj12, obj13, obj14, obj15, obj16, obj17, obj18, obj19, obj20, obj21, obj22, obj23, obj24, obj25, obj26, preloadedUserSettingsType, tmp9, tmp10, tmp11, guildSettingsType, tmp13, tmp14, tmp15, tmp16, tmp17, tmp18, tmp19, tmp20, tmp21, tmp22, tmp23, tmp24, textAndImagesSettingsType, notificationSettingsType, privacySettingsType, tmp28, tmp29, tmp30, tmp31, tmp32, tmp33, appearanceSettingsType, tmp35, tmp36, tmp37, tmp38, tmp39, tmp40, tmp41, tmp42, tmp43, tmp44, tmp45, tmp46, tmp47, tmp48, tmp49, tmp50, tmp51, tmp52, tmp53, tmp54, tmp55, tmp56, tmp57, tmp58, tmp59, tmp60, tmp61, tmp62, conjureSettingsType, conjureSettingsType1, exports, obj61, undefined, 8, 4);
+const obj62 = { no: 1, name: "seen_at", kind: "scalar", T: 4 };
+items51[0] = obj62;
+const tmp65 = new "internalBinaryRead"("discord_protos.discord_users.v1.LabSettings", items51, tmp6, LabsSettings$Type, "create", LabSettings$Type, "internalBinaryRead", items51, new.target, undefined, tmp, fn, dependencyMap, InboxTab, obj2, obj3, obj4, obj5, obj6, obj7, obj8, obj9, obj10, obj11, obj12, obj13, obj14, obj15, obj16, obj17, obj18, obj19, obj20, obj21, obj22, obj23, obj24, obj25, obj26, preloadedUserSettingsType, tmp9, tmp10, tmp11, guildSettingsType, tmp13, tmp14, tmp15, tmp16, tmp17, tmp18, tmp19, tmp20, tmp21, tmp22, tmp23, tmp24, textAndImagesSettingsType, notificationSettingsType, privacySettingsType, tmp28, tmp29, tmp30, tmp31, tmp32, tmp33, appearanceSettingsType, tmp35, tmp36, tmp37, tmp38, tmp39, tmp40, tmp41, tmp42, tmp43, tmp44, tmp45, tmp46, tmp47, tmp48, tmp49, tmp50, tmp51, tmp52, tmp53, tmp54, tmp55, tmp56, tmp57, tmp58, tmp59, tmp60, tmp61, tmp62, conjureSettingsType, conjureSettingsType1, exports, obj62, undefined, 8, 4);
 let closure_81 = tmp65;
 const size = fn(2);
 let result = size.fileFinishedImporting("../discord_common/js/packages/protos/discord_protos/discord_users/v1/preloaded_user_settings.tsx");

@@ -1,6 +1,6 @@
-// === Module 12987: ActionRowLayoutComponent ===
+// === Module 13005: ActionRowLayoutComponent ===
 
-// Module 12987 (ActionRowLayoutComponent)
+// Module 13005 (ActionRowLayoutComponent)
 import noop from "module_19" /* 19 */;
 
 const View = fn(17).View;

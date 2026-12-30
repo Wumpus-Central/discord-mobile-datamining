@@ -1,43 +1,43 @@
-// === Module 16387: UserProfileContent ===
+// === Module 16450: UserProfileContent ===
 
-// Module 16387 (UserProfileContent)
+// Module 16450 (UserProfileContent)
 import util from "util" /* 1114 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
 import ToastUtils from "ToastUtils" /* 6116 */;
 import UserProfileRolesCardDefault from "UserProfileRolesCard" /* 7865 */;
 import ClipboardUtils from "ClipboardUtils" /* 7869 */;
-import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 8197 */;
-import UserProfileSharedStylesDefault from "UserProfileSharedStyles" /* 9077 */;
-import BadgeDirectoryActionCreators from "BadgeDirectoryActionCreators" /* 9103 */;
-import closeVoicePanelsDefault from "closeVoicePanels" /* 10111 */;
-import UserProfileAlertUtils from "UserProfileAlertUtils" /* 14142 */;
-import ProvisionalAccountExplainer from "ProvisionalAccountExplainer" /* 14150 */;
-import UserProfileAboutMeCardDefault from "UserProfileAboutMeCard" /* 15314 */;
-import UserProfileActivityDefault from "UserProfileActivity" /* 16321 */;
-import UserProfileModeratorActionsDefault from "UserProfileModeratorActions" /* 16378 */;
-import UserProfileNoteDefault from "UserProfileNote" /* 16381 */;
-import WishlistUtils from "WishlistUtils" /* 16388 */;
-import UserProfileWidgetsBoardTabDefault from "UserProfileWidgetsBoardTab" /* 16412 */;
-import UserProfileActivityTabDefault from "UserProfileActivityTab" /* 16445 */;
-import PendingBadgeSettings from "PendingBadgeSettings" /* 16457 */;
-import UserProfilePrivateInfoBannerDefault from "UserProfilePrivateInfoBanner" /* 16460 */;
-import UserProfileDismissibleUpsellsDefault from "UserProfileDismissibleUpsells" /* 16461 */;
-import UserProfileGameFriendsCardDefault from "UserProfileGameFriendsCard" /* 16464 */;
-import UserProfileConnections from "UserProfileConnections" /* 16465 */;
-import CheckpointProfileEntrypointDefault from "CheckpointProfileEntrypoint" /* 16470 */;
-import UserProfileWishlistGrid from "UserProfileWishlistGrid" /* 16476 */;
-import UserProfileWishlistSuggestionsGridDefault from "UserProfileWishlistSuggestionsGrid" /* 16485 */;
-import UserProfileIncomingFriendRequestDefault from "UserProfileIncomingFriendRequest" /* 16494 */;
+import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 8194 */;
+import UserProfileSharedStylesDefault from "UserProfileSharedStyles" /* 9074 */;
+import BadgeDirectoryActionCreators from "BadgeDirectoryActionCreators" /* 9100 */;
+import closeVoicePanelsDefault from "closeVoicePanels" /* 10109 */;
+import UserProfileAlertUtils from "UserProfileAlertUtils" /* 14160 */;
+import ProvisionalAccountExplainer from "ProvisionalAccountExplainer" /* 14168 */;
+import UserProfileAboutMeCardDefault from "UserProfileAboutMeCard" /* 15390 */;
+import UserProfileActivityDefault from "UserProfileActivity" /* 16384 */;
+import UserProfileModeratorActionsDefault from "UserProfileModeratorActions" /* 16441 */;
+import UserProfileNoteDefault from "UserProfileNote" /* 16444 */;
+import WishlistUtils from "WishlistUtils" /* 16451 */;
+import UserProfileWidgetsBoardTabDefault from "UserProfileWidgetsBoardTab" /* 16475 */;
+import UserProfileActivityTabDefault from "UserProfileActivityTab" /* 16508 */;
+import PendingBadgeSettings from "PendingBadgeSettings" /* 16520 */;
+import UserProfilePrivateInfoBannerDefault from "UserProfilePrivateInfoBanner" /* 16523 */;
+import UserProfileDismissibleUpsellsDefault from "UserProfileDismissibleUpsells" /* 16524 */;
+import UserProfileGameFriendsCardDefault from "UserProfileGameFriendsCard" /* 16527 */;
+import UserProfileConnections from "UserProfileConnections" /* 16528 */;
+import CheckpointProfileEntrypointDefault from "CheckpointProfileEntrypoint" /* 16533 */;
+import UserProfileWishlistGrid from "UserProfileWishlistGrid" /* 16539 */;
+import UserProfileWishlistSuggestionsGridDefault from "UserProfileWishlistSuggestionsGrid" /* 16548 */;
+import UserProfileIncomingFriendRequestDefault from "UserProfileIncomingFriendRequest" /* 16557 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import BadgeDirectoryStore from "BadgeDirectoryStore" /* 9098 */;
-import WishlistStore from "WishlistStore" /* 8989 */;
+import BadgeDirectoryStore from "BadgeDirectoryStore" /* 9095 */;
+import WishlistStore from "WishlistStore" /* 8986 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
 import UserStore from "UserStore" /* 1392 */;
-import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8902 */;
-import UserProfileStore from "UserProfileStore" /* 8029 */;
+import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8899 */;
+import UserProfileStore from "UserProfileStore" /* 8041 */;
 
 const UserProfileWishlistGridDefault = UserProfileWishlistGrid;
 
@@ -69,7 +69,7 @@ function CustomStatusBubble(guildId) {
   const items2 = [channelId, guildId, user];
   let tmp7 = null;
   const callback = noop.useCallback(() => {
-    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(15300, dependencyMap.paths), "UserProfileCustomStatusActionSheet", { user, guildId, channelId }, "stack");
+    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(15376, dependencyMap.paths), "UserProfileCustomStatusActionSheet", { user, guildId, channelId }, "stack");
   }, items2);
   if (null == customStatusActivity) {
     tmp7 = null;
@@ -130,7 +130,7 @@ function RemoveGameFriendIconButton(user) {
   const channelId = user.channelId;
   items = [channelId, guildId, user];
   const callback = noop.useCallback(() => {
-    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(16390, dependencyMap.paths), "UserProfileGameFriendActionSheet", { user, guildId, channelId }, "stack");
+    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(16453, dependencyMap.paths), "UserProfileGameFriendActionSheet", { user, guildId, channelId }, "stack");
   }, items);
   const obj = { size: "sm", variant: "secondary-overlay", icon: closure_19(user(channelId[33]).UserPlatformIcon, { size: "sm", color: "white" }), accessibilityLabel: null, onPress: null };
   const intl = user(channelId[30]).intl;
@@ -266,18 +266,18 @@ function EditSection(initialTab) {
   const guildId = initialTab.guildId;
   let trackUserProfileAction;
   const tmp = trackUserProfileAction;
-  const tmp3 = trackUserProfileAction(9077)();
-  trackUserProfileAction = guildId(9096).useUserProfileAnalyticsContext().trackUserProfileAction;
-  const obj = guildId(9096);
+  const tmp3 = trackUserProfileAction(9074)();
+  trackUserProfileAction = guildId(9093).useUserProfileAnalyticsContext().trackUserProfileAction;
+  const obj = guildId(9093);
   items = [GuildStore];
   const stateFromStores = guildId(504).useStateFromStores(items, () => GuildStore.getGuild(guildId));
-  dependencyMap = trackUserProfileAction(10643)({ initialTab: initialTab.initialEditingTab });
-  closure_3 = trackUserProfileAction(10643)({ guild: stateFromStores });
+  dependencyMap = trackUserProfileAction(10641)({ initialTab: initialTab.initialEditingTab });
+  closure_3 = trackUserProfileAction(10641)({ guild: stateFromStores });
   const obj3 = { style: tmp3.primaryButtons, maxWidth: ACTION_SHEET_MAX_WIDTH, primaryButton: null, secondaryButton: null };
   const obj2 = guildId(504);
   const obj4 = { variant: "primary", icon: null, text: null, onPress: null, grow: true };
-  const tmp7 = trackUserProfileAction(16319);
-  obj4.icon = closure_19(guildId(10250).PencilIcon, { size: "sm", color: trackUserProfileAction(575).colors.WHITE });
+  const tmp7 = trackUserProfileAction(16382);
+  obj4.icon = closure_19(guildId(10248).PencilIcon, { size: "sm", color: trackUserProfileAction(575).colors.WHITE });
   if (null != stateFromStores) {
     const intl2 = tmp4(1114).intl;
     let stringResult = intl2.string(tmp4(1114).t.HmFaFB);
@@ -297,7 +297,7 @@ function EditSection(initialTab) {
   if (null != stateFromStores) {
     const obj6 = { variant: "primary", icon: null, text: null, onPress: null, grow: true };
     const obj7 = { size: "sm", color: tmp(575).colors.WHITE };
-    obj6.icon = closure_19(tmp4(10250).PencilIcon, obj7);
+    obj6.icon = closure_19(tmp4(10248).PencilIcon, obj7);
     const intl3 = tmp4(1114).intl;
     obj6.text = intl3.string(tmp4(1114).t["PKQB/H"]);
     obj6.onPress = function handleEditGuildProfile() {
@@ -327,7 +327,7 @@ function UserProfileActivityTabContainer(arg0) {
   return closure_1_19(View, obj);
 }
 const View = fn(17).View;
-const UserProfileSections = fn(8982).UserProfileSections;
+const UserProfileSections = fn(8979).UserProfileSections;
 const Constants = fn(7888);
 ({ PROFILE_CONTENT_BOTTOM_PADDING: closure_14, PROFILE_CONTENT_WITHOUT_STATUS_TOP_PADDING: closure_15 } = Constants);
 const RelationshipTypes = fn(1071).RelationshipTypes;

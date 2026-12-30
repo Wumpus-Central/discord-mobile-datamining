@@ -1,9 +1,9 @@
-// === Module 18467: UserSettingsDesignSystemTabs ===
+// === Module 18522: UserSettingsDesignSystemTabs ===
 
-// Module 18467 (UserSettingsDesignSystemTabs)
+// Module 18522 (UserSettingsDesignSystemTabs)
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5926 */;
-import useMeasuredLayoutDefault from "useMeasuredLayout" /* 9069 */;
+import useMeasuredLayoutDefault from "useMeasuredLayout" /* 9066 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -70,23 +70,23 @@ export default function UserSettingsDesignSystemTabs() {
     return items;
   }, items);
   const tmp13 = closure_9();
-  const segmentedControlState = first(9483).useSegmentedControlState({ items: memo, pageWidth: num, defaultIndex: 1 });
-  let obj = first(9483);
+  const segmentedControlState = first(9481).useSegmentedControlState({ items: memo, pageWidth: num, defaultIndex: 1 });
+  let obj = first(9481);
   const token = first(5917).useToken(tmp(575).colors.BACKGROUND_BASE_LOW);
   let items1 = [token, ];
   let obj2 = first(5917);
   items1[1] = first(5395).hexWithOpacity(token, 0);
   const obj4 = { style: tmp13.container, ref, onLayout, children: null };
-  const items2 = [closure_8(first(11273).Tabs, { state: segmentedControlState, grow: first1 }), ];
+  const items2 = [closure_8(first(11291).Tabs, { state: segmentedControlState, grow: first1 }), ];
   let tmp19Result = first2;
   if (first2) {
     const obj5 = { state: segmentedControlState, colors: items1 };
-    tmp19Result = closure_8(tmp(14327), obj5);
+    tmp19Result = closure_8(tmp(14345), obj5);
   }
   const obj6 = { children: null };
   const obj7 = { spacing: 24, children: null };
   items2[1] = tmp19Result;
-  const items3 = [closure_7(closure_5, { children: items2 }), closure_8(first(14136).SegmentedControlPages, { state: segmentedControlState }), , ];
+  const items3 = [closure_7(closure_5, { children: items2 }), closure_8(first(14154).SegmentedControlPages, { state: segmentedControlState }), , ];
   const obj8 = { spacing: 8, direction: "horizontal", children: null };
   const items4 = [
     closure_8(first(5940).Button, {

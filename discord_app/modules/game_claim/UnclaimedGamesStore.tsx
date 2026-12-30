@@ -1,6 +1,6 @@
-// === Module 18957: UnclaimedGamesStore ===
+// === Module 19012: UnclaimedGamesStore ===
 
-// Module 18957 (UnclaimedGamesStore)
+// Module 19012 (UnclaimedGamesStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 

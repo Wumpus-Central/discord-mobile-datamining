@@ -1,8 +1,8 @@
-// === Module 12790: handleMessagesTapGameMention ===
+// === Module 12808: handleMessagesTapGameMention ===
 
-// Module 12790 (handleMessagesTapGameMention)
-import GameProfileActionCreatorsDefault from "GameProfileActionCreators" /* 9605 */;
-import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9610 */;
+// Module 12808 (handleMessagesTapGameMention)
+import GameProfileActionCreatorsDefault from "GameProfileActionCreators" /* 9603 */;
+import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9608 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/messages/native/handlers/handleMessagesTapGameMention.tsx");

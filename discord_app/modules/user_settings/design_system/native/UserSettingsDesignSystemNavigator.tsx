@@ -1,6 +1,6 @@
-// === Module 18488: UserSettingsDesignSystemNavigator ===
+// === Module 18543: UserSettingsDesignSystemNavigator ===
 
-// Module 18488 (UserSettingsDesignSystemNavigator)
+// Module 18543 (UserSettingsDesignSystemNavigator)
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import components_Button_Button from "components/Button/Button" /* 5940 */;
@@ -11,10 +11,10 @@ import NavigatorHeader from "NavigatorHeader" /* 7051 */;
 import _mod7058 from "module_7058" /* 7058 */;
 import TableRowGroup from "TableRowGroup" /* 7114 */;
 import Navigator from "Navigator" /* 7535 */;
-import ModalScreen from "ModalScreen" /* 8218 */;
-import ModalContent from "ModalContent" /* 8220 */;
-import ModalFooter from "ModalFooter" /* 12871 */;
-import ModalDisclaimer from "ModalDisclaimer" /* 16055 */;
+import ModalScreen from "ModalScreen" /* 8215 */;
+import ModalContent from "ModalContent" /* 8217 */;
+import ModalFooter from "ModalFooter" /* 12889 */;
+import ModalDisclaimer from "ModalDisclaimer" /* 16123 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -49,7 +49,7 @@ function HomeScreen(navigation) {
   });
   obj2.children = closure_7(closure_6, obj3);
   obj.children = closure_7(DemoScreen, obj2);
-  return closure_7(navigation(8218).ModalScreen, obj);
+  return closure_7(navigation(8215).ModalScreen, obj);
 }
 function SimpleScreen(arg0) {
   ({ title, description } = arg0);
@@ -135,7 +135,7 @@ function DemoNavigator(arg0) {
     obj7.headerLeft = NavigatorHeader.getHeaderBackButton();
     obj7.headerRight = NavigatorHeader.getHeaderCloseButton(ModalActionCreatorsDefault.pop);
     obj7.headerTitle = function headerTitle() {
-      return closure_1_7(closure_1_0(7051).NavigatorHeader, { title: constants.ICON, icon: closure_1_7(closure_1_0(18489).SparklesIcon, { size: "sm" }) });
+      return closure_1_7(closure_1_0(7051).NavigatorHeader, { title: constants.ICON, icon: closure_1_7(closure_1_0(18544).SparklesIcon, { size: "sm" }) });
     };
     obj7.render = function render() {
       return closure_1_7(closure_1_15, { title: constants.ICON, description: "The icon sits before the title." });
@@ -144,7 +144,7 @@ function DemoNavigator(arg0) {
     const obj10 = { headerLeft: null, headerRight: null, headerTitle: null, render: null };
     obj10.headerLeft = NavigatorHeader.getHeaderTextButton("Cancel", ModalActionCreatorsDefault.pop);
     obj10.headerRight = function headerRight() {
-      return closure_1_7(closure_1_0(8096).HeaderActionButton, { text: "Save", onPress: closure_1_1(5974).pop });
+      return closure_1_7(closure_1_0(8093).HeaderActionButton, { text: "Save", onPress: closure_1_1(5974).pop });
     };
     obj10.headerTitle = function headerTitle() {
       return closure_1_7(closure_1_0(7051).NavigatorHeader, { title: constants.TEXT_BUTTONS });

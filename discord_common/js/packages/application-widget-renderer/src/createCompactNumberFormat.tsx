@@ -1,6 +1,6 @@
-// === Module 11091: createCompactNumberFormat ===
+// === Module 11101: createCompactNumberFormat ===
 
-// Module 11091 (createCompactNumberFormat)
+// Module 11101 (createCompactNumberFormat)
 import size from "module_2" /* 2 */;
 
 function toAsciiDigits(arg0, get) {
@@ -32,16 +32,16 @@ export function createCompactNumberFormat(locale) {
   const numberFormat1 = new Intl.NumberFormat(locale, { notation: "compact", compactDisplay: "short" });
   const map1 = new Map();
   return {
-    format(scrollLength) {
+    format(NumberResult) {
       let tmp10;
       let tmp22;
       let tmp28;
       let tmp4;
-      if (0 !== scrollLength) {
+      if (0 !== NumberResult) {
         const _Number2 = Number;
-        if (Number.isFinite(scrollLength)) {
+        if (Number.isFinite(NumberResult)) {
           const _Math = Math;
-          const absolute = Math.abs(scrollLength);
+          const absolute = Math.abs(NumberResult);
           let num = 0;
           if (0 !== absolute) {
             const _Math6 = Math;
@@ -99,7 +99,7 @@ export function createCompactNumberFormat(locale) {
             }
             num7 = value;
           }
-          const result1 = scrollLength / num7;
+          const result1 = NumberResult / num7;
           const _Math2 = Math;
           const absolute1 = Math.abs(result1);
           let num10 = 0;
@@ -135,14 +135,14 @@ export function createCompactNumberFormat(locale) {
           const _Math5 = Math;
           const result2 = Math.floor(result1 * tmp29) / tmp29 * num7;
           const _Number = Number;
-          let tmp32 = scrollLength;
+          let tmp32 = NumberResult;
           if (Number.isFinite(result2)) {
             tmp32 = result2;
           }
           return numberFormat1.format(tmp32);
         }
       }
-      return numberFormat1.format(scrollLength);
+      return numberFormat1.format(NumberResult);
     }
   };
 }

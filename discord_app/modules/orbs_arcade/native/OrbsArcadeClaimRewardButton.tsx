@@ -1,12 +1,12 @@
-// === Module 17707: OrbsArcadeClaimRewardButton ===
+// === Module 17766: OrbsArcadeClaimRewardButton ===
 
-// Module 17707 (OrbsArcadeClaimRewardButton)
+// Module 17766 (OrbsArcadeClaimRewardButton)
 import util from "util" /* 1114 */;
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 6117 */;
-import OrbsArcadeRewardUtils from "OrbsArcadeRewardUtils" /* 17688 */;
+import OrbsArcadeRewardUtils from "OrbsArcadeRewardUtils" /* 17747 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import OrbsArcadeStore from "OrbsArcadeStore" /* 17687 */;
+import OrbsArcadeStore from "OrbsArcadeStore" /* 17746 */;
 
 require = fn;
 function showOrbsArcadeClaimRewardsError() {
@@ -61,12 +61,12 @@ export default function OrbsArcadeClaimRewardButton(game) {
             let orbsArcadeClaimableRewards;
             let gameState;
             closure_128_3 = undefined;
-            orbsArcadeClaimableRewards = tmp5(17688).getOrbsArcadeClaimableRewards(game.rewards, gameStateForGame.getGameStateForGame(game.id));
+            orbsArcadeClaimableRewards = tmp5(17747).getOrbsArcadeClaimableRewards(game.rewards, gameStateForGame.getGameStateForGame(game.id));
             dependencyMap = 1;
-            const obj6 = tmp5(17688);
+            const obj6 = tmp5(17747);
             c3 = 2;
             c4 = 1;
-            const obj4 = { value: tmp5(17693).claimOrbsArcadeRewards(game.id), done: false };
+            const obj4 = { value: tmp5(17752).claimOrbsArcadeRewards(game.id), done: false };
             return obj4;
           }
         } else if (1 === tmp8) {
@@ -98,8 +98,8 @@ export default function OrbsArcadeClaimRewardButton(game) {
               showOrbsArcadeClaimRewardsError();
             }
             if (closure_128_3.length > 0) {
-              const result = tmp5(17708).openOrbsArcadeRewardsCollectedModal(closure_128_3, closure_128_0.entitlements);
-              const obj = tmp5(17708);
+              const result = tmp5(17767).openOrbsArcadeRewardsCollectedModal(closure_128_3, closure_128_0.entitlements);
+              const obj = tmp5(17767);
             }
           }
           c4 = 3;

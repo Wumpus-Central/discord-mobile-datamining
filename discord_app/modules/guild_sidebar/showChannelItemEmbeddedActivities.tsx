@@ -1,6 +1,6 @@
-// === Module 19012: showChannelItemEmbeddedActivities ===
+// === Module 19065: showChannelItemEmbeddedActivities ===
 
-// Module 19012 (showChannelItemEmbeddedActivities)
+// Module 19065 (showChannelItemEmbeddedActivities)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/guild_sidebar/showChannelItemEmbeddedActivities.tsx");

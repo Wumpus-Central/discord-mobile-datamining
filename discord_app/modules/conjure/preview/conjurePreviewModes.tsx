@@ -1,10 +1,10 @@
-// === Module 11086: conjurePreviewModes ===
+// === Module 11097: conjurePreviewModes ===
 
-// Module 11086 (conjurePreviewModes)
+// Module 11097 (conjurePreviewModes)
 import ConjureProjectTypes from "ConjureProjectTypes" /* 5553 */;
-import conjurePreviewFrameSurfaces from "conjurePreviewFrameSurfaces" /* 8004 */;
-import applicationWidgetSurfaces from "applicationWidgetSurfaces" /* 11088 */;
-import ApplicationWidgetConfigSurface from "ApplicationWidgetConfigSurface" /* 11089 */;
+import conjurePreviewFrameSurfaces from "conjurePreviewFrameSurfaces" /* 8010 */;
+import applicationWidgetSurfaces from "applicationWidgetSurfaces" /* 11098 */;
+import ApplicationWidgetConfigSurface from "ApplicationWidgetConfigSurface" /* 11099 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -92,12 +92,12 @@ export function profileWidgetState(installScope) {
   }
   return str;
 }
-export function resolvePreviewMode(mode, result2) {
+export function resolvePreviewMode(mode, memo2) {
   let defaultMode = mode;
   if (null == mode) {
-    defaultMode = result2.defaultMode;
+    defaultMode = memo2.defaultMode;
   } else {
-    const modes = result2.modes;
+    const modes = memo2.modes;
   }
   return defaultMode;
 }

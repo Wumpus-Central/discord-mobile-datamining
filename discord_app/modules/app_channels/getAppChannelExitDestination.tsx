@@ -1,6 +1,6 @@
-// === Module 14354: getAppChannelExitDestination ===
+// === Module 14372: getAppChannelExitDestination ===
 
-// Module 14354 (getAppChannelExitDestination)
+// Module 14372 (getAppChannelExitDestination)
 import PseudoGuildLookup from "PseudoGuildLookup" /* 5270 */;
 import useGuildIdForChannelRoute from "useGuildIdForChannelRoute" /* 5967 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
@@ -136,17 +136,17 @@ export default function getAppChannelExitDestination(guild_id) {
     return { guildId: null, channelId: null };
   } else {
     const pseudoGuild = PseudoGuildLookup.getPseudoGuild(guildIdForGenericRedirect);
-    const tmp6 = findExitChannelInGuild(guild_id, guildIdForGenericRedirect, pseudoGuild);
-    if (null != tmp6) {
-      const obj2 = { guildId: guildIdForGenericRedirect, channelId: tmp6 };
+    const tmp7 = findExitChannelInGuild(guild_id, guildIdForGenericRedirect, pseudoGuild);
+    if (null != tmp7) {
+      const obj2 = { guildId: guildIdForGenericRedirect, channelId: tmp7 };
       return obj2;
     } else {
       if (null != pseudoGuild) {
         if (null != guild_id.guild_id) {
           if (guild_id.guild_id !== guildIdForGenericRedirect) {
-            const tmp5Result = findExitChannelInGuild(guild_id, guild_id.guild_id, undefined);
-            if (null != tmp5Result) {
-              const obj3 = { guildId: guild_id.guild_id, channelId: tmp5Result };
+            const tmp6Result = findExitChannelInGuild(guild_id, guild_id.guild_id, undefined);
+            if (null != tmp6Result) {
+              const obj3 = { guildId: guild_id.guild_id, channelId: tmp6Result };
               return obj3;
             }
           }

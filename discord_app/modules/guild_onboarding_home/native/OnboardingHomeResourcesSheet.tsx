@@ -1,14 +1,14 @@
-// === Module 19507: OnboardingHomeResourcesSheet ===
+// === Module 19562: OnboardingHomeResourcesSheet ===
 
-// Module 19507 (OnboardingHomeResourcesSheet)
+// Module 19562 (OnboardingHomeResourcesSheet)
 import nativeDefault from "native" /* 575 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
-import GuildOnboardingHomeActionCreators from "GuildOnboardingHomeActionCreators" /* 13808 */;
-import useResourceChannelsDefault from "useResourceChannels" /* 19506 */;
+import GuildOnboardingHomeActionCreators from "GuildOnboardingHomeActionCreators" /* 13826 */;
+import useResourceChannelsDefault from "useResourceChannels" /* 19561 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
-let closure_3 = fn(19505).ONBOARDING_HOME_RESOURCES_SHEET_KEY;
+let closure_3 = fn(19560).ONBOARDING_HOME_RESOURCES_SHEET_KEY;
 const jsx = fn(21).jsx;
 let size = fn(2);
 const result = size.fileFinishedImporting("modules/guild_onboarding_home/native/OnboardingHomeResourcesSheet.tsx");

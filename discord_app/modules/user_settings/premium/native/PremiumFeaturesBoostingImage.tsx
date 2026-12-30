@@ -1,19 +1,19 @@
-// === Module 14606: PremiumFeaturesBoostingImage ===
+// === Module 14624: PremiumFeaturesBoostingImage ===
 
-// Module 14606 (PremiumFeaturesBoostingImage)
+// Module 14624 (PremiumFeaturesBoostingImage)
 import FastImageDefault from "FastImage" /* 6122 */;
 import assetHelpers from "assetHelpers" /* 7123 */;
-import _modDef14607 from "module_14607" /* 14607 */;
-import _modDef14608 from "module_14608" /* 14608 */;
+import _modDef14625 from "module_14625" /* 14625 */;
+import _modDef14626 from "module_14626" /* 14626 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef14607 }, 3: null };
-const obj2 = { uri: _modDef14607 };
-obj[2] = { uri: _modDef14607 };
-const obj3 = { uri: _modDef14607 };
-obj[3] = { uri: _modDef14608 };
+let obj = { 1: null, 2: { uri: _modDef14625 }, 3: null };
+const obj2 = { uri: _modDef14625 };
+obj[2] = { uri: _modDef14625 };
+const obj3 = { uri: _modDef14625 };
+obj[3] = { uri: _modDef14626 };
 let closure_5 = { width: 324, height: 187 };
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_settings/premium/native/PremiumFeaturesBoostingImage.tsx");

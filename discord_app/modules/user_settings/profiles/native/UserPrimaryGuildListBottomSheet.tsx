@@ -1,6 +1,6 @@
-// === Module 17141: UserPrimaryGuildListBottomSheet ===
+// === Module 17202: UserPrimaryGuildListBottomSheet ===
 
-// Module 17141 (UserPrimaryGuildListBottomSheet)
+// Module 17202 (UserPrimaryGuildListBottomSheet)
 import applyDefault from "apply" /* 12 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
@@ -8,15 +8,15 @@ import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5407 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
 import GuildIconDefault from "GuildIcon" /* 6874 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7862 */;
-import Form from "Form" /* 8423 */;
-import GuildTagAnalytics from "GuildTagAnalytics" /* 15136 */;
-import openGuildTagCreateFlowDefault from "openGuildTagCreateFlow" /* 15137 */;
+import Form from "Form" /* 8420 */;
+import GuildTagAnalytics from "GuildTagAnalytics" /* 15209 */;
+import openGuildTagCreateFlowDefault from "openGuildTagCreateFlow" /* 15210 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
-const GuildTagBadgeSize = fn(8619).GuildTagBadgeSize;
+const GuildTagBadgeSize = fn(8616).GuildTagBadgeSize;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8, Fragment: closure_9 } = jsxProd);
 const createStyles = fn(5398);
@@ -49,8 +49,8 @@ let closure_11 = noop.memo(function Item(item) {
     if (profile != null) {
       badge = profile.badge;
     }
-    guildTagBadgeUrl = item(8906).getGuildTagBadgeUrl(item.id, badge, GuildTagBadgeSize.SIZE_24);
-    let obj = item(8906);
+    guildTagBadgeUrl = item(8903).getGuildTagBadgeUrl(item.id, badge, GuildTagBadgeSize.SIZE_24);
+    let obj = item(8903);
   }
   const radioA11yNative = item(5432).useRadioA11yNative({ selected });
   ({ accessibilityRole, accessibilityState } = radioA11yNative);
@@ -87,7 +87,7 @@ let closure_11 = noop.memo(function Item(item) {
   } else {
     tmp10Result = null;
     if (showNoneIcon) {
-      const obj5 = { IconComponent: tmp7(12278).DenyIcon };
+      const obj5 = { IconComponent: tmp7(12296).DenyIcon };
       tmp10Result = closure_7(tmp7(7023).TableRow.Icon, obj5);
     }
   }
@@ -106,7 +106,7 @@ let closure_11 = noop.memo(function Item(item) {
     obj12.guildTag = tag;
     obj12.guildBadge = guildTagBadgeUrl;
     obj12.badgeSize = GuildTagBadgeSize.SIZE_16;
-    tmp10Result2 = closure_7(tmp7(9579).BaseGuildTagChiplet, obj12);
+    tmp10Result2 = closure_7(tmp7(9577).BaseGuildTagChiplet, obj12);
   }
   items = [tmp10Result2, closure_7(item(7116).FormRadio, { selected })];
   obj6.children = items;
@@ -149,7 +149,7 @@ export default function UserPrimaryGuildListBottomSheet(availableGuilds) {
   const tmp7 = isUserProfileEditingRefresh(noop.useState(""), 2);
   first = tmp7[0];
   ref = noop.useRef(null);
-  const guildTagCreationUpsell = tmp6(15133).useGuildTagCreationUpsell(UserPrimaryGuildListBottomSheet);
+  const guildTagCreationUpsell = tmp6(15206).useGuildTagCreationUpsell(UserPrimaryGuildListBottomSheet);
   ({ creatableGuilds: c7, isUpsellVisible } = guildTagCreationUpsell);
   items = [availableGuilds];
   memo = noop.useMemo(() => applyDefault.sortBy(availableGuilds, (name) => name.name.toLowerCase()), items);
@@ -227,7 +227,7 @@ export default function UserPrimaryGuildListBottomSheet(availableGuilds) {
   obj5.onChange = tmp7[1];
   const tmp16 = c7(tmp6(7587).SearchBar, obj5);
   const obj6 = { scrollable: true, startExpanded: !isUserProfileEditingRefresh, header: null, children: null };
-  const tmp6Result = tmp6(15133);
+  const tmp6Result = tmp6(15206);
   const items5 = [c7(first, { style: tmp.titleContainer, children: c7(tmp6(5926).Text, { variant: "heading-lg/semibold", color: "mobile-text-heading-primary", accessibilityRole: "header", children: stringResult }) }), ];
   const obj8 = { style: tmp.searchContainer, children: null };
   let tmp17Result = tmp16;

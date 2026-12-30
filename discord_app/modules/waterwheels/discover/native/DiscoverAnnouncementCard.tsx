@@ -1,10 +1,10 @@
-// === Module 19091: DiscoverAnnouncementCard ===
+// === Module 19144: DiscoverAnnouncementCard ===
 
-// Module 19091 (DiscoverAnnouncementCard)
+// Module 19144 (DiscoverAnnouncementCard)
 import nativeDefault from "native" /* 575 */;
 import GuildRecordUtils from "GuildRecordUtils" /* 5271 */;
 import Text_Text from "Text/Text" /* 5926 */;
-import useRelativeTimestamp from "useRelativeTimestamp" /* 18805 */;
+import useRelativeTimestamp from "useRelativeTimestamp" /* 18860 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -118,7 +118,7 @@ export default function DiscoverAnnouncementCard(announcement) {
     if (null != memo) {
       const obj11 = { accessible: false, style: tmp.badgeContainer, children: null };
       const obj12 = { guild: memo, style: tmp.badge };
-      obj11.children = tmp19(tmp18(9591), obj12);
+      obj11.children = tmp19(tmp18(9589), obj12);
       tmp19Result = tmp19(closure_5, obj11);
     }
     items3[1] = tmp19Result;

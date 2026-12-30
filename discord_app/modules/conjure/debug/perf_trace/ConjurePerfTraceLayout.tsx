@@ -1,6 +1,6 @@
-// === Module 8062: ConjurePerfTraceLayout ===
+// === Module 15693: ConjurePerfTraceLayout ===
 
-// Module 8062 (ConjurePerfTraceLayout)
+// Module 15693 (ConjurePerfTraceLayout)
 import _slicedToArray from "module_32" /* 32 */;
 
 let require = fn;
@@ -468,7 +468,7 @@ export function visiblePerfTraceRows(key, arg1) {
 }
 export function overviewView(children) {
   const obj = { collapsed: null, revealed: null };
-  const f96185 = (depth) => {
+  const f112838 = (depth) => {
     let tmp = depth.depth > 0;
     if (tmp) {
       const children = depth.children;
@@ -480,7 +480,7 @@ export function overviewView(children) {
   function walk(children) {
     let tmp = children.children.length > 0;
     if (tmp) {
-      tmp = f96202(children);
+      tmp = f112855(children);
     }
     if (tmp) {
       set.add(children.key);
@@ -509,7 +509,7 @@ export function extendView(collapsed, memo, current) {
   function walk(children) {
     let tmp = children.children.length > 0;
     if (tmp) {
-      tmp = f96202(children);
+      tmp = f112855(children);
     }
     if (tmp) {
       set.add(children.key);
@@ -544,12 +544,12 @@ export function perfTraceKeys(memo) {
 }
 export function expandedView(children) {
   const obj = { collapsed: new Set(), revealed: null };
-  const f96201 = () => true;
+  const f112854 = () => true;
   const set1 = new Set();
   function walk(children) {
     let tmp = children.children.length > 0;
     if (tmp) {
-      tmp = f96202(children);
+      tmp = f112855(children);
     }
     if (tmp) {
       set.add(children.key);
@@ -565,12 +565,12 @@ export function expandedView(children) {
 }
 export function collapsedView(children) {
   const obj = { collapsed: null, revealed: null };
-  const f96202 = (depth) => depth.depth > 0;
+  const f112855 = (depth) => depth.depth > 0;
   set = new Set();
   function walk(children) {
     let tmp = children.children.length > 0;
     if (tmp) {
-      tmp = f96202(children);
+      tmp = f112855(children);
     }
     if (tmp) {
       set.add(children.key);

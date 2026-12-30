@@ -1,6 +1,6 @@
-// === Module 10850: ActivityEmoji ===
+// === Module 10848: ActivityEmoji ===
 
-// Module 10850 (ActivityEmoji)
+// Module 10848 (ActivityEmoji)
 import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;
 import EmojiDefault from "Emoji" /* 7799 */;
 import noop from "module_19" /* 19 */;
@@ -60,7 +60,7 @@ export default function ActivityEmoji(emoji) {
     }
   }
   if (null == emoji) {
-    ReactionIcon = ReactionIcon(9725).ReactionIcon;
+    ReactionIcon = ReactionIcon(9723).ReactionIcon;
     const obj = { style, size: "sm" };
     <ReactionIcon style={style} size="sm" />;
   } else {

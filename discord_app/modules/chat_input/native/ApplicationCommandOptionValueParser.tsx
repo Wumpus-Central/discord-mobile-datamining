@@ -1,11 +1,11 @@
-// === Module 13007: ApplicationCommandOptionValueParser ===
+// === Module 13025: ApplicationCommandOptionValueParser ===
 
-// Module 13007 (ApplicationCommandOptionValueParser)
+// Module 13025 (ApplicationCommandOptionValueParser)
 import applyDefault from "apply" /* 12 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
 import Server from "Server" /* 2126 */;
 import useChannelName from "useChannelName" /* 6023 */;
-import MessageParser from "MessageParser" /* 8831 */;
+import MessageParser from "MessageParser" /* 8828 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ActiveJoinedThreadsStore from "ActiveJoinedThreadsStore" /* 6330 */;

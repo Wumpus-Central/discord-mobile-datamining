@@ -1,7 +1,7 @@
-// === Module 9111: useMediaItemHasSpoiler ===
+// === Module 9108: useMediaItemHasSpoiler ===
 
-// Module 9111 (useMediaItemHasSpoiler)
-import MediaSourceUtil from "MediaSourceUtil" /* 9112 */;
+// Module 9108 (useMediaItemHasSpoiler)
+import MediaSourceUtil from "MediaSourceUtil" /* 9109 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 

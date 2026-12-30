@@ -1,6 +1,6 @@
-// === Module 16534: intlFormatDate ===
+// === Module 16597: intlFormatDate ===
 
-// Module 16534 (intlFormatDate)
+// Module 16597 (intlFormatDate)
 import LocaleStore from "LocaleStore" /* 2199 */;
 
 const require = fn;

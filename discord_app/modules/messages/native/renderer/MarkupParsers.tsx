@@ -1,17 +1,17 @@
-// === Module 8743: MarkupParsers ===
+// === Module 8740: MarkupParsers ===
 
-// Module 8743 (MarkupParsers)
+// Module 8740 (MarkupParsers)
 import Constants from "Constants" /* 1071 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import SentryUtilsDefault from "SentryUtils" /* 1245 */;
 import MarkupUtilsDefault from "MarkupUtils" /* 6890 */;
 import markup_MarkupParser from "markup/MarkupParser" /* 7017 */;
-import NativeMarkdownExperiment from "NativeMarkdownExperiment" /* 8744 */;
-import MobileCodeHighlighter from "MobileCodeHighlighter" /* 8748 */;
-import LinearSyntaxHighlightingExperiment2 from "LinearSyntaxHighlightingExperiment" /* 8753 */;
-import ChangeLogStandardTemplate from "ChangeLogStandardTemplate" /* 8754 */;
-import renderMessageMarkup from "renderMessageMarkup" /* 8768 */;
-import parseNativeMarkupDefault from "parseNativeMarkup" /* 8772 */;
+import NativeMarkdownExperiment from "NativeMarkdownExperiment" /* 8741 */;
+import MobileCodeHighlighter from "MobileCodeHighlighter" /* 8745 */;
+import LinearSyntaxHighlightingExperiment2 from "LinearSyntaxHighlightingExperiment" /* 8750 */;
+import ChangeLogStandardTemplate from "ChangeLogStandardTemplate" /* 8751 */;
+import renderMessageMarkup from "renderMessageMarkup" /* 8765 */;
+import parseNativeMarkupDefault from "parseNativeMarkup" /* 8769 */;
 import priv from "priv" /* 1460 */;
 import size from "module_2" /* 2 */;
 

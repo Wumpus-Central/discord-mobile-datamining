@@ -1,22 +1,22 @@
-// === Module 8865: ComponentStateContext ===
+// === Module 8862: ComponentStateContext ===
 
-// Module 8865 (ComponentStateContext)
+// Module 8862 (ComponentStateContext)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Server from "Server" /* 2126 */;
 import useMountEffectDefault from "useMountEffect" /* 5935 */;
 import InteractionTypes from "InteractionTypes" /* 6343 */;
 import interactions_InteractionTypes from "interactions/InteractionTypes" /* 6344 */;
 import InteractionComponentTypes from "InteractionComponentTypes" /* 6347 */;
-import InteractionUtils from "InteractionUtils" /* 8868 */;
+import InteractionUtils from "InteractionUtils" /* 8865 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import InteractionStore from "InteractionStore" /* 8611 */;
+import InteractionStore from "InteractionStore" /* 8608 */;
 import LurkingStore from "LurkingStore" /* 5331 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
 import GuildVerificationStore from "GuildVerificationStore" /* 6242 */;
 import UserStore from "UserStore" /* 1392 */;
-import LocalInteractionComponentStateStore from "LocalInteractionComponentStateStore" /* 8866 */;
+import LocalInteractionComponentStateStore from "LocalInteractionComponentStateStore" /* 8863 */;
 
 require = fn;
 function isInteractionComponent(type) {
@@ -142,11 +142,11 @@ function useShouldDisableInteractiveComponents(channel_id) {
   if (channel != null) {
     guild_id = channel.guild_id;
   }
-  const obj5 = channel(8663);
-  const isThreadModerator = channel(7947).useIsThreadModerator(channel);
-  const tmpResult = channel(7947);
+  const obj5 = channel(8660);
+  const isThreadModerator = channel(7949).useIsThreadModerator(channel);
+  const tmpResult = channel(7949);
   let tmp9 = !stateFromStores;
-  const canUnarchiveThread = channel(7947).useCanUnarchiveThread(channel);
+  const canUnarchiveThread = channel(7949).useCanUnarchiveThread(channel);
   if (stateFromStores) {
     tmp9 = stateFromStores1;
   }

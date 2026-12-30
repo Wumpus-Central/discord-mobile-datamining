@@ -1,26 +1,26 @@
-// === Module 15420: createSocialLayerStorefrontProductDetailsEmbed ===
+// === Module 15495: createSocialLayerStorefrontProductDetailsEmbed ===
 
-// Module 15420 (createSocialLayerStorefrontProductDetailsEmbed)
+// Module 15495 (createSocialLayerStorefrontProductDetailsEmbed)
 import _mod17 from "module_17" /* 17 */;
 import util from "util" /* 1114 */;
 import PremiumConstants from "PremiumConstants" /* 1394 */;
 import PremiumUtilsDefault from "PremiumUtils" /* 2183 */;
 import _modDef4369 from "module_4369" /* 4369 */;
 import Constants from "Constants" /* 6038 */;
-import SlayerStorefrontUtils from "SlayerStorefrontUtils" /* 7920 */;
-import StorefrontUtils from "StorefrontUtils" /* 7925 */;
-import OrbCheckoutUtils from "OrbCheckoutUtils" /* 7929 */;
-import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 8621 */;
-import _modDef8961 from "module_8961" /* 8961 */;
-import socialLayerStorefrontEmbedPrice2 from "socialLayerStorefrontEmbedPrice" /* 12433 */;
-import SocialLayerStorefrontMobileEmbedExperiment from "SocialLayerStorefrontMobileEmbedExperiment" /* 12434 */;
-import CodedLinksConstants from "CodedLinksConstants" /* 13506 */;
-import isSocialLayerApplicationDefault from "isSocialLayerApplication" /* 14120 */;
-import getSocialLayerStorefrontSkuEmbedDetails from "getSocialLayerStorefrontSkuEmbedDetails" /* 15418 */;
-import socialLayerStorefrontEmbedColors from "socialLayerStorefrontEmbedColors" /* 15419 */;
+import SlayerStorefrontUtils from "SlayerStorefrontUtils" /* 7922 */;
+import StorefrontUtils from "StorefrontUtils" /* 7927 */;
+import OrbCheckoutUtils from "OrbCheckoutUtils" /* 7931 */;
+import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 8618 */;
+import _modDef8958 from "module_8958" /* 8958 */;
+import socialLayerStorefrontEmbedPrice2 from "socialLayerStorefrontEmbedPrice" /* 12451 */;
+import SocialLayerStorefrontMobileEmbedExperiment from "SocialLayerStorefrontMobileEmbedExperiment" /* 12452 */;
+import CodedLinksConstants from "CodedLinksConstants" /* 13524 */;
+import isSocialLayerApplicationDefault from "isSocialLayerApplication" /* 14138 */;
+import getSocialLayerStorefrontSkuEmbedDetails from "getSocialLayerStorefrontSkuEmbedDetails" /* 15493 */;
+import socialLayerStorefrontEmbedColors from "socialLayerStorefrontEmbedColors" /* 15494 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
-import UserProfileStore from "UserProfileStore" /* 8029 */;
-import WishlistStore from "WishlistStore" /* 8989 */;
+import UserProfileStore from "UserProfileStore" /* 8041 */;
+import WishlistStore from "WishlistStore" /* 8986 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import UserStore from "UserStore" /* 1392 */;
 import SKUStore from "SKUStore" /* 6795 */;
@@ -118,7 +118,7 @@ export function createSocialLayerStorefrontProductDetailsEmbed(arg0) {
                 obj5.orbPriceText = StringResult;
                 let uri;
                 if (null != orbPriceFromPrices) {
-                  uri = Image.resolveAssetSource(_modDef8961).uri;
+                  uri = Image.resolveAssetSource(_modDef8958).uri;
                 }
                 obj5.orbIconUrl = uri;
                 ({ badgeText: obj14.overlayBadgeText, badgeIconUrl: obj14.overlayBadgeIconUrl } = socialLayerStorefrontSkuEmbedDetails);
@@ -128,7 +128,7 @@ export function createSocialLayerStorefrontProductDetailsEmbed(arg0) {
                 const tmpResult9 = socialLayerStorefrontEmbedColors;
                 obj5.backgroundColor = socialLayerStorefrontEmbedColors.getSocialLayerStorefrontEmbedColors(theme).backgroundColor;
                 obj5.showWishlistButton = true;
-                obj5.wishlistButtonIconUrl = Image.resolveAssetSource(importDefault(hasSkuIdResult ? 8979 : 8977)).uri;
+                obj5.wishlistButtonIconUrl = Image.resolveAssetSource(importDefault(hasSkuIdResult ? 8976 : 8974)).uri;
                 const intl5 = util.intl;
                 const t = util.t;
                 obj5.wishlistButtonAccessibilityLabel = intl5.string(hasSkuIdResult ? t["19b82d"] : t.Hcgz2S);

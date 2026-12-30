@@ -1,13 +1,13 @@
-// === Module 19605: conjurePublishChanges ===
+// === Module 19646: conjurePublishChanges ===
 
-// Module 19605 (conjurePublishChanges)
+// Module 19646 (conjurePublishChanges)
 import util from "util" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import ConjureProjectTypes from "ConjureProjectTypes" /* 5553 */;
-import conjureAppInServer from "conjureAppInServer" /* 8028 */;
-import ConjurePublishTypes from "ConjurePublishTypes" /* 11050 */;
-import conjurePendingViewPlacement from "conjurePendingViewPlacement" /* 19604 */;
-import conjureViewPlacement from "conjureViewPlacement" /* 19606 */;
+import conjureAppInServer from "conjureAppInServer" /* 8040 */;
+import ConjurePublishTypes from "ConjurePublishTypes" /* 11057 */;
+import conjurePendingViewPlacement from "conjurePendingViewPlacement" /* 11156 */;
+import conjureViewPlacement from "conjureViewPlacement" /* 11157 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
@@ -18,8 +18,8 @@ import PermissionStore from "PermissionStore" /* 5330 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
 import UserStore from "UserStore" /* 1392 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
-import ConjurePendingViewPlacementStore from "ConjurePendingViewPlacementStore" /* 19603 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 8000 */;
+import ConjurePendingViewPlacementStore from "ConjurePendingViewPlacementStore" /* 11155 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 8005 */;
 
 const require = globalThis.__r;
 
@@ -762,7 +762,7 @@ function conjurePublishChangesPlacement(project, publishStatus, pending) {
           }
           const obj5 = {};
           const merged = Object.assign(obj4);
-          if (!tmp12) {
+          if (!tmp11) {
             if (pending.voiceChannel !== views1.mounts.voiceChannel) {
               let obj6 = { voiceChannel: pending.voiceChannel };
             }
@@ -781,31 +781,29 @@ function conjurePublishChangesPlacement(project, publishStatus, pending) {
       views2 = publishStatus.views;
     }
     if (null != views2) {
-      const obj7 = { personal: tmp5, live: true, buildAppChannels: publishStatus.previewAppChannels };
-      const result1 = conjureViewPlacement.initialConjureViewPlacement(publishStatus.views, obj7);
-      let result3 = result;
-      if (result == null) {
-        let result2 = result1;
-        if (!tmp5) {
-          result2 = conjureViewPlacement.withConjureNewViewChannels(result1, publishStatus.views);
-          const tmp2Result6 = conjureViewPlacement;
+      if (null != pending) {
+        const obj7 = { personal: tmp5, live: true, buildAppChannels: publishStatus.previewAppChannels };
+        const result1 = conjureViewPlacement.initialConjureViewPlacement(publishStatus.views, obj7);
+        let result3 = result;
+        if (result == null) {
+          let result2 = result1;
+          if (!tmp5) {
+            result2 = conjureViewPlacement.withConjureNewViewChannels(result1, publishStatus.views);
+            const tmp2Result6 = conjureViewPlacement;
+          }
+          result3 = conjureViewPlacement.conjureViewPlacementWire(result2);
+          const tmp2Result5 = conjureViewPlacement;
         }
-        result3 = conjureViewPlacement.conjureViewPlacementWire(result2);
-        const tmp2Result5 = conjureViewPlacement;
+        const obj8 = {};
+        const merged2 = Object.assign(result3);
+        obj8.activity = pending.activity;
+        let voiceChannel = null;
+        if (!tmp5) {
+          voiceChannel = pending.voiceChannel;
+        }
+        obj8.voice_channel = voiceChannel;
+        return obj8;
       }
-      let activity = tmp7.activity;
-      if (undefined === activity) {
-        activity = result3.activity;
-      }
-      let voice_channel = tmp7.voiceChannel;
-      if (undefined === voice_channel) {
-        voice_channel = result3.voice_channel;
-      }
-      const obj8 = {};
-      const merged2 = Object.assign(result3);
-      obj8.activity = activity;
-      obj8.voice_channel = voice_channel;
-      return obj8;
     }
   }
   return result;
@@ -885,7 +883,7 @@ export function useConjurePublishChanges(id) {
   const stateFromStoresObject = require("initialize").useStateFromStoresObject(items, () => {
     let obj = readConjurePublishChangesInput(closure_0);
     if (obj == null) {
-      obj = { project: null, status: null, liveApplication: null, previewApplication: null, pendingBotPermissions: null, liveCoverImage: "t", previewCoverImage: "JSON", removedBotPermissions: "/assets/design/components/Icon/native/redesign/generated/images" };
+      obj = { project: null, status: null, liveApplication: null, previewApplication: null, pendingBotPermissions: null, liveCoverImage: "t", previewCoverImage: "AnalyticEvents", removedBotPermissions: "GE" };
     }
     return obj;
   }, items1);

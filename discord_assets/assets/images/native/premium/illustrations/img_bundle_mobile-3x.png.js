@@ -1,6 +1,6 @@
-// === Module 10384: ? ===
+// === Module 10382: ? ===
 
-// Module 10384
+// Module 10382
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/images/native/premium/illustrations/img_bundle_mobile-3x.png.js");

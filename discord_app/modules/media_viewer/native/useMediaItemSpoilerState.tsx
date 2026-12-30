@@ -1,6 +1,6 @@
-// === Module 15252: useMediaItemSpoilerState ===
+// === Module 15328: useMediaItemSpoilerState ===
 
-// Module 15252 (useMediaItemSpoilerState)
+// Module 15328 (useMediaItemSpoilerState)
 import native from "native" /* 1189 */;
 import _mod1715 from "module_1715" /* 1715 */;
 import timing_timing from "timing/timing" /* 5952 */;

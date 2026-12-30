@@ -1,9 +1,9 @@
-// === Module 21176: getSelectableChannelsForLobby ===
+// === Module 21202: getSelectableChannelsForLobby ===
 
-// Module 21176 (getSelectableChannelsForLobby)
+// Module 21202 (getSelectableChannelsForLobby)
 import _slicedToArray from "module_32" /* 32 */;
 
-const constants = fn(21159).GameOrganizationChannelLinkType;
+const constants = fn(21185).GameOrganizationChannelLinkType;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/game_organizations/getSelectableChannelsForLobby.tsx");
 

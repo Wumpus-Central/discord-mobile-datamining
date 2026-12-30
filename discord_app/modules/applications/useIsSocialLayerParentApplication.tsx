@@ -1,7 +1,7 @@
-// === Module 8082: useIsSocialLayerParentApplication ===
+// === Module 8080: useIsSocialLayerParentApplication ===
 
-// Module 8082 (useIsSocialLayerParentApplication)
-import ApplicationFlagUtils from "ApplicationFlagUtils" /* 8083 */;
+// Module 8080 (useIsSocialLayerParentApplication)
+import ApplicationFlagUtils from "ApplicationFlagUtils" /* 7909 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

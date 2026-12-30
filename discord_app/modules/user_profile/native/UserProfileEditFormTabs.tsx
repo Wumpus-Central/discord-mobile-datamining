@@ -1,19 +1,19 @@
-// === Module 17232: UserProfileEditFormTabs ===
+// === Module 17293: UserProfileEditFormTabs ===
 
-// Module 17232 (UserProfileEditFormTabs)
+// Module 17293 (UserProfileEditFormTabs)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import UserProfileGameWidgetTypes from "UserProfileGameWidgetTypes" /* 8031 */;
-import UserProfileSharedStylesDefault from "UserProfileSharedStyles" /* 9077 */;
-import UserProfileWidgetsBoardDefault from "UserProfileWidgetsBoard" /* 15457 */;
-import UserProfileWidgetsEmptyStateDefault from "UserProfileWidgetsEmptyState" /* 16426 */;
-import UserProfileWidgetEditingHeaderDefault from "UserProfileWidgetEditingHeader" /* 17152 */;
-import UserProfileClipsWidgetNotice from "UserProfileClipsWidgetNotice" /* 17154 */;
-import UserProfileStickyTabsDefault from "UserProfileStickyTabs" /* 17156 */;
-import UserProfileEditFormMainPageContextDefault from "UserProfileEditFormMainPageContext" /* 17231 */;
+import UserProfileGameWidgetTypes from "UserProfileGameWidgetTypes" /* 8043 */;
+import UserProfileSharedStylesDefault from "UserProfileSharedStyles" /* 9074 */;
+import UserProfileWidgetsBoardDefault from "UserProfileWidgetsBoard" /* 15532 */;
+import UserProfileWidgetsEmptyStateDefault from "UserProfileWidgetsEmptyState" /* 16489 */;
+import UserProfileWidgetEditingHeaderDefault from "UserProfileWidgetEditingHeader" /* 17213 */;
+import UserProfileClipsWidgetNotice from "UserProfileClipsWidgetNotice" /* 17215 */;
+import UserProfileStickyTabsDefault from "UserProfileStickyTabs" /* 17217 */;
+import UserProfileEditFormMainPageContextDefault from "UserProfileEditFormMainPageContext" /* 17292 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ProfileCustomizationNavigationStore from "ProfileCustomizationNavigationStore" /* 10646 */;
+import ProfileCustomizationNavigationStore from "ProfileCustomizationNavigationStore" /* 10644 */;
 
 const require = globalThis.__r;
 const UserProfileClipsWidgetNoticeDefault = UserProfileClipsWidgetNotice;
@@ -24,7 +24,7 @@ function MainPage() {
   return React5(View, { style: closure_11().page, children: noop.useContext(UserProfileEditFormMainPageContextDefault) });
 }
 const View = fn(17).View;
-const UserProfileSections = fn(8982).UserProfileSections;
+const UserProfileSections = fn(8979).UserProfileSections;
 const PROFILE_SIDE_PADDING = fn(7888).PROFILE_SIDE_PADDING;
 const jsxProd = fn(21);
 ({ jsx: closure_8, Fragment: closure_9, jsxs: closure_10 } = jsxProd);
@@ -56,7 +56,7 @@ export default noop.memo(function UserProfileEditFormTabs(userId) {
   }
   const tmp5 = _slicedToArray(first.useState(num), 2);
   first = tmp5[0];
-  arr = tmp2(15464)(userId);
+  arr = tmp2(15539)(userId);
   closure_6 = tmp7;
   items = [arr];
   const memo = first.useMemo(() => arr.filter(UserProfileGameWidgetTypes.isGameWidget), items);

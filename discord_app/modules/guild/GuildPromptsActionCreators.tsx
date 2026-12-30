@@ -1,6 +1,6 @@
-// === Module 14178: GuildPromptsActionCreators ===
+// === Module 14196: GuildPromptsActionCreators ===
 
-// Module 14178 (GuildPromptsActionCreators)
+// Module 14196 (GuildPromptsActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
 

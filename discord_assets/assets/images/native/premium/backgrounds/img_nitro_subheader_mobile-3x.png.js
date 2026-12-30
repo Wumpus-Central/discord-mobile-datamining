@@ -1,6 +1,6 @@
-// === Module 10438: ? ===
+// === Module 10436: ? ===
 
-// Module 10438
+// Module 10436
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/images/native/premium/backgrounds/img_nitro_subheader_mobile-3x.png.js");

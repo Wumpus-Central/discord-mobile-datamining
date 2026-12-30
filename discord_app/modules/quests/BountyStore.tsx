@@ -1,6 +1,6 @@
-// === Module 9934: BountyStore ===
+// === Module 9932: BountyStore ===
 
-// Module 9934 (BountyStore)
+// Module 9932 (BountyStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import AdCreativeType from "AdCreativeType" /* 6279 */;

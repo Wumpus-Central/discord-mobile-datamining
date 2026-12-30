@@ -1,13 +1,13 @@
-// === Module 15138: GuildTagCreateGuildListBottomSheet ===
+// === Module 15211: GuildTagCreateGuildListBottomSheet ===
 
-// Module 15138 (GuildTagCreateGuildListBottomSheet)
+// Module 15211 (GuildTagCreateGuildListBottomSheet)
 import util from "util" /* 1114 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
 import TableRowGroup from "TableRowGroup" /* 7114 */;
 import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7818 */;
 import ActionSheet from "ActionSheet" /* 7877 */;
-import Powerups from "Powerups" /* 8620 */;
-import openGuildPowerupsModalDefault from "openGuildPowerupsModal" /* 13997 */;
+import Powerups from "Powerups" /* 8617 */;
+import openGuildPowerupsModalDefault from "openGuildPowerupsModal" /* 14015 */;
 import noop from "module_19" /* 19 */;
 import GuildMemberCountStore from "GuildMemberCountStore" /* 5767 */;
 

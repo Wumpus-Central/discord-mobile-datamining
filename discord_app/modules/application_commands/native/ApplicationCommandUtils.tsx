@@ -1,16 +1,16 @@
-// === Module 13759: application_commands/ApplicationCommandUtils ===
+// === Module 13777: application_commands/ApplicationCommandUtils ===
 
-// Module 13759 (application_commands/ApplicationCommandUtils)
+// Module 13777 (application_commands/ApplicationCommandUtils)
 import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;
 import _modDef2116 from "module_2116" /* 2116 */;
 import ApplicationCommandConstants from "ApplicationCommandConstants" /* 6896 */;
-import DraftStore from "DraftStore" /* 8452 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8488 */;
-import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 10185 */;
-import showUploadPreviewActionSheetDefault from "showUploadPreviewActionSheet" /* 11914 */;
-import _modDef13760 from "module_13760" /* 13760 */;
-import _modDef13761 from "module_13761" /* 13761 */;
-import UploadAttachmentStore from "UploadAttachmentStore" /* 8459 */;
+import DraftStore from "DraftStore" /* 8449 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8485 */;
+import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 10183 */;
+import showUploadPreviewActionSheetDefault from "showUploadPreviewActionSheet" /* 11932 */;
+import _modDef13778 from "module_13778" /* 13778 */;
+import _modDef13779 from "module_13779" /* 13779 */;
+import UploadAttachmentStore from "UploadAttachmentStore" /* 8456 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -25,9 +25,9 @@ export function getApplicationCommandsIconSource(section, stateFromStores) {
   } else {
     const id = section.id;
     if (BuiltInSectionId.BUILT_IN === id) {
-      return AvatarUtilsDefault.makeSource(_modDef13760);
+      return AvatarUtilsDefault.makeSource(_modDef13778);
     } else if (tmp10.FRECENCY === id) {
-      return AvatarUtilsDefault.makeSource(_modDef13761);
+      return AvatarUtilsDefault.makeSource(_modDef13779);
     } else {
       if (section.type === ApplicationCommandTypes.ApplicationCommandSectionType.APPLICATION) {
         const obj5 = { id: null, icon: null, bot: null, botIconFirst: true, guildMember: null };

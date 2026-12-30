@@ -1,6 +1,6 @@
-// === Module 8847: redactRestrictedContent ===
+// === Module 8844: redactRestrictedContent ===
 
-// Module 8847 (redactRestrictedContent)
+// Module 8844 (redactRestrictedContent)
 import size from "module_2" /* 2 */;
 
 function nodeToText(content) {

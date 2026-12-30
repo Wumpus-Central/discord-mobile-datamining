@@ -1,8 +1,8 @@
-// === Module 21162: LinkGameOrganizationModalConstants ===
+// === Module 21188: LinkGameOrganizationModalConstants ===
 
-// Module 21162 (LinkGameOrganizationModalConstants)
+// Module 21188 (LinkGameOrganizationModalConstants)
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5974 */;
-import GameOrganizationsConstants from "GameOrganizationsConstants" /* 21159 */;
+import GameOrganizationsConstants from "GameOrganizationsConstants" /* 21185 */;
 import size from "module_2" /* 2 */;
 
 ({ LINK_GAME_ORGANIZATION_MODAL_KEY: c2, LinkGameOrganizationStep } = GameOrganizationsConstants);

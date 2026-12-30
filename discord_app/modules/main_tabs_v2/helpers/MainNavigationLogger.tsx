@@ -1,6 +1,6 @@
-// === Module 17043: MainNavigationLogger ===
+// === Module 17106: MainNavigationLogger ===
 
-// Module 17043 (MainNavigationLogger)
+// Module 17106 (MainNavigationLogger)
 import LoggerDefault from "Logger" /* 3 */;
 
 const size = fn(2);

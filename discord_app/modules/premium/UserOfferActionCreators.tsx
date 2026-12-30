@@ -1,11 +1,11 @@
-// === Module 8811: UserOfferActionCreators ===
+// === Module 8808: UserOfferActionCreators ===
 
-// Module 8811 (UserOfferActionCreators)
+// Module 8808 (UserOfferActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import UserDiscountOfferRecord from "UserDiscountOfferRecord" /* 8812 */;
+import UserDiscountOfferRecord from "UserDiscountOfferRecord" /* 8809 */;
 import UserTrialOfferRecord from "UserTrialOfferRecord" /* 6226 */;
 import UserOfferStore from "UserOfferStore" /* 6222 */;
 

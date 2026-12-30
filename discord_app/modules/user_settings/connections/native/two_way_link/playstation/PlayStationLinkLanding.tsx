@@ -1,12 +1,12 @@
-// === Module 8131: PlayStationLinkLanding ===
+// === Module 8128: PlayStationLinkLanding ===
 
-// Module 8131 (PlayStationLinkLanding)
+// Module 8128 (PlayStationLinkLanding)
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2198 */;
-import _modDef8132 from "module_8132" /* 8132 */;
+import _modDef8129 from "module_8129" /* 8129 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;
-let closure_4 = fn(8130).PlayStationLinkModalScenes;
+let closure_4 = fn(8127).PlayStationLinkModalScenes;
 const HelpdeskArticles = fn(1071).HelpdeskArticles;
 const jsx = fn(21).jsx;
 const createStyles = fn(5398);
@@ -33,14 +33,14 @@ export function PlayStationLinkLanding(platformType) {
     const obj2 = { label: null, icon: null };
     const intl3 = navigation(1114).intl;
     obj2.label = intl3.string(navigation(1114).t.ZH4QFa);
-    obj2.icon = navigation(8101).GameControllerIcon;
+    obj2.icon = navigation(8098).GameControllerIcon;
     items[1] = obj2;
     return items;
   }, []);
   const callback = noop.useCallback(() => {
     navigation.push(constants.PRE_CONNECT);
   }, items);
-  const memo1 = noop.useMemo(() => ({ uri: _modDef8132 }), []);
+  const memo1 = noop.useMemo(() => ({ uri: _modDef8129 }), []);
   const obj3 = { platformType: platformType.platformType, img: memo1, imgStyle: tmp.image, headerConnect: null, headerReconnect: null, body: null, onNext: null, valueProps: null };
   let intl2 = navigation(1114).intl;
   obj3.headerConnect = intl2.string(navigation(1114).t.xAWHOy);
@@ -49,5 +49,5 @@ export function PlayStationLinkLanding(platformType) {
   obj3.body = intl.format(navigation(1114).t.kqZQNe, { helpdeskArticleUrl: articleURL });
   obj3.onNext = callback;
   obj3.valueProps = memo;
-  return jsx(navigation(8104).TwoWayLinkLanding, { platformType: platformType.platformType, img: memo1, imgStyle: tmp.image, headerConnect: null, headerReconnect: null, body: null, onNext: null, valueProps: null });
+  return jsx(navigation(8101).TwoWayLinkLanding, { platformType: platformType.platformType, img: memo1, imgStyle: tmp.image, headerConnect: null, headerReconnect: null, body: null, onNext: null, valueProps: null });
 }

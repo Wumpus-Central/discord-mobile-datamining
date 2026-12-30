@@ -1,12 +1,12 @@
-// === Module 8798: ReferralProgramUtils ===
+// === Module 8795: ReferralProgramUtils ===
 
-// Module 8798 (ReferralProgramUtils)
+// Module 8795 (ReferralProgramUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import util from "util" /* 1114 */;
 import dismissible_content from "dismissible_content" /* 5234 */;
 import DismissibleContentUtils from "DismissibleContentUtils" /* 5235 */;
-import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 7932 */;
+import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 7934 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
 import ReferralTrialStore from "ReferralTrialStore" /* 6224 */;
 
@@ -77,8 +77,8 @@ export function markReferralProgramPopoverSeen(promotionId) {
   }
 }
 export function useIsReferralProgramPopoverShowable() {
-  let isEligibleSenderForReferralProgram = stateFromStores1(8799).useIsEligibleSenderForReferralProgram(false);
-  let obj = stateFromStores1(8799);
+  let isEligibleSenderForReferralProgram = stateFromStores1(8796).useIsEligibleSenderForReferralProgram(false);
+  let obj = stateFromStores1(8796);
   items = [ReferralTrialStore];
   const stateFromStores = stateFromStores1(504).useStateFromStores(items, () => ReferralTrialStore.getReferralsRemaining());
   const obj2 = stateFromStores1(504);

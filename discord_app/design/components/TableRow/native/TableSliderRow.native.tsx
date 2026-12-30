@@ -1,10 +1,10 @@
-// === Module 16039: TableSliderRow ===
+// === Module 16107: TableSliderRow ===
 
-// Module 16039 (TableSliderRow)
+// Module 16107 (TableSliderRow)
 import Text_Text from "Text/Text" /* 5926 */;
 import TableRowGroupContext from "TableRowGroupContext" /* 7024 */;
 import Card from "Card" /* 7025 */;
-import Slider from "Slider" /* 14940 */;
+import Slider from "Slider" /* 14960 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

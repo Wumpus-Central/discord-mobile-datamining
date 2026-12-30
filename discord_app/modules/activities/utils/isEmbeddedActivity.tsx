@@ -1,8 +1,8 @@
-// === Module 9571: isEmbeddedActivity ===
+// === Module 9569: isEmbeddedActivity ===
 
-// Module 9571 (isEmbeddedActivity)
+// Module 9569 (isEmbeddedActivity)
 import Constants from "Constants" /* 1071 */;
-import hasFlagDefault from "hasFlag" /* 9572 */;
+import hasFlagDefault from "hasFlag" /* 9570 */;
 import size from "module_2" /* 2 */;
 
 const ActivityFlags = Constants.ActivityFlags;

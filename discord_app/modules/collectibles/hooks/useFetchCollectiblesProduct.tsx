@@ -1,10 +1,10 @@
-// === Module 12370: useFetchCollectiblesProduct ===
+// === Module 12388: useFetchCollectiblesProduct ===
 
-// Module 12370 (useFetchCollectiblesProduct)
-import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8524 */;
+// Module 12388 (useFetchCollectiblesProduct)
+import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8521 */;
 import _slicedToArray from "module_32" /* 32 */;
 import SKUStore from "SKUStore" /* 6795 */;
-import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8525 */;
+import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8522 */;
 
 const require = globalThis.__r;
 

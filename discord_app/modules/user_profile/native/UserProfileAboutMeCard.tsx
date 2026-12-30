@@ -1,6 +1,6 @@
-// === Module 15314: UserProfileAboutMeCard ===
+// === Module 15390: UserProfileAboutMeCard ===
 
-// Module 15314 (UserProfileAboutMeCard)
+// Module 15390 (UserProfileAboutMeCard)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
@@ -11,11 +11,11 @@ import Text_Text from "Text/Text" /* 5926 */;
 import ChatInputUtils from "ChatInputUtils" /* 5992 */;
 import GuildIconDefault from "GuildIcon" /* 6874 */;
 import UserProfileCardDefault from "UserProfileCard" /* 7887 */;
-import MaskedLinkUtils from "MaskedLinkUtils" /* 8157 */;
-import UserProfileAnalyticsContext from "UserProfileAnalyticsContext" /* 9096 */;
-import BioTextDefault from "BioText" /* 15315 */;
-import useFriendsSinceDate from "useFriendsSinceDate" /* 15316 */;
-import UserProfileAboutMeCardCommandDefault from "UserProfileAboutMeCardCommand" /* 15318 */;
+import MaskedLinkUtils from "MaskedLinkUtils" /* 8154 */;
+import UserProfileAnalyticsContext from "UserProfileAnalyticsContext" /* 9093 */;
+import BioTextDefault from "BioText" /* 15391 */;
+import useFriendsSinceDate from "useFriendsSinceDate" /* 15392 */;
+import UserProfileAboutMeCardCommandDefault from "UserProfileAboutMeCardCommand" /* 15394 */;
 import noop from "module_19" /* 19 */;
 import LocaleStore from "LocaleStore" /* 2199 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
@@ -141,7 +141,7 @@ function MemberJoinDates(userId) {
   const obj8 = { style: null, children: null };
   const items4 = [tmp.memberJoinDates, { columnGap }];
   obj8.style = items4;
-  const obj9 = { themeType, icon: closure_11(userId(10768).ClydeIcon, { size: "xs" }), accessibilityLabel: null, children: null };
+  const obj9 = { themeType, icon: closure_11(userId(10766).ClydeIcon, { size: "xs" }), accessibilityLabel: null, children: null };
   const intl2 = tmp4(1114).intl;
   obj9.accessibilityLabel = intl2.formatToPlainString(userId(1114).t["9t7w53"], { date: createdAtDate });
   obj9.children = createdAtDate;

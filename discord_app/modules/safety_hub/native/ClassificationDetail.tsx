@@ -1,6 +1,6 @@
-// === Module 13120: ClassificationDetail ===
+// === Module 13138: ClassificationDetail ===
 
-// Module 13120 (ClassificationDetail)
+// Module 13138 (ClassificationDetail)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
@@ -11,13 +11,13 @@ import LinkingDefault from "Linking" /* 6114 */;
 import MonitoringAgentDefault from "MonitoringAgent" /* 6162 */;
 import MetricEvents from "MetricEvents" /* 6167 */;
 import TableRow from "TableRow" /* 7023 */;
-import SafetyHubModels from "SafetyHubModels" /* 8217 */;
-import TouchableHitBoxDefault from "TouchableHitBox" /* 13121 */;
-import AutomatedUnderageAppealModalActionCreatorsDefault from "AutomatedUnderageAppealModalActionCreators" /* 13125 */;
-import AppealIngestionModalActionCreatorsDefault from "AppealIngestionModalActionCreators" /* 13126 */;
+import SafetyHubModels from "SafetyHubModels" /* 8214 */;
+import TouchableHitBoxDefault from "TouchableHitBox" /* 13139 */;
+import AutomatedUnderageAppealModalActionCreatorsDefault from "AutomatedUnderageAppealModalActionCreators" /* 13143 */;
+import AppealIngestionModalActionCreatorsDefault from "AppealIngestionModalActionCreators" /* 13144 */;
 import noop from "module_19" /* 19 */;
 import LocaleStore from "LocaleStore" /* 2199 */;
-import SafetyHubStore from "SafetyHubStore" /* 8242 */;
+import SafetyHubStore from "SafetyHubStore" /* 8239 */;
 
 require = fn;
 function ClassificationHeader(classificationTypeText) {
@@ -200,7 +200,7 @@ function ClassificationPolicyCard(classificationDescription) {
   };
   const obj3 = { style: tmp.classificationPolicyCardIcon, children: null };
   const tmp2 = TouchableHitBoxDefault;
-  obj3.children = closure_13(policyExplainerLink(11335).ShieldIcon, { size: "sm", color: nativeDefault.colors.TEXT_LINK });
+  obj3.children = closure_13(policyExplainerLink(11354).ShieldIcon, { size: "sm", color: nativeDefault.colors.TEXT_LINK });
   items = [closure_13(closure_4, obj3), ];
   const obj5 = { style: tmp.classificationPolicyCardContent, children: null };
   const obj6 = { variant: "heading-sm/semibold", color: "mobile-text-heading-primary", children: null };
@@ -300,7 +300,7 @@ function ClassificationDetailFooter(onClose) {
 }
 get_ActivityIndicator = fn(17);
 ({ View: closure_4, ActivityIndicator: hasOwnProperty, ScrollView: closure_6 } = get_ActivityIndicator);
-const SafetyHubConstants = fn(8216);
+const SafetyHubConstants = fn(8213);
 ({ SafetyHubAnalyticsActionSource: closure_9, SafetyHubAnalyticsActions: closure_10, SafetyHubLinks: closure_11 } = SafetyHubConstants);
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const jsxProd = fn(21);

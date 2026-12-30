@@ -1,13 +1,13 @@
-// === Module 19648: conjurePreviewTabIcon ===
+// === Module 19686: conjurePreviewTabIcon ===
 
-// Module 19648 (conjurePreviewTabIcon)
+// Module 19686 (conjurePreviewTabIcon)
 import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5581 */;
 import VoiceNormalIcon from "VoiceNormalIcon" /* 6992 */;
 import AppsIcon from "AppsIcon" /* 6997 */;
-import GameControllerIcon from "GameControllerIcon" /* 8101 */;
-import UserSquareIcon from "UserSquareIcon" /* 10346 */;
-import RobotIcon from "RobotIcon" /* 12687 */;
-import ActivitiesIcon from "ActivitiesIcon" /* 12933 */;
+import GameControllerIcon from "GameControllerIcon" /* 8098 */;
+import UserSquareIcon from "UserSquareIcon" /* 10344 */;
+import RobotIcon from "RobotIcon" /* 12705 */;
+import ActivitiesIcon from "ActivitiesIcon" /* 12951 */;
 import size from "module_2" /* 2 */;
 
 const obj = {};

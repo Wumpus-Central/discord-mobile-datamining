@@ -1,12 +1,12 @@
-// === Module 20591: useVoicePanelDockPIPStream ===
+// === Module 20616: useVoicePanelDockPIPStream ===
 
-// Module 20591 (useVoicePanelDockPIPStream)
+// Module 20616 (useVoicePanelDockPIPStream)
 import StreamKeyUtils from "StreamKeyUtils" /* 5988 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5578 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5987 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
-import VoicePanelDockPIPWatchPromptStore from "VoicePanelDockPIPWatchPromptStore" /* 20592 */;
+import VoicePanelDockPIPWatchPromptStore from "VoicePanelDockPIPWatchPromptStore" /* 20617 */;
 
 const require = globalThis.__r;
 

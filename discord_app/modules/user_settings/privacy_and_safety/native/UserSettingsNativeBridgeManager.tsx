@@ -1,8 +1,8 @@
-// === Module 21426: UserSettingsNativeBridgeManager ===
+// === Module 21452: UserSettingsNativeBridgeManager ===
 
-// Module 21426 (UserSettingsNativeBridgeManager)
+// Module 21452 (UserSettingsNativeBridgeManager)
 import PlatformUtils from "PlatformUtils" /* 1383 */;
-import NativeUserDefaultsModuleDefault from "NativeUserDefaultsModule" /* 10035 */;
+import NativeUserDefaultsModuleDefault from "NativeUserDefaultsModule" /* 10033 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7786 */;
 

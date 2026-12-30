@@ -1,6 +1,6 @@
-// === Module 20433: getFrameLaunchContextQueryParams ===
+// === Module 20458: getFrameLaunchContextQueryParams ===
 
-// Module 20433 (getFrameLaunchContextQueryParams)
+// Module 20458 (getFrameLaunchContextQueryParams)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/frames/utils/getFrameLaunchContextQueryParams.tsx");

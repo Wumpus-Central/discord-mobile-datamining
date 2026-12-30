@@ -1,13 +1,13 @@
-// === Module 18990: conjurePreviewPresenceDisplay ===
+// === Module 19043: conjurePreviewPresenceDisplay ===
 
-// Module 18990 (conjurePreviewPresenceDisplay)
+// Module 19043 (conjurePreviewPresenceDisplay)
 import util from "util" /* 1114 */;
-import hasFlagDefault from "hasFlag" /* 9572 */;
-import conjureMessageAuthors from "conjureMessageAuthors" /* 12444 */;
+import hasFlagDefault from "hasFlag" /* 9570 */;
+import conjureMessageAuthors from "conjureMessageAuthors" /* 12462 */;
 import noop from "module_19" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import UserStore from "UserStore" /* 1392 */;
-import ConjurePreviewPresenceStore from "ConjurePreviewPresenceStore" /* 18988 */;
+import ConjurePreviewPresenceStore from "ConjurePreviewPresenceStore" /* 19041 */;
 
 const require = globalThis.__r;
 
@@ -109,9 +109,9 @@ export function getPreviewActivityButtonUrls(activity) {
   }
   return mapped;
 }
-export function useConjurePreviewPresences(id, previewAppId) {
+export function useConjurePreviewPresences(id, label) {
   _require = id;
-  closure_1 = previewAppId;
+  closure_1 = label;
   items = [memo];
   stateFromStores = require("initialize").useStateFromStores(items, () => memo.getId());
   let obj = require("initialize");
@@ -119,11 +119,11 @@ export function useConjurePreviewPresences(id, previewAppId) {
   const stateFromStores1 = require("initialize").useStateFromStores(items1, () => stateFromStoresArray.getCurrentUser());
   const obj2 = require("initialize");
   const items2 = [ConjurePreviewPresenceStore];
-  const items3 = [previewAppId];
+  const items3 = [label];
   const stateFromStores2 = require("initialize").useStateFromStores(items2, () => ConjurePreviewPresenceStore.getLocalActivity(closure_1), items3);
   const obj3 = require("initialize");
   const items4 = [ConjurePreviewPresenceStore];
-  const items5 = [previewAppId];
+  const items5 = [label];
   const stateFromStores3 = require("initialize").useStateFromStores(items4, () => ConjurePreviewPresenceStore.getLocalUpdatedAt(closure_1), items5);
   const obj4 = require("initialize");
   const items6 = [ConjurePreviewPresenceStore];

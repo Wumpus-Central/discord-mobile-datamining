@@ -1,16 +1,17 @@
-// === Module 15094: conjureHomeProjectState ===
+// === Module 15114: conjureHomeProjectState ===
 
-// Module 15094 (conjureHomeProjectState)
+// Module 15114 (conjureHomeProjectState)
 import _modDef4499 from "module_4499" /* 4499 */;
 import getTimestampString from "getTimestampString" /* 6350 */;
-import conjureUnread from "conjureUnread" /* 7993 */;
-import conjureProjectMute from "conjureProjectMute" /* 7994 */;
-import ConjurePublishTypes from "ConjurePublishTypes" /* 11050 */;
+import conjureUnread from "conjureUnread" /* 7997 */;
+import conjureProjectMute from "conjureProjectMute" /* 7998 */;
+import ConjurePublishTypes from "ConjurePublishTypes" /* 11057 */;
+import conjureRailActivity from "conjureRailActivity" /* 15115 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
 import ReadStateStore from "ReadStateStore" /* 5577 */;
-import ConjureChatStore from "ConjureChatStore" /* 7979 */;
+import ConjureChatStore from "ConjureChatStore" /* 7981 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 8000 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 8005 */;
 
 const require = globalThis.__r;
 const getTimestampStringDefault = getTimestampString;
@@ -24,11 +25,11 @@ function getFullFormatterWithWeeks() {
 }
 function readConjureHomeProjectState(id) {
   const isProjectDeletingResult = ConjureProjectStore.isProjectDeleting(id);
-  const isThinkingResult = ConjureChatStore.isThinking(id);
-  let result = conjureUnread.isConjureProjectUnread(id);
-  if (result) {
-    result = !conjureProjectMute.isConjureProjectMuted(UserSettingsProtoStore.settings, id);
-    const tmp3Result = conjureProjectMute;
+  const result = conjureRailActivity.isConjureProjectWorking(id);
+  let result1 = conjureUnread.isConjureProjectUnread(id);
+  if (result1) {
+    result1 = !conjureProjectMute.isConjureProjectMuted(UserSettingsProtoStore.settings, id);
+    const tmp2Result = conjureProjectMute;
   }
   const publishStatus = ConjurePublishStatusStore.getPublishStatus(id);
   let publishState;
@@ -45,9 +46,9 @@ function readConjureHomeProjectState(id) {
   let str = "deleting";
   if (!flag) {
     let str2 = "in_progress";
-    if (!isThinkingResult) {
+    if (!result) {
       let str3 = "unread";
-      if (!result) {
+      if (!result1) {
         let tmp9 = "nothing_built" === publishState;
         if (!tmp9) {
           tmp9 = "not_live" === publishState;
@@ -194,9 +195,9 @@ export function useConjureProjectItemState(project) {
     num = 0;
   }
   closure_1 = tmp;
-  let result = id(11050).conjureProjectHasBuild(project, null);
+  let result = id(11057).conjureProjectHasBuild(project, null);
   dependencyMap = result;
-  const obj = id(11050);
+  let obj = id(11057);
   items = [id, num > 0, result];
   return id(504).useStateFromStoresObject(items, () => {
     const publishStatus = ConjurePublishStatusStore.getPublishStatus(id);
@@ -208,7 +209,7 @@ export function useConjureProjectItemState(project) {
       publishState = null;
     }
     let str = "in_progress";
-    if (!ConjureChatStore.isThinking(id)) {
+    if (!obj.isConjureProjectWorking(id)) {
       if (null == publishState) {
         if (null == publishState) {
           let str6 = "draft";
@@ -218,31 +219,32 @@ export function useConjureProjectItemState(project) {
         }
         str6 = "published";
       } else {
-        let tmp5 = "nothing_built" === publishState;
-        if (!tmp5) {
-          tmp5 = "not_live" === publishState;
+        let tmp7 = "nothing_built" === publishState;
+        if (!tmp7) {
+          tmp7 = "not_live" === publishState;
         }
-        if (!tmp5) {
-          tmp5 = "live_outdated" === publishState;
+        if (!tmp7) {
+          tmp7 = "live_outdated" === publishState;
         }
         str5 = "draft";
       }
       str = str5;
     }
     const obj2 = { status: str, unread: null, deleting: null, started: null };
+    obj = conjureRailActivity;
     result = conjureUnread.isConjureProjectUnread(id);
     if (result) {
       result = !conjureProjectMute.isConjureProjectMuted(UserSettingsProtoStore.settings, id);
-      const tmp8Result = conjureProjectMute;
+      const tmp4Result4 = conjureProjectMute;
     }
     obj2.unread = result;
     obj2.deleting = ConjureProjectStore.isProjectDeleting(id);
     if (null != publishState) {
-      let tmp12 = "nothing_built" !== publishState;
+      let tmp10 = "nothing_built" !== publishState;
     } else {
-      tmp12 = result;
+      tmp10 = result;
     }
-    obj2.started = tmp12;
+    obj2.started = tmp10;
     return obj2;
   }, items);
 }

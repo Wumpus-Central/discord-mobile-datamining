@@ -1,8 +1,8 @@
-// === Module 17123: UserProfileEditableTileAvatarDecorationButton ===
+// === Module 17184: UserProfileEditableTileAvatarDecorationButton ===
 
-// Module 17123 (UserProfileEditableTileAvatarDecorationButton)
+// Module 17184 (UserProfileEditableTileAvatarDecorationButton)
 import nativeDefault from "native" /* 575 */;
-import avatar_decorations_AvatarDecorationUtils from "avatar_decorations/AvatarDecorationUtils" /* 8895 */;
+import avatar_decorations_AvatarDecorationUtils from "avatar_decorations/AvatarDecorationUtils" /* 8892 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

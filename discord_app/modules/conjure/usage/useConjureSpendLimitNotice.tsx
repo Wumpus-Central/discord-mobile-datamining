@@ -1,9 +1,9 @@
-// === Module 19668: useConjureSpendLimitNotice ===
+// === Module 19702: useConjureSpendLimitNotice ===
 
-// Module 19668 (useConjureSpendLimitNotice)
+// Module 19702 (useConjureSpendLimitNotice)
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2198 */;
 import _modDef4499 from "module_4499" /* 4499 */;
-import ConjureSpendLimitStore from "ConjureSpendLimitStore" /* 8055 */;
+import ConjureSpendLimitStore from "ConjureSpendLimitStore" /* 8067 */;
 
 const require = globalThis.__r;
 

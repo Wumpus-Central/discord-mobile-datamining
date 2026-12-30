@@ -1,6 +1,6 @@
-// === Module 14805: doesOrientationMatchLockState ===
+// === Module 14823: doesOrientationMatchLockState ===
 
-// Module 14805 (doesOrientationMatchLockState)
+// Module 14823 (doesOrientationMatchLockState)
 import EmbeddedActivityOrientationLockState from "EmbeddedActivityOrientationLockState" /* 2154 */;
 import size from "module_2" /* 2 */;
 

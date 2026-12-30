@@ -1,6 +1,6 @@
-// === Module 14584: PremiumMarketingFloatingSubscribeExperiment ===
+// === Module 14602: PremiumMarketingFloatingSubscribeExperiment ===
 
-// Module 14584 (PremiumMarketingFloatingSubscribeExperiment)
+// Module 14602 (PremiumMarketingFloatingSubscribeExperiment)
 import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 

@@ -1,10 +1,10 @@
-// === Module 8515: IarSettingsUpsellsConfigScFiltersGraphicMedia ===
+// === Module 8512: IarSettingsUpsellsConfigScFiltersGraphicMedia ===
 
-// Module 8515 (IarSettingsUpsellsConfigScFiltersGraphicMedia)
+// Module 8512 (IarSettingsUpsellsConfigScFiltersGraphicMedia)
 import util from "util" /* 1114 */;
 import preloaded_user_settings from "preloaded_user_settings" /* 1198 */;
-import MenuTypes from "MenuTypes" /* 8497 */;
-import SensitiveMediaGoreRedactionSettingsUtils from "SensitiveMediaGoreRedactionSettingsUtils" /* 8516 */;
+import MenuTypes from "MenuTypes" /* 8494 */;
+import SensitiveMediaGoreRedactionSettingsUtils from "SensitiveMediaGoreRedactionSettingsUtils" /* 8513 */;
 import size from "module_2" /* 2 */;
 
 let obj = {

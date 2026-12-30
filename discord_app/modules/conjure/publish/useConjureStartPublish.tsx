@@ -1,17 +1,18 @@
-// === Module 19601: useConjureStartPublish ===
+// === Module 19644: useConjureStartPublish ===
 
-// Module 19601 (useConjureStartPublish)
+// Module 19644 (useConjureStartPublish)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
+import ConjureManagedCopyStore from "ConjureManagedCopyStore" /* 8061 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 8000 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 8005 */;
 
 const require = globalThis.__r;
 
 const require = fn;
 function publishNow() {
   const self = this;
-  const apply = closure_7.apply;
+  const apply = closure_8.apply;
   if (typeof apply === "unknown") {
     let applyArgumentsResult = HermesBuiltin.applyArguments(self);
   } else {
@@ -19,7 +20,7 @@ function publishNow() {
   }
   return applyArgumentsResult;
 }
-let closure_7 = async function _publishNow(arg0) {
+let closure_8 = async function _publishNow(arg0) {
   await require("useConjurePublishAction").runConjurePublishAction(closure_0, closure_1, closure_2);
   if (1 === tmp6) {
     c6 = 0;
@@ -34,7 +35,7 @@ let closure_7 = async function _publishNow(arg0) {
 };
 function startConjurePublish() {
   const self = this;
-  const apply = closure_9.apply;
+  const apply = closure_10.apply;
   if (typeof apply === "unknown") {
     let applyArgumentsResult = HermesBuiltin.applyArguments(self);
   } else {
@@ -42,7 +43,7 @@ function startConjurePublish() {
   }
   return applyArgumentsResult;
 }
-let closure_9 = async function _startConjurePublish() {
+let closure_10 = async function _startConjurePublish() {
   closure_1 = arg1;
   c6 = 0;
   c7 = 0;
@@ -63,6 +64,7 @@ let closure_9 = async function _startConjurePublish() {
       try {
         c7 = 2;
         let str = c6;
+        let num2 = 0;
         if (0 === c6) {
           let num6 = 1;
           if (arg0 === 1) {
@@ -80,50 +82,53 @@ let closure_9 = async function _startConjurePublish() {
             if (!result) {
               result = { projectId, publishOptions, entryPoint: dependencyMap };
               closure_132_0 = result;
-              let tmp5 = (function reviewBlocked(id, busy) {
+              if ((function reviewBlocked(id, busy) {
                 let approvalPendingResult = true === busy.busy;
                 if (!approvalPendingResult) {
-                  approvalPendingResult = projectId(11075).approvalPending(id);
-                  const obj = projectId(11075);
+                  approvalPendingResult = projectId(11086).approvalPending(id);
+                  const obj = projectId(11086);
                 }
                 if (!approvalPendingResult) {
-                  approvalPendingResult = projectId(11075).isConjureProjectPublishing(id);
-                  const obj2 = projectId(11075);
+                  approvalPendingResult = projectId(11086).isConjureProjectPublishing(id);
+                  const obj2 = projectId(11086);
                 }
                 return approvalPendingResult;
-              })(projectId, publishOptions);
-              if (tmp5) {
+              })(projectId, publishOptions)) {
                 publishNow(projectId, dependencyMap, publishOptions);
               } else {
+                num2 = project;
                 project = project.getProject(projectId);
                 publishStatus = publishStatus.getPublishStatus(projectId);
-                tmp5 = null;
                 if (null != project) {
                   if ("nothing_built" !== publishStatus.publishState) {
-                    if (obj13.isConjureLive(publishStatus.publishState)) {
+                    if (obj15.isConjureLive(publishStatus.publishState)) {
                       const obj5 = require("conjurePublishReview");
                       const guild_id = project.guild_id;
                       c3 = guild_id;
-                      if (guild_id == tmp5) {
-                        c3 = tmp5;
+                      if (guild_id == null) {
+                        c3 = null;
                       }
                       if (!obj5.conjurePlacesViewsAsFirstPublish(project.install_scope, publishStatus, obj6.readConjureBotInGuild(project, c3))) {
-                        c6 = num6;
-                        c7 = num6;
-                        const obj4 = { value: require("openConjurePublishReview").openConjurePublishChanges(result), done: false };
-                        return obj4;
+                        const obj7 = require("conjurePublishReview");
+                        const integrationStatus = num2.getIntegrationStatus(projectId);
+                        if (!obj7.conjureNeedsAutoCoverReview(project, publishStatus, integrationStatus, null != copy.getCopy(projectId))) {
+                          c6 = num6;
+                          c7 = num6;
+                          const obj4 = { value: require("openConjurePublishReview").openConjurePublishChanges(result), done: false };
+                          return obj4;
+                        }
                       }
                       obj6 = require("conjureAppInServer");
                     }
-                    tmp5 = require("openConjurePublishReview");
-                    num6 = tmp5.openConjurePublishReview(result);
-                    obj13 = require("ConjurePublishTypes");
+                    obj15 = require("ConjurePublishTypes");
+                    num6 = require("openConjurePublishReview").openConjurePublishReview(result);
+                    const obj10 = require("openConjurePublishReview");
                   }
                 }
                 publishNow(projectId, dependencyMap, publishOptions);
               }
             }
-            const obj12 = require("publishConjureChanges");
+            const obj14 = require("publishConjureChanges");
           }
         } else if (1 === str) {
           if (arg0 === 1) {
@@ -131,15 +136,15 @@ let closure_9 = async function _startConjurePublish() {
             throw value;
           } else if (arg0 === 2) {
             c7 = 3;
-            const obj8 = { value, done: true };
-            return obj8;
+            const obj9 = { value, done: true };
+            return obj9;
           } else {
             str = "not_listed";
             if ("not_listed" === value) {
               c6 = 2;
               c7 = 1;
-              const obj9 = { value: closure_133_0(closure_133_1[5]).publishConjureChanges(closure_132_0), done: false };
-              return obj9;
+              const obj11 = { value: closure_133_0(closure_133_1[6]).publishConjureChanges(closure_132_0), done: false };
+              return obj11;
             }
           }
         } else if (arg0 === 1) {
@@ -151,9 +156,9 @@ let closure_9 = async function _startConjurePublish() {
           return obj;
         }
         c7 = 3;
-      } catch (tmp24) {
+      } catch (tmp30) {
         c7 = tmp;
-        throw tmp24;
+        throw tmp30;
       }
     }
   })();

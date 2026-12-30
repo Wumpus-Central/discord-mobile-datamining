@@ -1,6 +1,6 @@
-// === Module 17678: BountiesCtaHeader ===
+// === Module 17737: BountiesCtaHeader ===
 
-// Module 17678 (BountiesCtaHeader)
+// Module 17737 (BountiesCtaHeader)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
@@ -8,29 +8,29 @@ import Text_Text from "Text/Text" /* 5926 */;
 import components_Button_Button from "components/Button/Button" /* 5940 */;
 import QuestTypes from "QuestTypes" /* 6275 */;
 import AdCreativeType from "AdCreativeType" /* 6279 */;
-import common_Video from "common/Video" /* 9145 */;
-import AnalyticsActions from "AnalyticsActions" /* 9938 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 9949 */;
-import AssetUtils from "AssetUtils" /* 10048 */;
-import BountiesModalActionCreatorsDefault from "BountiesModalActionCreators" /* 17600 */;
-import BountiesModalTypes from "BountiesModalTypes" /* 17602 */;
-import _modDef17655 from "module_17655" /* 17655 */;
-import openBountiesNuxPromoSheetDefault from "openBountiesNuxPromoSheet" /* 17665 */;
-import BountiesBannerBackgroundDefault from "BountiesBannerBackground" /* 17679 */;
-import _modDef17680 from "module_17680" /* 17680 */;
+import common_Video from "common/Video" /* 9142 */;
+import AnalyticsActions from "AnalyticsActions" /* 9936 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 9947 */;
+import AssetUtils from "AssetUtils" /* 10046 */;
+import BountiesModalActionCreatorsDefault from "BountiesModalActionCreators" /* 17659 */;
+import BountiesModalTypes from "BountiesModalTypes" /* 17661 */;
+import _modDef17714 from "module_17714" /* 17714 */;
+import openBountiesNuxPromoSheetDefault from "openBountiesNuxPromoSheet" /* 17724 */;
+import BountiesBannerBackgroundDefault from "BountiesBannerBackground" /* 17738 */;
+import _modDef17739 from "module_17739" /* 17739 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
-import AdContentSeenStore from "AdContentSeenStore" /* 9898 */;
+import AdContentSeenStore from "AdContentSeenStore" /* 9896 */;
 
 require = fn;
 function StarfieldBackground(isInView) {
   items = [AccessibilityStore];
   let stateFromStores = initialize.useStateFromStores(items, () => useReducedMotion.useReducedMotion);
   const obj2 = { source: null, poster: null, posterResizeMode: "cover", style: null, resizeMode: "cover", muted: true, disableFocus: true, preventsDisplaySleepDuringVideoPlayback: false, paused: null, importantForAccessibility: "no-hide-descendants" };
-  obj2.source = { uri: _modDef17655 };
-  const obj3 = { uri: _modDef17655 };
-  const result = AssetUtils.convertVideoToFirstFrameImageWithMediaProxy(_modDef17655);
+  obj2.source = { uri: _modDef17714 };
+  const obj3 = { uri: _modDef17714 };
+  const result = AssetUtils.convertVideoToFirstFrameImageWithMediaProxy(_modDef17714);
   obj2.poster = result;
   obj2.style = timestampProducer.absoluteFillObject;
   if (!stateFromStores) {
@@ -107,7 +107,7 @@ function BountiesCtaHeaderInner(bounties) {
   items3[1] = headerRoundedBottom;
   const obj4 = { uri: null, isInView: null, style: null, children: null };
   let obj = bounties(504);
-  obj4.uri = _modDef17680;
+  obj4.uri = _modDef17739;
   obj4.isInView = isInView;
   const items4 = [tmp.header, , ];
   let headerWithFooter = tmp7Result;

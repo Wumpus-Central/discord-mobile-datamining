@@ -1,6 +1,6 @@
-// === Module 10004: NUFStore ===
+// === Module 10002: NUFStore ===
 
-// Module 10004 (NUFStore)
+// Module 10002 (NUFStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import GuildStore from "GuildStore" /* 5262 */;

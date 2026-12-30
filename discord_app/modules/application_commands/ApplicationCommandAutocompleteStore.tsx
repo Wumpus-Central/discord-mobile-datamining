@@ -1,11 +1,11 @@
-// === Module 8479: ApplicationCommandAutocompleteStore ===
+// === Module 8476: ApplicationCommandAutocompleteStore ===
 
-// Module 8479 (ApplicationCommandAutocompleteStore)
+// Module 8476 (ApplicationCommandAutocompleteStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Server from "Server" /* 2126 */;
 import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5786 */;
-import ApplicationCommandStore from "ApplicationCommandStore" /* 8480 */;
+import ApplicationCommandStore from "ApplicationCommandStore" /* 8477 */;
 
 require = fn;
 function getOrCreateChannelState(id) {

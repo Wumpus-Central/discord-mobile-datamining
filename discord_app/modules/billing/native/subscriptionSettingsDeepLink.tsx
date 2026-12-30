@@ -1,8 +1,8 @@
-// === Module 15985: subscriptionSettingsDeepLink ===
+// === Module 16062: subscriptionSettingsDeepLink ===
 
-// Module 15985 (subscriptionSettingsDeepLink)
+// Module 16062 (subscriptionSettingsDeepLink)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import openUserSettings from "openUserSettings" /* 8444 */;
+import openUserSettings from "openUserSettings" /* 8441 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import SubscriptionStore from "SubscriptionStore" /* 2188 */;
 
@@ -111,7 +111,7 @@ let closure_12 = async function _openSubscriptionSettingsFromDeepLink() {
             obj4.onPress = onPress2;
             items[1] = obj4;
             obj.options = items;
-            const result = closure_0(15986).showSimpleActionSheet(obj);
+            const result = closure_0(16063).showSimpleActionSheet(obj);
           })();
         }
         c5 = 3;

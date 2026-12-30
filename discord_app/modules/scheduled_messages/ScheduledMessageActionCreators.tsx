@@ -1,6 +1,6 @@
-// === Module 10247: ScheduledMessageActionCreators ===
+// === Module 10245: ScheduledMessageActionCreators ===
 
-// Module 10247 (ScheduledMessageActionCreators)
+// Module 10245 (ScheduledMessageActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;
 import _slicedToArray from "module_32" /* 32 */;

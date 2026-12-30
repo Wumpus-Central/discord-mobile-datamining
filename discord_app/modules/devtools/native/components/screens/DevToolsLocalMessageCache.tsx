@@ -1,13 +1,13 @@
-// === Module 18253: DevToolsLocalMessageCache ===
+// === Module 18312: DevToolsLocalMessageCache ===
 
-// Module 18253 (DevToolsLocalMessageCache)
+// Module 18312 (DevToolsLocalMessageCache)
 import _mod17 from "module_17" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Stack_Stack from "Stack/Stack" /* 5925 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import TableRow from "TableRow" /* 7023 */;
 import TableRowGroup from "TableRowGroup" /* 7114 */;
-import MessageCacheStatsDefault from "MessageCacheStats" /* 9969 */;
+import MessageCacheStatsDefault from "MessageCacheStats" /* 9967 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import jsxProd from "jsxProd" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;

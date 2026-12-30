@@ -1,27 +1,27 @@
-// === Module 20623: VoicePanelDisconnectCancelButton ===
+// === Module 20648: VoicePanelDisconnectCancelButton ===
 
-// Module 20623 (VoicePanelDisconnectCancelButton)
+// Module 20648 (VoicePanelDisconnectCancelButton)
 import nativeDefault from "native" /* 575 */;
 import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5970 */;
 import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6240 */;
-import StageChannelActionCreatorExtras from "StageChannelActionCreatorExtras" /* 8181 */;
-import leaveEmbeddedActivity from "leaveEmbeddedActivity" /* 10114 */;
-import ChannelRTCParticipants from "ChannelRTCParticipants" /* 10132 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 12117 */;
-import StreamActionCreators from "StreamActionCreators" /* 12595 */;
-import shouldShowEndStageModalDefault from "shouldShowEndStageModal" /* 14890 */;
-import VoicePanelAnimatedButtonWrapperDefault from "VoicePanelAnimatedButtonWrapper" /* 20619 */;
+import StageChannelActionCreatorExtras from "StageChannelActionCreatorExtras" /* 8178 */;
+import leaveEmbeddedActivity from "leaveEmbeddedActivity" /* 10112 */;
+import ChannelRTCParticipants from "ChannelRTCParticipants" /* 10130 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 12135 */;
+import StreamActionCreators from "StreamActionCreators" /* 12613 */;
+import shouldShowEndStageModalDefault from "shouldShowEndStageModal" /* 14910 */;
+import VoicePanelAnimatedButtonWrapperDefault from "VoicePanelAnimatedButtonWrapper" /* 20644 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5249 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5987 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
-import VoicePanelStore from "VoicePanelStore" /* 8182 */;
+import VoicePanelStore from "VoicePanelStore" /* 8179 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const VoicePanelModes = fn(12118).VoicePanelModes;
+const VoicePanelModes = fn(12136).VoicePanelModes;
 const jsx = fn(21).jsx;
 const constants = { USER: 0, [0]: "USER", STREAM: 1, [1]: "STREAM", ACTIVITY: 2, [2]: "ACTIVITY" };
 const createStyles = fn(5398);
@@ -151,11 +151,11 @@ export default function DisconnectCancelButton(props) {
     }
   }, items4);
   if (first === constants.ACTIVITY) {
-    PhoneHangUpIcon = tmp8(14888).DoorExitIcon;
+    PhoneHangUpIcon = tmp8(14908).DoorExitIcon;
   } else if (first === constants.STREAM) {
-    PhoneHangUpIcon = tmp8(20624).ScreenXIcon;
+    PhoneHangUpIcon = tmp8(20649).ScreenXIcon;
   } else {
-    PhoneHangUpIcon = tmp8(9314).PhoneHangUpIcon;
+    PhoneHangUpIcon = tmp8(9312).PhoneHangUpIcon;
   }
   const element = { onPress: callback1, props: props.props, style: tmp.disconnectCancelBG, accessibilityLabel: null, children: null };
   let obj2 = require("module_1662");

@@ -1,6 +1,6 @@
-// === Module 20209: ChannelSettingsPermissionsOverrideCheckbox ===
+// === Module 20234: ChannelSettingsPermissionsOverrideCheckbox ===
 
-// Module 20209 (ChannelSettingsPermissionsOverrideCheckbox)
+// Module 20234 (ChannelSettingsPermissionsOverrideCheckbox)
 import nativeDefault from "native" /* 575 */;
 import PermissionUtils from "PermissionUtils" /* 5335 */;
 import noop from "module_19" /* 19 */;

@@ -1,9 +1,9 @@
-// === Module 20214: ChannelsFollowedIcon ===
+// === Module 20239: ChannelsFollowedIcon ===
 
-// Module 20214 (ChannelsFollowedIcon)
+// Module 20239 (ChannelsFollowedIcon)
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage from "BaseIconImage" /* 6121 */;
-import _mod20215 from "module_20215" /* 20215 */;
+import _mod20240 from "module_20240" /* 20240 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function ChannelsFollowedIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod20215, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod20240, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

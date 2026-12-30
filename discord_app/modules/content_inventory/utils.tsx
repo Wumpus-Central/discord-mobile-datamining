@@ -1,12 +1,12 @@
-// === Module 8887: utils ===
+// === Module 8884: utils ===
 
-// Module 8887 (utils)
+// Module 8884 (utils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import util from "util" /* 1114 */;
 import _modDef2178 from "module_2178" /* 2178 */;
-import ContentInventoryEntryType from "ContentInventoryEntryType" /* 8883 */;
-import ContentInventoryTraitType from "ContentInventoryTraitType" /* 8888 */;
+import ContentInventoryEntryType from "ContentInventoryEntryType" /* 8880 */;
+import ContentInventoryTraitType from "ContentInventoryTraitType" /* 8885 */;
 import size from "module_2" /* 2 */;
 
 function calculateTimestampDurations(end, now) {
@@ -408,8 +408,8 @@ export function getEpisodeBadgeText(large_text) {
       let formatToPlainStringResult = null;
       if (null != match) {
         const intl = util.intl;
-        const obj2 = { seasonNum: match[1], episodeNum: match[2] };
-        formatToPlainStringResult = intl.formatToPlainString(util.t.ijVm6y, obj2);
+        const obj = { seasonNum: match[1], episodeNum: match[2] };
+        formatToPlainStringResult = intl.formatToPlainString(util.t.ijVm6y, obj);
       }
       return formatToPlainStringResult;
     }

@@ -1,6 +1,6 @@
-// === Module 21392: GuildSettingsModalOfficialMessages ===
+// === Module 21418: GuildSettingsModalOfficialMessages ===
 
-// Module 21392 (GuildSettingsModalOfficialMessages)
+// Module 21418 (GuildSettingsModalOfficialMessages)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import util from "util" /* 1114 */;
@@ -9,14 +9,14 @@ import _modDef1662 from "module_1662" /* 1662 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
 import Text_Text from "Text/Text" /* 5926 */;
-import GuildOfficialMessageUtils from "GuildOfficialMessageUtils" /* 7945 */;
-import HeaderActionButton from "HeaderActionButton" /* 8096 */;
-import _modDef17935 from "module_17935" /* 17935 */;
+import GuildOfficialMessageUtils from "GuildOfficialMessageUtils" /* 7947 */;
+import HeaderActionButton from "HeaderActionButton" /* 8093 */;
+import _modDef17994 from "module_17994" /* 17994 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 import GuildStore from "GuildStore" /* 5262 */;
-import GuildSettingsStore from "GuildSettingsStore" /* 9449 */;
+import GuildSettingsStore from "GuildSettingsStore" /* 9447 */;
 
 const require = globalThis.__r;
 
@@ -46,7 +46,7 @@ function MessagePreview(theme) {
   const items1 = [tmp.chatContainerInner, { backgroundColor: _modDef671(selectedColor).alpha(refs).hex() }];
   obj4.style = items1;
   const hexResult1 = _modDef671(selectedColor).alpha(refs).hex();
-  const items2 = [application_id(native.Avatar, { source: _modDef17935 }), ];
+  const items2 = [application_id(native.Avatar, { source: _modDef17994 }), ];
   const obj6 = { style: tmp.chatContent, children: null };
   const obj7 = { style: tmp.chatHeader, children: null };
   const obj8 = { animated: true, style: animatedStyles.textStrong, variant: "body-md/semibold", lineClamp: 1, children: null };
@@ -181,7 +181,7 @@ export default function GuildSettingsModalOfficialMessages(guildId) {
     obj2.onSelect = function onSelect(officialMessageColor) {
       _undefined2(submitting[18]).updateGuild({ officialMessageColor });
     };
-    obj.openLazy(asyncRequireImpl(19126, dependencyMap.paths), "RoleColorPicker", obj2);
+    obj.openLazy(asyncRequireImpl(19179, dependencyMap.paths), "RoleColorPicker", obj2);
   }, items5);
   const tmp14 = require("useMeasuredLayout")();
   const width = tmp14.width;

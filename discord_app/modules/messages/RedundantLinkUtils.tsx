@@ -1,6 +1,6 @@
-// === Module 8770: RedundantLinkUtils ===
+// === Module 8767: RedundantLinkUtils ===
 
-// Module 8770 (RedundantLinkUtils)
+// Module 8767 (RedundantLinkUtils)
 import findCodedLinks from "findCodedLinks" /* 6024 */;
 import EmbedUtils from "EmbedUtils" /* 6719 */;
 import EmbedConstants from "EmbedConstants" /* 6720 */;
@@ -63,7 +63,7 @@ export function isRedundantLink(target, arg1) {
       onlyLinkContent = dependencyMap;
       findCodedLinks;
     }
-    const linkedGameOrgInvitesEnabled = getLinkedGameOrgInvitesEnabled(8771);
+    const linkedGameOrgInvitesEnabled = getLinkedGameOrgInvitesEnabled(8768);
     getLinkedGameOrgInvitesEnabled = linkedGameOrgInvitesEnabled.getLinkedGameOrgInvitesEnabled;
     onlyLinkContent = "redundant_link";
     stripGameServerShareLinks = getLinkedGameOrgInvitesEnabled("redundant_link");

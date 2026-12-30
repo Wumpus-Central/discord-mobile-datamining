@@ -1,6 +1,6 @@
-// === Module 21038: guildSettingsStickerToasts ===
+// === Module 21064: guildSettingsStickerToasts ===
 
-// Module 21038 (guildSettingsStickerToasts)
+// Module 21064 (guildSettingsStickerToasts)
 import util from "util" /* 1114 */;
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 6117 */;
 import CircleInformationIcon from "CircleInformationIcon" /* 6139 */;

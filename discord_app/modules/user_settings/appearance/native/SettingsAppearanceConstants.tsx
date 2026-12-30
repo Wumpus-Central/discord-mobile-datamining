@@ -1,6 +1,6 @@
-// === Module 17921: SettingsAppearanceConstants ===
+// === Module 17980: SettingsAppearanceConstants ===
 
-// Module 17921 (SettingsAppearanceConstants)
+// Module 17980 (SettingsAppearanceConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/user_settings/appearance/native/SettingsAppearanceConstants.tsx");

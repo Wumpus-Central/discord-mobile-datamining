@@ -1,11 +1,11 @@
-// === Module 8516: SensitiveMediaGoreRedactionSettingsUtils ===
+// === Module 8513: SensitiveMediaGoreRedactionSettingsUtils ===
 
-// Module 8516 (SensitiveMediaGoreRedactionSettingsUtils)
+// Module 8513 (SensitiveMediaGoreRedactionSettingsUtils)
 import preloaded_user_settings from "preloaded_user_settings" /* 1198 */;
 import UserSettings from "UserSettings" /* 5226 */;
 import AgeVerificationUtils from "AgeVerificationUtils" /* 6053 */;
 import RegionalFeatureConfigUtils from "RegionalFeatureConfigUtils" /* 6066 */;
-import SettingsDefaultFeature from "SettingsDefaultFeature" /* 8513 */;
+import SettingsDefaultFeature from "SettingsDefaultFeature" /* 8510 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1392 */;
 

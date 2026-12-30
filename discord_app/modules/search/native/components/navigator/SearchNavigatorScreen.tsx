@@ -1,15 +1,15 @@
-// === Module 20245: SearchNavigatorScreen ===
+// === Module 20270: SearchNavigatorScreen ===
 
-// Module 20245 (SearchNavigatorScreen)
+// Module 20270 (SearchNavigatorScreen)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import useBaseAppContainerDimensionsDefault from "useBaseAppContainerDimensions" /* 5549 */;
 import Pressables from "Pressables" /* 7032 */;
 import ArrowLargeLeftIcon from "ArrowLargeLeftIcon" /* 7055 */;
-import ThemedGradientDefault from "ThemedGradient" /* 10820 */;
-import SearchScreenSearchBarDefault from "SearchScreenSearchBar" /* 19966 */;
-import SearchScreenLayoutDefault from "SearchScreenLayout" /* 19975 */;
-import useSearchLayoutInsetTopDefault from "useSearchLayoutInsetTop" /* 20246 */;
+import ThemedGradientDefault from "ThemedGradient" /* 10818 */;
+import SearchScreenSearchBarDefault from "SearchScreenSearchBar" /* 19991 */;
+import SearchScreenLayoutDefault from "SearchScreenLayout" /* 20000 */;
+import useSearchLayoutInsetTopDefault from "useSearchLayoutInsetTop" /* 20271 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -31,10 +31,10 @@ export default function SearchNavigatorScreen(navigation) {
   const searchContext = navigation.route.params.searchContext;
   const tmp = closure_8();
   importDefault = tmp;
-  const searchSuggestionsGesture = navigation(19964).useSearchSuggestionsGesture(searchContext);
+  const searchSuggestionsGesture = navigation(19989).useSearchSuggestionsGesture(searchContext);
   ({ gesture, detectorRef, suggestionsContext } = searchSuggestionsGesture);
   items = [navigation.goBack, tmp.back];
-  let obj = navigation(19964);
+  let obj = navigation(19989);
   let obj2 = { children: null };
   const memo = noop.useMemo(() => {
     const obj = { children: null };
@@ -57,8 +57,8 @@ export default function SearchNavigatorScreen(navigation) {
   items3[1] = closure_5(View, { style: tmp.tabs, children: closure_5(SearchScreenLayoutDefault, { searchContext, width: useBaseAppContainerDimensionsDefault().width }) });
   obj5.children = items3;
   obj4.children = closure_6(View, obj5);
-  obj3.children = closure_5(navigation(19198).NonCollapsableGestureDetector, obj4);
-  items1[1] = closure_5(navigation(19964).SearchSuggestionsProvider, obj3);
+  obj3.children = closure_5(navigation(19253).NonCollapsableGestureDetector, obj4);
+  items1[1] = closure_5(navigation(19989).SearchSuggestionsProvider, obj3);
   obj2.children = items1;
   return closure_6(closure_7, obj2);
 };

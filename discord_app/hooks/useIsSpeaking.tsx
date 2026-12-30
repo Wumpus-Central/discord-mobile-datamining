@@ -1,6 +1,6 @@
-// === Module 7970: useIsSpeaking ===
+// === Module 7972: useIsSpeaking ===
 
-// Module 7970 (useIsSpeaking)
+// Module 7972 (useIsSpeaking)
 import SoundboardStore from "SoundboardStore" /* 5594 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;
 import SpeakingStore from "SpeakingStore" /* 6247 */;

@@ -1,10 +1,10 @@
-// === Module 20522: useStableParticipant ===
+// === Module 20547: useStableParticipant ===
 
-// Module 20522 (useStableParticipant)
+// Module 20547 (useStableParticipant)
 import discord_common_shallowEqualDefault from "discord_common/shallowEqual" /* 558 */;
 import NicknameUtils from "NicknameUtils" /* 6022 */;
-import useAvatarDecoration from "useAvatarDecoration" /* 10136 */;
-import participantHasVideoDefault from "participantHasVideo" /* 12123 */;
+import useAvatarDecoration from "useAvatarDecoration" /* 10134 */;
+import participantHasVideoDefault from "participantHasVideo" /* 12141 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5578 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import MediaEngineStore from "MediaEngineStore" /* 2140 */;
@@ -40,7 +40,7 @@ export default function useStableParticipant(id, channelId, guildId) {
       if (null == participant) {
         const user = UserStore.getUser(id);
         if (null != user) {
-          const obj3 = { type: ParticipantTypes.USER, id, user, selfVideo: false, canRenderVideo: false, userNick: null, userAvatarDecoration: null, streamId: "String", ringing: null, hasVideo: "lte", isSelf: null };
+          const obj3 = { type: ParticipantTypes.USER, id, user, selfVideo: false, canRenderVideo: false, userNick: null, userAvatarDecoration: null, streamId: "String", ringing: null, hasVideo: "CONJURE_CHAT_PROJECT_EVENT", isSelf: null };
           id = AuthenticationStore.getId();
           obj3.userNick = NicknameUtils.getName(closure_2, closure_1, user);
           obj3.userAvatarDecoration = useAvatarDecoration.getAvatarDecoration(user, closure_2);

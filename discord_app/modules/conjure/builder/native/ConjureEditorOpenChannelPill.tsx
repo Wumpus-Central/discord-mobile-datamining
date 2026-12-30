@@ -1,12 +1,12 @@
-// === Module 19649: ConjureEditorOpenChannelPill ===
+// === Module 19687: ConjureEditorOpenChannelPill ===
 
-// Module 19649 (ConjureEditorOpenChannelPill)
+// Module 19687 (ConjureEditorOpenChannelPill)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import Text_Text from "Text/Text" /* 5926 */;
-import ArrowAngleRightUpIcon from "ArrowAngleRightUpIcon" /* 9283 */;
-import AnimatedPressableOpacityDefault from "AnimatedPressableOpacity" /* 15222 */;
+import ArrowAngleRightUpIcon from "ArrowAngleRightUpIcon" /* 9280 */;
+import AnimatedPressableOpacityDefault from "AnimatedPressableOpacity" /* 15292 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -28,26 +28,32 @@ export default function ConjureEditorOpenChannelPill(inline) {
   if (flag === undefined) {
     flag = false;
   }
-  const tmp = closure_6();
-  const intl = util.intl;
-  const stringResult = intl.string(_modDef4499.BNaTA3);
-  items = [tmp.pill, ];
+  ({ label, IconComponent } = inline);
+  if (IconComponent === undefined) {
+    IconComponent = ArrowAngleRightUpIcon.ArrowAngleRightUpIcon;
+  }
+  const tmp3 = closure_6();
+  if (label == null) {
+    const intl = util.intl;
+    label = intl.string(_modDef4499.BNaTA3);
+  }
+  items = [tmp3.pill, ];
   let pillInline = flag;
   if (flag) {
-    pillInline = tmp.pillInline;
+    pillInline = tmp3.pillInline;
   }
-  const obj = { style: items, onPress: inline.onPress, accessibilityRole: "button", accessibilityLabel: stringResult, children: null };
+  const obj = { style: items, onPress: inline.onPress, accessibilityRole: "button", accessibilityLabel: label, children: null };
   items[1] = pillInline;
   const obj2 = { importantForAccessibility: "no-hide-descendants", accessibilityElementsHidden: true, children: null };
-  const tmp7 = AnimatedPressableOpacityDefault;
-  obj2.children = React4(ArrowAngleRightUpIcon.ArrowAngleRightUpIcon, { size: "xs", color: nativeDefault.colors.INTERACTIVE_ICON_DEFAULT });
-  const items1 = [React4(View, obj2), React4(Text_Text.Text, { variant: "body-sm/semibold", color: "text-default", lineClamp: 1, maxFontSizeMultiplier: 2, children: stringResult })];
+  const tmp10 = AnimatedPressableOpacityDefault;
+  obj2.children = React4(IconComponent, { size: "xs", color: nativeDefault.colors.INTERACTIVE_ICON_DEFAULT });
+  const items1 = [React4(View, obj2), React4(Text_Text.Text, { variant: "body-sm/semibold", color: "text-default", lineClamp: 1, maxFontSizeMultiplier: 2, children: label })];
   obj.children = items1;
-  const tmp6Result = hasOwnProperty(tmp7, obj);
-  let tmp8Result = tmp6Result;
+  const tmp7Result = hasOwnProperty(tmp10, obj);
+  let tmp11Result = tmp7Result;
   if (!flag) {
-    const obj4 = { style: tmp.row, children: tmp6Result };
-    tmp8Result = React4(View, obj4);
+    const obj4 = { style: tmp3.row, children: tmp7Result };
+    tmp11Result = React4(View, obj4);
   }
-  return tmp8Result;
+  return tmp11Result;
 };

@@ -1,6 +1,6 @@
-// === Module 16542: AutoclippingDefaultOverrideExperiment ===
+// === Module 16605: AutoclippingDefaultOverrideExperiment ===
 
-// Module 16542 (AutoclippingDefaultOverrideExperiment)
+// Module 16605 (AutoclippingDefaultOverrideExperiment)
 import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 

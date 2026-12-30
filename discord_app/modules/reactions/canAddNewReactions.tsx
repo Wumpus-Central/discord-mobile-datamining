@@ -1,6 +1,6 @@
-// === Module 8658: canAddNewReactions ===
+// === Module 8655: canAddNewReactions ===
 
-// Module 8658 (canAddNewReactions)
+// Module 8655 (canAddNewReactions)
 import GuildVerificationStore from "GuildVerificationStore" /* 6242 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
 

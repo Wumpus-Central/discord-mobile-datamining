@@ -1,9 +1,9 @@
-// === Module 8807: useAndroidAndLegacyIOSPremiumDiscountOffer ===
+// === Module 8804: useAndroidAndLegacyIOSPremiumDiscountOffer ===
 
-// Module 8807 (useAndroidAndLegacyIOSPremiumDiscountOffer)
+// Module 8804 (useAndroidAndLegacyIOSPremiumDiscountOffer)
 import useStateFromStores from "useStateFromStores" /* 563 */;
-import ProductIds from "ProductIds" /* 8796 */;
-import useDiscountOfferDefault from "useDiscountOffer" /* 8808 */;
+import ProductIds from "ProductIds" /* 8793 */;
+import useDiscountOfferDefault from "useDiscountOffer" /* 8805 */;
 import IAPStore from "IAPStore" /* 6205 */;
 
 require = fn;

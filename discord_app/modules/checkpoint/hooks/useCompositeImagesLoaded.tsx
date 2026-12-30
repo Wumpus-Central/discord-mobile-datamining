@@ -1,10 +1,10 @@
-// === Module 13207: useCompositeImagesLoaded ===
+// === Module 13225: useCompositeImagesLoaded ===
 
-// Module 13207 (useCompositeImagesLoaded)
+// Module 13225 (useCompositeImagesLoaded)
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
-let closure_2 = fn(13198).CHECKPOINT_COMPOSITE_LOAD_DEADLINE_MS;
+let closure_2 = fn(13216).CHECKPOINT_COMPOSITE_LOAD_DEADLINE_MS;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/checkpoint/hooks/useCompositeImagesLoaded.tsx");
 

@@ -1,6 +1,6 @@
-// === Module 8812: UserDiscountOfferRecord ===
+// === Module 8809: UserDiscountOfferRecord ===
 
-// Module 8812 (UserDiscountOfferRecord)
+// Module 8809 (UserDiscountOfferRecord)
 import OfferDateUtils from "OfferDateUtils" /* 6228 */;
 import Record from "Record" /* 1412 */;
 import DiscountRecord from "DiscountRecord" /* 6223 */;

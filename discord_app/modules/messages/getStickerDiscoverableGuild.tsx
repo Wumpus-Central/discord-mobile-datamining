@@ -1,9 +1,9 @@
-// === Module 11682: getStickerDiscoverableGuild ===
+// === Module 11700: getStickerDiscoverableGuild ===
 
-// Module 11682 (getStickerDiscoverableGuild)
+// Module 11700 (getStickerDiscoverableGuild)
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;
-import GuildDiscoveryUtils from "GuildDiscoveryUtils" /* 9206 */;
+import GuildDiscoveryUtils from "GuildDiscoveryUtils" /* 9203 */;
 import size from "module_2" /* 2 */;
 
 const Endpoints = Constants.Endpoints;

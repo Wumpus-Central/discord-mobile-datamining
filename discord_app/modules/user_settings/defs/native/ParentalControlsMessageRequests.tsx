@@ -1,19 +1,19 @@
-// === Module 18649: ParentalControlsMessageRequests ===
+// === Module 18704: ParentalControlsMessageRequests ===
 
-// Module 18649 (ParentalControlsMessageRequests)
+// Module 18704 (ParentalControlsMessageRequests)
 import util from "util" /* 1114 */;
 import _modDef2935 from "module_2935" /* 2935 */;
 import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 6063 */;
-import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8210 */;
-import useSelectedTeen from "useSelectedTeen" /* 8585 */;
-import useParentalControlSettings from "useParentalControlSettings" /* 17391 */;
-import ParentalControlledUserSettings from "ParentalControlledUserSettings" /* 17392 */;
-import FamilyCenterSaveErrorUtils from "FamilyCenterSaveErrorUtils" /* 17396 */;
-import DefaultDMSettingsExperiment from "DefaultDMSettingsExperiment" /* 18635 */;
-import FamilyCenterStore from "FamilyCenterStore" /* 8519 */;
+import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8207 */;
+import useSelectedTeen from "useSelectedTeen" /* 8582 */;
+import useParentalControlSettings from "useParentalControlSettings" /* 17452 */;
+import ParentalControlledUserSettings from "ParentalControlledUserSettings" /* 17453 */;
+import FamilyCenterSaveErrorUtils from "FamilyCenterSaveErrorUtils" /* 17457 */;
+import DefaultDMSettingsExperiment from "DefaultDMSettingsExperiment" /* 18690 */;
+import FamilyCenterStore from "FamilyCenterStore" /* 8516 */;
 
 require = fn;
-const SettingBuilders = fn(12393);
+const SettingBuilders = fn(12411);
 const toggle = SettingBuilders.createToggle({
   useTitle() {
     const intl = util.intl;
@@ -23,7 +23,7 @@ const toggle = SettingBuilders.createToggle({
     const intl = util.intl;
     return intl.string(_modDef2935["7aYkh1"]);
   },
-  parent: fn(8661).MobileUserSettings.FAMILY_CENTER_PARENTAL_CONTROLS_SETTINGS,
+  parent: fn(8658).MobileUserSettings.FAMILY_CENTER_PARENTAL_CONTROLS_SETTINGS,
   useValue() {
     const defaultGuildsRestricted = useParentalControlSettings.useDefaultGuildsRestricted();
     const selectedTeenId = useSelectedTeen.useSelectedTeenId();

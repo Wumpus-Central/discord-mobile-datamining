@@ -1,6 +1,6 @@
-// === Module 9533: DisplayableCode ===
+// === Module 9531: DisplayableCode ===
 
-// Module 9533 (DisplayableCode)
+// Module 9531 (DisplayableCode)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/packages/libdave/package/src/DisplayableCode.ts");

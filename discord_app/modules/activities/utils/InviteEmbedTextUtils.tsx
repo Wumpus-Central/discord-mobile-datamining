@@ -1,6 +1,6 @@
-// === Module 15434: InviteEmbedTextUtils ===
+// === Module 15509: InviteEmbedTextUtils ===
 
-// Module 15434 (InviteEmbedTextUtils)
+// Module 15509 (InviteEmbedTextUtils)
 import util from "util" /* 1114 */;
 import _modDef3587 from "module_3587" /* 3587 */;
 import NicknameUtils from "NicknameUtils" /* 6022 */;

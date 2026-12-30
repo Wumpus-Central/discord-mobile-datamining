@@ -1,15 +1,15 @@
-// === Module 19092: WaterwheelsDiscoverHeader ===
+// === Module 19145: WaterwheelsDiscoverHeader ===
 
-// Module 19092 (WaterwheelsDiscoverHeader)
+// Module 19145 (WaterwheelsDiscoverHeader)
 import nativeDefault from "native" /* 575 */;
 import _modDef2773 from "module_2773" /* 2773 */;
 import HapticUtils from "HapticUtils" /* 5837 */;
 import FastImageDefault from "FastImage" /* 6122 */;
-import GameControllerIcon from "GameControllerIcon" /* 8101 */;
-import useGameRecordsDefault from "useGameRecords" /* 15466 */;
-import openWaterwheelsInterestPickerDefault from "openWaterwheelsInterestPicker" /* 19093 */;
+import GameControllerIcon from "GameControllerIcon" /* 8098 */;
+import useGameRecordsDefault from "useGameRecords" /* 15541 */;
+import openWaterwheelsInterestPickerDefault from "openWaterwheelsInterestPicker" /* 19146 */;
 import noop from "module_19" /* 19 */;
-import InterestPickerSessionStore from "InterestPickerSessionStore" /* 9191 */;
+import InterestPickerSessionStore from "InterestPickerSessionStore" /* 9188 */;
 
 const require = globalThis.__r;
 
@@ -89,9 +89,9 @@ export default function WaterwheelsDiscoverHeader(status) {
     let obj4 = { variant: "secondary", size: "sm", accessibilityLabel: null, icon: null, onPress: null };
     const intl2 = tmp(1114).intl;
     obj4.accessibilityLabel = intl2.string(tmp4(2773).SCFT8N);
-    obj4.icon = closure_7(tmp(8101).GameControllerIcon, { size: "sm" });
+    obj4.icon = closure_7(tmp(8098).GameControllerIcon, { size: "sm" });
     obj4.onPress = openPicker;
-    tmp13Result = closure_7(tmp(8276).IconButton, obj4);
+    tmp13Result = closure_7(tmp(8273).IconButton, obj4);
     tmp8 = closure_7;
   } else {
     let obj5 = { style: tmp3.picks, accessibilityRole: "button", accessibilityLabel: null, accessibilityValue: null, onPress: null, children: null };

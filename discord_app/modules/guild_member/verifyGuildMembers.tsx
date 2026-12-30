@@ -1,10 +1,10 @@
-// === Module 11904: verifyGuildMembers ===
+// === Module 11922: verifyGuildMembers ===
 
-// Module 11904 (verifyGuildMembers)
+// Module 11922 (verifyGuildMembers)
 import BackoffDefault from "Backoff" /* 559 */;
 import FlagUtils from "FlagUtils" /* 1410 */;
 import GuildActionCreatorsDefault from "GuildActionCreators" /* 6801 */;
-import createMessage from "createMessage" /* 11218 */;
+import createMessage from "createMessage" /* 11237 */;
 import _slicedToArray from "module_32" /* 32 */;
 import GatewayConnectionStore from "GatewayConnectionStore" /* 5981 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;

@@ -1,6 +1,6 @@
-// === Module 12030: parseReactionPermissions ===
+// === Module 12048: parseReactionPermissions ===
 
-// Module 12030 (parseReactionPermissions)
+// Module 12048 (parseReactionPermissions)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/messages/parseReactionPermissions.tsx");

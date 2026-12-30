@@ -1,15 +1,15 @@
-// === Module 17625: BountyVideo ===
+// === Module 17684: BountyVideo ===
 
-// Module 17625 (BountyVideo)
+// Module 17684 (BountyVideo)
 import nativeDefault from "native" /* 575 */;
 import timing_timing from "timing/timing" /* 5952 */;
 import LinearGradientDefault from "LinearGradient" /* 5953 */;
 import timingPresets from "timingPresets" /* 6862 */;
-import AssetUtils from "AssetUtils" /* 10048 */;
-import BountiesModalProgress from "BountiesModalProgress" /* 17626 */;
-import pickBountyVideoRendition from "pickBountyVideoRendition" /* 17627 */;
-import BountiesModalAdvertiserCtaDefault from "BountiesModalAdvertiserCta" /* 17643 */;
-import BountiesModalTimerDefault from "BountiesModalTimer" /* 17646 */;
+import AssetUtils from "AssetUtils" /* 10046 */;
+import BountiesModalProgress from "BountiesModalProgress" /* 17685 */;
+import pickBountyVideoRendition from "pickBountyVideoRendition" /* 17686 */;
+import BountiesModalAdvertiserCtaDefault from "BountiesModalAdvertiserCta" /* 17702 */;
+import BountiesModalTimerDefault from "BountiesModalTimer" /* 17705 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import module_1662 from "module_1662" /* 1662 */;
@@ -21,7 +21,7 @@ const BountiesModalProgressDefault = BountiesModalProgress;
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, StyleSheet: closure_6, ActivityIndicator: metroImportDefault, Pressable: closure_8 } = get_ActivityIndicator);
-const BountiesModalConstants = fn(17604);
+const BountiesModalConstants = fn(17663);
 ({ getBountyVideoEndPeekClipHeight: closure_9, getBountyVideoEndPeekScale: closure_10 } = BountiesModalConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12, Fragment: map1 } = jsxProd);
@@ -375,17 +375,17 @@ export function BountyVideo(handleVideoProgress) {
     obj7.source = obj8;
     let prop3;
     if (flag2) {
-      prop3 = tmp7(17640).SOFT_CAP_PRELOAD_MAX_BITRATE;
+      prop3 = tmp7(17699).SOFT_CAP_PRELOAD_MAX_BITRATE;
     }
     obj7.maxBitRate = prop3;
     let prop4;
     if (flag2) {
-      prop4 = tmp7(17640).SOFT_CAP_PRELOAD_BUFFER_CONFIG;
+      prop4 = tmp7(17699).SOFT_CAP_PRELOAD_BUFFER_CONFIG;
     }
     obj7.bufferConfig = prop4;
     let prop5;
     if (flag2) {
-      prop5 = tmp7(17640).SOFT_CAP_PRELOAD_FORWARD_BUFFER_SEC;
+      prop5 = tmp7(17699).SOFT_CAP_PRELOAD_FORWARD_BUFFER_SEC;
     }
     obj7.preferredForwardBufferDuration = prop5;
     obj7.initialProgress = initialProgress;
@@ -411,7 +411,7 @@ export function BountyVideo(handleVideoProgress) {
     obj7.hideControls = isEndCardVisible;
     obj7.repeat = repeat;
     obj7.onPlayerStateChange = onPlayerStateChange;
-    tmp60Result = tmp60(tmp7(17628).AdVideoPlayer, obj7);
+    tmp60Result = tmp60(tmp7(17687).AdVideoPlayer, obj7);
   }
   const items15 = [tmp60Result, , , , , , ];
   if (null != memo1) {
@@ -463,8 +463,8 @@ export function BountyVideo(handleVideoProgress) {
     }
     obj16.enabled = isActive;
     obj16.isEndCardVisible = isEndCardVisible;
-    isScrollIndicatorEnabled = tmp60(tmp11(17641), obj16);
-    const tmp11Result = tmp11(17641);
+    isScrollIndicatorEnabled = tmp60(tmp11(17700), obj16);
+    const tmp11Result = tmp11(17700);
   }
   items15[5] = isScrollIndicatorEnabled;
   const obj17 = { style: null, pointerEvents: "box-none", children: null };

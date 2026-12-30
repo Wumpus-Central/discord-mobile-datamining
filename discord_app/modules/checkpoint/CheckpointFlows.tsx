@@ -1,10 +1,10 @@
-// === Module 13189: CheckpointFlows ===
+// === Module 13207: CheckpointFlows ===
 
-// Module 13189 (CheckpointFlows)
+// Module 13207 (CheckpointFlows)
 import CheckpointNavigation from "CheckpointNavigation" /* 6709 */;
 import CheckpointStatsUtils from "CheckpointStatsUtils" /* 6710 */;
-import CheckpointSharedDataFlow from "CheckpointSharedDataFlow" /* 13190 */;
-import CheckpointNoSharedDataFlow from "CheckpointNoSharedDataFlow" /* 13191 */;
+import CheckpointSharedDataFlow from "CheckpointSharedDataFlow" /* 13208 */;
+import CheckpointNoSharedDataFlow from "CheckpointNoSharedDataFlow" /* 13209 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -20,9 +20,9 @@ function getAdjacentCheckpointRoute(arg0) {
     isCharacterCreatorEnabled = true;
   }
   if (flow === require("CheckpointNavigation").CheckpointFlow.SHARED_DATA) {
-    let prop = tmp2(13190).CHECKPOINT_SHARED_DATA_FLOW;
+    let prop = tmp2(13208).CHECKPOINT_SHARED_DATA_FLOW;
   } else {
-    prop = tmp2(13191).CHECKPOINT_NO_SHARED_DATA_FLOW;
+    prop = tmp2(13209).CHECKPOINT_NO_SHARED_DATA_FLOW;
   }
   const found = prop.filter((item) => {
     if (item === CheckpointNavigation.CheckpointRoute.SHARE) {

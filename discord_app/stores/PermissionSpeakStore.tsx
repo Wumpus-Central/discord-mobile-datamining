@@ -1,6 +1,6 @@
-// === Module 16252: PermissionSpeakStore ===
+// === Module 16315: PermissionSpeakStore ===
 
-// Module 16252 (PermissionSpeakStore)
+// Module 16315 (PermissionSpeakStore)
 import initializeDefault from "initialize" /* 504 */;
 import Storage2 from "Storage" /* 510 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;

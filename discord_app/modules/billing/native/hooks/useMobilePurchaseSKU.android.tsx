@@ -1,6 +1,6 @@
-// === Module 10766: useMobilePurchaseSKU ===
+// === Module 10764: useMobilePurchaseSKU ===
 
-// Module 10766 (useMobilePurchaseSKU)
+// Module 10764 (useMobilePurchaseSKU)
 import LoggerDefault from "Logger" /* 3 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;

@@ -1,6 +1,6 @@
-// === Module 9218: MediaModalOverlayHeaderWrapper ===
+// === Module 9215: MediaModalOverlayHeaderWrapper ===
 
-// Module 9218 (MediaModalOverlayHeaderWrapper)
+// Module 9215 (MediaModalOverlayHeaderWrapper)
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
 import NavigatorConstants from "NavigatorConstants" /* 7109 */;
 import noop from "module_19" /* 19 */;

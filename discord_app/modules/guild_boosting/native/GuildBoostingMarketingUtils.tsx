@@ -1,18 +1,18 @@
-// === Module 14041: GuildBoostingMarketingUtils ===
+// === Module 14059: GuildBoostingMarketingUtils ===
 
-// Module 14041 (GuildBoostingMarketingUtils)
+// Module 14059 (GuildBoostingMarketingUtils)
 import PremiumConstants from "PremiumConstants" /* 1394 */;
 import StageIcon from "StageIcon" /* 6988 */;
-import ShieldUserIcon from "ShieldUserIcon" /* 9432 */;
-import ReactionIcon from "ReactionIcon" /* 9725 */;
-import StarIcon from "StarIcon" /* 10088 */;
-import UploadIcon from "UploadIcon" /* 10340 */;
-import StickerIcon from "StickerIcon" /* 11405 */;
-import GifIcon from "GifIcon" /* 11655 */;
-import SoundboardIcon from "SoundboardIcon" /* 14042 */;
-import HeadphonesIcon from "HeadphonesIcon" /* 14044 */;
-import ScreenArrowIcon from "ScreenArrowIcon" /* 14046 */;
-import ImagesIcon from "ImagesIcon" /* 14047 */;
+import ShieldUserIcon from "ShieldUserIcon" /* 9430 */;
+import ReactionIcon from "ReactionIcon" /* 9723 */;
+import StarIcon from "StarIcon" /* 10086 */;
+import UploadIcon from "UploadIcon" /* 10338 */;
+import StickerIcon from "StickerIcon" /* 11423 */;
+import GifIcon from "GifIcon" /* 11673 */;
+import SoundboardIcon from "SoundboardIcon" /* 14060 */;
+import HeadphonesIcon from "HeadphonesIcon" /* 14062 */;
+import ScreenArrowIcon from "ScreenArrowIcon" /* 14064 */;
+import ImagesIcon from "ImagesIcon" /* 14065 */;
 import size from "module_2" /* 2 */;
 
 const PerkIcons = PremiumConstants.PerkIcons;

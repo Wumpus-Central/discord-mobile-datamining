@@ -1,9 +1,9 @@
-// === Module 8657: canReactToMessage ===
+// === Module 8654: canReactToMessage ===
 
-// Module 8657 (canReactToMessage)
+// Module 8654 (canReactToMessage)
 import FlagUtils from "FlagUtils" /* 1410 */;
 import CommunicationDisabledUtils from "CommunicationDisabledUtils" /* 5318 */;
-import canAddNewReactionsDefault from "canAddNewReactions" /* 8658 */;
+import canAddNewReactionsDefault from "canAddNewReactions" /* 8655 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
 import GuildVerificationStore from "GuildVerificationStore" /* 6242 */;
 import PermissionStore from "PermissionStore" /* 5330 */;

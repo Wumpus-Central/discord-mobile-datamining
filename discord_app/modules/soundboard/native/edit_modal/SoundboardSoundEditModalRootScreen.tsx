@@ -1,8 +1,8 @@
-// === Module 21050: SoundboardSoundEditModalRootScreen ===
+// === Module 21076: SoundboardSoundEditModalRootScreen ===
 
-// Module 21050 (SoundboardSoundEditModalRootScreen)
+// Module 21076 (SoundboardSoundEditModalRootScreen)
 import nativeDefault from "native" /* 575 */;
-import openEmojiPickerActionSheet from "openEmojiPickerActionSheet" /* 11978 */;
+import openEmojiPickerActionSheet from "openEmojiPickerActionSheet" /* 11996 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -254,7 +254,7 @@ export default function SoundboardSoundEditModalRootScreen(localSource) {
                 obj5.localSource = tmp77;
                 obj5.durationMs = first4;
                 obj5.trim = first5;
-                ref.current = emojiId(21045).createSoundboardSound(obj5);
+                ref.current = emojiId(21071).createSoundboardSound(obj5);
                 v4 = 3;
                 c7 = 1;
                 const obj8 = { value: ref.current, done: false };
@@ -273,7 +273,7 @@ export default function SoundboardSoundEditModalRootScreen(localSource) {
                 obj9.emojiName = emojiName;
                 v4 = 4;
                 c7 = 1;
-                const obj10 = { value: emojiId(12372).updateSound(obj9), done: false };
+                const obj10 = { value: emojiId(12390).updateSound(obj9), done: false };
                 return obj10;
               }
             }

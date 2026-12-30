@@ -1,6 +1,6 @@
-// === Module 17854: useRestorePurchases ===
+// === Module 17913: useRestorePurchases ===
 
-// Module 17854 (useRestorePurchases)
+// Module 17913 (useRestorePurchases)
 import LoggerDefault from "Logger" /* 3 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;

@@ -1,10 +1,10 @@
-// === Module 9837: announcement_modal_variant_1_properties ===
+// === Module 9835: announcement_modal_variant_1_properties ===
 
-// Module 9837 (announcement_modal_variant_1_properties)
+// Module 9835 (announcement_modal_variant_1_properties)
 import _mod1199 from "module_1199" /* 1199 */;
-import localized_string from "localized_string" /* 9838 */;
-import help_article from "help_article" /* 9839 */;
-import cta_button from "cta_button" /* 9840 */;
+import localized_string from "localized_string" /* 9836 */;
+import help_article from "help_article" /* 9837 */;
+import cta_button from "cta_button" /* 9838 */;
 import _slicedToArray from "module_32" /* 32 */;
 
 require = fn;

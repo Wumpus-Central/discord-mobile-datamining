@@ -1,10 +1,10 @@
-// === Module 13537: CustomTypingIndicatorAnnounceActionSheet ===
+// === Module 13555: CustomTypingIndicatorAnnounceActionSheet ===
 
-// Module 13537 (CustomTypingIndicatorAnnounceActionSheet)
+// Module 13555 (CustomTypingIndicatorAnnounceActionSheet)
 import nativeDefault from "native" /* 575 */;
 import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 5231 */;
 import dismissible_content from "dismissible_content" /* 5234 */;
-import openUserSettings from "openUserSettings" /* 8444 */;
+import openUserSettings from "openUserSettings" /* 8441 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

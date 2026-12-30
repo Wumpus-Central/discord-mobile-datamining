@@ -1,12 +1,12 @@
-// === Module 13579: AppLauncherOnboardingLayer ===
+// === Module 13597: AppLauncherOnboardingLayer ===
 
-// Module 13579 (AppLauncherOnboardingLayer)
+// Module 13597 (AppLauncherOnboardingLayer)
 import nativeDefault from "native" /* 575 */;
-import AppLauncherOnboardingBannerDefault from "AppLauncherOnboardingBanner" /* 13580 */;
+import AppLauncherOnboardingBannerDefault from "AppLauncherOnboardingBanner" /* 13598 */;
 import noop from "module_19" /* 19 */;
 
 const View = fn(17).View;
-let closure_3 = fn(10141).useBestActiveChatInputContainerHeight;
+let closure_3 = fn(10139).useBestActiveChatInputContainerHeight;
 const jsx = fn(21).jsx;
 const createStyles = fn(5398);
 let obj = { container: null };

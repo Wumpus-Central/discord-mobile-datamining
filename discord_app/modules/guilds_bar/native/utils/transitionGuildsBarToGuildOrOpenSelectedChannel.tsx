@@ -1,10 +1,10 @@
-// === Module 15776: transitionGuildsBarToGuildOrOpenSelectedChannel ===
+// === Module 15853: transitionGuildsBarToGuildOrOpenSelectedChannel ===
 
-// Module 15776 (transitionGuildsBarToGuildOrOpenSelectedChannel)
+// Module 15853 (transitionGuildsBarToGuildOrOpenSelectedChannel)
 import NavigationRouteUtils from "NavigationRouteUtils" /* 5543 */;
 import RootNavigationRef from "RootNavigationRef" /* 5544 */;
 import transitionToChannel from "transitionToChannel" /* 5966 */;
-import transitionToGuild from "transitionToGuild" /* 9207 */;
+import transitionToGuild from "transitionToGuild" /* 9204 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5768 */;
 

@@ -1,21 +1,21 @@
-// === Module 9097: UserProfileAnalyticsUtils ===
+// === Module 9094: UserProfileAnalyticsUtils ===
 
-// Module 9097 (UserProfileAnalyticsUtils)
+// Module 9094 (UserProfileAnalyticsUtils)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import AvatarUtils from "AvatarUtils" /* 1419 */;
 import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5786 */;
 import ActivityTypes from "ActivityTypes" /* 5788 */;
-import useDisplayProfile from "useDisplayProfile" /* 9001 */;
-import UserProfilePerformanceAnalyticsExperiment from "UserProfilePerformanceAnalyticsExperiment" /* 9104 */;
-import BadgeDirectoryStore from "BadgeDirectoryStore" /* 9098 */;
+import useDisplayProfile from "useDisplayProfile" /* 8998 */;
+import UserProfilePerformanceAnalyticsExperiment from "UserProfilePerformanceAnalyticsExperiment" /* 9101 */;
+import BadgeDirectoryStore from "BadgeDirectoryStore" /* 9095 */;
 import AuthorizedAppsStore from "AuthorizedAppsStore" /* 7775 */;
-import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8819 */;
+import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8816 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5987 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
 import PresenceStore from "PresenceStore" /* 5787 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
 import UserStore from "UserStore" /* 1392 */;
-import UserProfileStore from "UserProfileStore" /* 8029 */;
+import UserProfileStore from "UserProfileStore" /* 8041 */;
 
 require = fn;
 function getProfileProperties(guildMemberProfile) {
@@ -262,7 +262,7 @@ function trackUserProfileAction(dependencyMap) {
   obj.track(AnalyticEvents.USER_PROFILE_ACTION, obj2);
 }
 const FetchState = fn(7775).FetchState;
-const constants = fn(8982).TrackUserProfileProperties;
+const constants = fn(8979).TrackUserProfileProperties;
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const StatusTypes = fn(1082).StatusTypes;
 const size = fn(2);

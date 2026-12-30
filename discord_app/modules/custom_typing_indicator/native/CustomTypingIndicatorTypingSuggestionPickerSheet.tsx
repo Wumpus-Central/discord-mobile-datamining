@@ -1,6 +1,6 @@
-// === Module 18015: CustomTypingIndicatorTypingSuggestionPickerSheet ===
+// === Module 18074: CustomTypingIndicatorTypingSuggestionPickerSheet ===
 
-// Module 18015 (CustomTypingIndicatorTypingSuggestionPickerSheet)
+// Module 18074 (CustomTypingIndicatorTypingSuggestionPickerSheet)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import _modDef4501 from "module_4501" /* 4501 */;
@@ -8,7 +8,7 @@ import TableRadioGroup from "TableRadioGroup" /* 7112 */;
 import TableRadioRow from "TableRadioRow" /* 7115 */;
 import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7818 */;
 import ActionSheet from "ActionSheet" /* 7877 */;
-import CustomTypingIndicatorUtils from "CustomTypingIndicatorUtils" /* 13533 */;
+import CustomTypingIndicatorUtils from "CustomTypingIndicatorUtils" /* 13551 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

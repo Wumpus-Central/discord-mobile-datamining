@@ -1,6 +1,6 @@
-// === Module 16944: resolveGameForProfile ===
+// === Module 17007: resolveGameForProfile ===
 
-// Module 16944 (resolveGameForProfile)
+// Module 17007 (resolveGameForProfile)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
 import GameStore from "GameStore" /* 2149 */;

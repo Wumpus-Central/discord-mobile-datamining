@@ -1,6 +1,6 @@
-// === Module 19646: ConjurePreviewPresenceChip ===
+// === Module 19684: ConjurePreviewPresenceChip ===
 
-// Module 19646 (ConjurePreviewPresenceChip)
+// Module 19684 (ConjurePreviewPresenceChip)
 import nativeDefault from "native" /* 575 */;
 import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5978 */;
 import noop from "module_19" /* 19 */;

@@ -1,6 +1,6 @@
-// === Module 11579: PremiumExpressionPickerSearchUpsell ===
+// === Module 11597: PremiumExpressionPickerSearchUpsell ===
 
-// Module 11579 (PremiumExpressionPickerSearchUpsell)
+// Module 11597 (PremiumExpressionPickerSearchUpsell)
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import Pressables from "Pressables" /* 7032 */;

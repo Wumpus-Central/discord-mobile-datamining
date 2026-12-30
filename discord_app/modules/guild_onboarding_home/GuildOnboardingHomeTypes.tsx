@@ -1,6 +1,6 @@
-// === Module 7938: GuildOnboardingHomeTypes ===
+// === Module 7940: GuildOnboardingHomeTypes ===
 
-// Module 7938 (GuildOnboardingHomeTypes)
+// Module 7940 (GuildOnboardingHomeTypes)
 import GlobalUtils from "GlobalUtils" /* 1258 */;
 import PermissionUtilsAll from "PermissionUtils" /* 5335 */;
 import ChannelStore from "ChannelStore" /* 5250 */;

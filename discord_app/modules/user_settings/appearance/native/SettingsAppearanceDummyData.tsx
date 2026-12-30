@@ -1,21 +1,21 @@
-// === Module 17930: SettingsAppearanceDummyData ===
+// === Module 17989: SettingsAppearanceDummyData ===
 
-// Module 17930 (SettingsAppearanceDummyData)
+// Module 17989 (SettingsAppearanceDummyData)
 import Constants from "Constants" /* 1071 */;
 import util from "util" /* 1114 */;
-import _modDef15903 from "module_15903" /* 15903 */;
-import _modDef15948 from "module_15948" /* 15948 */;
-import _modDef17931 from "module_17931" /* 17931 */;
-import _modDef17932 from "module_17932" /* 17932 */;
-import _modDef17933 from "module_17933" /* 17933 */;
-import _modDef17934 from "module_17934" /* 17934 */;
-import _modDef17935 from "module_17935" /* 17935 */;
-import _modDef17936 from "module_17936" /* 17936 */;
-import _modDef17937 from "module_17937" /* 17937 */;
-import _modDef17938 from "module_17938" /* 17938 */;
-import _modDef17939 from "module_17939" /* 17939 */;
-import _modDef17940 from "module_17940" /* 17940 */;
-import _modDef17941 from "module_17941" /* 17941 */;
+import _modDef15980 from "module_15980" /* 15980 */;
+import _modDef16025 from "module_16025" /* 16025 */;
+import _modDef17990 from "module_17990" /* 17990 */;
+import _modDef17991 from "module_17991" /* 17991 */;
+import _modDef17992 from "module_17992" /* 17992 */;
+import _modDef17993 from "module_17993" /* 17993 */;
+import _modDef17994 from "module_17994" /* 17994 */;
+import _modDef17995 from "module_17995" /* 17995 */;
+import _modDef17996 from "module_17996" /* 17996 */;
+import _modDef17997 from "module_17997" /* 17997 */;
+import _modDef17998 from "module_17998" /* 17998 */;
+import _modDef17999 from "module_17999" /* 17999 */;
+import _modDef18000 from "module_18000" /* 18000 */;
 import size from "module_2" /* 2 */;
 
 const StatusTypes = Constants.StatusTypes;
@@ -29,8 +29,8 @@ export default function _default() {
   obj2.title = intl.string(util.t.B6GPzA);
   const intl2 = util.intl;
   obj2.subtitle = intl2.string(util.t["Tnrh/k"]);
-  obj2.image = _modDef17931;
-  const items1 = [_modDef17932, _modDef17933, _modDef17934, _modDef17935, _modDef17936];
+  obj2.image = _modDef17990;
+  const items1 = [_modDef17991, _modDef17992, _modDef17993, _modDef17994, _modDef17995];
   obj2.avatars = items1;
   const items2 = [obj2, ];
   const obj3 = { title: null, subtitle: null, kind: "voice-chat", image: null };
@@ -38,7 +38,7 @@ export default function _default() {
   obj3.title = intl3.string(util.t.YAgqmE);
   const intl4 = util.intl;
   obj3.subtitle = intl4.string(util.t["9YJgal"]);
-  obj3.image = _modDef17937;
+  obj3.image = _modDef17996;
   items2[1] = obj3;
   obj.cards = items2;
   items[1] = obj;
@@ -49,7 +49,7 @@ export default function _default() {
   obj4.title = intl6.string(util.t["mK5Zd+"]);
   const intl7 = util.intl;
   obj4.preview = intl7.string(util.t.cvvVUV);
-  obj4.avatar1 = _modDef17938;
+  obj4.avatar1 = _modDef17997;
   items[2] = obj4;
   const obj5 = { id: "4", kind: "channel-row", timestamp: null, title: null, preview: null, isUnread: true, avatar1: null, avatar2: null };
   const intl8 = util.intl;
@@ -58,8 +58,8 @@ export default function _default() {
   obj5.title = intl9.string(util.t.FpJH9k);
   const intl10 = util.intl;
   obj5.preview = intl10.string(util.t.F1WIrQ);
-  obj5.avatar1 = _modDef17939;
-  obj5.avatar2 = _modDef17940;
+  obj5.avatar1 = _modDef17998;
+  obj5.avatar2 = _modDef17999;
   items[3] = obj5;
   const obj6 = { id: "5", kind: "channel-row", timestamp: null, title: null, preview: null, avatar1: null, status: null };
   const intl11 = util.intl;
@@ -68,7 +68,7 @@ export default function _default() {
   obj6.title = intl12.string(util.t.PHbyD7);
   const intl13 = util.intl;
   obj6.preview = intl13.string(util.t.GSuP1s);
-  obj6.avatar1 = _modDef15948;
+  obj6.avatar1 = _modDef16025;
   obj6.status = StatusTypes.IDLE;
   items[4] = obj6;
   const obj7 = { id: "7", kind: "channel-row", timestamp: null, title: null, preview: null, avatar1: null, avatar2: null };
@@ -78,8 +78,8 @@ export default function _default() {
   obj7.title = intl15.string(util.t["0HGnUV"]);
   const intl16 = util.intl;
   obj7.preview = intl16.string(util.t["VYL+vm"]);
-  obj7.avatar1 = _modDef15903;
-  obj7.avatar2 = _modDef17934;
+  obj7.avatar1 = _modDef15980;
+  obj7.avatar2 = _modDef17993;
   items[5] = obj7;
   const obj8 = { id: "10", kind: "channel-row", timestamp: null, title: null, preview: null, avatar1: null };
   const intl17 = util.intl;
@@ -88,7 +88,7 @@ export default function _default() {
   obj8.title = intl18.string(util.t["z+f+zN"]);
   const intl19 = util.intl;
   obj8.preview = intl19.string(util.t.Wy2xnv);
-  obj8.avatar1 = _modDef17940;
+  obj8.avatar1 = _modDef17999;
   items[6] = obj8;
   const obj9 = { id: "11", kind: "channel-row", timestamp: null, title: null, preview: null, avatar1: null, avatar2: null };
   const intl20 = util.intl;
@@ -97,8 +97,8 @@ export default function _default() {
   obj9.title = intl21.string(util.t["AYOqO/"]);
   const intl22 = util.intl;
   obj9.preview = intl22.string(util.t.OrbvPP);
-  obj9.avatar1 = _modDef17935;
-  obj9.avatar2 = _modDef15903;
+  obj9.avatar1 = _modDef17994;
+  obj9.avatar2 = _modDef15980;
   items[7] = obj9;
   const obj10 = { id: "12", kind: "channel-row", timestamp: null, title: null, preview: null, avatar1: null, status: null };
   const intl23 = util.intl;
@@ -107,7 +107,7 @@ export default function _default() {
   obj10.title = intl24.string(util.t["86rWJp"]);
   const intl25 = util.intl;
   obj10.preview = intl25.string(util.t.dFT4dX);
-  obj10.avatar1 = _modDef17941;
+  obj10.avatar1 = _modDef18000;
   obj10.status = StatusTypes.DND;
   items[8] = obj10;
   const obj11 = { id: "13", kind: "channel-row", timestamp: null, title: null, preview: null, avatar1: null };
@@ -117,7 +117,7 @@ export default function _default() {
   obj11.title = intl27.string(util.t["z3+vGV"]);
   const intl28 = util.intl;
   obj11.preview = intl28.string(util.t.Zj8Sl1);
-  obj11.avatar1 = _modDef17935;
+  obj11.avatar1 = _modDef17994;
   items[9] = obj11;
   const obj12 = { id: "15", kind: "channel-row", timestamp: null, title: null, preview: null, avatar1: null, status: null };
   const intl29 = util.intl;
@@ -126,7 +126,7 @@ export default function _default() {
   obj12.title = intl30.string(util.t["8SENG2"]);
   const intl31 = util.intl;
   obj12.preview = intl31.string(util.t["2ziAWp"]);
-  obj12.avatar1 = _modDef17933;
+  obj12.avatar1 = _modDef17992;
   obj12.status = StatusTypes.DND;
   items[10] = obj12;
   return items;

@@ -1,10 +1,10 @@
-// === Module 10808: PremiumGiftCustomMessage ===
+// === Module 10806: PremiumGiftCustomMessage ===
 
-// Module 10808 (PremiumGiftCustomMessage)
+// Module 10806 (PremiumGiftCustomMessage)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import TextArea from "TextArea" /* 7621 */;
-import NativeGiftContext from "NativeGiftContext" /* 10681 */;
+import NativeGiftContext from "NativeGiftContext" /* 10679 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

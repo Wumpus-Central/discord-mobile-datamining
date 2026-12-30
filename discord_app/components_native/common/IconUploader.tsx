@@ -1,12 +1,12 @@
-// === Module 10906: IconUploader ===
+// === Module 10904: IconUploader ===
 
-// Module 10906 (IconUploader)
+// Module 10904 (IconUploader)
 import util from "util" /* 1114 */;
 import AvatarUtils from "AvatarUtils" /* 1419 */;
 import FastImageDefault from "FastImage" /* 6122 */;
 import GuildIcon from "GuildIcon" /* 6874 */;
 import Pressables from "Pressables" /* 7032 */;
-import _modDef10907 from "module_10907" /* 10907 */;
+import _modDef10905 from "module_10905" /* 10905 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 
@@ -124,7 +124,7 @@ export default function IconUploader(disabled) {
   const items1 = [tmp8, ];
   let tmp17 = null;
   if (!flag) {
-    let obj5 = { style: tmp.uploadIcon, source: _modDef10907 };
+    let obj5 = { style: tmp.uploadIcon, source: _modDef10905 };
     tmp17 = closure_7(FastImageDefault, obj5);
   }
   items1[1] = tmp17;

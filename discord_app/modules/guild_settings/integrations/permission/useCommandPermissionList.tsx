@@ -1,12 +1,12 @@
-// === Module 21085: useCommandPermissionList ===
+// === Module 21111: useCommandPermissionList ===
 
-// Module 21085 (useCommandPermissionList)
+// Module 21111 (useCommandPermissionList)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import util from "util" /* 1114 */;
 import NicknameUtilsDefault from "NicknameUtils" /* 6022 */;
-import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8486 */;
-import IntegrationPermissionUtils from "IntegrationPermissionUtils" /* 8487 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8488 */;
+import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8483 */;
+import IntegrationPermissionUtils from "IntegrationPermissionUtils" /* 8484 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8485 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
@@ -31,8 +31,8 @@ export default function useCommandPermissionList(arg0, arg1, arg2) {
   const items1 = [arg0, arg1, stateFromStores];
   const items2 = [arg2];
   const sortedOverwrites = first.useMemo(() => {
-    closure_0 = closure_0(8486).allChannelsSentinel(closure_0);
-    let obj = closure_0(8486);
+    closure_0 = closure_0(8483).allChannelsSentinel(closure_0);
+    let obj = closure_0(8483);
     dependencyMap = stateFromStores.toReversed().reduce((acc, id, index) => {
       acc[id.id] = index;
       return acc;

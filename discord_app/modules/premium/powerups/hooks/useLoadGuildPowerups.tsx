@@ -1,8 +1,8 @@
-// === Module 13999: useLoadGuildPowerups ===
+// === Module 14017: useLoadGuildPowerups ===
 
-// Module 13999 (useLoadGuildPowerups)
-import GameServerActionCreators from "GameServerActionCreators" /* 14000 */;
-import GuildPowerupsActionCreators from "GuildPowerupsActionCreators" /* 14006 */;
+// Module 14017 (useLoadGuildPowerups)
+import GameServerActionCreators from "GameServerActionCreators" /* 14018 */;
+import GuildPowerupsActionCreators from "GuildPowerupsActionCreators" /* 14024 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;

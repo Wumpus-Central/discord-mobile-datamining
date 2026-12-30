@@ -1,14 +1,14 @@
-// === Module 17469: FamilyCenterModalDataTooltip ===
+// === Module 17530: FamilyCenterModalDataTooltip ===
 
-// Module 17469 (FamilyCenterModalDataTooltip)
+// Module 17530 (FamilyCenterModalDataTooltip)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import _modDef2935 from "module_2935" /* 2935 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5974 */;
-import useSubscriptionParentalConsentEnabledDefault from "useSubscriptionParentalConsentEnabled" /* 8583 */;
-import Modal from "Modal" /* 12707 */;
-import useIsParentExperienceDefault from "useIsParentExperience" /* 13161 */;
+import useSubscriptionParentalConsentEnabledDefault from "useSubscriptionParentalConsentEnabled" /* 8580 */;
+import Modal from "Modal" /* 12725 */;
+import useIsParentExperienceDefault from "useIsParentExperience" /* 13179 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -64,8 +64,8 @@ function FamilyCenterModalDataTooltipScreen() {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-let obj = { [USER_INTERACTION]: fn(6962).ChatIcon, [USER_CALLED]: fn(13162).PhoneIcon, [USER_ADD]: fn(6120).FriendsIcon, [GUILD_ADD]: fn(15656).ServerGridIcon, [GUILD_INTERACTION]: fn(6964).ThreadIcon, [PURCHASES]: fn(8261).CreditCardIcon, [TOTAL_VOICE_MINUTES]: fn(6144).ClockIcon, [GIFTS]: fn(13164).GiftIcon };
-({ USER_INTERACTION, USER_CALLED, USER_ADD, GUILD_ADD, GUILD_INTERACTION, PURCHASES, TOTAL_VOICE_MINUTES, GIFTS } = fn(8520).TeenActionDisplayType);
+let obj = { [USER_INTERACTION]: fn(6962).ChatIcon, [USER_CALLED]: fn(13180).PhoneIcon, [USER_ADD]: fn(6120).FriendsIcon, [GUILD_ADD]: fn(15733).ServerGridIcon, [GUILD_INTERACTION]: fn(6964).ThreadIcon, [PURCHASES]: fn(8258).CreditCardIcon, [TOTAL_VOICE_MINUTES]: fn(6144).ClockIcon, [GIFTS]: fn(13182).GiftIcon };
+({ USER_INTERACTION, USER_CALLED, USER_ADD, GUILD_ADD, GUILD_INTERACTION, PURCHASES, TOTAL_VOICE_MINUTES, GIFTS } = fn(8517).TeenActionDisplayType);
 let createStyles = fn(5398);
 let obj3 = { row: { display: "flex", flexDirection: "row", width: "100%", alignItems: "center", marginBottom: nativeDefault.space.PX_8, paddingVertical: nativeDefault.space.PX_12, paddingHorizontal: nativeDefault.space.PX_12, backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH, borderRadius: nativeDefault.radii.sm }, content: { flexShrink: 1 }, iconContainer: null, header: null, icon: null };
 let size = { display: "flex", alignItems: "center", justifyContent: "center", width: 40, height: 40, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST, borderRadius: nativeDefault.radii.round, flexShrink: 0, marginRight: nativeDefault.space.PX_12 };

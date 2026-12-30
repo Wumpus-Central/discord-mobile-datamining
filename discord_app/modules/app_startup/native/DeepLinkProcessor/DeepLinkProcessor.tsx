@@ -1,6 +1,6 @@
-// === Module 21508: DeepLinkProcessor ===
+// === Module 21534: DeepLinkProcessor ===
 
-// Module 21508 (DeepLinkProcessor)
+// Module 21534 (DeepLinkProcessor)
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import size from "module_2" /* 2 */;
 

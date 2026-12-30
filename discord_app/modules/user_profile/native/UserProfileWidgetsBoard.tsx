@@ -1,29 +1,29 @@
-// === Module 15457: UserProfileWidgetsBoard ===
+// === Module 15532: UserProfileWidgetsBoard ===
 
-// Module 15457 (UserProfileWidgetsBoard)
+// Module 15532 (UserProfileWidgetsBoard)
 import nativeDefault from "native" /* 575 */;
 import setAccessibilityFocus from "setAccessibilityFocus" /* 5919 */;
-import UserProfileApplicationWidgetTypes from "UserProfileApplicationWidgetTypes" /* 8033 */;
-import WidgetUtils from "WidgetUtils" /* 11033 */;
-import UserProfileGameWidgetConstants from "UserProfileGameWidgetConstants" /* 15458 */;
-import openUserProfileAddGameActionSheetDefault from "openUserProfileAddGameActionSheet" /* 15462 */;
-import UserProfileGameDetailsRowDefault from "UserProfileGameDetailsRow" /* 15477 */;
-import UserProfileWidgetGameCoverDefault from "UserProfileWidgetGameCover" /* 15479 */;
-import UserProfileApplicationWidgetCardDefault from "UserProfileApplicationWidgetCard" /* 15516 */;
+import UserProfileApplicationWidgetTypes from "UserProfileApplicationWidgetTypes" /* 8045 */;
+import WidgetUtils from "WidgetUtils" /* 11031 */;
+import UserProfileGameWidgetConstants from "UserProfileGameWidgetConstants" /* 15533 */;
+import openUserProfileAddGameActionSheetDefault from "openUserProfileAddGameActionSheet" /* 15537 */;
+import UserProfileGameDetailsRowDefault from "UserProfileGameDetailsRow" /* 15552 */;
+import UserProfileWidgetGameCoverDefault from "UserProfileWidgetGameCover" /* 15554 */;
+import UserProfileApplicationWidgetCardDefault from "UserProfileApplicationWidgetCard" /* 15591 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 function AddGameButton(ref) {
   ref = ref.ref;
   const widgetType = ref.widgetType;
-  const obj = { ref, size: "sm", variant: "secondary", icon: closure_8(ref(9768).PlusSmallIcon, { size: "sm", color: widgetType(575).colors.ICON_DEFAULT }), accessibilityLabel: null, disabled: null, onPress: null };
+  const obj = { ref, size: "sm", variant: "secondary", icon: closure_8(ref(9766).PlusSmallIcon, { size: "sm", color: widgetType(575).colors.ICON_DEFAULT }), accessibilityLabel: null, disabled: null, onPress: null };
   const intl = ref(1114).intl;
   obj.accessibilityLabel = intl.string(ref(1114).t.E3l3Zx);
   obj.disabled = ref.disabled;
   obj.onPress = function onPress() {
     return openUserProfileAddGameActionSheetDefault({ widgetType, returnFocusRef: ref });
   };
-  return closure_8(ref(8276).IconButton, obj);
+  return closure_8(ref(8273).IconButton, obj);
 }
 function WidgetRenderer(arg0) {
   ({ userId, widget, cardStyle, isEditing } = arg0);
@@ -37,8 +37,8 @@ function WidgetRenderer(arg0) {
   return tmp2Result;
 }
 const View = fn(17).View;
-const UserProfileSections = fn(8982).UserProfileSections;
-const UserProfileWidgetConstants = fn(8032);
+const UserProfileSections = fn(8979).UserProfileSections;
+const UserProfileWidgetConstants = fn(8044);
 ({ widgetSupportsComment: closure_6, widgetSupportsTags: metroImportDefault } = UserProfileWidgetConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
@@ -47,7 +47,7 @@ let obj = { board: { gap: nativeDefault.space.PX_16 }, emptyState: null, singleG
 let obj3 = { gap: nativeDefault.space.PX_16 };
 obj.emptyState = { paddingVertical: nativeDefault.space.PX_16, textAlign: "center" };
 let obj4 = { paddingVertical: nativeDefault.space.PX_16, textAlign: "center" };
-obj.singleGameEmptyState = { flexDirection: "row", alignItems: "center", gap: fn(15458).GAME_COVER_DETAILS_GAP, paddingVertical: nativeDefault.space.PX_8 };
+obj.singleGameEmptyState = { flexDirection: "row", alignItems: "center", gap: fn(15533).GAME_COVER_DETAILS_GAP, paddingVertical: nativeDefault.space.PX_8 };
 obj.singleGameEmptyStateText = { flex: 1 };
 let closure_10 = createStyles.createStyles(obj);
 const memoResult = noop.memo(function WidgetSection(userId) {

@@ -1,16 +1,16 @@
-// === Module 12909: useConjureSharedProjectFrame ===
+// === Module 12927: useConjureSharedProjectFrame ===
 
-// Module 12909 (useConjureSharedProjectFrame)
+// Module 12927 (useConjureSharedProjectFrame)
 import utils_FunctionUtils from "utils/FunctionUtils" /* 5490 */;
 import useChannelName from "useChannelName" /* 6023 */;
-import openFrameDefault from "openFrame" /* 11041 */;
-import getSharedFrameDestinationDefault from "getSharedFrameDestination" /* 12910 */;
+import openFrameDefault from "openFrame" /* 11039 */;
+import getSharedFrameDestinationDefault from "getSharedFrameDestination" /* 12928 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
 import UserStore from "UserStore" /* 1392 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 8000 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 8005 */;
 
 const require = globalThis.__r;
 

@@ -1,22 +1,22 @@
-// === Module 11204: AppLauncherUtils ===
+// === Module 11223: AppLauncherUtils ===
 
-// Module 11204 (AppLauncherUtils)
+// Module 11223 (AppLauncherUtils)
 import util from "util" /* 1114 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;
 import Server from "Server" /* 2126 */;
 import EmbeddedSurfaceUtils from "EmbeddedSurfaceUtils" /* 2160 */;
 import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5581 */;
-import ApplicationFlagUtils from "ApplicationFlagUtils" /* 8083 */;
-import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8486 */;
-import AppLauncherTypes from "AppLauncherTypes" /* 11206 */;
-import getPlatformDefault from "getPlatform" /* 11207 */;
-import ApplicationInstallUtils from "ApplicationInstallUtils" /* 11221 */;
+import ApplicationFlagUtils from "ApplicationFlagUtils" /* 7909 */;
+import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8483 */;
+import AppLauncherTypes from "AppLauncherTypes" /* 11225 */;
+import getPlatformDefault from "getPlatform" /* 11226 */;
+import ApplicationInstallUtils from "ApplicationInstallUtils" /* 11240 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ApplicationCommandIndexStore from "ApplicationCommandIndexStore" /* 10168 */;
+import ApplicationCommandIndexStore from "ApplicationCommandIndexStore" /* 10166 */;
 import ApplicationRecord from "ApplicationRecord" /* 2151 */;
-import AppLauncherStore from "AppLauncherStore" /* 11205 */;
+import AppLauncherStore from "AppLauncherStore" /* 11224 */;
 
 const require = globalThis.__r;
 

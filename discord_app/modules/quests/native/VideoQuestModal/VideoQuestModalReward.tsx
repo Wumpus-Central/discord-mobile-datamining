@@ -1,9 +1,9 @@
-// === Module 17763: VideoQuestModalReward ===
+// === Module 17822: VideoQuestModalReward ===
 
-// Module 17763 (VideoQuestModalReward)
+// Module 17822 (VideoQuestModalReward)
 import nativeDefault from "native" /* 575 */;
-import QuestUtils from "QuestUtils" /* 9929 */;
-import QuestProgressIndicatorDefault from "QuestProgressIndicator" /* 17746 */;
+import QuestUtils from "QuestUtils" /* 9927 */;
+import QuestProgressIndicatorDefault from "QuestProgressIndicator" /* 17805 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -28,14 +28,14 @@ export default noop.memo(function VideoQuestModalReward(style) {
     str = size;
   }
   ({ withRewardTileAnimation, onTextBlockLayout } = style);
-  quest = quest(17741).useVideoQuestModalContext().quest;
-  const obj = quest(17741);
+  quest = quest(17800).useVideoQuestModalContext().quest;
+  const obj = quest(17800);
   items = [quest.id];
-  const questTaskDetails = quest(9932).useQuestTaskDetails(quest);
+  const questTaskDetails = quest(9930).useQuestTaskDetails(quest);
   const callback = noop.useCallback(() => {
     const result = QuestUtils.openRewardDetailsBottomSheet({ questId: quest.id });
   }, items);
-  const obj2 = quest(9932);
+  const obj2 = quest(9930);
   const obj3 = { justify: "center", align: "center", spacing: nativeDefault.space.PX_24, style: style.style, children: null };
   const items1 = [closure_4(QuestProgressIndicatorDefault, { hasConfetti: true, quest, size: str, progress: questTaskDetails.percentComplete, onPress: callback, withAnimation: withRewardTileAnimation }), ];
   const obj5 = { align: "center", spacing: nativeDefault.space.PX_4, onLayout: onTextBlockLayout, children: null };

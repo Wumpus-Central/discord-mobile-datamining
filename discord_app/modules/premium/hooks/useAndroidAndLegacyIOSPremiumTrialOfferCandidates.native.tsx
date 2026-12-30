@@ -3,7 +3,7 @@
 // Module 6220 (useAndroidAndLegacyIOSPremiumTrialOfferCandidates)
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import useTrialOffer from "useTrialOffer" /* 6221 */;
-import ProductIds from "ProductIds" /* 8796 */;
+import ProductIds from "ProductIds" /* 8793 */;
 import IAPStore from "IAPStore" /* 6205 */;
 
 require = fn;

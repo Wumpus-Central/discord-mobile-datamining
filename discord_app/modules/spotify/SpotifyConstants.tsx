@@ -1,6 +1,6 @@
-// === Module 7951: SpotifyConstants ===
+// === Module 7953: SpotifyConstants ===
 
-// Module 7951 (SpotifyConstants)
+// Module 7953 (SpotifyConstants)
 import Platforms from "Platforms" /* 7644 */;
 
 const spotify = "spotify";

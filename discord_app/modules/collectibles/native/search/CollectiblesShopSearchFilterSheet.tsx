@@ -1,6 +1,6 @@
-// === Module 18577: CollectiblesShopSearchFilterSheet ===
+// === Module 18632: CollectiblesShopSearchFilterSheet ===
 
-// Module 18577 (CollectiblesShopSearchFilterSheet)
+// Module 18632 (CollectiblesShopSearchFilterSheet)
 import nativeDefault from "native" /* 575 */;
 import CollectibleSearchSortType from "CollectibleSearchSortType" /* 1076 */;
 import CollectibleSearchSortDirection from "CollectibleSearchSortDirection" /* 1077 */;
@@ -10,8 +10,8 @@ import shared from "shared" /* 5405 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
 import components_Button_Button from "components/Button/Button" /* 5940 */;
 import ButtonGroup from "ButtonGroup" /* 6258 */;
-import useFilterState2 from "useFilterState" /* 18573 */;
-import CollectiblesShopSearchFilterSheetUtils from "CollectiblesShopSearchFilterSheetUtils" /* 18575 */;
+import useFilterState2 from "useFilterState" /* 18628 */;
+import CollectiblesShopSearchFilterSheetUtils from "CollectiblesShopSearchFilterSheetUtils" /* 18630 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -56,7 +56,7 @@ function SortSection(analyticsContext) {
   analyticsContext = analyticsContext.analyticsContext;
   onSetSort = undefined;
   let POPULARITY;
-  obj = analyticsContext(18573);
+  obj = analyticsContext(18628);
   const filterState = obj.useFilterState();
   ({ sort, onSetSort } = filterState);
   const hasRelevanceFiltersResult = filterState.hasRelevanceFilters();

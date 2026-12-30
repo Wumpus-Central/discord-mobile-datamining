@@ -1,6 +1,6 @@
-// === Module 20010: ChannelTitle ===
+// === Module 20035: ChannelTitle ===
 
-// Module 20010 (ChannelTitle)
+// Module 20035 (ChannelTitle)
 import nativeDefault from "native" /* 575 */;
 import noop from "module_19" /* 19 */;
 

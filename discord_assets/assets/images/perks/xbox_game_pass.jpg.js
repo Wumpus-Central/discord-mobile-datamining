@@ -1,6 +1,6 @@
-// === Module 10617: ? ===
+// === Module 10615: ? ===
 
-// Module 10617
+// Module 10615
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/images/perks/xbox_game_pass.jpg.js");

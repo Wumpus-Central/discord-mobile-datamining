@@ -1,6 +1,6 @@
-// === Module 14714: copyGiftCode ===
+// === Module 14732: copyGiftCode ===
 
-// Module 14714 (copyGiftCode)
+// Module 14732 (copyGiftCode)
 import GiftCodeUtils from "GiftCodeUtils" /* 6154 */;
 import ClipboardUtils from "ClipboardUtils" /* 7869 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;

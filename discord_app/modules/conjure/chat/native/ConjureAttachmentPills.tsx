@@ -1,15 +1,15 @@
-// === Module 19725: ConjureAttachmentPills ===
+// === Module 19758: ConjureAttachmentPills ===
 
-// Module 19725 (ConjureAttachmentPills)
+// Module 19758 (ConjureAttachmentPills)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import FastImageDefault from "FastImage" /* 6122 */;
-import ConjureAttachmentTypes from "ConjureAttachmentTypes" /* 11146 */;
-import useConjureAttachmentImage from "useConjureAttachmentImage" /* 11191 */;
-import openConjureNativeImages from "openConjureNativeImages" /* 11192 */;
-import ConjureNativeVideoAttachmentDefault from "ConjureNativeVideoAttachment" /* 19726 */;
-import ConjureNativeAudioAttachmentDefault from "ConjureNativeAudioAttachment" /* 19728 */;
+import ConjureAttachmentTypes from "ConjureAttachmentTypes" /* 11167 */;
+import useConjureAttachmentImage from "useConjureAttachmentImage" /* 11210 */;
+import openConjureNativeImages from "openConjureNativeImages" /* 11211 */;
+import ConjureNativeVideoAttachmentDefault from "ConjureNativeVideoAttachment" /* 19759 */;
+import ConjureNativeAudioAttachmentDefault from "ConjureNativeAudioAttachment" /* 19761 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

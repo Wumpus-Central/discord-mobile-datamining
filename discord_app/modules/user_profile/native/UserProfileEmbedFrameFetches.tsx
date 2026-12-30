@@ -1,10 +1,10 @@
-// === Module 12411: UserProfileEmbedFrameFetches ===
+// === Module 12429: UserProfileEmbedFrameFetches ===
 
-// Module 12411 (UserProfileEmbedFrameFetches)
-import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8524 */;
-import getUserProfileEmbedProfileFrame from "getUserProfileEmbedProfileFrame" /* 12409 */;
+// Module 12429 (UserProfileEmbedFrameFetches)
+import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8521 */;
+import getUserProfileEmbedProfileFrame from "getUserProfileEmbedProfileFrame" /* 12427 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8525 */;
+import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8522 */;
 
 require = fn;
 let closure_4 = async function _fetchUnloadedFrame(arg0) {

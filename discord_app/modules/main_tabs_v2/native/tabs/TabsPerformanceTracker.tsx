@@ -1,6 +1,6 @@
-// === Module 18782: TabsPerformanceTracker ===
+// === Module 18837: TabsPerformanceTracker ===
 
-// Module 18782 (TabsPerformanceTracker)
+// Module 18837 (TabsPerformanceTracker)
 import LoggerDefault from "Logger" /* 3 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import noop from "module_19" /* 19 */;

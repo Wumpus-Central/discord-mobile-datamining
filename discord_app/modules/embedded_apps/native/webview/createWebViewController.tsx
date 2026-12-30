@@ -1,16 +1,16 @@
-// === Module 14811: createWebViewController ===
+// === Module 14829: createWebViewController ===
 
-// Module 14811 (createWebViewController)
+// Module 14829 (createWebViewController)
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1109 */;
-import SentryUtilsDefault from "SentryUtils" /* 1245 */;
-import bridgeProtocol from "bridgeProtocol" /* 14816 */;
-import WebViewPostMessageTransportDefault from "WebViewPostMessageTransport" /* 14817 */;
+import bridgeProtocol from "bridgeProtocol" /* 14833 */;
+import WebViewPostMessageTransportDefault from "WebViewPostMessageTransport" /* 14834 */;
+import conjureHeaderOverlayBridge from "conjureHeaderOverlayBridge" /* 14846 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const EmbeddedAppConstants = fn(14812);
+const EmbeddedAppConstants = fn(8070);
 ({ EMBEDDED_APP_DISALLOWED_NAVIGATION_MESSAGE: closure_4, EMBEDDED_APP_PAGE_LOADED_MESSAGE: hasOwnProperty } = EmbeddedAppConstants);
 const ComponentActions = fn(1071).ComponentActions;
 const Constants = fn(6084);
@@ -20,10 +20,11 @@ let result = size.fileFinishedImporting("modules/embedded_apps/native/webview/cr
 
 export default function createWebViewController(id, contextSource) {
   _require = id;
-  ({ getOrigin: importDefault, onDisallowedNavigation: dependencyMap, onPageLoaded: asyncGeneratorStep, shellBridgeSecret } = contextSource);
+  contextSource = contextSource.contextSource;
+  ({ getOrigin: dependencyMap, onDisallowedNavigation: asyncGeneratorStep, onPageLoaded: closure_4, shellBridgeSecret } = contextSource);
   function postMessageToWebView() {
     const self = this;
-    const apply = closure_7.apply;
+    const apply = closure_8.apply;
     if (typeof apply === "unknown") {
       let applyArgumentsResult = HermesBuiltin.applyArguments(self);
     } else {
@@ -31,15 +32,15 @@ export default function createWebViewController(id, contextSource) {
     }
     return applyArgumentsResult;
   }
-  closure_7 = async function _postMessageToWebView(arg0) {
+  closure_8 = async function _postMessageToWebView(arg0) {
     closure_3 = tmp3;
-    await webViewProxy.injectJavaScript(closure_1(14813)(closure_0, closure_1));
+    await webViewProxy.injectJavaScript(closure_1(14830)(closure_0, closure_1));
     if (1 === tmp7) {
       c5 = 0;
       closure_130_0 = closure_4;
-      closure_1(1245).captureException(closure_130_0);
+      contextSource(1245).captureException(closure_130_0);
       c7 = 3;
-      closure_1(1245);
+      contextSource(1245);
     } else if (arg0 === 1) {
       c7 = 3;
       throw value;
@@ -48,26 +49,26 @@ export default function createWebViewController(id, contextSource) {
     }
     return value;
   };
-  const webViewProxy = require("WebView").getWebViewProxy(id);
+  let webViewProxy = require("WebView").getWebViewProxy(id);
   let obj = require("WebView");
   _require = asyncGeneratorStep(async (arg0) => {
     closure_2 = tmp3;
-    await c5.injectJavaScript(closure_0);
+    await c6.injectJavaScript(closure_0);
     if (1 === tmp7) {
       c4 = 0;
       closure_129_0 = closure_3;
-      SentryUtilsDefault.captureException(closure_129_0);
-      c6 = 3;
-      SentryUtilsDefault;
+      contextSource(1245).captureException(closure_129_0);
+      webViewProxy = 3;
+      contextSource(1245);
     } else if (arg0 === 1) {
-      c6 = 3;
+      webViewProxy = 3;
       throw value;
     } else if (arg0 !== 2) {
       c4 = 0;
     }
     return value;
   });
-  closure_8 = require("createEmbeddedAppShimMessageHandler").createEmbeddedAppShimMessageHandler(id, shellBridgeSecret, function() {
+  closure_9 = require("createEmbeddedAppShimMessageHandler").createEmbeddedAppShimMessageHandler(id, shellBridgeSecret, function() {
     const self = this;
     const apply = closure_0.apply;
     if (typeof apply === "unknown") {
@@ -77,13 +78,13 @@ export default function createWebViewController(id, contextSource) {
     }
     return applyArgumentsResult;
   });
-  closure_9 = webViewProxy.addOnMessageListener((data) => {
-    const tmp3 = closure_1_1();
+  closure_10 = webViewProxy.addOnMessageListener((data) => {
+    const tmp3 = dependencyMap();
     if (null != tmp3) {
-      const obj2 = { type: constants.POST_MESSAGE, origin: tmp3, iframeId };
+      const obj3 = { type: constants.POST_MESSAGE, origin: tmp3, iframeId };
       if (typeof data.data === "string") {
         if (data.data.length > metroImportDefault) {
-          const result = WebViewPostMessageTransportDefault.rejectOversizedMessage(obj2, postMessageToWebView);
+          const result = WebViewPostMessageTransportDefault.rejectOversizedMessage(obj3, postMessageToWebView);
         }
       }
       try {
@@ -95,37 +96,40 @@ export default function createWebViewController(id, contextSource) {
         }
         if (type === hasOwnProperty) {
           if (tmp6[bridgeProtocol.SHELL_BRIDGE_KEY] === shellBridgeSecret) {
-            if (asyncGeneratorStep != null) {
-              const tmp16 = asyncGeneratorStep();
+            if (closure_1_4 != null) {
+              const tmp20 = closure_1_4();
             }
           }
-        } else if (!closure_8.handleMessage(tmp6)) {
-          if (typeof tmp6 === "object") {
-            WebViewPostMessageTransportDefault.handleMessage(tmp6, obj2, postMessageToWebView);
+        } else if (!closure_9.handleMessage(tmp6)) {
+          if (!obj.handleConjureHeaderOverlayMessage(contextSource, tmp6)) {
+            if (typeof tmp6 === "object") {
+              WebViewPostMessageTransportDefault.handleMessage(tmp6, obj3, postMessageToWebView);
+            }
           }
+          obj = conjureHeaderOverlayBridge;
         }
-      } catch (tmp18) {
+      } catch (tmp22) {
         const _SyntaxError = SyntaxError;
-        if (tmp18 instanceof SyntaxError) {
+        if (tmp22 instanceof SyntaxError) {
           if (tmp2.data === React4) {
-            dependencyMap();
+            asyncGeneratorStep();
           }
         } else {
-          throw tmp18;
+          throw tmp22;
         }
       }
     }
   });
   let ComponentDispatch = require("ComponentDispatchUtils").ComponentDispatch;
-  ComponentDispatch.dispatch(postMessageToWebView.IFRAME_MOUNT, { id, data: { contextSource: contextSource.contextSource } });
+  ComponentDispatch.dispatch(webViewProxy.IFRAME_MOUNT, { id, data: { contextSource } });
   return {
     iframeId: id,
     shellBridgeSecret,
     release() {
-      closure_9.remove();
+      closure_10.remove();
       const ComponentDispatch = ComponentDispatchUtils.ComponentDispatch;
       ComponentDispatch.dispatch(ComponentActions.IFRAME_UNMOUNT, { id });
-      closure_8.close();
+      closure_9.close();
       webViewProxy.releaseWebView();
     }
   };

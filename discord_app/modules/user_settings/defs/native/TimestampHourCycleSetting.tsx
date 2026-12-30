@@ -1,19 +1,19 @@
-// === Module 18129: TimestampHourCycleSetting ===
+// === Module 18188: TimestampHourCycleSetting ===
 
-// Module 18129 (TimestampHourCycleSetting)
+// Module 18188 (TimestampHourCycleSetting)
 import util from "util" /* 1114 */;
 import preloaded_user_settings from "preloaded_user_settings" /* 1198 */;
 import UserSettings from "UserSettings" /* 5226 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
-const SettingBuilders = fn(12393);
+const SettingBuilders = fn(12411);
 const radio = SettingBuilders.createRadio({
   useTitle() {
     const intl = util.intl;
     return intl.string(util.t.dyamEI);
   },
-  parent: fn(8661).MobileUserSettings.APPEARANCE,
+  parent: fn(8658).MobileUserSettings.APPEARANCE,
   useValue: fn(5226).TimestampHourCycle.useSetting,
   onValueChange: function onTimestampHourCycleChange(arg0) {
     const TimestampHourCycle = UserSettings.TimestampHourCycle;
@@ -39,7 +39,7 @@ const radio = SettingBuilders.createRadio({
       return items;
     }, []);
   },
-  usePredicate: fn(16531).supportsSystemDateFormatter
+  usePredicate: fn(16594).supportsSystemDateFormatter
 });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_settings/defs/native/TimestampHourCycleSetting.tsx");

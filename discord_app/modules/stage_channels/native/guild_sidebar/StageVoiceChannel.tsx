@@ -1,20 +1,20 @@
-// === Module 19019: StageVoiceChannel ===
+// === Module 19072: StageVoiceChannel ===
 
-// Module 19019 (StageVoiceChannel)
+// Module 19072 (StageVoiceChannel)
 import nativeDefault from "native" /* 575 */;
 import KeyboardManagerUtilsAll from "KeyboardManagerUtils" /* 2027 */;
 import useChannelNameDefault from "useChannelName" /* 6023 */;
 import StageMediaHooks from "StageMediaHooks" /* 6245 */;
 import MemberVerificationModalActionCreators from "MemberVerificationModalActionCreators" /* 6851 */;
 import useShowMemberVerificationGate from "useShowMemberVerificationGate" /* 6950 */;
-import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 9326 */;
-import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10881 */;
-import ChannelItemDefault from "ChannelItem" /* 18885 */;
-import VoiceUsersDefault from "VoiceUsers" /* 18890 */;
-import ChannelInfoDefault from "ChannelInfo" /* 19008 */;
-import useStageChannelSpeakerVoiceStatesDefault from "useStageChannelSpeakerVoiceStates" /* 19020 */;
+import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 9324 */;
+import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10879 */;
+import ChannelItemDefault from "ChannelItem" /* 18940 */;
+import VoiceUsersDefault from "VoiceUsers" /* 18945 */;
+import ChannelInfoDefault from "ChannelInfo" /* 19061 */;
+import useStageChannelSpeakerVoiceStatesDefault from "useStageChannelSpeakerVoiceStates" /* 19073 */;
 import noop from "module_19" /* 19 */;
-import CollapsedVoiceChannelStore from "CollapsedVoiceChannelStore" /* 9993 */;
+import CollapsedVoiceChannelStore from "CollapsedVoiceChannelStore" /* 9991 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
 import ReadStateStore from "ReadStateStore" /* 5577 */;
 import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6266 */;
@@ -71,11 +71,11 @@ export default noop.memo(function StageVoiceChannel(channel) {
   }, items3);
   const tmp10 = useChannelNameDefault(channel, false);
   const tmp2Result = channel(6256);
-  const isConnectedToVoiceChannel = channel(10126).useIsConnectedToVoiceChannel(channel);
+  const isConnectedToVoiceChannel = channel(10124).useIsConnectedToVoiceChannel(channel);
   if (stageInstance != null) {
     const topic = stageInstance.topic;
   }
-  const tmp2Result2 = channel(10126);
+  const tmp2Result2 = channel(10124);
   const intl = tmp2(1114).intl;
   const tmp5Result = ChannelItemDefault;
   if (null != channel.userLimit) {

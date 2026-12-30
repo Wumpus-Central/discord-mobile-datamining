@@ -1,6 +1,6 @@
-// === Module 18179: ProfileUpdatesNotificationUtils ===
+// === Module 18238: ProfileUpdatesNotificationUtils ===
 
-// Module 18179 (ProfileUpdatesNotificationUtils)
+// Module 18238 (ProfileUpdatesNotificationUtils)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import UserSettings from "UserSettings" /* 5226 */;

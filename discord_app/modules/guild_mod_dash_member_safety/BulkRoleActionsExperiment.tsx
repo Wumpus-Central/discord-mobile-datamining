@@ -1,6 +1,6 @@
-// === Module 7942: BulkRoleActionsExperiment ===
+// === Module 7944: BulkRoleActionsExperiment ===
 
-// Module 7942 (BulkRoleActionsExperiment)
+// Module 7944 (BulkRoleActionsExperiment)
 import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 

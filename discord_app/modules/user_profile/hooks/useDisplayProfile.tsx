@@ -1,11 +1,11 @@
-// === Module 9001: useDisplayProfile ===
+// === Module 8998: useDisplayProfile ===
 
-// Module 9001 (useDisplayProfile)
-import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8998 */;
-import DisplayProfileDefault from "DisplayProfile" /* 9002 */;
+// Module 8998 (useDisplayProfile)
+import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8995 */;
+import DisplayProfileDefault from "DisplayProfile" /* 8999 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1392 */;
-import UserProfileStore from "UserProfileStore" /* 8029 */;
+import UserProfileStore from "UserProfileStore" /* 8041 */;
 
 const require = globalThis.__r;
 

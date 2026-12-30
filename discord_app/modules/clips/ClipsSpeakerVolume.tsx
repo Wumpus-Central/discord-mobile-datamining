@@ -8,9 +8,9 @@ let c2 = 100;
 const result = size.fileFinishedImporting("modules/clips/ClipsSpeakerVolume.tsx");
 
 export const DEFAULT_VOLUME = 100;
-export function normalizeSpeakerVolume(scrollLength) {
-  if (Number.isFinite(scrollLength)) {
-    let clampResult = apply.clamp(scrollLength, 0, 200);
+export function normalizeSpeakerVolume(NumberResult) {
+  if (Number.isFinite(NumberResult)) {
+    let clampResult = apply.clamp(NumberResult, 0, 200);
   } else {
     clampResult = c2;
   }

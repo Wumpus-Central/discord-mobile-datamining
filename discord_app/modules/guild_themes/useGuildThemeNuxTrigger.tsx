@@ -1,9 +1,9 @@
-// === Module 18930: guild_themes/useGuildThemeNuxTrigger ===
+// === Module 18985: guild_themes/useGuildThemeNuxTrigger ===
 
-// Module 18930 (guild_themes/useGuildThemeNuxTrigger)
+// Module 18985 (guild_themes/useGuildThemeNuxTrigger)
 import dismissible_content from "dismissible_content" /* 5234 */;
-import useSelectedDismissibleContent from "useSelectedDismissibleContent" /* 9917 */;
-import GuildThemeResolver from "GuildThemeResolver" /* 15897 */;
+import useSelectedDismissibleContent from "useSelectedDismissibleContent" /* 9915 */;
+import GuildThemeResolver from "GuildThemeResolver" /* 15974 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

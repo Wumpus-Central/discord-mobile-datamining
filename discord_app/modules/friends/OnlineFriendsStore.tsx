@@ -1,11 +1,11 @@
-// === Module 16184: OnlineFriendsStore ===
+// === Module 16247: OnlineFriendsStore ===
 
-// Module 16184 (OnlineFriendsStore)
+// Module 16247 (OnlineFriendsStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ApexExperiment from "ApexExperiment" /* 1456 */;
 import SetUtils from "SetUtils" /* 5265 */;
-import FriendsSidebarExperimentDefault from "FriendsSidebarExperiment" /* 8484 */;
+import FriendsSidebarExperimentDefault from "FriendsSidebarExperiment" /* 8481 */;
 import PresenceStore from "PresenceStore" /* 5787 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
 

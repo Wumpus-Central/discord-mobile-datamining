@@ -1,6 +1,6 @@
-// === Module 19643: MediaKeyboardFloatingSend ===
+// === Module 19681: MediaKeyboardFloatingSend ===
 
-// Module 19643 (MediaKeyboardFloatingSend)
+// Module 19681 (MediaKeyboardFloatingSend)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
@@ -8,7 +8,7 @@ import _modDef1662 from "module_1662" /* 1662 */;
 import LinearGradientDefault from "LinearGradient" /* 5953 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import UploadAttachmentStore from "UploadAttachmentStore" /* 8459 */;
+import UploadAttachmentStore from "UploadAttachmentStore" /* 8456 */;
 
 const require = globalThis.__r;
 

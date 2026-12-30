@@ -1,11 +1,11 @@
-// === Module 13874: SelectDoubleTapEmojiRow ===
+// === Module 13892: SelectDoubleTapEmojiRow ===
 
-// Module 13874 (SelectDoubleTapEmojiRow)
+// Module 13892 (SelectDoubleTapEmojiRow)
 import nativeDefault from "native" /* 575 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;
 import EmojiDefault from "Emoji" /* 7799 */;
-import MessageReactionsTypes from "MessageReactionsTypes" /* 8633 */;
-import openEmojiPickerActionSheet from "openEmojiPickerActionSheet" /* 11978 */;
+import MessageReactionsTypes from "MessageReactionsTypes" /* 8630 */;
+import openEmojiPickerActionSheet from "openEmojiPickerActionSheet" /* 11996 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 

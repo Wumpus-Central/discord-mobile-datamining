@@ -1,10 +1,10 @@
-// === Module 18465: UserSettingsDesignSystemSegmentedControl ===
+// === Module 18520: UserSettingsDesignSystemSegmentedControl ===
 
-// Module 18465 (UserSettingsDesignSystemSegmentedControl)
+// Module 18520 (UserSettingsDesignSystemSegmentedControl)
 import nativeDefault from "native" /* 575 */;
 import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5407 */;
 import Text_Text from "Text/Text" /* 5926 */;
-import useMeasuredLayoutDefault from "useMeasuredLayout" /* 9069 */;
+import useMeasuredLayoutDefault from "useMeasuredLayout" /* 9066 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -57,11 +57,11 @@ export default function UserSettingsDesignSystemSegmentedControl() {
     return items;
   }, items);
   const tmp5 = closure_9();
-  const segmentedControlState = first(9483).useSegmentedControlState({ items: memo, pageWidth: num, defaultIndex: 1 });
+  const segmentedControlState = first(9481).useSegmentedControlState({ items: memo, pageWidth: num, defaultIndex: 1 });
   let obj2 = { children: null };
   let obj3 = { style: tmp5.container, ref, onLayout, children: null };
   const obj4 = { spacing: 24, children: null };
-  let items1 = [closure_8(first(9484).SegmentedControl, { state: segmentedControlState }), closure_8(first(14136).SegmentedControlPages, { state: segmentedControlState }), ];
+  let items1 = [closure_8(first(9482).SegmentedControl, { state: segmentedControlState }), closure_8(first(14154).SegmentedControlPages, { state: segmentedControlState }), ];
   const obj5 = { spacing: 8, direction: "horizontal", children: null };
   const items2 = [
     closure_8(first(5940).Button, {

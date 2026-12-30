@@ -1,13 +1,13 @@
-// === Module 12541: OfficialConnectionIcon ===
+// === Module 12559: OfficialConnectionIcon ===
 
-// Module 12541 (OfficialConnectionIcon)
+// Module 12559 (OfficialConnectionIcon)
 import nativeDefault from "native" /* 575 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
 import native from "native" /* 1189 */;
 import useRoleIconProps from "useRoleIconProps" /* 7867 */;
 import RoleIconDefault from "RoleIcon" /* 7886 */;
-import _modDef12542 from "module_12542" /* 12542 */;
-import _modDef12543 from "module_12543" /* 12543 */;
+import _modDef12560 from "module_12560" /* 12560 */;
+import _modDef12561 from "module_12561" /* 12561 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -70,11 +70,11 @@ export default function OfficialConnectionIcon(arg0) {
   const obj5 = { style: null, children: null };
   const items1 = [style, size1];
   obj5.style = items1;
-  const obj6 = { style: null, size: native.Icon.Sizes.CUSTOM, source: _modDef12542, color: roleColor };
+  const obj6 = { style: null, size: native.Icon.Sizes.CUSTOM, source: _modDef12560, color: roleColor };
   const items2 = [tmp.verifiedCheck, size1];
   obj6.style = items2;
   const items3 = [timestampProducer(native.Icon, obj6), ];
-  const obj7 = { style: null, size: native.Icon.Sizes.CUSTOM, source: _modDef12543, color: PRIMARY_630 };
+  const obj7 = { style: null, size: native.Icon.Sizes.CUSTOM, source: _modDef12561, color: PRIMARY_630 };
   const items4 = [tmp.verifiedCheck, size1];
   obj7.style = items4;
   items3[1] = timestampProducer(native.Icon, obj7);

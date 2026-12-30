@@ -1,10 +1,10 @@
-// === Module 10067: QuestHomeHeroTypes ===
+// === Module 10065: QuestHomeHeroTypes ===
 
-// Module 10067 (QuestHomeHeroTypes)
+// Module 10065 (QuestHomeHeroTypes)
 import SentryUtilsDefault from "SentryUtils" /* 1245 */;
-import QuestServerUtils from "QuestServerUtils" /* 9908 */;
-import AssetUtils from "AssetUtils" /* 10048 */;
-import QuestHomeHeroCta from "QuestHomeHeroCta" /* 10068 */;
+import QuestServerUtils from "QuestServerUtils" /* 9906 */;
+import AssetUtils from "AssetUtils" /* 10046 */;
+import QuestHomeHeroCta from "QuestHomeHeroCta" /* 10066 */;
 import size from "module_2" /* 2 */;
 
 function questSeriesFromServer(quest_series) {

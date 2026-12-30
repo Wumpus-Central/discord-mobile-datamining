@@ -1,14 +1,14 @@
-// === Module 19742: ConjurePublishNoticeLine ===
+// === Module 19775: ConjurePublishNoticeLine ===
 
-// Module 19742 (ConjurePublishNoticeLine)
+// Module 19775 (ConjurePublishNoticeLine)
 import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5835 */;
 import Text_Text from "Text/Text" /* 5926 */;
-import openConjureDestination from "openConjureDestination" /* 11030 */;
-import ConjurePublishNotesSheet from "ConjurePublishNotesSheet" /* 11042 */;
-import useConjurePatchNotesLink from "useConjurePatchNotesLink" /* 11183 */;
-import useConjurePublishedAppNameDefault from "useConjurePublishedAppName" /* 19734 */;
-import useConjurePublishedServerNameDefault from "useConjurePublishedServerName" /* 19743 */;
-import useConjureAutomodSettingsLinkDefault from "useConjureAutomodSettingsLink" /* 19744 */;
+import openConjureDestination from "openConjureDestination" /* 11028 */;
+import ConjurePublishNotesSheet from "ConjurePublishNotesSheet" /* 11049 */;
+import useConjurePatchNotesLink from "useConjurePatchNotesLink" /* 11202 */;
+import useConjurePublishedAppNameDefault from "useConjurePublishedAppName" /* 19767 */;
+import useConjurePublishedServerNameDefault from "useConjurePublishedServerName" /* 19776 */;
+import useConjureAutomodSettingsLinkDefault from "useConjureAutomodSettingsLink" /* 19777 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -106,7 +106,7 @@ export default function ConjurePublishNoticeLine(arg0) {
   const children = [intl.format(require("conjurePublishCard").publishNoticeMessage(notice, name, tmp4.automod), obj2), ];
   if (null != tmp4.guildId) {
     const obj3 = { guildId: tmp4.guildId, update: notice.update };
-    let tmp9 = closure_3(tmp6(19744).ConjureAutomodSettingsLink, obj3);
+    let tmp9 = closure_3(tmp6(19777).ConjureAutomodSettingsLink, obj3);
   } else {
     tmp9 = null;
     if (!tmp4.automod) {

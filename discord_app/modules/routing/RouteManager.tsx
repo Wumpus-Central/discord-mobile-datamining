@@ -1,9 +1,9 @@
-// === Module 15063: RouteManager ===
+// === Module 15083: RouteManager ===
 
-// Module 15063 (RouteManager)
+// Module 15083 (RouteManager)
 import addSentryBreadcrumbDefault from "addSentryBreadcrumb" /* 673 */;
 import GatewayConnectionStore from "GatewayConnectionStore" /* 5981 */;
-import KeybindRouterStore from "KeybindRouterStore" /* 15064 */;
+import KeybindRouterStore from "KeybindRouterStore" /* 15084 */;
 
 let obj2 = fn;
 const Routes = fn(1071).Routes;
@@ -34,7 +34,7 @@ class RouteManager {
     obj.handleRouteChange = function handleRouteChange(pathname, REPLACE) {
       if ("POP" !== REPLACE) {
         if (!obj.executeRouteRewrites(pathname, REPLACE)) {
-          obj = obj2(15065);
+          obj = obj2(15085);
           if (!obj.convertRouteToNavigation(pathname)) {
             obj2(1100).replaceWith(Routes.ME);
             const tmp2Result = obj2(1100);
@@ -192,7 +192,7 @@ obj2.handleConnectionChange = function handleConnectionChange() {
 obj2.handleRouteChange = function handleRouteChange(pathname, REPLACE) {
   if ("POP" !== REPLACE) {
     if (!obj.executeRouteRewrites(pathname, REPLACE)) {
-      obj = obj2(15065);
+      obj = obj2(15085);
       if (!obj.convertRouteToNavigation(pathname)) {
         obj2(1100).replaceWith(Routes.ME);
         const tmp2Result = obj2(1100);

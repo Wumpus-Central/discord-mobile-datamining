@@ -1,15 +1,15 @@
-// === Module 15427: EmbeddedActivityInstanceEmbed ===
+// === Module 15502: EmbeddedActivityInstanceEmbed ===
 
-// Module 15427 (EmbeddedActivityInstanceEmbed)
+// Module 15502 (EmbeddedActivityInstanceEmbed)
 import util from "util" /* 1114 */;
 import ApplicationActionCreators from "ApplicationActionCreators" /* 7836 */;
-import ContentClassificationVisibility from "ContentClassificationVisibility" /* 13507 */;
-import CodedLinksTypes from "CodedLinksTypes" /* 13508 */;
-import getPlayInContext from "getPlayInContext" /* 13509 */;
-import nativeAppMessageEmbedUtil from "nativeAppMessageEmbedUtil" /* 13511 */;
-import getApplicationInstallURL from "getApplicationInstallURL" /* 13668 */;
-import useEmbeddedActivityParticipantAvatarUris from "useEmbeddedActivityParticipantAvatarUris" /* 15410 */;
-import EmbeddedApplicationInstanceUtils from "EmbeddedApplicationInstanceUtils" /* 15428 */;
+import ContentClassificationVisibility from "ContentClassificationVisibility" /* 13525 */;
+import CodedLinksTypes from "CodedLinksTypes" /* 13526 */;
+import getPlayInContext from "getPlayInContext" /* 13527 */;
+import nativeAppMessageEmbedUtil from "nativeAppMessageEmbedUtil" /* 13529 */;
+import getApplicationInstallURL from "getApplicationInstallURL" /* 13686 */;
+import useEmbeddedActivityParticipantAvatarUris from "useEmbeddedActivityParticipantAvatarUris" /* 15485 */;
+import EmbeddedApplicationInstanceUtils from "EmbeddedApplicationInstanceUtils" /* 15503 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5249 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
@@ -18,7 +18,7 @@ import PresenceStore from "PresenceStore" /* 5787 */;
 import UserStore from "UserStore" /* 1392 */;
 
 require = fn;
-const CodedLinkExtendedType = fn(13506).CodedLinkExtendedType;
+const CodedLinkExtendedType = fn(13524).CodedLinkExtendedType;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/messages/native/renderer/row_data/embeds/EmbeddedActivityInstanceEmbed.tsx");
 

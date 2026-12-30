@@ -1,13 +1,13 @@
-// === Module 9783: GameProfileSimilarGames ===
+// === Module 9781: GameProfileSimilarGames ===
 
-// Module 9783 (GameProfileSimilarGames)
+// Module 9781 (GameProfileSimilarGames)
 import nativeDefault from "native" /* 575 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1503 */;
-import GameProfileActionCreatorsDefault from "GameProfileActionCreators" /* 9605 */;
-import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9610 */;
-import GameProfileSkeleton from "GameProfileSkeleton" /* 9709 */;
-import GameProfileSkeletonCardRowDefault from "GameProfileSkeletonCardRow" /* 9718 */;
-import useSimilarGamesDefault from "useSimilarGames" /* 9784 */;
+import GameProfileActionCreatorsDefault from "GameProfileActionCreators" /* 9603 */;
+import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9608 */;
+import GameProfileSkeleton from "GameProfileSkeleton" /* 9707 */;
+import GameProfileSkeletonCardRowDefault from "GameProfileSkeletonCardRow" /* 9716 */;
+import useSimilarGamesDefault from "useSimilarGames" /* 9782 */;
 import noop from "module_19" /* 19 */;
 
 const GameProfileSkeletonDefault = GameProfileSkeleton;
@@ -21,7 +21,7 @@ function ListPadding() {
 }
 get_ActivityIndicator = fn(17);
 ({ Pressable: closure_4, View: hasOwnProperty } = get_ActivityIndicator);
-let closure_6 = fn(9640).MOBILE_GAME_PROFILE_MAX_WIDTH;
+let closure_6 = fn(9638).MOBILE_GAME_PROFILE_MAX_WIDTH;
 const jsx = fn(21).jsx;
 const PX_16 = nativeDefault.space.PX_16;
 const PX_12 = nativeDefault.space.PX_12;
@@ -124,7 +124,7 @@ let closure_17 = noop.memo(function GameProfileSimilarGamesSkeleton(cardWidth) {
   const obj = { style: tmp.container, headerStyle: tmp.header, showViewAllSkeleton: false, skeletonTitleWidth: 124, children: null };
   const obj2 = { contentContainerStyle: tmp.skeletonCards, children: Array.from({ length: 4 }, (arg0, key) => <closure_16 key={key} animationDelayMs={key * GameProfileSkeleton.SKELETON_CARD_ANIMATION_DELAY_MS} cardWidth={cardWidth} />) };
   obj.children = jsx(GameProfileSkeletonCardRowDefault, { contentContainerStyle: tmp.skeletonCards, children: Array.from({ length: 4 }, (arg0, key) => <closure_16 key={key} animationDelayMs={key * GameProfileSkeleton.SKELETON_CARD_ANIMATION_DELAY_MS} cardWidth={cardWidth} />) });
-  return jsx(cardWidth(9708).GameProfileSectionSkeleton, { style: tmp.container, headerStyle: tmp.header, showViewAllSkeleton: false, skeletonTitleWidth: 124, children: null });
+  return jsx(cardWidth(9706).GameProfileSectionSkeleton, { style: tmp.container, headerStyle: tmp.header, showViewAllSkeleton: false, skeletonTitleWidth: 124, children: null });
 });
 let size = fn(2);
 let result = size.fileFinishedImporting("modules/game_profile/native/components/GameProfileSimilarGames.tsx");
@@ -147,7 +147,7 @@ export default function GameProfileSimilarGames(trackAction) {
       obj3.title = intl.string(trackAction(1114).t["6rLyQB"]);
       const obj5 = {
         horizontal: true,
-        renderScrollComponent: tmp2(9656),
+        renderScrollComponent: tmp2(9654),
         data: similarGames,
         renderItem(game) {
               return <closure_15 game={game.item} trackAction={trackAction} cardWidth={cardWidth} />;
@@ -162,7 +162,7 @@ export default function GameProfileSimilarGames(trackAction) {
       };
       obj3.children = jsx(trackAction(7793).FlashList, {
         horizontal: true,
-        renderScrollComponent: tmp2(9656),
+        renderScrollComponent: tmp2(9654),
         data: similarGames,
         renderItem(game) {
               return <closure_15 game={game.item} trackAction={trackAction} cardWidth={cardWidth} />;
@@ -175,8 +175,8 @@ export default function GameProfileSimilarGames(trackAction) {
         snapToInterval: result + tmp5,
         maintainVisibleContentPosition
       });
-      tmp7 = jsx(tmp2(9708), { style: null, headerStyle: null, title: null, children: null });
-      const tmp2Result = tmp2(9708);
+      tmp7 = jsx(tmp2(9706), { style: null, headerStyle: null, title: null, children: null });
+      const tmp2Result = tmp2(9706);
     }
   }
   return tmp7;

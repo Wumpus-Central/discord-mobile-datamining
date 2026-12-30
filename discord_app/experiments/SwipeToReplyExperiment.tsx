@@ -1,8 +1,8 @@
-// === Module 12388: SwipeToReplyExperiment ===
+// === Module 12406: SwipeToReplyExperiment ===
 
-// Module 12388 (SwipeToReplyExperiment)
-import LaunchPadConstants from "LaunchPadConstants" /* 12389 */;
-import useLaunchPadTypeDefault from "useLaunchPadType" /* 12390 */;
+// Module 12406 (SwipeToReplyExperiment)
+import LaunchPadConstants from "LaunchPadConstants" /* 12407 */;
+import useLaunchPadTypeDefault from "useLaunchPadType" /* 12408 */;
 import size from "module_2" /* 2 */;
 
 const LaunchPadTypes = LaunchPadConstants.LaunchPadTypes;

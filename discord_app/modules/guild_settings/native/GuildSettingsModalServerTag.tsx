@@ -1,22 +1,22 @@
-// === Module 21058: GuildSettingsModalServerTag ===
+// === Module 21084: GuildSettingsModalServerTag ===
 
-// Module 21058 (GuildSettingsModalServerTag)
+// Module 21084 (GuildSettingsModalServerTag)
 import nativeDefault from "native" /* 575 */;
-import Powerups from "Powerups" /* 8620 */;
-import GuildProfileActionCreators from "GuildProfileActionCreators" /* 9420 */;
-import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9448 */;
-import openGuildPowerupsModalDefault from "openGuildPowerupsModal" /* 13997 */;
+import Powerups from "Powerups" /* 8617 */;
+import GuildProfileActionCreators from "GuildProfileActionCreators" /* 9418 */;
+import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9446 */;
+import openGuildPowerupsModalDefault from "openGuildPowerupsModal" /* 14015 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import GuildStore from "GuildStore" /* 5262 */;
-import GuildSettingsStore from "GuildSettingsStore" /* 9449 */;
+import GuildSettingsStore from "GuildSettingsStore" /* 9447 */;
 
 require = fn;
 const AppState = fn(17).AppState;
-let GuildProfileFetchStatus = fn(9418).GuildProfileFetchStatus;
+let GuildProfileFetchStatus = fn(9416).GuildProfileFetchStatus;
 const GuildSettingsSections = fn(1071).GuildSettingsSections;
-const GuildTagConstants = fn(8619);
+const GuildTagConstants = fn(8616);
 ({ BADGES: closure_11, GuildTagBadgeSize: closure_12 } = GuildTagConstants);
 const jsxProd = fn(21);
 ({ jsx: map1, jsxs: closure_14 } = jsxProd);
@@ -41,16 +41,16 @@ export default function GuildSettingsModalServerTag(guildId) {
   let tmp = closure_15();
   const navigation = guildId(1509).useNavigation();
   let obj = guildId(1509);
-  const result = guildId(9451).canUseMobileServerTagSettings(guildId);
+  const result = guildId(9449).canUseMobileServerTagSettings(guildId);
   dependencyMap = result;
-  let obj2 = guildId(9451);
+  let obj2 = guildId(9449);
   items = [result1];
   const items1 = [guildId];
   const stateFromStores = guildId(504).useStateFromStores(items, () => GuildStore.getGuild(guildId), items1);
   const obj3 = guildId(504);
-  const guildProfile1 = guildId(9419).useGuildProfile(guildId);
+  const guildProfile1 = guildId(9417).useGuildProfile(guildId);
   ({ guildProfile, fetchStatus } = guildProfile1);
-  const obj4 = guildId(9419);
+  const obj4 = guildId(9417);
   const items2 = [closure_9];
   const stateFromStores1 = guildId(504).useStateFromStores(items2, () => closure_9.getGuildProfile());
   let obj5 = guildId(504);
@@ -61,8 +61,8 @@ export default function GuildSettingsModalServerTag(guildId) {
   closure_6 = tmp10[1];
   let guildSupportsTagsResult = null != stateFromStores;
   if (guildSupportsTagsResult) {
-    guildSupportsTagsResult = tmp2(8906).guildSupportsTags(stateFromStores);
-    const tmp2Result = tmp2(8906);
+    guildSupportsTagsResult = tmp2(8903).guildSupportsTags(stateFromStores);
+    const tmp2Result = tmp2(8903);
   }
   GuildProfileFetchStatus = guildSupportsTagsResult;
   let tag;
@@ -70,7 +70,7 @@ export default function GuildSettingsModalServerTag(guildId) {
     tag = stateFromStores1.tag;
   }
   const obj6 = guildId(504);
-  result1 = guildId(9451).isServerTagDraftDirty(stateFromStores1, stateFromStores2);
+  result1 = guildId(9449).isServerTagDraftDirty(stateFromStores1, stateFromStores2);
   let tmp16 = null != stateFromStores1;
   if (tmp16) {
     let tmp17 = null == stateFromStores1.tag;
@@ -181,7 +181,7 @@ export default function GuildSettingsModalServerTag(guildId) {
                     ({ tag: obj4.tag, badge: obj4.badge, badgeColorPrimary: obj4.badgeColorPrimary, badgeColorSecondary: obj4.badgeColorSecondary } = stateFromStores1);
                     dependencyMap = 1;
                     c3 = 1;
-                    const obj7 = { value: tmp2(9420).saveGuildProfile(guildId, { tag: null, badge: null, badgeColorPrimary: null, badgeColorSecondary: null }), done: false };
+                    const obj7 = { value: tmp2(9418).saveGuildProfile(guildId, { tag: null, badge: null, badgeColorPrimary: null, badgeColorSecondary: null }), done: false };
                     return obj7;
                   }
                 }
@@ -238,7 +238,7 @@ export default function GuildSettingsModalServerTag(guildId) {
                     obj.text = intl.string(guildId(1114).t["R3BPH+"]);
                     obj.onPress = onPress;
                     obj.disabled = !closure_1_9;
-                    return closure_13(guildId(8096).HeaderActionButton, obj);
+                    return closure_13(guildId(8093).HeaderActionButton, obj);
                   })
           };
           navigation.setOptions(obj);
@@ -283,7 +283,7 @@ export default function GuildSettingsModalServerTag(guildId) {
     obj2.badgeColorSecondary = badgeColorSecondary;
     GuildSettingsActionCreatorsDefault.updateGuildProfile(guildId, obj2);
   }, items10);
-  const tmp2Result3 = guildId(9451);
+  const tmp2Result3 = guildId(9449);
   let tmp26 = result1;
   if (result1) {
     tmp26 = !first;
@@ -316,7 +316,7 @@ export default function GuildSettingsModalServerTag(guildId) {
                   return GuildProfileActionCreators.getGuildProfile(guildId, true);
                 }
         };
-        return closure_13(navigation(15131), obj8);
+        return closure_13(navigation(15204), obj8);
       } else if (null == stateFromStores1) {
         return closure_13(tmp2(7575).SceneLoadingIndicator, {});
       } else {
@@ -361,7 +361,7 @@ export default function GuildSettingsModalServerTag(guildId) {
             let badgeColorSecondary = stateFromStores1.badgeColorSecondary;
             size.secondaryTintColor = badgeColorSecondary;
             ({ SIZE_16: obj16.width, SIZE_16: obj16.height } = closure_12);
-            tmp32Result = tmp32(tmp2(15904).GuildBadge, size);
+            tmp32Result = tmp32(tmp2(15981).GuildBadge, size);
           }
           const items12 = [tmp32Result, tmp29];
           obj13.children = items12;
@@ -387,17 +387,17 @@ export default function GuildSettingsModalServerTag(guildId) {
           const obj19 = { guildId, tag: null, badge: null, primaryColor: null, secondaryColor: null, isDirty: null };
           ({ tag: obj22.tag, badge: obj22.badge, badgeColorPrimary: obj22.primaryColor, badgeColorSecondary: obj22.secondaryColor } = stateFromStores1);
           obj19.isDirty = result1;
-          items14[3] = tmp32(tmp39(15901), obj19);
+          items14[3] = tmp32(tmp39(15978), obj19);
           obj15.children = items14;
           let tmp40 = obj15;
         } else {
           const obj20 = { guildId, onUnlockPress: callback2 };
-          const items15 = [tmp32(tmp39(21059), obj20), tmp31Result2];
+          const items15 = [tmp32(tmp39(21085), obj20), tmp31Result2];
           obj15.children = items15;
           tmp40 = obj15;
         }
         obj14.children = closure_14(tmp2(5925).Stack, tmp40);
-        return closure_13(tmp2(8423).Form, obj14);
+        return closure_13(tmp2(8420).Form, obj14);
       }
     } else {
       return closure_13(tmp2(7575).SceneLoadingIndicator, {});

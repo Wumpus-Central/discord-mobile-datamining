@@ -1,6 +1,6 @@
-// === Module 14279: InviteDetails ===
+// === Module 14297: InviteDetails ===
 
-// Module 14279 (InviteDetails)
+// Module 14297 (InviteDetails)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
@@ -10,11 +10,11 @@ import UserUtilsDefault from "UserUtils" /* 5599 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import InviteTypeUtils from "InviteTypeUtils" /* 6036 */;
 import GuildBadgeDefault from "GuildBadge" /* 6878 */;
-import GuildInviteIconDefault from "GuildInviteIcon" /* 14185 */;
-import InviteRolesListDefault from "InviteRolesList" /* 14281 */;
+import GuildInviteIconDefault from "GuildInviteIcon" /* 14203 */;
+import InviteRolesListDefault from "InviteRolesList" /* 14299 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import MultiAccountStore from "MultiAccountStore" /* 13914 */;
+import MultiAccountStore from "MultiAccountStore" /* 13932 */;
 import UserRecord from "UserRecord" /* 1411 */;
 import UserStore from "UserStore" /* 1392 */;
 
@@ -62,7 +62,7 @@ function InviteDestinationIcon(invite) {
     if (null != invite.inviter) {
       let tmp2Result = null;
       if (null != invite.inviter) {
-        const obj3 = { avatarStyle: tmp.avatar, user: null, guildId: "t", size: 1090519387 };
+        const obj3 = { avatarStyle: tmp.avatar, user: null, guildId: "t", size: true };
         const tmp14 = new UserRecord(invite.inviter);
         obj3.user = tmp14;
         obj3.size = native.AvatarSizes.XLARGE;
@@ -283,7 +283,7 @@ function InviteMemberCounts(invite) {
 const View = fn(17).View;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_9, InviteStates: closure_10 } = Constants);
-let closure_11 = fn(14280).INVITE_ROUTING_HUB_GUILD_ID;
+let closure_11 = fn(14298).INVITE_ROUTING_HUB_GUILD_ID;
 const jsxProd = fn(21);
 ({ jsx: closure_12, jsxs: map1, Fragment: closure_14 } = jsxProd);
 const createStyles = fn(5398);
@@ -342,11 +342,11 @@ export default function InviteDetails(invite) {
   if (tmp8Result) {
     const obj9 = { style: tmp.embedDetailsCard, children: null };
     const obj10 = { event: guild_scheduled_event };
-    const items3 = [closure_12(tmp4(9461).GuildEventCardHeader, obj10), , ];
+    const items3 = [closure_12(tmp4(9459).GuildEventCardHeader, obj10), , ];
     const obj11 = { event: guild_scheduled_event };
-    items3[1] = closure_12(tmp4(9461).GuildEventCardMetaInfo, obj11);
+    items3[1] = closure_12(tmp4(9459).GuildEventCardMetaInfo, obj11);
     const obj12 = { event: guild_scheduled_event };
-    items3[2] = closure_12(tmp4(9461).GuildEventCardGuildInfo, obj12);
+    items3[2] = closure_12(tmp4(9459).GuildEventCardGuildInfo, obj12);
     obj9.children = items3;
     tmp8Result = closure_13(View, obj9);
   }

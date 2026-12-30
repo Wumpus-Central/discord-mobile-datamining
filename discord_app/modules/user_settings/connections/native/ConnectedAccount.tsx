@@ -1,6 +1,6 @@
-// === Module 17524: ConnectedAccount ===
+// === Module 17585: ConnectedAccount ===
 
-// Module 17524 (ConnectedAccount)
+// Module 17585 (ConnectedAccount)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native2 from "native" /* 1189 */;
@@ -17,14 +17,14 @@ import TableRowGroupContext from "TableRowGroupContext" /* 7024 */;
 import PlatformsDefault from "Platforms" /* 7644 */;
 import ConnectedAccountsActionCreatorsDefault from "ConnectedAccountsActionCreators" /* 7858 */;
 import TableSwitchRow from "TableSwitchRow" /* 7880 */;
-import authorizeConnectionDefault from "authorizeConnection" /* 8092 */;
-import InlineNotice from "InlineNotice" /* 8273 */;
-import IconButton from "IconButton" /* 8276 */;
-import XLargeBoldIcon from "XLargeBoldIcon" /* 9565 */;
-import InfoBoxDefault from "InfoBox" /* 12378 */;
-import shouldWarnConnectedAccountTwoWayDefault from "shouldWarnConnectedAccountTwoWay" /* 17525 */;
-import XboxTwoWayLinkUpsell from "XboxTwoWayLinkUpsell" /* 17526 */;
-import PlayStationTwoWayLinkUpsell from "PlayStationTwoWayLinkUpsell" /* 17529 */;
+import authorizeConnectionDefault from "authorizeConnection" /* 8089 */;
+import InlineNotice from "InlineNotice" /* 8270 */;
+import IconButton from "IconButton" /* 8273 */;
+import XLargeBoldIcon from "XLargeBoldIcon" /* 9563 */;
+import InfoBoxDefault from "InfoBox" /* 12396 */;
+import shouldWarnConnectedAccountTwoWayDefault from "shouldWarnConnectedAccountTwoWay" /* 17586 */;
+import XboxTwoWayLinkUpsell from "XboxTwoWayLinkUpsell" /* 17587 */;
+import PlayStationTwoWayLinkUpsell from "PlayStationTwoWayLinkUpsell" /* 17590 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -480,36 +480,36 @@ prototype["renderMetadata"] = function renderMetadata() {
     const createdAtDate = account(7859).getCreatedAtDate(metadata[MetadataFields.CREATED_AT], tmp2);
     const type = account.type;
     if (constants2.REDDIT === type) {
-      let redditMetadataItems = tmp3(12552).generateRedditMetadataItems(metadata);
-      const tmp3Result = tmp3(12552);
+      let redditMetadataItems = tmp3(12570).generateRedditMetadataItems(metadata);
+      const tmp3Result = tmp3(12570);
     } else if (constants2.STEAM === type) {
-      redditMetadataItems = tmp3(12552).generateSteamMetadataItems(metadata);
-      const tmp3Result7 = tmp3(12552);
+      redditMetadataItems = tmp3(12570).generateSteamMetadataItems(metadata);
+      const tmp3Result7 = tmp3(12570);
     } else if (constants2.LETTERBOXD === type) {
-      redditMetadataItems = tmp3(12552).generateLetterboxdMetadataItems(metadata);
-      const tmp3Result8 = tmp3(12552);
+      redditMetadataItems = tmp3(12570).generateLetterboxdMetadataItems(metadata);
+      const tmp3Result8 = tmp3(12570);
     } else {
       if (constants2.BLUESKY !== type) {
         if (constants2.TWITTER !== type) {
           if (constants2.MASTODON !== type) {
             if (constants2.EBAY === type) {
-              redditMetadataItems = tmp3(12552).generateEbayMetadataItems(metadata);
-              const tmp3Result9 = tmp3(12552);
+              redditMetadataItems = tmp3(12570).generateEbayMetadataItems(metadata);
+              const tmp3Result9 = tmp3(12570);
             } else if (constants2.PAYPAL === type) {
-              redditMetadataItems = tmp3(12552).generatePaypalMetadataItems(metadata);
-              const tmp3Result10 = tmp3(12552);
+              redditMetadataItems = tmp3(12570).generatePaypalMetadataItems(metadata);
+              const tmp3Result10 = tmp3(12570);
             } else {
               redditMetadataItems = [];
               if (constants2.TIKTOK === type) {
-                redditMetadataItems = tmp3(12552).generateTikTokMetadataItems(metadata);
-                const tmp3Result11 = tmp3(12552);
+                redditMetadataItems = tmp3(12570).generateTikTokMetadataItems(metadata);
+                const tmp3Result11 = tmp3(12570);
               }
             }
           }
         }
       }
-      redditMetadataItems = tmp3(12552).generateTwitterMetadataItems(metadata);
-      const tmp3Result12 = tmp3(12552);
+      redditMetadataItems = tmp3(12570).generateTwitterMetadataItems(metadata);
+      const tmp3Result12 = tmp3(12570);
     }
     if (null !== createdAtDate) {
       let obj = { variant: "body-xs/normal", color: "interactive-text-default", children: null };
@@ -585,9 +585,9 @@ prototype["renderMetadata"] = function renderMetadata() {
       const obj15 = self(7644);
     } else {
       if (self.state.metadataAlreadyRefreshed) {
-        let tmp20Result = closure_15(tmp3(9015).CheckmarkLargeBoldIcon, { size: "sm" });
+        let tmp20Result = closure_15(tmp3(9012).CheckmarkLargeBoldIcon, { size: "sm" });
       } else {
-        tmp20Result = closure_15(tmp3(12926).RefreshIcon, { size: "sm" });
+        tmp20Result = closure_15(tmp3(12944).RefreshIcon, { size: "sm" });
       }
       const obj12 = { size: "sm", variant: "icon-only", icon: tmp20Result, accessibilityLabel: null, onPress: null, disabled: null };
       const intl3 = tmp3(1114).intl;
@@ -597,7 +597,7 @@ prototype["renderMetadata"] = function renderMetadata() {
       const obj13 = { style: tmp.metadataContainer, children: null };
       const obj14 = { style: tmp.metadataItemsContainer, children: redditMetadataItems };
       const items2 = [closure_15(View, obj14), ];
-      const obj16 = { style: tmp.refreshButtonContainer, children: closure_15(tmp3(8276).IconButton, obj12) };
+      const obj16 = { style: tmp.refreshButtonContainer, children: closure_15(tmp3(8273).IconButton, obj12) };
       items2[1] = closure_15(View, obj16);
       obj13.children = items2;
       return closure_16(View, obj13);

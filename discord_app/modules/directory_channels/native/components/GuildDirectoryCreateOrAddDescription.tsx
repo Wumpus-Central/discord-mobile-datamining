@@ -1,7 +1,7 @@
-// === Module 13841: GuildDirectoryCreateOrAddDescription ===
+// === Module 13859: GuildDirectoryCreateOrAddDescription ===
 
-// Module 13841 (GuildDirectoryCreateOrAddDescription)
-import GuildDirectoryEditDescriptionTemplateDefault from "GuildDirectoryEditDescriptionTemplate" /* 13839 */;
+// Module 13859 (GuildDirectoryCreateOrAddDescription)
+import GuildDirectoryEditDescriptionTemplateDefault from "GuildDirectoryEditDescriptionTemplate" /* 13857 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 
@@ -129,5 +129,5 @@ export default function GuildDirectoryCreateOrAddDescription(directoryChannelId)
   items1[1] = closure_6(GuildDirectoryEditDescriptionTemplateDefault, obj6);
   obj2.children = items1;
   obj.children = closure_7(closure_5, obj2);
-  return closure_6(directoryChannelId(13831).GuildDirectoryAddModalScreen, obj);
+  return closure_6(directoryChannelId(13849).GuildDirectoryAddModalScreen, obj);
 };

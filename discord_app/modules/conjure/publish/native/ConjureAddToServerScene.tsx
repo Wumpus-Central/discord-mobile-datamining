@@ -1,9 +1,9 @@
-// === Module 19910: ConjureAddToServerScene ===
+// === Module 19933: ConjureAddToServerScene ===
 
-// Module 19910 (ConjureAddToServerScene)
+// Module 19933 (ConjureAddToServerScene)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
-import ConjureChatHeader from "ConjureChatHeader" /* 19559 */;
+import ConjureChatHeader from "ConjureChatHeader" /* 19602 */;
 import noop from "module_19" /* 19 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
 
@@ -89,7 +89,7 @@ function AddToServerPage(project) {
     }
   });
   review = tmp6.review;
-  ({ saveError, disabled, handlePublish, onConjureIcon, onConjureCover } = tmp6);
+  ({ saveError, disabled, handlePublish, onConjureIcon } = tmp6);
   const obj2 = navigation(top[13]);
   const obj3 = {
     open: isFocused,
@@ -118,8 +118,8 @@ function AddToServerPage(project) {
   const token = navigation(top[18]).useToken(tmp5(tmp2[5]).colors.BACKGROUND_BASE_LOWEST);
   const tmp15 = closure_8(review(top[19]), {
     review,
+    addingToServer: true,
     onConjureIcon,
-    onConjureCover,
     onDescriptionSelectionChange(current) {
       closure_4.current = current;
     }
@@ -130,8 +130,8 @@ function AddToServerPage(project) {
   const obj9 = { variant: "tertiary", size: "md", icon: null, accessibilityLabel: null, disabled: null, onPress: null };
   const obj5 = {
     review,
+    addingToServer: true,
     onConjureIcon,
-    onConjureCover,
     onDescriptionSelectionChange(current) {
       closure_4.current = current;
     }
@@ -266,8 +266,8 @@ export default function ConjureAddToServerScene(projectId) {
   const stateFromStores = projectId(504).useStateFromStores(items, () => ConjureProjectStore.getProject(projectId), items1);
   const obj3 = { guildId, platform: null };
   const obj2 = projectId(504);
-  obj3.platform = projectId(19567).CONJURE_NATIVE_PUBLISH_PLATFORM;
-  const tmp3Result = navigation(11075)(projectId, obj3);
+  obj3.platform = projectId(19610).CONJURE_NATIVE_PUBLISH_PLATFORM;
+  const tmp3Result = navigation(11086)(projectId, obj3);
   dependencyMap = tmp5;
   const items2 = [navigation, null == stateFromStores || null == tmp3Result];
   const effect = noop.useEffect(() => {

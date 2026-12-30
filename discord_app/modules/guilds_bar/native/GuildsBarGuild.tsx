@@ -1,18 +1,18 @@
-// === Module 19149: GuildsBarGuild ===
+// === Module 19204: GuildsBarGuild ===
 
-// Module 19149 (GuildsBarGuild)
+// Module 19204 (GuildsBarGuild)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import GuildIcon from "GuildIcon" /* 6874 */;
-import getGuildsBarGuildMenuItemsDefault from "getGuildsBarGuildMenuItems" /* 19121 */;
-import GuildsBarAnimatedItemWrapperDefault from "GuildsBarAnimatedItemWrapper" /* 19129 */;
-import isGuildsBarGuildDataEqualDefault from "isGuildsBarGuildDataEqual" /* 19161 */;
-import useGuildsBarBadgesDefault from "useGuildsBarBadges" /* 19162 */;
-import usePreloadedGuildAssetDefault from "usePreloadedGuildAsset" /* 19168 */;
-import getGuildsBarGuildAccessibilityActionsDefault from "getGuildsBarGuildAccessibilityActions" /* 19169 */;
+import getGuildsBarGuildMenuItemsDefault from "getGuildsBarGuildMenuItems" /* 19174 */;
+import GuildsBarAnimatedItemWrapperDefault from "GuildsBarAnimatedItemWrapper" /* 19182 */;
+import isGuildsBarGuildDataEqualDefault from "isGuildsBarGuildDataEqual" /* 19216 */;
+import useGuildsBarBadgesDefault from "useGuildsBarBadges" /* 19217 */;
+import usePreloadedGuildAssetDefault from "usePreloadedGuildAsset" /* 19223 */;
+import getGuildsBarGuildAccessibilityActionsDefault from "getGuildsBarGuildAccessibilityActions" /* 19224 */;
 import noop from "module_19" /* 19 */;
 import GuildAvailabilityStore from "GuildAvailabilityStore" /* 6265 */;
-import GuildReadStateStore from "GuildReadStateStore" /* 9289 */;
+import GuildReadStateStore from "GuildReadStateStore" /* 9286 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5768 */;
 import SortedGuildStore from "SortedGuildStore" /* 6263 */;
@@ -22,8 +22,8 @@ const require = globalThis.__r;
 require = fn;
 const GuildRecord = fn(5268);
 ({ getGuildIconSource: closure_4, getGuildIconURL: hasOwnProperty } = GuildRecord);
-const useItemDragState = fn(19120).useItemDragState;
-const TRANSITION_PHYSICS = fn(19117).TRANSITION_PHYSICS;
+const useItemDragState = fn(19173).useItemDragState;
+const TRANSITION_PHYSICS = fn(19170).TRANSITION_PHYSICS;
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const jsxProd = fn(21);
 ({ Fragment: closure_14, jsxs: closure_15, jsx: closure_16 } = jsxProd);
@@ -119,7 +119,7 @@ export default noop.memo(function GuildsBarGuild(guildId) {
               const obj2 = c1(1259);
             }
           }
-          c1(15776)(_undefined);
+          c1(15853)(_undefined);
         }
       }
       const obj3 = { title: null, body: null };
@@ -290,12 +290,12 @@ export default noop.memo(function GuildsBarGuild(guildId) {
   if (enableHome) {
     if (!flag2) {
       const obj10 = { guildId, onActiveHookChange: callback };
-      tmp28Result = closure_16(tmp4(19150), obj10);
+      tmp28Result = closure_16(tmp4(19205), obj10);
     }
   }
   obj8.expandedChildren = tmp28Result;
   if (isUnavailable) {
-    const obj11 = { source: tmp4(19172), style: tmp.guildIcon };
+    const obj11 = { source: tmp4(19227), style: tmp.guildIcon };
     let tmp28Result2 = closure_16(tmp4(6122), obj11);
     const tmp4Result3 = tmp4(6122);
   } else if (null != tmp15) {

@@ -1,8 +1,8 @@
-// === Module 15284: MediaViewerItemTransformPresenter ===
+// === Module 15360: MediaViewerItemTransformPresenter ===
 
-// Module 15284 (MediaViewerItemTransformPresenter)
+// Module 15360 (MediaViewerItemTransformPresenter)
 import _modDef1662 from "module_1662" /* 1662 */;
-import getMediaViewerStateForScreenDefault from "getMediaViewerStateForScreen" /* 15279 */;
+import getMediaViewerStateForScreenDefault from "getMediaViewerStateForScreen" /* 15355 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;

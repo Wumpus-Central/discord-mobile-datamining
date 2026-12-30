@@ -1,6 +1,6 @@
-// === Module 9405: CreateChannelModalActionCreators ===
+// === Module 9403: CreateChannelModalActionCreators ===
 
-// Module 9405 (CreateChannelModalActionCreators)
+// Module 9403 (CreateChannelModalActionCreators)
 import ChannelRecord from "ChannelRecord" /* 5253 */;
 import transitionToChannel from "transitionToChannel" /* 5966 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5974 */;
@@ -35,8 +35,8 @@ export default {
             }
           }
       };
-      obj2.pushLazy(self(2128)(9397, dependencyMap.paths), obj, CREATE_CHANNEL_MODAL_KEY);
-      const tmp9 = self(2128)(9397, dependencyMap.paths);
+      obj2.pushLazy(self(2128)(9395, dependencyMap.paths), obj, CREATE_CHANNEL_MODAL_KEY);
+      const tmp9 = self(2128)(9395, dependencyMap.paths);
     }
   },
   close() {

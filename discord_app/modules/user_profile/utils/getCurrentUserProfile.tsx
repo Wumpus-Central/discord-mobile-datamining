@@ -1,8 +1,8 @@
-// === Module 10640: getCurrentUserProfile ===
+// === Module 10638: getCurrentUserProfile ===
 
-// Module 10640 (getCurrentUserProfile)
+// Module 10638 (getCurrentUserProfile)
 import UserStore from "UserStore" /* 1392 */;
-import UserProfileStore from "UserProfileStore" /* 8029 */;
+import UserProfileStore from "UserProfileStore" /* 8041 */;
 
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_profile/utils/getCurrentUserProfile.tsx");

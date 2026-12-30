@@ -1,8 +1,8 @@
-// === Module 9869: outbound_promotion_popover ===
+// === Module 9867: outbound_promotion_popover ===
 
-// Module 9869 (outbound_promotion_popover)
+// Module 9867 (outbound_promotion_popover)
 import _mod1199 from "module_1199" /* 1199 */;
-import theme_aware_asset from "theme_aware_asset" /* 9842 */;
+import theme_aware_asset from "theme_aware_asset" /* 9840 */;
 import _slicedToArray from "module_32" /* 32 */;
 
 require = fn;

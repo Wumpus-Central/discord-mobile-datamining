@@ -1,7 +1,7 @@
-// === Module 20880: SavedMessagesManager ===
+// === Module 20906: SavedMessagesManager ===
 
-// Module 20880 (SavedMessagesManager)
-import SavedMessagesActions from "SavedMessagesActions" /* 12042 */;
+// Module 20906 (SavedMessagesManager)
+import SavedMessagesActions from "SavedMessagesActions" /* 12060 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7786 */;
 

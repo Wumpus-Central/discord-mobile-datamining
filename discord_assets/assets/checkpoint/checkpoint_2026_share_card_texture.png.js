@@ -1,6 +1,6 @@
-// === Module 13202: ? ===
+// === Module 13220: ? ===
 
-// Module 13202
+// Module 13220
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/checkpoint_2026_share_card_texture.png.js");

@@ -1,10 +1,10 @@
-// === Module 17867: GuildRoleSubscriptionsCancelSetting ===
+// === Module 17926: GuildRoleSubscriptionsCancelSetting ===
 
-// Module 17867 (GuildRoleSubscriptionsCancelSetting)
+// Module 17926 (GuildRoleSubscriptionsCancelSetting)
 import Constants from "Constants" /* 1071 */;
 import util from "util" /* 1114 */;
-import SettingsConstants from "SettingsConstants" /* 8661 */;
-import SettingBuilders from "SettingBuilders" /* 12393 */;
+import SettingsConstants from "SettingsConstants" /* 8658 */;
+import SettingBuilders from "SettingBuilders" /* 12411 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

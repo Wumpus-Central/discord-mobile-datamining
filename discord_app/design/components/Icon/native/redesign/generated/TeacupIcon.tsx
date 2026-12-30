@@ -1,9 +1,9 @@
-// === Module 18266: TeacupIcon ===
+// === Module 18325: TeacupIcon ===
 
-// Module 18266 (TeacupIcon)
+// Module 18325 (TeacupIcon)
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage from "BaseIconImage" /* 6121 */;
-import _mod18267 from "module_18267" /* 18267 */;
+import _mod18326 from "module_18326" /* 18326 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function TeacupIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod18267, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod18326, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

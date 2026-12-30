@@ -1,6 +1,6 @@
-// === Module 13484: CheckpointCustomizationStat ===
+// === Module 13502: CheckpointCustomizationStat ===
 
-// Module 13484 (CheckpointCustomizationStat)
+// Module 13502 (CheckpointCustomizationStat)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
@@ -9,17 +9,17 @@ import _modDef3715 from "module_3715" /* 3715 */;
 import CheckpointCustomizationUtils from "CheckpointCustomizationUtils" /* 6707 */;
 import CheckpointStatsUtils from "CheckpointStatsUtils" /* 6710 */;
 import ChatIcon from "ChatIcon" /* 6962 */;
-import GameControllerIcon from "GameControllerIcon" /* 8101 */;
-import CalendarIcon from "CalendarIcon" /* 9475 */;
-import ServerIcon from "ServerIcon" /* 10999 */;
-import EmojiSlightlySmilingFaceIcon from "EmojiSlightlySmilingFaceIcon" /* 13204 */;
-import MicrophoneIcon from "MicrophoneIcon" /* 13212 */;
-import CheckpointStatNumberDefault from "CheckpointStatNumber" /* 13421 */;
-import CheckpointTextDefault from "CheckpointText" /* 13422 */;
-import CheckpointNumberUtils from "CheckpointNumberUtils" /* 13451 */;
-import CheckpointTagDefault from "CheckpointTag" /* 13460 */;
+import GameControllerIcon from "GameControllerIcon" /* 8098 */;
+import CalendarIcon from "CalendarIcon" /* 9473 */;
+import ServerIcon from "ServerIcon" /* 10997 */;
+import EmojiSlightlySmilingFaceIcon from "EmojiSlightlySmilingFaceIcon" /* 13222 */;
+import MicrophoneIcon from "MicrophoneIcon" /* 13230 */;
+import CheckpointStatNumberDefault from "CheckpointStatNumber" /* 13439 */;
+import CheckpointTextDefault from "CheckpointText" /* 13440 */;
+import CheckpointNumberUtils from "CheckpointNumberUtils" /* 13469 */;
+import CheckpointTagDefault from "CheckpointTag" /* 13478 */;
 import noop from "module_19" /* 19 */;
-import CheckpointStore from "CheckpointStore" /* 13187 */;
+import CheckpointStore from "CheckpointStore" /* 13205 */;
 
 require = fn;
 const View = fn(17).View;

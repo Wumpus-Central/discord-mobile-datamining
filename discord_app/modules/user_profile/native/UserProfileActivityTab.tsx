@@ -1,9 +1,9 @@
-// === Module 16445: UserProfileActivityTab ===
+// === Module 16508: UserProfileActivityTab ===
 
-// Module 16445 (UserProfileActivityTab)
+// Module 16508 (UserProfileActivityTab)
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5926 */;
-import UserProfileRecentActivityCardDefault from "UserProfileRecentActivityCard" /* 16450 */;
+import UserProfileRecentActivityCardDefault from "UserProfileRecentActivityCard" /* 16513 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -48,7 +48,7 @@ function RecentActivityIntroText() {
         accessibilityRole: "link",
         onPress() {
           const obj2 = { href: null };
-          const obj = learnMore(8157);
+          const obj = learnMore(8154);
           obj2.href = closure_1_1(2198).getArticleURL(constants.ACTIVITY_STATUS_SETTINGS);
           return obj.handleClick(obj2);
         },
@@ -84,13 +84,13 @@ const result = size.fileFinishedImporting("modules/user_profile/native/UserProfi
 export default function UserProfileActivityTab(user) {
   user = user.user;
   ({ currentUser, guildId, cardStyle } = user);
-  ({ recent, isCurrentUser, hasCurrentActivity, hasRecentActivity } = cardStyle(16446)({ userId: user.id, currentUserId: currentUser.id, guildId }));
+  ({ recent, isCurrentUser, hasCurrentActivity, hasRecentActivity } = cardStyle(16509)({ userId: user.id, currentUserId: currentUser.id, guildId }));
   if (!hasCurrentActivity) {
     if (!hasRecentActivity) {
       if (tmp4) {
         let tmp10Result = closure_5(UserProfileActivityTabSkeleton, {});
       } else {
-        const tmp7 = user(16449);
+        const tmp7 = user(16512);
         if (isCurrentUser) {
           tmp10Result = closure_5(tmp7.UserProfileActivityEmptyCurrentUser, {});
         } else {
@@ -106,7 +106,7 @@ export default function UserProfileActivityTab(user) {
     const intl = user(1114).intl;
     obj3.heading = intl.string(user(1114).t.J6STd9);
     const obj4 = { user, currentUser, guildId, style: cardStyle };
-    obj3.children = closure_5(cardStyle(16321), obj4);
+    obj3.children = closure_5(cardStyle(16384), obj4);
     hasCurrentActivity = closure_5(Section, obj3);
   }
   items = [hasCurrentActivity, ];
@@ -125,5 +125,5 @@ export default function UserProfileActivityTab(user) {
   items[1] = hasRecentActivity;
   tmp10Result = closure_6(closure_7, { children: items });
   const obj = { userId: user.id, currentUserId: currentUser.id, guildId };
-  const tmp3 = cardStyle(16446)({ userId: user.id, currentUserId: currentUser.id, guildId });
+  const tmp3 = cardStyle(16509)({ userId: user.id, currentUserId: currentUser.id, guildId });
 };

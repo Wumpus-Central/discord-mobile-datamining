@@ -1,7 +1,7 @@
-// === Module 15646: orderMarketablePerksForDisplay ===
+// === Module 15723: orderMarketablePerksForDisplay ===
 
-// Module 15646 (orderMarketablePerksForDisplay)
-import Powerups from "Powerups" /* 8620 */;
+// Module 15723 (orderMarketablePerksForDisplay)
+import Powerups from "Powerups" /* 8617 */;
 import _slicedToArray from "module_32" /* 32 */;
 
 require = fn;

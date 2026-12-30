@@ -1,11 +1,11 @@
-// === Module 8895: avatar_decorations/AvatarDecorationUtils ===
+// === Module 8892: avatar_decorations/AvatarDecorationUtils ===
 
-// Module 8895 (avatar_decorations/AvatarDecorationUtils)
+// Module 8892 (avatar_decorations/AvatarDecorationUtils)
 import native from "native" /* 1189 */;
 import AvatarDecorationConstants from "AvatarDecorationConstants" /* 1420 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
-import UserProfileCosmeticSheetKeys from "UserProfileCosmeticSheetKeys" /* 15359 */;
+import UserProfileCosmeticSheetKeys from "UserProfileCosmeticSheetKeys" /* 15435 */;
 import size from "module_2" /* 2 */;
 
 let closure_3 = AvatarDecorationConstants.DECORATION_TO_AVATAR_RATIO;
@@ -56,10 +56,10 @@ export function openAvatarDecorationActionSheet(currentAvatarDecoration) {
     if (!isTryItOut) {
       const tmpResult = ActionSheetActionCreatorsDefault;
       const obj2 = { user, guildId, analyticsLocations };
-      tmpResult.openLazy(asyncRequireImpl(8896, dependencyMap.paths), UserProfileCosmeticSheetKeys.AVATAR_DECORATION_SELECTION_SHEET_V2_KEY, obj2);
-      const tmp5 = asyncRequireImpl(8896, dependencyMap.paths);
+      tmpResult.openLazy(asyncRequireImpl(8893, dependencyMap.paths), UserProfileCosmeticSheetKeys.AVATAR_DECORATION_SELECTION_SHEET_V2_KEY, obj2);
+      const tmp5 = asyncRequireImpl(8893, dependencyMap.paths);
     }
   }
-  ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(15360, dependencyMap.paths), "Edit Avatar Decoration", { user, guildId, currentAvatarDecoration: currentAvatarDecoration.currentAvatarDecoration, isTryItOut, analyticsLocations });
+  ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(15436, dependencyMap.paths), "Edit Avatar Decoration", { user, guildId, currentAvatarDecoration: currentAvatarDecoration.currentAvatarDecoration, isTryItOut, analyticsLocations });
   const tmpResult2 = ActionSheetActionCreatorsDefault;
 }

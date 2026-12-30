@@ -1,7 +1,7 @@
-// === Module 12367: CheckoutError ===
+// === Module 12385: CheckoutError ===
 
-// Module 12367 (CheckoutError)
-import RevenueError2 from "RevenueError" /* 12368 */;
+// Module 12385 (CheckoutError)
+import RevenueError2 from "RevenueError" /* 12386 */;
 import size from "module_2" /* 2 */;
 
 const RevenueError = RevenueError2.RevenueError;

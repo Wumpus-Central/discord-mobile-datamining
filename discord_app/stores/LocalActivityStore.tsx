@@ -1,26 +1,26 @@
-// === Module 7975: LocalActivityStore ===
+// === Module 7977: LocalActivityStore ===
 
-// Module 7975 (LocalActivityStore)
+// Module 7977 (LocalActivityStore)
 import applyDefault from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import _modDef1348 from "module_1348" /* 1348 */;
 import FlagUtils from "FlagUtils" /* 1410 */;
 import ActivityTypes from "ActivityTypes" /* 5788 */;
-import ActivityGamePlatforms from "ActivityGamePlatforms" /* 8113 */;
-import ActivityFlagUtils from "ActivityFlagUtils" /* 12810 */;
+import ActivityGamePlatforms from "ActivityGamePlatforms" /* 8110 */;
+import ActivityFlagUtils from "ActivityFlagUtils" /* 12828 */;
 import _slicedToArray from "module_32" /* 32 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5249 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
 import RunningGameStore from "RunningGameStore" /* 2148 */;
-import SocialSdkApplicationStore from "SocialSdkApplicationStore" /* 7976 */;
-import FirstPartyRichPresenceStore from "FirstPartyRichPresenceStore" /* 7977 */;
-import SpotifyStore from "SpotifyStore" /* 7950 */;
+import SocialSdkApplicationStore from "SocialSdkApplicationStore" /* 7978 */;
+import FirstPartyRichPresenceStore from "FirstPartyRichPresenceStore" /* 7979 */;
+import SpotifyStore from "SpotifyStore" /* 7952 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5987 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import DetectableGameStore from "DetectableGameStore" /* 2168 */;
-import ExternalStreamingStore from "ExternalStreamingStore" /* 15627 */;
+import ExternalStreamingStore from "ExternalStreamingStore" /* 15704 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;
 import SessionsStore from "SessionsStore" /* 5590 */;
 

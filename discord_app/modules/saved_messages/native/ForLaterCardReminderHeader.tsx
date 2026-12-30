@@ -1,10 +1,10 @@
-// === Module 12059: ForLaterCardReminderHeader ===
+// === Module 12077: ForLaterCardReminderHeader ===
 
-// Module 12059 (ForLaterCardReminderHeader)
+// Module 12077 (ForLaterCardReminderHeader)
 import jsxProd from "jsxProd" /* 21 */;
 import ClockIcon from "ClockIcon" /* 6144 */;
-import ForLaterCardStatusHeader from "ForLaterCardStatusHeader" /* 10265 */;
-import SavedMessageUtils from "SavedMessageUtils" /* 12049 */;
+import ForLaterCardStatusHeader from "ForLaterCardStatusHeader" /* 10263 */;
+import SavedMessageUtils from "SavedMessageUtils" /* 12067 */;
 import size from "module_2" /* 2 */;
 
 const jsx = jsxProd.jsx;

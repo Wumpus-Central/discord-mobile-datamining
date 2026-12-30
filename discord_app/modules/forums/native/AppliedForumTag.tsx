@@ -1,13 +1,13 @@
-// === Module 11908: AppliedForumTag ===
+// === Module 11926: AppliedForumTag ===
 
-// Module 11908 (AppliedForumTag)
+// Module 11926 (AppliedForumTag)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import EmojiDefault from "Emoji" /* 7799 */;
-import ForumTagContextMenuDefault from "ForumTagContextMenu" /* 11909 */;
+import ForumTagContextMenuDefault from "ForumTagContextMenu" /* 11927 */;
 import noop from "module_19" /* 19 */;
 import EmojiStore from "EmojiStore" /* 6284 */;
 

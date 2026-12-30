@@ -1,14 +1,14 @@
-// === Module 16426: UserProfileWidgetsEmptyState ===
+// === Module 16489: UserProfileWidgetsEmptyState ===
 
-// Module 16426 (UserProfileWidgetsEmptyState)
+// Module 16489 (UserProfileWidgetsEmptyState)
 import nativeDefault from "native" /* 575 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
-import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 9097 */;
-import useAddableWidgetsDefault from "useAddableWidgets" /* 16417 */;
-import UserProfileWidgetOptionAddButton from "UserProfileWidgetOptionAddButton" /* 16427 */;
-import useApplicationWidgetAffinityDataDefault from "useApplicationWidgetAffinityData" /* 16431 */;
-import WidgetEmptyStateSuggestionUtils from "WidgetEmptyStateSuggestionUtils" /* 16434 */;
+import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 9094 */;
+import useAddableWidgetsDefault from "useAddableWidgets" /* 16480 */;
+import UserProfileWidgetOptionAddButton from "UserProfileWidgetOptionAddButton" /* 16490 */;
+import useApplicationWidgetAffinityDataDefault from "useApplicationWidgetAffinityData" /* 16494 */;
+import WidgetEmptyStateSuggestionUtils from "WidgetEmptyStateSuggestionUtils" /* 16497 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
@@ -18,7 +18,7 @@ const require = globalThis.__r;
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ ScrollView: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
-let closure_8 = fn(8982).TrackUserProfileEditActions;
+let closure_8 = fn(8979).TrackUserProfileEditActions;
 const PROFILE_SIDE_PADDING = fn(7888).PROFILE_SIDE_PADDING;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
@@ -65,7 +65,7 @@ export default function UserProfileWidgetsEmptyState() {
   const callback = obj2.useCallback((nativeEvent) => {
     _slicedToArray(nativeEvent.nativeEvent.layout.width);
   }, []);
-  id = tmp4(16436)();
+  id = tmp4(16499)();
   const tmp7 = _slicedToArray(noop.useState(0), 2);
   const canConjureCustomWidget = require("ConjureCustomWidget").useCanConjureCustomWidget(UserProfileWidgetsEmptyState);
   const tmp2Result = require("ConjureCustomWidget");
@@ -106,7 +106,7 @@ export default function UserProfileWidgetsEmptyState() {
     ];
     if (isConjureMobileEnabled) {
       const obj8 = { width: result, padding: PX_16 };
-      isConjureMobileEnabled = closure_10(tmp4(16438), obj8);
+      isConjureMobileEnabled = closure_10(tmp4(16501), obj8);
     }
     items4[1] = isConjureMobileEnabled;
     obj7.children = items4;
@@ -119,7 +119,7 @@ export default function UserProfileWidgetsEmptyState() {
   obj10.onPress = function onPress() {
     const result = UserProfileAnalyticsUtils.trackUserProfileEditAction({ userId, action: constants.PRESS_ADD_WIDGET });
     const obj2 = { userId, action: constants.PRESS_ADD_WIDGET };
-    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(16440, dependencyMap.paths), "UserProfileWidgetAddActionSheet");
+    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(16503, dependencyMap.paths), "UserProfileWidgetAddActionSheet");
   };
   items3[2] = closure_10(require("components/Button/Button").Button, obj10);
   obj3.children = items3;

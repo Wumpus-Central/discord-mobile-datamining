@@ -1,6 +1,6 @@
-// === Module 13873: DoubleTapToReactActionSheet ===
+// === Module 13891: DoubleTapToReactActionSheet ===
 
-// Module 13873 (DoubleTapToReactActionSheet)
+// Module 13891 (DoubleTapToReactActionSheet)
 import nativeDefault from "native" /* 575 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;
 import _mod1662 from "module_1662" /* 1662 */;
@@ -9,7 +9,7 @@ import UserSettings from "UserSettings" /* 5226 */;
 import UnicodeEmojisDefault from "UnicodeEmojis" /* 5344 */;
 import spring_spring from "spring/spring" /* 5937 */;
 import timing_timing from "timing/timing" /* 5952 */;
-import DoubleTapToReactUtils from "DoubleTapToReactUtils" /* 8655 */;
+import DoubleTapToReactUtils from "DoubleTapToReactUtils" /* 8652 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;

@@ -1,7 +1,7 @@
-// === Module 14844: createEmbeddedAppFrameScript ===
+// === Module 14863: createEmbeddedAppFrameScript ===
 
-// Module 14844 (createEmbeddedAppFrameScript)
-import EmbeddedAppConstants from "EmbeddedAppConstants" /* 14812 */;
+// Module 14863 (createEmbeddedAppFrameScript)
+import EmbeddedAppConstants from "EmbeddedAppConstants" /* 8070 */;
 import size from "module_2" /* 2 */;
 
 let closure_0 = EmbeddedAppConstants.EMBEDDED_APP_PAGE_LOADED_MESSAGE;

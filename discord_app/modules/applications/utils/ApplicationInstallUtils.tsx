@@ -1,9 +1,9 @@
-// === Module 11221: ApplicationInstallUtils ===
+// === Module 11240: ApplicationInstallUtils ===
 
-// Module 11221 (ApplicationInstallUtils)
+// Module 11240 (ApplicationInstallUtils)
 import isConjureApplicationDefault from "isConjureApplication" /* 5583 */;
-import ApplicationIntegrationType from "ApplicationIntegrationType" /* 8073 */;
-import ApplicationCommandIndexStore from "ApplicationCommandIndexStore" /* 10168 */;
+import ApplicationIntegrationType from "ApplicationIntegrationType" /* 8071 */;
+import ApplicationCommandIndexStore from "ApplicationCommandIndexStore" /* 10166 */;
 
 require = fn;
 const BuiltInSectionId = fn(6896).BuiltInSectionId;

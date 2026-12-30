@@ -1,12 +1,12 @@
-// === Module 12358: GiftCodeStore ===
+// === Module 12376: GiftCodeStore ===
 
-// Module 12358 (GiftCodeStore)
+// Module 12376 (GiftCodeStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import _modDef2178 from "module_2178" /* 2178 */;
 import GiftCodeUtils from "GiftCodeUtils" /* 6154 */;
-import GiftCodeActionCreatorsDefault from "GiftCodeActionCreators" /* 12359 */;
-import GiftCodeRecord from "GiftCodeRecord" /* 10682 */;
+import GiftCodeActionCreatorsDefault from "GiftCodeActionCreators" /* 12377 */;
+import GiftCodeRecord from "GiftCodeRecord" /* 10680 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 
 require = fn;
@@ -93,7 +93,7 @@ function updateGiftCode(giftCode) {
                                             closure_2_20.emitChange();
                                           } else if (null != closure_2_9[closure_1_0]) {
                                             let _Math = Math;
-                                            obj2.start(Math.min(closure_2_6, diff), /* F105735 */ function() { ... });
+                                            obj2.start(Math.min(closure_2_6, diff), /* F105949 */ function() { ... });
                                           }
                                           let obj3 = closure_2_1(closure_2_2[4])();
                                         }

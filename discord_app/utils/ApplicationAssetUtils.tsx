@@ -1,13 +1,13 @@
-// === Module 7971: ApplicationAssetUtils ===
+// === Module 7973: ApplicationAssetUtils ===
 
-// Module 7971 (ApplicationAssetUtils)
+// Module 7973 (ApplicationAssetUtils)
 import LoggerDefault from "Logger" /* 3 */;
 import _modDef38 from "module_38" /* 38 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;
 import ImageLoaderUtils from "ImageLoaderUtils" /* 1453 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ApplicationAssetsStore from "ApplicationAssetsStore" /* 7972 */;
+import ApplicationAssetsStore from "ApplicationAssetsStore" /* 7974 */;
 
 require = fn;
 function updateAssets() {

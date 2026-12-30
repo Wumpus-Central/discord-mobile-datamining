@@ -1,6 +1,6 @@
-// === Module 10912: useShowUnlinkChannelAlert ===
+// === Module 10910: useShowUnlinkChannelAlert ===
 
-// Module 10912 (useShowUnlinkChannelAlert)
+// Module 10910 (useShowUnlinkChannelAlert)
 import util from "util" /* 1114 */;
 import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5834 */;
 import common_AlertDefault from "common/Alert" /* 5958 */;

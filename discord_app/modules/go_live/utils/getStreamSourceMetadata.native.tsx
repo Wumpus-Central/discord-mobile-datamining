@@ -1,6 +1,6 @@
-// === Module 16062: getStreamSourceMetadata ===
+// === Module 16126: getStreamSourceMetadata ===
 
-// Module 16062 (getStreamSourceMetadata)
+// Module 16126 (getStreamSourceMetadata)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/go_live/utils/getStreamSourceMetadata.native.tsx");

@@ -1,16 +1,16 @@
-// === Module 13721: AppLauncherMentionableOption ===
+// === Module 13739: AppLauncherMentionableOption ===
 
-// Module 13721 (AppLauncherMentionableOption)
+// Module 13739 (AppLauncherMentionableOption)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
-import UserCircleIcon from "UserCircleIcon" /* 10885 */;
-import AppLauncherOptionIconDefault from "AppLauncherOptionIcon" /* 13722 */;
-import AppLauncherMentionableListActionSheet from "AppLauncherMentionableListActionSheet" /* 13723 */;
-import AppLauncherRoleListActionSheet from "AppLauncherRoleListActionSheet" /* 13724 */;
-import UsernameTextDefault from "UsernameText" /* 13725 */;
+import UserCircleIcon from "UserCircleIcon" /* 10883 */;
+import AppLauncherOptionIconDefault from "AppLauncherOptionIcon" /* 13740 */;
+import AppLauncherMentionableListActionSheet from "AppLauncherMentionableListActionSheet" /* 13741 */;
+import AppLauncherRoleListActionSheet from "AppLauncherRoleListActionSheet" /* 13742 */;
+import UsernameTextDefault from "UsernameText" /* 13743 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
@@ -124,7 +124,7 @@ export default function AppLauncherMentionableOption(option) {
       tmp();
     }
     const obj = ActionSheetActionCreatorsDefault;
-    obj.openLazy(asyncRequireImpl(13723, dependencyMap.paths), AppLauncherMentionableListActionSheet.APP_LAUNCHER_MENTIONABLE_LIST_ACTION_SHEET_KEY, {
+    obj.openLazy(asyncRequireImpl(13741, dependencyMap.paths), AppLauncherMentionableListActionSheet.APP_LAUNCHER_MENTIONABLE_LIST_ACTION_SHEET_KEY, {
       option,
       channel,
       onMentionablePress(mentionable) {

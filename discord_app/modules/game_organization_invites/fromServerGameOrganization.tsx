@@ -1,6 +1,6 @@
-// === Module 12016: fromServerGameOrganization ===
+// === Module 12034: fromServerGameOrganization ===
 
-// Module 12016 (fromServerGameOrganization)
+// Module 12034 (fromServerGameOrganization)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/game_organization_invites/fromServerGameOrganization.tsx");

@@ -1,9 +1,9 @@
-// === Module 13935: useEmojiSuggestionNuxCoachmark ===
+// === Module 13953: useEmojiSuggestionNuxCoachmark ===
 
-// Module 13935 (useEmojiSuggestionNuxCoachmark)
+// Module 13953 (useEmojiSuggestionNuxCoachmark)
 import util from "util" /* 1114 */;
-import MobileEmojiSuggestionsExperiment from "MobileEmojiSuggestionsExperiment" /* 13531 */;
-import useChatInputKeyboardOffsetDefault from "useChatInputKeyboardOffset" /* 13932 */;
+import MobileEmojiSuggestionsExperiment from "MobileEmojiSuggestionsExperiment" /* 13549 */;
+import useChatInputKeyboardOffsetDefault from "useChatInputKeyboardOffset" /* 13950 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

@@ -1,10 +1,10 @@
-// === Module 17473: FamilyCenterActivityTotal ===
+// === Module 17534: FamilyCenterActivityTotal ===
 
-// Module 17473 (FamilyCenterActivityTotal)
+// Module 17534 (FamilyCenterActivityTotal)
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5926 */;
-import FamilyCenterUtils from "FamilyCenterUtils" /* 8586 */;
-import useFamilyCenterActivities from "useFamilyCenterActivities" /* 17472 */;
+import FamilyCenterUtils from "FamilyCenterUtils" /* 8583 */;
+import useFamilyCenterActivities from "useFamilyCenterActivities" /* 17533 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

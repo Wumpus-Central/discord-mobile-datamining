@@ -1,9 +1,9 @@
-// === Module 16877: installSystrace ===
+// === Module 16940: installSystrace ===
 
-// Module 16877 (installSystrace)
+// Module 16940 (installSystrace)
 import _mod17 from "module_17" /* 17 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
-import NativeSystraceModule from "NativeSystraceModule" /* 16878 */;
+import NativeSystraceModule from "NativeSystraceModule" /* 16941 */;
 import size from "module_2" /* 2 */;
 
 const Systrace = _mod17.Systrace;

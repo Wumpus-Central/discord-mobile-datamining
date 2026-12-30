@@ -1,10 +1,10 @@
-// === Module 17125: useDisplayNameAfterSave ===
+// === Module 17186: useDisplayNameAfterSave ===
 
-// Module 17125 (useDisplayNameAfterSave)
+// Module 17186 (useDisplayNameAfterSave)
 import UserUtilsDefault from "UserUtils" /* 5599 */;
 import noop from "module_19" /* 19 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
-import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8902 */;
+import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8899 */;
 
 const require = globalThis.__r;
 

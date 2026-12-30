@@ -1,6 +1,6 @@
-// === Module 13888: useMentionSuggestionsAnnouncement ===
+// === Module 13906: useMentionSuggestionsAnnouncement ===
 
-// Module 13888 (useMentionSuggestionsAnnouncement)
+// Module 13906 (useMentionSuggestionsAnnouncement)
 import util from "util" /* 1114 */;
 import shared from "shared" /* 5405 */;
 import noop from "module_19" /* 19 */;

@@ -1,39 +1,39 @@
-// === Module 18079: flags ===
+// === Module 18138: flags ===
 
-// Module 18079 (flags)
-import _mod18080 from "module_18080" /* 18080 */;
-import _mod18081 from "module_18081" /* 18081 */;
-import _mod18082 from "module_18082" /* 18082 */;
-import _mod18083 from "module_18083" /* 18083 */;
-import _mod18084 from "module_18084" /* 18084 */;
-import _mod18085 from "module_18085" /* 18085 */;
-import _mod18086 from "module_18086" /* 18086 */;
-import _mod18087 from "module_18087" /* 18087 */;
-import _mod18088 from "module_18088" /* 18088 */;
-import _mod18089 from "module_18089" /* 18089 */;
-import _mod18090 from "module_18090" /* 18090 */;
-import _mod18091 from "module_18091" /* 18091 */;
-import _mod18092 from "module_18092" /* 18092 */;
-import _mod18093 from "module_18093" /* 18093 */;
-import _mod18094 from "module_18094" /* 18094 */;
-import _mod18095 from "module_18095" /* 18095 */;
-import _mod18096 from "module_18096" /* 18096 */;
-import _mod18097 from "module_18097" /* 18097 */;
-import _mod18098 from "module_18098" /* 18098 */;
-import _mod18099 from "module_18099" /* 18099 */;
-import _mod18100 from "module_18100" /* 18100 */;
-import _mod18101 from "module_18101" /* 18101 */;
-import _mod18102 from "module_18102" /* 18102 */;
-import _mod18103 from "module_18103" /* 18103 */;
-import _mod18104 from "module_18104" /* 18104 */;
-import _mod18105 from "module_18105" /* 18105 */;
-import _mod18106 from "module_18106" /* 18106 */;
-import _mod18107 from "module_18107" /* 18107 */;
-import _mod18108 from "module_18108" /* 18108 */;
-import _mod18109 from "module_18109" /* 18109 */;
-import _mod18110 from "module_18110" /* 18110 */;
+// Module 18138 (flags)
+import _mod18139 from "module_18139" /* 18139 */;
+import _mod18140 from "module_18140" /* 18140 */;
+import _mod18141 from "module_18141" /* 18141 */;
+import _mod18142 from "module_18142" /* 18142 */;
+import _mod18143 from "module_18143" /* 18143 */;
+import _mod18144 from "module_18144" /* 18144 */;
+import _mod18145 from "module_18145" /* 18145 */;
+import _mod18146 from "module_18146" /* 18146 */;
+import _mod18147 from "module_18147" /* 18147 */;
+import _mod18148 from "module_18148" /* 18148 */;
+import _mod18149 from "module_18149" /* 18149 */;
+import _mod18150 from "module_18150" /* 18150 */;
+import _mod18151 from "module_18151" /* 18151 */;
+import _mod18152 from "module_18152" /* 18152 */;
+import _mod18153 from "module_18153" /* 18153 */;
+import _mod18154 from "module_18154" /* 18154 */;
+import _mod18155 from "module_18155" /* 18155 */;
+import _mod18156 from "module_18156" /* 18156 */;
+import _mod18157 from "module_18157" /* 18157 */;
+import _mod18158 from "module_18158" /* 18158 */;
+import _mod18159 from "module_18159" /* 18159 */;
+import _mod18160 from "module_18160" /* 18160 */;
+import _mod18161 from "module_18161" /* 18161 */;
+import _mod18162 from "module_18162" /* 18162 */;
+import _mod18163 from "module_18163" /* 18163 */;
+import _mod18164 from "module_18164" /* 18164 */;
+import _mod18165 from "module_18165" /* 18165 */;
+import _mod18166 from "module_18166" /* 18166 */;
+import _mod18167 from "module_18167" /* 18167 */;
+import _mod18168 from "module_18168" /* 18168 */;
+import _mod18169 from "module_18169" /* 18169 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/auth/native/images/flags.tsx");
 
-export const flags = { bg: _mod18080, cs: _mod18081, da: _mod18082, de: _mod18083, el: _mod18084, "en-GB": _mod18085, "en-US": _mod18086, "es-ES": _mod18087, "es-419": _mod18088, fi: _mod18089, fr: _mod18090, hi: _mod18091, hr: _mod18092, hu: _mod18093, it: _mod18094, ja: _mod18095, ko: _mod18096, lt: _mod18097, nl: _mod18098, no: _mod18099, pl: _mod18100, "pt-BR": _mod18101, ro: _mod18102, ru: _mod18103, "sv-SE": _mod18104, th: _mod18105, tr: _mod18106, uk: _mod18107, vi: _mod18108, "zh-CN": _mod18109, "zh-TW": _mod18110 };
+export const flags = { bg: _mod18139, cs: _mod18140, da: _mod18141, de: _mod18142, el: _mod18143, "en-GB": _mod18144, "en-US": _mod18145, "es-ES": _mod18146, "es-419": _mod18147, fi: _mod18148, fr: _mod18149, hi: _mod18150, hr: _mod18151, hu: _mod18152, it: _mod18153, ja: _mod18154, ko: _mod18155, lt: _mod18156, nl: _mod18157, no: _mod18158, pl: _mod18159, "pt-BR": _mod18160, ro: _mod18161, ru: _mod18162, "sv-SE": _mod18163, th: _mod18164, tr: _mod18165, uk: _mod18166, vi: _mod18167, "zh-CN": _mod18168, "zh-TW": _mod18169 };

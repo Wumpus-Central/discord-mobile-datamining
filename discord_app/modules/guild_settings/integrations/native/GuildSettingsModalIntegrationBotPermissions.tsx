@@ -1,10 +1,10 @@
-// === Module 21105: GuildSettingsModalIntegrationBotPermissions ===
+// === Module 21131: GuildSettingsModalIntegrationBotPermissions ===
 
-// Module 21105 (GuildSettingsModalIntegrationBotPermissions)
+// Module 21131 (GuildSettingsModalIntegrationBotPermissions)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import GuildSettingsModalIntegrationPermissionListDefault from "GuildSettingsModalIntegrationPermissionList" /* 21097 */;
-import useIntegrationBotDefault from "useIntegrationBot" /* 21101 */;
+import GuildSettingsModalIntegrationPermissionListDefault from "GuildSettingsModalIntegrationPermissionList" /* 21123 */;
+import useIntegrationBotDefault from "useIntegrationBot" /* 21127 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -51,7 +51,7 @@ export default function GuildSettingsModalIntegrationBotPermissions(arg0) {
   navigation = navigation(1509).useNavigation();
   let obj = navigation(1509);
   const tmp5 = name;
-  ({ guild, integration } = name(21075)(applicationId));
+  ({ guild, integration } = name(21101)(applicationId));
   let application;
   if (integration != null) {
     application = integration.application;
@@ -84,7 +84,7 @@ export default function GuildSettingsModalIntegrationBotPermissions(arg0) {
       const obj5 = { guild, application };
       obj4.children = closure_4(BotPermissions, obj5);
       obj3.children = closure_4(tmp2(5925).Stack, obj4);
-      const items2 = [closure_4(tmp2(8423).Form, obj3), closure_4(tmp2(7576).NavScrim, {})];
+      const items2 = [closure_4(tmp2(8420).Form, obj3), closure_4(tmp2(7576).NavScrim, {})];
       obj2.children = items2;
       tmp10 = closure_6(closure_5, obj2);
     }

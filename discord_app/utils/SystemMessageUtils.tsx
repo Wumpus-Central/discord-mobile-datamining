@@ -1,6 +1,6 @@
-// === Module 8674: SystemMessageUtils ===
+// === Module 8671: SystemMessageUtils ===
 
-// Module 8674 (SystemMessageUtils)
+// Module 8671 (SystemMessageUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import util from "util" /* 1114 */;
 import NicknameUtilsDefault from "NicknameUtils" /* 6022 */;
@@ -8,12 +8,12 @@ import useChannelName from "useChannelName" /* 6023 */;
 import MessageRecordUtils from "MessageRecordUtils" /* 6336 */;
 import useMessageAuthor from "useMessageAuthor" /* 6712 */;
 import markup_MarkupParser from "markup/MarkupParser" /* 7017 */;
-import GuildSpaceSystemMessageUtils from "GuildSpaceSystemMessageUtils" /* 8636 */;
-import AutomodNotificationEmbedTypeKeys from "AutomodNotificationEmbedTypeKeys" /* 8675 */;
-import GuildRoleSubscriptionSystemMessageUtils from "GuildRoleSubscriptionSystemMessageUtils" /* 8676 */;
-import GuildProductSystemMessageUtils from "GuildProductSystemMessageUtils" /* 8678 */;
-import ApplicationSubscriptionSystemMessageUtils from "ApplicationSubscriptionSystemMessageUtils" /* 8679 */;
-import PrivateChannelIntegrationSystemMessageUtils from "PrivateChannelIntegrationSystemMessageUtils" /* 8680 */;
+import GuildSpaceSystemMessageUtils from "GuildSpaceSystemMessageUtils" /* 8633 */;
+import AutomodNotificationEmbedTypeKeys from "AutomodNotificationEmbedTypeKeys" /* 8672 */;
+import GuildRoleSubscriptionSystemMessageUtils from "GuildRoleSubscriptionSystemMessageUtils" /* 8673 */;
+import GuildProductSystemMessageUtils from "GuildProductSystemMessageUtils" /* 8675 */;
+import ApplicationSubscriptionSystemMessageUtils from "ApplicationSubscriptionSystemMessageUtils" /* 8676 */;
+import PrivateChannelIntegrationSystemMessageUtils from "PrivateChannelIntegrationSystemMessageUtils" /* 8677 */;
 import _slicedToArray from "module_32" /* 32 */;
 import MessageRecord from "MessageRecord" /* 5341 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;

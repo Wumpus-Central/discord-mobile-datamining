@@ -1,6 +1,6 @@
-// === Module 11662: StickersActionCreators ===
+// === Module 11680: StickersActionCreators ===
 
-// Module 11662 (StickersActionCreators)
+// Module 11680 (StickersActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import util from "util" /* 1114 */;
 import AlertActionCreatorsDefault from "AlertActionCreators" /* 5833 */;

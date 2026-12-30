@@ -1,23 +1,23 @@
-// === Module 18068: ContrastModeSetting ===
+// === Module 18127: ContrastModeSetting ===
 
-// Module 18068 (ContrastModeSetting)
+// Module 18127 (ContrastModeSetting)
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
-import CirclePlusIcon from "CirclePlusIcon" /* 12510 */;
-import AccessibilityActionCreators from "AccessibilityActionCreators" /* 16891 */;
-import CircleMinusIcon from "CircleMinusIcon" /* 17964 */;
+import CirclePlusIcon from "CirclePlusIcon" /* 12528 */;
+import AccessibilityActionCreators from "AccessibilityActionCreators" /* 16954 */;
+import CircleMinusIcon from "CircleMinusIcon" /* 18023 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-const SettingBuilders = fn(12393);
+const SettingBuilders = fn(12411);
 const slider = SettingBuilders.createSlider({
   useTitle() {
     const intl = util.intl;
     return intl.string(util.t["TYyfO/"]);
   },
-  parent: fn(8661).MobileUserSettings.ACCESSIBILITY,
+  parent: fn(8658).MobileUserSettings.ACCESSIBILITY,
   useTrailing() {
     return jsx(native.BetaTag, { size: native.BetaSizes.SMALL });
   },

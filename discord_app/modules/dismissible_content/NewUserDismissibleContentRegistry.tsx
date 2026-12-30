@@ -1,8 +1,8 @@
-// === Module 7933: NewUserDismissibleContentRegistry ===
+// === Module 7935: NewUserDismissibleContentRegistry ===
 
-// Module 7933 (NewUserDismissibleContentRegistry)
+// Module 7935 (NewUserDismissibleContentRegistry)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
-import DcfNewUserCooldownExperiment from "DcfNewUserCooldownExperiment" /* 7934 */;
+import DcfNewUserCooldownExperiment from "DcfNewUserCooldownExperiment" /* 7936 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import DismissibleContentFrameworkStore from "DismissibleContentFrameworkStore" /* 5237 */;
 

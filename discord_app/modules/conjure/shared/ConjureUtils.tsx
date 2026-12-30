@@ -245,16 +245,28 @@ export function useIsConjureChannelCandidate(channel, AppChannel) {
   if (channel != null) {
     type = channel.type;
   }
-  let tmp5 = type === ChannelTypes.GUILD_APP;
-  if (tmp5) {
+  if (type === ChannelTypes.DM) {
     let conjureProjectId;
     if (appChannelApplication != null) {
       conjureProjectId = appChannelApplication.conjureProjectId;
     }
-    tmp5 = null != conjureProjectId;
+    let tmp7 = null != conjureProjectId;
+  } else {
+    let type1;
+    if (channel != null) {
+      type1 = channel.type;
+    }
+    tmp7 = type1 === tmp5.GUILD_APP;
+    if (tmp7) {
+      let conjureProjectId1;
+      if (appChannelApplication != null) {
+        conjureProjectId1 = appChannelApplication.conjureProjectId;
+      }
+      tmp7 = null != conjureProjectId1;
+    }
+    if (tmp7) {
+      tmp7 = isConjureGuildEnabled;
+    }
   }
-  if (tmp5) {
-    tmp5 = isConjureGuildEnabled;
-  }
-  return tmp5;
+  return tmp7;
 }

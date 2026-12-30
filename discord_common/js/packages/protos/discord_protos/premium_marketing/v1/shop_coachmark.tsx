@@ -1,9 +1,9 @@
-// === Module 9871: shop_coachmark ===
+// === Module 9869: shop_coachmark ===
 
-// Module 9871 (shop_coachmark)
+// Module 9869 (shop_coachmark)
 import _mod1199 from "module_1199" /* 1199 */;
-import localized_string from "localized_string" /* 9838 */;
-import theme_aware_asset from "theme_aware_asset" /* 9842 */;
+import localized_string from "localized_string" /* 9836 */;
+import theme_aware_asset from "theme_aware_asset" /* 9840 */;
 import _slicedToArray from "module_32" /* 32 */;
 
 require = fn;

@@ -1,6 +1,6 @@
-// === Module 8073: ApplicationIntegrationType ===
+// === Module 8071: ApplicationIntegrationType ===
 
-// Module 8073 (ApplicationIntegrationType)
+// Module 8071 (ApplicationIntegrationType)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/ApplicationIntegrationType.tsx");

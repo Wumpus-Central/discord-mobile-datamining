@@ -1,6 +1,6 @@
-// === Module 19537: InsetFrame ===
+// === Module 19592: InsetFrame ===
 
-// Module 19537 (InsetFrame)
+// Module 19592 (InsetFrame)
 import nativeDefault from "native" /* 575 */;
 import noop from "module_19" /* 19 */;
 

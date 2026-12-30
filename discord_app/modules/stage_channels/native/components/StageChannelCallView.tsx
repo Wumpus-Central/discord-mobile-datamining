@@ -1,13 +1,13 @@
-// === Module 15018: StageChannelCallView ===
+// === Module 15038: StageChannelCallView ===
 
-// Module 15018 (StageChannelCallView)
+// Module 15038 (StageChannelCallView)
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
 import _modDef1662 from "module_1662" /* 1662 */;
-import StatusBarDefault from "StatusBar" /* 10137 */;
-import FocusedControls from "FocusedControls" /* 14861 */;
-import StageChannelAnimationUtils from "StageChannelAnimationUtils" /* 15019 */;
-import StageChannelBackgroundDefault from "StageChannelBackground" /* 15020 */;
-import StageChannelCallListDefault from "StageChannelCallList" /* 15021 */;
+import StatusBarDefault from "StatusBar" /* 10135 */;
+import FocusedControls from "FocusedControls" /* 14881 */;
+import StageChannelAnimationUtils from "StageChannelAnimationUtils" /* 15039 */;
+import StageChannelBackgroundDefault from "StageChannelBackground" /* 15040 */;
+import StageChannelCallListDefault from "StageChannelCallList" /* 15041 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

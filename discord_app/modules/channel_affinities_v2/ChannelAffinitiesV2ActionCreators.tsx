@@ -1,10 +1,10 @@
-// === Module 19113: ChannelAffinitiesV2ActionCreators ===
+// === Module 19166: ChannelAffinitiesV2ActionCreators ===
 
-// Module 19113 (ChannelAffinitiesV2ActionCreators)
+// Module 19166 (ChannelAffinitiesV2ActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;
 import ConsentStore from "ConsentStore" /* 6077 */;
-import ChannelAffinitiesV2Store from "ChannelAffinitiesV2Store" /* 19111 */;
+import ChannelAffinitiesV2Store from "ChannelAffinitiesV2Store" /* 19164 */;
 
 require = fn;
 const Constants = fn(1071);

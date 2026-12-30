@@ -1,12 +1,12 @@
-// === Module 14033: useCalculatePowerupCardStatus ===
+// === Module 14051: useCalculatePowerupCardStatus ===
 
-// Module 14033 (useCalculatePowerupCardStatus)
+// Module 14051 (useCalculatePowerupCardStatus)
 import util from "util" /* 1114 */;
 import _modDef2967 from "module_2967" /* 2967 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
-const PowerupActiveStatusType = fn(8701).PowerupActiveStatusType;
+const PowerupActiveStatusType = fn(8698).PowerupActiveStatusType;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/premium/powerups/utils/useCalculatePowerupCardStatus.tsx");
 

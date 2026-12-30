@@ -1,6 +1,6 @@
-// === Module 11237: closeCustomKeyboard ===
+// === Module 11256: closeCustomKeyboard ===
 
-// Module 11237 (closeCustomKeyboard)
+// Module 11256 (closeCustomKeyboard)
 import ChatInputUtils from "ChatInputUtils" /* 5992 */;
 import size from "module_2" /* 2 */;
 

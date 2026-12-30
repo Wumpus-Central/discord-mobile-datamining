@@ -1,6 +1,6 @@
-// === Module 18325: getOtaCheckFailureMessage ===
+// === Module 18384: getOtaCheckFailureMessage ===
 
-// Module 18325 (getOtaCheckFailureMessage)
+// Module 18384 (getOtaCheckFailureMessage)
 import util from "util" /* 1114 */;
 import size from "module_2" /* 2 */;
 

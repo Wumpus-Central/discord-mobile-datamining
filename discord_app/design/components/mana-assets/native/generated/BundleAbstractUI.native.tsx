@@ -1,10 +1,10 @@
-// === Module 20376: BundleAbstractUI ===
+// === Module 20401: BundleAbstractUI ===
 
-// Module 20376 (BundleAbstractUI)
+// Module 20401 (BundleAbstractUI)
 import assetHelpers from "assetHelpers" /* 7123 */;
-import _modDef20377 from "module_20377" /* 20377 */;
-import _modDef20378 from "module_20378" /* 20378 */;
-import _modDef20379 from "module_20379" /* 20379 */;
+import _modDef20402 from "module_20402" /* 20402 */;
+import _modDef20403 from "module_20403" /* 20403 */;
+import _modDef20404 from "module_20404" /* 20404 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -39,11 +39,11 @@ class BundleAbstractUI {
   }
 }
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef20377 }, 3: null };
-let obj2 = { uri: _modDef20377 };
-obj[2] = { uri: _modDef20378 };
-const obj3 = { uri: _modDef20378 };
-obj[3] = { uri: _modDef20379 };
+let obj = { 1: null, 2: { uri: _modDef20402 }, 3: null };
+let obj2 = { uri: _modDef20402 };
+obj[2] = { uri: _modDef20403 };
+const obj3 = { uri: _modDef20403 };
+obj[3] = { uri: _modDef20404 };
 BundleAbstractUI.asset = { kind: "illustration", width: 288, height: 162 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/BundleAbstractUI.native.tsx");

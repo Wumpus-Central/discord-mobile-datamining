@@ -1,6 +1,6 @@
-// === Module 14478: BadgeRarityPill ===
+// === Module 14496: BadgeRarityPill ===
 
-// Module 14478 (BadgeRarityPill)
+// Module 14496 (BadgeRarityPill)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import BadgeRarity from "BadgeRarity" /* 1396 */;
@@ -8,10 +8,10 @@ import ColorUtils from "ColorUtils" /* 5395 */;
 import shared from "shared" /* 5405 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import useThemeDefault from "useTheme" /* 6215 */;
-import ExperimentalCommonIcon from "ExperimentalCommonIcon" /* 14479 */;
-import ExperimentalRareIcon from "ExperimentalRareIcon" /* 14481 */;
-import ExperimentalEpicIcon from "ExperimentalEpicIcon" /* 14483 */;
-import ExperimentalMythicIcon from "ExperimentalMythicIcon" /* 14485 */;
+import ExperimentalCommonIcon from "ExperimentalCommonIcon" /* 14497 */;
+import ExperimentalRareIcon from "ExperimentalRareIcon" /* 14499 */;
+import ExperimentalEpicIcon from "ExperimentalEpicIcon" /* 14501 */;
+import ExperimentalMythicIcon from "ExperimentalMythicIcon" /* 14503 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

@@ -1,14 +1,14 @@
-// === Module 14629: PremiumMarketingFloatingSubscribeButton ===
+// === Module 14647: PremiumMarketingFloatingSubscribeButton ===
 
-// Module 14629 (PremiumMarketingFloatingSubscribeButton)
+// Module 14647 (PremiumMarketingFloatingSubscribeButton)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
 import _modDef1662 from "module_1662" /* 1662 */;
 import LinearGradientDefault from "LinearGradient" /* 5953 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7862 */;
-import NitroUpsellButtonDefault from "NitroUpsellButton" /* 10278 */;
-import useOpenPremiumMarketingPaymentDefault from "useOpenPremiumMarketingPayment" /* 14627 */;
+import NitroUpsellButtonDefault from "NitroUpsellButton" /* 10276 */;
+import useOpenPremiumMarketingPaymentDefault from "useOpenPremiumMarketingPayment" /* 14645 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 

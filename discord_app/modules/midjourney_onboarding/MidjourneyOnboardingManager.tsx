@@ -1,11 +1,11 @@
-// === Module 21410: MidjourneyOnboardingManager ===
+// === Module 21436: MidjourneyOnboardingManager ===
 
-// Module 21410 (MidjourneyOnboardingManager)
+// Module 21436 (MidjourneyOnboardingManager)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7786 */;
 
 const require = fn;
-const MIDJOURNEY_GUILD_ID = fn(15745).MIDJOURNEY_GUILD_ID;
+const MIDJOURNEY_GUILD_ID = fn(15822).MIDJOURNEY_GUILD_ID;
 const Routes = fn(1071).Routes;
 class MidjourneyOnboardingManager extends tmp2 {
   constructor() {
@@ -44,12 +44,12 @@ MidjourneyOnboardingManager.prototype["handleChannelCreate"] = function handleCh
             if (obj6.isEligibleForMidjourneyRedirect(channel)) {
               v1 = 1;
               dependencyMap = 1;
-              const obj4 = { value: tmp2(15744).hasRedirectedToGuild(MIDJOURNEY_GUILD_ID), done: false };
+              const obj4 = { value: tmp2(15821).hasRedirectedToGuild(MIDJOURNEY_GUILD_ID), done: false };
               return obj4;
             } else {
               dependencyMap = 3;
             }
-            obj6 = tmp2(15744);
+            obj6 = tmp2(15821);
           }
         } else if (arg0 === 1) {
           dependencyMap = 3;

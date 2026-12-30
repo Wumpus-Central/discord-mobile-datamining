@@ -1,6 +1,6 @@
-// === Module 15377: ConnectionsRoleTag ===
+// === Module 15453: ConnectionsRoleTag ===
 
-// Module 15377 (ConnectionsRoleTag)
+// Module 15453 (ConnectionsRoleTag)
 import _mod17 from "module_17" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;

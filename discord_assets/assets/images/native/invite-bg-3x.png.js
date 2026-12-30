@@ -1,6 +1,6 @@
-// === Module 14288: ? ===
+// === Module 14306: ? ===
 
-// Module 14288
+// Module 14306
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/images/native/invite-bg-3x.png.js");

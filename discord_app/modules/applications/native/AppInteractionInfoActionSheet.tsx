@@ -1,13 +1,13 @@
-// === Module 12671: AppInteractionInfoActionSheet ===
+// === Module 12689: AppInteractionInfoActionSheet ===
 
-// Module 12671 (AppInteractionInfoActionSheet)
+// Module 12689 (AppInteractionInfoActionSheet)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5978 */;
 import Pressables from "Pressables" /* 7032 */;
 import ArrowLargeLeftIcon from "ArrowLargeLeftIcon" /* 7055 */;
 import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7818 */;
-import UserActionCreators from "UserActionCreators" /* 8039 */;
+import UserActionCreators from "UserActionCreators" /* 8051 */;
 import noop from "module_19" /* 19 */;
 import UserRecord from "UserRecord" /* 1411 */;
 import GuildStore from "GuildStore" /* 5262 */;
@@ -49,13 +49,13 @@ export default function AppInteractionInfoActionSheet(message) {
     return metroImportDefault(BottomSheetTitleHeader.BottomSheetTitleHeader, obj);
   }, items);
   if (interactionMetadata != null) {
-    tmp3 = interactionMetadata.authorizing_integration_owners[message(undefined, 8073).ApplicationIntegrationType.USER_INSTALL];
+    tmp3 = interactionMetadata.authorizing_integration_owners[message(undefined, 8071).ApplicationIntegrationType.USER_INSTALL];
   }
   dependencyMap = tmp3;
   const interactionMetadata2 = message.interactionMetadata;
   let tmp6;
   if (interactionMetadata2 != null) {
-    tmp6 = interactionMetadata2.authorizing_integration_owners[message(undefined, 8073).ApplicationIntegrationType.GUILD_INSTALL];
+    tmp6 = interactionMetadata2.authorizing_integration_owners[message(undefined, 8071).ApplicationIntegrationType.GUILD_INSTALL];
   }
   noop = tmp6;
   const interactionMetadata3 = message.interactionMetadata;

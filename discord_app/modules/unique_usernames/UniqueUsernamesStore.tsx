@@ -1,6 +1,6 @@
-// === Module 17273: UniqueUsernamesStore ===
+// === Module 17334: UniqueUsernamesStore ===
 
-// Module 17273 (UniqueUsernamesStore)
+// Module 17334 (UniqueUsernamesStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;

@@ -1,12 +1,12 @@
-// === Module 18130: SwipeRightToLeftSetting ===
+// === Module 18189: SwipeRightToLeftSetting ===
 
-// Module 18130 (SwipeRightToLeftSetting)
+// Module 18189 (SwipeRightToLeftSetting)
 import Constants from "Constants" /* 1071 */;
 import util from "util" /* 1114 */;
 import preloaded_user_settings from "preloaded_user_settings" /* 1198 */;
 import UserSettings from "UserSettings" /* 5226 */;
-import SettingsConstants from "SettingsConstants" /* 8661 */;
-import SettingBuilders from "SettingBuilders" /* 12393 */;
+import SettingsConstants from "SettingsConstants" /* 8658 */;
+import SettingBuilders from "SettingBuilders" /* 12411 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

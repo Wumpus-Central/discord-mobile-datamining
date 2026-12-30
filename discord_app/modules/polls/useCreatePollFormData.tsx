@@ -1,13 +1,13 @@
-// === Module 13743: useCreatePollFormData ===
+// === Module 13761: useCreatePollFormData ===
 
-// Module 13743 (useCreatePollFormData)
+// Module 13761 (useCreatePollFormData)
 import util from "util" /* 1114 */;
-import PollsUtils from "PollsUtils" /* 8630 */;
-import PollsActionCreatorsDefault from "PollsActionCreators" /* 12658 */;
-import useRequestDefault from "useRequest" /* 13744 */;
-import PollUploadAttachmentActionCreatorsAll from "PollUploadAttachmentActionCreators" /* 13745 */;
-import PollAttachmentUtils from "PollAttachmentUtils" /* 13746 */;
-import PollTypes from "PollTypes" /* 13747 */;
+import PollsUtils from "PollsUtils" /* 8627 */;
+import PollsActionCreatorsDefault from "PollsActionCreators" /* 12676 */;
+import useRequestDefault from "useRequest" /* 13762 */;
+import PollUploadAttachmentActionCreatorsAll from "PollUploadAttachmentActionCreators" /* 13763 */;
+import PollAttachmentUtils from "PollAttachmentUtils" /* 13764 */;
+import PollTypes from "PollTypes" /* 13765 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -17,7 +17,7 @@ function createPollCreationImageForMedia(mediaURL, status) {
   const obj = { mediaAttachmentState: { status, mediaURL }, emoji: "t", stickerId: "JSON" };
   return obj;
 }
-const PollsConstants = fn(8634);
+const PollsConstants = fn(8631);
 ({ MAX_NUMBER_OF_ANSWERS_PER_POLL: metroImportDefault, MIN_NUMBER_OF_ANSWERS_PER_POLL: closure_8, PollDurations: closure_9 } = PollsConstants);
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/polls/useCreatePollFormData.tsx");
@@ -276,7 +276,7 @@ export default function useCreatePollCommonData(id, arg1, arg2, initialQuestion)
       let intl = util.intl;
       obj.question = intl.string(util.t.gPX3oI);
     }
-    if (first.filter((item) => c0(8630).isAnswerFilled(item)).length < React5) {
+    if (first.filter((item) => c0(8627).isAnswerFilled(item)).length < React5) {
       c0 = false;
       let _HermesInternal = HermesInternal;
       let combined = "answer-" + first[0].localCreationAnswerId;
@@ -284,7 +284,7 @@ export default function useCreatePollCommonData(id, arg1, arg2, initialQuestion)
       obj[combined] = intl2.string(util.t.fYvzEX);
     }
     const item = first.forEach((localCreationAnswerId) => {
-      obj = closure_0(8630);
+      obj = closure_0(8627);
       if (obj.isIncompleteAnswer(localCreationAnswerId)) {
         c0 = false;
         const _HermesInternal = HermesInternal;

@@ -1,9 +1,9 @@
-// === Module 20699: ManagerRegistry ===
+// === Module 20724: ManagerRegistry ===
 
-// Module 20699 (ManagerRegistry)
+// Module 20724 (ManagerRegistry)
 import PlatformUtils from "PlatformUtils" /* 1383 */;
-import PseudoGuildRegistry_mod from "PseudoGuildRegistry" /* 21498 */;
-import ManagerRegistryShared from "ManagerRegistryShared" /* 21503 */;
+import PseudoGuildRegistry_mod from "PseudoGuildRegistry" /* 21524 */;
+import ManagerRegistryShared from "ManagerRegistryShared" /* 21529 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -69,6 +69,7 @@ const obj = {
   CommonTriggerPointManager: null,
   CommunicationDisabledManager: null,
   ConjureBackgroundFramesManager: null,
+  ConjurePinnedAppsMigrationManager: null,
   ConjureProjectReconnectManager: null,
   ConjureProjectRemovalManager: null,
   ConjureTurnNotificationManager: null,
@@ -292,6 +293,12 @@ obj.ConjureBackgroundFramesManager = {
   hasStoreChangeListeners: true,
   inlineRequire() {
     return require("ConjureBackgroundFramesManager").default;
+  }
+};
+obj.ConjurePinnedAppsMigrationManager = {
+  actions: ["POST_CONNECTION_OPEN", "USER_SETTINGS_PROTO_UPDATE", "CONJURE_PROJECT_DELETE_SUCCESS", "CONJURE_PROJECT_UPDATE", "CONJURE_PROJECT_UPDATE_SUCCESS"],
+  inlineRequire() {
+    return require("ConjurePinnedAppsMigrationManager").default;
   }
 };
 obj.ConjureProjectReconnectManager = {

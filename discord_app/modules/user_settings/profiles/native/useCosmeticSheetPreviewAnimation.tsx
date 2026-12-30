@@ -1,6 +1,6 @@
-// === Module 17102: useCosmeticSheetPreviewAnimation ===
+// === Module 17163: useCosmeticSheetPreviewAnimation ===
 
-// Module 17102 (useCosmeticSheetPreviewAnimation)
+// Module 17163 (useCosmeticSheetPreviewAnimation)
 import nativeDefault from "native" /* 575 */;
 import timing_timing from "timing/timing" /* 5952 */;
 import noop from "module_19" /* 19 */;

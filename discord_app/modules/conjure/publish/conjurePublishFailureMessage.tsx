@@ -1,6 +1,6 @@
-// === Module 11077: conjurePublishFailureMessage ===
+// === Module 11088: conjurePublishFailureMessage ===
 
-// Module 11077 (conjurePublishFailureMessage)
+// Module 11088 (conjurePublishFailureMessage)
 import util from "util" /* 1114 */;
 import V8APIError from "V8APIError" /* 1342 */;
 import _modDef4499 from "module_4499" /* 4499 */;

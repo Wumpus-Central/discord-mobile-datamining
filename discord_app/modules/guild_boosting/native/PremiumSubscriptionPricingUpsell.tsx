@@ -1,9 +1,9 @@
-// === Module 14677: PremiumSubscriptionPricingUpsell ===
+// === Module 14695: PremiumSubscriptionPricingUpsell ===
 
-// Module 14677 (PremiumSubscriptionPricingUpsell)
+// Module 14695 (PremiumSubscriptionPricingUpsell)
 import util from "util" /* 1114 */;
 import Text_Text from "Text/Text" /* 5926 */;
-import useSubscriptionPlansLoaded from "useSubscriptionPlansLoaded" /* 10564 */;
+import useSubscriptionPlansLoaded from "useSubscriptionPlansLoaded" /* 10562 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import LocaleStore from "LocaleStore" /* 2199 */;

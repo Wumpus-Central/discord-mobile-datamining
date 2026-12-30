@@ -1,6 +1,6 @@
-// === Module 19355: ForYouItems ===
+// === Module 19410: ForYouItems ===
 
-// Module 19355 (ForYouItems)
+// Module 19410 (ForYouItems)
 import nativeDefault from "native" /* 575 */;
 import _mod674 from "module_674" /* 674 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
@@ -10,18 +10,18 @@ import Text_Text from "Text/Text" /* 5926 */;
 import CustomMarkupAll from "CustomMarkup" /* 5959 */;
 import parseURLDefault from "parseURL" /* 6150 */;
 import handleSupportedURLDefault from "handleSupportedURL" /* 6186 */;
-import NotificationCenterItemsTypes from "NotificationCenterItemsTypes" /* 9293 */;
-import ApplicationIconAndNameDefault from "ApplicationIconAndName" /* 14151 */;
-import NotificationCenterStoreActions from "NotificationCenterStoreActions" /* 19353 */;
-import ForYouMentionPlaceholder from "ForYouMentionPlaceholder" /* 19354 */;
-import ForYouReadSectionHeader from "ForYouReadSectionHeader" /* 19370 */;
-import ForYouRecentActivitySectionHeader from "ForYouRecentActivitySectionHeader" /* 19371 */;
-import ForYouHoistedItemsHeader from "ForYouHoistedItemsHeader" /* 19372 */;
-import ForYouSuggestedFriendsSectionHeaderDefault from "ForYouSuggestedFriendsSectionHeader" /* 19373 */;
-import ForYouSuggestedFriendRowDefault from "ForYouSuggestedFriendRow" /* 19374 */;
-import ForYouShowAllRow from "ForYouShowAllRow" /* 19380 */;
-import ForYouUnreadClearedState from "ForYouUnreadClearedState" /* 19381 */;
-import ForYouLoadMore from "ForYouLoadMore" /* 19382 */;
+import NotificationCenterItemsTypes from "NotificationCenterItemsTypes" /* 9290 */;
+import ApplicationIconAndNameDefault from "ApplicationIconAndName" /* 14169 */;
+import NotificationCenterStoreActions from "NotificationCenterStoreActions" /* 19408 */;
+import ForYouMentionPlaceholder from "ForYouMentionPlaceholder" /* 19409 */;
+import ForYouReadSectionHeader from "ForYouReadSectionHeader" /* 19425 */;
+import ForYouRecentActivitySectionHeader from "ForYouRecentActivitySectionHeader" /* 19426 */;
+import ForYouHoistedItemsHeader from "ForYouHoistedItemsHeader" /* 19427 */;
+import ForYouSuggestedFriendsSectionHeaderDefault from "ForYouSuggestedFriendsSectionHeader" /* 19428 */;
+import ForYouSuggestedFriendRowDefault from "ForYouSuggestedFriendRow" /* 19429 */;
+import ForYouShowAllRow from "ForYouShowAllRow" /* 19435 */;
+import ForYouUnreadClearedState from "ForYouUnreadClearedState" /* 19436 */;
+import ForYouLoadMore from "ForYouLoadMore" /* 19437 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -30,7 +30,7 @@ import ApplicationStore from "ApplicationStore" /* 2174 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import UserStore from "UserStore" /* 1392 */;
-import NotificationCenterStore from "NotificationCenterStore" /* 19349 */;
+import NotificationCenterStore from "NotificationCenterStore" /* 19404 */;
 
 require = fn;
 function ForYouFooter(loading) {
@@ -120,11 +120,11 @@ function ForYouMessagePreviewV2(item) {
         first = embeds[0];
       }
     }
-    const tmp15 = guild_id(8784)(first);
+    const tmp15 = guild_id(8781)(first);
     let result = stringResult;
     if (null != tmp15) {
-      result = tmp2(8630).formatPollResultNotificationCenterText(tmp15);
-      const tmp2Result = tmp2(8630);
+      result = tmp2(8627).formatPollResultNotificationCenterText(tmp15);
+      const tmp2Result = tmp2(8627);
     }
   } else if (stickers.length > 0) {
     const intl6 = tmp2(1114).intl;
@@ -231,7 +231,7 @@ function ForYouMessagePreviewV2(item) {
   if (acked) {
     str2 = "text-muted";
   }
-  const items5 = [item(8768).renderMessageContentMarkup(notifCenterV2MessagePreviewParser, obj6, { textColor: str2 }), ];
+  const items5 = [item(8765).renderMessageContentMarkup(notifCenterV2MessagePreviewParser, obj6, { textColor: str2 }), ];
   if (null == ATTACHMENT) {
     items5[1] = tmp26;
     obj5.children = items5;
@@ -241,7 +241,7 @@ function ForYouMessagePreviewV2(item) {
   } else {
     let obj7 = { style: messagePreviewIconV2.messagePreviewIconV2Container, children: null };
     if (constants4.ATTACHMENT === ATTACHMENT) {
-      let tmp30 = guild_id(11958);
+      let tmp30 = guild_id(11976);
       const obj8 = { children: null };
       const obj9 = { source: tmp30, size: null, style: null };
       SMALL = tmp2(1189).IconSizes.SMALL;
@@ -256,12 +256,12 @@ function ForYouMessagePreviewV2(item) {
     } else if (constants4.STICKER !== ATTACHMENT) {
       tmp30 = null;
       if (constants4.VOICE_MESSAGE === ATTACHMENT) {
-        tmp30 = guild_id(8420);
+        tmp30 = guild_id(8417);
       }
     }
-    tmp30 = guild_id(11697);
+    tmp30 = guild_id(11715);
   }
-  const tmp2Result10 = item(8768);
+  const tmp2Result10 = item(8765);
 }
 function ApplicationName(applicationId) {
   applicationId = applicationId.applicationId;
@@ -486,7 +486,7 @@ let closure_37 = noop.memo(function ForYouRowWrapped(item) {
       obj3.icon = tmp6(notificationCenterItemAcked[42]);
       obj3.IconComponent = tmp2(notificationCenterItemAcked[43]).TrashIcon;
       item = navigation(function*() {
-        yield tmp3(19351).deleteNotificationCenterItem(tmp3);
+        yield tmp3(19406).deleteNotificationCenterItem(tmp3);
         if (1 === tmp7) {
           c3 = 0;
           const obj7 = { text: null };

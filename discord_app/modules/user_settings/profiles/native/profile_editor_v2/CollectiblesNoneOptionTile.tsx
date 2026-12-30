@@ -1,9 +1,9 @@
-// === Module 8917: CollectiblesNoneOptionTile ===
+// === Module 8914: CollectiblesNoneOptionTile ===
 
-// Module 8917 (CollectiblesNoneOptionTile)
+// Module 8914 (CollectiblesNoneOptionTile)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import _modDef8920 from "module_8920" /* 8920 */;
+import _modDef8917 from "module_8917" /* 8917 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -33,7 +33,7 @@ export function CollectiblesNoneOptionTile(isGuildProfile) {
     tmp6 = require;
   }
   const obj = { size, isSelected, onSelect, name: stringResult, children: null };
-  items = [React3(tmp6(1189).Icon, { source: _modDef8920, size: tmp6(1189).IconSizes.LARGE, style: tmp.icon, resizeMode: "contain" }), React3(tmp6(5926).Text, { variant: "body-sm/medium", color: "mobile-text-heading-primary", style: tmp.label, maxFontSizeMultiplier: 2, children: stringResult })];
+  items = [React3(tmp6(1189).Icon, { source: _modDef8917, size: tmp6(1189).IconSizes.LARGE, style: tmp.icon, resizeMode: "contain" }), React3(tmp6(5926).Text, { variant: "body-sm/medium", color: "mobile-text-heading-primary", style: tmp.label, maxFontSizeMultiplier: 2, children: stringResult })];
   obj.children = items;
-  return React4(tmp6(8918).CollectiblesOptionTile, obj);
+  return React4(tmp6(8915).CollectiblesOptionTile, obj);
 }

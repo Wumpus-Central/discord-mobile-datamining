@@ -1,6 +1,6 @@
-// === Module 16262: isUserSettingsOpen ===
+// === Module 16325: isUserSettingsOpen ===
 
-// Module 16262 (isUserSettingsOpen)
+// Module 16325 (isUserSettingsOpen)
 import RootNavigationRef from "RootNavigationRef" /* 5544 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -65,7 +65,7 @@ function isUserSettingsOpen() {
                             let someResult = null != routes1;
                             if (someResult) {
                               const routes = state.routes;
-                              someResult = routes.some(/* F113783 */ function() { ... });
+                              someResult = routes.some(/* F114222 */ function() { ... });
                             }
                             tmp = someResult;
                           }
@@ -130,7 +130,7 @@ export function useIsUserSettingsOpen() {
                     let someResult = null != routes1;
                     if (someResult) {
                       const routes = state.routes;
-                      someResult = routes.some(/* F113783 */ function() { ... });
+                      someResult = routes.some(/* F114222 */ function() { ... });
                     }
                     tmp = someResult;
                   }

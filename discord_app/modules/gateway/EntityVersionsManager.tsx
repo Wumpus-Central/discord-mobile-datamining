@@ -1,11 +1,11 @@
-// === Module 20766: EntityVersionsManager ===
+// === Module 20792: EntityVersionsManager ===
 
-// Module 20766 (EntityVersionsManager)
+// Module 20792 (EntityVersionsManager)
 import LoggerDefault from "Logger" /* 3 */;
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import GuildsRequiringDeletedIdsSyncDefault from "GuildsRequiringDeletedIdsSync" /* 10012 */;
+import GuildsRequiringDeletedIdsSyncDefault from "GuildsRequiringDeletedIdsSync" /* 10010 */;
 import EmojiStore from "EmojiStore" /* 6284 */;
 import StickersStore from "StickersStore" /* 6325 */;
 import ChannelStore from "ChannelStore" /* 5250 */;

@@ -1,9 +1,9 @@
-// === Module 19905: importConjureArchiveAsNewProject ===
+// === Module 19929: importConjureArchiveAsNewProject ===
 
-// Module 19905 (importConjureArchiveAsNewProject)
-import ConjureCreateErrors from "ConjureCreateErrors" /* 7995 */;
-import createConjureProjectAndOpenDefault from "createConjureProjectAndOpen" /* 19545 */;
-import conjureArchiveRequests from "conjureArchiveRequests" /* 19589 */;
+// Module 19929 (importConjureArchiveAsNewProject)
+import ConjureCreateErrors from "ConjureCreateErrors" /* 7999 */;
+import createConjureProjectAndOpenDefault from "createConjureProjectAndOpen" /* 15147 */;
+import conjureArchiveRequests from "conjureArchiveRequests" /* 19632 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;

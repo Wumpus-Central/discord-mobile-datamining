@@ -1,9 +1,9 @@
-// === Module 13212: MicrophoneIcon ===
+// === Module 13230: MicrophoneIcon ===
 
-// Module 13212 (MicrophoneIcon)
+// Module 13230 (MicrophoneIcon)
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage from "BaseIconImage" /* 6121 */;
-import _mod13213 from "module_13213" /* 13213 */;
+import _mod13231 from "module_13231" /* 13231 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function MicrophoneIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod13213, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod13231, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

@@ -1,6 +1,6 @@
-// === Module 17086: ChangeAvatarActionSheet ===
+// === Module 17147: ChangeAvatarActionSheet ===
 
-// Module 17086 (ChangeAvatarActionSheet)
+// Module 17147 (ChangeAvatarActionSheet)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
@@ -10,12 +10,12 @@ import TableRowGroup from "TableRowGroup" /* 7114 */;
 import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7818 */;
 import useAnalyticsLocations from "useAnalyticsLocations" /* 7835 */;
 import ActionSheet from "ActionSheet" /* 7877 */;
-import Form from "Form" /* 8423 */;
-import NitroWheelIcon from "NitroWheelIcon" /* 8919 */;
-import ProfileEditSheetNitroUpdatesExperiment from "ProfileEditSheetNitroUpdatesExperiment" /* 17072 */;
-import UserProfileUpsellButtonDefault from "UserProfileUpsellButton" /* 17073 */;
-import ProfileEditNitroSubLabelDefault from "ProfileEditNitroSubLabel" /* 17074 */;
-import ProfileEditNitroUpsellRowDefault from "ProfileEditNitroUpsellRow" /* 17075 */;
+import Form from "Form" /* 8420 */;
+import NitroWheelIcon from "NitroWheelIcon" /* 8916 */;
+import ProfileEditSheetNitroUpdatesExperiment from "ProfileEditSheetNitroUpdatesExperiment" /* 17133 */;
+import UserProfileUpsellButtonDefault from "UserProfileUpsellButton" /* 17134 */;
+import ProfileEditNitroSubLabelDefault from "ProfileEditNitroSubLabel" /* 17135 */;
+import ProfileEditNitroUpsellRowDefault from "ProfileEditNitroUpsellRow" /* 17136 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1392 */;
 

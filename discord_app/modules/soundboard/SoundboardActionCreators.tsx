@@ -1,6 +1,6 @@
-// === Module 12372: SoundboardActionCreators ===
+// === Module 12390: SoundboardActionCreators ===
 
-// Module 12372 (SoundboardActionCreators)
+// Module 12390 (SoundboardActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import util from "util" /* 1114 */;
 import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 5231 */;

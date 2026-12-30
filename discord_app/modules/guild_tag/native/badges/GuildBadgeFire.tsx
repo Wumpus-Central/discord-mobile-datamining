@@ -1,8 +1,8 @@
-// === Module 15915: GuildBadgeFire ===
+// === Module 15992: GuildBadgeFire ===
 
-// Module 15915 (GuildBadgeFire)
-import inlineStyles from "inlineStyles" /* 8279 */;
-import GuildBadgeUtils from "GuildBadgeUtils" /* 15906 */;
+// Module 15992 (GuildBadgeFire)
+import inlineStyles from "inlineStyles" /* 8276 */;
+import GuildBadgeUtils from "GuildBadgeUtils" /* 15983 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

@@ -1,21 +1,21 @@
-// === Module 18657: ParentalControlsUseDataToImproveDiscordSetting ===
+// === Module 18712: ParentalControlsUseDataToImproveDiscordSetting ===
 
-// Module 18657 (ParentalControlsUseDataToImproveDiscordSetting)
+// Module 18712 (ParentalControlsUseDataToImproveDiscordSetting)
 import util from "util" /* 1114 */;
-import FamilyCenterActionCreatorsDefault from "FamilyCenterActionCreators" /* 8522 */;
-import useParentalControlSettings from "useParentalControlSettings" /* 17391 */;
-import FamilyCenterSaveErrorUtils from "FamilyCenterSaveErrorUtils" /* 17396 */;
-import FamilyCenterStore from "FamilyCenterStore" /* 8519 */;
+import FamilyCenterActionCreatorsDefault from "FamilyCenterActionCreators" /* 8519 */;
+import useParentalControlSettings from "useParentalControlSettings" /* 17452 */;
+import FamilyCenterSaveErrorUtils from "FamilyCenterSaveErrorUtils" /* 17457 */;
+import FamilyCenterStore from "FamilyCenterStore" /* 8516 */;
 
 require = fn;
 const Consents = fn(1071).Consents;
-const SettingBuilders = fn(12393);
+const SettingBuilders = fn(12411);
 const toggle = SettingBuilders.createToggle({
   useTitle() {
     const intl = util.intl;
     return intl.string(util.t.XuADY2);
   },
-  parent: fn(8661).MobileUserSettings.FAMILY_CENTER_PARENTAL_CONTROLS_SETTINGS,
+  parent: fn(8658).MobileUserSettings.FAMILY_CENTER_PARENTAL_CONTROLS_SETTINGS,
   useValue: function useDataToImproveDiscordSettingValue() {
     return useParentalControlSettings.useParentalControlledConsent(Consents.USAGE_STATISTICS).hasConsented;
   },

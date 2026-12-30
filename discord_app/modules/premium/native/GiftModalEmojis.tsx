@@ -1,6 +1,6 @@
-// === Module 12376: GiftModalEmojis ===
+// === Module 12394: GiftModalEmojis ===
 
-// Module 12376 (GiftModalEmojis)
+// Module 12394 (GiftModalEmojis)
 import EmojiDefault from "Emoji" /* 7799 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;

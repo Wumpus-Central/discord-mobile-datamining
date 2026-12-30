@@ -1,6 +1,6 @@
-// === Module 20346: ? ===
+// === Module 20371: ? ===
 
-// Module 20346
+// Module 20371
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/ShopIllocon-1x.png.js");

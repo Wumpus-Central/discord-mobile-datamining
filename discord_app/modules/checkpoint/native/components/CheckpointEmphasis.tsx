@@ -1,11 +1,11 @@
-// === Module 13452: CheckpointEmphasis ===
+// === Module 13470: CheckpointEmphasis ===
 
-// Module 13452 (CheckpointEmphasis)
+// Module 13470 (CheckpointEmphasis)
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import useFontScale from "useFontScale" /* 5947 */;
 import useScaledTextLineHeight from "useScaledTextLineHeight" /* 5964 */;
-import inlineStyles from "inlineStyles" /* 8279 */;
+import inlineStyles from "inlineStyles" /* 8276 */;
 import noop from "module_19" /* 19 */;
 
 const inlineStylesDefault = inlineStyles;

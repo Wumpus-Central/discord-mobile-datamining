@@ -1,9 +1,10 @@
-// === Module 11376: hasSecondaryViewChat ===
+// === Module 11395: hasSecondaryViewChat ===
 
-// Module 11376 (hasSecondaryViewChat)
+// Module 11395 (hasSecondaryViewChat)
 import Constants from "Constants" /* 1071 */;
+import PlatformUtils from "PlatformUtils" /* 1383 */;
 import ChannelRecord from "ChannelRecord" /* 5253 */;
-import conjureDMAppChannel from "conjureDMAppChannel" /* 11377 */;
+import conjureDMAppChannel from "conjureDMAppChannel" /* 7908 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import size from "module_2" /* 2 */;
 
@@ -20,10 +21,17 @@ export default function hasSecondaryViewChat(arg0) {
       return false;
     }
   }
+  if (!obj2.isAndroid()) {
+    if (!tmp4Result.isIOS()) {
+      return false;
+    }
+    tmp4Result = PlatformUtils;
+  }
   const channel = ChannelStore.getChannel(arg0);
   let isDMAppChannelResult = null != channel;
   if (isDMAppChannelResult) {
     isDMAppChannelResult = conjureDMAppChannel.isDMAppChannel(channel);
+    const tmp4Result2 = conjureDMAppChannel;
   }
   return isDMAppChannelResult;
 };

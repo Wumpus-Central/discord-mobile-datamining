@@ -1,12 +1,12 @@
-// === Module 15489: UserProfileAddTagActionSheet ===
+// === Module 15564: UserProfileAddTagActionSheet ===
 
-// Module 15489 (UserProfileAddTagActionSheet)
+// Module 15564 (UserProfileAddTagActionSheet)
 import nativeDefault from "native" /* 575 */;
 import TableCheckboxRow from "TableCheckboxRow" /* 7022 */;
 import TableRowGroup from "TableRowGroup" /* 7114 */;
-import UserProfileGameWidgetTypes from "UserProfileGameWidgetTypes" /* 8031 */;
-import UserProfileGameWidgetConstants from "UserProfileGameWidgetConstants" /* 15458 */;
-import UserProfileGameWidgetTagMetadata from "UserProfileGameWidgetTagMetadata" /* 15459 */;
+import UserProfileGameWidgetTypes from "UserProfileGameWidgetTypes" /* 8043 */;
+import UserProfileGameWidgetConstants from "UserProfileGameWidgetConstants" /* 15533 */;
+import UserProfileGameWidgetTagMetadata from "UserProfileGameWidgetTagMetadata" /* 15534 */;
 import noop from "module_19" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 
@@ -74,7 +74,7 @@ function CheckboxTagSection(arg0) {
   });
   return closure_6(TableRowGroup.TableRowGroup, obj);
 }
-let closure_5 = fn(8982).TrackUserProfileEditActions;
+let closure_5 = fn(8979).TrackUserProfileEditActions;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
 const none = "none";

@@ -1,6 +1,6 @@
-// === Module 10245: ScheduledMessagesModal ===
+// === Module 10243: ScheduledMessagesModal ===
 
-// Module 10245 (ScheduledMessagesModal)
+// Module 10243 (ScheduledMessagesModal)
 import nativeDefault from "native" /* 575 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import util from "util" /* 1114 */;
@@ -9,15 +9,15 @@ import spring_spring from "spring/spring" /* 5937 */;
 import springPresets from "springPresets" /* 5943 */;
 import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7835 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7862 */;
-import HeaderShared from "HeaderShared" /* 9286 */;
-import PremiumUpsellUtils from "PremiumUpsellUtils" /* 10194 */;
-import ScheduledMessageActionCreators from "ScheduledMessageActionCreators" /* 10247 */;
-import ScheduledMessageCardDefault from "ScheduledMessageCard" /* 10248 */;
-import usePremiumFeatureUpsellGetNitroDefault from "usePremiumFeatureUpsellGetNitro" /* 10275 */;
-import NitroLimitUpsellBarDefault from "NitroLimitUpsellBar" /* 10276 */;
+import HeaderShared from "HeaderShared" /* 9283 */;
+import PremiumUpsellUtils from "PremiumUpsellUtils" /* 10192 */;
+import ScheduledMessageActionCreators from "ScheduledMessageActionCreators" /* 10245 */;
+import ScheduledMessageCardDefault from "ScheduledMessageCard" /* 10246 */;
+import usePremiumFeatureUpsellGetNitroDefault from "usePremiumFeatureUpsellGetNitro" /* 10273 */;
+import NitroLimitUpsellBarDefault from "NitroLimitUpsellBar" /* 10274 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ScheduledMessageStore from "ScheduledMessageStore" /* 10246 */;
+import ScheduledMessageStore from "ScheduledMessageStore" /* 10244 */;
 
 const require = globalThis.__r;
 
@@ -122,7 +122,7 @@ function ScheduledMessageNitroUpsellBar(isAtLimit) {
 const View = fn(17).View;
 const AnalyticsPages = fn(1071).AnalyticsPages;
 const PremiumTypes = fn(1394).PremiumTypes;
-const premiumMax = fn(10232).MAX_SCHEDULED_MESSAGES_PER_USER;
+const premiumMax = fn(10230).MAX_SCHEDULED_MESSAGES_PER_USER;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11, Fragment: closure_12 } = jsxProd);
 let items = [AnalyticsLocationDefault.SCHEDULED_MESSAGES_LIST];

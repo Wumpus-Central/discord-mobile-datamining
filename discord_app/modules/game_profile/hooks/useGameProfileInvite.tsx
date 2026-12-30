@@ -1,8 +1,8 @@
-// === Module 9641: useGameProfileInvite ===
+// === Module 9639: useGameProfileInvite ===
 
-// Module 9641 (useGameProfileInvite)
+// Module 9639 (useGameProfileInvite)
 import DurationsDefault from "Durations" /* 1088 */;
-import InstantInviteActionCreatorsDefault from "InstantInviteActionCreators" /* 8165 */;
+import InstantInviteActionCreatorsDefault from "InstantInviteActionCreators" /* 8162 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import GameStore from "GameStore" /* 2149 */;

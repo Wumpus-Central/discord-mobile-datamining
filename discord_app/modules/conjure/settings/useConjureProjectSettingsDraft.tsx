@@ -1,8 +1,8 @@
-// === Module 11065: useConjureProjectSettingsDraft ===
+// === Module 11073: useConjureProjectSettingsDraft ===
 
-// Module 11065 (useConjureProjectSettingsDraft)
+// Module 11073 (useConjureProjectSettingsDraft)
 import ConjureProjectTypes from "ConjureProjectTypes" /* 5553 */;
-import useConjureSharingMode from "useConjureSharingMode" /* 11073 */;
+import useConjureSharingMode from "useConjureSharingMode" /* 11084 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -704,7 +704,7 @@ export default function useConjureProjectSettingsDraft(arg0, arg1) {
                   if (tmp37) {
                     obj4.guild_id = guild_id;
                   }
-                  yield closure_2_0(7987).updateProjectSettings(closure_0, obj4);
+                  yield closure_2_0(7989).updateProjectSettings(closure_0, obj4);
                   const obj = { savedFlags: closure_130_0, savedShareLinks: null };
                   if (closure_1_36) {
                     const tmp11 = share_links_enabled;

@@ -1,6 +1,6 @@
-// === Module 15829: useCoverColor ===
+// === Module 15906: useCoverColor ===
 
-// Module 15829 (useCoverColor)
+// Module 15906 (useCoverColor)
 import _modDef671 from "module_671" /* 671 */;
 import privDefault from "priv" /* 1460 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;

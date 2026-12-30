@@ -1,10 +1,10 @@
-// === Module 15152: StartEventPlatformUtils ===
+// === Module 15225: StartEventPlatformUtils ===
 
-// Module 15152 (StartEventPlatformUtils)
+// Module 15225 (StartEventPlatformUtils)
 import _modDef38 from "module_38" /* 38 */;
 import router_utils from "router_utils" /* 1100 */;
 import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6240 */;
-import StageChannelModalActionCreatorsAll from "StageChannelModalActionCreators" /* 8180 */;
+import StageChannelModalActionCreatorsAll from "StageChannelModalActionCreators" /* 8177 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import RTCConnectionStore from "RTCConnectionStore" /* 5595 */;

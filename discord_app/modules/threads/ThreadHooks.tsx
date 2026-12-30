@@ -1,13 +1,13 @@
-// === Module 7947: ThreadHooks ===
+// === Module 7949: ThreadHooks ===
 
-// Module 7947 (ThreadHooks)
+// Module 7949 (ThreadHooks)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import applyDefault from "apply" /* 12 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
 import isSystemMessageDefault from "isSystemMessage" /* 6793 */;
-import useIsRemoteDefault from "useIsRemote" /* 10161 */;
-import GuildSubscriptionsActionCreators from "GuildSubscriptionsActionCreators" /* 12710 */;
-import GuildChannelSubscriptions from "GuildChannelSubscriptions" /* 12711 */;
+import useIsRemoteDefault from "useIsRemote" /* 10159 */;
+import GuildSubscriptionsActionCreators from "GuildSubscriptionsActionCreators" /* 12728 */;
+import GuildChannelSubscriptions from "GuildChannelSubscriptions" /* 12729 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import createExperiment from "createExperiment" /* 5823 */;
@@ -15,7 +15,7 @@ import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
 import ActiveJoinedThreadsStore from "ActiveJoinedThreadsStore" /* 6330 */;
-import ThreadMemberListStore from "ThreadMemberListStore" /* 7948 */;
+import ThreadMemberListStore from "ThreadMemberListStore" /* 7950 */;
 
 const require = globalThis.__r;
 

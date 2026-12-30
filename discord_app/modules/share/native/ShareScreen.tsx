@@ -1,18 +1,18 @@
-// === Module 15878: ShareScreen ===
+// === Module 15955: ShareScreen ===
 
-// Module 15878 (ShareScreen)
+// Module 15955 (ShareScreen)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
 import Pressables from "Pressables" /* 7032 */;
-import EditableShareAttachmentsDefault from "EditableShareAttachments" /* 15880 */;
-import ShareAttachmentsDefault from "ShareAttachments" /* 15882 */;
-import ShareEmbedDefault from "ShareEmbed" /* 15886 */;
+import EditableShareAttachmentsDefault from "EditableShareAttachments" /* 15957 */;
+import ShareAttachmentsDefault from "ShareAttachments" /* 15959 */;
+import ShareEmbedDefault from "ShareEmbed" /* 15963 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import MultiAccountStore from "MultiAccountStore" /* 13914 */;
-import MultiAccountSwitchStore from "MultiAccountSwitchStore" /* 15879 */;
+import MultiAccountStore from "MultiAccountStore" /* 13932 */;
+import MultiAccountSwitchStore from "MultiAccountSwitchStore" /* 15956 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
 import UserStore from "UserStore" /* 1392 */;
@@ -584,8 +584,8 @@ const ChannelRecord = fn(5253);
 ({ ChannelRecordBase: closure_9, isGuildChannelType: closure_10 } = ChannelRecord);
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_14, Permissions: closure_15, MAX_UPLOAD_COUNT: closure_16 } = Constants);
-const MAX_DESTINATION_COUNT = fn(9224).MAX_DESTINATION_COUNT;
-const UserRowModes = fn(9225).UserRowModes;
+const MAX_DESTINATION_COUNT = fn(9221).MAX_DESTINATION_COUNT;
+const UserRowModes = fn(9222).UserRowModes;
 const jsxProd = fn(21);
 ({ jsx: closure_19, Fragment: closure_20, jsxs: closure_21 } = jsxProd);
 const createStyles = fn(5398);

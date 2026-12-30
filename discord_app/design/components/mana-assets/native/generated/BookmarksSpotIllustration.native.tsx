@@ -1,10 +1,10 @@
-// === Module 12065: BookmarksSpotIllustration ===
+// === Module 12083: BookmarksSpotIllustration ===
 
-// Module 12065 (BookmarksSpotIllustration)
+// Module 12083 (BookmarksSpotIllustration)
 import assetHelpers from "assetHelpers" /* 7123 */;
-import _modDef12066 from "module_12066" /* 12066 */;
-import _modDef12067 from "module_12067" /* 12067 */;
-import _modDef12068 from "module_12068" /* 12068 */;
+import _modDef12084 from "module_12084" /* 12084 */;
+import _modDef12085 from "module_12085" /* 12085 */;
+import _modDef12086 from "module_12086" /* 12086 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -39,11 +39,11 @@ class BookmarksSpotIllustration {
   }
 }
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef12066 }, 3: null };
-let obj2 = { uri: _modDef12066 };
-obj[2] = { uri: _modDef12067 };
-const obj3 = { uri: _modDef12067 };
-obj[3] = { uri: _modDef12068 };
+let obj = { 1: null, 2: { uri: _modDef12084 }, 3: null };
+let obj2 = { uri: _modDef12084 };
+obj[2] = { uri: _modDef12085 };
+const obj3 = { uri: _modDef12085 };
+obj[3] = { uri: _modDef12086 };
 BookmarksSpotIllustration.asset = { kind: "illustration", width: 288, height: 192 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/BookmarksSpotIllustration.native.tsx");

@@ -1,10 +1,10 @@
-// === Module 17985: DisplayNameStylesRouteSetting ===
+// === Module 18044: DisplayNameStylesRouteSetting ===
 
-// Module 17985 (DisplayNameStylesRouteSetting)
+// Module 18044 (DisplayNameStylesRouteSetting)
 import Constants from "Constants" /* 1071 */;
 import util from "util" /* 1114 */;
 import _modDef3491 from "module_3491" /* 3491 */;
-import SettingBuilders from "SettingBuilders" /* 12393 */;
+import SettingBuilders from "SettingBuilders" /* 12411 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

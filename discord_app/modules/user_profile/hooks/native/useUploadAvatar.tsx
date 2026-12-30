@@ -1,7 +1,7 @@
-// === Module 17085: useUploadAvatar ===
+// === Module 17146: useUploadAvatar ===
 
-// Module 17085 (useUploadAvatar)
-import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 10194 */;
+// Module 17146 (useUploadAvatar)
+import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 10192 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import UserStore from "UserStore" /* 1392 */;
 
@@ -100,21 +100,21 @@ export default function useUploadAvatar(guildId) {
           }
           const obj10 = { imageUri: base64, description: null, originalMd5: null };
           tmp22 = tmp2;
-          const obj2 = tmp2(15796);
-          obj10.description = tmp2(9082).generateAvatarDescription();
+          const obj2 = tmp2(15873);
+          obj10.description = tmp2(9079).generateAvatarDescription();
           obj10.originalMd5 = originalMd5;
           closure_128_4 = obj2.createPendingImage(obj10);
           if (closure_129_1) {
-            tmp2(10641).setTryItOutAvatar(closure_128_4);
-            const tmp28Result = tmp2(10641);
+            tmp2(10639).setTryItOutAvatar(closure_128_4);
+            const tmp28Result = tmp2(10639);
           } else {
             const obj11 = { guildId: closure_129_0, avatar: closure_128_4 };
-            tmp2(8905).setPendingChanges(obj11);
-            const tmp28Result2 = tmp2(8905);
-            const result = tmp2(8910).announcePendingAvatarChange("set");
-            const obj7 = tmp2(8910);
+            tmp2(8902).setPendingChanges(obj11);
+            const tmp28Result2 = tmp2(8902);
+            const result = tmp2(8907).announcePendingAvatarChange("set");
+            const obj7 = tmp2(8907);
           }
-          const obj4 = tmp2(9082);
+          const obj4 = tmp2(9079);
         }
       } catch (tmp38) {
         c3 = tmp;

@@ -1,6 +1,6 @@
-// === Module 17027: VoiceMessagesPlaybackManager ===
+// === Module 17090: VoiceMessagesPlaybackManager ===
 
-// Module 17027 (VoiceMessagesPlaybackManager)
+// Module 17090 (VoiceMessagesPlaybackManager)
 import _mod17 from "module_17" /* 17 */;
 import _modDef38 from "module_38" /* 38 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
@@ -10,10 +10,10 @@ import PlatformUtils from "PlatformUtils" /* 1383 */;
 import IntlLoaderStore from "IntlLoaderStore" /* 2200 */;
 import NativeDeviceAccessibilityModuleDefault from "NativeDeviceAccessibilityModule" /* 5850 */;
 import TextVariants from "TextVariants" /* 5927 */;
-import VoiceMessagePlaybackSpeed from "VoiceMessagePlaybackSpeed" /* 12451 */;
-import NativeAudioPlayerModuleDefault from "NativeAudioPlayerModule" /* 12452 */;
-import VoiceMessageConstants from "VoiceMessageConstants" /* 13529 */;
-import MediaPlaybackStore2 from "MediaPlaybackStore" /* 17028 */;
+import VoiceMessagePlaybackSpeed from "VoiceMessagePlaybackSpeed" /* 12469 */;
+import NativeAudioPlayerModuleDefault from "NativeAudioPlayerModule" /* 12470 */;
+import VoiceMessageConstants from "VoiceMessageConstants" /* 13547 */;
+import MediaPlaybackStore2 from "MediaPlaybackStore" /* 17091 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5422 */;
 import ApexExperimentStore from "ApexExperimentStore" /* 1249 */;
@@ -44,8 +44,8 @@ class VoiceMessagesPlaybackManager extends tmp2 {
         num = playbackRate;
       }
       const result = (PLAYBACK_RATES.indexOf(num) + 1) % PLAYBACK_RATES.length;
-      applyArgumentsResult(17029).setMediaPlaybackRate(PLAYBACK_RATES[result], constants.VOICE_MESSAGE);
-      const obj = applyArgumentsResult(17029);
+      applyArgumentsResult(17092).setMediaPlaybackRate(PLAYBACK_RATES[result], constants.VOICE_MESSAGE);
+      const obj = applyArgumentsResult(17092);
     };
     applyArgumentsResult.syncPlaybackRate = function syncPlaybackRate() {
       _modDef38(null != closure_13, "Playback speed typography must exist");

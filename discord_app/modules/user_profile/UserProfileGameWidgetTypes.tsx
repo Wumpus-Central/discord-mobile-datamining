@@ -1,9 +1,9 @@
-// === Module 8031: UserProfileGameWidgetTypes ===
+// === Module 8043: UserProfileGameWidgetTypes ===
 
-// Module 8031 (UserProfileGameWidgetTypes)
+// Module 8043 (UserProfileGameWidgetTypes)
 import GameWidgetLimits from "GameWidgetLimits" /* 7001 */;
-import WidgetType from "WidgetType" /* 8030 */;
-import UserProfileWidgetConstants from "UserProfileWidgetConstants" /* 8032 */;
+import WidgetType from "WidgetType" /* 8042 */;
+import UserProfileWidgetConstants from "UserProfileWidgetConstants" /* 8044 */;
 import size from "module_2" /* 2 */;
 
 ({ widgetSupportsComment: c2, widgetSupportsTags: c3 } = UserProfileWidgetConstants);

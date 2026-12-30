@@ -1,10 +1,10 @@
-// === Module 15492: SortableListContext ===
+// === Module 15567: SortableListContext ===
 
-// Module 15492 (SortableListContext)
+// Module 15567 (SortableListContext)
 import noop from "module_19" /* 19 */;
 
 const NOOP = fn(1082).NOOP;
-const obj = { gap: 0, gestureState: "y", dragRegion: "code", dragSource: "right", dropTarget: "hasIcons", isScrolling: "t", scrollPosition: "find", handleGestureEndCleanup: NOOP, registerItem: NOOP, unregisterItem: NOOP, moveItem: NOOP };
+const obj = { gap: 0, gestureState: "y", dragRegion: "unicodeVersion", dragSource: "useAnimatedStyle", dropTarget: "hasDiversityParent", isScrolling: "t", scrollPosition: "fill", handleGestureEndCleanup: NOOP, registerItem: NOOP, unregisterItem: NOOP, moveItem: NOOP };
 const context = noop.createContext(obj);
 const size = fn(2);
 const result = size.fileFinishedImporting("design/components/DragAndDrop/native/SortableListContext.native.tsx");

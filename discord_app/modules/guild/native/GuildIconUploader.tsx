@@ -1,16 +1,16 @@
-// === Module 12839: GuildIconUploader ===
+// === Module 12857: GuildIconUploader ===
 
-// Module 12839 (GuildIconUploader)
+// Module 12857 (GuildIconUploader)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import shared from "shared" /* 5405 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import FastImageDefault from "FastImage" /* 6122 */;
 import Pressables from "Pressables" /* 7032 */;
-import _modDef12840 from "module_12840" /* 12840 */;
-import _modDef12841 from "module_12841" /* 12841 */;
-import _modDef12842 from "module_12842" /* 12842 */;
-import _modDef12843 from "module_12843" /* 12843 */;
+import _modDef12858 from "module_12858" /* 12858 */;
+import _modDef12859 from "module_12859" /* 12859 */;
+import _modDef12860 from "module_12860" /* 12860 */;
+import _modDef12861 from "module_12861" /* 12861 */;
 import noop from "module_19" /* 19 */;
 import ThemeStore from "ThemeStore" /* 1194 */;
 
@@ -51,9 +51,9 @@ prototype["renderIcon"] = function renderIcon() {
     obj4.style = items1;
     const tmp12 = FastImageDefault;
     if (obj6.isThemeDark(ThemeStore.theme)) {
-      let tmp10Result = _modDef12840;
+      let tmp10Result = _modDef12858;
     } else {
-      tmp10Result = _modDef12841;
+      tmp10Result = _modDef12859;
     }
     const obj = { source: tmp10Result };
     const items2 = [hasOwnProperty(tmp12, obj), ];
@@ -84,13 +84,13 @@ prototype["renderUpload"] = function renderUpload() {
     const obj6 = { tintColor: iconBackgroundColor };
     items1[1] = obj6;
     obj5.style = items1;
-    obj5.source = _modDef12842;
+    obj5.source = _modDef12860;
     obj4.children = hasOwnProperty(FastImageDefault, obj5);
     obj2.children = hasOwnProperty(View, obj4);
     let obj = obj2;
   } else {
     obj = { style: tmp.emptyIconWrapper, children: null };
-    const obj7 = { source: _modDef12843 };
+    const obj7 = { source: _modDef12861 };
     obj.children = hasOwnProperty(FastImageDefault, obj7);
   }
   return hasOwnProperty(View, obj);

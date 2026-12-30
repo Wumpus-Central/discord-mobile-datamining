@@ -1,17 +1,17 @@
-// === Module 14678: GuildBoostingGuildList ===
+// === Module 14696: GuildBoostingGuildList ===
 
-// Module 14678 (GuildBoostingGuildList)
+// Module 14696 (GuildBoostingGuildList)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import FastImageDefault from "FastImage" /* 6122 */;
 import useThemeDefault from "useTheme" /* 6215 */;
 import GuildIconDefault from "GuildIcon" /* 6874 */;
 import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreators" /* 7527 */;
-import useGuildPowerupsBoostCountDefault from "useGuildPowerupsBoostCount" /* 8696 */;
-import transitionToGuild from "transitionToGuild" /* 9207 */;
-import _modDef11686 from "module_11686" /* 11686 */;
-import TouchableHitBoxDefault from "TouchableHitBox" /* 13121 */;
-import BoostedGuildTierProgressCircleDefault from "BoostedGuildTierProgressCircle" /* 14644 */;
+import useGuildPowerupsBoostCountDefault from "useGuildPowerupsBoostCount" /* 8693 */;
+import transitionToGuild from "transitionToGuild" /* 9204 */;
+import _modDef11704 from "module_11704" /* 11704 */;
+import TouchableHitBoxDefault from "TouchableHitBox" /* 13139 */;
+import BoostedGuildTierProgressCircleDefault from "BoostedGuildTierProgressCircle" /* 14662 */;
 import noop from "module_19" /* 19 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import SortedGuildStore from "SortedGuildStore" /* 6263 */;
@@ -50,7 +50,7 @@ function GuildBoostingGuildListItem(guildId) {
     const obj6 = { style: tmp.subscriptionInfo, children: null };
     const obj7 = { source: null, style: null, resizeMode: "contain", resizeMethod: "resize" };
     const tmp2Result3 = GuildIconDefault;
-    obj7.source = _modDef11686;
+    obj7.source = _modDef11704;
     obj7.style = tmp.premiumGuildImage;
     const items3 = [closure_7(FastImageDefault, obj7), ];
     const obj8 = { variant: "body-xs/medium", children: null };

@@ -1,19 +1,19 @@
-// === Module 17822: QuestDockEnrolledBody ===
+// === Module 17881: QuestDockEnrolledBody ===
 
-// Module 17822 (QuestDockEnrolledBody)
+// Module 17881 (QuestDockEnrolledBody)
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
 import QuestTypes from "QuestTypes" /* 6275 */;
 import LegacyBaseButton from "LegacyBaseButton" /* 7190 */;
-import useStateFromSharedValueDefault from "useStateFromSharedValue" /* 9114 */;
-import QuestDockUtils from "QuestDockUtils" /* 12153 */;
-import QuestBottomSheet from "QuestBottomSheet" /* 17732 */;
-import QuestBottomSheetFooterDefault from "QuestBottomSheetFooter" /* 17737 */;
-import QuestBottomSheetHeaderDefault from "QuestBottomSheetHeader" /* 17776 */;
+import useStateFromSharedValueDefault from "useStateFromSharedValue" /* 9111 */;
+import QuestDockUtils from "QuestDockUtils" /* 12171 */;
+import QuestBottomSheet from "QuestBottomSheet" /* 17791 */;
+import QuestBottomSheetFooterDefault from "QuestBottomSheetFooter" /* 17796 */;
+import QuestBottomSheetHeaderDefault from "QuestBottomSheetHeader" /* 17835 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import QuestStore from "QuestStore" /* 9899 */;
-import QuestDockStore from "QuestDockStore" /* 12152 */;
+import QuestStore from "QuestStore" /* 9897 */;
+import QuestDockStore from "QuestDockStore" /* 12170 */;
 
 const _modDef1662 = tmp5(1662);
 require = fn;
@@ -83,7 +83,7 @@ function EnrolledBodyWatchTask(quest) {
                 const obj4 = { questId: tmp2.id, sourceQuestContent: quest(6275).QuestContent.QUEST_BAR_MOBILE };
                 v1 = 1;
                 c2 = 1;
-                const obj5 = { value: setRestingQuestDockMode(17739)(obj4), done: false };
+                const obj5 = { value: setRestingQuestDockMode(17798)(obj4), done: false };
                 return obj5;
               } else {
                 c2 = 3;
@@ -166,10 +166,10 @@ function EnrolledBodyPlayStreamTask(quest) {
 }
 function JoinServerDockBody(quest) {
   quest = quest.quest;
-  const setRestingQuestDockMode = noop.useContext(quest(12200).QuestDockExternalCoordinationContext).setRestingQuestDockMode;
+  const setRestingQuestDockMode = noop.useContext(quest(12218).QuestDockExternalCoordinationContext).setRestingQuestDockMode;
   const tmp3 = closure_15();
-  const isQuestDockExpanded = quest(12197).useIsQuestDockExpanded();
-  const obj = quest(12197);
+  const isQuestDockExpanded = quest(12215).useIsQuestDockExpanded();
+  const obj = quest(12215);
   items = [setRestingQuestDockMode, quest.id];
   ({ left, right } = setRestingQuestDockMode(1637)());
   const callback = noop.useCallback(() => {
@@ -183,32 +183,32 @@ function JoinServerDockBody(quest) {
   if (null == completedAt) {
     const obj2 = { style: tmp3.footerWrapper, children: null };
     const obj3 = { quest, width: null, questContent: null, sourceQuestContent: null, onNavigateAway: null };
-    const tmp5Result = tmp5(17734);
-    obj3.width = tmp(12153).getQuestDockExpandedWidth(setRestingQuestDockMode(9114)(noop.useContext(quest(12198).QuestDockGestureContext).windowDimensions).width, left, right);
+    const tmp5Result = tmp5(17793);
+    obj3.width = tmp(12171).getQuestDockExpandedWidth(setRestingQuestDockMode(9111)(noop.useContext(quest(12216).QuestDockGestureContext).windowDimensions).width, left, right);
     obj3.questContent = tmp(6275).QuestContent.QUEST_BAR_MOBILE;
     obj3.sourceQuestContent = tmp(6275).QuestContent.QUEST_BAR_MOBILE;
     obj3.onNavigateAway = callback;
     const _HermesInternal = HermesInternal;
     obj2.children = closure_12(tmp5Result, obj3, "" + quest.id + ":" + isQuestDockExpanded);
     let tmp13 = closure_12(View, obj2);
-    const tmpResult = tmp(12153);
+    const tmpResult = tmp(12171);
   } else {
     const obj4 = { children: null };
     const obj5 = { style: tmp3.headerWrapper, children: null };
-    const obj6 = { quest, step: tmp(17732).QuestBottomSheetStep.TASK_STATUS, withActionSheet: true, location: constants2.QUESTS_BAR_MOBILE, onNavigateAway: callback };
-    obj5.children = closure_12(tmp5(17776), obj6);
+    const obj6 = { quest, step: tmp(17791).QuestBottomSheetStep.TASK_STATUS, withActionSheet: true, location: constants2.QUESTS_BAR_MOBILE, onNavigateAway: callback };
+    obj5.children = closure_12(tmp5(17835), obj6);
     const items1 = [closure_12(View, obj5), ];
     const obj7 = { style: tmp3.footerWrapper, children: null };
     const obj8 = { quest, step: null, style: null, withSafeArea: false, sourceQuestContent: null };
-    const tmp5Result3 = tmp5(17776);
-    obj8.step = tmp(17732).QuestBottomSheetStep.TASK_STATUS;
+    const tmp5Result3 = tmp5(17835);
+    obj8.step = tmp(17791).QuestBottomSheetStep.TASK_STATUS;
     obj8.style = tmp3.footer;
     obj8.sourceQuestContent = tmp(6275).QuestContent.QUEST_BAR_MOBILE;
-    obj7.children = closure_12(tmp5(17737), obj8);
+    obj7.children = closure_12(tmp5(17796), obj8);
     items1[1] = closure_12(View, obj7);
     obj4.children = items1;
     tmp13 = closure_14(closure_13, obj4);
-    const tmp5Result4 = tmp5(17737);
+    const tmp5Result4 = tmp5(17796);
   }
   return tmp13;
 }
@@ -295,7 +295,7 @@ function JoinServerDockScrollView(children) {
 const View = fn(17).View;
 const QuestConstants = fn(6272);
 ({ QuestDockMode: closure_8, QuestsExperimentLocations: closure_9 } = QuestConstants);
-const QuestDockConstants = fn(12154);
+const QuestDockConstants = fn(12172);
 ({ QUEST_DOCK_LANDSCAPE_MEDIA_EXPANDED_HEIGHT: closure_10, QUEST_DOCK_EXPANDED_PADDING_BOTTOM } = QuestDockConstants);
 ({ QUEST_DOCK_EXPANDED_PADDING_HORIZONTAL, QUEST_DOCK_EXPANDED_ENROLLED_PADDING_TOP } = QuestDockConstants);
 const jsxProd = fn(21);
@@ -315,9 +315,9 @@ const size = fn(2);
 let result = size.fileFinishedImporting("modules/quests/native/QuestDock/QuestDockEnrolledBody.tsx");
 
 export default noop.memo(function QuestDockEnrolledBody() {
-  const questDockQuest = minExpandedContentHeight(17736).useQuestDockQuest();
-  let obj = minExpandedContentHeight(17736);
-  minExpandedContentHeight = noop.useContext(minExpandedContentHeight(12198).QuestDockGestureContext).minExpandedContentHeight;
+  const questDockQuest = minExpandedContentHeight(17795).useQuestDockQuest();
+  let obj = minExpandedContentHeight(17795);
+  minExpandedContentHeight = noop.useContext(minExpandedContentHeight(12216).QuestDockGestureContext).minExpandedContentHeight;
   items = [minExpandedContentHeight];
   const items1 = [minExpandedContentHeight];
   const callback = noop.useCallback((nativeEvent) => {
@@ -349,11 +349,11 @@ export default noop.memo(function QuestDockEnrolledBody() {
       const obj7 = { quest: questDockQuest };
       tmp7Result = closure_12(EnrolledBodyPlayStreamTask, obj7);
     }
-    tmpResult = tmp(9946);
+    tmpResult = tmp(9944);
   }
   obj2.children = tmp7Result;
   const tmp7Result3 = closure_12(View, obj2);
-  obj4 = minExpandedContentHeight(9946);
+  obj4 = minExpandedContentHeight(9944);
   let tmp7Result4 = tmp7Result3;
   if (tmpResult2.hasAchievementInPlatformTask(questDockQuest)) {
     const userStatus = questDockQuest.userStatus;

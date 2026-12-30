@@ -1,22 +1,22 @@
-// === Module 15425: createConjureProjectLinkEmbed ===
+// === Module 15500: createConjureProjectLinkEmbed ===
 
-// Module 15425 (createConjureProjectLinkEmbed)
+// Module 15500 (createConjureProjectLinkEmbed)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import ConjureGuildExperiment from "ConjureGuildExperiment" /* 5791 */;
-import conjureDefaultAppIcon2 from "conjureDefaultAppIcon" /* 11308 */;
-import conjureProjectLinkCard2 from "conjureProjectLinkCard" /* 12439 */;
-import conjureSharedProjectSurfaces from "conjureSharedProjectSurfaces" /* 12441 */;
-import conjureProjectLinkExpansion from "conjureProjectLinkExpansion" /* 12445 */;
-import CodedLinksTypes from "CodedLinksTypes" /* 13508 */;
+import conjureDefaultAppIcon2 from "conjureDefaultAppIcon" /* 11326 */;
+import conjureProjectLinkCard2 from "conjureProjectLinkCard" /* 12457 */;
+import conjureSharedProjectSurfaces from "conjureSharedProjectSurfaces" /* 12459 */;
+import conjureProjectLinkExpansion from "conjureProjectLinkExpansion" /* 12463 */;
+import CodedLinksTypes from "CodedLinksTypes" /* 13526 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 
 require = fn;
 let closure_3 = ["creatorColor"];
 const processColor = fn(17).processColor;
 const ThemeTypes = fn(1071).ThemeTypes;
-const CodedLinkExtendedType = fn(13506).CodedLinkExtendedType;
+const CodedLinkExtendedType = fn(13524).CodedLinkExtendedType;
 let createStyles = fn(5398);
 let closure_8 = createStyles.createNativeStyleProperties({ backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, borderColor: nativeDefault.colors.BORDER_SUBTLE, titleColor: nativeDefault.colors.TEXT_STRONG, creatorColor: nativeDefault.colors.TEXT_DEFAULT, bodyTextColor: nativeDefault.colors.TEXT_SUBTLE, headerColor: nativeDefault.colors.TEXT_MUTED, coverBackgroundColor: nativeDefault.colors.MOBILE_FLOATINGBAR_BACKGROUND_HIGHER, tagBackgroundColor: nativeDefault.colors.BACKGROUND_MOD_SUBTLE, tagCoverBackgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH, tagTextColor: nativeDefault.colors.TEXT_DEFAULT });
 createStyles = fn(5398);

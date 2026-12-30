@@ -1,6 +1,6 @@
-// === Module 8236: AgeVerificationAuthSession ===
+// === Module 8233: AgeVerificationAuthSession ===
 
-// Module 8236 (AgeVerificationAuthSession)
+// Module 8233 (AgeVerificationAuthSession)
 import LoggerDefault from "Logger" /* 3 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import NativeBrowserManagerModuleIOSDefault from "NativeBrowserManagerModuleIOS" /* 6148 */;

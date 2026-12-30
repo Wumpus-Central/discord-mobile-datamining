@@ -1,6 +1,6 @@
-// === Module 8642: BasicGuildStore ===
+// === Module 8639: BasicGuildStore ===
 
-// Module 8642 (BasicGuildStore)
+// Module 8639 (BasicGuildStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 

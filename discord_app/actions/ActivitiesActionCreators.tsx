@@ -1,10 +1,10 @@
-// === Module 11242: ActivitiesActionCreators ===
+// === Module 11261: ActivitiesActionCreators ===
 
-// Module 11242 (ActivitiesActionCreators)
+// Module 11261 (ActivitiesActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5786 */;
 import ActivityTypes from "ActivityTypes" /* 5788 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8194 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8191 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 

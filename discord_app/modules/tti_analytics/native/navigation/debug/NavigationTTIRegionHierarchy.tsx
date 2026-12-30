@@ -1,6 +1,6 @@
-// === Module 19478: NavigationTTIRegionHierarchy ===
+// === Module 19533: NavigationTTIRegionHierarchy ===
 
-// Module 19478 (NavigationTTIRegionHierarchy)
+// Module 19533 (NavigationTTIRegionHierarchy)
 import LoggerDefault from "Logger" /* 3 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;

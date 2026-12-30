@@ -1,11 +1,11 @@
-// === Module 20256: MessageRequestRowSenderDetails ===
+// === Module 20281: MessageRequestRowSenderDetails ===
 
-// Module 20256 (MessageRequestRowSenderDetails)
+// Module 20281 (MessageRequestRowSenderDetails)
 import nativeDefault from "native" /* 575 */;
 import utils_AvatarUtilsDefault from "utils/AvatarUtils" /* 1421 */;
 import UserUtilsDefault from "UserUtils" /* 5599 */;
-import MessageRequestPreviewDefault from "MessageRequestPreview" /* 20258 */;
-import MessageRequestMutualServersDefault from "MessageRequestMutualServers" /* 20259 */;
+import MessageRequestPreviewDefault from "MessageRequestPreview" /* 20283 */;
+import MessageRequestMutualServersDefault from "MessageRequestMutualServers" /* 20284 */;
 import noop from "module_19" /* 19 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
 
@@ -44,7 +44,7 @@ export default function MessageRequestRowSenderDetails(isRestricted) {
     return tmp2;
   });
   let obj = otherUser(504);
-  const messageRequestRelativeTimestampText = otherUser(20257).useMessageRequestRelativeTimestampText(channel);
+  const messageRequestRelativeTimestampText = otherUser(20282).useMessageRequestRelativeTimestampText(channel);
   const random = Math.random();
   const rounded = Math.floor(random * utils_AvatarUtilsDefault.DEFAULT_AVATARS.length);
   const obj3 = { style: tmp.avatarContainer, children: null };

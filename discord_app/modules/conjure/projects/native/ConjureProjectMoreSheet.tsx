@@ -1,16 +1,18 @@
-// === Module 19583: ConjureProjectMoreSheet ===
+// === Module 19626: ConjureProjectMoreSheet ===
 
-// Module 19583 (ConjureProjectMoreSheet)
+// Module 19626 (ConjureProjectMoreSheet)
 import nativeDefault from "native" /* 575 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
 import Text_Text from "Text/Text" /* 5926 */;
-import ConjureSettingsSheet from "ConjureSettingsSheet" /* 11062 */;
-import ConjureProjectIconDefault from "ConjureProjectIcon" /* 11303 */;
-import useConjureProjectPeople from "useConjureProjectPeople" /* 12920 */;
-import openConjureShareSheetDefault from "openConjureShareSheet" /* 12940 */;
-import conjureHomeProjectState from "conjureHomeProjectState" /* 15094 */;
-import showConjureMoveProjectSheetDefault from "showConjureMoveProjectSheet" /* 19591 */;
+import pinConjureApp from "pinConjureApp" /* 11040 */;
+import ConjureSettingsSheet from "ConjureSettingsSheet" /* 11070 */;
+import ConjureProjectIconDefault from "ConjureProjectIcon" /* 11321 */;
+import useConjureProjectPeople from "useConjureProjectPeople" /* 12938 */;
+import openConjureShareSheetDefault from "openConjureShareSheet" /* 12958 */;
+import conjureHomeProjectState from "conjureHomeProjectState" /* 15114 */;
+import showConjureMoveProjectSheetDefault from "showConjureMoveProjectSheet" /* 19634 */;
 import noop from "module_19" /* 19 */;
+import ConjurePinnedAppsStore from "ConjurePinnedAppsStore" /* 7994 */;
 
 const require = globalThis.__r;
 
@@ -20,7 +22,7 @@ const UserUtils = obj(5599);
 require = fn;
 function MoreHeader(project) {
   project = project.project;
-  const tmp = closure_9();
+  const tmp = closure_10();
   let obj = require;
   let name = dependencyMap;
   const conjureProjectPeople = useConjureProjectPeople.useConjureProjectPeople(project);
@@ -28,9 +30,9 @@ function MoreHeader(project) {
   const result = conjureHomeProjectState.conjureProjectActivityTimeLabel(project, "full");
   const obj4 = { style: tmp.header, children: null };
   let UjN3eF = importDefault;
-  items = [timestampProducer(ConjureProjectIconDefault, { project, size: "card" }), ];
+  items = [metroImportDefault(ConjureProjectIconDefault, { project, size: "card" }), ];
   const obj5 = { style: tmp.titles, children: null };
-  const items1 = [timestampProducer(Text_Text.Text, { variant: "heading-lg/semibold", accessibilityRole: "header", children: project.name }), ];
+  const items1 = [metroImportDefault(Text_Text.Text, { variant: "heading-lg/semibold", accessibilityRole: "header", children: project.name }), ];
   let tmp5Result = null != result || null != creator;
   if (tmp5Result) {
     const obj7 = { style: tmp.details, children: null };
@@ -40,19 +42,19 @@ function MoreHeader(project) {
       const intl = util.intl;
       const obj9 = { time: result };
       obj8.children = intl.formatToPlainString(_modDef4499.VeeFz6, obj9);
-      tmp7Result = timestampProducer(Text_Text.Text, obj8);
+      tmp7Result = metroImportDefault(Text_Text.Text, obj8);
     }
     const items2 = [tmp7Result, , ];
     let tmp7Result3 = null != result && null != creator;
     if (tmp7Result3) {
       const obj10 = { style: tmp.dot };
-      tmp7Result3 = timestampProducer(View, obj10);
+      tmp7Result3 = metroImportDefault(View, obj10);
     }
     items2[1] = tmp7Result3;
     if (null == creator) {
       items2[2] = tmp11;
       obj7.children = items2;
-      tmp5Result = metroImportDefault(View, obj7);
+      tmp5Result = React5(View, obj7);
     } else {
       const obj11 = { variant: "body-sm/normal", color: "text-subtle", lineClamp: 1, style: tmp.author, children: null };
       if (null != originalCreator) {
@@ -71,23 +73,23 @@ function MoreHeader(project) {
         const objResult2 = UserUtils;
       }
       obj11.children = formatToPlainStringResult;
-      timestampProducer(Text_Text.Text, obj11);
+      metroImportDefault(Text_Text.Text, obj11);
     }
   }
   items1[1] = tmp5Result;
   obj5.children = items1;
-  items[1] = metroImportDefault(View, obj5);
+  items[1] = React5(View, obj5);
   obj4.children = items;
-  return metroImportDefault(View, obj4);
+  return React5(View, obj4);
 }
 function MoreRow(row) {
   row = row.row;
   if ("switch" === row.kind) {
     const obj2 = { label: row.label, icon: null, value: null, onValueChange: null };
     const obj4 = { IconComponent: row.IconComponent };
-    obj2.icon = closure_6(row(7035).TableRowIcon, obj4);
+    obj2.icon = closure_7(row(7035).TableRowIcon, obj4);
     ({ value: obj3.value, onValueChange: obj3.onValueChange } = row);
-    return closure_6(row(7880).TableSwitchRow, obj2);
+    return closure_7(row(7880).TableSwitchRow, obj2);
   } else {
     let str = "default";
     if (true === row.destructive) {
@@ -95,19 +97,19 @@ function MoreRow(row) {
     }
     const obj = { label: row.label, variant: str, icon: null, onPress: null };
     const obj7 = { IconComponent: row.IconComponent, variant: str };
-    obj.icon = closure_6(row(7035).TableRowIcon, obj7);
+    obj.icon = closure_7(row(7035).TableRowIcon, obj7);
     obj.onPress = function onPress() {
       ActionSheetActionCreatorsDefault.hideActionSheet(ConjureProjectMoreSheet);
       row.onPress();
     };
-    return closure_6(row(7023).TableRow, obj);
+    return closure_7(row(7023).TableRow, obj);
   }
 }
 const View = fn(17).View;
 const ConjureProjectStore = fn(5552);
-({ canPublishProject: closure_4, canRemixProject: hasOwnProperty } = ConjureProjectStore);
+({ canPublishProject: hasOwnProperty, canRemixProject: closure_6 } = ConjureProjectStore);
 const jsxProd = fn(21);
-({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
+({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
 const ConjureProjectMoreSheet = "ConjureProjectMoreSheet";
 const createStyles = fn(5398);
 let obj2 = { header: { gap: nativeDefault.space.PX_16 }, titles: null, details: null, author: null, dot: null };
@@ -118,7 +120,7 @@ obj2.details = { flexDirection: "row", alignItems: "center", gap: nativeDefault.
 obj2.author = { flexShrink: 1 };
 let size = { width: 4, height: 4, borderRadius: nativeDefault.radii.round, backgroundColor: nativeDefault.colors.BACKGROUND_MOD_SUBTLE };
 obj2.dot = size;
-let closure_9 = createStyles.createStyles(obj2);
+let closure_10 = createStyles.createStyles(obj2);
 size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/projects/native/ConjureProjectMoreSheet.tsx");
 
@@ -129,48 +131,72 @@ export default function ConjureProjectMoreSheet(arg0) {
   const id = project.id;
   const isConjureProjectMuted = require("conjureProjectMute").useIsConjureProjectMuted(id);
   const obj = require("conjureProjectMute");
-  const tmp6 = onMakeCopy(merged[19])(id);
+  const tmp6 = onMakeCopy(merged[20])(id);
   const conjureAdminUnpublishLookup = require("conjureAdminUnpublish").useConjureAdminUnpublishLookup(id);
   const obj2 = require("conjureAdminUnpublish");
   const conjureRemoveTarget = require("conjureRemoveApp").useConjureRemoveTarget(id);
   const obj3 = require("conjureRemoveApp");
-  const obj5 = {};
+  items = [id];
+  const items1 = [id];
+  const stateFromStores = require("initialize").useStateFromStores(items, () => ConjurePinnedAppsStore.isPinned(id), items1);
+  const obj4 = require("initialize");
+  const result = require("conjurePinnableProject").canPinConjureProjectToRail(project);
+  const obj5 = require("conjurePinnableProject");
+  const obj7 = {};
   const merged1 = Object.assign(merged);
-  obj5.muted = isConjureProjectMuted;
-  obj5.removeTarget = conjureRemoveTarget;
+  obj7.muted = isConjureProjectMuted;
+  obj7.removeTarget = conjureRemoveTarget;
   let fn;
-  if (onMakeCopy(merged[18])(id).canShare) {
+  if (onMakeCopy(merged[19])(id).canShare) {
     fn = () => openConjureShareSheetDefault({ projectId: id });
   }
-  obj5.onShare = fn;
-  let tmp10;
-  if (closure_5(project)) {
-    tmp10 = onMakeCopy;
+  obj7.onShare = fn;
+  let tmp12;
+  if (closure_6(project)) {
+    tmp12 = onMakeCopy;
   }
-  obj5.onMakeCopy = tmp10;
-  obj5.onMove = function onMove() {
+  obj7.onMakeCopy = tmp12;
+  obj7.onMove = function onMove() {
     return showConjureMoveProjectSheetDefault({ projectId: id, onMakeCopy });
   };
   let fn2;
-  if (closure_4(project)) {
+  if (closure_5(project)) {
     if (!tmp6) {
       fn2 = () => ConjureSettingsSheet.openConjureProjectSettings(id, closure_1_0, merged.openChat);
     }
   }
-  obj5.onOpenSettings = fn2;
-  const result = require("conjureProjectMoreSections").conjureProjectMoreSections(obj5);
-  const obj6 = { dismissAccessibilityLabel: null, children: null };
+  obj7.onOpenSettings = fn2;
+  if (result) {
+    const obj8 = {
+      pinned: stateFromStores,
+      onOpen() {
+          return pinConjureApp.openConjurePinnedAppNative(id);
+        },
+      onPin() {
+          return pinConjureApp.pinConjureApp(id, project.name);
+        },
+      onUnpin() {
+          return pinConjureApp.unpinConjureApp(id);
+        }
+    };
+    let tmp13 = obj8;
+  } else {
+    tmp13 = null;
+  }
+  obj7.railPin = tmp13;
+  const result1 = require("conjureProjectMoreSections").conjureProjectMoreSections(obj7);
+  const obj9 = { dismissAccessibilityLabel: null, children: null };
   const intl = require("util").intl;
-  obj6.dismissAccessibilityLabel = intl.string(onMakeCopy(merged[12]).OsD9T0);
-  items = [
-    closure_6(MoreHeader, { project }),
-    result.map((rows) => {
+  obj9.dismissAccessibilityLabel = intl.string(onMakeCopy(merged[13]).OsD9T0);
+  const items2 = [
+    closure_7(MoreHeader, { project }),
+    result1.map((rows) => {
       rows = rows.rows;
       ({ key, title } = rows);
-      return closure_1_6(require("TableRowGroup").TableRowGroup, { title, hasIcons: true, children: rows.map((row) => closure_1_6(closure_1_11, { row }, row.key)) }, key);
+      return closure_1_7(require("TableRowGroup").TableRowGroup, { title, hasIcons: true, children: rows.map((row) => closure_1_7(closure_1_12, { row }, row.key)) }, key);
     })
   ];
-  obj6.children = items;
-  return closure_7(require("ActionSheet").ActionSheet, obj6);
+  obj9.children = items2;
+  return closure_8(require("ActionSheet").ActionSheet, obj9);
 };
 export const CONJURE_PROJECT_MORE_SHEET_KEY = "ConjureProjectMoreSheet";

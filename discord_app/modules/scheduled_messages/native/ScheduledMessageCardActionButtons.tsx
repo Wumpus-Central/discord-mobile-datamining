@@ -1,12 +1,12 @@
-// === Module 10249: ScheduledMessageCardActionButtons ===
+// === Module 10247: ScheduledMessageCardActionButtons ===
 
-// Module 10249 (ScheduledMessageCardActionButtons)
+// Module 10247 (ScheduledMessageCardActionButtons)
 import _mod17 from "module_17" /* 17 */;
 import jsxProd from "jsxProd" /* 21 */;
 import util from "util" /* 1114 */;
-import _modDef8091 from "module_8091" /* 8091 */;
-import IconButton from "IconButton" /* 8276 */;
-import ScheduledMessagesUtils from "ScheduledMessagesUtils" /* 10242 */;
+import _modDef8088 from "module_8088" /* 8088 */;
+import IconButton from "IconButton" /* 8273 */;
+import ScheduledMessagesUtils from "ScheduledMessagesUtils" /* 10240 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -19,7 +19,7 @@ export default function ScheduledMessageCardActionButtons(isPendingRemoval) {
   isPendingRemoval = isPendingRemoval.isPendingRemoval;
   let obj = {};
   let merged = Object.assign(Object.assign(isPendingRemoval, Object.assign({ menuItems: 0, isPendingRemoval: 0 })));
-  obj.children = jsx(isPendingRemoval(10251).ContextMenu, {
+  obj.children = jsx(isPendingRemoval(10249).ContextMenu, {
     items: isPendingRemoval.menuItems,
     keyboardShouldPersistTaps: "handled",
     triggerOnTap: true,
@@ -32,7 +32,7 @@ export default function ScheduledMessageCardActionButtons(isPendingRemoval) {
       obj.accessibilityLabel = intl.string(util.t.sHmiIC);
       obj.size = "sm";
       obj.disabled = isPendingRemoval;
-      obj.icon = _modDef8091;
+      obj.icon = _modDef8088;
       return jsx(IconButton.IconButton, { ref: ref.ref });
     }
   });

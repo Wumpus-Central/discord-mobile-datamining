@@ -1,9 +1,9 @@
-// === Module 11622: FoodIcon ===
+// === Module 11640: FoodIcon ===
 
-// Module 11622 (FoodIcon)
+// Module 11640 (FoodIcon)
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage from "BaseIconImage" /* 6121 */;
-import _mod11623 from "module_11623" /* 11623 */;
+import _mod11641 from "module_11641" /* 11641 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function FoodIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod11623, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod11641, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

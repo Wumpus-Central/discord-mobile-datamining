@@ -1,6 +1,6 @@
-// === Module 19272: VoicePanelChannelOptInNotice ===
+// === Module 19327: VoicePanelChannelOptInNotice ===
 
-// Module 19272 (VoicePanelChannelOptInNotice)
+// Module 19327 (VoicePanelChannelOptInNotice)
 import OptInChannelsActionCreators from "OptInChannelsActionCreators" /* 7781 */;
 import noop from "module_19" /* 19 */;
 
@@ -23,7 +23,7 @@ export default noop.memo(function VoicePanelChannelOptInNotice(channel) {
   const intl2 = channel(1114).intl;
   obj2.subLabel = intl2.string(channel(1114).t.PDUCIN);
   const tmp2 = analyticsSection(6877);
-  obj2.icon = jsx(channel(7035).TableRowIcon, { IconComponent: channel(16509).ChannelListMagnifyingGlassIcon });
+  obj2.icon = jsx(channel(7035).TableRowIcon, { IconComponent: channel(16572).ChannelListMagnifyingGlassIcon });
   obj2.onPress = callback;
   obj.children = jsx(channel(7023).TableRow, { label: null, subLabel: null, icon: null, onPress: null, start: true, end: true, arrow: true });
   return <tmp2 style={channel.style}>{null}</tmp2>;

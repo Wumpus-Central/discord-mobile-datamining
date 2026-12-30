@@ -1,6 +1,6 @@
-// === Module 14870: FocusedControlsBottomControls ===
+// === Module 14890: FocusedControlsBottomControls ===
 
-// Module 14870 (FocusedControlsBottomControls)
+// Module 14890 (FocusedControlsBottomControls)
 import nativeDefault from "native" /* 575 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1109 */;
@@ -11,9 +11,9 @@ import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
 import _mod1662 from "module_1662" /* 1662 */;
 import timing_timing from "timing/timing" /* 5952 */;
 import ActionSheetHeaderBar from "ActionSheetHeaderBar" /* 7824 */;
-import useBottomVoiceControlsSheetWidthDefault from "useBottomVoiceControlsSheetWidth" /* 10154 */;
-import CallPTTButton from "CallPTTButton" /* 12104 */;
-import useCanShowTooltip from "useCanShowTooltip" /* 14871 */;
+import useBottomVoiceControlsSheetWidthDefault from "useBottomVoiceControlsSheetWidth" /* 10152 */;
+import CallPTTButton from "CallPTTButton" /* 12122 */;
+import useCanShowTooltip from "useCanShowTooltip" /* 14891 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import TextStyles from "TextStyles" /* 6011 */;
@@ -740,9 +740,9 @@ class FocusedControlsBottomDrawer {
 }
 get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, TouchableWithoutFeedback: closure_6, ScrollView: metroImportDefault, StyleSheet } = get_ActivityIndicator);
-const ChannelCallStore = fn(10122);
+const ChannelCallStore = fn(10120);
 ({ clearFocusTimer: closure_8, resetFocusTimer: closure_9 } = ChannelCallStore);
-const ChannelCallConstants = fn(10123);
+const ChannelCallConstants = fn(10121);
 ({ BOX_MODE_THRESHOLD_WIDTH: closure_10, BOX_MODE_ACTIONSHEET_HEIGHT: closure_11 } = ChannelCallConstants);
 const Constants = fn(1071);
 ({ ComponentActions: closure_12, Fonts } = Constants);

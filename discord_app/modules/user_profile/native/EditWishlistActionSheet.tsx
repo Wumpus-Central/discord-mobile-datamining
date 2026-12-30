@@ -1,23 +1,23 @@
-// === Module 16484: EditWishlistActionSheet ===
+// === Module 16547: EditWishlistActionSheet ===
 
-// Module 16484 (EditWishlistActionSheet)
+// Module 16547 (EditWishlistActionSheet)
 import Discord from "Discord" /* 0 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import DragHandle from "DragHandle" /* 7027 */;
 import LegacyBaseButton from "LegacyBaseButton" /* 7190 */;
-import WishlistActionCreatorsDefault from "WishlistActionCreators" /* 8996 */;
-import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 9097 */;
-import WishlistItemCardDefault from "WishlistItemCard" /* 14429 */;
-import WishlistUtils from "WishlistUtils" /* 16388 */;
-import WishlistVisibility2 from "WishlistVisibility" /* 16454 */;
+import WishlistActionCreatorsDefault from "WishlistActionCreators" /* 8993 */;
+import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 9094 */;
+import WishlistItemCardDefault from "WishlistItemCard" /* 14447 */;
+import WishlistUtils from "WishlistUtils" /* 16451 */;
+import WishlistVisibility2 from "WishlistVisibility" /* 16517 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
-import WishlistStore from "WishlistStore" /* 8989 */;
+import WishlistStore from "WishlistStore" /* 8986 */;
 import UserStore from "UserStore" /* 1392 */;
-import UserProfileStore from "UserProfileStore" /* 8029 */;
+import UserProfileStore from "UserProfileStore" /* 8041 */;
 
 const require = globalThis.__r;
 
@@ -28,8 +28,8 @@ function getMovedAnnouncement(from, to) {
 }
 get_ActivityIndicator = fn(17);
 ({ ActivityIndicator: closure_6, View: metroImportDefault } = get_ActivityIndicator);
-const getWishlistProductLines = fn(8990).getWishlistProductLines;
-let closure_13 = fn(8982).TrackUserProfileWishlistActions;
+const getWishlistProductLines = fn(8987).getWishlistProductLines;
+let closure_13 = fn(8979).TrackUserProfileWishlistActions;
 const ACTION_SHEET_MAX_WIDTH = fn(7820).ACTION_SHEET_MAX_WIDTH;
 const jsxProd = fn(21);
 ({ jsx: closure_15, Fragment: closure_16, jsxs: closure_17 } = jsxProd);

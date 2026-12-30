@@ -1,11 +1,11 @@
-// === Module 11546: trackOnEmojiPickerOpened ===
+// === Module 11564: trackOnEmojiPickerOpened ===
 
-// Module 11546 (trackOnEmojiPickerOpened)
+// Module 11564 (trackOnEmojiPickerOpened)
 import EmojiUtilsDefault from "EmojiUtils" /* 5348 */;
 import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5786 */;
-import ExpressionPickerSession from "ExpressionPickerSession" /* 11547 */;
-import useTopAndNewlyAddedEmojis from "useTopAndNewlyAddedEmojis" /* 11548 */;
-import useEmojiHotrail from "useEmojiHotrail" /* 11549 */;
+import ExpressionPickerSession from "ExpressionPickerSession" /* 11565 */;
+import useTopAndNewlyAddedEmojis from "useTopAndNewlyAddedEmojis" /* 11566 */;
+import useEmojiHotrail from "useEmojiHotrail" /* 11567 */;
 import noop from "module_19" /* 19 */;
 import EmojiStore from "EmojiStore" /* 6284 */;
 import ChannelStore from "ChannelStore" /* 5250 */;

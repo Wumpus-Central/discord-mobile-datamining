@@ -1,6 +1,6 @@
-// === Module 21462: NativeIntentsExperiment ===
+// === Module 21488: NativeIntentsExperiment ===
 
-// Module 21462 (NativeIntentsExperiment)
+// Module 21488 (NativeIntentsExperiment)
 import createExperiment from "module_5822" /* 5822 */;
 import size from "module_2" /* 2 */;
 

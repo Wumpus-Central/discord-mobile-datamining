@@ -1,11 +1,11 @@
-// === Module 8788: PremiumGroupInviteSystemMessage ===
+// === Module 8785: PremiumGroupInviteSystemMessage ===
 
-// Module 8788 (PremiumGroupInviteSystemMessage)
+// Module 8785 (PremiumGroupInviteSystemMessage)
 import nativeDefault from "native" /* 575 */;
-import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8623 */;
-import createCommonMessageDefault from "createCommonMessage" /* 8651 */;
-import PremiumGroupInviteEmbed from "PremiumGroupInviteEmbed" /* 8789 */;
-import _modDef8793 from "module_8793" /* 8793 */;
+import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8620 */;
+import createCommonMessageDefault from "createCommonMessage" /* 8648 */;
+import PremiumGroupInviteEmbed from "PremiumGroupInviteEmbed" /* 8786 */;
+import _modDef8790 from "module_8790" /* 8790 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 
@@ -27,7 +27,7 @@ export function createPremiumGroupInviteSystemMessage(message) {
     const merged = Object.assign(createCommonMessageDefault(message));
     obj3.premiumGroupInviteInfo = premiumGroupInviteEmbed;
     const tmp7 = closure_5(theme);
-    obj3.iconUrl = renderer_EmbedUtils.getAssetUriForEmbed(_modDef8793);
+    obj3.iconUrl = renderer_EmbedUtils.getAssetUriForEmbed(_modDef8790);
     ({ iconTintColor: obj2.iconTintColor, iconDividerColor: obj2.iconDividerColor } = tmp7);
     return obj3;
   }

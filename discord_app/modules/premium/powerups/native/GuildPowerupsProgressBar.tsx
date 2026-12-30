@@ -1,14 +1,14 @@
-// === Module 18998: GuildPowerupsProgressBar ===
+// === Module 19051: GuildPowerupsProgressBar ===
 
-// Module 18998 (GuildPowerupsProgressBar)
+// Module 19051 (GuildPowerupsProgressBar)
 import nativeDefault from "native" /* 575 */;
 import timing_timing from "timing/timing" /* 5952 */;
 import LinearGradientDefault from "LinearGradient" /* 5953 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7862 */;
-import openGuildPowerupsModalDefault from "openGuildPowerupsModal" /* 13997 */;
-import GuildBoostingProgressBarActionCreators from "GuildBoostingProgressBarActionCreators" /* 19001 */;
+import openGuildPowerupsModalDefault from "openGuildPowerupsModal" /* 14015 */;
+import GuildBoostingProgressBarActionCreators from "GuildBoostingProgressBarActionCreators" /* 19054 */;
 import noop from "module_19" /* 19 */;
-import GuildBoostingProgressBarPersistedStore from "GuildBoostingProgressBarPersistedStore" /* 18999 */;
+import GuildBoostingProgressBarPersistedStore from "GuildBoostingProgressBarPersistedStore" /* 19052 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import module_1662 from "module_1662" /* 1662 */;
 

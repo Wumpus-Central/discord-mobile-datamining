@@ -1,6 +1,6 @@
-// === Module 13592: useEmbeddedAppsForChannel ===
+// === Module 13610: useEmbeddedAppsForChannel ===
 
-// Module 13592 (useEmbeddedAppsForChannel)
+// Module 13610 (useEmbeddedAppsForChannel)
 import useGetOrFetchApplicationsDefault from "useGetOrFetchApplications" /* 7841 */;
 import noop from "module_19" /* 19 */;
 import PresenceStore from "PresenceStore" /* 5787 */;

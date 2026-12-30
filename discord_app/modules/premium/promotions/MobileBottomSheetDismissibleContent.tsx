@@ -1,6 +1,6 @@
-// === Module 9891: MobileBottomSheetDismissibleContent ===
+// === Module 9889: MobileBottomSheetDismissibleContent ===
 
-// Module 9891 (MobileBottomSheetDismissibleContent)
+// Module 9889 (MobileBottomSheetDismissibleContent)
 import dismissible_content from "dismissible_content" /* 5234 */;
 import size from "module_2" /* 2 */;
 

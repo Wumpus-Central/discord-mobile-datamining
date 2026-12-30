@@ -1,6 +1,6 @@
-// === Module 14393: useIsGuildOwner ===
+// === Module 14411: useIsGuildOwner ===
 
-// Module 14393 (useIsGuildOwner)
+// Module 14411 (useIsGuildOwner)
 import _modDef38 from "module_38" /* 38 */;
 import GuildRecord from "GuildRecord" /* 5268 */;
 import UserStore from "UserStore" /* 1392 */;

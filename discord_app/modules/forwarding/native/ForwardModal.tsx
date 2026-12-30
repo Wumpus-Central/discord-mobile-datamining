@@ -1,6 +1,6 @@
-// === Module 9223: ForwardModal ===
+// === Module 9220: ForwardModal ===
 
-// Module 9223 (ForwardModal)
+// Module 9220 (ForwardModal)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import HapticUtils from "HapticUtils" /* 5837 */;
@@ -9,26 +9,26 @@ import ChannelUtils from "ChannelUtils" /* 6014 */;
 import ToastUtils from "ToastUtils" /* 6116 */;
 import LinkIcon from "LinkIcon" /* 6131 */;
 import ClipboardUtils from "ClipboardUtils" /* 7869 */;
-import HeaderActionButton from "HeaderActionButton" /* 8096 */;
-import ForwardModalUtils from "ForwardModalUtils" /* 9220 */;
-import ForwardingAnalyticsUtils from "ForwardingAnalyticsUtils" /* 9221 */;
-import formatResults from "formatResults" /* 9226 */;
-import ForwardDestinationUtils from "ForwardDestinationUtils" /* 9243 */;
+import HeaderActionButton from "HeaderActionButton" /* 8093 */;
+import ForwardModalUtils from "ForwardModalUtils" /* 9217 */;
+import ForwardingAnalyticsUtils from "ForwardingAnalyticsUtils" /* 9218 */;
+import formatResults from "formatResults" /* 9223 */;
+import ForwardDestinationUtils from "ForwardDestinationUtils" /* 9240 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ConversationStore from "ConversationStore" /* 8615 */;
-import ICYMIStore from "ICYMIStore" /* 9178 */;
+import ConversationStore from "ConversationStore" /* 8612 */;
+import ICYMIStore from "ICYMIStore" /* 9175 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import MessageStore from "MessageStore" /* 6334 */;
-import MessagePreviewStore from "MessagePreviewStore" /* 9208 */;
+import MessagePreviewStore from "MessagePreviewStore" /* 9205 */;
 
 const require = globalThis.__r;
 
 require = fn;
 const View = fn(17).View;
-const MAX_DESTINATION_COUNT = fn(9224).MAX_DESTINATION_COUNT;
-let UserRowModes = fn(9225).UserRowModes;
+const MAX_DESTINATION_COUNT = fn(9221).MAX_DESTINATION_COUNT;
+let UserRowModes = fn(9222).UserRowModes;
 const jsxProd = fn(21);
 ({ jsx: closure_14, jsxs: closure_15 } = jsxProd);
 const createStyles = fn(5398);
@@ -230,7 +230,7 @@ export default function ForwardModal(message) {
                 if (forwardOptions(source[24])(message, closure_129_1)) {
                   const promise = new Promise((arg0) => {
                     closure_0 = arg0;
-                    closure_1_0(5848).openAlert("staff-to-non-staff-forward", ref2(forwardOptions(9247), {
+                    closure_1_0(5848).openAlert("staff-to-non-staff-forward", ref2(forwardOptions(9244), {
                       onConfirm() {
                         return closure_0(true);
                       },

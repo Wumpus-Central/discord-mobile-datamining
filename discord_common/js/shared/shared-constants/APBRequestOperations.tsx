@@ -1,6 +1,6 @@
-// === Module 10505: APBRequestOperations ===
+// === Module 10503: APBRequestOperations ===
 
-// Module 10505 (APBRequestOperations)
+// Module 10503 (APBRequestOperations)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/APBRequestOperations.tsx");

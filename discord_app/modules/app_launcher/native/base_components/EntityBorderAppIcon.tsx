@@ -1,6 +1,6 @@
-// === Module 13588: EntityBorderAppIcon ===
+// === Module 13606: EntityBorderAppIcon ===
 
-// Module 13588 (EntityBorderAppIcon)
+// Module 13606 (EntityBorderAppIcon)
 import _mod17 from "module_17" /* 17 */;
 import jsxProd from "jsxProd" /* 21 */;
 import nativeDefault from "native" /* 575 */;

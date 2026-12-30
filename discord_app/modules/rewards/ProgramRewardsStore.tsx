@@ -1,11 +1,11 @@
-// === Module 16222: ProgramRewardsStore ===
+// === Module 16285: ProgramRewardsStore ===
 
-// Module 16222 (ProgramRewardsStore)
+// Module 16285 (ProgramRewardsStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import ProgramRewardsUtils from "ProgramRewardsUtils" /* 16223 */;
-import ProgramRewardsTypes from "ProgramRewardsTypes" /* 16225 */;
+import ProgramRewardsUtils from "ProgramRewardsUtils" /* 16286 */;
+import ProgramRewardsTypes from "ProgramRewardsTypes" /* 16288 */;
 import _slicedToArray from "module_32" /* 32 */;
 import UserStore from "UserStore" /* 1392 */;
 
@@ -17,11 +17,11 @@ function updateTtl() {
       const obj = { state: closure_1_8.MORE_THAN_24H_BEFORE_REWARD };
       return obj;
     } else {
-      const _Date4 = Date;
+      const _Date3 = Date;
       const date = new Date();
       const values = value.values();
-      const obj11 = values[Symbol.iterator]();
-      while (obj11 !== undefined) {
+      const obj10 = values[Symbol.iterator]();
+      while (obj10 !== undefined) {
         let _Date = Date;
         let tmp4 = new.target;
         let tmp5 = new.target;
@@ -38,23 +38,23 @@ function updateTtl() {
           let obj4 = date2;
           if (date >= date2) {
             let obj2 = { state: closure_1_8.PAST_REWARD_DATE };
-            obj11.return();
+            obj10.return();
             return obj2;
           } else if (date >= obj3) {
             let time1 = obj4.getTime();
             let obj5 = { state: closure_1_8.LESS_THAN_24H_BEFORE_REWARD, msUntilReward: time1 - date.getTime() };
-            obj11.return();
+            obj10.return();
             return obj5;
           } else {
-            let _Date3 = Date;
-            let tmp16 = new.target;
-            let tmp17 = new.target;
+            let _Date4 = Date;
+            let tmp32 = new.target;
+            let tmp33 = new.target;
             let date3 = new Date(tmp6);
             let setDateResult = date3.setDate(obj3.getDate() - 1);
             if (date >= date3) {
               let time2 = obj4.getTime();
               let obj6 = { state: closure_1_8.LESS_THAN_24H_BEFORE_REWARD, msUntilReward: time2 - date.getTime() };
-              obj11.return();
+              obj10.return();
               return obj6;
             }
           }
@@ -83,11 +83,11 @@ function updateTtl() {
       const obj = { state: closure_1_8.MORE_THAN_24H_BEFORE_REWARD };
       return obj;
     } else {
-      const _Date4 = Date;
+      const _Date3 = Date;
       const date = new Date();
       const values = value.values();
-      const obj11 = values[Symbol.iterator]();
-      while (obj11 !== undefined) {
+      const obj10 = values[Symbol.iterator]();
+      while (obj10 !== undefined) {
         let _Date = Date;
         let tmp4 = new.target;
         let tmp5 = new.target;
@@ -104,23 +104,23 @@ function updateTtl() {
           let obj4 = date2;
           if (date >= date2) {
             let obj2 = { state: closure_1_8.PAST_REWARD_DATE };
-            obj11.return();
+            obj10.return();
             return obj2;
           } else if (date >= obj3) {
             let time1 = obj4.getTime();
             let obj5 = { state: closure_1_8.LESS_THAN_24H_BEFORE_REWARD, msUntilReward: time1 - date.getTime() };
-            obj11.return();
+            obj10.return();
             return obj5;
           } else {
-            let _Date3 = Date;
-            let tmp16 = new.target;
-            let tmp17 = new.target;
+            let _Date4 = Date;
+            let tmp32 = new.target;
+            let tmp33 = new.target;
             let date3 = new Date(tmp6);
             let setDateResult = date3.setDate(obj3.getDate() - 1);
             if (date >= date3) {
               let time2 = obj4.getTime();
               let obj6 = { state: closure_1_8.LESS_THAN_24H_BEFORE_REWARD, msUntilReward: time2 - date.getTime() };
-              obj11.return();
+              obj10.return();
               return obj6;
             }
           }
@@ -134,7 +134,7 @@ function updateTtl() {
 }
 const DidNotFetchReason = { NOT_ELIGIBLE_FOR_ANY_PROGRAM_REWARD: "NOT_ELIGIBLE_FOR_ANY_PROGRAM_REWARD", CACHE_SHOULD_NOT_FETCH: "CACHE_SHOULD_NOT_FETCH" };
 let c6 = 86400000;
-const networkTtlCache = new fn(16220).NetworkTtlCache({ ttlMs: 86400000 });
+const networkTtlCache = new fn(16283).NetworkTtlCache({ ttlMs: 86400000 });
 let closure_8 = { MORE_THAN_24H_BEFORE_REWARD: "MORE_THAN_24H_BEFORE_REWARD", LESS_THAN_24H_BEFORE_REWARD: "LESS_THAN_24H_BEFORE_REWARD", PAST_REWARD_DATE: "PAST_REWARD_DATE" };
 const PersistedStore = initializeDefault.PersistedStore;
 class ProgramRewardsStore extends PersistedStore {
@@ -241,11 +241,11 @@ prototype["initialize"] = function initialize(cache) {
       const obj = { state: closure_1_8.MORE_THAN_24H_BEFORE_REWARD };
       return obj;
     } else {
-      const _Date4 = Date;
+      const _Date3 = Date;
       const date = new Date();
       const values = value.values();
-      const obj11 = values[Symbol.iterator]();
-      while (obj11 !== undefined) {
+      const obj10 = values[Symbol.iterator]();
+      while (obj10 !== undefined) {
         let _Date = Date;
         let tmp4 = new.target;
         let tmp5 = new.target;
@@ -262,23 +262,23 @@ prototype["initialize"] = function initialize(cache) {
           let obj4 = date2;
           if (date >= date2) {
             let obj2 = { state: closure_1_8.PAST_REWARD_DATE };
-            obj11.return();
+            obj10.return();
             return obj2;
           } else if (date >= obj3) {
             let time1 = obj4.getTime();
             let obj5 = { state: closure_1_8.LESS_THAN_24H_BEFORE_REWARD, msUntilReward: time1 - date.getTime() };
-            obj11.return();
+            obj10.return();
             return obj5;
           } else {
-            let _Date3 = Date;
-            let tmp16 = new.target;
-            let tmp17 = new.target;
+            let _Date4 = Date;
+            let tmp32 = new.target;
+            let tmp33 = new.target;
             let date3 = new Date(tmp6);
             let setDateResult = date3.setDate(obj3.getDate() - 1);
             if (date >= date3) {
               let time2 = obj4.getTime();
               let obj6 = { state: closure_1_8.LESS_THAN_24H_BEFORE_REWARD, msUntilReward: time2 - date.getTime() };
-              obj11.return();
+              obj10.return();
               return obj6;
             }
           }
@@ -307,11 +307,11 @@ prototype["initialize"] = function initialize(cache) {
       const obj = { state: closure_1_8.MORE_THAN_24H_BEFORE_REWARD };
       return obj;
     } else {
-      const _Date4 = Date;
+      const _Date3 = Date;
       const date = new Date();
       const values = value.values();
-      const obj11 = values[Symbol.iterator]();
-      while (obj11 !== undefined) {
+      const obj10 = values[Symbol.iterator]();
+      while (obj10 !== undefined) {
         let _Date = Date;
         let tmp4 = new.target;
         let tmp5 = new.target;
@@ -328,23 +328,23 @@ prototype["initialize"] = function initialize(cache) {
           let obj4 = date2;
           if (date >= date2) {
             let obj2 = { state: closure_1_8.PAST_REWARD_DATE };
-            obj11.return();
+            obj10.return();
             return obj2;
           } else if (date >= obj3) {
             let time1 = obj4.getTime();
             let obj5 = { state: closure_1_8.LESS_THAN_24H_BEFORE_REWARD, msUntilReward: time1 - date.getTime() };
-            obj11.return();
+            obj10.return();
             return obj5;
           } else {
-            let _Date3 = Date;
-            let tmp16 = new.target;
-            let tmp17 = new.target;
+            let _Date4 = Date;
+            let tmp32 = new.target;
+            let tmp33 = new.target;
             let date3 = new Date(tmp6);
             let setDateResult = date3.setDate(obj3.getDate() - 1);
             if (date >= date3) {
               let time2 = obj4.getTime();
               let obj6 = { state: closure_1_8.LESS_THAN_24H_BEFORE_REWARD, msUntilReward: time2 - date.getTime() };
-              obj11.return();
+              obj10.return();
               return obj6;
             }
           }
@@ -466,11 +466,11 @@ const programRewardsStore = new ProgramRewardsStore(DispatcherDefault, {
           const obj = { state: closure_1_8.MORE_THAN_24H_BEFORE_REWARD };
           return obj;
         } else {
-          const _Date4 = Date;
+          const _Date3 = Date;
           const date = new Date();
           const values = value.values();
-          const obj11 = values[Symbol.iterator]();
-          while (obj11 !== undefined) {
+          const obj10 = values[Symbol.iterator]();
+          while (obj10 !== undefined) {
             let _Date = Date;
             let tmp4 = new.target;
             let tmp5 = new.target;
@@ -487,23 +487,23 @@ const programRewardsStore = new ProgramRewardsStore(DispatcherDefault, {
               let obj4 = date2;
               if (date >= date2) {
                 let obj2 = { state: closure_1_8.PAST_REWARD_DATE };
-                obj11.return();
+                obj10.return();
                 return obj2;
               } else if (date >= obj3) {
                 let time1 = obj4.getTime();
                 let obj5 = { state: closure_1_8.LESS_THAN_24H_BEFORE_REWARD, msUntilReward: time1 - date.getTime() };
-                obj11.return();
+                obj10.return();
                 return obj5;
               } else {
-                let _Date3 = Date;
-                let tmp16 = new.target;
-                let tmp17 = new.target;
+                let _Date4 = Date;
+                let tmp32 = new.target;
+                let tmp33 = new.target;
                 let date3 = new Date(tmp6);
                 let setDateResult = date3.setDate(obj3.getDate() - 1);
                 if (date >= date3) {
                   let time2 = obj4.getTime();
                   let obj6 = { state: closure_1_8.LESS_THAN_24H_BEFORE_REWARD, msUntilReward: time2 - date.getTime() };
-                  obj11.return();
+                  obj10.return();
                   return obj6;
                 }
               }
@@ -532,11 +532,11 @@ const programRewardsStore = new ProgramRewardsStore(DispatcherDefault, {
           const obj = { state: closure_1_8.MORE_THAN_24H_BEFORE_REWARD };
           return obj;
         } else {
-          const _Date4 = Date;
+          const _Date3 = Date;
           const date = new Date();
           const values = value.values();
-          const obj11 = values[Symbol.iterator]();
-          while (obj11 !== undefined) {
+          const obj10 = values[Symbol.iterator]();
+          while (obj10 !== undefined) {
             let _Date = Date;
             let tmp4 = new.target;
             let tmp5 = new.target;
@@ -553,23 +553,23 @@ const programRewardsStore = new ProgramRewardsStore(DispatcherDefault, {
               let obj4 = date2;
               if (date >= date2) {
                 let obj2 = { state: closure_1_8.PAST_REWARD_DATE };
-                obj11.return();
+                obj10.return();
                 return obj2;
               } else if (date >= obj3) {
                 let time1 = obj4.getTime();
                 let obj5 = { state: closure_1_8.LESS_THAN_24H_BEFORE_REWARD, msUntilReward: time1 - date.getTime() };
-                obj11.return();
+                obj10.return();
                 return obj5;
               } else {
-                let _Date3 = Date;
-                let tmp16 = new.target;
-                let tmp17 = new.target;
+                let _Date4 = Date;
+                let tmp32 = new.target;
+                let tmp33 = new.target;
                 let date3 = new Date(tmp6);
                 let setDateResult = date3.setDate(obj3.getDate() - 1);
                 if (date >= date3) {
                   let time2 = obj4.getTime();
                   let obj6 = { state: closure_1_8.LESS_THAN_24H_BEFORE_REWARD, msUntilReward: time2 - date.getTime() };
-                  obj11.return();
+                  obj10.return();
                   return obj6;
                 }
               }

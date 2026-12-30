@@ -1,9 +1,9 @@
-// === Module 12683: StampXIcon ===
+// === Module 12701: StampXIcon ===
 
-// Module 12683 (StampXIcon)
+// Module 12701 (StampXIcon)
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage from "BaseIconImage" /* 6121 */;
-import _mod12684 from "module_12684" /* 12684 */;
+import _mod12702 from "module_12702" /* 12702 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function StampXIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod12684, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod12702, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

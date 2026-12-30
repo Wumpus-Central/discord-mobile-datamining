@@ -1,7 +1,7 @@
-// === Module 13716: components/BottomSheetTextInput ===
+// === Module 13734: components/BottomSheetTextInput ===
 
-// Module 13716 (components/BottomSheetTextInput)
-import BottomSheetTextInput from "BottomSheetTextInput" /* 9436 */;
+// Module 13734 (components/BottomSheetTextInput)
+import BottomSheetTextInput from "BottomSheetTextInput" /* 9434 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/action_sheet/native/components/BottomSheetTextInput.tsx");

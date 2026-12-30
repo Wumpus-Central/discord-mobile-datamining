@@ -1,6 +1,6 @@
-// === Module 14999: useDeafStates ===
+// === Module 15019: useDeafStates ===
 
-// Module 14999 (useDeafStates)
+// Module 15019 (useDeafStates)
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import MediaEngineStore from "MediaEngineStore" /* 2140 */;
 import VoiceStateStore from "VoiceStateStore" /* 5591 */;

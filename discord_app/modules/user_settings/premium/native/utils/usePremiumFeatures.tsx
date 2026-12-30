@@ -1,18 +1,18 @@
-// === Module 10338: usePremiumFeatures ===
+// === Module 10336: usePremiumFeatures ===
 
-// Module 10338 (usePremiumFeatures)
+// Module 10336 (usePremiumFeatures)
 import util from "util" /* 1114 */;
 import user from "user" /* 1405 */;
 import PremiumUtils from "PremiumUtils" /* 2183 */;
 import _modDef3911 from "module_3911" /* 3911 */;
 import FriendsIcon from "FriendsIcon" /* 6120 */;
-import ScreenStreamIcon from "ScreenStreamIcon" /* 8099 */;
-import NitroWheelIcon from "NitroWheelIcon" /* 8919 */;
-import ReactionIcon from "ReactionIcon" /* 9725 */;
-import UploadIcon from "UploadIcon" /* 10340 */;
-import SuperReactionIcon from "SuperReactionIcon" /* 10342 */;
-import BoostGemIcon from "BoostGemIcon" /* 10344 */;
-import UserSquareIcon from "UserSquareIcon" /* 10346 */;
+import ScreenStreamIcon from "ScreenStreamIcon" /* 8096 */;
+import NitroWheelIcon from "NitroWheelIcon" /* 8916 */;
+import ReactionIcon from "ReactionIcon" /* 9723 */;
+import UploadIcon from "UploadIcon" /* 10338 */;
+import SuperReactionIcon from "SuperReactionIcon" /* 10340 */;
+import BoostGemIcon from "BoostGemIcon" /* 10342 */;
+import UserSquareIcon from "UserSquareIcon" /* 10344 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;

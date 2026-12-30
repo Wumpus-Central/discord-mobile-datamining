@@ -1,6 +1,6 @@
-// === Module 10009: GuildBasicChannels ===
+// === Module 10007: GuildBasicChannels ===
 
-// Module 10009 (GuildBasicChannels)
+// Module 10007 (GuildBasicChannels)
 import LoggerDefault from "Logger" /* 3 */;
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;

@@ -1,8 +1,8 @@
-// === Module 12812: getSupportsRemoteJoin ===
+// === Module 12830: getSupportsRemoteJoin ===
 
-// Module 12812 (getSupportsRemoteJoin)
+// Module 12830 (getSupportsRemoteJoin)
 import Constants from "Constants" /* 1071 */;
-import hasFlagDefault from "hasFlag" /* 9572 */;
+import hasFlagDefault from "hasFlag" /* 9570 */;
 import size from "module_2" /* 2 */;
 
 const ActivityFlags = Constants.ActivityFlags;

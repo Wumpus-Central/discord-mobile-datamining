@@ -1,17 +1,17 @@
-// === Module 21236: FinishingTouchesScreen ===
+// === Module 21262: FinishingTouchesScreen ===
 
-// Module 21236 (FinishingTouchesScreen)
+// Module 21262 (FinishingTouchesScreen)
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
 import PermissionUtilsAll from "PermissionUtils" /* 5335 */;
-import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9448 */;
+import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9446 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import GuildSettingsStore from "GuildSettingsStore" /* 9449 */;
+import GuildSettingsStore from "GuildSettingsStore" /* 9447 */;
 import GuildRoleStore from "GuildRoleStore" /* 5305 */;
 
 const require = fn;
 const View = fn(17).View;
-const PublicGuildsConstants = fn(8735);
+const PublicGuildsConstants = fn(8732);
 ({ MODERATOR_PERMISSIONS: closure_9, MODERATOR_PERMISSIONS_FLAG: closure_10 } = PublicGuildsConstants);
 const Constants = fn(1071);
 ({ GuildFeatures: closure_11, HelpdeskArticles: closure_12, UserNotificationSettings: map1 } = Constants);
@@ -75,19 +75,19 @@ export default function FinishingTouchesScreen() {
       obj2.permissions = removeResult;
       const obj4 = { features: set, rulesChannelId: null, safetyAlertsChannelId: null, verificationLevel: null, explicitContentFilter: null, publicUpdatesChannelId: null, defaultMessageNotifications: null };
       ({ rulesChannelId: obj6.rulesChannelId, safetyAlertsChannelId: obj6.safetyAlertsChannelId, verificationLevel: obj6.verificationLevel, explicitContentFilter: obj6.explicitContentFilter, publicUpdatesChannelId: obj6.publicUpdatesChannelId, defaultMessageNotifications: obj6.defaultMessageNotifications } = features);
-      first(9448).saveGuild(features.id, obj4);
+      first(9446).saveGuild(features.id, obj4);
       if (removeResult !== everyoneRole.permissions) {
         items = [obj2];
-        guild(21134).saveRoleSettings(features.id, items);
-        const obj = guild(21134);
+        guild(21160).saveRoleSettings(features.id, items);
+        const obj = guild(21160);
       }
-      const obj5 = first(9448);
+      const obj5 = first(9446);
     }
   }, []);
   const tmp11 = _slicedToArray(noop.useState(!closure_9.some((item) => PermissionUtilsAll.canEveryone(item, guild))), 2);
-  const tmp19 = defaultMessageNotifications(21225)();
-  const enableCommunitySharedStyles = guild(21224).useEnableCommunitySharedStyles();
-  let obj4 = { headerRef: ref, currentStep: guild(21222).EnableCommunityModalSteps.STEP_3, onSuccess: callback1, disableNextStep: !first1, buttonText: null, children: null };
+  const tmp19 = defaultMessageNotifications(21251)();
+  const enableCommunitySharedStyles = guild(21250).useEnableCommunitySharedStyles();
+  let obj4 = { headerRef: ref, currentStep: guild(21248).EnableCommunityModalSteps.STEP_3, onSuccess: callback1, disableNextStep: !first1, buttonText: null, children: null };
   const intl = tmp2(1114).intl;
   obj4.buttonText = intl.string(guild(1114).t.XGl4ba);
   let obj5 = { style: enableCommunitySharedStyles.content, children: null };
@@ -108,7 +108,7 @@ export default function FinishingTouchesScreen() {
   const obj10 = { spacing: 24, style: { paddingHorizontal: token }, children: null };
   const obj11 = { formSwitchDisabled: defaultMessageNotifications === constants2.ONLY_MENTIONS, children: null };
   const obj7 = { resizeMode: "contain", source: tmp19.finishingTouches };
-  const tmp2Result = guild(21224);
+  const tmp2Result = guild(21250);
   const obj12 = { label: null, value: null, disabled: null, onValueChange: null };
   const intl5 = tmp2(1114).intl;
   obj12.label = intl5.format(guild(1114).t.K8Eg4P, {
@@ -125,14 +125,14 @@ export default function FinishingTouchesScreen() {
   obj12.disabled = defaultMessageNotifications === constants2.ONLY_MENTIONS;
   obj12.onValueChange = callback;
   obj11.children = closure_14(guild(7880).TableSwitchRow, obj12);
-  const items4 = [closure_14(defaultMessageNotifications(21234), obj11), ];
+  const items4 = [closure_14(defaultMessageNotifications(21260), obj11), ];
   const obj15 = { formSwitchDisabled: first2, children: null };
   const obj13 = {
     infoHook() {
       return null;
     }
   };
-  const tmp4Result = defaultMessageNotifications(21234);
+  const tmp4Result = defaultMessageNotifications(21260);
   const obj16 = { label: null, value: null, disabled: null, onValueChange: null };
   const intl6 = tmp2(1114).intl;
   obj16.label = intl6.format(guild(1114).t.v8qCoG, {
@@ -144,7 +144,7 @@ export default function FinishingTouchesScreen() {
   obj16.disabled = first2;
   obj16.onValueChange = tmp13;
   obj15.children = closure_14(guild(7880).TableSwitchRow, obj16);
-  items4[1] = closure_14(defaultMessageNotifications(21234), obj15);
+  items4[1] = closure_14(defaultMessageNotifications(21260), obj15);
   obj14.children = items4;
   const items5 = [closure_15(guild(7114).TableRowGroup, obj14), ];
   const obj18 = { title: null, hasIcons: false, children: null };
@@ -166,12 +166,12 @@ export default function FinishingTouchesScreen() {
       return null;
     }
   };
-  const tmp4Result4 = defaultMessageNotifications(21234);
+  const tmp4Result4 = defaultMessageNotifications(21260);
   obj21.communityGuidelines = defaultMessageNotifications(2198).getArticleURL(constants.PUBLIC_GUILD_GUILDLINES);
   const tmp4Result5 = defaultMessageNotifications(2198);
   obj21.typesOfGuilds = defaultMessageNotifications(2198).getArticleURL(constants.FRIEND_COMMUNITY_DISCOVERABLE_GUILD_TYPES);
   obj20.children = intl9.format(guild(1114).t["BwbW/Q"], obj21);
   items3[2] = closure_14(guild(5926).Text, obj20);
   obj4.children = items3;
-  return closure_15(guild(21222).EnableCommunityModalScreen, obj4);
+  return closure_15(guild(21248).EnableCommunityModalScreen, obj4);
 };

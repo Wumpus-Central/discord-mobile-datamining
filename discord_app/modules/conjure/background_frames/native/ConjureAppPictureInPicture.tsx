@@ -1,6 +1,6 @@
-// === Module 20451: ConjureAppPictureInPicture ===
+// === Module 20476: ConjureAppPictureInPicture ===
 
-// Module 20451 (ConjureAppPictureInPicture)
+// Module 20476 (ConjureAppPictureInPicture)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
@@ -8,15 +8,15 @@ import _mod1715 from "module_1715" /* 1715 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import GuildIconDefault from "GuildIcon" /* 6874 */;
 import LegacyBaseButton from "LegacyBaseButton" /* 7190 */;
-import getGuildIdForEmbeddedSurfaceDefault from "getGuildIdForEmbeddedSurface" /* 7967 */;
-import useAccessibilityPressDefault from "useAccessibilityPress" /* 9439 */;
-import conjureBackgroundFrames from "conjureBackgroundFrames" /* 12178 */;
-import conjureFrameSound from "conjureFrameSound" /* 12182 */;
-import getConjureAppSoundButton from "getConjureAppSoundButton" /* 12183 */;
-import XSmallBoldIcon from "XSmallBoldIcon" /* 12347 */;
-import FrameRenderTargetDefault from "FrameRenderTarget" /* 12928 */;
-import conjureAppPictureInPictureLayout from "conjureAppPictureInPictureLayout" /* 20449 */;
-import conjureAppPictureInPictureActions2 from "conjureAppPictureInPictureActions" /* 20452 */;
+import getGuildIdForEmbeddedSurfaceDefault from "getGuildIdForEmbeddedSurface" /* 7969 */;
+import useAccessibilityPressDefault from "useAccessibilityPress" /* 9437 */;
+import conjureBackgroundFrames from "conjureBackgroundFrames" /* 12196 */;
+import conjureFrameSound from "conjureFrameSound" /* 12200 */;
+import getConjureAppSoundButton from "getConjureAppSoundButton" /* 12201 */;
+import XSmallBoldIcon from "XSmallBoldIcon" /* 12365 */;
+import FrameRenderTargetDefault from "FrameRenderTarget" /* 12946 */;
+import conjureAppPictureInPictureLayout from "conjureAppPictureInPictureLayout" /* 20474 */;
+import conjureAppPictureInPictureActions2 from "conjureAppPictureInPictureActions" /* 20477 */;
 import noop from "module_19" /* 19 */;
 import FramesStore from "FramesStore" /* 5579 */;
 import GuildStore from "GuildStore" /* 5262 */;
@@ -172,7 +172,7 @@ const View = fn(17).View;
 let ThemeTypes = fn(1071).ThemeTypes;
 const FramesConstants = fn(5580);
 ({ asLaunched: closure_8, FrameLayoutModes } = FramesConstants);
-const MIN_PAN_GESTURE_MOVE = fn(12119).MIN_PAN_GESTURE_MOVE;
+const MIN_PAN_GESTURE_MOVE = fn(12137).MIN_PAN_GESTURE_MOVE;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
 let DeviceUtils = fn(5355);
@@ -185,7 +185,7 @@ let closure_13 = { mass: 0.25, damping: 40, stiffness: 300, overshootClamping: t
 let closure_14 = { mass: 0.4, damping: 22, stiffness: 220 };
 let obj = { size: "xs", color: nativeDefault.colors.ICON_STRONG };
 const sum = nativeDefault.space.PX_24 + 2 * nativeDefault.space.PX_6;
-let presentation = { layoutMode: FrameLayoutModes.PIP, portraitSafeAreasConfig: fn(20305).DEFAULT_PORTRAIT_LETTERBOX_CONFIG };
+let presentation = { layoutMode: FrameLayoutModes.PIP, portraitSafeAreasConfig: fn(20330).DEFAULT_PORTRAIT_LETTERBOX_CONFIG };
 const createStyles = fn(5398);
 let obj3 = { window: null, content: null, mask: null, card: null, badge: null, badgeButton: null, soundButton: null, closeButton: null };
 const rect = { position: "absolute", top: 0, left: 0, borderRadius: nativeDefault.radii.lg, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST };
@@ -635,7 +635,7 @@ export default noop.memo(function ConjureAppPictureInPicture(frameId) {
     obj7.accessibilityActions = memo1.map((name) => ({ name: name.name, label: name.label }));
     obj7.onAccessibilityAction = tmp51;
     const obj9 = { style: tmp.mask, pointerEvents: "none", accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants", children: null };
-    const obj10 = { frameId, level: tmp2(12176).FrameStackLevel.AboveAppContent, presentation };
+    const obj10 = { frameId, level: tmp2(12194).FrameStackLevel.AboveAppContent, presentation };
     const items17 = [c10(FrameRenderTargetDefault, obj10), ];
     let tmp53Result = null;
     if (c12) {

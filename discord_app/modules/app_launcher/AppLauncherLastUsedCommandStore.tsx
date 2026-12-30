@@ -1,6 +1,6 @@
-// === Module 13655: AppLauncherLastUsedCommandStore ===
+// === Module 13673: AppLauncherLastUsedCommandStore ===
 
-// Module 13655 (AppLauncherLastUsedCommandStore)
+// Module 13673 (AppLauncherLastUsedCommandStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;

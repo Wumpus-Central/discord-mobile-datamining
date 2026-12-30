@@ -1,6 +1,6 @@
-// === Module 17326: TwoFASetupStyles ===
+// === Module 17387: TwoFASetupStyles ===
 
-// Module 17326 (TwoFASetupStyles)
+// Module 17387 (TwoFASetupStyles)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import createStyles from "createStyles" /* 5398 */;

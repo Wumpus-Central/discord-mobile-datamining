@@ -1,14 +1,14 @@
-// === Module 19512: GuildHomeResources ===
+// === Module 19567: GuildHomeResources ===
 
-// Module 19512 (GuildHomeResources)
+// Module 19567 (GuildHomeResources)
 import nativeDefault from "native" /* 575 */;
 import router_utils from "router_utils" /* 1100 */;
 import FastImageDefault from "FastImage" /* 6122 */;
 import MessageActionCreatorsDefault from "MessageActionCreators" /* 6229 */;
-import GuildOnboardingHomeActionCreators from "GuildOnboardingHomeActionCreators" /* 13808 */;
-import useResourceChannelsDefault from "useResourceChannels" /* 19506 */;
-import _modDef19513 from "module_19513" /* 19513 */;
-import _modDef19514 from "module_19514" /* 19514 */;
+import GuildOnboardingHomeActionCreators from "GuildOnboardingHomeActionCreators" /* 13826 */;
+import useResourceChannelsDefault from "useResourceChannels" /* 19561 */;
+import _modDef19568 from "module_19568" /* 19568 */;
+import _modDef19569 from "module_19569" /* 19569 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildChannelStore from "GuildChannelStore" /* 5329 */;
@@ -31,10 +31,10 @@ function ResourceChannelRow(channelId) {
   const stateFromStores2 = channelId(504).useStateFromStores(items2, () => MessageStore.getMessages(channelId));
   const firstResult = stateFromStores2.first();
   const obj3 = channelId(504);
-  const forumPostMediaProperties = channelId(9202).useForumPostMediaProperties(firstResult, false);
-  const obj5 = channelId(9202);
+  const forumPostMediaProperties = channelId(9199).useForumPostMediaProperties(firstResult, false);
+  const obj5 = channelId(9199);
   let length;
-  const firstMediaIsEmbed = channelId(9202).useFirstMediaIsEmbed(firstResult, false);
+  const firstMediaIsEmbed = channelId(9199).useFirstMediaIsEmbed(firstResult, false);
   if (forumPostMediaProperties != null) {
     length = forumPostMediaProperties.length;
   }
@@ -42,9 +42,9 @@ function ResourceChannelRow(channelId) {
   if (length > 0) {
     first = forumPostMediaProperties[0];
   }
-  const obj6 = channelId(9202);
-  let flag = channelId(13021).useSharedMediaProps({ channel: stateFromStores, media: first }).shouldObscure;
-  const tmp11 = stateFromStores(19515)(firstResult);
+  const obj6 = channelId(9199);
+  let flag = channelId(13039).useSharedMediaProps({ channel: stateFromStores, media: first }).shouldObscure;
+  const tmp11 = stateFromStores(19570)(firstResult);
   const tmp12 = null != stateFromStores && null == stateFromStores2.first() && !stateFromStores2.loadingMore && !stateFromStores2.ready && !stateFromStores2.hasFetched;
   dependencyMap = tmp12;
   const items3 = [channelId, tmp12];
@@ -120,15 +120,15 @@ function ResourceChannelRow(channelId) {
               if (flag == null) {
                 flag = false;
               }
-              obj19.embedLeftBorderColor = tmp2(9202).getEmbedColor(firstResult, flag);
+              obj19.embedLeftBorderColor = tmp2(9199).getEmbedColor(firstResult, flag);
               let id;
               if (firstResult != null) {
                 id = firstResult.id;
               }
               obj19.firstMessageId = id;
               obj19.containerStyle = tmp.thumbnail;
-              tmp19Result6 = closure_11(tmp2(13021).ForumPostMediaThumbnail, obj19);
-              const tmp2Result2 = tmp2(9202);
+              tmp19Result6 = closure_11(tmp2(13039).ForumPostMediaThumbnail, obj19);
+              const tmp2Result2 = tmp2(9199);
             }
           }
         }
@@ -145,14 +145,14 @@ const Constants = fn(1071);
 ({ Permissions: closure_9, Routes: closure_10 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12 } = jsxProd);
-let obj = { 1: null, 2: { uri: _modDef19513 }, 3: null };
-let obj2 = { uri: _modDef19513 };
-obj[2] = { uri: _modDef19513 };
-let obj3 = { uri: _modDef19513 };
-obj[3] = { uri: _modDef19514 };
+let obj = { 1: null, 2: { uri: _modDef19568 }, 3: null };
+let obj2 = { uri: _modDef19568 };
+obj[2] = { uri: _modDef19568 };
+let obj3 = { uri: _modDef19568 };
+obj[3] = { uri: _modDef19569 };
 const createStyles = fn(5398);
 let obj6 = { container: { paddingHorizontal: 12, display: "flex", flexDirection: "column", alignItems: "center" }, emptyStateContainer: { padding: 20, display: "flex", flexDirection: "column", alignItems: "center" }, channelContainer: null, messageContent: null, textContent: null, thumbnail: null, emptyStateImage: null, icon: null };
-let obj4 = { uri: _modDef19514 };
+let obj4 = { uri: _modDef19569 };
 obj6.channelContainer = { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, marginBottom: 8, padding: 12, borderRadius: nativeDefault.radii.sm, display: "flex", flexDirection: "row", alignItems: "flex-start" };
 obj6.messageContent = { marginTop: 8 };
 obj6.textContent = { flex: 1 };

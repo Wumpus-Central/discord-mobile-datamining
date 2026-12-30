@@ -1,10 +1,10 @@
-// === Module 15880: EditableShareAttachments ===
+// === Module 15957: EditableShareAttachments ===
 
-// Module 15880 (EditableShareAttachments)
+// Module 15957 (EditableShareAttachments)
 import UploadDefault from "Upload" /* 6735 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7862 */;
-import MediaDraftAnalytics from "MediaDraftAnalytics" /* 10187 */;
-import ShareUtils from "ShareUtils" /* 15881 */;
+import MediaDraftAnalytics from "MediaDraftAnalytics" /* 10185 */;
+import ShareUtils from "ShareUtils" /* 15958 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 
@@ -46,7 +46,7 @@ function EditableShareAttachmentTile(attachment) {
   ({ id: arr3[0], name: arr3[1] } = attachment);
   items2[2] = onUpdate;
   const callback = appEntryKey.useCallback((uri) => {
-    const size = { uri: uri.uri, name: null, mimeType: null, width: null, height: null, originalSize: "round" };
+    const size = { uri: uri.uri, name: null, mimeType: null, width: null, height: null, originalSize: "d" };
     let name = uri.filename;
     if (name == null) {
       name = attachment.name;

@@ -1,9 +1,9 @@
-// === Module 12886: GameOrganizationBenefitIllustrations ===
+// === Module 12904: GameOrganizationBenefitIllustrations ===
 
-// Module 12886 (GameOrganizationBenefitIllustrations)
-import GuildRolesAbstractUI from "GuildRolesAbstractUI" /* 12887 */;
-import GuildChatAbstractUI from "GuildChatAbstractUI" /* 12891 */;
-import GuildInviteAbstractUI from "GuildInviteAbstractUI" /* 12895 */;
+// Module 12904 (GameOrganizationBenefitIllustrations)
+import GuildRolesAbstractUI from "GuildRolesAbstractUI" /* 12905 */;
+import GuildChatAbstractUI from "GuildChatAbstractUI" /* 12909 */;
+import GuildInviteAbstractUI from "GuildInviteAbstractUI" /* 12913 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/game_organizations/GameOrganizationBenefitIllustrations.native.tsx");

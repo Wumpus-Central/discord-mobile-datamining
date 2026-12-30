@@ -1,6 +1,6 @@
-// === Module 17869: UserSettingsGuildRoleSubscriptionsCancel ===
+// === Module 17928: UserSettingsGuildRoleSubscriptionsCancel ===
 
-// Module 17869 (UserSettingsGuildRoleSubscriptionsCancel)
+// Module 17928 (UserSettingsGuildRoleSubscriptionsCancel)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
@@ -8,13 +8,13 @@ import _modDef2178 from "module_2178" /* 2178 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import FastImageDefault from "FastImage" /* 6122 */;
 import GuildIconDefault from "GuildIcon" /* 6874 */;
-import GuildRoleSubscriptionsHooks from "GuildRoleSubscriptionsHooks" /* 17856 */;
-import FormSeparatorDefault from "FormSeparator" /* 17861 */;
-import useManageSubscriptionCardDataDefault from "useManageSubscriptionCardData" /* 17866 */;
-import GuildRoleSubscriptionListingEditStateUtilsAll from "GuildRoleSubscriptionListingEditStateUtils" /* 17870 */;
-import _modDef17878 from "module_17878" /* 17878 */;
-import FastAssetImageDefault from "FastAssetImage" /* 17879 */;
-import GuildRoleSubscriptionCardAll from "GuildRoleSubscriptionCard" /* 17880 */;
+import GuildRoleSubscriptionsHooks from "GuildRoleSubscriptionsHooks" /* 17915 */;
+import FormSeparatorDefault from "FormSeparator" /* 17920 */;
+import useManageSubscriptionCardDataDefault from "useManageSubscriptionCardData" /* 17925 */;
+import GuildRoleSubscriptionListingEditStateUtilsAll from "GuildRoleSubscriptionListingEditStateUtils" /* 17929 */;
+import _modDef17937 from "module_17937" /* 17937 */;
+import FastAssetImageDefault from "FastAssetImage" /* 17938 */;
+import GuildRoleSubscriptionCardAll from "GuildRoleSubscriptionCard" /* 17939 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -56,7 +56,7 @@ function WhatYouLose(subscription) {
   const obj13 = { source: null, style: null };
   const formatToPlainStringResult = intl2.formatToPlainString(util.t.OVlNGT, { numEmojis: _slicedToArray(obj.useTierEmojiIds(listingId, guild.id), 1)[0].size, numChannels: _slicedToArray(obj2.useChannelBenefits(listingId), 1)[0].length, numIntangibles: _slicedToArray(obj3.useIntangibleBenefits(listingId), 1)[0].length });
   const obj10 = { variant: "body-sm/medium", color: "interactive-text-default", children: guild.name };
-  obj13.source = _modDef17878;
+  obj13.source = _modDef17937;
   obj13.style = tmp.cactus;
   items2[6] = refs(FastImageDefault, obj13);
   obj7.children = items2;
@@ -74,7 +74,7 @@ function CancelSubscriptionButtonFooter(guild) {
   const tmp2 = cancelSubscription(isPurchasedViaAppleGeneric.useState(false), 2);
   const analyticsLocations = subscription(7835)(subscription(7862).GUILD_ROLE_SUBSCRIPTION_CANCELLATION_MODAL).analyticsLocations;
   const tmp5 = subscription(7835);
-  const cancelSubscription1 = subscription(10331).useCancelSubscription(subscription.id, subscription.isACOM);
+  const cancelSubscription1 = subscription(10329).useCancelSubscription(subscription.id, subscription.isACOM);
   cancelSubscription = cancelSubscription1.cancelSubscription;
   isPurchasedViaAppleGeneric = subscription.isPurchasedViaAppleGeneric;
   items = [guild.name, , , , , , , ];

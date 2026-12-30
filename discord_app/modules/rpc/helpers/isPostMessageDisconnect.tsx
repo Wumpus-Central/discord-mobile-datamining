@@ -1,6 +1,6 @@
-// === Module 17020: isPostMessageDisconnect ===
+// === Module 17083: isPostMessageDisconnect ===
 
-// Module 17020 (isPostMessageDisconnect)
+// Module 17083 (isPostMessageDisconnect)
 import Constants from "Constants" /* 6084 */;
 import size from "module_2" /* 2 */;
 

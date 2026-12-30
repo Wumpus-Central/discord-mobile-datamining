@@ -1,14 +1,14 @@
-// === Module 11980: DoubleTapReminderToast ===
+// === Module 11998: DoubleTapReminderToast ===
 
-// Module 11980 (DoubleTapReminderToast)
+// Module 11998 (DoubleTapReminderToast)
 import util from "util" /* 1114 */;
 import UserSettings from "UserSettings" /* 5226 */;
 import dismissible_content from "dismissible_content" /* 5234 */;
 import DismissibleContentConstants from "DismissibleContentConstants" /* 5245 */;
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 6117 */;
-import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 7932 */;
-import DoubleTapToReactUtils from "DoubleTapToReactUtils" /* 8655 */;
-import DoubleTapEmojiUpdatedToast from "DoubleTapEmojiUpdatedToast" /* 11981 */;
+import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 7934 */;
+import DoubleTapToReactUtils from "DoubleTapToReactUtils" /* 8652 */;
+import DoubleTapEmojiUpdatedToast from "DoubleTapEmojiUpdatedToast" /* 11999 */;
 import size from "module_2" /* 2 */;
 
 const ContentDismissActionType = DismissibleContentConstants.ContentDismissActionType;

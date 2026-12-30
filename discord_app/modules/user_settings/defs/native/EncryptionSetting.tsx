@@ -1,13 +1,13 @@
-// === Module 18599: EncryptionSetting ===
+// === Module 18654: EncryptionSetting ===
 
-// Module 18599 (EncryptionSetting)
+// Module 18654 (EncryptionSetting)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1114 */;
-import useSecureFramesVerifiedUsers from "useSecureFramesVerifiedUsers" /* 18600 */;
+import useSecureFramesVerifiedUsers from "useSecureFramesVerifiedUsers" /* 18655 */;
 import SecureFramesPersistedStore from "SecureFramesPersistedStore" /* 5617 */;
 
 require = fn;
-const SettingBuilders = fn(12393);
+const SettingBuilders = fn(12411);
 const route = SettingBuilders.createRoute({
   useTitle() {
     const intl = util.intl;
@@ -18,7 +18,7 @@ const route = SettingBuilders.createRoute({
     const intl = util.intl;
     return intl.formatToPlainString(util.t["6vrePS"], { count: secureFramesVerifiedUserIds.length });
   },
-  parent: fn(8661).MobileUserSettings.DATA_AND_PRIVACY,
+  parent: fn(8658).MobileUserSettings.DATA_AND_PRIVACY,
   usePredicate: function useSecureFramesPersistentCodesValue() {
     items = [SecureFramesPersistedStore];
     return initialize.useStateFromStores(items, () => persistentCodesEnabled.getPersistentCodesEnabled());

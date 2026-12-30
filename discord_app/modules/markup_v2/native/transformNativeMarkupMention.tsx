@@ -1,11 +1,11 @@
-// === Module 8780: transformNativeMarkupMention ===
+// === Module 8777: transformNativeMarkupMention ===
 
-// Module 8780 (transformNativeMarkupMention)
+// Module 8777 (transformNativeMarkupMention)
 import MarkupTypes from "MarkupTypes" /* 5960 */;
 import MarkupRules from "MarkupRules" /* 6895 */;
 import MarkupChannelMentionRule from "MarkupChannelMentionRule" /* 6903 */;
 import PlatformMarkupRules from "PlatformMarkupRules" /* 6920 */;
-import StaticMentionRoutes from "StaticMentionRoutes" /* 8781 */;
+import StaticMentionRoutes from "StaticMentionRoutes" /* 8778 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/markup_v2/native/transformNativeMarkupMention.tsx");
@@ -27,9 +27,9 @@ export function transformNativeMention(value, allowGameMentions) {
     obj5.id = str1;
     return MarkupRules.hydrateUserMention(obj5, allowGameMentions);
   } else if ("everyone" === type) {
-    return MarkupRules.hydrateUserMention({ fullMatch: "@everyone", id: "backgroundColor", everyoneOrHere: 4259841 }, allowGameMentions);
+    return MarkupRules.hydrateUserMention({ fullMatch: "@everyone", id: "assign", everyoneOrHere: "<string:1090519493>" }, allowGameMentions);
   } else if ("here" === type) {
-    return MarkupRules.hydrateUserMention({ fullMatch: "@here", id: "backgroundColor", everyoneOrHere: "<string:843399424>" }, allowGameMentions);
+    return MarkupRules.hydrateUserMention({ fullMatch: "@here", id: "assign", everyoneOrHere: "<string:1090519493>" }, allowGameMentions);
   } else if ("role" === type) {
     return MarkupRules.hydrateRoleMention(value.value.toString(), allowGameMentions);
   } else if ("game" === type) {

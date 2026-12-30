@@ -1,6 +1,6 @@
-// === Module 20355: EclairAnnouncementPromoSheet ===
+// === Module 20380: EclairAnnouncementPromoSheet ===
 
-// Module 20355 (EclairAnnouncementPromoSheet)
+// Module 20380 (EclairAnnouncementPromoSheet)
 import nativeDefault from "native" /* 575 */;
 import noop from "module_19" /* 19 */;
 
@@ -35,11 +35,11 @@ export default function EclairAnnouncementPromoSheet(markAsDismissed) {
     callback(ContentDismissActionType.USER_DISMISS);
   }, items1);
   const obj = markAsDismissed(5935);
-  const eclairAnnouncementCopy = markAsDismissed(20356).getEclairAnnouncementCopy(markAsDismissed(20357).EclairAnnouncementVariant.SUBSCRIBER);
+  const eclairAnnouncementCopy = markAsDismissed(20381).getEclairAnnouncementCopy(markAsDismissed(20382).EclairAnnouncementVariant.SUBSCRIBER);
   ({ title, body } = eclairAnnouncementCopy);
   const obj3 = { illustration: null, title: null, description: null, onDismiss: null, actions: null };
   const obj4 = { style: tmp.illustration, children: null };
-  const items2 = [closure_5(markAsDismissed(20350).FileUploadSpotIllustration, { accessible: false, resizeMode: "contain" }), closure_5(markAsDismissed(7039).Badge, { type: "beta", variant: "primary" })];
+  const items2 = [closure_5(markAsDismissed(20375).FileUploadSpotIllustration, { accessible: false, resizeMode: "contain" }), closure_5(markAsDismissed(7039).Badge, { type: "beta", variant: "primary" })];
   obj4.children = items2;
   obj3.illustration = closure_6(View, obj4);
   obj3.title = title;
@@ -50,5 +50,5 @@ export default function EclairAnnouncementPromoSheet(markAsDismissed) {
   obj5.text = intl.string(markAsDismissed(1114).t["NX+WJN"]);
   obj5.onPress = callback1;
   obj3.actions = closure_5(markAsDismissed(5940).Button, obj5);
-  return closure_5(markAsDismissed(11008).PromoSheet, obj3);
+  return closure_5(markAsDismissed(11006).PromoSheet, obj3);
 };

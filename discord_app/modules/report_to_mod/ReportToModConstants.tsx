@@ -1,6 +1,6 @@
-// === Module 11508: ReportToModConstants ===
+// === Module 11526: ReportToModConstants ===
 
-// Module 11508 (ReportToModConstants)
+// Module 11526 (ReportToModConstants)
 import Constants from "Constants" /* 1071 */;
 import BigFlagUtils from "BigFlagUtils" /* 1083 */;
 import size from "module_2" /* 2 */;

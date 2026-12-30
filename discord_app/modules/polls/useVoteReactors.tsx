@@ -1,8 +1,8 @@
-// === Module 12667: useVoteReactors ===
+// === Module 12685: useVoteReactors ===
 
-// Module 12667 (useVoteReactors)
-import MessageReactionsTypes from "MessageReactionsTypes" /* 8633 */;
-import MessageReactionsStore from "MessageReactionsStore" /* 8631 */;
+// Module 12685 (useVoteReactors)
+import MessageReactionsTypes from "MessageReactionsTypes" /* 8630 */;
+import MessageReactionsStore from "MessageReactionsStore" /* 8628 */;
 
 require = fn;
 let closure_4 = fn(1071).DEFAULT_NUM_REACTION_USERS;

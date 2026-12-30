@@ -1,19 +1,19 @@
-// === Module 18486: UserSettingsDesignSystemModal ===
+// === Module 18541: UserSettingsDesignSystemModal ===
 
-// Module 18486 (UserSettingsDesignSystemModal)
+// Module 18541 (UserSettingsDesignSystemModal)
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import components_Button_Button from "components/Button/Button" /* 5940 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5974 */;
 import NavigatorHeader from "NavigatorHeader" /* 7051 */;
 import Navigator from "Navigator" /* 7535 */;
-import ModalScreen from "ModalScreen" /* 8218 */;
-import ModalContent from "ModalContent" /* 8220 */;
-import Modal from "Modal" /* 12707 */;
-import ModalFooter from "ModalFooter" /* 12871 */;
-import StepModal from "StepModal" /* 12899 */;
-import ModalActionButton from "ModalActionButton" /* 14373 */;
-import ModalDisclaimer from "ModalDisclaimer" /* 16055 */;
+import ModalScreen from "ModalScreen" /* 8215 */;
+import ModalContent from "ModalContent" /* 8217 */;
+import Modal from "Modal" /* 12725 */;
+import ModalFooter from "ModalFooter" /* 12889 */;
+import StepModal from "StepModal" /* 12917 */;
+import ModalActionButton from "ModalActionButton" /* 14391 */;
+import ModalDisclaimer from "ModalDisclaimer" /* 16123 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -28,7 +28,7 @@ function DemoModal() {
         const intl = closure_1_0(1114).intl;
         obj.text = intl.string(closure_1_0(1114).t["5Wxrcd"]);
         obj.onPress = closure_1_1(5974).pop;
-        return closure_1_7(closure_1_0(8096).HeaderActionButton, obj);
+        return closure_1_7(closure_1_0(8093).HeaderActionButton, obj);
       },
       headerTitle() {
         return closure_1_7(closure_1_0(7051).NavigatorHeader, { title: constants.START, subtitle: "I said come on fhqwhgads" });
@@ -138,7 +138,7 @@ function DemoStepModal() {
         const intl = closure_1_0(1114).intl;
         obj.text = intl.string(closure_1_0(1114).t["5Wxrcd"]);
         obj.onPress = closure_1_1(5974).pop;
-        return closure_1_7(closure_1_0(8096).HeaderActionButton, obj);
+        return closure_1_7(closure_1_0(8093).HeaderActionButton, obj);
       },
       headerTitle() {
         return closure_1_7(closure_1_0(7051).NavigatorHeader, { title: constants.START, subtitle: "I said come on fhqwhgads" });
@@ -253,7 +253,7 @@ function DemoGradientStepModal() {
         const intl = closure_1_0(1114).intl;
         obj.text = intl.string(closure_1_0(1114).t["5Wxrcd"]);
         obj.onPress = closure_1_1(5974).pop;
-        return closure_1_7(closure_1_0(8096).HeaderActionButton, obj);
+        return closure_1_7(closure_1_0(8093).HeaderActionButton, obj);
       },
       headerTitle() {
         return closure_1_7(closure_1_0(7051).NavigatorHeader, { title: constants.START, subtitle: "I said come on fhqwhgads" });
@@ -368,7 +368,7 @@ function DemoGradientModal() {
         const intl = closure_1_0(1114).intl;
         obj.text = intl.string(closure_1_0(1114).t["5Wxrcd"]);
         obj.onPress = closure_1_1(5974).pop;
-        return closure_1_7(closure_1_0(8096).HeaderActionButton, obj);
+        return closure_1_7(closure_1_0(8093).HeaderActionButton, obj);
       },
       headerTitle() {
         return closure_1_7(closure_1_0(7051).NavigatorHeader, { title: constants.START, subtitle: "I said come on fhqwhgads" });
@@ -516,7 +516,7 @@ function SwitchesScreen(onAction) {
   [arr2, c1] = noop.useState(parts.map(() => false));
   const obj = { title: "Everybody come on fhqwhgads.", emoji: "\u{1F44F}", footer: null, children: null };
   const tmp2 = _slicedToArray(noop.useState(parts.map(() => false)), 2);
-  obj.footer = closure_7(parts(14372).ModalFloatingAction, { isVisible: arr2.some((item) => item), floatingBackgroundColor: tmp.screen.backgroundColor, text: "Come on fhqwhgads", onPress: onAction.onAction });
+  obj.footer = closure_7(parts(14390).ModalFloatingAction, { isVisible: arr2.some((item) => item), floatingBackgroundColor: tmp.screen.backgroundColor, text: "Come on fhqwhgads", onPress: onAction.onAction });
   const obj3 = { style: tmp.tableRows, children: null };
   const obj2 = { isVisible: arr2.some((item) => item), floatingBackgroundColor: tmp.screen.backgroundColor, text: "Come on fhqwhgads", onPress: onAction.onAction };
   obj3.children = closure_7(parts(7114).TableRowGroup, {
@@ -539,7 +539,7 @@ function SwitchesScreen(onAction) {
       }, index);
     })
   });
-  items = [closure_7(closure_5, obj3), closure_7(parts(14372).ModalFloatingActionSpacer, {})];
+  items = [closure_7(closure_5, obj3), closure_7(parts(14390).ModalFloatingActionSpacer, {})];
   obj.children = items;
   return closure_8(DemoScreen, obj);
 }

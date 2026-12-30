@@ -1,6 +1,6 @@
-// === Module 9286: HeaderShared ===
+// === Module 9283: HeaderShared ===
 
-// Module 9286 (HeaderShared)
+// Module 9283 (HeaderShared)
 import discord_common_shallowEqualDefault from "discord_common/shallowEqual" /* 558 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
@@ -8,10 +8,10 @@ import PlatformUtils from "PlatformUtils" /* 1383 */;
 import useToken from "useToken" /* 5917 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import Pressables from "Pressables" /* 7032 */;
-import PressableNavigatorBackIcon from "PressableNavigatorBackIcon" /* 9288 */;
-import PressableNavigatorModalIconDefault from "PressableNavigatorModalIcon" /* 9300 */;
-import ChannelActionsDefault from "ChannelActions" /* 9305 */;
-import ChannelHeaderDefault from "ChannelHeader" /* 15205 */;
+import PressableNavigatorBackIcon from "PressableNavigatorBackIcon" /* 9285 */;
+import PressableNavigatorModalIconDefault from "PressableNavigatorModalIcon" /* 9297 */;
+import ChannelActionsDefault from "ChannelActions" /* 9302 */;
+import ChannelHeaderDefault from "ChannelHeader" /* 15276 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -166,7 +166,7 @@ function HeaderChannelActions(arg0) {
 }
 get_ActivityIndicator = fn(17);
 ({ View: closure_4, Platform } = get_ActivityIndicator);
-const MIN_HEADER_HEIGHT = fn(9287).MIN_HEADER_HEIGHT;
+const MIN_HEADER_HEIGHT = fn(9284).MIN_HEADER_HEIGHT;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
 const createStyles = fn(5398);

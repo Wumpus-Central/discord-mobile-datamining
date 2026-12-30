@@ -1,10 +1,10 @@
-// === Module 16499: UserProfileRemediatedNotice ===
+// === Module 16562: UserProfileRemediatedNotice ===
 
-// Module 16499 (UserProfileRemediatedNotice)
+// Module 16562 (UserProfileRemediatedNotice)
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5926 */;
-import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 8197 */;
-import UserProfileSharedStylesDefault from "UserProfileSharedStyles" /* 9077 */;
+import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 8194 */;
+import UserProfileSharedStylesDefault from "UserProfileSharedStyles" /* 9074 */;
 import noop from "module_19" /* 19 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
 

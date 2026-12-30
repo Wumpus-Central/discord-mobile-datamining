@@ -1,15 +1,18 @@
-// === Module 19620: ConjureAddToServerIncludes ===
+// === Module 19659: ConjureAddToServerIncludes ===
 
-// Module 19620 (ConjureAddToServerIncludes)
+// Module 19659 (ConjureAddToServerIncludes)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import useChannelNameDefault from "useChannelName" /* 6023 */;
+import AppsLockIcon2 from "AppsLockIcon" /* 6996 */;
 import AppsIcon2 from "AppsIcon" /* 6997 */;
 import TableRow from "TableRow" /* 7023 */;
-import ConjureViewsTypes from "ConjureViewsTypes" /* 8002 */;
-import BottomSheetTextInput from "BottomSheetTextInput" /* 9436 */;
+import ConjureViewsTypes from "ConjureViewsTypes" /* 8007 */;
+import BottomSheetTextInput from "BottomSheetTextInput" /* 9434 */;
+import conjurePublishIncludeIcons from "conjurePublishIncludeIcons" /* 12950 */;
+import ConjurePrivateAppChannelCheckboxDefault from "ConjurePrivateAppChannelCheckbox" /* 19660 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
@@ -77,27 +80,31 @@ function IncludeRowGroup(children) {
   obj.children = closure_7(View, obj2);
   return closure_7(require("TableRowGroup").TableRowGroup, obj);
 }
+function NOOP() {
+
+}
 function IncludeRow(icon) {
   let AppsIcon = icon.icon;
   if (AppsIcon === undefined) {
     AppsIcon = AppsIcon2.AppsIcon;
   }
   let children = icon.children;
+  ({ label, trailing } = icon);
   const tmp3 = closure_10();
-  const obj = { style: tmp3.content, children: null };
-  const obj2 = { style: tmp3.iconSlot, "aria-hidden": true, children: metroImportDefault(AppsIcon, { size: "custom", style: tmp3.icon, color: nativeDefault.colors.ICON_MUTED }) };
-  items = [metroImportDefault(View, obj2), ];
-  const obj4 = { style: tmp3.label, children: null };
+  const obj = { accessible: false, arrow: false, trailing, label: null };
+  const obj2 = { style: tmp3.content, children: null };
+  const obj3 = { style: tmp3.iconSlot, "aria-hidden": true, children: metroImportDefault(AppsIcon, { size: "custom", style: tmp3.icon, color: nativeDefault.colors.ICON_MUTED }) };
+  items = [metroImportDefault(View, obj3), ];
+  const obj5 = { style: tmp3.label, children: null };
   if (children == null) {
-    const obj5 = { variant: "body-md/medium", color: "text-strong", children: icon.label };
-    children = metroImportDefault(Text_Text.Text, obj5);
+    const obj6 = { variant: "body-md/medium", color: "text-strong", children: label };
+    children = metroImportDefault(Text_Text.Text, obj6);
   }
-  const obj6 = { accessible: false, arrow: false, label: null };
-  obj4.children = children;
-  items[1] = metroImportDefault(View, obj4);
-  obj.children = items;
-  obj6.label = React6(View, obj);
-  return metroImportDefault(TableRow.TableRow, obj6);
+  obj5.children = children;
+  items[1] = metroImportDefault(View, obj5);
+  obj2.children = items;
+  obj.label = React6(View, obj2);
+  return metroImportDefault(TableRow.TableRow, obj);
 }
 function MountedChannelRow(id) {
   id = id.id;
@@ -136,9 +143,14 @@ const result = size.fileFinishedImporting("modules/conjure/publish/native/Conjur
 
 export default function ConjureAddToServerIncludes(review) {
   review = review.review;
-  dependencyMap = undefined;
+  saving = undefined;
+  c4 = undefined;
+  appChannelsPrivateDenied = undefined;
+  let shared;
   const placement = review.placement;
-  ({ includes, saving: c2 } = review);
+  ({ includes, saving } = review);
+  const appChannelsPrivate = review.appChannelsPrivate;
+  ({ placedChannelsPrivate: c4, appChannelsPrivateDenied } = review);
   let num;
   if (placement != null) {
     num = placement.rows.length;
@@ -146,124 +158,243 @@ export default function ConjureAddToServerIncludes(review) {
   if (num == null) {
     num = 0;
   }
-  if (0 !== num) {
-    let obj = { style: tmp.section, children: null };
-    let obj2 = { variant: "body-sm/medium", color: "text-subtle", accessibilityRole: "header", children: null };
-    let intl = review(1114).intl;
-    obj2.children = intl.string(placement(4499).qXebuS);
-    items = [closure_7(review(5926).Text, obj2), , , ];
-    let mapped;
-    if (placement != null) {
-      const rows = placement.rows;
-      mapped = rows.map((missing) => {
-        if (missing.missing) {
-          let obj2 = { label: null };
-          const intl2 = review(_undefined[9]).intl;
-          let obj3 = { view: missing.name };
-          obj2.label = intl2.formatToPlainString(placement(_undefined[10]).qRfT8T, obj3);
-          let mapped = closure_1_7(IncludeRow, obj2, missing.view);
-        } else if (0 === missing.appChannels.length) {
-          let obj = { label: missing.name, children: null };
-          if (null == missing.status) {
-            obj.children = null;
-            mapped = tmp2(tmp3, obj, missing.view);
-          } else {
-            const obj4 = { variant: "body-md/medium", color: "text-strong", children: missing.name };
-            items = [closure_1_7(review(_undefined[8]).Text, obj4), ];
-            const intl = review(_undefined[9]).intl;
-            if ("cant_add" === missing.status) {
-              let IvElKv = placement(_undefined[10]).TK2mQq;
-            } else {
-              IvElKv = placement(_undefined[10]).IvElKv;
-            }
-            const obj5 = { children: null };
-            const obj6 = { variant: "body-sm/normal", color: "text-subtle", children: intl.string(IvElKv) };
-            items[1] = closure_1_7(review(_undefined[8]).Text, obj6);
-            obj5.children = items;
-            closure_1_9(closure_1_8, obj5);
-          }
+  if (0 === num) {
+    if (0 === includes.length) {
+      return null;
+    }
+  }
+  let num2 = 0;
+  if (null == placement) {
+    num2 = includes.filter((creates) => creates.creates).length;
+  }
+  shared = undefined;
+  if (appChannelsPrivate != null) {
+    shared = appChannelsPrivate.shared;
+  }
+  if (shared == null) {
+    if (appChannelsPrivateDenied) {
+      appChannelsPrivateDenied = num2 > 1;
+    }
+    shared = appChannelsPrivateDenied;
+  }
+  let obj = { style: closure_10().section, children: null };
+  let obj2 = { variant: "body-sm/medium", color: "text-subtle", accessibilityRole: "header", children: null };
+  let intl = review(saving[9]).intl;
+  obj2.children = intl.string(placement(saving[10]).qXebuS);
+  items = [closure_7(review(saving[8]).Text, obj2), , , , ];
+  let mapped;
+  if (placement != null) {
+    const rows = placement.rows;
+    mapped = rows.map((missing) => {
+      if (missing.missing) {
+        let obj2 = { label: null };
+        const intl2 = review(saving[9]).intl;
+        let obj3 = { view: missing.name };
+        obj2.label = intl2.formatToPlainString(placement(saving[10]).qRfT8T, obj3);
+        let mapped = closure_1_7(IncludeRow, obj2, missing.view);
+      } else if (0 === missing.appChannels.length) {
+        let obj = { label: missing.name, children: null };
+        if (null == missing.status) {
+          obj.children = null;
+          mapped = tmp2(tmp3, obj, missing.view);
         } else {
-          let appChannels = missing.appChannels;
-          mapped = appChannels.map((key) => {
-            missing = key;
-            let found;
-            if (placement != null) {
-              const appChannels = placement.draft.appChannels;
-              found = appChannels.find((key) => key.key === key.key);
-            }
-            let existing;
-            if (found != null) {
-              existing = found.existing;
-            }
-            if (null != existing) {
-              const obj2 = { id: found.existing.id, recordedName: found.existing.recordedName };
-              let tmp13Result = metroImportDefault(MountedChannelRow, obj2, key.key);
+          let obj4 = { variant: "body-md/medium", color: "text-strong", children: missing.name };
+          items = [closure_1_7(review(saving[8]).Text, obj4), ];
+          const intl = review(saving[9]).intl;
+          if ("cant_add" === missing.status) {
+            let IvElKv = placement(saving[10]).TK2mQq;
+          } else {
+            IvElKv = placement(saving[10]).IvElKv;
+          }
+          let obj5 = { children: null };
+          const obj6 = { variant: "body-sm/normal", color: "text-subtle", children: intl.string(IvElKv) };
+          items[1] = closure_1_7(review(saving[8]).Text, obj6);
+          obj5.children = items;
+          closure_1_9(closure_1_8, obj5);
+        }
+      } else {
+        let appChannels = missing.appChannels;
+        mapped = appChannels.map((key) => {
+          missing = key;
+          let found;
+          if (placement != null) {
+            const appChannels = placement.draft.appChannels;
+            found = appChannels.find((key) => key.key === key.key);
+          }
+          let existing;
+          if (found != null) {
+            existing = found.existing;
+          }
+          if (null != existing) {
+            const obj2 = { id: found.existing.id, recordedName: found.existing.recordedName };
+            return metroImportDefault(MountedChannelRow, obj2, key.key);
+          } else {
+            if ("" === key.name) {
+              let name = missing.name;
             } else {
-              if ("" === key.name) {
-                let name = missing.name;
-              } else {
-                name = key.name;
+              name = key.name;
+            }
+            missing = key;
+            if (key.creates) {
+              if (null != _private) {
+                const channels = _private.channels;
+                const found1 = channels.find((key) => key.key === key.key);
+                if (null != found1) {
+                  const obj3 = { isPrivate: found1.isPrivate, trailing: null };
+                  const obj4 = { channelLabel: null, checked: null, onToggle: null, disabled: null };
+                  ({ label: obj6.channelLabel, isPrivate: obj6.checked } = found1);
+                  obj4.onToggle = function onToggle(arg0) {
+                    return _private.setPrivate(key.key, arg0);
+                  };
+                  obj4.disabled = saving;
+                  obj3.trailing = metroImportDefault(ConjurePrivateAppChannelCheckboxDefault, obj4);
+                  let obj = obj3;
+                }
               }
-              const obj = { label: name, children: null };
-              let tmp5 = null;
-              if (null != placement) {
-                tmp5 = null;
-                if (review.canNameAppChannels) {
-                  tmp5 = null;
-                  if (key.creates) {
-                    tmp5 = null;
-                    if (null != found) {
-                      const obj3 = { placement, channel: key, value: found.name, disabled };
-                      tmp5 = metroImportDefault(ChannelName, obj3);
-                    }
+              if (appChannelsPrivateDenied) {
+                const obj5 = { isPrivate: false, trailing: null };
+                const obj7 = { channelLabel: null, checked: false, onToggle: null, disabled: true };
+                const _HermesInternal = HermesInternal;
+                obj7.channelLabel = "#" + name;
+                obj7.onToggle = NOOP;
+                obj5.trailing = metroImportDefault(ConjurePrivateAppChannelCheckboxDefault, obj7);
+                let obj8 = obj5;
+              } else {
+                obj8 = { isPrivate: false };
+              }
+              obj = obj8;
+            } else {
+              obj = { isPrivate: false };
+            }
+            if (obj.isPrivate) {
+              let AppsIcon = AppsLockIcon2.AppsLockIcon;
+            } else {
+              AppsIcon = AppsIcon2.AppsIcon;
+            }
+            const obj9 = { icon: AppsIcon, label: name, trailing: obj.trailing, children: null };
+            let tmp21 = null;
+            if (null != placement) {
+              tmp21 = null;
+              if (review.canNameAppChannels) {
+                tmp21 = null;
+                if (key.creates) {
+                  tmp21 = null;
+                  if (null != found) {
+                    const obj17 = { placement, channel: key, value: found.name, disabled: saving };
+                    tmp21 = metroImportDefault(ChannelName, obj17);
                   }
                 }
               }
-              obj.children = tmp5;
-              tmp13Result = metroImportDefault(IncludeRow, obj, key.key);
             }
-            return tmp13Result;
-          });
-        }
-        return mapped;
-      });
-    }
-    let obj3 = { children: null };
-    const items1 = [mapped, includes.map((label) => closure_1_7(IncludeRow, { icon: review(_undefined[18]).INCLUDE_ICONS[label.icon], label: label.label }, label.key))];
-    obj3.children = items1;
-    items[1] = closure_9(IncludeRowGroup, obj3);
-    let prop;
-    if (placement != null) {
-      prop = placement.appChannelsLimitCaption;
-    }
-    let tmp5Result = null;
-    if (null != prop) {
-      let obj4 = { variant: "body-sm/normal", color: "text-feedback-warning", children: placement.appChannelsLimitCaption };
-      tmp5Result = closure_7(tmp6(5926).Text, obj4);
-    }
-    items[2] = tmp5Result;
-    let missingNotice;
-    if (placement != null) {
-      missingNotice = placement.missingNotice;
-    }
-    let tmp5Result2 = null;
-    if (null != missingNotice) {
-      let obj5 = { variant: "body-sm/normal", color: "text-feedback-critical", accessibilityRole: "alert", children: null };
-      let intl2 = tmp6(1114).intl;
-      let obj6 = { views: null };
-      const rows1 = placement.rows;
-      let found = rows1.filter((missing) => missing.missing);
-      const mapped1 = found.map((name) => name.name);
-      obj6.views = mapped1.join(", ");
-      obj5.children = intl2.formatToPlainString(tmp8(4499).Z36A4Q, obj6);
-      tmp5Result2 = closure_7(tmp6(5926).Text, obj5);
-    }
-    items[3] = tmp5Result2;
-    obj.children = items;
-    let tmp3Result = closure_9(View, obj);
-    tmp8 = placement;
-  } else {
-    tmp3Result = null;
+            obj9.children = tmp21;
+            return metroImportDefault(IncludeRow, obj9, key.key);
+          }
+        });
+      }
+      return mapped;
+    });
   }
-  return tmp3Result;
+  let obj3 = { children: null };
+  const items1 = [
+    mapped,
+    includes.map((icon) => {
+      if ("app_channel" === icon.icon) {
+        if (icon.creates) {
+          let isPrivate;
+          if (appChannelsPrivate != null) {
+            isPrivate = appChannelsPrivate.isPrivate;
+          }
+          if (true === isPrivate) {
+            let AppsLockIcon = AppsLockIcon2.AppsLockIcon;
+            let obj = dependencyMap;
+          }
+          const obj3 = { icon: AppsLockIcon, label: null, trailing: null };
+          ({ label: obj2.label, label } = icon);
+          if (icon.creates) {
+            if (null == placement) {
+              if (!shared) {
+                let setPrivate = appChannelsPrivate;
+                if (null != appChannelsPrivate) {
+                  obj = { channelLabel: label, checked: null, onToggle: null, disabled: null };
+                  label = setPrivate.isPrivate;
+                  obj.checked = label;
+                  setPrivate = setPrivate.setPrivate;
+                  obj.onToggle = setPrivate;
+                  obj.disabled = saving;
+                  let tmpResult = metroImportDefault(ConjurePrivateAppChannelCheckboxDefault, obj);
+                } else if (appChannelsPrivateDenied) {
+                  const obj5 = { channelLabel: label, checked: false, onToggle: NOOP, disabled: true };
+                  tmpResult = metroImportDefault(ConjurePrivateAppChannelCheckboxDefault, obj5);
+                }
+              }
+            }
+          }
+          obj3.trailing = undefined;
+          return metroImportDefault(tmp2, obj3, icon.key);
+        }
+      }
+      obj = dependencyMap;
+      AppsLockIcon = conjurePublishIncludeIcons.INCLUDE_ICONS[icon.icon];
+    })
+  ];
+  obj3.children = items1;
+  items[1] = closure_9(IncludeRowGroup, obj3);
+  let tmp5Result = null;
+  if (null == placement) {
+    tmp5Result = null;
+    if (shared) {
+      let obj4 = { label: null, value: null, disabled: null, onValueChange: null };
+      let intl2 = tmp6(tmp7[9]).intl;
+      obj4.label = intl2.string(tmp8(tmp7[10]).Ibrgwj);
+      let isPrivate;
+      if (appChannelsPrivate != null) {
+        isPrivate = appChannelsPrivate.isPrivate;
+      }
+      obj4.value = true === isPrivate;
+      if (!saving) {
+        saving = null == appChannelsPrivate;
+      }
+      let obj5 = { hasIcons: false, children: null };
+      obj4.disabled = saving;
+      obj4.onValueChange = function onValueChange(arg0) {
+        let setPrivateResult;
+        if (appChannelsPrivate != null) {
+          setPrivateResult = appChannelsPrivate.setPrivate(arg0);
+        }
+        return setPrivateResult;
+      };
+      obj5.children = closure_7(tmp6(tmp7[21]).TableSwitchRow, obj4);
+      tmp5Result = closure_7(tmp6(tmp7[13]).TableRowGroup, obj5);
+    }
+  }
+  items[2] = tmp5Result;
+  let prop;
+  if (placement != null) {
+    prop = placement.appChannelsLimitCaption;
+  }
+  let tmp5Result3 = null;
+  if (null != prop) {
+    let obj6 = { variant: "body-sm/normal", color: "text-feedback-warning", children: placement.appChannelsLimitCaption };
+    tmp5Result3 = closure_7(tmp6(tmp7[8]).Text, obj6);
+  }
+  items[3] = tmp5Result3;
+  let missingNotice;
+  if (placement != null) {
+    missingNotice = placement.missingNotice;
+  }
+  let tmp5Result4 = null;
+  if (null != missingNotice) {
+    let obj7 = { variant: "body-sm/normal", color: "text-feedback-critical", accessibilityRole: "alert", children: null };
+    const intl3 = tmp6(tmp7[9]).intl;
+    let obj8 = { views: null };
+    const rows1 = placement.rows;
+    let found = rows1.filter((missing) => missing.missing);
+    const mapped1 = found.map((name) => name.name);
+    obj8.views = mapped1.join(", ");
+    obj7.children = intl3.formatToPlainString(tmp8(tmp7[10]).Z36A4Q, obj8);
+    tmp5Result4 = closure_7(tmp6(tmp7[8]).Text, obj7);
+  }
+  items[4] = tmp5Result4;
+  obj.children = items;
+  return closure_9(appChannelsPrivateDenied, obj);
 };

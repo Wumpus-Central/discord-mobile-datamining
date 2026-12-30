@@ -1,8 +1,8 @@
-// === Module 18602: useSecureFramesUserVerifiedKeys ===
+// === Module 18657: useSecureFramesUserVerifiedKeys ===
 
-// Module 18602 (useSecureFramesUserVerifiedKeys)
+// Module 18657 (useSecureFramesUserVerifiedKeys)
 import applyDefault from "apply" /* 12 */;
-import VerifiedKeyStore from "VerifiedKeyStore" /* 9530 */;
+import VerifiedKeyStore from "VerifiedKeyStore" /* 9528 */;
 
 const require = globalThis.__r;
 

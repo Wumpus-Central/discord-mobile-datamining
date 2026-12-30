@@ -1,8 +1,8 @@
-// === Module 19573: useIsConjureAccessRefused ===
+// === Module 19616: useIsConjureAccessRefused ===
 
-// Module 19573 (useIsConjureAccessRefused)
+// Module 19616 (useIsConjureAccessRefused)
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ConjureConnectionStore from "ConjureConnectionStore" /* 8040 */;
+import ConjureConnectionStore from "ConjureConnectionStore" /* 8052 */;
 
 const require = globalThis.__r;
 

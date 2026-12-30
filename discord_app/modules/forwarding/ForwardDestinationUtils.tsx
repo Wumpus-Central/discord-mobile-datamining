@@ -1,11 +1,11 @@
-// === Module 9243: ForwardDestinationUtils ===
+// === Module 9240: ForwardDestinationUtils ===
 
-// Module 9243 (ForwardDestinationUtils)
+// Module 9240 (ForwardDestinationUtils)
 import ChannelTypes from "ChannelTypes" /* 1092 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
 import StickersUtils from "StickersUtils" /* 6721 */;
-import ForwardAgeRestrictedDestinationsExperimentDefault from "ForwardAgeRestrictedDestinationsExperiment" /* 9244 */;
-import SlowmodeUtils from "SlowmodeUtils" /* 9245 */;
+import ForwardAgeRestrictedDestinationsExperimentDefault from "ForwardAgeRestrictedDestinationsExperiment" /* 9241 */;
+import SlowmodeUtils from "SlowmodeUtils" /* 9242 */;
 import noop from "module_19" /* 19 */;
 import StickersStore from "StickersStore" /* 6325 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
@@ -24,7 +24,7 @@ const size = fn(2);
 const result = size.fileFinishedImporting("modules/forwarding/ForwardDestinationUtils.tsx");
 
 export function useSelectedDestinationChannel(selectedDestinations) {
-  const mapped = selectedDestinations.map(found(9226).getChannelIdFromDestinationId);
+  const mapped = selectedDestinations.map(found(9223).getChannelIdFromDestinationId);
   found = mapped.find(found(1258).isNotNullish);
   items = [ChannelStore];
   const items1 = [found];

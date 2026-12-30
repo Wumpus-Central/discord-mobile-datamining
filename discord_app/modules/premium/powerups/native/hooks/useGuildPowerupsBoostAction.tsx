@@ -1,14 +1,14 @@
-// === Module 18935: useGuildPowerupsBoostAction ===
+// === Module 18990: useGuildPowerupsBoostAction ===
 
-// Module 18935 (useGuildPowerupsBoostAction)
+// Module 18990 (useGuildPowerupsBoostAction)
 import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7835 */;
-import useGuildBoostPurchaseHandlerDefault from "useGuildBoostPurchaseHandler" /* 14054 */;
+import useGuildBoostPurchaseHandlerDefault from "useGuildBoostPurchaseHandler" /* 14072 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import GuildBoostSlotStore from "GuildBoostSlotStore" /* 8691 */;
+import GuildBoostSlotStore from "GuildBoostSlotStore" /* 8688 */;
 
 const require = fn;
-const GuildPowerupsConstants = fn(8701);
+const GuildPowerupsConstants = fn(8698);
 ({ BoostPurchaseIntent: closure_6, GuildPowerupType: metroImportDefault } = GuildPowerupsConstants);
 const Constants = fn(1071);
 ({ AnalyticsObjects: closure_8, AnalyticsObjectTypes: closure_9 } = Constants);
@@ -57,9 +57,9 @@ export default function useGuildPowerupsBoostAction(arg0, arg1, arg2, arg3, arg4
               tmp15 = dependencyMap;
               if (dependencyMap > 0) {
                 if (!handleMobileWebRedirectCheckout.hasFetched) {
-                  items = [tmp2(10461).init(), ];
-                  let obj2 = tmp2(10461);
-                  items[1] = tmp3(8693).fetchGuildBoostSlots();
+                  items = [tmp2(10459).init(), ];
+                  let obj2 = tmp2(10459);
+                  items[1] = tmp3(8690).fetchGuildBoostSlots();
                   dependencyMap = 1;
                   c3 = 1;
                   const obj8 = { value: Promise.all(items), done: false };
@@ -84,7 +84,7 @@ export default function useGuildPowerupsBoostAction(arg0, arg1, arg2, arg3, arg4
           PERK = constants.PERK;
         }
         closure_128_0 = PERK;
-        availableGuildBoostSlots = tmp3(8690).getAvailableGuildBoostSlots(handleMobileWebRedirectCheckout.boostSlots);
+        availableGuildBoostSlots = tmp3(8687).getAvailableGuildBoostSlots(handleMobileWebRedirectCheckout.boostSlots);
         if (availableGuildBoostSlots.length >= closure_129_2) {
           tmp15 = tmp3(6259);
           const obj9 = { guildBoostSlots: availableGuildBoostSlots.slice(0, closure_129_2), guildId: closure_129_0, intent: closure_128_0 };
@@ -107,10 +107,10 @@ export default function useGuildPowerupsBoostAction(arg0, arg1, arg2, arg3, arg4
             }
             const obj = guildId(dependencyMap[9]);
           };
-          const result = tmp3(14055).launchGuildBoostFlowOrAlert(obj10);
-          const obj6 = tmp3(14055);
+          const result = tmp3(14073).launchGuildBoostFlowOrAlert(obj10);
+          const obj6 = tmp3(14073);
         }
-        const obj5 = tmp3(8690);
+        const obj5 = tmp3(8687);
       } catch (tmp50) {
         c3 = tmp;
         throw tmp50;

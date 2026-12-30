@@ -1,12 +1,12 @@
-// === Module 19327: useSoundboardSoundLock ===
+// === Module 19382: useSoundboardSoundLock ===
 
-// Module 19327 (useSoundboardSoundLock)
+// Module 19382 (useSoundboardSoundLock)
 import util from "util" /* 1114 */;
 import PremiumUtilsDefault from "PremiumUtils" /* 2183 */;
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 6117 */;
-import openPremiumUpsellActionSheetDefault from "openPremiumUpsellActionSheet" /* 10230 */;
-import EntitlementFeatureNames from "EntitlementFeatureNames" /* 10233 */;
-import BoostGemIcon from "BoostGemIcon" /* 10344 */;
+import openPremiumUpsellActionSheetDefault from "openPremiumUpsellActionSheet" /* 10228 */;
+import EntitlementFeatureNames from "EntitlementFeatureNames" /* 10231 */;
+import BoostGemIcon from "BoostGemIcon" /* 10342 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1392 */;
 

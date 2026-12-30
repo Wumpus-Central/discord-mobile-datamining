@@ -1,6 +1,6 @@
-// === Module 17490: useScheduleTimeControlsRowProps ===
+// === Module 17551: useScheduleTimeControlsRowProps ===
 
-// Module 17490 (useScheduleTimeControlsRowProps)
+// Module 17551 (useScheduleTimeControlsRowProps)
 import jsxProd from "jsxProd" /* 21 */;
 import util from "util" /* 1114 */;
 import _modDef2935 from "module_2935" /* 2935 */;

@@ -1,14 +1,14 @@
-// === Module 19544: createConjureProjectFromPrompt ===
+// === Module 15146: createConjureProjectFromPrompt ===
 
-// Module 19544 (createConjureProjectFromPrompt)
+// Module 15146 (createConjureProjectFromPrompt)
 import util from "util" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
-import ConjureCreateErrors from "ConjureCreateErrors" /* 7995 */;
-import createConjureProjectAndOpenDefault from "createConjureProjectAndOpen" /* 19545 */;
+import ConjureCreateErrors from "ConjureCreateErrors" /* 7999 */;
+import createConjureProjectAndOpenDefault from "createConjureProjectAndOpen" /* 15147 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
-const sendUserMessage = fn(8040).sendUserMessage;
+const sendUserMessage = fn(8052).sendUserMessage;
 const prototype = function ConjurePromptUploadError() {
   return HermesBuiltin.applyArguments(new.target, new.target);
 }.prototype;

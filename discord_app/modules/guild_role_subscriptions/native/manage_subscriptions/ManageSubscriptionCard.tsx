@@ -1,6 +1,6 @@
-// === Module 17860: ManageSubscriptionCard ===
+// === Module 17919: ManageSubscriptionCard ===
 
-// Module 17860 (ManageSubscriptionCard)
+// Module 17919 (ManageSubscriptionCard)
 import nativeDefault from "native" /* 575 */;
 import router_utils from "router_utils" /* 1100 */;
 import util from "util" /* 1114 */;
@@ -10,9 +10,9 @@ import Text_Text from "Text/Text" /* 5926 */;
 import LinkingDefault from "Linking" /* 6114 */;
 import GuildIconDefault from "GuildIcon" /* 6874 */;
 import Pressables from "Pressables" /* 7032 */;
-import ChevronSmallDownIcon from "ChevronSmallDownIcon" /* 13500 */;
-import FormSeparatorDefault from "FormSeparator" /* 17861 */;
-import useManageSubscriptionCardDataDefault from "useManageSubscriptionCardData" /* 17866 */;
+import ChevronSmallDownIcon from "ChevronSmallDownIcon" /* 13518 */;
+import FormSeparatorDefault from "FormSeparator" /* 17920 */;
+import useManageSubscriptionCardDataDefault from "useManageSubscriptionCardData" /* 17925 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
@@ -124,13 +124,13 @@ function CardBody(isTrial) {
           } else {
             closure_128_0 = undefined;
             const _Date = Date;
-            const resubscribeAction = tmp5(17858).getResubscribeAction(subscription, isTrial, Date.now());
-            if (resubscribeAction !== tmp5(17858).ResubscribeAction.TRIAL_ALERT) {
-              if (resubscribeAction !== tmp5(17858).ResubscribeAction.PURCHASE_PAGE) {
+            const resubscribeAction = tmp5(17917).getResubscribeAction(subscription, isTrial, Date.now());
+            if (resubscribeAction !== tmp5(17917).ResubscribeAction.TRIAL_ALERT) {
+              if (resubscribeAction !== tmp5(17917).ResubscribeAction.PURCHASE_PAGE) {
                 dependencyMap = 1;
                 _slicedToArray(true);
                 closure_128_0 = false;
-                if (resubscribeAction === tmp5(17858).ResubscribeAction.NATIVE_PURCHASE) {
+                if (resubscribeAction === tmp5(17917).ResubscribeAction.NATIVE_PURCHASE) {
                   c4 = 3;
                   c5 = 1;
                   const obj5 = { value: resubscribeSubscription(), done: false };
@@ -142,7 +142,7 @@ function CardBody(isTrial) {
                   return obj6;
                 }
               } else {
-                tmp3(17864)(guildId);
+                tmp3(17923)(guildId);
               }
             } else {
               const obj7 = { body: null, confirmText: null, isDismissable: true };
@@ -154,7 +154,7 @@ function CardBody(isTrial) {
               const obj9 = tmp3(5834);
             }
             c5 = 3;
-            const obj8 = tmp5(17858);
+            const obj8 = tmp5(17917);
           }
         } else if (1 === tmp8) {
           dependencyMap = 0;

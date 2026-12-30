@@ -1,6 +1,6 @@
-// === Module 9310: useChannelChatUnread ===
+// === Module 9307: useChannelChatUnread ===
 
-// Module 9310 (useChannelChatUnread)
+// Module 9307 (useChannelChatUnread)
 import ReadStateStore from "ReadStateStore" /* 5577 */;
 
 const require = globalThis.__r;
@@ -9,10 +9,10 @@ const require = fn;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/header_bar/useChannelChatUnread.tsx");
 
-export function useChannelChatUnread(channelId) {
-  _require = channelId;
+export function useChannelChatUnread(id) {
+  _require = id;
   items = [ReadStateStore];
-  const items1 = [channelId];
+  const items1 = [id];
   return require("initialize").useStateFromStoresObject(items, () => {
     let hasUnreadResult = null != closure_0;
     if (hasUnreadResult) {

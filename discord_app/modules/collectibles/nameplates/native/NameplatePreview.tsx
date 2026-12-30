@@ -1,9 +1,9 @@
-// === Module 10668: NameplatePreview ===
+// === Module 10666: NameplatePreview ===
 
-// Module 10668 (NameplatePreview)
+// Module 10666 (NameplatePreview)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
-import profile_customization_ProfileCustomizationUtils from "profile_customization/ProfileCustomizationUtils" /* 9085 */;
+import profile_customization_ProfileCustomizationUtils from "profile_customization/ProfileCustomizationUtils" /* 9082 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;

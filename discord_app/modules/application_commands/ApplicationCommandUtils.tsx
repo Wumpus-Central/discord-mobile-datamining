@@ -1,6 +1,6 @@
-// === Module 8486: ApplicationCommandUtils ===
+// === Module 8483: ApplicationCommandUtils ===
 
-// Module 8486 (ApplicationCommandUtils)
+// Module 8483 (ApplicationCommandUtils)
 import applyDefault from "apply" /* 12 */;
 import IntegerDefault from "Integer" /* 14 */;
 import _modDef38 from "module_38" /* 38 */;
@@ -8,9 +8,9 @@ import Constants2 from "Constants" /* 1082 */;
 import Server from "Server" /* 2126 */;
 import ChannelRecord from "ChannelRecord" /* 5253 */;
 import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5786 */;
-import DraftStore from "DraftStore" /* 8452 */;
-import IntegrationPermissionUtils from "IntegrationPermissionUtils" /* 8487 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8488 */;
+import DraftStore from "DraftStore" /* 8449 */;
+import IntegrationPermissionUtils from "IntegrationPermissionUtils" /* 8484 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8485 */;
 import ApplicationCommandConstants from "ApplicationCommandConstants" /* 6896 */;
 import Constants from "Constants" /* 1071 */;
 import BigFlagUtils from "BigFlagUtils" /* 1083 */;
@@ -122,13 +122,13 @@ function buildCommand(arg0) {
                     choices = choices.choices;
                     let mapped;
                     if (choices != null) {
-                      mapped = choices.map(/* F131986 */ function() { ... });
+                      mapped = choices.map(/* F132302 */ function() { ... });
                     }
                     obj.choices = mapped;
                     let options = choices.options;
                     let mapped1;
                     if (options != null) {
-                      mapped1 = options.map(/* F97147 */ function() { ... });
+                      mapped1 = options.map(/* F97275 */ function() { ... });
                     }
                     obj.options = mapped1;
                     ({ name_localized: obj.serverLocalizedName, name_localized } = choices);
@@ -436,7 +436,8 @@ export { buildCommand };
 export function buildApplicationCommands(uniqByResult, useKeyedPermissions) {
   return applyDefault.flatMap(uniqByResult, (id) => {
     _modDef38(null != id.id, "Missing command id");
-    return buildSubCommands({ rootCommand: id, command: id, applicationId: id.application_id, subCommandPath: "t", useKeyedPermissions });
+    const obj = { rootCommand: id, command: id, applicationId: id.application_id, subCommandPath: "t", useKeyedPermissions };
+    return buildSubCommands(obj);
   });
 }
 export function applicationPermissionsList(arr) {

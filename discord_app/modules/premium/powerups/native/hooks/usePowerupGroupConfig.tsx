@@ -1,12 +1,12 @@
-// === Module 14066: usePowerupGroupConfig ===
+// === Module 14084: usePowerupGroupConfig ===
 
-// Module 14066 (usePowerupGroupConfig)
+// Module 14084 (usePowerupGroupConfig)
 import util from "util" /* 1114 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
 import _modDef2967 from "module_2967" /* 2967 */;
-import GuildTagUtils from "GuildTagUtils" /* 8906 */;
-import _modDef14067 from "module_14067" /* 14067 */;
-import _modDef14068 from "module_14068" /* 14068 */;
+import GuildTagUtils from "GuildTagUtils" /* 8903 */;
+import _modDef14085 from "module_14085" /* 14085 */;
+import _modDef14086 from "module_14086" /* 14086 */;
 import noop from "module_19" /* 19 */;
 import GuildStore from "GuildStore" /* 5262 */;
 
@@ -36,7 +36,7 @@ export default function usePowerupGroupConfig(arg0, arg1) {
       obj2.title = intl.string(_modDef2967.KC9HRW);
       const intl2 = util.intl;
       obj2.description = intl2.string(_modDef2967.GJiSmP);
-      const obj3 = { staticUrl: _modDef14067, animatedUrl: _modDef14068 };
+      const obj3 = { staticUrl: _modDef14085, animatedUrl: _modDef14086 };
       obj2.image = obj3;
       let stringResult;
       if (!stateFromStores) {

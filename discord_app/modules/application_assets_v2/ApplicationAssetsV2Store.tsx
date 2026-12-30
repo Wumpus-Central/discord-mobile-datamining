@@ -1,9 +1,9 @@
-// === Module 15530: ApplicationAssetsV2Store ===
+// === Module 15605: ApplicationAssetsV2Store ===
 
-// Module 15530 (ApplicationAssetsV2Store)
+// Module 15605 (ApplicationAssetsV2Store)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ApplicationWidgetConfigStore from "ApplicationWidgetConfigStore" /* 7988 */;
+import ApplicationWidgetConfigStore from "ApplicationWidgetConfigStore" /* 7990 */;
 
 const require = fn;
 function handleFeaturedOrDeveloperFetchSuccess(configs) {

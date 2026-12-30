@@ -1,6 +1,6 @@
-// === Module 8058: ConjureAnalytics ===
+// === Module 11065: ConjureAnalytics ===
 
-// Module 8058 (ConjureAnalytics)
+// Module 11065 (ConjureAnalytics)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5786 */;

@@ -1,15 +1,15 @@
-// === Module 18826: MessagesLegendList ===
+// === Module 18881: MessagesLegendList ===
 
-// Module 18826 (MessagesLegendList)
-import MessagesItemChannel from "MessagesItemChannel" /* 18799 */;
-import MessagesItemPlaceholderDefault from "MessagesItemPlaceholder" /* 18809 */;
-import MessagesItemSuggestedFriend from "MessagesItemSuggestedFriend" /* 18810 */;
-import useMessagesData from "useMessagesData" /* 18813 */;
-import MessagesItemHappeningNowDefault from "MessagesItemHappeningNow" /* 18828 */;
-import MessagesItemEmptyStateDefault from "MessagesItemEmptyState" /* 18865 */;
-import MessagesItemSeparator from "MessagesItemSeparator" /* 18866 */;
-import MessagesItemSuggestedFriendsHeader from "MessagesItemSuggestedFriendsHeader" /* 18867 */;
-import MessagesItemAddFriendsWidgetDefault from "MessagesItemAddFriendsWidget" /* 18868 */;
+// Module 18881 (MessagesLegendList)
+import MessagesItemChannel from "MessagesItemChannel" /* 18854 */;
+import MessagesItemPlaceholderDefault from "MessagesItemPlaceholder" /* 18864 */;
+import MessagesItemSuggestedFriend from "MessagesItemSuggestedFriend" /* 18865 */;
+import useMessagesData from "useMessagesData" /* 18868 */;
+import MessagesItemHappeningNowDefault from "MessagesItemHappeningNow" /* 18883 */;
+import MessagesItemEmptyStateDefault from "MessagesItemEmptyState" /* 18920 */;
+import MessagesItemSeparator from "MessagesItemSeparator" /* 18921 */;
+import MessagesItemSuggestedFriendsHeader from "MessagesItemSuggestedFriendsHeader" /* 18922 */;
+import MessagesItemAddFriendsWidgetDefault from "MessagesItemAddFriendsWidget" /* 18923 */;
 import noop from "module_19" /* 19 */;
 
 const MessagesItemSeparatorDefault = MessagesItemSeparator;

@@ -1,16 +1,16 @@
-// === Module 11312: ConjureModelSettingsSheet ===
+// === Module 11330: ConjureModelSettingsSheet ===
 
-// Module 11312 (ConjureModelSettingsSheet)
+// Module 11330 (ConjureModelSettingsSheet)
 import nativeDefault from "native" /* 575 */;
 import _modDef4499 from "module_4499" /* 4499 */;
-import conjureAgentHiddenMessages from "conjureAgentHiddenMessages" /* 7985 */;
-import conjureModelSettingsConnection from "conjureModelSettingsConnection" /* 8068 */;
-import useConjureModelSettingsDraftDefault from "useConjureModelSettingsDraft" /* 11313 */;
-import ConjureEffortPickerDefault from "ConjureEffortPicker" /* 11314 */;
+import conjureAgentHiddenMessages from "conjureAgentHiddenMessages" /* 7987 */;
+import conjureModelSettingsConnection from "conjureModelSettingsConnection" /* 11331 */;
+import useConjureModelSettingsDraftDefault from "useConjureModelSettingsDraft" /* 11332 */;
+import ConjureEffortPickerDefault from "ConjureEffortPicker" /* 11333 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ConjureConnectionStore from "ConjureConnectionStore" /* 8040 */;
-import ConjureModelSettingsStore from "ConjureModelSettingsStore" /* 8050 */;
+import ConjureConnectionStore from "ConjureConnectionStore" /* 8052 */;
+import ConjureModelSettingsStore from "ConjureModelSettingsStore" /* 8062 */;
 
 require = fn;
 class ConjureModelSettingsContent {
@@ -68,7 +68,7 @@ const result = size.fileFinishedImporting("modules/conjure/model_settings/native
 export default function ConjureModelSettingsSheet(projectId) {
   projectId = projectId.projectId;
   items = [projectId];
-  const conjureAgentHiddenMode = projectId(7985).useConjureAgentHiddenMode(projectId);
+  const conjureAgentHiddenMode = projectId(7987).useConjureAgentHiddenMode(projectId);
   const callback = noop.useCallback((arg0) => conjureAgentHiddenMessages.setConjureAgentHiddenMode(projectId, arg0), items);
   const obj2 = { header: null, children: null };
   const obj3 = { title: null };

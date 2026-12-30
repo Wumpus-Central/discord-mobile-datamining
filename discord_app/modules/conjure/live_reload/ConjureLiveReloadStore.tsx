@@ -1,6 +1,6 @@
-// === Module 8048: ConjureLiveReloadStore ===
+// === Module 8060: ConjureLiveReloadStore ===
 
-// Module 8048 (ConjureLiveReloadStore)
+// Module 8060 (ConjureLiveReloadStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 

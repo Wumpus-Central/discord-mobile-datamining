@@ -1,6 +1,6 @@
-// === Module 17376: RestrictedUserRowLabel ===
+// === Module 17437: RestrictedUserRowLabel ===
 
-// Module 17376 (RestrictedUserRowLabel)
+// Module 17437 (RestrictedUserRowLabel)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import useToken from "useToken" /* 5917 */;

@@ -1,9 +1,9 @@
-// === Module 18456: DesignSystemsExperimentalButtonsSetting ===
+// === Module 18511: DesignSystemsExperimentalButtonsSetting ===
 
-// Module 18456 (DesignSystemsExperimentalButtonsSetting)
+// Module 18511 (DesignSystemsExperimentalButtonsSetting)
 import Constants from "Constants" /* 1071 */;
-import SettingsConstants from "SettingsConstants" /* 8661 */;
-import SettingBuilders from "SettingBuilders" /* 12393 */;
+import SettingsConstants from "SettingsConstants" /* 8658 */;
+import SettingBuilders from "SettingBuilders" /* 12411 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

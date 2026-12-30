@@ -1,9 +1,9 @@
-// === Module 9198: DiscoverFetchFailureTelemetry ===
+// === Module 9195: DiscoverFetchFailureTelemetry ===
 
-// Module 9198 (DiscoverFetchFailureTelemetry)
+// Module 9195 (DiscoverFetchFailureTelemetry)
 import MonitoringAgentDefault from "MonitoringAgent" /* 6162 */;
 import MetricEvents from "MetricEvents" /* 6167 */;
-import DiscoverFetchFailureReason from "DiscoverFetchFailureReason" /* 9196 */;
+import DiscoverFetchFailureReason from "DiscoverFetchFailureReason" /* 9193 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/icymi/DiscoverFetchFailureTelemetry.tsx");

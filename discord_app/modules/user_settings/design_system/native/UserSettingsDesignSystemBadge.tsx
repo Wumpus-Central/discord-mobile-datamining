@@ -1,6 +1,6 @@
-// === Module 18496: UserSettingsDesignSystemBadge ===
+// === Module 18551: UserSettingsDesignSystemBadge ===
 
-// Module 18496 (UserSettingsDesignSystemBadge)
+// Module 18551 (UserSettingsDesignSystemBadge)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
 import Stack_Stack from "Stack/Stack" /* 5925 */;
@@ -11,12 +11,12 @@ import Badge from "Badge" /* 7039 */;
 import TableRadioGroup from "TableRadioGroup" /* 7112 */;
 import TextInput from "TextInput" /* 7136 */;
 import TableSwitchRow from "TableSwitchRow" /* 7880 */;
-import TagIcon from "TagIcon" /* 9066 */;
-import StarIcon3 from "StarIcon" /* 10088 */;
-import ExperimentalCommonIcon from "ExperimentalCommonIcon" /* 14479 */;
-import ExperimentalRareIcon from "ExperimentalRareIcon" /* 14481 */;
-import ExperimentalEpicIcon from "ExperimentalEpicIcon" /* 14483 */;
-import ExperimentalMythicIcon2 from "ExperimentalMythicIcon" /* 14485 */;
+import TagIcon from "TagIcon" /* 9063 */;
+import StarIcon3 from "StarIcon" /* 10086 */;
+import ExperimentalCommonIcon from "ExperimentalCommonIcon" /* 14497 */;
+import ExperimentalRareIcon from "ExperimentalRareIcon" /* 14499 */;
+import ExperimentalEpicIcon from "ExperimentalEpicIcon" /* 14501 */;
+import ExperimentalMythicIcon2 from "ExperimentalMythicIcon" /* 14503 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

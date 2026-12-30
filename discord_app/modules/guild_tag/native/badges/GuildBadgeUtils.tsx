@@ -1,7 +1,7 @@
-// === Module 15906: GuildBadgeUtils ===
+// === Module 15983: GuildBadgeUtils ===
 
-// Module 15906 (GuildBadgeUtils)
-import getTransformedBadgeColors from "getTransformedBadgeColors" /* 15907 */;
+// Module 15983 (GuildBadgeUtils)
+import getTransformedBadgeColors from "getTransformedBadgeColors" /* 15984 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/guild_tag/native/badges/GuildBadgeUtils.tsx");

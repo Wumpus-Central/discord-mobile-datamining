@@ -1,14 +1,14 @@
-// === Module 12171: conjureAppPictureInPictureFrames ===
+// === Module 12189: conjureAppPictureInPictureFrames ===
 
-// Module 12171 (conjureAppPictureInPictureFrames)
+// Module 12189 (conjureAppPictureInPictureFrames)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 6117 */;
-import FramesActionCreatorsDefault from "FramesActionCreators" /* 10110 */;
-import frameRunsInBackgroundDefault from "frameRunsInBackground" /* 12167 */;
-import isConjureAppChannelFrameDefault from "isConjureAppChannelFrame" /* 12170 */;
-import closeFrameDefault from "closeFrame" /* 12172 */;
+import FramesActionCreatorsDefault from "FramesActionCreators" /* 10108 */;
+import frameRunsInBackgroundDefault from "frameRunsInBackground" /* 12185 */;
+import isConjureAppChannelFrameDefault from "isConjureAppChannelFrame" /* 12188 */;
+import closeFrameDefault from "closeFrame" /* 12190 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
 import FramesStore from "FramesStore" /* 5579 */;
 import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1196 */;

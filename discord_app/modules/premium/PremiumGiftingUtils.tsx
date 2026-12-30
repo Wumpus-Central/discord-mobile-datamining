@@ -1,7 +1,7 @@
-// === Module 8830: PremiumGiftingUtils ===
+// === Module 8827: PremiumGiftingUtils ===
 
-// Module 8830 (PremiumGiftingUtils)
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8194 */;
+// Module 8827 (PremiumGiftingUtils)
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8191 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 

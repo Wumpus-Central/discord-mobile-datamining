@@ -1,9 +1,9 @@
-// === Module 9802: TwitchNeutralIcon ===
+// === Module 9800: TwitchNeutralIcon ===
 
-// Module 9802 (TwitchNeutralIcon)
+// Module 9800 (TwitchNeutralIcon)
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage from "BaseIconImage" /* 6121 */;
-import _mod9803 from "module_9803" /* 9803 */;
+import _mod9801 from "module_9801" /* 9801 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function TwitchNeutralIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod9803, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod9801, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

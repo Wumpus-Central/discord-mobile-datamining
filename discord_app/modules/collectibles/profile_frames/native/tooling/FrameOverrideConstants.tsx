@@ -1,6 +1,6 @@
-// === Module 9047: FrameOverrideConstants ===
+// === Module 9044: FrameOverrideConstants ===
 
-// Module 9047 (FrameOverrideConstants)
+// Module 9044 (FrameOverrideConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/collectibles/profile_frames/native/tooling/FrameOverrideConstants.tsx");

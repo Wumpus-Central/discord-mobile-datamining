@@ -1,11 +1,11 @@
-// === Module 20612: useControlsHiddenPresentation ===
+// === Module 20637: useControlsHiddenPresentation ===
 
-// Module 20612 (useControlsHiddenPresentation)
+// Module 20637 (useControlsHiddenPresentation)
 import _mod1662 from "module_1662" /* 1662 */;
 import _mod1715 from "module_1715" /* 1715 */;
 import native from "native" /* 5431 */;
 import spring_spring from "spring/spring" /* 5937 */;
-import VoicePanelConstants from "VoicePanelConstants" /* 12118 */;
+import VoicePanelConstants from "VoicePanelConstants" /* 12136 */;
 import size from "module_2" /* 2 */;
 
 const VoicePanelModes = VoicePanelConstants.VoicePanelModes;

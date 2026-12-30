@@ -1,6 +1,6 @@
-// === Module 13229: ? ===
+// === Module 13247: ? ===
 
-// Module 13229
+// Module 13247
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/sfx/transition-data.mp3.js");

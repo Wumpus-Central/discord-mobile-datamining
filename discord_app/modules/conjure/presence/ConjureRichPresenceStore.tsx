@@ -1,6 +1,6 @@
-// === Module 7978: ConjureRichPresenceStore ===
+// === Module 7980: ConjureRichPresenceStore ===
 
-// Module 7978 (ConjureRichPresenceStore)
+// Module 7980 (ConjureRichPresenceStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
@@ -8,7 +8,7 @@ import conjureServerProject from "conjureServerProject" /* 5554 */;
 import ActivityTypes from "ActivityTypes" /* 5788 */;
 import conjurePresenceActivity from "conjurePresenceActivity" /* 5789 */;
 import ConjureGuildExperiment from "ConjureGuildExperiment" /* 5791 */;
-import conjureChatTurns from "conjureChatTurns" /* 7980 */;
+import conjureChatTurns from "conjureChatTurns" /* 7982 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
@@ -16,8 +16,8 @@ import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import IdleStore from "IdleStore" /* 6239 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5768 */;
-import ConjureChatStore from "ConjureChatStore" /* 7979 */;
-import ConjurePagesStore from "ConjurePagesStore" /* 7986 */;
+import ConjureChatStore from "ConjureChatStore" /* 7981 */;
+import ConjurePagesStore from "ConjurePagesStore" /* 7988 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
 
 require = fn;
@@ -303,7 +303,7 @@ function updateActivity(withGracePeriod) {
                       let merged = Object.assign(closure_1_16);
                       details = closure_1_16.details;
                       let prop = closure_1_0(closure_1_1[11]).CONJURE_PRESENCE_ACTIVITY_LINES;
-                      let found = prop.filter(/* F95938 */ function() { ... });
+                      let found = prop.filter(/* F96104 */ function() { ... });
                       let _Math = Math;
                       let _Math2 = Math;
                       obj.details = found[Math.floor(Math, Math.random(Math) * found.length)];
@@ -314,7 +314,7 @@ function updateActivity(withGracePeriod) {
                         timeout = null;
                       }
                       let _setTimeout = setTimeout;
-                      timeout = setTimeout(/* F95939 */ function() { ... }, closure_1_14);
+                      timeout = setTimeout(/* F96105 */ function() { ... }, closure_1_14);
                       closure_1_24.emitChange();
                     }
                   }, closure_1_14);

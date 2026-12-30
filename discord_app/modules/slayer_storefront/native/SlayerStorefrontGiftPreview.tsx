@@ -1,10 +1,10 @@
-// === Module 12377: SlayerStorefrontGiftPreview ===
+// === Module 12395: SlayerStorefrontGiftPreview ===
 
-// Module 12377 (SlayerStorefrontGiftPreview)
+// Module 12395 (SlayerStorefrontGiftPreview)
 import util from "util" /* 1114 */;
 import Text_Text from "Text/Text" /* 5926 */;
-import SlayerStorefrontItemCardDefault from "SlayerStorefrontItemCard" /* 9060 */;
-import InfoBox from "InfoBox" /* 12378 */;
+import SlayerStorefrontItemCardDefault from "SlayerStorefrontItemCard" /* 9057 */;
+import InfoBox from "InfoBox" /* 12396 */;
 import noop from "module_19" /* 19 */;
 
 const InfoBoxDefault = InfoBox;

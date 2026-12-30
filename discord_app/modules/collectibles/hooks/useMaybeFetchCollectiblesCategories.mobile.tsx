@@ -1,8 +1,8 @@
-// === Module 8915: ? ===
+// === Module 8912: ? ===
 
-// Module 8915
+// Module 8912
 import initialize from "initialize" /* 504 */;
-import useMaybeFetchCollectiblesCategoriesShared from "useMaybeFetchCollectiblesCategoriesShared" /* 8916 */;
+import useMaybeFetchCollectiblesCategoriesShared from "useMaybeFetchCollectiblesCategoriesShared" /* 8913 */;
 import DevSettingsStore from "DevSettingsStore" /* 5929 */;
 
 require = fn;

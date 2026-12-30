@@ -1,9 +1,9 @@
-// === Module 18992: DoorEnterIcon ===
+// === Module 19045: DoorEnterIcon ===
 
-// Module 18992 (DoorEnterIcon)
+// Module 19045 (DoorEnterIcon)
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage from "BaseIconImage" /* 6121 */;
-import _mod18993 from "module_18993" /* 18993 */;
+import _mod19046 from "module_19046" /* 19046 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function DoorEnterIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod18993, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod19046, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

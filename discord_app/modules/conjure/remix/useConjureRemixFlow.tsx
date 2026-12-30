@@ -1,9 +1,9 @@
-// === Module 11320: useConjureRemixFlow ===
+// === Module 11339: useConjureRemixFlow ===
 
-// Module 11320 (useConjureRemixFlow)
+// Module 11339 (useConjureRemixFlow)
 import util from "util" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
-import ConjureActionCreators from "ConjureActionCreators" /* 7987 */;
+import ConjureActionCreators from "ConjureActionCreators" /* 7989 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
@@ -11,7 +11,7 @@ import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
-import ConjureRemixStore from "ConjureRemixStore" /* 8053 */;
+import ConjureRemixStore from "ConjureRemixStore" /* 8065 */;
 
 require = fn;
 function progressSubtitle(arg0, guildId, server) {
@@ -593,7 +593,7 @@ export default function useConjureRemixFlow(remix) {
                                             if (arg0 <= 0) {
                                               let resolved = Promise.resolve();
                                             } else {
-                                              resolved = new Promise(/* F150497 */ function() { ... });
+                                              resolved = new Promise(/* F150930 */ function() { ... });
                                             }
                                             return resolved;
                                           })(num7),

@@ -1,13 +1,13 @@
-// === Module 12908: handleTapConjureProjectEmbed ===
+// === Module 12926: handleTapConjureProjectEmbed ===
 
-// Module 12908 (handleTapConjureProjectEmbed)
+// Module 12926 (handleTapConjureProjectEmbed)
 import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
-import ConjureMobileExperiment from "ConjureMobileExperiment" /* 9927 */;
-import conjureProjectLinkExpansion from "conjureProjectLinkExpansion" /* 12445 */;
+import ConjureMobileExperiment from "ConjureMobileExperiment" /* 9925 */;
+import conjureProjectLinkExpansion from "conjureProjectLinkExpansion" /* 12463 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
-import ConjureSharedProjectStore from "ConjureSharedProjectStore" /* 12438 */;
+import ConjureSharedProjectStore from "ConjureSharedProjectStore" /* 12456 */;
 
 require = fn;
 let closure_8 = async function _handleTapConjureProjectEmbed(arg0) {

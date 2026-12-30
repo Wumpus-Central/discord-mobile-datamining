@@ -1,8 +1,8 @@
-// === Module 7911: CreatorMonetizationRestrictionsHooks ===
+// === Module 7913: CreatorMonetizationRestrictionsHooks ===
 
-// Module 7911 (CreatorMonetizationRestrictionsHooks)
-import useUnmountAbortSignalDefault from "useUnmountAbortSignal" /* 7912 */;
-import GuildRoleSubscriptionsActionCreatorsAll from "GuildRoleSubscriptionsActionCreators" /* 7913 */;
+// Module 7913 (CreatorMonetizationRestrictionsHooks)
+import useUnmountAbortSignalDefault from "useUnmountAbortSignal" /* 7914 */;
+import GuildRoleSubscriptionsActionCreatorsAll from "GuildRoleSubscriptionsActionCreators" /* 7915 */;
 import noop from "module_19" /* 19 */;
 import GuildRoleSubscriptionsStore from "GuildRoleSubscriptionsStore" /* 5324 */;
 import GuildStore from "GuildStore" /* 5262 */;

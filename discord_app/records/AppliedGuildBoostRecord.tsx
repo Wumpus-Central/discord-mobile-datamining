@@ -1,6 +1,6 @@
-// === Module 8694: AppliedGuildBoostRecord ===
+// === Module 8691: AppliedGuildBoostRecord ===
 
-// Module 8694 (AppliedGuildBoostRecord)
+// Module 8691 (AppliedGuildBoostRecord)
 import Record from "Record" /* 1412 */;
 
 const prototype = function AppliedGuildBoostRecord(endsAt) {

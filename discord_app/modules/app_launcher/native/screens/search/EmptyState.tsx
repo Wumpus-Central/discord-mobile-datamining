@@ -1,6 +1,6 @@
-// === Module 13644: search/EmptyState ===
+// === Module 13662: search/EmptyState ===
 
-// Module 13644 (search/EmptyState)
+// Module 13662 (search/EmptyState)
 import util from "util" /* 1114 */;
 import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5407 */;
 import noop from "module_19" /* 19 */;
@@ -19,7 +19,7 @@ export default function EmptyState(showsGenericMessage) {
     flag = false;
   }
   const tmp = closure_5();
-  const logAppLauncherEmptyStateView = flag(13583).useLogAppLauncherEmptyStateView(flag(11206).AppLauncherEmptyStateType.SEARCH_EMPTY, showsGenericMessage.query);
+  const logAppLauncherEmptyStateView = flag(13601).useLogAppLauncherEmptyStateView(flag(11225).AppLauncherEmptyStateType.SEARCH_EMPTY, showsGenericMessage.query);
   items = [flag];
   const effect = noop.useEffect(() => {
     const intl = util.intl;

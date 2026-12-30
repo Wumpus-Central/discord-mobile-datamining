@@ -1,6 +1,6 @@
-// === Module 19108: useFavoritesPruneInactiveThreads ===
+// === Module 19161: useFavoritesPruneInactiveThreads ===
 
-// Module 19108 (useFavoritesPruneInactiveThreads)
+// Module 19161 (useFavoritesPruneInactiveThreads)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import GatewayConnectionStore from "GatewayConnectionStore" /* 5981 */;

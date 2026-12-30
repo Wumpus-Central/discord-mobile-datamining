@@ -1,8 +1,8 @@
-// === Module 13806: ResourceChannelButtons ===
+// === Module 13824: ResourceChannelButtons ===
 
-// Module 13806 (ResourceChannelButtons)
+// Module 13824 (ResourceChannelButtons)
 import nativeDefault from "native" /* 575 */;
-import GuildOnboardingHomeActionCreators from "GuildOnboardingHomeActionCreators" /* 13808 */;
+import GuildOnboardingHomeActionCreators from "GuildOnboardingHomeActionCreators" /* 13826 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

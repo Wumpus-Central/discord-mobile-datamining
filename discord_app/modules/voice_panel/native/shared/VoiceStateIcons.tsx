@@ -1,17 +1,17 @@
-// === Module 9516: VoiceStateIcons ===
+// === Module 9514: VoiceStateIcons ===
 
-// Module 9516 (VoiceStateIcons)
+// Module 9514 (VoiceStateIcons)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
-import inlineStyles from "inlineStyles" /* 8279 */;
-import VoiceStateIconUtils from "VoiceStateIconUtils" /* 9514 */;
-import HeadphonesDenyIcon from "HeadphonesDenyIcon" /* 9517 */;
-import HeadphonesSlashIcon from "HeadphonesSlashIcon" /* 9519 */;
-import MicrophoneDenyIcon from "MicrophoneDenyIcon" /* 9521 */;
-import MicrophoneSlashIcon from "MicrophoneSlashIcon" /* 9523 */;
-import _modDef9525 from "module_9525" /* 9525 */;
-import _modDef9526 from "module_9526" /* 9526 */;
+import inlineStyles from "inlineStyles" /* 8276 */;
+import VoiceStateIconUtils from "VoiceStateIconUtils" /* 9512 */;
+import HeadphonesDenyIcon from "HeadphonesDenyIcon" /* 9515 */;
+import HeadphonesSlashIcon from "HeadphonesSlashIcon" /* 9517 */;
+import MicrophoneDenyIcon from "MicrophoneDenyIcon" /* 9519 */;
+import MicrophoneSlashIcon from "MicrophoneSlashIcon" /* 9521 */;
+import _modDef9523 from "module_9523" /* 9523 */;
+import _modDef9524 from "module_9524" /* 9524 */;
 import noop from "module_19" /* 19 */;
 
 const inlineStylesDefault = inlineStyles;
@@ -102,7 +102,7 @@ export const VideoIcon = noop.memo(function VideoIcon(state) {
   if (VoiceStateIconUtils.VideoIconState.VIDEO_DISABLED_LOCAL_AUTO === state) {
     const obj = {};
     const merged1 = Object.assign(merged);
-    obj.source = _modDef9525;
+    obj.source = _modDef9523;
     items = [merged.style, tmp2.noTint];
     obj.style = items;
     return React4(native.Icon, obj);
@@ -113,7 +113,7 @@ export const VideoIcon = noop.memo(function VideoIcon(state) {
   } else if (VoiceStateIconUtils.VideoIconState.VIDEO_ACTIVE === state) {
     const obj3 = {};
     const merged3 = Object.assign(merged);
-    obj3.source = _modDef9526;
+    obj3.source = _modDef9524;
     return React4(native.Icon, obj3);
   } else {
     GlobalUtils.assertNever(state);

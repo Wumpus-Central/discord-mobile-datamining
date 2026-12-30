@@ -1,6 +1,6 @@
-// === Module 9020: CollectiblesPreviewConstants ===
+// === Module 9017: CollectiblesPreviewConstants ===
 
-// Module 9020 (CollectiblesPreviewConstants)
+// Module 9017 (CollectiblesPreviewConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/collectibles/native/CollectiblesPreviewConstants.tsx");

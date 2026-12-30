@@ -1,18 +1,18 @@
-// === Module 18207: ChangeLogModal ===
+// === Module 18266: ChangeLogModal ===
 
-// Module 18207 (ChangeLogModal)
+// Module 18266 (ChangeLogModal)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5974 */;
 import FastImageDefault from "FastImage" /* 6122 */;
 import NavigatorHeader from "NavigatorHeader" /* 7051 */;
 import Navigator from "Navigator" /* 7535 */;
-import ChangeLogStandardTemplateDefault from "ChangeLogStandardTemplate" /* 8754 */;
-import openMediaModal from "openMediaModal" /* 9106 */;
-import common_VideoDefault from "common/Video" /* 9145 */;
-import _modDef11673 from "module_11673" /* 11673 */;
-import TouchableHitBoxDefault from "TouchableHitBox" /* 13121 */;
-import _modDef18208 from "module_18208" /* 18208 */;
+import ChangeLogStandardTemplateDefault from "ChangeLogStandardTemplate" /* 8751 */;
+import openMediaModal from "openMediaModal" /* 9103 */;
+import common_VideoDefault from "common/Video" /* 9142 */;
+import _modDef11691 from "module_11691" /* 11691 */;
+import TouchableHitBoxDefault from "TouchableHitBox" /* 13139 */;
+import _modDef18267 from "module_18267" /* 18267 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -233,11 +233,11 @@ prototype["track"] = function track(arg0) {
   const self = this;
   const changeLog = this.props.changeLog;
   if (null != changeLog) {
-    const obj2 = { change_log_id: null };
+    const obj3 = { change_log_id: null };
     const _HermesInternal = HermesInternal;
-    obj2.change_log_id = "" + changeLog.date + ":" + changeLog.revision;
+    obj3.change_log_id = "" + changeLog.date + ":" + changeLog.revision;
     const merged = Object.assign(obj);
-    let tmp4 = obj2;
+    let tmp10 = obj3;
     if (arg0 === AnalyticEvents.CHANGE_LOG_CLOSED) {
       const obj4 = { seconds_open: null, max_scrolled_percentage: null };
       const _Math = Math;
@@ -246,10 +246,10 @@ prototype["track"] = function track(arg0) {
       const _parseInt = parseInt;
       const maxScrolledPercentage = self.maxScrolledPercentage;
       obj4.max_scrolled_percentage = 100 * parseInt(maxScrolledPercentage.toPrecision(4), 10);
-      const merged1 = Object.assign(obj2);
-      tmp4 = obj4;
+      const merged1 = Object.assign(obj3);
+      tmp10 = obj4;
     }
-    AnalyticsUtilsDefault.track(arg0, tmp4);
+    AnalyticsUtilsDefault.track(arg0, tmp10);
   }
 };
 prototype["renderVideo"] = function renderVideo() {
@@ -274,7 +274,7 @@ prototype["renderVideo"] = function renderVideo() {
             },
         useLocalHTML: true
       };
-      items = [closure_7(_modDef18208, obj4), ];
+      items = [closure_7(_modDef18267, obj4), ];
       let tmp6Result = null;
       if (!tmp2) {
         const obj5 = { style: tmp.videoOverlay, source: null };
@@ -305,7 +305,7 @@ prototype["renderVideo"] = function renderVideo() {
   let tmp12Result = null;
   if (null != video) {
     const obj9 = { accessibilityLabel: "Play Video", accessibilityRole: "button", style: tmp.videoOverlay, onPress: self.playVideo, children: null };
-    const obj10 = { accessibilityLabel: "Play Video", accessibilityRole: "button", source: _modDef11673, onPress: self.playVideo, style: tmp.playButton, iconSize: tmp18(1189).IconSizes.CUSTOM, iconStyle: tmp.playIcon };
+    const obj10 = { accessibilityLabel: "Play Video", accessibilityRole: "button", source: _modDef11691, onPress: self.playVideo, style: tmp.playButton, iconSize: tmp18(1189).IconSizes.CUSTOM, iconStyle: tmp.playIcon };
     obj9.children = closure_7(TouchableHitBoxDefault, obj10);
     tmp12Result = closure_7(tmp18(7032).PressableOpacity, obj9);
     const tmp15Result = TouchableHitBoxDefault;

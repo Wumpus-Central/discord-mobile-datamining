@@ -1,15 +1,15 @@
-// === Module 17408: GoreMediaFiltersGuildsSetting ===
+// === Module 17469: GoreMediaFiltersGuildsSetting ===
 
-// Module 17408 (GoreMediaFiltersGuildsSetting)
+// Module 17469 (GoreMediaFiltersGuildsSetting)
 import util from "util" /* 1114 */;
 import preloaded_user_settings from "preloaded_user_settings" /* 1198 */;
-import SensitiveMediaGoreRedactionSettingsUtils from "SensitiveMediaGoreRedactionSettingsUtils" /* 8516 */;
-import useUserIsTeen from "useUserIsTeen" /* 8517 */;
-import SettingsConstants from "SettingsConstants" /* 8661 */;
-import ExplicitMediaRedactionUtils from "ExplicitMediaRedactionUtils" /* 8854 */;
-import useExplicitContentSettingsOrDefault from "useExplicitContentSettingsOrDefault" /* 17400 */;
-import ExplicitMediaRedactionNativeUtils from "ExplicitMediaRedactionNativeUtils" /* 17401 */;
-import SettingBuilders from "SettingBuilders" /* 12393 */;
+import SensitiveMediaGoreRedactionSettingsUtils from "SensitiveMediaGoreRedactionSettingsUtils" /* 8513 */;
+import useUserIsTeen from "useUserIsTeen" /* 8514 */;
+import SettingsConstants from "SettingsConstants" /* 8658 */;
+import ExplicitMediaRedactionUtils from "ExplicitMediaRedactionUtils" /* 8851 */;
+import useExplicitContentSettingsOrDefault from "useExplicitContentSettingsOrDefault" /* 17461 */;
+import ExplicitMediaRedactionNativeUtils from "ExplicitMediaRedactionNativeUtils" /* 17462 */;
+import SettingBuilders from "SettingBuilders" /* 12411 */;
 import size from "module_2" /* 2 */;
 
 const pressable = SettingBuilders.createPressable({

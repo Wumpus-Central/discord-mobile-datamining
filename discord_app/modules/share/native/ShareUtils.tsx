@@ -1,6 +1,6 @@
-// === Module 15881: ShareUtils ===
+// === Module 15958: ShareUtils ===
 
-// Module 15881 (ShareUtils)
+// Module 15958 (ShareUtils)
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 6117 */;
 import CircleInformationIcon from "CircleInformationIcon" /* 6139 */;
 import UploadPlatform from "UploadPlatform" /* 6736 */;
@@ -92,10 +92,10 @@ let closure_6 = async function _sendShareMessage(arg0) {
                       const obj = { uploadError: { file, guildId: guildId.getGuildId(), code, reason } };
                       closure_1_6.reject(obj);
                       const obj2 = { file, guildId: guildId.getGuildId(), code, reason };
-                      guildId(10185).setUploads({ channelId, uploads, draftType: uploads.ChannelMessage, resetState: true });
-                      const obj3 = guildId(10185);
+                      guildId(10183).setUploads({ channelId, uploads, draftType: uploads.ChannelMessage, resetState: true });
+                      const obj3 = guildId(10183);
                       const obj4 = { channelId, uploads, draftType: uploads.ChannelMessage, resetState: true };
-                      guildId(8477).saveDraft(channelId, dependencyMap, uploads.ChannelMessage);
+                      guildId(8474).saveDraft(channelId, dependencyMap, uploads.ChannelMessage);
                     }
           };
           c4 = 2;
@@ -122,7 +122,7 @@ let closure_6 = async function _sendShareMessage(arg0) {
     }
   }
 };
-const DraftType = fn(8452).DraftType;
+const DraftType = fn(8449).DraftType;
 const MessageSendLocation = fn(5403).MessageSendLocation;
 let size = fn(2);
 const result = size.fileFinishedImporting("modules/share/native/ShareUtils.tsx");

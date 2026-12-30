@@ -1,8 +1,8 @@
-// === Module 17435: RequestDataScreen ===
+// === Module 17496: RequestDataScreen ===
 
-// Module 17435 (RequestDataScreen)
+// Module 17496 (RequestDataScreen)
 import nativeDefault from "native" /* 575 */;
-import RequestDataContentDefault from "RequestDataContent" /* 17436 */;
+import RequestDataContentDefault from "RequestDataContent" /* 17497 */;
 import noop from "module_19" /* 19 */;
 
 get_ActivityIndicator = fn(17);

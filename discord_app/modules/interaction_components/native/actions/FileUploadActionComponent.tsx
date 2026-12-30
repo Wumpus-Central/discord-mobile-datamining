@@ -1,17 +1,17 @@
-// === Module 12998: FileUploadActionComponent ===
+// === Module 13016: FileUploadActionComponent ===
 
-// Module 12998 (FileUploadActionComponent)
+// Module 13016 (FileUploadActionComponent)
 import util from "util" /* 1114 */;
 import FileSizeUtils from "FileSizeUtils" /* 6085 */;
 import InteractionComponentUtils from "InteractionComponentUtils" /* 6338 */;
 import TableRow from "TableRow" /* 7023 */;
 import XSmallIcon from "XSmallIcon" /* 7107 */;
 import CircleCheckIcon from "CircleCheckIcon" /* 7851 */;
-import IconButton from "IconButton" /* 8276 */;
-import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 10185 */;
-import AttachmentPreview from "AttachmentPreview" /* 11474 */;
-import MediaKeyboardUtils from "MediaKeyboardUtils" /* 11920 */;
-import FileUpIcon from "FileUpIcon" /* 12999 */;
+import IconButton from "IconButton" /* 8273 */;
+import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 10183 */;
+import AttachmentPreview from "AttachmentPreview" /* 11492 */;
+import MediaKeyboardUtils from "MediaKeyboardUtils" /* 11938 */;
+import FileUpIcon from "FileUpIcon" /* 13017 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
@@ -71,7 +71,7 @@ function File(upload) {
   return React6(TableRow.TableRow, obj);
 }
 const View = fn(17).View;
-const DraftType = fn(8452).DraftType;
+const DraftType = fn(8449).DraftType;
 const NOOP = fn(1071).NOOP;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
@@ -259,7 +259,7 @@ export default function FileUploadActionComponent(maxValues) {
       extensions: allowedExtensions,
       uploadLimit: InteractionModal,
       onDismissKeyboard() {
-        return InteractionModal(11921).hideMediaKeyboardActionSheet();
+        return InteractionModal(11939).hideMediaKeyboardActionSheet();
       },
       onRestoreKeyboard: effectiveUploadLimit,
       onSelectFiles(arg0) {
@@ -311,8 +311,8 @@ export default function FileUploadActionComponent(maxValues) {
             obj.handleViewAllDialog(obj2);
           },
         onManageLimited() {
-            obj = InteractionModal(11920);
-            const result = obj.handleLimitedPickerDialog({ onDismissKeyboard: InteractionModal(11921).hideMediaKeyboardActionSheet, onRestoreKeyboard });
+            obj = InteractionModal(11938);
+            const result = obj.handleLimitedPickerDialog({ onDismissKeyboard: InteractionModal(11939).hideMediaKeyboardActionSheet, onRestoreKeyboard });
           },
         onClose: tmp4(customId[29]).hideMediaKeyboardActionSheet,
         onBack: tmp4(customId[29]).hideMediaKeyboardActionSheet

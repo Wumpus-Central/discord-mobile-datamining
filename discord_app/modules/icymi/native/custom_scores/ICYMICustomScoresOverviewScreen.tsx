@@ -1,11 +1,11 @@
-// === Module 19395: ICYMICustomScoresOverviewScreen ===
+// === Module 19450: ICYMICustomScoresOverviewScreen ===
 
-// Module 19395 (ICYMICustomScoresOverviewScreen)
+// Module 19450 (ICYMICustomScoresOverviewScreen)
 import nativeDefault from "native" /* 575 */;
 import noop from "module_19" /* 19 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import SortedGuildStore from "SortedGuildStore" /* 6263 */;
-import ICYMIStore from "ICYMIStore" /* 9178 */;
+import ICYMIStore from "ICYMIStore" /* 9175 */;
 
 const require = fn;
 const ScrollView = fn(17).ScrollView;

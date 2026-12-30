@@ -1,6 +1,6 @@
-// === Module 18181: ServerTrendingNotificationUtils ===
+// === Module 18240: ServerTrendingNotificationUtils ===
 
-// Module 18181 (ServerTrendingNotificationUtils)
+// Module 18240 (ServerTrendingNotificationUtils)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import UserSettings from "UserSettings" /* 5226 */;

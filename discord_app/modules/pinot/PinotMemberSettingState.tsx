@@ -1,9 +1,9 @@
-// === Module 12316: PinotMemberSettingState ===
+// === Module 12334: PinotMemberSettingState ===
 
-// Module 12316 (PinotMemberSettingState)
+// Module 12334 (PinotMemberSettingState)
 import initialize from "initialize" /* 504 */;
 import wrappers from "wrappers" /* 1229 */;
-import PinotMemberSettingStore from "PinotMemberSettingStore" /* 12317 */;
+import PinotMemberSettingStore from "PinotMemberSettingStore" /* 12335 */;
 
 require = fn;
 const UserSettingDefinitions = fn(5230);

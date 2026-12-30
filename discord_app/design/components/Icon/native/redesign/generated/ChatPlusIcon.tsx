@@ -1,9 +1,9 @@
-// === Module 12734: ChatPlusIcon ===
+// === Module 12752: ChatPlusIcon ===
 
-// Module 12734 (ChatPlusIcon)
+// Module 12752 (ChatPlusIcon)
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage from "BaseIconImage" /* 6121 */;
-import _mod12735 from "module_12735" /* 12735 */;
+import _mod12753 from "module_12753" /* 12753 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function ChatPlusIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod12735, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod12753, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

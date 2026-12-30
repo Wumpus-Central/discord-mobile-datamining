@@ -1,11 +1,11 @@
-// === Module 15960: GameOrganizationInviteRow ===
+// === Module 16037: GameOrganizationInviteRow ===
 
-// Module 15960 (GameOrganizationInviteRow)
+// Module 16037 (GameOrganizationInviteRow)
 import native from "native" /* 1189 */;
 import UserUtilsDefault from "UserUtils" /* 5599 */;
 import TableRow from "TableRow" /* 7023 */;
-import DiscordTagDefault from "DiscordTag" /* 9497 */;
-import InviteButtonDefault from "InviteButton" /* 10993 */;
+import DiscordTagDefault from "DiscordTag" /* 9495 */;
+import InviteButtonDefault from "InviteButton" /* 10991 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

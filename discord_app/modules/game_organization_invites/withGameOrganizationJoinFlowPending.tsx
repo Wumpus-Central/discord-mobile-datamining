@@ -1,6 +1,6 @@
-// === Module 12856: withGameOrganizationJoinFlowPending ===
+// === Module 12874: withGameOrganizationJoinFlowPending ===
 
-// Module 12856 (withGameOrganizationJoinFlowPending)
+// Module 12874 (withGameOrganizationJoinFlowPending)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 

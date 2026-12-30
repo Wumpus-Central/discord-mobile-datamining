@@ -1,6 +1,6 @@
-// === Module 8860: isConjureProjectLinkEmbed ===
+// === Module 8857: isConjureProjectLinkEmbed ===
 
-// Module 8860 (isConjureProjectLinkEmbed)
+// Module 8857 (isConjureProjectLinkEmbed)
 import Constants from "Constants" /* 1071 */;
 import conjureProjectLink from "conjureProjectLink" /* 6049 */;
 import size from "module_2" /* 2 */;

@@ -1,7 +1,7 @@
-// === Module 12521: handleMessagesTapChannel ===
+// === Module 12539: handleMessagesTapChannel ===
 
-// Module 12521 (handleMessagesTapChannel)
-import GuildDiscoveryUtilsAll from "GuildDiscoveryUtils" /* 9206 */;
+// Module 12539 (handleMessagesTapChannel)
+import GuildDiscoveryUtilsAll from "GuildDiscoveryUtils" /* 9203 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildStore from "GuildStore" /* 5262 */;

@@ -1,13 +1,13 @@
-// === Module 18799: MessagesItemChannel ===
+// === Module 18854: MessagesItemChannel ===
 
-// Module 18799 (MessagesItemChannel)
+// Module 18854 (MessagesItemChannel)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import useScaledTextLineHeight from "useScaledTextLineHeight" /* 5964 */;
 import _mod7793 from "module_7793" /* 7793 */;
-import _mod14398 from "module_14398" /* 14398 */;
-import MessagesItemChannelBase from "MessagesItemChannelBase" /* 18800 */;
-import MessagesItemPlaceholderDefault from "MessagesItemPlaceholder" /* 18809 */;
+import _mod14416 from "module_14416" /* 14416 */;
+import MessagesItemChannelBase from "MessagesItemChannelBase" /* 18855 */;
+import MessagesItemPlaceholderDefault from "MessagesItemPlaceholder" /* 18864 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
@@ -74,7 +74,7 @@ export const MessagesItemChannelFast = memoResult;
 export const MessagesItemChannelFlash = memoResult1;
 export const MessagesItemChannelLegend = noop.memo(function MessagesItemChannelLegend(arg0) {
   const obj2 = {};
-  [tmp2, tmp3] = _mod14398.useRecyclingState(false);
+  [tmp2, tmp3] = _mod14416.useRecyclingState(false);
   const merged = Object.assign(arg0);
   obj2.isPressed = tmp2;
   obj2.setIsPressed = tmp3;

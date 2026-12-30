@@ -1,6 +1,6 @@
-// === Module 19472: useMainTabsChannelScreenStyles ===
+// === Module 19527: useMainTabsChannelScreenStyles ===
 
-// Module 19472 (useMainTabsChannelScreenStyles)
+// Module 19527 (useMainTabsChannelScreenStyles)
 import nativeDefault from "native" /* 575 */;
 import _mod1662 from "module_1662" /* 1662 */;
 import noop from "module_19" /* 19 */;

@@ -1,8 +1,8 @@
-// === Module 19947: ThreadCreationTitleInput ===
+// === Module 19970: ThreadCreationTitleInput ===
 
-// Module 19947 (ThreadCreationTitleInput)
-import DraftActionCreatorsDefault from "DraftActionCreators" /* 8477 */;
-import sanitizeThreadNameDefault from "sanitizeThreadName" /* 9409 */;
+// Module 19970 (ThreadCreationTitleInput)
+import DraftActionCreatorsDefault from "DraftActionCreators" /* 8474 */;
+import sanitizeThreadNameDefault from "sanitizeThreadName" /* 9407 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 

@@ -1,6 +1,6 @@
-// === Module 12109: ? ===
+// === Module 12127: ? ===
 
-// Module 12109
+// Module 12127
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/images/native/age_gate/nsfw_gate_unavailable-2x.png.js");

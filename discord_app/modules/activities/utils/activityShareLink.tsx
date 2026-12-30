@@ -1,6 +1,6 @@
-// === Module 16957: activityShareLink ===
+// === Module 17020: activityShareLink ===
 
-// Module 16957 (activityShareLink)
+// Module 17020 (activityShareLink)
 import URLUtilsDefault from "URLUtils" /* 1384 */;
 import findCodedLinks from "findCodedLinks" /* 6024 */;
 import size from "module_2" /* 2 */;

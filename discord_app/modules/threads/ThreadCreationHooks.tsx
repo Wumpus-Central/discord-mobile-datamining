@@ -1,14 +1,14 @@
-// === Module 10182: ThreadCreationHooks ===
+// === Module 10180: ThreadCreationHooks ===
 
-// Module 10182 (ThreadCreationHooks)
+// Module 10180 (ThreadCreationHooks)
 import HTTPUtils from "HTTPUtils" /* 1289 */;
-import ThreadHooks from "ThreadHooks" /* 7947 */;
-import MessageParserDefault from "MessageParser" /* 8831 */;
-import sanitizeThreadNameDefault from "sanitizeThreadName" /* 9409 */;
+import ThreadHooks from "ThreadHooks" /* 7949 */;
+import MessageParserDefault from "MessageParser" /* 8828 */;
+import sanitizeThreadNameDefault from "sanitizeThreadName" /* 9407 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import ForumActivePostStore from "ForumActivePostStore" /* 9318 */;
+import ForumActivePostStore from "ForumActivePostStore" /* 9316 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import MessageStore from "MessageStore" /* 6334 */;
@@ -422,8 +422,8 @@ let closure_26 = async function _createThread_(arg0, arg1, arg2, arg3) {
     return value;
   })();
 };
-const DraftType = fn(8452).DraftType;
-const SlowmodeType = fn(10183).SlowmodeType;
+const DraftType = fn(8449).DraftType;
+const SlowmodeType = fn(10181).SlowmodeType;
 const ThreadConstants = fn(1113);
 ({ FORUM_POST_CREATION_AUTOMOD_ERRORS: closure_12, FORUM_POST_CREATION_UPLOAD_ERRORS: map1 } = ThreadConstants);
 const Constants = fn(1071);
@@ -583,14 +583,14 @@ export function useCreateThreadCommon(parentChannel) {
                       const obj4 = closure_1_1(6229);
                       id = id.id;
                       const obj3 = { location: constants.THREAD_CREATION };
-                      let sendStickersResult = obj4.sendStickers(id, items1, closure_1_1(8831).parse(id, arg1), obj3);
-                      const obj5 = closure_1_1(8831);
+                      let sendStickersResult = obj4.sendStickers(id, items1, closure_1_1(8828).parse(id, arg1), obj3);
+                      const obj5 = closure_1_1(8828);
                     }
                     return sendStickersResult;
                   }
                   obj = closure_1_1(6229);
-                  sendStickersResult = obj.sendMessage(id.id, closure_1_1(8831).parse(id, arg1), undefined, { location: constants.THREAD_CREATION });
-                  const obj2 = closure_1_1(8831);
+                  sendStickersResult = obj.sendMessage(id.id, closure_1_1(8828).parse(id, arg1), undefined, { location: constants.THREAD_CREATION });
+                  const obj2 = closure_1_1(8828);
                   const obj6 = { location: constants.THREAD_CREATION };
                 })(closure_132_8, closure_132_0, closure_132_1, closure_132_2, c7);
                 closure_0(threadSettings[20]).fireSurveyAction(closure_0(threadSettings[21]).SurveyActionTypes.THREAD_CREATED);

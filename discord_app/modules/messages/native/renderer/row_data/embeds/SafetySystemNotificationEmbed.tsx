@@ -1,12 +1,12 @@
-// === Module 15451: SafetySystemNotificationEmbed ===
+// === Module 15526: SafetySystemNotificationEmbed ===
 
-// Module 15451 (SafetySystemNotificationEmbed)
+// Module 15526 (SafetySystemNotificationEmbed)
 import _mod17 from "module_17" /* 17 */;
 import Constants from "Constants" /* 1071 */;
-import SafetyHubUtils from "SafetyHubUtils" /* 8215 */;
-import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8623 */;
-import SafetyWarningAgeUtils from "SafetyWarningAgeUtils" /* 15449 */;
-import SafetyWarningAgeTextExperiment from "SafetyWarningAgeTextExperiment" /* 15450 */;
+import SafetyHubUtils from "SafetyHubUtils" /* 8212 */;
+import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8620 */;
+import SafetyWarningAgeUtils from "SafetyWarningAgeUtils" /* 15524 */;
+import SafetyWarningAgeTextExperiment from "SafetyWarningAgeTextExperiment" /* 15525 */;
 import size from "module_2" /* 2 */;
 
 const Image = _mod17.Image;
@@ -50,7 +50,7 @@ export function createSafetySystemNotificationEmbed(message) {
             if (str == null) {
               str = "";
             }
-            const obj2 = { titleText: str, titleIcon: renderer_EmbedUtils.getAssetUriForEmbed(Image.resolveAssetSource(importDefault("danger" === parseMessageForPropsResult.icon ? 8275 : 6929))), subtitleText: null, descriptionText: null, primaryCtaText: null, primaryCtaType: null, primaryCtaKey: null, secondaryCtaText: null, secondaryCtaType: null, secondaryCtaKey: null, footerTheme: null };
+            const obj2 = { titleText: str, titleIcon: renderer_EmbedUtils.getAssetUriForEmbed(Image.resolveAssetSource(importDefault("danger" === parseMessageForPropsResult.icon ? 8272 : 6929))), subtitleText: null, descriptionText: null, primaryCtaText: null, primaryCtaType: null, primaryCtaKey: null, secondaryCtaText: null, secondaryCtaType: null, secondaryCtaKey: null, footerTheme: null };
             const tmp6Result7 = renderer_EmbedUtils;
             const tmp6Result8 = SafetyWarningAgeUtils;
             let num = parseMessageForPropsResult.timestamp;

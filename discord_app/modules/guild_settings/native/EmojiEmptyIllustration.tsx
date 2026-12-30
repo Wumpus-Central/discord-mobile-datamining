@@ -1,13 +1,13 @@
-// === Module 21024: EmojiEmptyIllustration ===
+// === Module 21050: EmojiEmptyIllustration ===
 
-// Module 21024 (EmojiEmptyIllustration)
+// Module 21050 (EmojiEmptyIllustration)
 import noop from "module_19" /* 19 */;
-import "module_21025";
-import "module_21026";
-import "module_21027";
-import "module_21028";
-import "module_21029";
-import metadata from "module_21030" /* 21030 */;
+import "module_21051";
+import "module_21052";
+import "module_21053";
+import "module_21054";
+import "module_21055";
+import metadata from "module_21056" /* 21056 */;
 
 const ThemeTypes = fn(1071).ThemeTypes;
 const jsx = fn(21).jsx;
@@ -36,7 +36,7 @@ export function EmojiEmptyIllustration(arg0) {
   const obj2 = {};
   const merged = Object.assign(arg0);
   const tmp5 = metadata(6122);
-  obj2.source = metadata(9441).getIllustrationSource(theme, obj);
+  obj2.source = metadata(9439).getIllustrationSource(theme, obj);
   let num = 181;
   if (theme === ThemeTypes.DARK || theme === ThemeTypes.ONYX) {
     num = 272;

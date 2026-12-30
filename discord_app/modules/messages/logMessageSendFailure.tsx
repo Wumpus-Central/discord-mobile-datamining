@@ -1,6 +1,6 @@
-// === Module 10190: logMessageSendFailure ===
+// === Module 10188: logMessageSendFailure ===
 
-// Module 10190 (logMessageSendFailure)
+// Module 10188 (logMessageSendFailure)
 import Constants from "Constants" /* 1071 */;
 import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5786 */;
 import size from "module_2" /* 2 */;

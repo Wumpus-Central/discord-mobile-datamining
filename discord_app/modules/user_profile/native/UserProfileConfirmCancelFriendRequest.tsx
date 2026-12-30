@@ -1,6 +1,6 @@
-// === Module 14143: UserProfileConfirmCancelFriendRequest ===
+// === Module 14161: UserProfileConfirmCancelFriendRequest ===
 
-// Module 14143 (UserProfileConfirmCancelFriendRequest)
+// Module 14161 (UserProfileConfirmCancelFriendRequest)
 import util from "util" /* 1114 */;
 import AlertModal from "AlertModal" /* 5852 */;
 import noop from "module_19" /* 19 */;

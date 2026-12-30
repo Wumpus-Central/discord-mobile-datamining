@@ -1,7 +1,7 @@
-// === Module 20742: ConjureBackgroundFramesManager ===
+// === Module 20767: ConjureBackgroundFramesManager ===
 
-// Module 20742 (ConjureBackgroundFramesManager)
-import frameRunsInBackgroundDefault from "frameRunsInBackground" /* 12167 */;
+// Module 20767 (ConjureBackgroundFramesManager)
+import frameRunsInBackgroundDefault from "frameRunsInBackground" /* 12185 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import FramesStore from "FramesStore" /* 5579 */;
 import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1196 */;

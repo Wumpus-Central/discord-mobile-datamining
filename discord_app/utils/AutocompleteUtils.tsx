@@ -16,9 +16,9 @@ import fuzzysearchDefault from "fuzzysearch" /* 6798 */;
 import autocompleter_sortByMatchScoreDefault from "autocompleter/sortByMatchScore" /* 6799 */;
 import GuildUtilsDefault from "GuildUtils" /* 6800 */;
 import isSoundValidDefault from "isSoundValid" /* 6910 */;
-import OnboardingHomeUtils from "OnboardingHomeUtils" /* 7936 */;
-import useGuildOnboardingAvailable from "useGuildOnboardingAvailable" /* 12524 */;
-import compareChannelsByScoreAndPositionDefault from "compareChannelsByScoreAndPosition" /* 15637 */;
+import OnboardingHomeUtils from "OnboardingHomeUtils" /* 7938 */;
+import useGuildOnboardingAvailable from "useGuildOnboardingAvailable" /* 12542 */;
+import compareChannelsByScoreAndPositionDefault from "compareChannelsByScoreAndPosition" /* 15714 */;
 import _slicedToArray from "module_32" /* 32 */;
 import EmojiStore from "EmojiStore" /* 6284 */;
 import SoundboardStore from "SoundboardStore" /* 5594 */;
@@ -125,13 +125,13 @@ function getRecordSearchNames(item10021, toLocaleLowerCaseResult) {
     const stripDiacriticsResult = StringUtils.stripDiacritics(toLocaleLowerCaseResult);
     items = [stripDiacriticsResult, ];
     let normalizeResult = stripDiacriticsResult;
-    if (!obj3.test(stripDiacriticsResult)) {
+    if (!obj4.test(stripDiacriticsResult)) {
       const normalizer = StringUtils;
       normalizeResult = normalizer.normalize(stripDiacriticsResult);
     }
     items[1] = normalizeResult;
-    const obj4 = { name: toLocaleLowerCaseResult, variants: items };
-    const result = weakMap.set(item10021, obj4);
+    const obj2 = { name: toLocaleLowerCaseResult, variants: items };
+    const result = weakMap.set(item10021, obj2);
     return items;
   }
 }
@@ -1530,16 +1530,16 @@ export default {
                 const stripDiacriticsResult = StringUtils.stripDiacritics(toLocaleLowerCaseResult);
                 variants = [stripDiacriticsResult, ];
                 let normalizeResult = stripDiacriticsResult;
-                if (!obj3.test(stripDiacriticsResult)) {
+                if (!obj5.test(stripDiacriticsResult)) {
                   const normalizer = StringUtils;
                   normalizeResult = normalizer.normalize(stripDiacriticsResult);
                 }
                 variants[1] = normalizeResult;
-                const obj4 = { name: toLocaleLowerCaseResult, variants };
-                const result = weakMap.set(item, obj4);
-                obj3 = /^[ -~]*$/;
+                const obj2 = { name: toLocaleLowerCaseResult, variants };
+                const result = weakMap.set(item, obj2);
+                obj5 = /^[ -~]*$/;
               }
-              [tmp10, tmp11] = variants;
+              [tmp7, tmp8] = variants;
               if (!mentionable) {
                 mentionable = flag;
               }
@@ -1547,22 +1547,22 @@ export default {
                 mentionable = flag7;
               }
               if (mentionable) {
-                let tmp16 = fuzzysearchDefault(formatted, name.toLowerCase()) || fuzzysearchDefault(formatted, tmp10);
-                if (!tmp16) {
-                  let tmp17 = tmp11 !== tmp10;
-                  if (tmp17) {
-                    tmp17 = fuzzysearchDefault(c9, tmp11);
+                let tmp13 = fuzzysearchDefault(formatted, name.toLowerCase()) || fuzzysearchDefault(formatted, tmp7);
+                if (!tmp13) {
+                  let tmp14 = tmp8 !== tmp7;
+                  if (tmp14) {
+                    tmp14 = fuzzysearchDefault(c9, tmp8);
                   }
-                  tmp16 = tmp17;
+                  tmp13 = tmp14;
                 }
-                if (!tmp16) {
-                  let tmp19 = allowSnowflake;
+                if (!tmp13) {
+                  let tmp16 = allowSnowflake;
                   if (allowSnowflake) {
-                    tmp19 = formatted === id;
+                    tmp16 = formatted === id;
                   }
-                  tmp16 = tmp19;
+                  tmp13 = tmp16;
                 }
-                mentionable = tmp16;
+                mentionable = tmp13;
               }
               if (mentionable) {
                 mentionable = id !== SnowflakeUtilsDefault.castGuildIdAsEveryoneGuildRoleId(guildId);
@@ -1583,16 +1583,16 @@ export default {
                 const stripDiacriticsResult = StringUtils.stripDiacritics(toLocaleLowerCaseResult);
                 variants = [stripDiacriticsResult, ];
                 let normalizeResult = stripDiacriticsResult;
-                if (!obj3.test(stripDiacriticsResult)) {
+                if (!obj5.test(stripDiacriticsResult)) {
                   const normalizer = StringUtils;
                   normalizeResult = normalizer.normalize(stripDiacriticsResult);
                 }
                 variants[1] = normalizeResult;
-                const obj4 = { name: toLocaleLowerCaseResult, variants };
-                const result = weakMap.set(item, obj4);
-                obj3 = /^[ -~]*$/;
+                const obj2 = { name: toLocaleLowerCaseResult, variants };
+                const result = weakMap.set(item, obj2);
+                obj5 = /^[ -~]*$/;
               }
-              [tmp10, tmp11] = variants;
+              [tmp7, tmp8] = variants;
               if (!mentionable) {
                 mentionable = flag;
               }
@@ -1600,22 +1600,22 @@ export default {
                 mentionable = flag7;
               }
               if (mentionable) {
-                let tmp16 = fuzzysearchDefault(formatted, name.toLowerCase()) || fuzzysearchDefault(formatted, tmp10);
-                if (!tmp16) {
-                  let tmp17 = tmp11 !== tmp10;
-                  if (tmp17) {
-                    tmp17 = fuzzysearchDefault(c9, tmp11);
+                let tmp13 = fuzzysearchDefault(formatted, name.toLowerCase()) || fuzzysearchDefault(formatted, tmp7);
+                if (!tmp13) {
+                  let tmp14 = tmp8 !== tmp7;
+                  if (tmp14) {
+                    tmp14 = fuzzysearchDefault(c9, tmp8);
                   }
-                  tmp16 = tmp17;
+                  tmp13 = tmp14;
                 }
-                if (!tmp16) {
-                  let tmp19 = allowSnowflake;
+                if (!tmp13) {
+                  let tmp16 = allowSnowflake;
                   if (allowSnowflake) {
-                    tmp19 = formatted === id;
+                    tmp16 = formatted === id;
                   }
-                  tmp16 = tmp19;
+                  tmp13 = tmp16;
                 }
-                mentionable = tmp16;
+                mentionable = tmp13;
               }
               if (mentionable) {
                 mentionable = id !== SnowflakeUtilsDefault.castGuildIdAsEveryoneGuildRoleId(guildId);
@@ -1641,15 +1641,15 @@ export default {
                           const stripDiacriticsResult = channel(flag7[33]).stripDiacritics(toLocaleLowerCaseResult);
                           variants = [stripDiacriticsResult, ];
                           let normalizeResult = stripDiacriticsResult;
-                          if (!obj3.test(stripDiacriticsResult)) {
+                          if (!obj4.test(stripDiacriticsResult)) {
                             const normalizer = channel(flag7[33]);
                             normalizeResult = normalizer.normalize(stripDiacriticsResult);
                           }
                           variants[1] = normalizeResult;
-                          const obj4 = { name: toLocaleLowerCaseResult, variants };
-                          const result = weakMap.set(name, obj4);
-                          const obj2 = channel(flag7[33]);
-                          obj3 = /^[ -~]*$/;
+                          const obj2 = { name: toLocaleLowerCaseResult, variants };
+                          const result = weakMap.set(name, obj2);
+                          const obj3 = channel(flag7[33]);
+                          obj4 = /^[ -~]*$/;
                         }
                         return variants[1];
                       }
@@ -2113,7 +2113,7 @@ export default {
                   closure_2_5.push(obj);
                 }
               }
-              obj2 = flag(11663);
+              obj2 = flag(11681);
             }
           });
         });

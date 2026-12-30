@@ -1,6 +1,6 @@
-// === Module 9756: VirtualCurrencyActionCreators ===
+// === Module 9754: VirtualCurrencyActionCreators ===
 
-// Module 9756 (VirtualCurrencyActionCreators)
+// Module 9754 (VirtualCurrencyActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;

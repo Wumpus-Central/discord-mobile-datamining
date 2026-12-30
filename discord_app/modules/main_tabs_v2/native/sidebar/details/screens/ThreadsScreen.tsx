@@ -1,10 +1,10 @@
-// === Module 20071: ThreadsScreen ===
+// === Module 20096: ThreadsScreen ===
 
-// Module 20071 (ThreadsScreen)
+// Module 20096 (ThreadsScreen)
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7519 */;
-import navigateToThreadCreation from "navigateToThreadCreation" /* 11946 */;
-import ThreadListDefault from "ThreadList" /* 20072 */;
+import navigateToThreadCreation from "navigateToThreadCreation" /* 11964 */;
+import ThreadListDefault from "ThreadList" /* 20097 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 
@@ -12,7 +12,7 @@ require = fn;
 function ThreadsScreen(channel) {
   channel = channel.channel;
   const tmp = closure_9();
-  const canStartThread = channel(7947).useCanStartThread(channel);
+  const canStartThread = channel(7949).useCanStartThread(channel);
   items = [channel];
   const callback = noop.useCallback(() => {
     const result = navigateToThreadCreation.navigateToThreadCreation(channel, "Thread Browser Empty State");
@@ -30,7 +30,7 @@ function ThreadsScreen(channel) {
   }, []);
   const obj3 = { channel, onCreateThreadPress: null, onThreadPress: null, contentContainerStyle: null };
   let tmp10;
-  let obj = channel(7947);
+  let obj = channel(7949);
   if (canStartThread) {
     tmp10 = callback;
   }

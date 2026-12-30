@@ -1,9 +1,9 @@
-// === Module 19597: ExperimentalDirectSelectIcon ===
+// === Module 19640: ExperimentalDirectSelectIcon ===
 
-// Module 19597 (ExperimentalDirectSelectIcon)
+// Module 19640 (ExperimentalDirectSelectIcon)
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage from "BaseIconImage" /* 6121 */;
-import _mod19598 from "module_19598" /* 19598 */;
+import _mod19641 from "module_19641" /* 19641 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function ExperimentalDirectSelectIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod19598, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod19641, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

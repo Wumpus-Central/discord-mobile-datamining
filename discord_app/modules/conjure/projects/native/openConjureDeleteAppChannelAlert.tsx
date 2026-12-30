@@ -1,6 +1,6 @@
-// === Module 20185: openConjureDeleteAppChannelAlert ===
+// === Module 20210: openConjureDeleteAppChannelAlert ===
 
-// Module 20185 (openConjureDeleteAppChannelAlert)
+// Module 20210 (openConjureDeleteAppChannelAlert)
 import useAlertStore from "useAlertStore" /* 5848 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
@@ -44,7 +44,7 @@ function ConjureDeleteAppChannelAlert(arg0) {
                 noop(null);
                 dependencyMap = 1;
                 c3 = 1;
-                const obj4 = { value: tmp2(20186)(conjureServerApp), done: false };
+                const obj4 = { value: tmp2(20211)(conjureServerApp), done: false };
                 return obj4;
               }
             }

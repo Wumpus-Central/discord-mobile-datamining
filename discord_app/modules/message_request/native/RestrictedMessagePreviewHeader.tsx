@@ -1,6 +1,6 @@
-// === Module 20279: RestrictedMessagePreviewHeader ===
+// === Module 20304: RestrictedMessagePreviewHeader ===
 
-// Module 20279 (RestrictedMessagePreviewHeader)
+// Module 20304 (RestrictedMessagePreviewHeader)
 import nativeDefault from "native" /* 575 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
@@ -11,7 +11,7 @@ import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
-let closure_5 = fn(13957).MOBILE_MESSAGE_REQUESTS_MODAL_KEY;
+let closure_5 = fn(13975).MOBILE_MESSAGE_REQUESTS_MODAL_KEY;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
 const createStyles = fn(5398);
@@ -43,13 +43,13 @@ export default function RestrictedMessagePreviewHeader(channel) {
   }, items1);
   let obj3 = { style: tmp.container, children: null };
   const callback2 = userTag.useCallback(() => {
-    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(14125, dependencyMap.paths), "MutualGuildsActionSheet", {
+    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(14143, dependencyMap.paths), "MutualGuildsActionSheet", {
       user,
       onPressMutualGuild(arg0) {
-        const result = channel(9097).trackUserProfileAction({ action: "PRESS_MUTUAL_GUILD" });
-        const obj = channel(9097);
-        channel(9207).transitionToGuild(arg0);
-        const obj2 = channel(9207);
+        const result = channel(9094).trackUserProfileAction({ action: "PRESS_MUTUAL_GUILD" });
+        const obj = channel(9094);
+        channel(9204).transitionToGuild(arg0);
+        const obj2 = channel(9204);
         user(5835).hideActionSheet();
         const obj3 = user(5835);
         user(5974).popWithKey(closure_1_5);

@@ -1,11 +1,11 @@
-// === Module 19761: BunnyIllocon ===
+// === Module 19794: BunnyIllocon ===
 
-// Module 19761 (BunnyIllocon)
+// Module 19794 (BunnyIllocon)
 import FastImageDefault from "FastImage" /* 6122 */;
 import assetHelpers from "assetHelpers" /* 7123 */;
-import _modDef19762 from "module_19762" /* 19762 */;
-import _modDef19763 from "module_19763" /* 19763 */;
-import _modDef19764 from "module_19764" /* 19764 */;
+import _modDef19795 from "module_19795" /* 19795 */;
+import _modDef19796 from "module_19796" /* 19796 */;
+import _modDef19797 from "module_19797" /* 19797 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -35,11 +35,11 @@ class BunnyIllocon {
   }
 }
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef19762 }, 3: null };
-const obj2 = { uri: _modDef19762 };
-obj[2] = { uri: _modDef19763 };
-const obj3 = { uri: _modDef19763 };
-obj[3] = { uri: _modDef19764 };
+let obj = { 1: null, 2: { uri: _modDef19795 }, 3: null };
+const obj2 = { uri: _modDef19795 };
+obj[2] = { uri: _modDef19796 };
+const obj3 = { uri: _modDef19796 };
+obj[3] = { uri: _modDef19797 };
 BunnyIllocon.asset = { kind: "illocon", width: 64, height: 64 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/BunnyIllocon.native.tsx");

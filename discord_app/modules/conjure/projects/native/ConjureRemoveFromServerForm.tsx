@@ -1,8 +1,8 @@
-// === Module 13089: ConjureRemoveFromServerForm ===
+// === Module 13107: ConjureRemoveFromServerForm ===
 
-// Module 13089 (ConjureRemoveFromServerForm)
+// Module 13107 (ConjureRemoveFromServerForm)
 import _modDef4499 from "module_4499" /* 4499 */;
-import useConjureRemoveFromServerDefault from "useConjureRemoveFromServer" /* 13090 */;
+import useConjureRemoveFromServerDefault from "useConjureRemoveFromServer" /* 13108 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 
@@ -77,7 +77,7 @@ export default function ConjureRemoveFromServerForm(onRemoved) {
   let tmp6Result = null;
   if (optionalItems.length > 0) {
     let obj = { items: [], optionalItems };
-    tmp6Result = closure_4(tmp(13088), obj);
+    tmp6Result = closure_4(tmp(13106), obj);
   }
   children[1] = tmp6Result;
   children[2] = notes.map((children) => closure_1_4(onRemoved(dependencyMap[6]).Text, { variant: "body-sm/normal", color: "text-muted", children }, children));

@@ -1,6 +1,6 @@
-// === Module 8719: getRoleIcon ===
+// === Module 8716: getRoleIcon ===
 
-// Module 8719 (getRoleIcon)
+// Module 8716 (getRoleIcon)
 import util from "util" /* 1114 */;
 import useRoleIconProps from "useRoleIconProps" /* 7867 */;
 import size from "module_2" /* 2 */;

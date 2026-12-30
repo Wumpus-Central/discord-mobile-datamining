@@ -1,9 +1,9 @@
-// === Module 10848: VoiceActivityStatus ===
+// === Module 10846: VoiceActivityStatus ===
 
-// Module 10848 (VoiceActivityStatus)
+// Module 10846 (VoiceActivityStatus)
 import util from "util" /* 1114 */;
-import ActivityStatusTextDefault from "ActivityStatusText" /* 10839 */;
-import UserProfileVoiceActivityIconDefault from "UserProfileVoiceActivityIcon" /* 10849 */;
+import ActivityStatusTextDefault from "ActivityStatusText" /* 10837 */;
+import UserProfileVoiceActivityIconDefault from "UserProfileVoiceActivityIcon" /* 10847 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

@@ -1,11 +1,11 @@
-// === Module 20575: useVoiceChannelGames ===
+// === Module 20600: useVoiceChannelGames ===
 
-// Module 20575 (useVoiceChannelGames)
+// Module 20600 (useVoiceChannelGames)
 import useGameProfileObscured from "useGameProfileObscured" /* 7002 */;
 import noop from "module_19" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import PresenceStore from "PresenceStore" /* 5787 */;
-import SelfPresenceStore from "SelfPresenceStore" /* 7974 */;
+import SelfPresenceStore from "SelfPresenceStore" /* 7976 */;
 import UserStore from "UserStore" /* 1392 */;
 
 const require = globalThis.__r;

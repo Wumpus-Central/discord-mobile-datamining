@@ -1,6 +1,6 @@
-// === Module 13732: GroupDMNitroCapInfoActionSheet ===
+// === Module 13750: GroupDMNitroCapInfoActionSheet ===
 
-// Module 13732 (GroupDMNitroCapInfoActionSheet)
+// Module 13750 (GroupDMNitroCapInfoActionSheet)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
@@ -11,7 +11,7 @@ import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
-const number = fn(12725).MAX_GROUP_DM_NITRO_PARTICIPANTS;
+const number = fn(12743).MAX_GROUP_DM_NITRO_PARTICIPANTS;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
 const createStyles = fn(5398);

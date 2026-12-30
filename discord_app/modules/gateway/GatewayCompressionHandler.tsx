@@ -1,11 +1,11 @@
-// === Module 16097: GatewayCompressionHandler ===
+// === Module 16161: GatewayCompressionHandler ===
 
-// Module 16097 (GatewayCompressionHandler)
+// Module 16161 (GatewayCompressionHandler)
 import LoggerDefault from "Logger" /* 3 */;
 import ProcessArgs2 from "ProcessArgs" /* 6756 */;
-import GatewayZstdUtils from "GatewayZstdUtils" /* 16098 */;
-import NativeCompressionModule from "NativeCompressionModule" /* 16099 */;
-import _mod16100 from "module_16100" /* 16100 */;
+import GatewayZstdUtils from "GatewayZstdUtils" /* 16162 */;
+import NativeCompressionModule from "NativeCompressionModule" /* 16163 */;
+import _mod16164 from "module_16164" /* 16164 */;
 import size from "module_2" /* 2 */;
 
 const items = [];
@@ -88,7 +88,7 @@ prototype2["close"] = function close() {
 items.push(fn);
 const fn2 = (arg0) => {
   const tmp2 = new tmp(arg0, new.target, tmp, new.target);
-  tmp2._pako = _mod16100;
+  tmp2._pako = _mod16164;
   tmp2._usesZstd = false;
   tmp2._zstdDecoder = null;
   tmp2._zstdStream = null;
@@ -216,7 +216,7 @@ prototype3["handleFlushEnd"] = function handleFlushEnd(arg0) {
 items.push(fn2);
 const fn3 = () => {
   const applyArgumentsResult = HermesBuiltin.applyArguments(new.target, new.target);
-  applyArgumentsResult._pako = _mod16100;
+  applyArgumentsResult._pako = _mod16164;
   return applyArgumentsResult;
 };
 const prototype4 = fn3.prototype;

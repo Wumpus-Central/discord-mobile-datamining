@@ -1,6 +1,6 @@
-// === Module 15361: useShouldPinCollectiblesEditPreview ===
+// === Module 15437: useShouldPinCollectiblesEditPreview ===
 
-// Module 15361 (useShouldPinCollectiblesEditPreview)
+// Module 15437 (useShouldPinCollectiblesEditPreview)
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1503 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
 import NavigatorConstants from "NavigatorConstants" /* 7109 */;

@@ -1,9 +1,9 @@
-// === Module 17083: useFreshBadgeCatalog ===
+// === Module 17144: useFreshBadgeCatalog ===
 
-// Module 17083 (useFreshBadgeCatalog)
-import BadgeDirectoryActionCreators from "BadgeDirectoryActionCreators" /* 9103 */;
+// Module 17144 (useFreshBadgeCatalog)
+import BadgeDirectoryActionCreators from "BadgeDirectoryActionCreators" /* 9100 */;
 import noop from "module_19" /* 19 */;
-import BadgeDirectoryStore from "BadgeDirectoryStore" /* 9098 */;
+import BadgeDirectoryStore from "BadgeDirectoryStore" /* 9095 */;
 
 const require = globalThis.__r;
 

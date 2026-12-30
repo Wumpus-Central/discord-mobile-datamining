@@ -1,9 +1,9 @@
-// === Module 11403: VideoIcon ===
+// === Module 11421: VideoIcon ===
 
-// Module 11403 (VideoIcon)
+// Module 11421 (VideoIcon)
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage from "BaseIconImage" /* 6121 */;
-import _mod11404 from "module_11404" /* 11404 */;
+import _mod11422 from "module_11422" /* 11422 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function VideoIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod11404, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod11422, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

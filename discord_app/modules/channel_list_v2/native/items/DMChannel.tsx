@@ -1,12 +1,12 @@
-// === Module 19021: DMChannel ===
+// === Module 19074: DMChannel ===
 
-// Module 19021 (DMChannel)
+// Module 19074 (DMChannel)
 import nativeDefault from "native" /* 575 */;
 import transitionToChannel from "transitionToChannel" /* 5966 */;
-import getChannelA11yLabelDefault from "getChannelA11yLabel" /* 9459 */;
-import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10881 */;
-import useCallA11yStateDefault from "useCallA11yState" /* 18801 */;
-import ChannelItemDefault from "ChannelItem" /* 18885 */;
+import getChannelA11yLabelDefault from "getChannelA11yLabel" /* 9457 */;
+import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10879 */;
+import useCallA11yStateDefault from "useCallA11yState" /* 18856 */;
+import ChannelItemDefault from "ChannelItem" /* 18940 */;
 import noop from "module_19" /* 19 */;
 import ReadStateStore from "ReadStateStore" /* 5577 */;
 import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6266 */;

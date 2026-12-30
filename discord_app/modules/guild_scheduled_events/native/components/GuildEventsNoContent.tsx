@@ -1,8 +1,8 @@
-// === Module 15147: GuildEventsNoContent ===
+// === Module 15220: GuildEventsNoContent ===
 
-// Module 15147 (GuildEventsNoContent)
+// Module 15220 (GuildEventsNoContent)
 import nativeDefault from "native" /* 575 */;
-import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9448 */;
+import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9446 */;
 import noop from "module_19" /* 19 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
 import TextStyles from "TextStyles" /* 6011 */;

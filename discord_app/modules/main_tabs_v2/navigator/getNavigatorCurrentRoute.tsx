@@ -1,6 +1,6 @@
-// === Module 12789: getNavigatorCurrentRoute ===
+// === Module 12807: getNavigatorCurrentRoute ===
 
-// Module 12789 (getNavigatorCurrentRoute)
+// Module 12807 (getNavigatorCurrentRoute)
 import RootNavigationRef from "RootNavigationRef" /* 5544 */;
 import size from "module_2" /* 2 */;
 

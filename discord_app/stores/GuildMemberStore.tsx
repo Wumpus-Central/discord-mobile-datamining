@@ -89,7 +89,7 @@ function computeDerivedMemberState(unsafeMutableRoles, roles) {
   let tmp3;
   let tmp4;
   if (0 === roles.length) {
-    return { colorString: null, colorStrings: null, colorRoleId: "fileBytes", hoistRoleId: "d", iconRoleId: "AnalyticEvents", highestRoleId: "AnalyticEvents" };
+    return { colorString: null, colorStrings: null, colorRoleId: "assign", hoistRoleId: "required", iconRoleId: "_desired", highestRoleId: "isArray" };
   } else {
     const iter = roles[Symbol.iterator]();
     while (iter !== undefined) {

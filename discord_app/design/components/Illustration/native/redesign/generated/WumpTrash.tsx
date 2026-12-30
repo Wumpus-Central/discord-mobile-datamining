@@ -1,9 +1,9 @@
-// === Module 18738: WumpTrash ===
+// === Module 18793: WumpTrash ===
 
-// Module 18738 (WumpTrash)
+// Module 18793 (WumpTrash)
 import shared from "shared" /* 5405 */;
 import FastImageDefault from "FastImage" /* 6122 */;
-import _mod9441 from "module_9441" /* 9441 */;
+import _mod9439 from "module_9439" /* 9439 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -14,43 +14,43 @@ const size = fn(2);
 const result = size.fileFinishedImporting("design/components/Illustration/native/redesign/generated/WumpTrash.tsx");
 
 export function getWumpTrashSource(theme) {
-  return _mod9441.getIllustrationSource(theme, {
+  return _mod9439.getIllustrationSource(theme, {
     dark() {
-      return require("module_18739");
+      return require("module_18794");
     },
     darker() {
-      return require("module_18740");
+      return require("module_18795");
     }
   });
 }
 export function useWumpTrashSource() {
   const obj = shared;
-  return _mod9441.getIllustrationSource(obj.useThemeContext().theme, {
+  return _mod9439.getIllustrationSource(obj.useThemeContext().theme, {
     dark() {
-      return require("module_18739");
+      return require("module_18794");
     },
     darker() {
-      return require("module_18740");
+      return require("module_18795");
     }
   });
 }
 export function WumpTrash(arg0) {
   const obj = shared;
-  const illustrationSource = _mod9441.getIllustrationSource(obj.useThemeContext().theme, {
+  const illustrationSource = _mod9439.getIllustrationSource(obj.useThemeContext().theme, {
     dark() {
-      return require("module_18739");
+      return require("module_18794");
     },
     darker() {
-      return require("module_18740");
+      return require("module_18795");
     }
   });
   const obj4 = {};
   const obj3 = {
     dark() {
-      return require("module_18739");
+      return require("module_18794");
     },
     darker() {
-      return require("module_18740");
+      return require("module_18795");
     }
   };
   const merged = Object.assign(arg0);

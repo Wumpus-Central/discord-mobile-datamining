@@ -1,6 +1,6 @@
-// === Module 20315: Alerts ===
+// === Module 20340: Alerts ===
 
-// Module 20315 (Alerts)
+// Module 20340 (Alerts)
 import discord_common_shallowEqualDefault from "discord_common/shallowEqual" /* 558 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef1662 from "module_1662" /* 1662 */;
@@ -9,12 +9,12 @@ import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 
 import OverlayViewDefault from "OverlayView" /* 5853 */;
 import useBackPressHandlerDefault from "useBackPressHandler" /* 5920 */;
 import KeyboardAwareViewDefault from "KeyboardAwareView" /* 6869 */;
-import ModalRegistryDefault from "ModalRegistry" /* 20316 */;
+import ModalRegistryDefault from "ModalRegistry" /* 20341 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
-import PermissionSpeakStore from "PermissionSpeakStore" /* 16252 */;
-import PermissionVADStore from "PermissionVADStore" /* 16883 */;
-import AlertStore from "AlertStore" /* 12463 */;
+import PermissionSpeakStore from "PermissionSpeakStore" /* 16315 */;
+import PermissionVADStore from "PermissionVADStore" /* 16946 */;
+import AlertStore from "AlertStore" /* 12481 */;
 
 const require = globalThis.__r;
 
@@ -261,7 +261,7 @@ let closure_18 = { code: "(function AlertsTsx3(){let[useReducedMotion,visible,wi
 function renderAlertItem(arg0, item, transitionState, cleanUp) {
   return closure_1_11(AlertWrapper, { item, transitionState, cleanUp }, arg0);
 }
-let closure_23 = Object.freeze({ renderAlert: "t", renderKey: "code", props: "constructor" });
+let closure_23 = Object.freeze({ renderAlert: "exports", renderKey: "AnalyticEvents", props: "AnalyticEvents" });
 const tmp6 = new ModalRegistryDefault(items1);
 const size = fn(2);
 let result = size.fileFinishedImporting("components_native/common/Alerts.tsx");
@@ -293,7 +293,7 @@ export default noop.memo(function Alerts() {
           return <openModal.component />;
         };
       } else {
-        return { renderAlert: "t", renderKey: "code", props: "constructor" };
+        return { renderAlert: "exports", renderKey: "AnalyticEvents", props: "AnalyticEvents" };
       }
     }
   });

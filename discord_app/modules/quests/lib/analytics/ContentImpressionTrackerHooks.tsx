@@ -1,11 +1,11 @@
-// === Module 10073: ContentImpressionTrackerHooks ===
+// === Module 10071: ContentImpressionTrackerHooks ===
 
-// Module 10073 (ContentImpressionTrackerHooks)
+// Module 10071 (ContentImpressionTrackerHooks)
 import AdCreativeType from "AdCreativeType" /* 6279 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 9949 */;
-import QuestImpressionContext from "QuestImpressionContext" /* 10074 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 9947 */;
+import QuestImpressionContext from "QuestImpressionContext" /* 10072 */;
 import noop from "module_19" /* 19 */;
-import QuestStore from "QuestStore" /* 9899 */;
+import QuestStore from "QuestStore" /* 9897 */;
 
 require = fn;
 const size = fn(2);

@@ -1,6 +1,6 @@
-// === Module 16905: NotificationSettingsExperiments ===
+// === Module 16968: NotificationSettingsExperiments ===
 
-// Module 16905 (NotificationSettingsExperiments)
+// Module 16968 (NotificationSettingsExperiments)
 import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 

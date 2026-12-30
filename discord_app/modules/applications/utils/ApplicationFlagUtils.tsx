@@ -1,6 +1,6 @@
-// === Module 8083: ApplicationFlagUtils ===
+// === Module 7909: ApplicationFlagUtils ===
 
-// Module 8083 (ApplicationFlagUtils)
+// Module 7909 (ApplicationFlagUtils)
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
 import ApplicationRecord from "ApplicationRecord" /* 2151 */;
 
@@ -45,6 +45,6 @@ const size = fn(2);
 const result = size.fileFinishedImporting("modules/applications/utils/ApplicationFlagUtils.tsx");
 
 export { getApplicationFlags };
-export function hasApplicationFlag(application, EMBEDDED_FIRST_PARTY) {
-  return BigFlagUtilsAll.has(getApplicationFlags(application), EMBEDDED_FIRST_PARTY);
+export function hasApplicationFlag(application, DM_OPENS_ACTIVITY) {
+  return BigFlagUtilsAll.has(getApplicationFlags(application), DM_OPENS_ACTIVITY);
 }

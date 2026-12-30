@@ -1,12 +1,12 @@
-// === Module 10711: PremiumGiftPromotionDetails ===
+// === Module 10709: PremiumGiftPromotionDetails ===
 
-// Module 10711 (PremiumGiftPromotionDetails)
+// Module 10709 (PremiumGiftPromotionDetails)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import CollectiblesItemType from "CollectiblesItemType" /* 2121 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import FastImageDefault from "FastImage" /* 6122 */;
-import SKUPreview from "SKUPreview" /* 8984 */;
+import SKUPreview from "SKUPreview" /* 8981 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 

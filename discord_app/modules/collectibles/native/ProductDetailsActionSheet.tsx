@@ -1,18 +1,18 @@
-// === Module 8926: ProductDetailsActionSheet ===
+// === Module 8923: ProductDetailsActionSheet ===
 
-// Module 8926 (ProductDetailsActionSheet)
+// Module 8923 (ProductDetailsActionSheet)
 import LoggerDefault from "Logger" /* 3 */;
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5978 */;
 import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7819 */;
-import CollectiblesProductUtils from "CollectiblesProductUtils" /* 8536 */;
-import ShopStandalonePdpMobileExperiment from "ShopStandalonePdpMobileExperiment" /* 8923 */;
-import CollectiblesAnalyticsContext from "CollectiblesAnalyticsContext" /* 8943 */;
-import collectibles_CollectiblesUtils from "collectibles/CollectiblesUtils" /* 9749 */;
+import CollectiblesProductUtils from "CollectiblesProductUtils" /* 8533 */;
+import ShopStandalonePdpMobileExperiment from "ShopStandalonePdpMobileExperiment" /* 8920 */;
+import CollectiblesAnalyticsContext from "CollectiblesAnalyticsContext" /* 8940 */;
+import collectibles_CollectiblesUtils from "collectibles/CollectiblesUtils" /* 9747 */;
 import _slicedToArray from "module_32" /* 32 */;
 import "module_19";
-import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8525 */;
+import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8522 */;
 
 require = fn;
 function PreviewProfileTrigger(handlePreviewPress) {
@@ -399,12 +399,12 @@ function ManagedProductDetailsActionSheetInner(skuId) {
   const initialVariantIndex = skuId.initialVariantIndex;
   let ref1;
   ({ analyticsLocations, stageCollectibleChangeForEditProfile } = skuId);
-  const collectiblesShopProduct = skuId(9775).useCollectiblesShopProduct(skuId, { needsCategory: false, seedCategoryStore: true });
+  const collectiblesShopProduct = skuId(9773).useCollectiblesShopProduct(skuId, { needsCategory: false, seedCategoryStore: true });
   const product = collectiblesShopProduct.product;
   dependencyMap = product;
   ({ state, retry } = collectiblesShopProduct);
-  let obj = skuId(9775);
-  const getOrFetchPurchases = skuId(8913).useGetOrFetchPurchases();
+  let obj = skuId(9773);
+  const getOrFetchPurchases = skuId(8910).useGetOrFetchPurchases();
   items = [product];
   ({ hasPreviouslyFetched, fetchPurchasesError } = getOrFetchPurchases);
   const obj3 = closure_6(() => {
@@ -416,10 +416,10 @@ function ManagedProductDetailsActionSheetInner(skuId) {
     }
     return googleSkuIds;
   }, items);
-  const obj2 = skuId(8913);
+  const obj2 = skuId(8910);
   const tmp5 = initialVariantIndex;
-  initialVariantIndex(10331).useLoadedGoogleSkuIds(obj3);
-  const obj4 = initialVariantIndex(10331);
+  initialVariantIndex(10329).useLoadedGoogleSkuIds(obj3);
+  const obj4 = initialVariantIndex(10329);
   const everyResult = obj3.every((item) => set.has(item));
   ref1 = ref1.useRef(null);
   const items1 = [product, skuId, initialVariantIndex];
@@ -458,7 +458,7 @@ function ManagedProductDetailsActionSheetInner(skuId) {
     }
   }
   if ("error" === state) {
-    const obj7 = { Illustration: tmp(11994).NoResults, body: null, children: null };
+    const obj7 = { Illustration: tmp(12012).NoResults, body: null, children: null };
     const intl = tmp(1114).intl;
     obj7.body = intl.string(tmp(1114).t.eAn6z2);
     const obj8 = { text: null, onPress: null };
@@ -470,7 +470,7 @@ function ManagedProductDetailsActionSheetInner(skuId) {
     tmp10 = closure_14;
   } else {
     tmp10 = closure_14;
-    tmp11 = closure_14(tmp5(15355), {});
+    tmp11 = closure_14(tmp5(15431), {});
   }
   ref = ref1.useRef(null);
 }

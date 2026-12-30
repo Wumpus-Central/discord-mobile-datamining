@@ -1,14 +1,14 @@
-// === Module 18159: AndroidNotificationVibrationsSetting ===
+// === Module 18218: AndroidNotificationVibrationsSetting ===
 
-// Module 18159 (AndroidNotificationVibrationsSetting)
+// Module 18218 (AndroidNotificationVibrationsSetting)
 import util from "util" /* 1114 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import _modDef3395 from "module_3395" /* 3395 */;
-import SettingsConstants from "SettingsConstants" /* 8661 */;
-import SettingsNotificationUtils from "SettingsNotificationUtils" /* 18140 */;
-import MobileNotifSettings from "MobileNotifSettings" /* 18144 */;
-import AndroidNotificationSettingsStore from "AndroidNotificationSettingsStore" /* 18138 */;
-import SettingBuilders_mod from "SettingBuilders" /* 12393 */;
+import SettingsConstants from "SettingsConstants" /* 8658 */;
+import SettingsNotificationUtils from "SettingsNotificationUtils" /* 18199 */;
+import MobileNotifSettings from "MobileNotifSettings" /* 18203 */;
+import AndroidNotificationSettingsStore from "AndroidNotificationSettingsStore" /* 18197 */;
+import SettingBuilders_mod from "SettingBuilders" /* 12411 */;
 import size from "module_2" /* 2 */;
 
 ({ useAndroidNotificationVibrationsEnabled: c3, setAndroidNotificationVibrationsEnabled } = AndroidNotificationSettingsStore);

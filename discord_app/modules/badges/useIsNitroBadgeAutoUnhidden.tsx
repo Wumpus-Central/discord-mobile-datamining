@@ -1,10 +1,10 @@
-// === Module 20170: useIsNitroBadgeAutoUnhidden ===
+// === Module 20195: useIsNitroBadgeAutoUnhidden ===
 
-// Module 20170 (useIsNitroBadgeAutoUnhidden)
+// Module 20195 (useIsNitroBadgeAutoUnhidden)
 import initialize from "initialize" /* 504 */;
-import BadgeId from "BadgeId" /* 8983 */;
+import BadgeId from "BadgeId" /* 8980 */;
 import UserStore from "UserStore" /* 1392 */;
-import BadgeDirectoryStore from "BadgeDirectoryStore" /* 9098 */;
+import BadgeDirectoryStore from "BadgeDirectoryStore" /* 9095 */;
 
 require = fn;
 const size = fn(2);

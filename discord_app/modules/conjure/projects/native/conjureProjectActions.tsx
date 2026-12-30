@@ -1,16 +1,16 @@
-// === Module 19587: conjureProjectActions ===
+// === Module 19630: conjureProjectActions ===
 
-// Module 19587 (conjureProjectActions)
+// Module 19630 (conjureProjectActions)
 import util from "util" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 6117 */;
 import CopyIcon from "CopyIcon" /* 6135 */;
 import ClipboardUtils from "ClipboardUtils" /* 7869 */;
-import ConjureActionCreators from "ConjureActionCreators" /* 7987 */;
-import conjureRemoveApp from "conjureRemoveApp" /* 11160 */;
-import openConjureRemoveAppAlertDefault from "openConjureRemoveAppAlert" /* 19590 */;
+import ConjureActionCreators from "ConjureActionCreators" /* 7989 */;
+import conjureRemoveApp from "conjureRemoveApp" /* 11182 */;
+import openConjureRemoveAppAlertDefault from "openConjureRemoveAppAlert" /* 19633 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 8000 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 8005 */;
 
 const require = globalThis.__r;
 
@@ -119,7 +119,7 @@ let closure_8 = async function _importIntoProject(arg0) {
     }
   }
 };
-const ConjureConnectionStore = fn(8040);
+const ConjureConnectionStore = fn(8052);
 ({ ensureConnection: closure_4, sendUserMessage: hasOwnProperty } = ConjureConnectionStore);
 const isProjectOwner = fn(5552).isProjectOwner;
 const size = fn(2);

@@ -1,6 +1,6 @@
-// === Module 10254: UID ===
+// === Module 10252: UID ===
 
-// Module 10254 (UID)
+// Module 10252 (UID)
 import uniqueIdDefault from "uniqueId" /* 5934 */;
 import useInitialValueDefault from "useInitialValue" /* 6885 */;
 import size from "module_2" /* 2 */;

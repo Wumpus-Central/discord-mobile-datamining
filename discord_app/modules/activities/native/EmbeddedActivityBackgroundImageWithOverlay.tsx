@@ -1,9 +1,9 @@
-// === Module 14847: EmbeddedActivityBackgroundImageWithOverlay ===
+// === Module 14867: EmbeddedActivityBackgroundImageWithOverlay ===
 
-// Module 14847 (EmbeddedActivityBackgroundImageWithOverlay)
+// Module 14867 (EmbeddedActivityBackgroundImageWithOverlay)
 import nativeDefault from "native" /* 575 */;
 import FastImageDefault from "FastImage" /* 6122 */;
-import useEmbeddedActivityBackgroundDefault from "useEmbeddedActivityBackground" /* 13590 */;
+import useEmbeddedActivityBackgroundDefault from "useEmbeddedActivityBackground" /* 13608 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

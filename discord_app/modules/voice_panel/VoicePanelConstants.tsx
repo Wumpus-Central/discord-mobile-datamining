@@ -1,6 +1,6 @@
-// === Module 12118: VoicePanelConstants ===
+// === Module 12136: VoicePanelConstants ===
 
-// Module 12118 (VoicePanelConstants)
+// Module 12136 (VoicePanelConstants)
 import PlatformUtils_mod from "PlatformUtils" /* 1383 */;
 import size from "module_2" /* 2 */;
 

@@ -1,6 +1,6 @@
-// === Module 19513: ? ===
+// === Module 19568: ? ===
 
-// Module 19513
+// Module 19568
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/images/native/guild_onboarding_home/server_guide_empty-2x.png.js");

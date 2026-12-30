@@ -1,9 +1,9 @@
-// === Module 11379: setUserStatus ===
+// === Module 11397: setUserStatus ===
 
-// Module 11379 (setUserStatus)
+// Module 11397 (setUserStatus)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import LastMentionTimestampStore from "LastMentionTimestampStore" /* 7783 */;
-import SelfPresenceStore from "SelfPresenceStore" /* 7974 */;
+import SelfPresenceStore from "SelfPresenceStore" /* 7976 */;
 
 const require = fn;
 let closure_7 = async function _setUserStatus() {
@@ -40,7 +40,7 @@ let closure_7 = async function _setUserStatus() {
       const obj2 = { statusLabel: humanizeStatusResult };
       return intl3.formatToPlainString(value(1114).t.dO2aLi, obj2);
     } else {
-      const statusExpiryParts = value(11380).getStatusExpiryParts(arg1);
+      const statusExpiryParts = value(11398).getStatusExpiryParts(arg1);
       const timeString = statusExpiryParts.timeString;
       if ("today" === statusExpiryParts.kind) {
         const intl2 = value(1114).intl;

@@ -1,10 +1,10 @@
-// === Module 19876: ConjureCollaboratorChatBar ===
+// === Module 15162: ConjureCollaboratorChatBar ===
 
-// Module 19876 (ConjureCollaboratorChatBar)
+// Module 15162 (ConjureCollaboratorChatBar)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
-import conjureAgentHiddenMessages from "conjureAgentHiddenMessages" /* 7985 */;
-import AvatarPile from "AvatarPile" /* 16056 */;
+import conjureAgentHiddenMessages from "conjureAgentHiddenMessages" /* 7987 */;
+import AvatarPile from "AvatarPile" /* 15164 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
@@ -36,7 +36,7 @@ export default function ConjureCollaboratorChatBar(projectId) {
   let substr;
   let mapped;
   const tmp = closure_9();
-  arr = arr(18983)(projectId);
+  arr = arr(15163)(projectId);
   items = [ConjureProjectStore];
   const items1 = [projectId];
   dependencyMap = projectId(504).useStateFromStores(items, () => {
@@ -48,10 +48,10 @@ export default function ConjureCollaboratorChatBar(projectId) {
     return guild_id;
   }, items1);
   let obj = projectId(504);
-  const conjureAgentHiddenMode = projectId(7985).useConjureAgentHiddenMode(projectId);
-  const obj2 = projectId(7985);
-  const conjureAgentHiddenUpsellDismissed = projectId(7985).useConjureAgentHiddenUpsellDismissed();
-  const obj3 = projectId(7985);
+  const conjureAgentHiddenMode = projectId(7987).useConjureAgentHiddenMode(projectId);
+  const obj2 = projectId(7987);
+  const conjureAgentHiddenUpsellDismissed = projectId(7987).useConjureAgentHiddenUpsellDismissed();
+  const obj3 = projectId(7987);
   const items2 = [AccessibilityStore];
   const stateFromStores = projectId(504).useStateFromStores(items2, () => useReducedMotion.useReducedMotion);
   if (0 !== arr.length) {
@@ -61,10 +61,10 @@ export default function ConjureCollaboratorChatBar(projectId) {
         substr = arr.slice(0, 2);
       }
       mapped = arr.map((item) => projectId(closure_2[10]).getName(item));
-      const listSummaryLabel = tmp4(14141).getListSummaryLabel(mapped, arr.length);
+      const listSummaryLabel = tmp4(14159).getListSummaryLabel(mapped, arr.length);
       const intl = tmp4(1114).intl;
       const obj5 = { users: listSummaryLabel };
-      const tmp4Result = tmp4(14141);
+      const tmp4Result = tmp4(14159);
       const intl2 = tmp4(1114).intl;
       const obj6 = {
         users: listSummaryLabel,
@@ -121,7 +121,7 @@ export default function ConjureCollaboratorChatBar(projectId) {
       const intl3 = tmp4(1114).intl;
       obj11.accessibilityLabel = intl3.string(tmp2(4499)["GXR2+3"]);
       const items5 = [closure_7(tmp4(7881).FormSwitch, obj11), ];
-      const obj12 = { style: tmp.closeButton, hitSlop: 8, onPress: tmp4(7985).dismissConjureAgentHiddenUpsell, accessibilityRole: "button", accessibilityLabel: null, testID: "conjure-collaborator-chat-bar-dismiss", children: null };
+      const obj12 = { style: tmp.closeButton, hitSlop: 8, onPress: tmp4(7987).dismissConjureAgentHiddenUpsell, accessibilityRole: "button", accessibilityLabel: null, testID: "conjure-collaborator-chat-bar-dismiss", children: null };
       const intl4 = tmp4(1114).intl;
       obj12.accessibilityLabel = intl4.string(tmp4(1114).t.WAI6xu);
       const obj13 = { size: "xs", color: tmp2(575).colors.ICON_MUTED };

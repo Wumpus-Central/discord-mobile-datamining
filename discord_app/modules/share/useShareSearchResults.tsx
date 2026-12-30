@@ -1,8 +1,8 @@
-// === Module 14363: useShareSearchResults ===
+// === Module 14381: useShareSearchResults ===
 
-// Module 14363 (useShareSearchResults)
-import formatResultsDefault from "formatResults" /* 9226 */;
-import QuickSwitcherActionCreators from "QuickSwitcherActionCreators" /* 14364 */;
+// Module 14381 (useShareSearchResults)
+import formatResultsDefault from "formatResults" /* 9223 */;
+import QuickSwitcherActionCreators from "QuickSwitcherActionCreators" /* 14382 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import GatewayConnectionStore from "GatewayConnectionStore" /* 5981 */;
@@ -10,7 +10,7 @@ import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import FrecencyStore from "FrecencyStore" /* 6333 */;
 
 require = fn;
-const ALLOWED_TYPES = fn(9242).ALLOWED_TYPES;
+const ALLOWED_TYPES = fn(9239).ALLOWED_TYPES;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/share/useShareSearchResults.tsx");
 

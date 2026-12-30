@@ -1,6 +1,6 @@
-// === Module 17992: DisplayNameStylesSheetHeader ===
+// === Module 18051: DisplayNameStylesSheetHeader ===
 
-// Module 17992 (DisplayNameStylesSheetHeader)
+// Module 18051 (DisplayNameStylesSheetHeader)
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import noop from "module_19" /* 19 */;

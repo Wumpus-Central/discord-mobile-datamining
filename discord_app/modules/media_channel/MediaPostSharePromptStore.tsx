@@ -1,10 +1,10 @@
-// === Module 8612: MediaPostSharePromptStore ===
+// === Module 8609: MediaPostSharePromptStore ===
 
-// Module 8612 (MediaPostSharePromptStore)
+// Module 8609 (MediaPostSharePromptStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import useIsFirstMessageInMediaPost from "useIsFirstMessageInMediaPost" /* 8613 */;
+import useIsFirstMessageInMediaPost from "useIsFirstMessageInMediaPost" /* 8610 */;
 import GatedChannelStore from "GatedChannelStore" /* 5303 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5250 */;

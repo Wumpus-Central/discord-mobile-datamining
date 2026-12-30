@@ -1,8 +1,8 @@
-// === Module 15339: OrbCheckoutHooks ===
+// === Module 15415: OrbCheckoutHooks ===
 
-// Module 15339 (OrbCheckoutHooks)
-import CollectiblesProductUtils from "CollectiblesProductUtils" /* 8536 */;
-import useRedeemVirtualCurrency from "useRedeemVirtualCurrency" /* 9758 */;
+// Module 15415 (OrbCheckoutHooks)
+import CollectiblesProductUtils from "CollectiblesProductUtils" /* 8533 */;
+import useRedeemVirtualCurrency from "useRedeemVirtualCurrency" /* 9756 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1392 */;
 import SKUStore from "SKUStore" /* 6795 */;

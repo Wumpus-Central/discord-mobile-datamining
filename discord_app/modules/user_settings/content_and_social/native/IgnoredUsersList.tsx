@@ -1,6 +1,6 @@
-// === Module 17378: IgnoredUsersList ===
+// === Module 17439: IgnoredUsersList ===
 
-// Module 17378 (IgnoredUsersList)
+// Module 17439 (IgnoredUsersList)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
@@ -9,8 +9,8 @@ import Text_Text from "Text/Text" /* 5926 */;
 import TableRowGroup from "TableRowGroup" /* 7114 */;
 import common_SafeAreaView from "common/SafeAreaView" /* 7791 */;
 import useAnalyticsLocations from "useAnalyticsLocations" /* 7835 */;
-import BlockedIllustration from "BlockedIllustration" /* 17368 */;
-import IgnoredUserRowDefault from "IgnoredUserRow" /* 17379 */;
+import BlockedIllustration from "BlockedIllustration" /* 17429 */;
+import IgnoredUserRowDefault from "IgnoredUserRow" /* 17440 */;
 import noop from "module_19" /* 19 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
 

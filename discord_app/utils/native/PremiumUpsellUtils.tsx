@@ -1,6 +1,6 @@
-// === Module 10194: PremiumUpsellUtils ===
+// === Module 10192: PremiumUpsellUtils ===
 
-// Module 10194 (PremiumUpsellUtils)
+// Module 10192 (PremiumUpsellUtils)
 import util from "util" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import PremiumTypeUtils from "PremiumTypeUtils" /* 2117 */;
@@ -11,14 +11,14 @@ import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835
 import ChatInputUtils from "ChatInputUtils" /* 5992 */;
 import FileSizeUtils from "FileSizeUtils" /* 6085 */;
 import UploadLimits from "UploadLimits" /* 6772 */;
-import PremiumFeatureUtils from "PremiumFeatureUtils" /* 10195 */;
-import _modDef10197 from "module_10197" /* 10197 */;
-import PremiumUpsellAlertImages from "PremiumUpsellAlertImages" /* 10198 */;
+import PremiumFeatureUtils from "PremiumFeatureUtils" /* 10193 */;
+import _modDef10195 from "module_10195" /* 10195 */;
+import PremiumUpsellAlertImages from "PremiumUpsellAlertImages" /* 10196 */;
+import _modDef10224 from "module_10224" /* 10224 */;
+import _modDef10225 from "module_10225" /* 10225 */;
 import _modDef10226 from "module_10226" /* 10226 */;
-import _modDef10227 from "module_10227" /* 10227 */;
-import _modDef10228 from "module_10228" /* 10228 */;
-import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10328 */;
-import openPremiumModalDefault from "openPremiumModal" /* 10452 */;
+import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10326 */;
+import openPremiumModalDefault from "openPremiumModal" /* 10450 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1392 */;
 
@@ -230,7 +230,7 @@ export default {
       if (!analyticsLocation(analyticsLocations[18])(initialUpsellKey)) {
         let obj = {
           importer() {
-                return asyncRequireImpl(10298, dependencyMap.paths).then((result) => {
+                return asyncRequireImpl(10296, dependencyMap.paths).then((result) => {
                   closure_0 = result.default;
                   return (arg0) => {
                     const obj = {};
@@ -259,7 +259,7 @@ export default {
 };
 export { getUploadUpsellDescription };
 export function getUpsellItems(stateFromStores) {
-  const obj = { key: constants3.GLOBAL_EMOJI, image: _modDef10197, activeTitle: null, passiveTitle: null, description: null };
+  const obj = { key: constants3.GLOBAL_EMOJI, image: _modDef10195, activeTitle: null, passiveTitle: null, description: null };
   const intl = util.intl;
   obj.activeTitle = intl.string(util.t.gKtr8N);
   const intl2 = util.intl;
@@ -275,7 +275,7 @@ export function getUpsellItems(stateFromStores) {
   const intl6 = util.intl;
   obj2.description = intl6.format(util.t.JxTzzb, {});
   items[1] = obj2;
-  const obj3 = { key: constants3.ANIMATED_AVATAR, image: _modDef10226, activeTitle: null, passiveTitle: null, description: null };
+  const obj3 = { key: constants3.ANIMATED_AVATAR, image: _modDef10224, activeTitle: null, passiveTitle: null, description: null };
   const intl7 = util.intl;
   obj3.activeTitle = intl7.string(util.t["tQh+gF"]);
   const intl8 = util.intl;
@@ -290,7 +290,7 @@ export function getUpsellItems(stateFromStores) {
   obj4.passiveTitle = intl11.string(util.t.tB51W4);
   obj4.description = getUploadUpsellDescription(stateFromStores);
   items[3] = obj4;
-  const obj5 = { key: constants3.BADGE, image: _modDef10227, activeTitle: null, passiveTitle: null, description: null };
+  const obj5 = { key: constants3.BADGE, image: _modDef10225, activeTitle: null, passiveTitle: null, description: null };
   const intl12 = util.intl;
   obj5.activeTitle = intl12.string(util.t["602BK4"]);
   const intl13 = util.intl;
@@ -298,7 +298,7 @@ export function getUpsellItems(stateFromStores) {
   const intl14 = util.intl;
   obj5.description = intl14.format(util.t["p7i+li"], {});
   items[4] = obj5;
-  const obj6 = { key: constants3.APP_ICONS, image: _modDef10228, activeTitle: null, passiveTitle: null, description: null };
+  const obj6 = { key: constants3.APP_ICONS, image: _modDef10226, activeTitle: null, passiveTitle: null, description: null };
   const intl15 = util.intl;
   obj6.activeTitle = intl15.string(util.t["1B1Cyn"]);
   const intl16 = util.intl;

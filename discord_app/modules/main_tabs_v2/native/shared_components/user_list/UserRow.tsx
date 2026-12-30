@@ -1,6 +1,6 @@
-// === Module 10823: UserRow ===
+// === Module 10821: UserRow ===
 
-// Module 10823 (UserRow)
+// Module 10821 (UserRow)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
@@ -13,22 +13,22 @@ import components_Button_Button from "components/Button/Button" /* 5940 */;
 import ToastUtils from "ToastUtils" /* 6116 */;
 import ChatIcon from "ChatIcon" /* 6962 */;
 import CheckmarkLargeIcon from "CheckmarkLargeIcon" /* 7046 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8194 */;
-import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 8197 */;
-import PhoneCallIcon from "PhoneCallIcon" /* 9312 */;
-import FriendSuggestionActionCreatorsDefault from "FriendSuggestionActionCreators" /* 10022 */;
-import BoostGemIcon from "BoostGemIcon" /* 10344 */;
-import PeopleUtilsDefault from "PeopleUtils" /* 10825 */;
-import GameRelationshipActionCreatorsDefault from "GameRelationshipActionCreators" /* 10826 */;
-import ActivityStatusDefault from "ActivityStatus" /* 10830 */;
-import ActionButtonDefault from "ActionButton" /* 10851 */;
-import XLargeIcon from "XLargeIcon" /* 10852 */;
-import CrownIcon from "CrownIcon" /* 10855 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8191 */;
+import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 8194 */;
+import PhoneCallIcon from "PhoneCallIcon" /* 9310 */;
+import FriendSuggestionActionCreatorsDefault from "FriendSuggestionActionCreators" /* 10020 */;
+import BoostGemIcon from "BoostGemIcon" /* 10342 */;
+import PeopleUtilsDefault from "PeopleUtils" /* 10823 */;
+import GameRelationshipActionCreatorsDefault from "GameRelationshipActionCreators" /* 10824 */;
+import ActivityStatusDefault from "ActivityStatus" /* 10828 */;
+import ActionButtonDefault from "ActionButton" /* 10849 */;
+import XLargeIcon from "XLargeIcon" /* 10850 */;
+import CrownIcon from "CrownIcon" /* 10853 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
-import FriendSuggestionStore from "FriendSuggestionStore" /* 10021 */;
+import FriendSuggestionStore from "FriendSuggestionStore" /* 10019 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import PresenceStore from "PresenceStore" /* 5787 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
@@ -197,7 +197,7 @@ function UserRowSubLabel(arg0) {
   }
 }
 const View = fn(17).View;
-const UserRowModes = fn(9225).UserRowModes;
+const UserRowModes = fn(9222).UserRowModes;
 const Constants = fn(1071);
 ({ AbortCodes: map1, RelationshipTypes: closure_14, StatusTypes: closure_15 } = Constants);
 const jsxProd = fn(21);

@@ -1,6 +1,6 @@
-// === Module 20953: AutomodExperiment ===
+// === Module 20979: AutomodExperiment ===
 
-// Module 20953 (AutomodExperiment)
+// Module 20979 (AutomodExperiment)
 import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 

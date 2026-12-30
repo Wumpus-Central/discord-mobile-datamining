@@ -1,6 +1,6 @@
-// === Module 8832: AutocompleteBoundaryUtils ===
+// === Module 8829: AutocompleteBoundaryUtils ===
 
-// Module 8832 (AutocompleteBoundaryUtils)
+// Module 8829 (AutocompleteBoundaryUtils)
 import Constants from "Constants" /* 1071 */;
 import ChannelAutocompleteConstants from "ChannelAutocompleteConstants" /* 6897 */;
 import size from "module_2" /* 2 */;

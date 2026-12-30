@@ -1,6 +1,6 @@
-// === Module 17673: CollectibleSearchCurrencyFilter ===
+// === Module 17732: CollectibleSearchCurrencyFilter ===
 
-// Module 17673 (CollectibleSearchCurrencyFilter)
+// Module 17732 (CollectibleSearchCurrencyFilter)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/CollectibleSearchCurrencyFilter.tsx");

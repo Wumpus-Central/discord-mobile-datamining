@@ -1,6 +1,6 @@
-// === Module 21207: ? ===
+// === Module 21233: ? ===
 
-// Module 21207
+// Module 21233
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/images/native/illustrations/img_bans_empty_darker-2x.png.js");

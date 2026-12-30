@@ -1,9 +1,9 @@
-// === Module 14465: BadgeDirectoryScreen ===
+// === Module 14483: BadgeDirectoryScreen ===
 
-// Module 14465 (BadgeDirectoryScreen)
+// Module 14483 (BadgeDirectoryScreen)
 import nativeDefault from "native" /* 575 */;
 import NavigatorHeader from "NavigatorHeader" /* 7051 */;
-import openBadgeDirectoryScreen from "openBadgeDirectoryScreen" /* 14464 */;
+import openBadgeDirectoryScreen from "openBadgeDirectoryScreen" /* 14482 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1392 */;
 
@@ -77,7 +77,7 @@ export default function BadgeDirectoryScreen(targetUserId) {
         let tmp9Result = jsx(tmp2(7535).Navigator, { screens: memo, initialRouteName, headerStatusBarHeight: 0, headerStyle: null, viewStyle: null });
       } else {
         const obj5 = { screens: memo, initialRouteName, viewStyle: tmp.view };
-        tmp9Result = jsx(tmp2(12707).Modal, { screens: memo, initialRouteName, viewStyle: tmp.view });
+        tmp9Result = jsx(tmp2(12725).Modal, { screens: memo, initialRouteName, viewStyle: tmp.view });
       }
       return tmp9Result;
     }

@@ -1,6 +1,6 @@
-// === Module 15234: ForwardPreviewUtils ===
+// === Module 15310: ForwardPreviewUtils ===
 
-// Module 15234 (ForwardPreviewUtils)
+// Module 15310 (ForwardPreviewUtils)
 import EmbedUtils from "EmbedUtils" /* 6719 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
 

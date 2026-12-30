@@ -1,6 +1,6 @@
-// === Module 17026: getSoundboardSoundURL ===
+// === Module 17089: getSoundboardSoundURL ===
 
-// Module 17026 (getSoundboardSoundURL)
+// Module 17089 (getSoundboardSoundURL)
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

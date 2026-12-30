@@ -1,6 +1,6 @@
-// === Module 15002: GestureContainer ===
+// === Module 15022: GestureContainer ===
 
-// Module 15002 (GestureContainer)
+// Module 15022 (GestureContainer)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1503 */;
@@ -15,8 +15,8 @@ const _modDef1662 = _mod1662;
 
 require = fn;
 const View = fn(17).View;
-const useChannelCallStore = fn(10122).useChannelCallStore;
-const Constants = fn(10129);
+const useChannelCallStore = fn(10120).useChannelCallStore;
+const Constants = fn(10127);
 ({ PAN_GESTURE_FAIL_OFFSET_Y: hasOwnProperty, SWIPE_TO_CHAT_ACTIVE_OFFSET: closure_6 } = Constants);
 const jsx = fn(21).jsx;
 const createStyles = fn(5398);

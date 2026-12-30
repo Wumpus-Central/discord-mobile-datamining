@@ -1,12 +1,12 @@
-// === Module 7932: DismissibleContentUnsafeUtils ===
+// === Module 7934: DismissibleContentUnsafeUtils ===
 
-// Module 7932 (DismissibleContentUnsafeUtils)
+// Module 7934 (DismissibleContentUnsafeUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import Uint8ArrayUtils from "Uint8ArrayUtils" /* 5233 */;
 import DismissibleContentUtils from "DismissibleContentUtils" /* 5235 */;
 import DismissibleContentTypes from "DismissibleContentTypes" /* 5241 */;
-import NewUserDismissibleContentRegistry from "NewUserDismissibleContentRegistry" /* 7933 */;
+import NewUserDismissibleContentRegistry from "NewUserDismissibleContentRegistry" /* 7935 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5768 */;

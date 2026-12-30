@@ -1,11 +1,11 @@
-// === Module 21439: AVErrorStreamViewLowFPS ===
+// === Module 21465: AVErrorStreamViewLowFPS ===
 
-// Module 21439 (AVErrorStreamViewLowFPS)
+// Module 21465 (AVErrorStreamViewLowFPS)
 import StreamQualityUtils from "StreamQualityUtils" /* 5804 */;
 import AVError from "AVError" /* 5812 */;
 import StreamKeyUtils from "StreamKeyUtils" /* 5988 */;
-import AVErrorContext from "AVErrorContext" /* 21437 */;
-import AVErrorUtils from "AVErrorUtils" /* 21440 */;
+import AVErrorContext from "AVErrorContext" /* 21463 */;
+import AVErrorUtils from "AVErrorUtils" /* 21466 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5578 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5987 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;

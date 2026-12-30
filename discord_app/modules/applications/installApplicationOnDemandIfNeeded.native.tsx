@@ -1,6 +1,6 @@
-// === Module 13045: installApplicationOnDemandIfNeeded ===
+// === Module 13063: installApplicationOnDemandIfNeeded ===
 
-// Module 13045 (installApplicationOnDemandIfNeeded)
+// Module 13063 (installApplicationOnDemandIfNeeded)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ApplicationRecord from "ApplicationRecord" /* 2151 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
@@ -106,7 +106,7 @@ let closure_6 = async function _installApplicationOnDemandIfNeeded(arg0) {
           const clientId = arg0;
           closure_1_0(5992).dismissKeyboard();
           let obj = closure_1_0(5992);
-          closure_1_0(12964).openOAuth2Modal({
+          closure_1_0(12982).openOAuth2Modal({
             clientId,
             integrationType,
             scopes,

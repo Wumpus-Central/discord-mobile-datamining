@@ -1,6 +1,6 @@
-// === Module 19191: areGuildsBarFastListStatesEqual ===
+// === Module 19246: areGuildsBarFastListStatesEqual ===
 
-// Module 19191 (areGuildsBarFastListStatesEqual)
+// Module 19246 (areGuildsBarFastListStatesEqual)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/guilds_bar/native/utils/areGuildsBarFastListStatesEqual.tsx");

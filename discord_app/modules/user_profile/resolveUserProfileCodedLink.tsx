@@ -1,12 +1,12 @@
-// === Module 20831: resolveUserProfileCodedLink ===
+// === Module 20857: resolveUserProfileCodedLink ===
 
-// Module 20831 (resolveUserProfileCodedLink)
+// Module 20857 (resolveUserProfileCodedLink)
 import BackoffDefault from "Backoff" /* 559 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import maybeFetchUserProfile from "maybeFetchUserProfile" /* 8998 */;
+import maybeFetchUserProfile from "maybeFetchUserProfile" /* 8995 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
-import UserProfileStore from "UserProfileStore" /* 8029 */;
+import UserProfileStore from "UserProfileStore" /* 8041 */;
 import Dispatcher from "Dispatcher" /* 572 */;
 
 const require = globalThis.__r;

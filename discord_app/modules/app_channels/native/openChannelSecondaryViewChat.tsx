@@ -1,35 +1,86 @@
-// === Module 9311: openChannelSecondaryViewChat ===
+// === Module 9308: openChannelSecondaryViewChat ===
 
-// Module 9311 (openChannelSecondaryViewChat)
+// Module 9308 (openChannelSecondaryViewChat)
 import DispatcherDefault from "Dispatcher" /* 572 */;
+import NavigationRouteUtils from "NavigationRouteUtils" /* 5543 */;
 import RootNavigationRef from "RootNavigationRef" /* 5544 */;
-import MessageManagerDefault from "MessageManager" /* 9248 */;
+import MessageManagerDefault from "MessageManager" /* 9245 */;
 import noop from "module_19" /* 19 */;
+import ChannelStore from "ChannelStore" /* 5250 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const ME = fn(1071).ME;
+function dismissChannelSecondaryViewChat(id) {
+  closure_5(id);
+  const rootNavigationRef = require("RootNavigationRef").getRootNavigationRef();
+  _require = id;
+  const obj = require("RootNavigationRef");
+  const tmp2 = _require;
+  const rootNavigationRef1 = require("RootNavigationRef").getRootNavigationRef();
+  let num = -1;
+  if (null != rootNavigationRef1) {
+    num = -1;
+    if (rootNavigationRef1.isReady()) {
+      const routes = rootNavigationRef1.getRootState().routes;
+      num = routes.findIndex((item) => {
+        const result = NavigationRouteUtils.coerceChannelSecondaryViewChatRoute(item);
+        let channelId;
+        if (result != null) {
+          channelId = result.params.channelId;
+        }
+        return channelId === closure_0;
+      });
+    }
+  }
+  if (null != rootNavigationRef) {
+    if (-1 !== num) {
+      const rootState = rootNavigationRef.getRootState();
+      const obj2 = {};
+      const StackActions = tmp2(1510).StackActions;
+      const merged = Object.assign(StackActions.pop(rootState.routes.length - num));
+      obj2.target = rootState.key;
+      rootNavigationRef.dispatch(obj2);
+    }
+  }
+  const obj3 = require("RootNavigationRef");
+}
+const AppChannelInlineChatStore = fn(9309);
+({ closeAppChannelInlineChat: hasOwnProperty, openAppChannelInlineChat: closure_6 } = AppChannelInlineChatStore);
+const Constants = fn(1071);
+({ ChannelTypes: metroImportDefault, ME: closure_8 } = Constants);
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/app_channels/native/openChannelSecondaryViewChat.tsx");
 
 export default function openChannelSecondaryViewChat(guildId, channelId) {
   let tmp2 = null;
-  if (guildId !== ME) {
+  if (guildId !== closure_8) {
     tmp2 = guildId;
   }
   const messages = MessageManagerDefault.fetchMessages({ guildId: tmp2, channelId });
   _require = guildId;
   importDefault = channelId;
+  let basicChannel = ChannelStore.getBasicChannel(channelId);
+  if (basicChannel == null) {
+    basicChannel = ChannelStore.getChannel(channelId);
+  }
+  let type;
+  if (basicChannel != null) {
+    type = basicChannel.type;
+  }
+  if (type === constants.GUILD_APP) {
+    closure_6(channelId);
+  } else {
+    const result = require("RootNavigationRef").runWhenRootNavigationReady(() => {
+      const rootNavigationRef = RootNavigationRef.getRootNavigationRef();
+      if (rootNavigationRef != null) {
+        const obj2 = { guildId, channelId };
+        rootNavigationRef.navigate("channel-secondary-view-chat", obj2, { pop: true });
+      }
+    });
+    const obj4 = require("RootNavigationRef");
+  }
   let obj2 = { guildId: tmp2, channelId };
-  const result = require("RootNavigationRef").runWhenRootNavigationReady(() => {
-    const rootNavigationRef = RootNavigationRef.getRootNavigationRef();
-    if (rootNavigationRef != null) {
-      const obj2 = { guildId, channelId };
-      rootNavigationRef.navigate("channel-secondary-view-chat", obj2, { pop: true });
-    }
-  });
-  const obj3 = require("RootNavigationRef");
 };
 export function getChannelSecondaryViewChatIndex(channelId) {
   _require = channelId;
@@ -40,8 +91,8 @@ export function getChannelSecondaryViewChatIndex(channelId) {
     if (rootNavigationRef.isReady()) {
       const routes = rootNavigationRef.getRootState().routes;
       num = routes.findIndex((item) => {
-        const result = handleFrameDeepLinkQueued(dependencyMap[3]).coerceChannelSecondaryViewChatRoute(item);
-        channelId = undefined;
+        const result = NavigationRouteUtils.coerceChannelSecondaryViewChatRoute(item);
+        let channelId;
         if (result != null) {
           channelId = result.params.channelId;
         }
@@ -54,84 +105,35 @@ export function getChannelSecondaryViewChatIndex(channelId) {
 export function presentChannelSecondaryViewChat(guildId, channelId) {
   _require = guildId;
   closure_1 = channelId;
-  const result = require("RootNavigationRef").runWhenRootNavigationReady(() => {
-    const rootNavigationRef = RootNavigationRef.getRootNavigationRef();
-    if (rootNavigationRef != null) {
-      const obj2 = { guildId, channelId };
-      rootNavigationRef.navigate("channel-secondary-view-chat", obj2, { pop: true });
-    }
-  });
-}
-export function dismissChannelSecondaryViewChat(id) {
-  const rootNavigationRef = require("RootNavigationRef").getRootNavigationRef();
-  _require = id;
-  const obj = require("RootNavigationRef");
-  const tmp = _require;
-  const rootNavigationRef1 = require("RootNavigationRef").getRootNavigationRef();
-  let num = -1;
-  if (null != rootNavigationRef1) {
-    num = -1;
-    if (rootNavigationRef1.isReady()) {
-      const routes = rootNavigationRef1.getRootState().routes;
-      num = routes.findIndex((item) => {
-        const result = handleFrameDeepLinkQueued(dependencyMap[3]).coerceChannelSecondaryViewChatRoute(item);
-        channelId = undefined;
-        if (result != null) {
-          channelId = result.params.channelId;
-        }
-        return channelId === closure_0;
-      });
-    }
+  let basicChannel = ChannelStore.getBasicChannel(channelId);
+  if (basicChannel == null) {
+    basicChannel = ChannelStore.getChannel(channelId);
   }
-  if (null != rootNavigationRef) {
-    if (-1 !== num) {
-      const rootState = rootNavigationRef.getRootState();
-      const obj2 = {};
-      const StackActions = tmp(1510).StackActions;
-      const merged = Object.assign(StackActions.pop(rootState.routes.length - num));
-      obj2.target = rootState.key;
-      rootNavigationRef.dispatch(obj2);
-    }
+  let type;
+  if (basicChannel != null) {
+    type = basicChannel.type;
   }
-  const obj3 = require("RootNavigationRef");
+  if (type === constants.GUILD_APP) {
+    closure_6(channelId);
+  } else {
+    const result = require("RootNavigationRef").runWhenRootNavigationReady(() => {
+      const rootNavigationRef = RootNavigationRef.getRootNavigationRef();
+      if (rootNavigationRef != null) {
+        const obj2 = { guildId, channelId };
+        rootNavigationRef.navigate("channel-secondary-view-chat", obj2, { pop: true });
+      }
+    });
+    const obj2 = require("RootNavigationRef");
+  }
 }
+export { dismissChannelSecondaryViewChat };
 export function useDismissChannelSecondaryViewChatOnFrameDeepLink(channelId) {
   closure_0 = channelId;
   items = [channelId];
   const effect = noop.useEffect(() => {
     function handleFrameDeepLinkQueued(channelId) {
       if (channelId.channelId === handleFrameDeepLinkQueued) {
-        const rootNavigationRef = handleFrameDeepLinkQueued(5544).getRootNavigationRef();
-        handleFrameDeepLinkQueued = tmp;
-        const obj2 = handleFrameDeepLinkQueued(5544);
-        const tmp6 = handleFrameDeepLinkQueued;
-        const rootNavigationRef1 = handleFrameDeepLinkQueued(5544).getRootNavigationRef();
-        let num = -1;
-        if (null != rootNavigationRef1) {
-          num = -1;
-          if (rootNavigationRef1.isReady()) {
-            const routes = rootNavigationRef1.getRootState().routes;
-            num = routes.findIndex((item) => {
-              const result = handleFrameDeepLinkQueued(dependencyMap[3]).coerceChannelSecondaryViewChatRoute(item);
-              channelId = undefined;
-              if (result != null) {
-                channelId = result.params.channelId;
-              }
-              return channelId === closure_0;
-            });
-          }
-        }
-        if (null != rootNavigationRef) {
-          if (-1 !== num) {
-            const rootState = rootNavigationRef.getRootState();
-            const obj = {};
-            const StackActions = tmp6(1510).StackActions;
-            const merged = Object.assign(StackActions.pop(rootState.routes.length - num));
-            obj.target = rootState.key;
-            rootNavigationRef.dispatch(obj);
-          }
-        }
-        const obj4 = handleFrameDeepLinkQueued(5544);
+        dismissChannelSecondaryViewChat(tmp);
       }
     }
     if (null != handleFrameDeepLinkQueued) {

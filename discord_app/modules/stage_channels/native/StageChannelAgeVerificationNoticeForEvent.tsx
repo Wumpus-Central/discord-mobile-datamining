@@ -1,6 +1,6 @@
-// === Module 9447: StageChannelAgeVerificationNoticeForEvent ===
+// === Module 9445: StageChannelAgeVerificationNoticeForEvent ===
 
-// Module 9447 (StageChannelAgeVerificationNoticeForEvent)
+// Module 9445 (StageChannelAgeVerificationNoticeForEvent)
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import useStageSpeakingForCurrentUser from "useStageSpeakingForCurrentUser" /* 6249 */;
@@ -43,7 +43,7 @@ function StageChannelAgeVerificationNoticeWrapper(onConfirmPress) {
             color: "text-default",
             style: contentText.linkText,
             onPress() {
-              const obj = contentText(8210);
+              const obj = contentText(8207);
               const result = obj.showAgeVerificationGetStartedModal({ entryPoint: onConfirmPress(6063).AgeVerificationModalEntryPoint.START_STAGE_PROMPT });
               if (closure_1_0 != null) {
                 closure_1_0();
@@ -60,7 +60,7 @@ function StageChannelAgeVerificationNoticeWrapper(onConfirmPress) {
     if (isVerifiedTeen) {
       let WarningIcon = Text(6139).CircleInformationIcon;
     } else {
-      WarningIcon = Text(8274).WarningIcon;
+      WarningIcon = Text(8271).WarningIcon;
     }
     const obj5 = { size: "refresh_sm", color: contentText(575).colors.TEXT_DEFAULT, style: contentText.icon };
     items = [closure_5(WarningIcon, obj5), ];
@@ -79,7 +79,7 @@ function StageChannelAgeVerificationNoticeWrapper(onConfirmPress) {
       str = "info";
     }
     obj7 = { type: str, message: formatResult, role: "status" };
-    return closure_5(Text(8273).InlineNotice, obj7);
+    return closure_5(Text(8270).InlineNotice, obj7);
   }
   let obj = onConfirmPress(6053);
 }

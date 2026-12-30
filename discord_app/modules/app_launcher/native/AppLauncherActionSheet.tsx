@@ -1,14 +1,14 @@
-// === Module 19640: AppLauncherActionSheet ===
+// === Module 19678: AppLauncherActionSheet ===
 
-// Module 19640 (AppLauncherActionSheet)
+// Module 19678 (AppLauncherActionSheet)
 import _mod1662 from "module_1662" /* 1662 */;
 import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7819 */;
 import ActionSheetContextDefault from "ActionSheetContext" /* 7822 */;
-import AppLauncherTypes from "AppLauncherTypes" /* 11206 */;
-import AppLauncherContext from "AppLauncherContext" /* 12786 */;
-import useDefaultAppLauncherWidth from "useDefaultAppLauncherWidth" /* 12787 */;
-import AppLauncherNavigatorDefault from "AppLauncherNavigator" /* 13616 */;
-import getAppDMApplication from "getAppDMApplication" /* 13737 */;
+import AppLauncherTypes from "AppLauncherTypes" /* 11225 */;
+import AppLauncherContext from "AppLauncherContext" /* 12804 */;
+import useDefaultAppLauncherWidth from "useDefaultAppLauncherWidth" /* 12805 */;
+import AppLauncherNavigatorDefault from "AppLauncherNavigator" /* 13634 */;
+import getAppDMApplication from "getAppDMApplication" /* 13755 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

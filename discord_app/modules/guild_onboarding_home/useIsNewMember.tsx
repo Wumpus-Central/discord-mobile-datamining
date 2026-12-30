@@ -1,6 +1,6 @@
-// === Module 7939: useIsNewMember ===
+// === Module 7941: useIsNewMember ===
 
-// Module 7939 (useIsNewMember)
+// Module 7941 (useIsNewMember)
 import DurationsDefault from "Durations" /* 1088 */;
 import FlagUtils from "FlagUtils" /* 1410 */;
 import ImpersonateStore from "ImpersonateStore" /* 5304 */;

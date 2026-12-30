@@ -1,8 +1,8 @@
-// === Module 14274: components/JoinServer ===
+// === Module 14292: components/JoinServer ===
 
-// Module 14274 (components/JoinServer)
+// Module 14292 (components/JoinServer)
 import NavigatorHeader from "NavigatorHeader" /* 7051 */;
-import InstantInviteActionCreatorsDefault from "InstantInviteActionCreators" /* 8165 */;
+import InstantInviteActionCreatorsDefault from "InstantInviteActionCreators" /* 8162 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

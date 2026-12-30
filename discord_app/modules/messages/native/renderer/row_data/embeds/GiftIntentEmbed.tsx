@@ -1,15 +1,15 @@
-// === Module 8826: GiftIntentEmbed ===
+// === Module 8823: GiftIntentEmbed ===
 
-// Module 8826 (GiftIntentEmbed)
+// Module 8823 (GiftIntentEmbed)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import UserUtilsDefault from "UserUtils" /* 5599 */;
 import _modDef6124 from "module_6124" /* 6124 */;
-import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8623 */;
-import PremiumGiftingUtils from "PremiumGiftingUtils" /* 8830 */;
-import _modDef8836 from "module_8836" /* 8836 */;
-import _modDef8837 from "module_8837" /* 8837 */;
-import PremiumGiftingIntentStore from "PremiumGiftingIntentStore" /* 8827 */;
+import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8620 */;
+import PremiumGiftingUtils from "PremiumGiftingUtils" /* 8827 */;
+import _modDef8833 from "module_8833" /* 8833 */;
+import _modDef8834 from "module_8834" /* 8834 */;
+import PremiumGiftingIntentStore from "PremiumGiftingIntentStore" /* 8824 */;
 import UserStore from "UserStore" /* 1392 */;
 
 require = fn;
@@ -68,8 +68,8 @@ export function createGiftIntentEmbed(message, theme) {
         obj9.subHeaderIconUrl = renderer_EmbedUtils.getAssetUriForEmbed(_modDef6124);
         const intl3 = util.intl;
         obj9.primaryCtaLabel = intl3.string(util.t.ilhtIa);
-        obj9.primaryCtaIconUrl = renderer_EmbedUtils.getAssetUriForEmbed(_modDef8836);
-        obj9.secondaryCtaIconUrl = renderer_EmbedUtils.getAssetUriForEmbed(_modDef8837);
+        obj9.primaryCtaIconUrl = renderer_EmbedUtils.getAssetUriForEmbed(_modDef8833);
+        obj9.secondaryCtaIconUrl = renderer_EmbedUtils.getAssetUriForEmbed(_modDef8834);
         const intl4 = util.intl;
         obj9.secondaryCtaAccessibilityLabel = intl4.string(util.t.I5gL2H);
         return obj9;

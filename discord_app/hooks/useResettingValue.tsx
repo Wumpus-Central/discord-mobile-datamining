@@ -1,6 +1,6 @@
-// === Module 14708: useResettingValue ===
+// === Module 14726: useResettingValue ===
 
-// Module 14708 (useResettingValue)
+// Module 14726 (useResettingValue)
 import useInitialValueDefault from "useInitialValue" /* 6885 */;
 import _slicedToArray from "module_32" /* 32 */;
 

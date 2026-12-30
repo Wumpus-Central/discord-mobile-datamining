@@ -1,6 +1,6 @@
-// === Module 15628: SocialSdkGameResolver ===
+// === Module 15705: SocialSdkGameResolver ===
 
-// Module 15628 (SocialSdkGameResolver)
+// Module 15705 (SocialSdkGameResolver)
 import DetectableGameStore from "DetectableGameStore" /* 2168 */;
 
 const SdkCanonicalGameResolutionType = { UNRESOLVED: 0, [0]: "UNRESOLVED", MATCHES_DETECTED: 1, [1]: "MATCHES_DETECTED", DIFFERS: 2, [2]: "DIFFERS" };

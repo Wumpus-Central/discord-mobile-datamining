@@ -1,6 +1,6 @@
-// === Module 15725: MessageSurveyActions ===
+// === Module 15802: MessageSurveyActions ===
 
-// Module 15725 (MessageSurveyActions)
+// Module 15802 (MessageSurveyActions)
 import SurveyActionTypes from "SurveyActionTypes" /* 5778 */;
 import size from "module_2" /* 2 */;
 

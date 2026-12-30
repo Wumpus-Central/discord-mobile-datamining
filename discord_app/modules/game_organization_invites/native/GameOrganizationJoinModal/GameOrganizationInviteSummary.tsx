@@ -1,16 +1,16 @@
-// === Module 12868: GameOrganizationInviteSummary ===
+// === Module 12886: GameOrganizationInviteSummary ===
 
-// Module 12868 (GameOrganizationInviteSummary)
+// Module 12886 (GameOrganizationInviteSummary)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import _modDef2769 from "module_2769" /* 2769 */;
 import Stack_Stack from "Stack/Stack" /* 5925 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import GroupIcon from "GroupIcon" /* 6980 */;
-import useGameOrganizationGameDefault from "useGameOrganizationGame" /* 12752 */;
-import getGameOrganizationGameDisplay from "getGameOrganizationGameDisplay" /* 12753 */;
-import GameOrganizationIconDefault from "GameOrganizationIcon" /* 12756 */;
-import useGameOrganizationApplicationConfigDefault from "useGameOrganizationApplicationConfig" /* 12861 */;
+import useGameOrganizationGameDefault from "useGameOrganizationGame" /* 12770 */;
+import getGameOrganizationGameDisplay from "getGameOrganizationGameDisplay" /* 12771 */;
+import GameOrganizationIconDefault from "GameOrganizationIcon" /* 12774 */;
+import useGameOrganizationApplicationConfigDefault from "useGameOrganizationApplicationConfig" /* 12879 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

@@ -1,6 +1,6 @@
-// === Module 17255: SettingRenderer ===
+// === Module 17316: SettingRenderer ===
 
-// Module 17255 (SettingRenderer)
+// Module 17316 (SettingRenderer)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import KeyboardManagerUtils from "KeyboardManagerUtils" /* 2027 */;
@@ -17,17 +17,17 @@ import TableRadioRow from "TableRadioRow" /* 7115 */;
 import ClipboardUtils from "ClipboardUtils" /* 7869 */;
 import TableSwitchRow from "TableSwitchRow" /* 7880 */;
 import FormSwitch from "FormSwitch" /* 7881 */;
-import ClydeIcon from "ClydeIcon" /* 10768 */;
-import VolumeSliderDefault from "VolumeSlider" /* 14939 */;
-import SettingRendererUtils from "SettingRendererUtils" /* 17256 */;
-import useHighlightSettingItem from "useHighlightSettingItem" /* 17258 */;
-import SettingListItemHighlightDefault from "SettingListItemHighlight" /* 17259 */;
-import Tracking from "Tracking" /* 17260 */;
+import ClydeIcon from "ClydeIcon" /* 10766 */;
+import VolumeSliderDefault from "VolumeSlider" /* 14959 */;
+import SettingRendererUtils from "SettingRendererUtils" /* 17317 */;
+import useHighlightSettingItem from "useHighlightSettingItem" /* 17319 */;
+import SettingListItemHighlightDefault from "SettingListItemHighlight" /* 17320 */;
+import Tracking from "Tracking" /* 17321 */;
 import _slicedToArray from "module_32" /* 32 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import noop from "module_19" /* 19 */;
 import LocaleStore from "LocaleStore" /* 2199 */;
-import UserSettingSearchStore from "UserSettingSearchStore" /* 17254 */;
+import UserSettingSearchStore from "UserSettingSearchStore" /* 17315 */;
 import GuildStore from "GuildStore" /* 5262 */;
 
 const GuildIconDefault = GuildIcon;
@@ -208,7 +208,7 @@ function SettingSearchResultPlaceholder(arg0) {
 let closure_3 = ["onChangeEnd", "step", "startIcon", "endIcon", "minValue", "maxValue", "valueLabel", "defaultValue", "onChange"];
 let closure_4 = ["settingData"];
 const View = fn(17).View;
-const SettingRendererConstants = fn(12394);
+const SettingRendererConstants = fn(12412);
 ({ GUILD_SELECT_ALL_SERVERS_OPTION_ID: closure_12, NodeType: map1 } = SettingRendererConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_14, Fragment: closure_15, jsxs: closure_16 } = jsxProd);
@@ -499,8 +499,8 @@ let closure_26 = noop.memo(function StaticSetting(arg0) {
   ({ variant, useTrailing, useIsDisabled, useDescription, start, end, IconComponent } = arg0);
   let trailing;
   ({ setting, useTitle } = arg0);
-  let highlightSettingItem = trailing(17258).useHighlightSettingItem(setting);
-  let obj = trailing(17258);
+  let highlightSettingItem = trailing(17319).useHighlightSettingItem(setting);
+  let obj = trailing(17319);
   items = [LocaleStore];
   const stateFromStores = trailing(504).useStateFromStores(items, () => callback.locale);
   trailing = undefined;

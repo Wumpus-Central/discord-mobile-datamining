@@ -1,9 +1,9 @@
-// === Module 11205: AppLauncherStore ===
+// === Module 11224: AppLauncherStore ===
 
-// Module 11205 (AppLauncherStore)
+// Module 11224 (AppLauncherStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import AppLauncherTypes from "AppLauncherTypes" /* 11206 */;
+import AppLauncherTypes from "AppLauncherTypes" /* 11225 */;
 
 require = fn;
 function handleDismissWithDismissed() {
@@ -28,7 +28,7 @@ function handleSetActiveCommand() {
   obj.initialState = undefined;
   obj.activeChannelId = null;
 }
-const obj = { show: false, entrypoint: fn(11206).AppLauncherEntrypoint.NONE, lastShownEntrypoint: fn(11206).AppLauncherEntrypoint.NONE, activeViewType: null, activeChannelId: null, closeReason: fn(11206).AppLauncherCloseReason.DISMISSED, initialState: "round" };
+const obj = { show: false, entrypoint: fn(11225).AppLauncherEntrypoint.NONE, lastShownEntrypoint: fn(11225).AppLauncherEntrypoint.NONE, activeViewType: null, activeChannelId: null, closeReason: fn(11225).AppLauncherCloseReason.DISMISSED, initialState: "d" };
 const Store = initializeDefault.Store;
 class AppLauncherStore extends Store {
 }

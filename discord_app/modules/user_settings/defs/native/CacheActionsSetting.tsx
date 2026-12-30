@@ -1,6 +1,6 @@
-// === Module 18234: CacheActionsSetting ===
+// === Module 18293: CacheActionsSetting ===
 
-// Module 18234 (CacheActionsSetting)
+// Module 18293 (CacheActionsSetting)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1114 */;
 import UserSettings from "UserSettings" /* 5226 */;
@@ -13,12 +13,12 @@ import TableRow from "TableRow" /* 7023 */;
 import TableRowGroup from "TableRowGroup" /* 7114 */;
 import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7818 */;
 import ActionSheet from "ActionSheet" /* 7877 */;
-import FileIcon from "FileIcon" /* 11189 */;
-import FileUpIcon from "FileUpIcon" /* 12999 */;
-import CacheActionsDiskUsageSection from "CacheActionsDiskUsageSection" /* 18235 */;
-import DiskUsageManagerDefault from "DiskUsageManager" /* 18236 */;
-import CacheActionCreators from "CacheActionCreators" /* 18239 */;
-import FileWarningIcon from "FileWarningIcon" /* 18240 */;
+import FileIcon from "FileIcon" /* 11208 */;
+import FileUpIcon from "FileUpIcon" /* 13017 */;
+import CacheActionsDiskUsageSection from "CacheActionsDiskUsageSection" /* 18294 */;
+import DiskUsageManagerDefault from "DiskUsageManager" /* 18295 */;
+import CacheActionCreators from "CacheActionCreators" /* 18298 */;
+import FileWarningIcon from "FileWarningIcon" /* 18299 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import GatewayConnectionStore from "GatewayConnectionStore" /* 5981 */;
@@ -193,14 +193,14 @@ const useState = fn(19).useState;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
 CacheActionsActionSheet = "CacheActionsActionSheet";
-const SettingBuilders = fn(12393);
+const SettingBuilders = fn(12411);
 const pressable = SettingBuilders.createPressable({
   useTitle: function useCacheActionsTitle() {
     const intl = util.intl;
     return intl.string(util.t.ZVZVwR);
   },
   parent: null,
-  IconComponent: fn(18240).FileWarningIcon,
+  IconComponent: fn(18299).FileWarningIcon,
   onPress: function handleCacheActionsPress() {
     ActionSheetActionCreatorsDefault.openLazy(Promise.resolve({ default: CacheActionsActionSheet }), CacheActionsActionSheet);
   },

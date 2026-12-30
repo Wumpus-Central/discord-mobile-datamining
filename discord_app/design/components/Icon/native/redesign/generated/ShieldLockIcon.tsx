@@ -1,9 +1,9 @@
-// === Module 15141: ShieldLockIcon ===
+// === Module 15214: ShieldLockIcon ===
 
-// Module 15141 (ShieldLockIcon)
+// Module 15214 (ShieldLockIcon)
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage from "BaseIconImage" /* 6121 */;
-import _mod15142 from "module_15142" /* 15142 */;
+import _mod15215 from "module_15215" /* 15215 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function ShieldLockIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod15142, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod15215, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

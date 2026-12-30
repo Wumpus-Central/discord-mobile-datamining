@@ -1,8 +1,8 @@
-// === Module 13556: ChatInputNativeCommands ===
+// === Module 13574: ChatInputNativeCommands ===
 
-// Module 13556 (ChatInputNativeCommands)
-import createNonce from "createNonce" /* 11026 */;
-import ChatInputNativeComponent from "ChatInputNativeComponent" /* 13557 */;
+// Module 13574 (ChatInputNativeCommands)
+import createNonce from "createNonce" /* 11024 */;
+import ChatInputNativeComponent from "ChatInputNativeComponent" /* 13575 */;
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("modules/chat_input/native/ChatInputNativeCommands.tsx");

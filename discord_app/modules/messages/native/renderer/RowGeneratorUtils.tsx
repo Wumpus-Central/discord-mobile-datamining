@@ -1,11 +1,11 @@
-// === Module 8858: RowGeneratorUtils ===
+// === Module 8855: RowGeneratorUtils ===
 
-// Module 8858 (RowGeneratorUtils)
+// Module 8855 (RowGeneratorUtils)
 import nativeDefault from "native" /* 575 */;
 import utils_ImageUtilsDefault from "utils/ImageUtils" /* 1502 */;
 import ColorUtils from "ColorUtils" /* 5395 */;
 import MessageRecordUtils from "MessageRecordUtils" /* 6336 */;
-import GuildOfficialMessageUtils from "GuildOfficialMessageUtils" /* 7945 */;
+import GuildOfficialMessageUtils from "GuildOfficialMessageUtils" /* 7947 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildStore from "GuildStore" /* 5262 */;
@@ -13,7 +13,7 @@ import GuildStore from "GuildStore" /* 5262 */;
 require = fn;
 const MessageConstants = fn(5403);
 ({ DEFAULT_GUILD_OFFICIAL_COLOR: closure_6, GUILD_OFFICIAL_HIGHLIGHT_ALPHA_COLOR: metroImportDefault } = MessageConstants);
-const SwipeActionsType = fn(8592).SwipeActionsType;
+const SwipeActionsType = fn(8589).SwipeActionsType;
 const Constants = fn(1071);
 ({ MessageFlags: closure_9, MessageTypes: closure_10 } = Constants);
 let createStyles = fn(5398);

@@ -1,7 +1,7 @@
-// === Module 11192: openConjureNativeImages ===
+// === Module 11211: openConjureNativeImages ===
 
-// Module 11192 (openConjureNativeImages)
-import conjureAttachmentRequests from "conjureAttachmentRequests" /* 11187 */;
+// Module 11211 (openConjureNativeImages)
+import conjureAttachmentRequests from "conjureAttachmentRequests" /* 11206 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;

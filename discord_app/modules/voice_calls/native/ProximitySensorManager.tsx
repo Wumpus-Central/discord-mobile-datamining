@@ -1,9 +1,9 @@
-// === Module 20871: ProximitySensorManager ===
+// === Module 20897: ProximitySensorManager ===
 
-// Module 20871 (ProximitySensorManager)
+// Module 20897 (ProximitySensorManager)
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import VoiceCallTypes from "VoiceCallTypes" /* 5620 */;
-import NativeProximitySensorManagerModuleDefault from "NativeProximitySensorManagerModule" /* 20872 */;
+import NativeProximitySensorManagerModuleDefault from "NativeProximitySensorManagerModule" /* 20898 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5249 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5987 */;
 import RTCConnectionStore from "RTCConnectionStore" /* 5595 */;

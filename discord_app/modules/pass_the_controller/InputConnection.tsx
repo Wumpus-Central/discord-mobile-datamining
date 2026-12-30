@@ -1,9 +1,9 @@
-// === Module 16070: InputConnection ===
+// === Module 16134: InputConnection ===
 
-// Module 16070 (InputConnection)
+// Module 16134 (InputConnection)
 import LoggerDefault from "Logger" /* 3 */;
-import DatagramEvent from "DatagramEvent" /* 16073 */;
-import InputEvent from "InputEvent" /* 16077 */;
+import DatagramEvent from "DatagramEvent" /* 16137 */;
+import InputEvent from "InputEvent" /* 16141 */;
 import TypedEventEmitter from "TypedEventEmitter" /* 5627 */;
 
 require = fn;

@@ -1,7 +1,7 @@
-// === Module 11563: CreatorRevenueButton ===
+// === Module 11581: CreatorRevenueButton ===
 
-// Module 11563 (CreatorRevenueButton)
-import ShinyButtonDefault from "ShinyButton" /* 11564 */;
+// Module 11581 (CreatorRevenueButton)
+import ShinyButtonDefault from "ShinyButton" /* 11582 */;
 import noop from "module_19" /* 19 */;
 
 const jsx = fn(21).jsx;

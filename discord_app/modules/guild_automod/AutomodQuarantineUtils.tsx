@@ -1,12 +1,12 @@
-// === Module 13113: AutomodQuarantineUtils ===
+// === Module 13131: AutomodQuarantineUtils ===
 
-// Module 13113 (AutomodQuarantineUtils)
+// Module 13131 (AutomodQuarantineUtils)
 import util from "util" /* 1114 */;
 import AutomodPermissionUtils from "AutomodPermissionUtils" /* 5336 */;
-import openUserSettings2 from "openUserSettings" /* 8444 */;
-import GuildIdentityActionCreators from "GuildIdentityActionCreators" /* 10647 */;
+import openUserSettings2 from "openUserSettings" /* 8441 */;
+import GuildIdentityActionCreators from "GuildIdentityActionCreators" /* 10645 */;
 import noop from "module_19" /* 19 */;
-import ProfileCustomizationNavigationStore from "ProfileCustomizationNavigationStore" /* 10646 */;
+import ProfileCustomizationNavigationStore from "ProfileCustomizationNavigationStore" /* 10644 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
 import GuildStore from "GuildStore" /* 5262 */;
@@ -45,7 +45,7 @@ export function useGuildAutomodProfileQuarantineErrors(id) {
     if (closure_0 == null) {
       guildId = SelectedGuildStore.getGuildId();
     }
-    const obj = { nick: "getCurrentUser", bio: "fileBytes" };
+    const obj = { nick: "channelId", bio: "guildId" };
     let guild = GuildStore.getGuild(guildId);
     if (null != guild) {
       if (null != guildId) {

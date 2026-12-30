@@ -1,6 +1,6 @@
-// === Module 12603: ExecutedApplicationCommandPopout ===
+// === Module 12621: ExecutedApplicationCommandPopout ===
 
-// Module 12603 (ExecutedApplicationCommandPopout)
+// Module 12621 (ExecutedApplicationCommandPopout)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
 import utils_AvatarUtils from "utils/AvatarUtils" /* 1421 */;
@@ -13,9 +13,9 @@ import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 59
 import useChannelName from "useChannelName" /* 6023 */;
 import ToastUtils from "ToastUtils" /* 6116 */;
 import FastImageDefault from "FastImage" /* 6122 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8488 */;
-import InteractionActionCreatorsAll from "InteractionActionCreators" /* 8869 */;
-import NativeCommandClipboardModuleDefault from "NativeCommandClipboardModule" /* 12604 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8485 */;
+import InteractionActionCreatorsAll from "InteractionActionCreators" /* 8866 */;
+import NativeCommandClipboardModuleDefault from "NativeCommandClipboardModule" /* 12622 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
@@ -24,7 +24,7 @@ import GuildStore from "GuildStore" /* 5262 */;
 import MessageStore from "MessageStore" /* 6334 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
 import UserStore from "UserStore" /* 1392 */;
-import ApplicationCommandIndexStore from "ApplicationCommandIndexStore" /* 10168 */;
+import ApplicationCommandIndexStore from "ApplicationCommandIndexStore" /* 10166 */;
 
 require = fn;
 function getCommandOptionComponents(option) {

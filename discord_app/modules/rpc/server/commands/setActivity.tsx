@@ -1,11 +1,11 @@
-// === Module 16963: setActivity ===
+// === Module 17026: setActivity ===
 
-// Module 16963 (setActivity)
+// Module 17026 (setActivity)
 import _slicedToArray from "module_32" /* 32 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
-import ConjureBuilderPreviewStore from "ConjureBuilderPreviewStore" /* 12157 */;
+import ConjureBuilderPreviewStore from "ConjureBuilderPreviewStore" /* 12175 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
 
 const require = fn;
@@ -20,7 +20,7 @@ let closure_15 = ["1402418171662569542"];
 let items = [, , ];
 ({ IPC: arr[0], WEBSOCKET: arr[1], POST_MESSAGE: arr[2] } = TransportTypes);
 let obj = {};
-const CONTEXT_MENU_ICON_NAMES = fn(16922);
+const CONTEXT_MENU_ICON_NAMES = fn(16985);
 let obj3 = { scope: null, handler: null };
 let obj4 = {};
 let items1 = [fn(6043).OAuth2Scopes.RPC, fn(6043).OAuth2Scopes.RPC_ACTIVITIES_WRITE, RPC_LOCAL_SCOPE, RPC_EMBEDDED_APP_SCOPE];
@@ -90,7 +90,7 @@ obj3.handler = function handler(isSocketConnected) {
             }
             let result = null;
             if (tmp41) {
-              let tmp300Result = tmp300(12160);
+              let tmp300Result = tmp300(12178);
               result = tmp300Result.validateEmbeddedAppFrameOnAnySurface(user);
             }
             if (closure_1_16.includes(user.transport)) {
@@ -100,7 +100,7 @@ obj3.handler = function handler(isSocketConnected) {
                   let tmp281 = new.target;
                   let tmp282 = new.target;
                   let str6 = "nonzero pid required";
-                  let tmp284 = new result1(7963)(obj4, "nonzero pid required");
+                  let tmp284 = new result1(7965)(obj4, "nonzero pid required");
                   throw tmp284;
                 }
               }
@@ -115,7 +115,7 @@ obj3.handler = function handler(isSocketConnected) {
               if (result == null) {
                 result1 = null;
                 if (user.transport === PRIVATE.POST_MESSAGE) {
-                  let tmp300Result4 = tmp300(12160);
+                  let tmp300Result4 = tmp300(12178);
                   result1 = tmp300Result4.tryValidateEmbeddedAppFrame(user);
                 }
               }
@@ -127,8 +127,8 @@ obj3.handler = function handler(isSocketConnected) {
               dependencyMap = frame;
               if (frame == null) {
                 let tmp74 = null;
-                if (result1(7957)(user)) {
-                  tmp74 = result1(7956)(user);
+                if (result1(7959)(user)) {
+                  tmp74 = result1(7958)(user);
                 }
                 dependencyMap = tmp74;
               }
@@ -183,7 +183,7 @@ obj3.handler = function handler(isSocketConnected) {
                 c19 = 3;
               } else {
                 let obj7 = {};
-                let tmp305 = result1(16958)(tmp69);
+                let tmp305 = result1(17021)(tmp69);
                 if (null != tmp305) {
                   obj7.channel_id = tmp305;
                 }
@@ -206,7 +206,7 @@ obj3.handler = function handler(isSocketConnected) {
                 closure_142_4 = obj10;
                 obj10.application_id = id1;
                 let tmp93 = user.transport === PRIVATE.POST_MESSAGE;
-                let ActivityGamePlatforms = tmp300(8113).ActivityGamePlatforms;
+                let ActivityGamePlatforms = tmp300(8110).ActivityGamePlatforms;
                 obj10.platform = tmp93 ? ActivityGamePlatforms.EMBEDDED : ActivityGamePlatforms.DESKTOP;
                 _undefined2 = id1;
                 if (id1 == null) {
@@ -230,10 +230,10 @@ obj3.handler = function handler(isSocketConnected) {
                 if (obj10.party != null) {
                   delete tmp8[tmp6];
                 }
-                let tmp300Result5 = tmp300(12810);
+                let tmp300Result5 = tmp300(12828);
                 let isFrameAppResult = null != application;
                 if (isFrameAppResult) {
-                  let tmp300Result6 = tmp300(11203);
+                  let tmp300Result6 = tmp300(11222);
                   isFrameAppResult = tmp300Result6.isFrameApp(application);
                 }
                 if (isFrameAppResult) {
@@ -269,7 +269,7 @@ obj3.handler = function handler(isSocketConnected) {
                       let tmp265 = new.target;
                       let tmp266 = new.target;
                       let str5 = "secrets cannot match the party id";
-                      let tmp268 = new result1(7963)(obj11, "secrets cannot match the party id");
+                      let tmp268 = new result1(7965)(obj11, "secrets cannot match the party id");
                       throw tmp268;
                     }
                   }
@@ -279,14 +279,14 @@ obj3.handler = function handler(isSocketConnected) {
                     let tmp257 = new.target;
                     let tmp258 = new.target;
                     let str4 = "secrets must be unique";
-                    let tmp260 = new result1(7963)(obj13, "secrets must be unique");
+                    let tmp260 = new result1(7965)(obj13, "secrets must be unique");
                     throw tmp260;
                   } else if (null != buttons) {
                     let obj14 = { errorCode: tmp10.INVALID_ACTIVITY_SECRET };
                     let tmp249 = new.target;
                     let tmp250 = new.target;
                     let str3 = "secrets cannot currently be sent with buttons";
-                    let tmp252 = new result1(7963)(obj14, "secrets cannot currently be sent with buttons");
+                    let tmp252 = new result1(7965)(obj14, "secrets cannot currently be sent with buttons");
                     throw tmp252;
                   }
                 }
@@ -322,10 +322,10 @@ obj3.handler = function handler(isSocketConnected) {
                     let tmp241 = new.target;
                     let tmp242 = new.target;
                     let str2 = "No application.";
-                    let tmp244 = new result1(7963)(obj15, "No application.");
+                    let tmp244 = new result1(7965)(obj15, "No application.");
                     throw tmp244;
                   } else {
-                    let obj16 = _undefined(7971);
+                    let obj16 = _undefined(7973);
                     let items2 = [, , ];
                     ({ large_image: arr4[0], small_image: arr4[1], invite_cover_image: arr4[2] } = assets);
                     c18 = 2;
@@ -338,7 +338,7 @@ obj3.handler = function handler(isSocketConnected) {
             } else {
               let obj18 = { errorCode: tmp10.INVALID_COMMAND };
               let _HermesInternal = HermesInternal;
-              let tmp51 = result1(7963);
+              let tmp51 = result1(7965);
               let tmp54 = new.target;
               let tmp55 = new.target;
               let tmp512 = new tmp51(obj18, "command not available from \"" + user.transport + "\" transport");

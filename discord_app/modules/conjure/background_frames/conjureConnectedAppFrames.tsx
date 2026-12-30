@@ -1,30 +1,30 @@
-// === Module 12155: conjureConnectedAppFrames ===
+// === Module 12173: conjureConnectedAppFrames ===
 
-// Module 12155 (conjureConnectedAppFrames)
+// Module 12173 (conjureConnectedAppFrames)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5581 */;
 import getChannelIdForEmbeddedSurfaceDefault from "getChannelIdForEmbeddedSurface" /* 5588 */;
 import useChannelName from "useChannelName" /* 6023 */;
-import getGuildIdForEmbeddedSurfaceDefault from "getGuildIdForEmbeddedSurface" /* 7967 */;
-import showVoiceChannelCallDefault from "showVoiceChannelCall" /* 11240 */;
-import conjurePinnedUseModeFrame from "conjurePinnedUseModeFrame" /* 12158 */;
-import validateConjureAppFrame from "validateConjureAppFrame" /* 12159 */;
-import conjureBackgroundFrameRules from "conjureBackgroundFrameRules" /* 12166 */;
-import frameRunsInBackgroundDefault from "frameRunsInBackground" /* 12167 */;
-import VoiceChannelAppActionCreators from "VoiceChannelAppActionCreators" /* 12168 */;
-import conjureBackgroundFramePlatformDefault from "conjureBackgroundFramePlatform" /* 12169 */;
-import conjureBackgroundFrames from "conjureBackgroundFrames" /* 12178 */;
+import getGuildIdForEmbeddedSurfaceDefault from "getGuildIdForEmbeddedSurface" /* 7969 */;
+import showVoiceChannelCallDefault from "showVoiceChannelCall" /* 11259 */;
+import conjurePinnedUseModeFrame from "conjurePinnedUseModeFrame" /* 12176 */;
+import validateConjureAppFrame from "validateConjureAppFrame" /* 12177 */;
+import conjureBackgroundFrameRules from "conjureBackgroundFrameRules" /* 12184 */;
+import frameRunsInBackgroundDefault from "frameRunsInBackground" /* 12185 */;
+import VoiceChannelAppActionCreators from "VoiceChannelAppActionCreators" /* 12186 */;
+import conjureBackgroundFramePlatformDefault from "conjureBackgroundFramePlatform" /* 12187 */;
+import conjureBackgroundFrames from "conjureBackgroundFrames" /* 12196 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
 import FramesStore from "FramesStore" /* 5579 */;
 import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1196 */;
-import VoiceChannelAppStore from "VoiceChannelAppStore" /* 12156 */;
+import VoiceChannelAppStore from "VoiceChannelAppStore" /* 12174 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
 import UserStore from "UserStore" /* 1392 */;
-import ConjureBuilderPreviewStore from "ConjureBuilderPreviewStore" /* 12157 */;
+import ConjureBuilderPreviewStore from "ConjureBuilderPreviewStore" /* 12175 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
 
 const require = globalThis.__r;

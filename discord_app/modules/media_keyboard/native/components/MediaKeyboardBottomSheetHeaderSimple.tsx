@@ -1,8 +1,8 @@
-// === Module 11925: MediaKeyboardBottomSheetHeaderSimple ===
+// === Module 11943: MediaKeyboardBottomSheetHeaderSimple ===
 
-// Module 11925 (MediaKeyboardBottomSheetHeaderSimple)
+// Module 11943 (MediaKeyboardBottomSheetHeaderSimple)
 import nativeDefault from "native" /* 575 */;
-import MediaKeyboardBottomSheetHandleDefault from "MediaKeyboardBottomSheetHandle" /* 11926 */;
+import MediaKeyboardBottomSheetHandleDefault from "MediaKeyboardBottomSheetHandle" /* 11944 */;
 import noop from "module_19" /* 19 */;
 
 const View = fn(17).View;

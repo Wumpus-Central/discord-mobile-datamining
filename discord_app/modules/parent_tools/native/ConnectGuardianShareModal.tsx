@@ -1,15 +1,15 @@
-// === Module 20857: ConnectGuardianShareModal ===
+// === Module 20883: ConnectGuardianShareModal ===
 
-// Module 20857 (ConnectGuardianShareModal)
+// Module 20883 (ConnectGuardianShareModal)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import _modDef2935 from "module_2935" /* 2935 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5974 */;
 import NavigatorHeader from "NavigatorHeader" /* 7051 */;
-import Modal from "Modal" /* 12707 */;
-import useOnNewPendingRequestDefault from "useOnNewPendingRequest" /* 17461 */;
+import Modal from "Modal" /* 12725 */;
+import useOnNewPendingRequestDefault from "useOnNewPendingRequest" /* 17522 */;
 import noop from "module_19" /* 19 */;
-import FamilyCenterStore from "FamilyCenterStore" /* 8519 */;
+import FamilyCenterStore from "FamilyCenterStore" /* 8516 */;
 
 require = fn;
 function ConnectGuardianShareScreen() {
@@ -22,8 +22,8 @@ function ConnectGuardianShareScreen() {
     ModalActionCreatorsDefault.pop();
   }, []);
   let obj = getLinkCode(1114);
-  getLinkCode = getLinkCode(13157).useFamilyCenterActions({ onError: callback }).getLinkCode;
-  const obj2 = getLinkCode(13157);
+  getLinkCode = getLinkCode(13175).useFamilyCenterActions({ onError: callback }).getLinkCode;
+  const obj2 = getLinkCode(13175);
   items = [FamilyCenterStore];
   const stateFromStores = getLinkCode(563).useStateFromStores(items, () => FamilyCenterStore.getLinkCode());
   const obj3 = getLinkCode(563);
@@ -54,7 +54,7 @@ function ConnectGuardianShareScreen() {
   if (null != stateFromStores) {
     if (null != stateFromStores1) {
       const obj11 = { shareActions: "full", linkCode: stateFromStores, expiresAt: stateFromStores1, onRefresh: getLinkCode };
-      let tmp11Result = closure_6(tmp2(15847).ConnectGuardianCard, obj11);
+      let tmp11Result = closure_6(tmp2(15924).ConnectGuardianCard, obj11);
     }
     const obj12 = { children: null };
     const obj13 = { children: null };
@@ -63,8 +63,8 @@ function ConnectGuardianShareScreen() {
     items3[1] = closure_7(getLinkCode(5925).Stack, obj9);
     obj5.children = items3;
     obj13.children = closure_7(getLinkCode(5925).Stack, obj5);
-    obj12.children = closure_6(getLinkCode(8220).ModalContent, obj13);
-    return closure_6(getLinkCode(8218).ModalScreen, obj12);
+    obj12.children = closure_6(getLinkCode(8217).ModalContent, obj13);
+    return closure_6(getLinkCode(8215).ModalScreen, obj12);
   }
   tmp11Result = closure_6(View, { style: tmp.loading, children: closure_6(getLinkCode(6868).ActivityIndicator, {}) });
   const obj14 = { style: tmp.loading, children: closure_6(getLinkCode(6868).ActivityIndicator, {}) };

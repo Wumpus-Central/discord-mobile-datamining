@@ -1,9 +1,9 @@
-// === Module 16357: UserProfileActivityVoiceChannelUsers ===
+// === Module 16420: UserProfileActivityVoiceChannelUsers ===
 
-// Module 16357 (UserProfileActivityVoiceChannelUsers)
+// Module 16420 (UserProfileActivityVoiceChannelUsers)
 import util from "util" /* 1114 */;
 import NicknameUtilsDefault from "NicknameUtils" /* 6022 */;
-import UserProfileStackedActionSheet from "UserProfileStackedActionSheet" /* 14126 */;
+import UserProfileStackedActionSheet from "UserProfileStackedActionSheet" /* 14144 */;
 import noop from "module_19" /* 19 */;
 import PresenceStore from "PresenceStore" /* 5787 */;
 
@@ -14,8 +14,8 @@ function UserRow(user) {
   user = user.user;
   const channel = user.channel;
   ({ onPress, start, end } = user);
-  const avatarDecoration = user(10136).useAvatarDecoration(user, channel.guild_id);
-  const obj = user(10136);
+  const avatarDecoration = user(10134).useAvatarDecoration(user, channel.guild_id);
+  const obj = user(10134);
   items = [PresenceStore];
   const stateFromStoresObject = user(504).useStateFromStoresObject(items, () => ({ status: PresenceStore.getStatus(user.id), isMobileOnline: PresenceStore.isMobileOnline(user.id), isVROnline: PresenceStore.isVROnline(user.id) }));
   ({ status, isMobileOnline, isVROnline } = stateFromStoresObject);

@@ -1,9 +1,9 @@
-// === Module 19728: ConjureNativeAudioAttachment ===
+// === Module 19761: ConjureNativeAudioAttachment ===
 
-// Module 19728 (ConjureNativeAudioAttachment)
+// Module 19761 (ConjureNativeAudioAttachment)
 import nativeDefault from "native" /* 575 */;
-import openConjureNativeImages from "openConjureNativeImages" /* 11192 */;
-import conjureAudioWaveformUtils from "conjureAudioWaveformUtils" /* 19729 */;
+import openConjureNativeImages from "openConjureNativeImages" /* 11211 */;
+import conjureAudioWaveformUtils from "conjureAudioWaveformUtils" /* 19762 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;

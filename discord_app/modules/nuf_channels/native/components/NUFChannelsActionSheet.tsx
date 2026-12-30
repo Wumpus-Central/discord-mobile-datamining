@@ -1,8 +1,8 @@
-// === Module 9330: NUFChannelsActionSheet ===
+// === Module 9328: NUFChannelsActionSheet ===
 
-// Module 9330 (NUFChannelsActionSheet)
+// Module 9328 (NUFChannelsActionSheet)
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
-import NUFTemplateV2Default from "NUFTemplateV2" /* 9331 */;
+import NUFTemplateV2Default from "NUFTemplateV2" /* 9329 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;
@@ -31,7 +31,7 @@ export default function NUFChannelsActionSheet(markAsDismissed) {
     startExpanded: true,
     children: null
   };
-  const obj2 = { illustration: jsx(markAsDismissed(9332).ServerChannelsAbstractUI, {}), title: null, description: null, CTALabel: null, onCTAPress: null };
+  const obj2 = { illustration: jsx(markAsDismissed(9330).ServerChannelsAbstractUI, {}), title: null, description: null, CTALabel: null, onCTAPress: null };
   const intl = markAsDismissed(1114).intl;
   obj2.title = intl.string(markAsDismissed(1114).t.Ay9424);
   const intl2 = markAsDismissed(1114).intl;
@@ -39,7 +39,7 @@ export default function NUFChannelsActionSheet(markAsDismissed) {
   const intl3 = markAsDismissed(1114).intl;
   obj2.CTALabel = intl3.string(markAsDismissed(1114).t.BddRzS);
   obj2.onCTAPress = callback;
-  obj.children = jsx(NUFTemplateV2Default, { illustration: jsx(markAsDismissed(9332).ServerChannelsAbstractUI, {}), title: null, description: null, CTALabel: null, onCTAPress: null });
+  obj.children = jsx(NUFTemplateV2Default, { illustration: jsx(markAsDismissed(9330).ServerChannelsAbstractUI, {}), title: null, description: null, CTALabel: null, onCTAPress: null });
   return jsx(markAsDismissed(7819).BottomSheet, {
     onDismiss() {
       let tmpResult;

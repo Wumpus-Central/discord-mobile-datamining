@@ -1,6 +1,6 @@
-// === Module 11953: AddImageDescriptionModalActionCreators ===
+// === Module 11971: AddImageDescriptionModalActionCreators ===
 
-// Module 11953 (AddImageDescriptionModalActionCreators)
+// Module 11971 (AddImageDescriptionModalActionCreators)
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5974 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;

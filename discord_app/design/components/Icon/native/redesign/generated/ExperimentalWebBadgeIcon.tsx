@@ -1,10 +1,10 @@
-// === Module 9592: ExperimentalWebBadgeIcon ===
+// === Module 9590: ExperimentalWebBadgeIcon ===
 
-// Module 9592 (ExperimentalWebBadgeIcon)
+// Module 9590 (ExperimentalWebBadgeIcon)
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage from "BaseIconImage" /* 6121 */;
-import _mod9593 from "module_9593" /* 9593 */;
-import _mod9594 from "module_9594" /* 9594 */;
+import _mod9591 from "module_9591" /* 9591 */;
+import _mod9592 from "module_9592" /* 9592 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -26,8 +26,8 @@ export function ExperimentalWebBadgeIcon(secondaryColor) {
   const merged = Object.assign(secondaryColor, Object.assign({ style: 0, color: 0, secondaryColor: 0 }));
   const obj = { children: null };
   const merged1 = Object.assign(merged);
-  items = [React4(BaseIconImage.BaseIconImage, { source: _mod9593, color, style }), ];
-  const obj3 = { source: _mod9594, color: str, style: null };
+  items = [React4(BaseIconImage.BaseIconImage, { source: _mod9591, color, style }), ];
+  const obj3 = { source: _mod9592, color: str, style: null };
   const items1 = [style];
   const items2 = [];
   items2[HermesBuiltin.arraySpread(items1.flat(), 0)] = { position: "absolute", top: 0 };

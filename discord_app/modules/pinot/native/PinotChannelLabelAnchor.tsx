@@ -1,6 +1,6 @@
-// === Module 12320: PinotChannelLabelAnchor ===
+// === Module 12338: PinotChannelLabelAnchor ===
 
-// Module 12320 (PinotChannelLabelAnchor)
+// Module 12338 (PinotChannelLabelAnchor)
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

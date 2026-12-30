@@ -1,6 +1,6 @@
-// === Module 7950: SpotifyStore ===
+// === Module 7952: SpotifyStore ===
 
-// Module 7950 (SpotifyStore)
+// Module 7952 (SpotifyStore)
 import LoggerDefault from "Logger" /* 3 */;
 import applyDefault from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
@@ -9,10 +9,10 @@ import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import Timers from "Timers" /* 5246 */;
-import SpotifyActionCreators from "SpotifyActionCreators" /* 7952 */;
-import stopSyncingUserActivityDefault from "stopSyncingUserActivity" /* 7969 */;
-import useIsSpeaking from "useIsSpeaking" /* 7970 */;
-import ApplicationAssetUtils from "ApplicationAssetUtils" /* 7971 */;
+import SpotifyActionCreators from "SpotifyActionCreators" /* 7954 */;
+import stopSyncingUserActivityDefault from "stopSyncingUserActivity" /* 7971 */;
+import useIsSpeaking from "useIsSpeaking" /* 7972 */;
+import ApplicationAssetUtils from "ApplicationAssetUtils" /* 7973 */;
 import RunningGameStore from "RunningGameStore" /* 2148 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7642 */;
@@ -484,7 +484,7 @@ function updatePlayerState(accountId, arg1, device) {
     }
   }
 }
-const SpotifyConstants = fn(7951);
+const SpotifyConstants = fn(7953);
 ({ getSpotifyResourceType: map1, isSpotifyParty: closure_14, SPOTIFY_PARTY_PREFIX: closure_15, SpotifyEndpoints: closure_16, SpotifyResourceTypes: closure_17 } = SpotifyConstants);
 const Constants = fn(1071);
 const PlatformTypes = Constants.PlatformTypes;
@@ -574,7 +574,7 @@ prototype["connect"] = function connect() {
     ({ accountId, accessToken } = self);
     closure_129_0 = accountId;
     closure_129_1 = accessToken;
-    const SpotifyAPI = self(7952).SpotifyAPI;
+    const SpotifyAPI = self(7954).SpotifyAPI;
     const request = { url: constants.PLAYER, query: null, onlyRetryOnAuthorizationErrors: true };
     const obj = { additional_types: null };
     const _HermesInternal = HermesInternal;
@@ -1170,7 +1170,7 @@ const spotifyStore = new SpotifyStore(DispatcherDefault, {
           }
         }
         timeout1.start(100, () => closure_1_35.stop(), false);
-        obj9 = device(7970);
+        obj9 = device(7972);
       }
       if (null != tmp10) {
         if (!tmp22) {

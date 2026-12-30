@@ -1,6 +1,6 @@
-// === Module 12459: MobileTimestampUpdatingExperiment ===
+// === Module 12477: MobileTimestampUpdatingExperiment ===
 
-// Module 12459 (MobileTimestampUpdatingExperiment)
+// Module 12477 (MobileTimestampUpdatingExperiment)
 import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 

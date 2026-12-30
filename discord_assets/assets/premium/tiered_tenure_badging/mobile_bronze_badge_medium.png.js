@@ -1,6 +1,6 @@
-// === Module 14515: ? ===
+// === Module 14533: ? ===
 
-// Module 14515
+// Module 14533
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/premium/tiered_tenure_badging/mobile_bronze_badge_medium.png.js");

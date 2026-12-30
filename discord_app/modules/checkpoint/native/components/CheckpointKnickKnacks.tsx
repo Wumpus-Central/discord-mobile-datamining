@@ -1,6 +1,6 @@
-// === Module 13442: CheckpointKnickKnacks ===
+// === Module 13460: CheckpointKnickKnacks ===
 
-// Module 13442 (CheckpointKnickKnacks)
+// Module 13460 (CheckpointKnickKnacks)
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 

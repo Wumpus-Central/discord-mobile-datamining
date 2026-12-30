@@ -1,9 +1,9 @@
-// === Module 15224: useConjureEditAppAction ===
+// === Module 15300: useConjureEditAppAction ===
 
-// Module 15224 (useConjureEditAppAction)
+// Module 15300 (useConjureEditAppAction)
 import util from "util" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
-import openConjureHomeScreenDefault from "openConjureHomeScreen" /* 11269 */;
+import openConjureHomeScreenDefault from "openConjureHomeScreen" /* 11043 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -22,7 +22,7 @@ export default function useConjureEditAppAction(entryPoint) {
   let obj = {};
   const merged1 = Object.assign(merged);
   obj.shouldFetch = flag;
-  const tmp2Result = onBeforeOpen(14123)(obj);
+  const tmp2Result = onBeforeOpen(14141)(obj);
   dependencyMap = tmp2Result;
   items = [entryPoint, onBeforeOpen, tmp2Result];
   onEdit = onEdit.useCallback(() => {

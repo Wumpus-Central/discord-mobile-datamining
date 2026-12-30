@@ -1,12 +1,12 @@
-// === Module 7960: RPCServer ===
+// === Module 7962: RPCServer ===
 
-// Module 7960 (RPCServer)
+// Module 7962 (RPCServer)
 import applyDefault from "apply" /* 12 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import transformUserDefault from "transformUser" /* 7961 */;
-import RPCErrorDefault from "RPCError" /* 7963 */;
-import validateScopeDefault from "validateScope" /* 7965 */;
-import RpcCommandInterception from "RpcCommandInterception" /* 7968 */;
+import transformUserDefault from "transformUser" /* 7963 */;
+import RPCErrorDefault from "RPCError" /* 7965 */;
+import validateScopeDefault from "validateScope" /* 7967 */;
+import RpcCommandInterception from "RpcCommandInterception" /* 7970 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;

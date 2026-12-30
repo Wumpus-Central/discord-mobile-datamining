@@ -1,18 +1,18 @@
-// === Module 13037: ForumPostListBody ===
+// === Module 13055: ForumPostListBody ===
 
-// Module 13037 (ForumPostListBody)
-import ForumPostUsername from "ForumPostUsername" /* 13017 */;
-import ForumPostMedia from "ForumPostMedia" /* 13021 */;
-import ForumPostTimestampDefault from "ForumPostTimestamp" /* 13026 */;
-import ForumPostNewTagDefault from "ForumPostNewTag" /* 13027 */;
-import ForumPostTitleDefault from "ForumPostTitle" /* 13028 */;
-import GameInvitesChannelUtils from "GameInvitesChannelUtils" /* 13038 */;
-import ForumPostMessageContentDefault from "ForumPostMessageContent" /* 13040 */;
+// Module 13055 (ForumPostListBody)
+import ForumPostUsername from "ForumPostUsername" /* 13035 */;
+import ForumPostMedia from "ForumPostMedia" /* 13039 */;
+import ForumPostTimestampDefault from "ForumPostTimestamp" /* 13044 */;
+import ForumPostNewTagDefault from "ForumPostNewTag" /* 13045 */;
+import ForumPostTitleDefault from "ForumPostTitle" /* 13046 */;
+import GameInvitesChannelUtils from "GameInvitesChannelUtils" /* 13056 */;
+import ForumPostMessageContentDefault from "ForumPostMessageContent" /* 13058 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
-const ForumTimestampFormats = fn(8466).ForumTimestampFormats;
+const ForumTimestampFormats = fn(8463).ForumTimestampFormats;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
 const createStyles = fn(5398);

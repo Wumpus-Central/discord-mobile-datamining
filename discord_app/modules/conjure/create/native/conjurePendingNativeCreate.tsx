@@ -1,14 +1,14 @@
-// === Module 19538: conjurePendingNativeCreate ===
+// === Module 15140: conjurePendingNativeCreate ===
 
-// Module 19538 (conjurePendingNativeCreate)
-import createNonce from "createNonce" /* 11026 */;
-import ConjureHomeTypes from "ConjureHomeTypes" /* 19540 */;
-import ConjureChatActionCreators from "ConjureChatActionCreators" /* 19541 */;
-import createConjureProjectFromPromptDefault from "createConjureProjectFromPrompt" /* 19544 */;
+// Module 15140 (conjurePendingNativeCreate)
+import createNonce from "createNonce" /* 11024 */;
+import ConjureHomeTypes from "ConjureHomeTypes" /* 15142 */;
+import ConjureChatActionCreators from "ConjureChatActionCreators" /* 15143 */;
+import createConjureProjectFromPromptDefault from "createConjureProjectFromPrompt" /* 15146 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1392 */;
-import ConjureComposerDraftStore from "ConjureComposerDraftStore" /* 19539 */;
+import ConjureComposerDraftStore from "ConjureComposerDraftStore" /* 15141 */;
 import Dispatcher from "Dispatcher" /* 572 */;
 
 require = fn;
@@ -226,7 +226,7 @@ let closure_21 = async function _runCreate(arg0) {
     }
   }
 };
-const ConjureConnectionStore = fn(8040);
+const ConjureConnectionStore = fn(8052);
 ({ optimisticMessageId: metroImportDefault, sendUserMessage: closure_8 } = ConjureConnectionStore);
 let c9 = "pending:";
 const map = new Map();
@@ -263,7 +263,7 @@ export function isResolvedPendingNativeCreate(first3, projectId) {
 export function startPendingNativeCreate(prompt) {
   let obj2;
   ({ guildId, modelSettings, files } = prompt);
-  const nonce = obj2(11026).createNonce();
+  const nonce = obj2(11024).createNonce();
   const combined = "" + c9 + nonce;
   const timestamp = Date.now();
   const trimmed = prompt.prompt.trim();
@@ -298,7 +298,7 @@ export function startPendingNativeCreate(prompt) {
     cleanupTimer: null
   };
   const result = map.set(combined, obj2);
-  let obj = obj2(11026);
+  let obj = obj2(11024);
   const obj4 = { type: "CONJURE_CHAT_MESSAGE_APPEND", projectId: combined, content: trimmed, id: closure_7(nonce), userId: null, timestamp: null };
   const currentUser = UserStore.getCurrentUser();
   let id;

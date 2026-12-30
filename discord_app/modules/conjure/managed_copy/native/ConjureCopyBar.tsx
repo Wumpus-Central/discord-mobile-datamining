@@ -1,14 +1,14 @@
-// === Module 19870: ConjureCopyBar ===
+// === Module 19903: ConjureCopyBar ===
 
-// Module 19870 (ConjureCopyBar)
+// Module 19903 (ConjureCopyBar)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import components_Button_Button from "components/Button/Button" /* 5940 */;
-import InlineNotice from "InlineNotice" /* 8273 */;
-import ConjureNativeCardSurfaceDefault from "ConjureNativeCardSurface" /* 11162 */;
-import RefreshIcon from "RefreshIcon" /* 12926 */;
+import InlineNotice from "InlineNotice" /* 8270 */;
+import ConjureNativeCardSurfaceDefault from "ConjureNativeCardSurface" /* 11184 */;
+import RefreshIcon from "RefreshIcon" /* 12944 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;

@@ -1,14 +1,14 @@
-// === Module 11031: openConjureDestinationShared ===
+// === Module 11029: openConjureDestinationShared ===
 
-// Module 11031 (openConjureDestinationShared)
+// Module 11029 (openConjureDestinationShared)
 import router_utils from "router_utils" /* 1100 */;
 import utils_FunctionUtils from "utils/FunctionUtils" /* 5490 */;
-import UserProfileApplicationWidgetTypes from "UserProfileApplicationWidgetTypes" /* 8033 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8194 */;
-import transitionToGuild from "transitionToGuild" /* 9207 */;
-import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9448 */;
-import openFrameDefault from "openFrame" /* 11041 */;
-import WidgetStore from "WidgetStore" /* 11032 */;
+import UserProfileApplicationWidgetTypes from "UserProfileApplicationWidgetTypes" /* 8045 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8191 */;
+import transitionToGuild from "transitionToGuild" /* 9204 */;
+import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9446 */;
+import openFrameDefault from "openFrame" /* 11039 */;
+import WidgetStore from "WidgetStore" /* 11030 */;
 
 require = fn;
 function prepareConjureProfileWidgetOffer(guildId, applicationId) {

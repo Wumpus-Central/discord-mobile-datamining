@@ -1,9 +1,9 @@
-// === Module 15894: useMessageRequestPrivacyOption ===
+// === Module 15971: useMessageRequestPrivacyOption ===
 
-// Module 15894 (useMessageRequestPrivacyOption)
+// Module 15971 (useMessageRequestPrivacyOption)
 import UserSettings from "UserSettings" /* 5226 */;
 import UserSettingsUtils from "UserSettingsUtils" /* 7531 */;
-import useIsStricterMessageRequestsDefault from "useIsStricterMessageRequests" /* 13959 */;
+import useIsStricterMessageRequestsDefault from "useIsStricterMessageRequests" /* 13977 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

@@ -1,6 +1,6 @@
-// === Module 14402: SocialLayerStorefrontPoductPurchaseSuccessModal ===
+// === Module 14420: SocialLayerStorefrontPoductPurchaseSuccessModal ===
 
-// Module 14402 (SocialLayerStorefrontPoductPurchaseSuccessModal)
+// Module 14420 (SocialLayerStorefrontPoductPurchaseSuccessModal)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
@@ -12,8 +12,8 @@ import spring_spring from "spring/spring" /* 5937 */;
 import timing_timing from "timing/timing" /* 5952 */;
 import XSmallIcon from "XSmallIcon" /* 7107 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7862 */;
-import SlayerStorefrontUtils from "SlayerStorefrontUtils" /* 7920 */;
-import SocialLayerStorefrontNativeActionCreators from "SocialLayerStorefrontNativeActionCreators" /* 10754 */;
+import SlayerStorefrontUtils from "SlayerStorefrontUtils" /* 7922 */;
+import SocialLayerStorefrontNativeActionCreators from "SocialLayerStorefrontNativeActionCreators" /* 10752 */;
 import _slicedToArray from "module_32" /* 32 */;
 import _toArray from "_toArray" /* 717 */;
 import noop from "module_19" /* 19 */;
@@ -329,7 +329,7 @@ function PurchaseSuccessModalBase(sku) {
 }
 get_ActivityIndicator = fn(17);
 ({ ScrollView: closure_6, View: metroImportDefault } = get_ActivityIndicator);
-let numDays = fn(7923).SOCIAL_LAYER_DAYS_TO_CLAIM_ITEM;
+let numDays = fn(7925).SOCIAL_LAYER_DAYS_TO_CLAIM_ITEM;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_11, HorizontalGradient: closure_12, VerticalGradient: map1 } = Constants);
 const jsxProd = fn(21);

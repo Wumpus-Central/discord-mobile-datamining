@@ -1,12 +1,12 @@
-// === Module 19671: conjureQueuedMessage ===
+// === Module 15161: conjureQueuedMessage ===
 
-// Module 19671 (conjureQueuedMessage)
+// Module 15161 (conjureQueuedMessage)
 import util from "util" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import shared from "shared" /* 5405 */;
-import conjureChatConnection from "conjureChatConnection" /* 8057 */;
+import conjureChatConnection from "conjureChatConnection" /* 11152 */;
 import noop from "module_19" /* 19 */;
-import ConjureChatStore from "ConjureChatStore" /* 7979 */;
+import ConjureChatStore from "ConjureChatStore" /* 7981 */;
 
 const require = globalThis.__r;
 

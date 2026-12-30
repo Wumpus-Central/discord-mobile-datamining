@@ -1,6 +1,6 @@
-// === Module 14808: DiscordEnvironmentColors ===
+// === Module 14826: DiscordEnvironmentColors ===
 
-// Module 14808 (DiscordEnvironmentColors)
+// Module 14826 (DiscordEnvironmentColors)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/activities/generated/DiscordEnvironmentColors.tsx");

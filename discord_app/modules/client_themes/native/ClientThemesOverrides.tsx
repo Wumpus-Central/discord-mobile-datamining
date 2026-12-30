@@ -1,8 +1,8 @@
-// === Module 9302: ClientThemesOverrides ===
+// === Module 9299: ClientThemesOverrides ===
 
-// Module 9302 (ClientThemesOverrides)
+// Module 9299 (ClientThemesOverrides)
 import client_themes_ClientThemesUtils from "client_themes/ClientThemesUtils" /* 5537 */;
-import useIsUsingClientThemeDefault from "useIsUsingClientTheme" /* 9303 */;
+import useIsUsingClientThemeDefault from "useIsUsingClientTheme" /* 9300 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

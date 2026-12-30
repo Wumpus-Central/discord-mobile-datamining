@@ -1,6 +1,6 @@
-// === Module 19727: useConjureNativeMediaUrl ===
+// === Module 19760: useConjureNativeMediaUrl ===
 
-// Module 19727 (useConjureNativeMediaUrl)
+// Module 19760 (useConjureNativeMediaUrl)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -54,16 +54,16 @@ export function useConjureNativeMediaUrl(projectId) {
       }
     }
   }, []);
-  const callback2 = noop.useCallback((scrollLength) => {
+  const callback2 = noop.useCallback((NumberResult) => {
     const current = ref3.current;
     ref3.current = null;
     let tmp = null;
     if (null != current) {
       tmp = null;
       if (current > 0) {
-        if (null != scrollLength) {
+        if (null != NumberResult) {
           const _Number = Number;
-          if (Number.isFinite(scrollLength)) {
+          if (Number.isFinite(NumberResult)) {
             tmp = null;
           }
         }

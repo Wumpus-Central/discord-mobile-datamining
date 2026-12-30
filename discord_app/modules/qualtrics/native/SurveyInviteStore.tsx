@@ -1,6 +1,6 @@
-// === Module 19200: SurveyInviteStore ===
+// === Module 19255: SurveyInviteStore ===
 
-// Module 19200 (SurveyInviteStore)
+// Module 19255 (SurveyInviteStore)
 import module_560 from "module_560" /* 560 */;
 import size from "module_2" /* 2 */;
 

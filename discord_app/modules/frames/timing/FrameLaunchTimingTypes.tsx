@@ -1,6 +1,6 @@
-// === Module 8018: FrameLaunchTimingTypes ===
+// === Module 8027: FrameLaunchTimingTypes ===
 
-// Module 8018 (FrameLaunchTimingTypes)
+// Module 8027 (FrameLaunchTimingTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/frames/timing/FrameLaunchTimingTypes.tsx");

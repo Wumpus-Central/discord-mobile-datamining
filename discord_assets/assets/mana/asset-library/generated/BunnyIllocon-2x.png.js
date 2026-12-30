@@ -1,6 +1,6 @@
-// === Module 19763: ? ===
+// === Module 19796: ? ===
 
-// Module 19763
+// Module 19796
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/BunnyIllocon-2x.png.js");

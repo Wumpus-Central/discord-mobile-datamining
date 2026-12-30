@@ -1,18 +1,18 @@
-// === Module 19255: useVoicePanelDockContextMenuItems ===
+// === Module 19310: useVoicePanelDockContextMenuItems ===
 
-// Module 19255 (useVoicePanelDockContextMenuItems)
+// Module 19310 (useVoicePanelDockContextMenuItems)
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1109 */;
 import util from "util" /* 1114 */;
 import _modDef3619 from "module_3619" /* 3619 */;
 import UserPlusIcon from "UserPlusIcon" /* 6125 */;
 import ChatIcon from "ChatIcon" /* 6962 */;
-import SettingsIcon from "SettingsIcon" /* 10949 */;
-import VideoIcon2 from "VideoIcon" /* 11403 */;
-import ActivitiesIcon from "ActivitiesIcon" /* 12933 */;
-import VideoSlashIcon from "VideoSlashIcon" /* 16375 */;
-import trackVoicePanelTabOpened from "trackVoicePanelTabOpened" /* 19261 */;
-import MobilePhoneXIcon from "MobilePhoneXIcon" /* 19262 */;
-import MobilePhoneShareIcon2 from "MobilePhoneShareIcon" /* 19264 */;
+import SettingsIcon from "SettingsIcon" /* 10947 */;
+import VideoIcon2 from "VideoIcon" /* 11421 */;
+import ActivitiesIcon from "ActivitiesIcon" /* 12951 */;
+import VideoSlashIcon from "VideoSlashIcon" /* 16438 */;
+import trackVoicePanelTabOpened from "trackVoicePanelTabOpened" /* 19316 */;
+import MobilePhoneXIcon from "MobilePhoneXIcon" /* 19317 */;
+import MobilePhoneShareIcon2 from "MobilePhoneShareIcon" /* 19319 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import noop from "module_19" /* 19 */;
 

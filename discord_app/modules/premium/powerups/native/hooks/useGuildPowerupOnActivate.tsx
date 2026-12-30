@@ -1,16 +1,16 @@
-// === Module 14051: useGuildPowerupOnActivate ===
+// === Module 14069: useGuildPowerupOnActivate ===
 
-// Module 14051 (useGuildPowerupOnActivate)
+// Module 14069 (useGuildPowerupOnActivate)
 import BoostingActionCreators from "BoostingActionCreators" /* 6259 */;
-import GuildBoostingUtils from "GuildBoostingUtils" /* 8690 */;
+import GuildBoostingUtils from "GuildBoostingUtils" /* 8687 */;
 import noop from "module_19" /* 19 */;
 import GuildStore from "GuildStore" /* 5262 */;
-import GuildBoostSlotStore from "GuildBoostSlotStore" /* 8691 */;
+import GuildBoostSlotStore from "GuildBoostSlotStore" /* 8688 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const GuildPowerupsConstants = fn(8701);
+const GuildPowerupsConstants = fn(8698);
 ({ BoostPurchaseIntent: closure_6, GuildPowerupType: metroImportDefault } = GuildPowerupsConstants);
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/premium/powerups/native/hooks/useGuildPowerupOnActivate.tsx");
@@ -68,7 +68,7 @@ export default function useGuildPowerupOnActivate(arg0, arg1) {
               analyticsLocations,
               guildId: stateFromStores.id,
               onBack() {
-                        return PERK(5974).popWithKey(diff(10453).PREMIUM_KEY);
+                        return PERK(5974).popWithKey(diff(10451).PREMIUM_KEY);
                       },
               onPaymentSuccess() {
                         const availableGuildBoostSlots = GuildBoostingUtils.getAvailableGuildBoostSlots(GuildBoostSlotStore.boostSlots);
@@ -88,7 +88,7 @@ export default function useGuildPowerupOnActivate(arg0, arg1) {
                         }
                       },
               onPaymentDismiss() {
-                        return PERK(5974).popWithKey(diff(10453).PREMIUM_KEY);
+                        return PERK(5974).popWithKey(diff(10451).PREMIUM_KEY);
                       }
             };
             const result = tmp17(onToggle[13]).launchGuildBoostFlowOrAlert(obj3);

@@ -1,13 +1,13 @@
-// === Module 16427: UserProfileWidgetOptionAddButton ===
+// === Module 16490: UserProfileWidgetOptionAddButton ===
 
-// Module 16427 (UserProfileWidgetOptionAddButton)
+// Module 16490 (UserProfileWidgetOptionAddButton)
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import FastImageDefault from "FastImage" /* 6122 */;
-import CirclePlusIcon from "CirclePlusIcon" /* 12510 */;
-import useGameNameAndCoverImageDefault from "useGameNameAndCoverImage" /* 15478 */;
-import AddWidgetButtonConfig from "AddWidgetButtonConfig" /* 16428 */;
-import UserProfileApplicationWidgetPreviewDefault from "UserProfileApplicationWidgetPreview" /* 16430 */;
+import CirclePlusIcon from "CirclePlusIcon" /* 12528 */;
+import useGameNameAndCoverImageDefault from "useGameNameAndCoverImage" /* 15553 */;
+import AddWidgetButtonConfig from "AddWidgetButtonConfig" /* 16491 */;
+import UserProfileApplicationWidgetPreviewDefault from "UserProfileApplicationWidgetPreview" /* 16493 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

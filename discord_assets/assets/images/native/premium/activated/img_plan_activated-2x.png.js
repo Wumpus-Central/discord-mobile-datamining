@@ -1,6 +1,6 @@
-// === Module 10374: ? ===
+// === Module 10372: ? ===
 
-// Module 10374
+// Module 10372
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/images/native/premium/activated/img_plan_activated-2x.png.js");

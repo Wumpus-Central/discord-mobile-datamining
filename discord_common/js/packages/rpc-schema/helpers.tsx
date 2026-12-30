@@ -1,6 +1,6 @@
-// === Module 16925: discord_common/helpers ===
+// === Module 16988: discord_common/helpers ===
 
-// Module 16925 (discord_common/helpers)
+// Module 16988 (discord_common/helpers)
 import Constants from "Constants" /* 1082 */;
 import size from "module_2" /* 2 */;
 

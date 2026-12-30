@@ -1,9 +1,9 @@
-// === Module 8099: ScreenStreamIcon ===
+// === Module 8096: ScreenStreamIcon ===
 
-// Module 8099 (ScreenStreamIcon)
+// Module 8096 (ScreenStreamIcon)
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage from "BaseIconImage" /* 6121 */;
-import _mod8100 from "module_8100" /* 8100 */;
+import _mod8097 from "module_8097" /* 8097 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function ScreenStreamIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod8100, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod8097, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

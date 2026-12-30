@@ -1,6 +1,6 @@
-// === Module 11009: Graphic ===
+// === Module 11007: Graphic ===
 
-// Module 11009 (Graphic)
+// Module 11007 (Graphic)
 import native from "native" /* 5431 */;
 import GraphicTypes from "GraphicTypes" /* 5529 */;
 import FastImageDefault from "FastImage" /* 6122 */;

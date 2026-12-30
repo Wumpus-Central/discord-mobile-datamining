@@ -1,16 +1,16 @@
-// === Module 15202: useAppDMChatInputState ===
+// === Module 15273: useAppDMChatInputState ===
 
-// Module 15202 (useAppDMChatInputState)
+// Module 15273 (useAppDMChatInputState)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8998 */;
+import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8995 */;
 import noop from "module_19" /* 19 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
-import UserProfileStore from "UserProfileStore" /* 8029 */;
+import UserProfileStore from "UserProfileStore" /* 8041 */;
 import ApplicationRecord from "ApplicationRecord" /* 2151 */;
 import UserStore from "UserStore" /* 1392 */;
 
 const require = fn;
-const useQueryState = fn(10168).useQueryState;
+const useQueryState = fn(10166).useQueryState;
 const EMPTY_STRING_SNOWFLAKE_ID = fn(1071).EMPTY_STRING_SNOWFLAKE_ID;
 let items = [fn(2126).ApplicationCommandType.PRIMARY_ENTRY_POINT, fn(2126).ApplicationCommandType.CHAT, fn(2126).ApplicationCommandType.MESSAGE, fn(2126).ApplicationCommandType.USER];
 const size = fn(2);

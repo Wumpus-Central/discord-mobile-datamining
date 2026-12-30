@@ -1,6 +1,6 @@
-// === Module 15301: useCustomStatusActivityForUser ===
+// === Module 15377: useCustomStatusActivityForUser ===
 
-// Module 15301 (useCustomStatusActivityForUser)
+// Module 15377 (useCustomStatusActivityForUser)
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import PresenceStore from "PresenceStore" /* 5787 */;
 

@@ -1,10 +1,10 @@
-// === Module 12460: useRelativeTimestampUpdates ===
+// === Module 12478: useRelativeTimestampUpdates ===
 
-// Module 12460 (useRelativeTimestampUpdates)
+// Module 12478 (useRelativeTimestampUpdates)
 import DurationsDefault from "Durations" /* 1088 */;
 import MarkupTypes from "MarkupTypes" /* 5960 */;
 import TimestampUtils from "TimestampUtils" /* 6916 */;
-import useFormattedTimestamp from "useFormattedTimestamp" /* 11419 */;
+import useFormattedTimestamp from "useFormattedTimestamp" /* 11437 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -61,7 +61,7 @@ function getRowId(type) {
   }
   return context;
 }
-const RowGeneratorConstants = fn(8592);
+const RowGeneratorConstants = fn(8589);
 ({ Changeset: closure_4, RowType: hasOwnProperty } = RowGeneratorConstants);
 const weakMap = new WeakMap();
 const weakMap1 = new WeakMap();

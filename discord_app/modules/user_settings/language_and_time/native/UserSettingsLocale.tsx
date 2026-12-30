@@ -1,11 +1,11 @@
-// === Module 18078: UserSettingsLocale ===
+// === Module 18137: UserSettingsLocale ===
 
-// Module 18078 (UserSettingsLocale)
+// Module 18137 (UserSettingsLocale)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import FastImageDefault from "FastImage" /* 6122 */;
 import TableRadioRow from "TableRadioRow" /* 7115 */;
-import flags from "flags" /* 18079 */;
+import flags from "flags" /* 18138 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import LocaleStore from "LocaleStore" /* 2199 */;

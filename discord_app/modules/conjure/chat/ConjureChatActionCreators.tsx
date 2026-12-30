@@ -1,6 +1,6 @@
-// === Module 19541: ConjureChatActionCreators ===
+// === Module 15143: ConjureChatActionCreators ===
 
-// Module 19541 (ConjureChatActionCreators)
+// Module 15143 (ConjureChatActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
 

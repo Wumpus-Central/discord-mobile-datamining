@@ -1,9 +1,9 @@
-// === Module 9648: TrophyIcon ===
+// === Module 9646: TrophyIcon ===
 
-// Module 9648 (TrophyIcon)
+// Module 9646 (TrophyIcon)
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage from "BaseIconImage" /* 6121 */;
-import _mod8843 from "module_8843" /* 8843 */;
+import _mod8840 from "module_8840" /* 8840 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function TrophyIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod8843, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod8840, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

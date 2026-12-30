@@ -1,6 +1,6 @@
-// === Module 9177: MediaShareActions ===
+// === Module 9174: MediaShareActions ===
 
-// Module 9177 (MediaShareActions)
+// Module 9174 (MediaShareActions)
 import util from "util" /* 1114 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
 import useChatLayout from "useChatLayout" /* 5547 */;
@@ -15,21 +15,21 @@ import ImageWarningIcon from "ImageWarningIcon" /* 6972 */;
 import ClipboardUtils from "ClipboardUtils" /* 7869 */;
 import ActionSheet from "ActionSheet" /* 7877 */;
 import ActionSheetRow from "ActionSheetRow" /* 7879 */;
-import MaskedLinkUtils from "MaskedLinkUtils" /* 8157 */;
-import MediaViewerAnalyticsManager from "MediaViewerAnalyticsManager" /* 9108 */;
-import MediaSourceUtil from "MediaSourceUtil" /* 9112 */;
-import showShareActionSheet from "showShareActionSheet" /* 9212 */;
-import ForwardModalUtils from "ForwardModalUtils" /* 9220 */;
-import ForwardingIconDefault from "ForwardingIcon" /* 9282 */;
-import ChatArrowRightIcon from "ChatArrowRightIcon" /* 12055 */;
-import ShareIcon from "ShareIcon" /* 12952 */;
-import WindowLaunchIcon from "WindowLaunchIcon" /* 15226 */;
+import MaskedLinkUtils from "MaskedLinkUtils" /* 8154 */;
+import MediaViewerAnalyticsManager from "MediaViewerAnalyticsManager" /* 9105 */;
+import MediaSourceUtil from "MediaSourceUtil" /* 9109 */;
+import showShareActionSheet from "showShareActionSheet" /* 9209 */;
+import ForwardModalUtils from "ForwardModalUtils" /* 9217 */;
+import ForwardingIconDefault from "ForwardingIcon" /* 9279 */;
+import ChatArrowRightIcon from "ChatArrowRightIcon" /* 12073 */;
+import ShareIcon from "ShareIcon" /* 12970 */;
+import WindowLaunchIcon from "WindowLaunchIcon" /* 15302 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import ICYMIStore from "ICYMIStore" /* 9178 */;
+import ICYMIStore from "ICYMIStore" /* 9175 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import MessageStore from "MessageStore" /* 6334 */;
-import MessagePreviewStore from "MessagePreviewStore" /* 9208 */;
+import MessagePreviewStore from "MessagePreviewStore" /* 9205 */;
 
 require = fn;
 function useMediaShareActions(source) {
@@ -127,7 +127,7 @@ function useMediaShareActions(source) {
               dependencyMap = 1;
               v2 = 2;
               c3 = 1;
-              const obj5 = { value: tmp3(9209).copyImageToClipboard(sourceURI), done: false };
+              const obj5 = { value: tmp3(9206).copyImageToClipboard(sourceURI), done: false };
               return obj5;
             }
             const obj6 = v2(5835);
@@ -137,7 +137,7 @@ function useMediaShareActions(source) {
             dependencyMap = 0;
             const intl = tmp3(1114).intl;
             tmp3(6116).presentFailedToast(intl.string(tmp3(1114).t.PTPbjx));
-            const MediaViewerAnalytics2 = tmp3(9108).MediaViewerAnalytics;
+            const MediaViewerAnalytics2 = tmp3(9105).MediaViewerAnalytics;
             const obj8 = { url: closure_128_8, success: false };
             const result = MediaViewerAnalytics2.trackMediaViewerImageCopied(obj8);
             const obj4 = tmp3(6116);
@@ -145,12 +145,12 @@ function useMediaShareActions(source) {
             c3 = 3;
             throw value;
           } else if (arg0 !== 2) {
-            tmp3(9209).presentImageCopied();
-            const MediaViewerAnalytics = tmp3(9108).MediaViewerAnalytics;
+            tmp3(9206).presentImageCopied();
+            const MediaViewerAnalytics = tmp3(9105).MediaViewerAnalytics;
             const obj9 = { url: closure_128_8, success: true };
             const result1 = MediaViewerAnalytics.trackMediaViewerImageCopied(obj9);
             dependencyMap = 0;
-            const obj = tmp3(9209);
+            const obj = tmp3(9206);
           }
           dependencyMap = 0;
           c3 = 3;
@@ -251,7 +251,7 @@ function useMediaShareActions(source) {
       const obj2 = { messageId: null, channelId: null, attachmentId: null };
       ({ messageId: obj3.messageId, channelId: obj3.channelId } = source);
       obj2.attachmentId = attachmentId;
-      ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(12651, dependencyMap.paths), closure_12, obj2);
+      ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(12669, dependencyMap.paths), closure_12, obj2);
       const tmpResult = ActionSheetActionCreatorsDefault;
     }
     tmp5 = null != attachmentId && null != source.channelId && null != source.messageId;

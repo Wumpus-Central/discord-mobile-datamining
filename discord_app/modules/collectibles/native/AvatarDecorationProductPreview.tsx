@@ -1,10 +1,10 @@
-// === Module 15319: AvatarDecorationProductPreview ===
+// === Module 15395: AvatarDecorationProductPreview ===
 
-// Module 15319 (AvatarDecorationProductPreview)
+// Module 15395 (AvatarDecorationProductPreview)
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
-import useShopProductItems from "useShopProductItems" /* 8909 */;
-import useCurrentUser from "useCurrentUser" /* 8927 */;
+import useShopProductItems from "useShopProductItems" /* 8906 */;
+import useCurrentUser from "useCurrentUser" /* 8924 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

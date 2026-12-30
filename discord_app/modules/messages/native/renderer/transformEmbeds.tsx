@@ -1,6 +1,6 @@
-// === Module 8856: transformEmbeds ===
+// === Module 8853: transformEmbeds ===
 
-// Module 8856 (transformEmbeds)
+// Module 8853 (transformEmbeds)
 import _mod17 from "module_17" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
@@ -10,15 +10,15 @@ import DateUtils from "DateUtils" /* 5223 */;
 import MediaFormatTesters from "MediaFormatTesters" /* 6019 */;
 import AgeVerificationUtils from "AgeVerificationUtils" /* 6053 */;
 import EmbedUtils from "EmbedUtils" /* 6719 */;
-import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8623 */;
-import MarkupParsers from "MarkupParsers" /* 8743 */;
-import ObscuredMediaUtils from "ObscuredMediaUtils" /* 8848 */;
-import ExplicitMediaRedactionModels from "ExplicitMediaRedactionModels" /* 8853 */;
-import sanitizeMediaDimension from "sanitizeMediaDimension" /* 8857 */;
-import RowGeneratorUtilsDefault from "RowGeneratorUtils" /* 8858 */;
-import utils from "utils" /* 8859 */;
-import isConjureProjectLinkEmbedDefault from "isConjureProjectLinkEmbed" /* 8860 */;
-import NativeChatCapabilities from "NativeChatCapabilities" /* 8861 */;
+import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8620 */;
+import MarkupParsers from "MarkupParsers" /* 8740 */;
+import ObscuredMediaUtils from "ObscuredMediaUtils" /* 8845 */;
+import ExplicitMediaRedactionModels from "ExplicitMediaRedactionModels" /* 8850 */;
+import sanitizeMediaDimension from "sanitizeMediaDimension" /* 8854 */;
+import RowGeneratorUtilsDefault from "RowGeneratorUtils" /* 8855 */;
+import utils from "utils" /* 8856 */;
+import isConjureProjectLinkEmbedDefault from "isConjureProjectLinkEmbed" /* 8857 */;
+import NativeChatCapabilities from "NativeChatCapabilities" /* 8858 */;
 import size from "module_2" /* 2 */;
 
 const processColor = _mod17.processColor;
@@ -88,11 +88,11 @@ export default function transformEmbeds(arg0) {
                           obj2.height = sanitizeMediaDimension.sanitizeMediaDimension(height);
                           let imageSrc = proxyURL;
                           if (null != proxyURL) {
-                            const obj4Result = obj4(8858);
+                            const obj4Result = obj4(8855);
                             imageSrc = obj4Result.getImageSrc(proxyURL, width, height, !closure_1_1, srcIsAnimated);
                           }
                           obj2.proxyURL = imageSrc;
-                          const obj4Result3 = obj4(8858);
+                          const obj4Result3 = obj4(8855);
                           if (proxyURL == null) {
                             proxyURL = thumbnail.url;
                           }
@@ -217,14 +217,14 @@ export default function transformEmbeds(arg0) {
                               const mapped1 = fields.map((rawName) => {
                                 let result = null;
                                 if (null != rawName.rawName) {
-                                  result = channelId(8743).parseEmbedTitleMarkup(rawName.rawName, channelId);
-                                  const obj = channelId(8743);
+                                  result = channelId(8740).parseEmbedTitleMarkup(rawName.rawName, channelId);
+                                  const obj = channelId(8740);
                                 }
                                 let result1 = null;
                                 if (null != rawName.rawValue) {
                                   const obj3 = { description: rawName.rawValue, channelId, isField: true, ignoreCache, replaceMap: { "\t": "" }, showListsAndHeaders, showMaskedLinks };
-                                  result1 = channelId(8743).parseEmbedDescriptionMarkup(obj3);
-                                  const obj2 = channelId(8743);
+                                  result1 = channelId(8740).parseEmbedDescriptionMarkup(obj3);
+                                  const obj2 = channelId(8740);
                                 }
                                 const obj4 = {};
                                 const merged = Object.assign(rawName);
@@ -253,7 +253,7 @@ export default function transformEmbeds(arg0) {
                                   }
                                   let tmp69 = obj9;
                                   if (null != iconURL) {
-                                    const obj4Result4 = obj4(8858);
+                                    const obj4Result4 = obj4(8855);
                                     obj9.iconURL = obj4Result4.getImageSrc(iconURL, 16, 16, !closure_1_1);
                                     tmp69 = obj9;
                                   }
@@ -373,7 +373,7 @@ export default function transformEmbeds(arg0) {
                                   if (null != iconURL2) {
                                     const obj14 = {};
                                     const merged6 = Object.assign(type.author);
-                                    obj4 = obj4(8858);
+                                    obj4 = obj4(8855);
                                     obj14.iconURL = obj4.getImageSrc(iconURL2, 16, 16, !closure_1_1);
                                     let author = obj14;
                                   } else {

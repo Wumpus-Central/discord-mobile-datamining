@@ -1,15 +1,15 @@
-// === Module 7936: OnboardingHomeUtils ===
+// === Module 7938: OnboardingHomeUtils ===
 
-// Module 7936 (OnboardingHomeUtils)
+// Module 7938 (OnboardingHomeUtils)
 import PseudoGuildLookup from "PseudoGuildLookup" /* 5270 */;
 import GuildOnboardingUtils from "GuildOnboardingUtils" /* 7641 */;
-import GuildOnboardingHomeTypes from "GuildOnboardingHomeTypes" /* 7938 */;
-import useIsNewMemberDefault from "useIsNewMember" /* 7939 */;
-import guildHasOnboardingHomeDefault from "guildHasOnboardingHome" /* 7940 */;
+import GuildOnboardingHomeTypes from "GuildOnboardingHomeTypes" /* 7940 */;
+import useIsNewMemberDefault from "useIsNewMember" /* 7941 */;
+import guildHasOnboardingHomeDefault from "guildHasOnboardingHome" /* 7942 */;
 import ImpersonateStore from "ImpersonateStore" /* 5304 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildStore from "GuildStore" /* 5262 */;
-import GuildOnboardingHomeSettingsStore from "GuildOnboardingHomeSettingsStore" /* 7937 */;
+import GuildOnboardingHomeSettingsStore from "GuildOnboardingHomeSettingsStore" /* 7939 */;
 
 const require = globalThis.__r;
 
@@ -41,7 +41,7 @@ export function useCanSeeOnboardingHome(guild_id) {
           return tmp7;
         } else if (ImpersonateStore.isFullServerPreview(closure_0)) {
           const id = has.id;
-          const isSettingsEmptyResult = enabled(7938).isSettingsEmpty(GuildOnboardingHomeSettingsStore.getSettings(id));
+          const isSettingsEmptyResult = enabled(7940).isSettingsEmpty(GuildOnboardingHomeSettingsStore.getSettings(id));
           hasItem1 = !isSettingsEmptyResult;
           enabled = GuildOnboardingHomeSettingsStore.getEnabled(id);
           if (!isSettingsEmptyResult) {
@@ -55,7 +55,7 @@ export function useCanSeeOnboardingHome(guild_id) {
             const tmp23 = has(constants.GUILD_ONBOARDING) && !enabled;
           }
           let tmp10 = hasItem1;
-          const enabledResult = enabled(7938);
+          const enabledResult = enabled(7940);
         } else {
           tmp10 = guildHasOnboardingHomeDefault(has);
           if (tmp10) {

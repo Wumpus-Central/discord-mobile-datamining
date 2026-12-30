@@ -1,9 +1,9 @@
-// === Module 12342: updateChannelUnreadSettings ===
+// === Module 12360: updateChannelUnreadSettings ===
 
-// Module 12342 (updateChannelUnreadSettings)
+// Module 12360 (updateChannelUnreadSettings)
 import NotificationSettingsUtils from "NotificationSettingsUtils" /* 7782 */;
 import NotificationSettingsModalActionCreatorsDefault from "NotificationSettingsModalActionCreators" /* 7787 */;
-import notificationSettingsFlagUtils from "notificationSettingsFlagUtils" /* 11429 */;
+import notificationSettingsFlagUtils from "notificationSettingsFlagUtils" /* 11447 */;
 import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6266 */;
 
 require = fn;

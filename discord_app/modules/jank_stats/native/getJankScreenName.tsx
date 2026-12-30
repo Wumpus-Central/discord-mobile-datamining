@@ -1,9 +1,9 @@
-// === Module 18773: getJankScreenName ===
+// === Module 18828: getJankScreenName ===
 
-// Module 18773 (getJankScreenName)
+// Module 18828 (getJankScreenName)
 import RootNavigationRef from "RootNavigationRef" /* 5544 */;
-import getScreenAnalyticsName from "getScreenAnalyticsName" /* 18775 */;
-import JankScreenConstants from "JankScreenConstants" /* 18774 */;
+import getScreenAnalyticsName from "getScreenAnalyticsName" /* 18830 */;
+import JankScreenConstants from "JankScreenConstants" /* 18829 */;
 import size from "module_2" /* 2 */;
 
 function resolveScreenName(items) {
