@@ -56,11 +56,11 @@ class StackView {
     closure_0 = tmp3Result;
     obj1 = {
       routes: [],
-      previousState: "y",
-      openingRouteKeys: "ENABLE_AUTOMATIC_ACK",
+      previousState: "Array",
+      openingRouteKeys: "BULK_ACK",
       closingRouteKeys: null,
       replacingRouteKeys: null,
-      descriptors: "REGISTER_VISIBLE_INLINE_CHANNEL",
+      descriptors: null,
     };
     obj1.openingRouteKeys = [];
     obj1.closingRouteKeys = [];

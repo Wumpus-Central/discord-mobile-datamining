@@ -3,11 +3,11 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/nuf/native/components/notification",
-  width: 226.5,
-  height: 151.5,
-  scales: [2],
-  hash: "187d71a360d548b467db5dff5cc21035",
-  name: "notification_upsell",
+  httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images",
+  width: 24,
+  height: 24,
+  scales: [2, 3],
+  hash: "71edbf43dc7b4d94780b9aa2b20aeca2",
+  name: "ArrowsLeftRightIcon",
   type: "png",
 });

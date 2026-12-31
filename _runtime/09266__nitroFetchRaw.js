@@ -149,7 +149,7 @@ let closure_3 = async function _nitroFetchRaw(arg0) {
               redirected: null,
               headers: null,
               bodyBytes: null,
-              bodyString: "Boolean",
+              bodyString: "y",
             };
             let redirected = closure_138_3.redirected;
             if (redirected == null) {

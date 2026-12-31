@@ -1,269 +1,117 @@
 // _runtime/metro/11919__.js
-import AbstractParserWithWordBoundaryChecking from "../11735_AbstractParserWithWordBoundaryChecking.js";
-import now from "../11752_now.js";
-import _classCallCheck from "00041__classCallCheck.js";
-import _createClass from "00042__createClass.js";
-import c3 from "00093__possibleConstructorReturn.js";
-import _getPrototypeOf from "../00095__getPrototypeOf.js";
-import _inherits from "../00098__inherits.js";
+import ReferenceWithTimezone from "../11895_ReferenceWithTimezone.js";
+import Meridiem from "../11897_Meridiem.js";
 
-let self = this;
-const SVCasualDateParser = require;
-function _isNativeReflectConstruct() {
-  try {
-    const _Boolean = Boolean;
-    const call = valueOf.call;
-    const _Reflect = Reflect;
-    const _Boolean2 = Boolean;
-    if (typeof call === "unknown") {
-      let callResult = valueOf();
-    } else {
-      callResult = call(constructResult);
+require = arg1;
+const dependencyMap = arg6;
+function getDaysToWeekday(dateWithAdjustedTimezone, sum, next) {
+  const day = dateWithAdjustedTimezone.getDay();
+  if ("this" === next) {
+    const diff = sum - dateWithAdjustedTimezone.getDay();
+    sum = diff;
+    if (diff < 0) {
+      sum = diff + 7;
     }
-    closure_0 = !callResult;
-    _isNativeReflectConstruct = function _isNativeReflectConstruct() {
-      return closure_0;
-    };
-    return _isNativeReflectConstruct();
-  } catch (err) {}
-}
-let self2 = this;
-if (this) {
-  self2 = self.__createBinding;
-}
-if (self2) {
-  let __setModuleDefault = self;
-  if (self) {
-    __setModuleDefault = self.__setModuleDefault;
-  }
-  if (__setModuleDefault) {
-    let fn = self;
-    if (self) {
-      fn = self.__importStar;
+    return sum;
+  } else if ("last" === next) {
+    const diff1 = sum - dateWithAdjustedTimezone.getDay();
+    let diff2 = diff1;
+    if (diff1 >= 0) {
+      diff2 = diff1 - 7;
     }
-    if (!fn) {
-      fn = function c(arg0) {
-        fn = Object.getOwnPropertyNames;
-        if (!fn) {
-          fn = (obj) => {
-            items = [];
-            for (const key10005 in arg0) {
-              let _Object = Object;
-              hasOwnProperty = Object.prototype.hasOwnProperty;
-              let call = hasOwnProperty.call;
-              if (typeof call === "unknown") {
-                let hasOwnPropertyResult = hasOwnProperty(key10005);
-              } else {
-                hasOwnPropertyResult = call(arg0, key10005);
-              }
-              if (!hasOwnPropertyResult) {
-                continue;
-              } else {
-                items[items.length] = key10005;
-                continue;
-              }
-              continue;
-            }
-            return items;
-          };
-        }
-        return fn(arg0);
-      };
-      fn = (__esModule) => {
-        if (__esModule) {
-          if (__esModule.__esModule) {
-            return __esModule;
-          }
-        }
-        const obj = {};
-        if (null != __esModule) {
-          const arr = fn(__esModule);
-          for (let num = 0; num < arr.length; num = num + 1) {
-            if ("default" !== arr[num]) {
-              let tmp4 = self2(obj, __esModule, arr[num]);
-            }
-          }
-        }
-        __setModuleDefault(obj, __esModule);
-        return obj;
-      };
-    }
-    const _Object3 = Object;
-    let closure_9 = fn(now);
-    const _RegExp = RegExp;
-    const regExp = new RegExp(
-      "(nu|idag|imorgon|\u00F6vermorgon|ig\u00E5r|f\u00F6rrg\u00E5r|i\\s*f\u00F6rrg\u00E5r)(?:\\s*(?:p\u00E5\\s*)?(morgonen?|f\u00F6rmiddagen?|middagen?|eftermiddagen?|kv\u00E4llen?|natten?|midnatt))?(?=\\W|$)",
-      "i",
-    );
-    class SVCasualDateParser {
-      constructor() {
-        self = this;
-        tmp = c2(this, SVCasualDateParser);
-        tmp2 = closure_4;
-        obj = closure_4(SVCasualDateParser);
-        tmp3 = closure_3;
-        if (hasOwnProperty()) {
-          tmp7 = globalThis;
-          _Reflect = Reflect;
-          tmp8 = arguments;
-          constructResult = Reflect.construct(obj, arguments, tmp2(self).constructor);
-        } else {
-          tmp4 = arguments;
-          tmp5 = arguments;
-          constructResult = obj(...arguments);
-        }
-        return tmp3(self, constructResult);
+    return diff2;
+  } else if ("next" === next) {
+    if (day == Meridiem.Weekday.SUNDAY) {
+      let num12 = 7;
+      if (sum != Meridiem.Weekday.SUNDAY) {
+        num12 = sum;
       }
-    }
-    _inherits(SVCasualDateParser, AbstractParserWithWordBoundaryChecking.AbstractParserWithWordBoundaryChecking);
-    const entry = {
-      key: "innerPattern",
-      value: function innerPattern(arg0) {
-        return regExp;
-      },
-    };
-    let items = [entry];
-    const entry1 = {
-      key: "innerExtract",
-      value: function innerExtract(refDate, arg1) {
-        refDate = refDate.refDate;
-        const formatted = arg1[1] || "".toLowerCase();
-        const formatted1 = arg1[2] || "".toLowerCase();
-        const parsingComponents = refDate.createParsingComponents();
-        if ("nu" === formatted) {
-          let nowResult = closure_9.now(refDate.reference);
-        } else if ("idag" === formatted) {
-          nowResult = closure_9.today(refDate.reference);
-        } else {
-          if ("imorgon" !== formatted) {
-            if ("imorn" !== formatted) {
-              if ("ig\u00E5r" === formatted) {
-                const _Date2 = Date;
-                const date = new Date(refDate.getTime());
-                date.setDate(date.getDate() - 1);
-                SVCasualDateParser(11734).assignSimilarDate(parsingComponents, date);
-                SVCasualDateParser(11734).implySimilarTime(parsingComponents, date);
-                nowResult = parsingComponents;
-              } else if ("f\u00F6rrg\u00E5r" === formatted) {
-                const _Date = Date;
-                const date1 = new Date(refDate.getTime());
-                date1.setDate(date1.getDate() - 2);
-                SVCasualDateParser(11734).assignSimilarDate(parsingComponents, date1);
-                SVCasualDateParser(11734).implySimilarTime(parsingComponents, date1);
-                nowResult = parsingComponents;
-              } else {
-                nowResult = parsingComponents;
-              }
-            }
+      let sum3 = num12;
+    } else if (day == Meridiem.Weekday.SATURDAY) {
+      let num9 = 7;
+      if (sum != Meridiem.Weekday.SATURDAY) {
+        let num10 = 8;
+        if (sum != Meridiem.Weekday.SUNDAY) {
+          num10 = 1 + sum;
+        }
+        num9 = num10;
+      }
+      sum3 = num9;
+    } else {
+      if (sum < day) {
+        if (sum != Meridiem.Weekday.SUNDAY) {
+          const diff3 = sum - dateWithAdjustedTimezone.getDay();
+          let sum1 = diff3;
+          if (diff3 < 0) {
+            sum1 = diff3 + 7;
           }
-          const _Date3 = Date;
-          const date2 = new Date(refDate.getTime());
-          date2.setDate(date2.getDate() + 1);
-          SVCasualDateParser(11734).assignSimilarDate(parsingComponents, date2);
-          SVCasualDateParser(11734).implySimilarTime(parsingComponents, date2);
-          nowResult = parsingComponents;
+          sum3 = sum1;
         }
-        switch (formatted1) {
-          case "morgon":
-            nowResult.imply("hour", 6);
-            nowResult.imply("minute", 0);
-            nowResult.imply("second", 0);
-            nowResult.imply("millisecond", 0);
-            return nowResult;
-          case "morgonen":
-            nowResult.imply("hour", 6);
-            nowResult.imply("minute", 0);
-            nowResult.imply("second", 0);
-            nowResult.imply("millisecond", 0);
-            return nowResult;
-          case "f\u00F6rmiddag":
-            nowResult.imply("hour", 9);
-            nowResult.imply("minute", 0);
-            nowResult.imply("second", 0);
-            nowResult.imply("millisecond", 0);
-            break;
-          case "f\u00F6rmiddagen":
-            nowResult.imply("hour", 9);
-            nowResult.imply("minute", 0);
-            nowResult.imply("second", 0);
-            nowResult.imply("millisecond", 0);
-            break;
-          case "middag":
-            nowResult.imply("hour", 12);
-            nowResult.imply("minute", 0);
-            nowResult.imply("second", 0);
-            nowResult.imply("millisecond", 0);
-            break;
-          case "middagen":
-            nowResult.imply("hour", 12);
-            nowResult.imply("minute", 0);
-            nowResult.imply("second", 0);
-            nowResult.imply("millisecond", 0);
-            break;
-          case "eftermiddag":
-            nowResult.imply("hour", 15);
-            nowResult.imply("minute", 0);
-            nowResult.imply("second", 0);
-            nowResult.imply("millisecond", 0);
-            break;
-          case "eftermiddagen":
-            nowResult.imply("hour", 15);
-            nowResult.imply("minute", 0);
-            nowResult.imply("second", 0);
-            nowResult.imply("millisecond", 0);
-            break;
-          case "kv\u00E4ll":
-            nowResult.imply("hour", 20);
-            nowResult.imply("minute", 0);
-            nowResult.imply("second", 0);
-            nowResult.imply("millisecond", 0);
-            break;
-          case "kv\u00E4llen":
-            nowResult.imply("hour", 20);
-            nowResult.imply("minute", 0);
-            nowResult.imply("second", 0);
-            nowResult.imply("millisecond", 0);
-            break;
-          case "natt":
-            if ("midnatt" === formatted1) {
-              nowResult.imply("hour", 0);
-            } else {
-              nowResult.imply("hour", 2);
-            }
-            nowResult.imply("minute", 0);
-            nowResult.imply("second", 0);
-            nowResult.imply("millisecond", 0);
-            break;
-          case "natten":
-            if ("midnatt" === formatted1) {
-              nowResult.imply("hour", 0);
-            } else {
-              nowResult.imply("hour", 2);
-            }
-            nowResult.imply("minute", 0);
-            nowResult.imply("second", 0);
-            nowResult.imply("millisecond", 0);
-            break;
-          case "midnatt":
-            if ("midnatt" === formatted1) {
-              nowResult.imply("hour", 0);
-            } else {
-              nowResult.imply("hour", 2);
-            }
-            nowResult.imply("minute", 0);
-            nowResult.imply("second", 0);
-            nowResult.imply("millisecond", 0);
-            break;
-        }
-        const str = arg1[1] || "";
-        const str2 = arg1[2] || "";
-      },
-    };
-    items[1] = entry1;
-    exports.default = _createClass(SVCasualDateParser, items);
+      }
+      const diff4 = sum - dateWithAdjustedTimezone.getDay();
+      let sum2 = diff4;
+      if (diff4 < 0) {
+        sum2 = diff4 + 7;
+      }
+      sum3 = sum2 + 7;
+    }
+    return sum3;
   } else {
-    const _Object2 = Object;
+    const diff5 = sum - dateWithAdjustedTimezone.getDay();
+    let diff6 = diff5;
+    if (diff5 >= 0) {
+      diff6 = diff5 - 7;
+    }
+    const diff7 = sum - dateWithAdjustedTimezone.getDay();
+    let sum4 = diff7;
+    if (diff7 < 0) {
+      sum4 = diff7 + 7;
+    }
+    if (sum4 < -diff6) {
+      diff6 = sum4;
+    }
+    return diff6;
   }
-} else {
-  let _Object = Object;
+}
+
+export function createParsingComponentsAtWeekday(reference, sum, next) {
+  const parsingComponents = new ReferenceWithTimezone.ParsingComponents(reference);
+  const addDurationAsImpliedResult = parsingComponents.addDurationAsImplied({
+    day: getDaysToWeekday(reference.getDateWithAdjustedTimezone(), sum, next),
+  });
+  addDurationAsImpliedResult.assign("weekday", sum);
+  return addDurationAsImpliedResult;
+}
+export { getDaysToWeekday };
+export function getDaysToWeekdayClosest(getDay, arg1) {
+  const diff = arg1 - getDay.getDay();
+  let diff1 = diff;
+  if (diff >= 0) {
+    diff1 = diff - 7;
+  }
+  const diff2 = arg1 - getDay.getDay();
+  let sum = diff2;
+  if (diff2 < 0) {
+    sum = diff2 + 7;
+  }
+  if (sum < -diff1) {
+    diff1 = sum;
+  }
+  return diff1;
+}
+export function getDaysForwardToWeekday(getDay, arg1) {
+  const diff = arg1 - getDay.getDay();
+  let sum = diff;
+  if (diff < 0) {
+    sum = diff + 7;
+  }
+  return sum;
+}
+export function getBackwardDaysToWeekday(getDay, arg1) {
+  const diff = arg1 - getDay.getDay();
+  let diff1 = diff;
+  if (diff >= 0) {
+    diff1 = diff - 7;
+  }
+  return diff1;
 }

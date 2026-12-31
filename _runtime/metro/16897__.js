@@ -1,12 +1,11 @@
 // _runtime/metro/16897__.js
-import _mod16895 from "16895__.js";
+import _mod16878 from "16878__.js";
+import _mod16898 from "16898__.js";
 
 export default (arg0, arg1) => {
-  const tmp = _mod16895(arg0);
-  if (tmp < 0) {
-    let tmp3 = max(tmp + arg1, 0);
-  } else {
-    tmp3 = min(tmp, arg1);
+  let tmp4;
+  if (!_mod16878(arg0[arg1])) {
+    tmp4 = _mod16898(tmp);
   }
-  return tmp3;
+  return tmp4;
 };

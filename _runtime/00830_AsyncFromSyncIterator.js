@@ -300,9 +300,9 @@ let closure_8 = async function _instrumentStream(arg0) {
                 responseId: "",
                 responseModel: "",
                 responseTimestamp: 0,
-                promptTokens: "isArray",
-                completionTokens: "assign",
-                totalTokens: "__workletHash",
+                promptTokens: "DARK",
+                completionTokens: "backgroundColor",
+                totalTokens: "registerAsset",
                 chatCompletionToolCalls: {},
                 responsesApiToolCalls: [],
               };

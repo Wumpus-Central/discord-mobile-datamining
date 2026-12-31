@@ -1,6 +1,11 @@
 // _runtime/metro/16919__.js
-import _mod16920 from "16920__.js";
-import _mod16927 from "16927__.js";
+import _mod16892 from "16892__.js";
 
-export const URL = _mod16920;
-export const URLSearchParams = _mod16927;
+export default (arg0) => {
+  if (_mod16892(arg0)) {
+    return arg0;
+  } else {
+    const tmp5 = new TypeError(String(arg0) + " is not an object");
+    throw tmp5;
+  }
+};

@@ -1,20 +1,25 @@
 // _runtime/metro/16874__.js
-import _mod16846 from "16846__.js";
-import _mod16872 from "16872__.js";
+import module_16875_mod from "16875__.js";
 
-export default (arg0, arg1) => {
-  if (arguments.length < 2) {
-    const tmp7 = _mod16846[arg0];
-    let tmp8;
-    if (_mod16872(tmp7)) {
-      tmp8 = tmp7;
-    }
-    let tmp3 = tmp8;
-  } else {
-    tmp3 = _mod16846[arg0];
-    if (tmp3) {
-      tmp3 = _mod16846[arg0][arg1];
-    }
-  }
-  return tmp3;
-};
+const call = prototype.call;
+let module_16875 = module_16875_mod;
+if (module_16875) {
+  const bind = prototype.bind;
+  module_16875 = bind.bind(call, call);
+}
+if (!module_16875) {
+  module_16875 = (arg0) => {
+    closure_0 = arg0;
+    return () => {
+      const apply = call.apply;
+      if (typeof apply === "unknown") {
+        let applyArgumentsResult = HermesBuiltin.applyArguments(closure_0);
+      } else {
+        applyArgumentsResult = apply(closure_0, arguments);
+      }
+      return applyArgumentsResult;
+    };
+  };
+}
+
+export default module_16875;

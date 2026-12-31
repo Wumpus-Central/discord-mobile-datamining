@@ -3,11 +3,11 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/images/channel_following",
-  width: 400,
-  height: 96,
-  scales: [2, 3],
-  hash: "81ef5e3417f1e2b40d1fc625c4a63add",
-  name: "channel-following-backdrop-dark",
+  httpServerLocation: "/assets/images/native/wumpus",
+  width: 84,
+  height: 66,
+  scales: [1],
+  hash: "6186005757c9a6da5db2aeedc6cf425e",
+  name: "wumpus-wizard",
   type: "png",
 });

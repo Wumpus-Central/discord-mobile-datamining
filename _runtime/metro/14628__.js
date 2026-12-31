@@ -3,11 +3,11 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/images/native/icons",
-  width: 18,
-  height: 18,
-  scales: [2, 3],
-  hash: "0b73baa146c1e8e06b259fb4eb1affa0",
-  name: "ic_check_18px",
-  type: "png",
+  httpServerLocation: "/assets/modules/premium/tiered_tenure_badging/native/images",
+  width: 78,
+  height: 63.666666666666664,
+  scales: [3],
+  hash: "12db988a3aa80fa68601a7975c65f9c1",
+  name: "asset_emerald_badge_small",
+  type: "webp",
 });

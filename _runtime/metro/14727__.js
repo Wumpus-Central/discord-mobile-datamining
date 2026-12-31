@@ -4,10 +4,10 @@ import registerAsset from "01120__.js";
 export default registerAsset.registerAsset({
   __packager_asset: true,
   httpServerLocation: "/assets/images/native/premium/illustrations",
-  width: 250,
-  height: 125,
+  width: 98,
+  height: 88,
   scales: [2, 3],
-  hash: "055ef15e97264c0633986165b3aae3ac",
-  name: "img_outbound_promotion_redemption",
+  hash: "e786e2db9ac41808374260a48d3a5876",
+  name: "img_marketing_frog",
   type: "png",
 });

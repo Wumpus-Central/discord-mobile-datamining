@@ -1,29 +1,49 @@
 // _runtime/metro/16834__.js
+import emitUnicodeLanguageId from "../16835_emitUnicodeLanguageId.js";
+import compareKV from "../16836_compareKV.js";
+import likelySubtags from "../16839_likelySubtags.js";
+import _mod16840 from "16840__.js";
+import e_mod from "../01161_e.js";
+
 const require = globalThis.__r;
 
-const require = arg1;
-const dependencyMap = arg6;
+let e = e_mod;
+e.__exportStar(emitUnicodeLanguageId, exports);
+let e = e_mod;
+e.__exportStar(_mod16840, exports);
+let e = e_mod;
+e.__exportStar(likelySubtags, exports);
 
-export function getSupportedNumberingSystems(locale) {
-  _require = locale;
-  const numberingSystemNames = require("numberingSystemNames").numberingSystemNames;
-  return numberingSystemNames.filter((item) =>
-    (function isSupportedNumberingSystem(item, arg1) {
-      let str = arg1;
-      if (undefined === arg1) {
-        str = "en";
-      }
-      try {
-        const concat = "".concat;
-        const combined = "".concat(str, "-u-nu-");
-        const memoizedNumberFormat = locale(closure_1_1[0]).createMemoizedNumberFormat(combined.concat(item));
-        if (memoizedNumberFormat.resolvedOptions().numberingSystem !== item) {
-          if ("123" === memoizedNumberFormat.format(123)) {
-            return false;
-          }
+export function getCanonicalLocales(items) {
+  if (undefined === items) {
+    items = [];
+  } else {
+    let arr3 = items;
+    if (typeof items === "string") {
+      const items1 = [items];
+      arr3 = items1;
+    }
+    const items2 = [];
+    let num3 = 0;
+    items = items2;
+    if (0 < arr3.length) {
+      do {
+        let emitUnicodeLocaleIdResult = emitUnicodeLanguageId.emitUnicodeLocaleId(
+          compareKV.CanonicalizeUnicodeLocaleId(require("16838__.js").parseUnicodeLocaleId(arr3[num3])),
+        );
+        if (items2.indexOf(emitUnicodeLocaleIdResult) < 0) {
+          let arr = items2.push(emitUnicodeLocaleIdResult);
         }
-        return true;
-      } catch (err) {}
-    })(item, closure_0),
-  );
+        num3 = num3 + 1;
+        items = items2;
+      } while (num3 < arr3.length);
+    }
+  }
+  return items;
 }
+export const isStructurallyValidLanguageTag = require("16838__.js").isStructurallyValidLanguageTag;
+export const isUnicodeLanguageSubtag = require("16838__.js").isUnicodeLanguageSubtag;
+export const isUnicodeRegionSubtag = require("16838__.js").isUnicodeRegionSubtag;
+export const isUnicodeScriptSubtag = require("16838__.js").isUnicodeScriptSubtag;
+export const parseUnicodeLanguageId = require("16838__.js").parseUnicodeLanguageId;
+export const parseUnicodeLocaleId = require("16838__.js").parseUnicodeLocaleId;

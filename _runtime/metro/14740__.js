@@ -3,11 +3,11 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/images/native/gifting/seasonal",
-  width: 144,
-  height: 150,
-  scales: [1],
-  hash: "fb690a4c8c2a3f037f38e87a73eb44db",
-  name: "chest_idle",
+  httpServerLocation: "/assets/images/native/premium/guild_boosting",
+  width: 420,
+  height: 112,
+  scales: [2, 3],
+  hash: "ef257a9f16374b5c4d64943258d6be61",
+  name: "subscription_placeholder_pattern_dark",
   type: "png",
 });

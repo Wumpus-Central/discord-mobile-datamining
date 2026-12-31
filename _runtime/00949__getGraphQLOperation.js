@@ -52,10 +52,10 @@ function _getGraphQLOperation(operationName) {
       } else {
         const match1 = query.match(/^(?:\s*)(query|mutation|subscription)(?:\s*)[{(]/);
         if (match1) {
-          const obj3 = { operationType: match1[1], operationName: "isArray" };
+          const obj3 = { operationType: match1[1], operationName: "DARK" };
           obj = obj3;
         } else {
-          obj = { operationType: "channelId", operationName: "guildId" };
+          obj = { operationType: "AnalyticEvents", operationName: "Symbol" };
         }
       }
       let operationName2 = obj.operationName;
@@ -334,10 +334,10 @@ export function parseGraphQLQuery(str) {
   } else {
     const match1 = str.match(/^(?:\s*)(query|mutation|subscription)(?:\s*)[{(]/);
     if (match1) {
-      const obj3 = { operationType: match1[1], operationName: "isArray" };
+      const obj3 = { operationType: match1[1], operationName: "DARK" };
       let obj = obj3;
     } else {
-      obj = { operationType: "channelId", operationName: "guildId" };
+      obj = { operationType: "AnalyticEvents", operationName: "Symbol" };
     }
     return obj;
   }

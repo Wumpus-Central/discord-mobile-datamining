@@ -3,11 +3,11 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images",
+  httpServerLocation: "/assets/images/native/icons",
   width: 24,
   height: 24,
   scales: [2, 3],
-  hash: "49797bf2e9feeabeb3ed3af5b9cf8473",
-  name: "SparklesIcon",
+  hash: "a252d183eacce43fd0ee5d8aedb6e162",
+  name: "ic_download_24px",
   type: "png",
 });

@@ -3,11 +3,11 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/images/native/icons",
+  httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images",
   width: 24,
-  height: 32,
+  height: 24,
   scales: [2, 3],
-  hash: "583e025da6cc9fff6f9509a1b27a9fc6",
-  name: "ic_file_small_ae",
+  hash: "8f839a723b53700388132c9e91d8b71b",
+  name: "ArrowLargeUpIcon",
   type: "png",
 });

@@ -1,46 +1,77 @@
 // _runtime/metro/16866__.js
-import _mod16846 from "16846__.js";
 import _mod16867 from "16867__.js";
+import _mod16868 from "16868__.js";
+import _mod16869 from "16869__.js";
+import _mod16906 from "16906__.js";
+import _mod16907 from "16907__.js";
+import _mod16923 from "16923__.js";
+import _mod16924 from "16924__.js";
 
-let tmp = _mod16846.process && _mod16846.process.versions;
-if (!tmp) {
-  tmp = _mod16846.Deno && _mod16846.Deno.version;
-  const tmp2 = _mod16846.Deno && _mod16846.Deno.version;
-}
-let str = tmp;
-if (tmp) {
-  str = tmp.v8;
-}
-let tmp3;
-if (str) {
-  const parts = str.split(".");
-  if (parts[0] <= 0) {
-    let num3 = +parts[0] + parts[1];
+export default (dontCallGetSet, obj) => {
+  ({ target, global: _global, stat } = dontCallGetSet);
+  const tmp3 = _mod16867;
+  if (_global) {
+    let prototype = tmp3;
   } else {
-    num3 = 1;
+    let tmp4 = tmp3[target];
+    if (stat) {
+      if (!tmp4) {
+        tmp4 = _mod16868(target, {});
+      }
+      prototype = tmp4;
+    } else {
+      prototype = tmp4;
+      if (tmp4) {
+        prototype = _mod16867[target].prototype;
+      }
+    }
   }
-  tmp3 = num3;
-  let tmp4 = parts;
-}
-let _module = !tmp3;
-if (!tmp3) {
-  _module = _mod16867;
-}
-if (_module) {
-  const match = _mod16867.match(/Edge\/(\d+)/);
-  let tmp8 = !match;
-  if (match) {
-    tmp8 = match[1] >= 74;
+  if (prototype) {
+    for (const key10024 in arg1) {
+      let tmp21 = arg1[key10024];
+      if (arg0.dontCallGetSet) {
+        obj = _mod16869;
+        let iter = obj.f(prototype, key10024);
+        value = iter;
+        if (iter) {
+          value = iter.value;
+        }
+        let tmp7 = value;
+      } else {
+        tmp7 = prototype[key10024];
+      }
+      let sum = key10024;
+      let tmp12 = _mod16906;
+      if (!_global) {
+        let str4 = "#";
+        if (stat) {
+          str4 = ".";
+        }
+        sum = target + str4 + key10024;
+      }
+      if (!tmp12(sum, arg0.forced)) {
+        if (undefined !== tmp7) {
+          if (typeof tmp21 === typeof tmp7) {
+            continue;
+          } else {
+            let tmp22 = _mod16907(tmp21, tmp7);
+          }
+        }
+        continue;
+      }
+      let sham = arg0.sham;
+      if (!sham) {
+        let sham2 = tmp7;
+        if (tmp7) {
+          sham2 = tmp7.sham;
+        }
+        sham = sham2;
+      }
+      if (sham) {
+        let tmp14 = _mod16923(tmp21, "sham", true);
+      }
+      let tmp19 = _mod16924(prototype, key10024, tmp21, arg0);
+      continue;
+    }
   }
-  _module = tmp8;
-  tmp4 = match;
-}
-if (_module) {
-  _module = _mod16867.match(/Chrome\/(\d+)/);
-  tmp4 = _module;
-}
-if (_module) {
-  tmp3 = +tmp4[1];
-}
-
-export default tmp3;
+};

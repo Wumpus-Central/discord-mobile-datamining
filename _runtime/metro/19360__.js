@@ -7,7 +7,7 @@ export default registerAsset.registerAsset({
   width: 24,
   height: 24,
   scales: [2, 3],
-  hash: "04c46d63a9ed0af066e3c9c84ab9d498",
-  name: "ArrowLargeRightIcon",
+  hash: "9562866a04cfa1ca84a75aa96d85c330",
+  name: "ExperimentalScreenTransferIcon",
   type: "png",
 });

@@ -3,11 +3,11 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/design/components/Illustration/native/redesign/generated/images",
-  width: 232,
-  height: 126,
+  httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images",
+  width: 24,
+  height: 24,
   scales: [2, 3],
-  hash: "4a0bc494eeca38c1cab5c56f66dbf1f3",
-  name: "no_mutual_friends_darker",
+  hash: "027cfc6a5bd867529dfeaf25fa2ca1f4",
+  name: "HeadphonesIcon",
   type: "png",
 });

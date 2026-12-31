@@ -3,11 +3,11 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/images/native/main_tabs",
+  httpServerLocation: "/assets/modules/notifications/images",
   width: 24,
   height: 24,
-  scales: [2, 3],
-  hash: "afec4e7bfe67c8da93450ca26af6a62e",
-  name: "NotificationCenter",
+  scales: [1],
+  hash: "afb8437f0b213ed64061f7aca7dc8028",
+  name: "ic_bell_on",
   type: "png",
 });

@@ -1,36 +1,38 @@
 // _runtime/metro/16880__.js
-import _mod16871 from "16871__.js";
-import _mod16872 from "16872__.js";
-import _mod16879 from "16879__.js";
+import withoutSetter from "../16881_withoutSetter.js";
+import _mod16892 from "16892__.js";
+import _mod16894 from "16894__.js";
+import _mod16897 from "16897__.js";
+import _mod16900 from "16900__.js";
+import _mod16901 from "16901__.js";
+
+let closure_3 = withoutSetter("toPrimitive");
 
 export default (arg0, arg1) => {
-  if ("string" === arg1) {
-    const toString = arg0.toString;
-    if (_mod16872(toString)) {
-      const tmp4 = _mod16879(toString, arg0);
-      if (!tmpResult(tmp4)) {
-        return tmp4;
+  if (_mod16892(arg0)) {
+    if (!_mod16894(arg0)) {
+      let str = arg1;
+      const tmp4 = _mod16897(arg0, closure_3);
+      if (tmp4) {
+        if (undefined === str) {
+          str = "default";
+        }
+        const tmp5 = _mod16900(tmp4, arg0, str);
+        if (_mod16892(tmp5)) {
+          if (!_mod16894(tmp5)) {
+            const tmp9 = new TypeError("Can't convert object to primitive value");
+            throw tmp9;
+          }
+        }
+        return tmp5;
+      } else {
+        let str2 = str;
+        if (undefined === str) {
+          str2 = "number";
+        }
+        return _mod16901(arg0, str2);
       }
-      tmpResult = _mod16871;
     }
   }
-  const valueOf = arg0.valueOf;
-  if (_mod16872(valueOf)) {
-    const tmp8 = _mod16879(valueOf, arg0);
-    if (!tmp5Result(tmp8)) {
-      return tmp8;
-    }
-    tmp5Result = _mod16871;
-  }
-  if ("string" !== arg1) {
-    const toString2 = arg0.toString;
-    if (_mod16872(toString2)) {
-      const tmp10 = _mod16879(toString2, arg0);
-      if (!tmp5Result2(tmp10)) {
-        return tmp10;
-      }
-      tmp5Result2 = _mod16871;
-    }
-  }
-  throw new TypeError("Can't convert object to primitive value");
+  return arg0;
 };

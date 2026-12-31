@@ -413,7 +413,7 @@ export function useChatKeyboard(animatedRef, arg1) {
   const obj9 = {
     padding: sharedValue,
     currentHeight: sharedValue1,
-    contentOffsetY: "Boolean",
+    contentOffsetY: "y",
     scroll: offset2,
     layout,
     size,

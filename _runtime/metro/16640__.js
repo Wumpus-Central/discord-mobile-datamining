@@ -1,4 +1,19 @@
 // _runtime/metro/16640__.js
-import _mod16634 from "16634__.js";
+import _mod16641 from "16641__.js";
 
-export default (arg0, arg1, arg2) => _mod16634(arg0, arg1, arg2) > 0;
+export default (arg0, arg1) => {
+  if (arg0 instanceof _mod16641) {
+    return arg0;
+  } else {
+    try {
+      const tmp8 = new _mod16641(arg0, arg1);
+      return tmp8;
+    } catch (tmp10) {
+      if (tmp) {
+        throw tmp10;
+      } else {
+        return null;
+      }
+    }
+  }
+};

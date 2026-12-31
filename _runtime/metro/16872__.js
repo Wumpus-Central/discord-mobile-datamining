@@ -1,19 +1,5 @@
 // _runtime/metro/16872__.js
-let all = typeof document === "object";
-if (typeof document === "object") {
-  const _document = document;
-  all = document.all;
-}
-if (undefined === all) {
-  if (undefined !== all) {
-    let fn = (fn) => {
-      let tmp = typeof fn === "function";
-      if (typeof fn !== "function") {
-        tmp = fn === all;
-      }
-      return tmp;
-    };
-  }
-  module.exports = fn;
-}
-fn = (fn) => typeof fn === "function";
+import _mod16873 from "16873__.js";
+import _mod16877 from "16877__.js";
+
+export default (arg0) => _mod16873(_mod16877(arg0));

@@ -81,10 +81,10 @@ export function VirtualDetector(children) {
             viewTag: tmp,
             handlerTags,
             methods: tmp2.gesture.detectorCallbacks,
-            viewRef: "Array",
+            viewRef: "isArray",
             userSelect: "useDisplayNameStylesFont-native",
-            touchAction: "body-sm/normal",
-            enableContextMenu: "text-default",
+            touchAction: "GAME_PROFILE_SET_PENDING_RETURN",
+            enableContextMenu: null,
           };
           ({
             userSelect: obj.userSelect,

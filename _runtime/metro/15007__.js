@@ -3,11 +3,11 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/game_console/images",
-  width: 126,
-  height: 118,
+  httpServerLocation: "/assets/modules/stage_channels/native/images",
+  width: 24,
+  height: 24,
   scales: [2, 3],
-  hash: "02b1067b85b45dd047c8c944ed8c1d6e",
-  name: "devices_not_found",
+  hash: "c92d320fd21bb0101a6666a8b816e255",
+  name: "ic_raised_hand_list",
   type: "png",
 });

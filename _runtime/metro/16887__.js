@@ -1,19 +1,46 @@
 // _runtime/metro/16887__.js
-import _mod16853 from "16853__.js";
-import _mod16874 from "16874__.js";
-import f2 from "../16888_f.js";
-import _mod16898 from "16898__.js";
-import _mod16899 from "16899__.js";
+import _mod16867 from "16867__.js";
+import _mod16888 from "16888__.js";
 
-let closure_2 = _mod16853([].concat);
+let tmp = _mod16867.process && _mod16867.process.versions;
+if (!tmp) {
+  tmp = _mod16867.Deno && _mod16867.Deno.version;
+  const tmp2 = _mod16867.Deno && _mod16867.Deno.version;
+}
+let str = tmp;
+if (tmp) {
+  str = tmp.v8;
+}
+let tmp3;
+if (str) {
+  const parts = str.split(".");
+  if (parts[0] <= 0) {
+    let num3 = +parts[0] + parts[1];
+  } else {
+    num3 = 1;
+  }
+  tmp3 = num3;
+  let tmp4 = parts;
+}
+let _module = !tmp3;
+if (!tmp3) {
+  _module = _mod16888;
+}
+if (_module) {
+  const match = _mod16888.match(/Edge\/(\d+)/);
+  let tmp8 = !match;
+  if (match) {
+    tmp8 = match[1] >= 74;
+  }
+  _module = tmp8;
+  tmp4 = match;
+}
+if (_module) {
+  _module = _mod16888.match(/Chrome\/(\d+)/);
+  tmp4 = _module;
+}
+if (_module) {
+  tmp3 = +tmp4[1];
+}
 
-export default _mod16874("Reflect", "ownKeys") ||
-  function ownKeys(arg0) {
-    const fResult = f2.f(_mod16898(arg0));
-    const f = _mod16899.f;
-    let tmp2 = fResult;
-    if (f) {
-      tmp2 = closure_2(fResult, f(arg0));
-    }
-    return tmp2;
-  };
+export default tmp3;
