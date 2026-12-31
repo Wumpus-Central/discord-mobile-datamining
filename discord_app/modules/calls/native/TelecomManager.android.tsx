@@ -1,25 +1,25 @@
-// === Module 20925: TelecomManager ===
+// === Module 20932: TelecomManager ===
 
-// Module 20925 (TelecomManager)
+// Module 20932 (TelecomManager)
 import LoggerDefault from "Logger" /* 3 */;
 import MetaQuestUtils from "MetaQuestUtils" /* 1634 */;
 import AudioActionCreatorsDefault from "AudioActionCreators" /* 5753 */;
 import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6240 */;
 import CallActionCreatorsDefault from "CallActionCreators" /* 8193 */;
 import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 9324 */;
-import SoundUtils from "SoundUtils" /* 11408 */;
-import useHasVideoPermission from "useHasVideoPermission" /* 12835 */;
-import useScreenshareUtils from "useScreenshareUtils" /* 12836 */;
-import NativeAppLifecycleModuleDefault from "NativeAppLifecycleModule" /* 17079 */;
-import NativeTelecomModuleDefault from "NativeTelecomModule" /* 20926 */;
+import SoundUtils from "SoundUtils" /* 11602 */;
+import useHasVideoPermission from "useHasVideoPermission" /* 12947 */;
+import useScreenshareUtils from "useScreenshareUtils" /* 12948 */;
+import NativeAppLifecycleModuleDefault from "NativeAppLifecycleModule" /* 17100 */;
+import NativeTelecomModuleDefault from "NativeTelecomModule" /* 20933 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import SoundpackStore from "SoundpackStore" /* 11409 */;
+import SoundpackStore from "SoundpackStore" /* 11603 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5987 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import CallStore from "CallStore" /* 8202 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import MediaEngineStore from "MediaEngineStore" /* 2140 */;
-import NotificationSettingsStore from "NotificationSettingsStore" /* 11384 */;
+import NotificationSettingsStore from "NotificationSettingsStore" /* 11578 */;
 import RTCConnectionStore from "RTCConnectionStore" /* 5595 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
 import StreamerModeStore from "StreamerModeStore" /* 5600 */;
@@ -360,9 +360,9 @@ prototype["reportIncomingCall"] = function reportIncomingCall(channelId) {
       const obj3 = { guildId };
       tmp19 = obj3;
     }
-    const obj4 = self(20926);
-    const reportIncomingCallResult = self(20926).reportIncomingCall(channelId, channelName, tmp19);
-    self(20926).reportIncomingCall(channelId, channelName, tmp19).then((result) => {
+    const obj4 = self(20933);
+    const reportIncomingCallResult = self(20933).reportIncomingCall(channelId, channelName, tmp19);
+    self(20933).reportIncomingCall(channelId, channelName, tmp19).then((result) => {
       if (!result) {
         obj.warn("Failed to report incoming call: resolved false");
         self.clearCall(closure_0);
@@ -371,7 +371,7 @@ prototype["reportIncomingCall"] = function reportIncomingCall(channelId) {
       obj.warn("Failed to report incoming call:", error);
       self.clearCall(closure_0);
     });
-    const nextPromise = self(20926).reportIncomingCall(channelId, channelName, tmp19).then((result) => {
+    const nextPromise = self(20933).reportIncomingCall(channelId, channelName, tmp19).then((result) => {
       if (!result) {
         obj.warn("Failed to report incoming call: resolved false");
         self.clearCall(closure_0);
@@ -385,7 +385,7 @@ prototype["cancelIncomingCall"] = function cancelIncomingCall(channelId) {
   const self = this;
   closure_0 = channelId;
   obj.info("Cancelling incoming call:", channelId);
-  obj = self(20926);
+  obj = self(20933);
   const cancelIncomingCallResult = obj.cancelIncomingCall(channelId);
   return obj.cancelIncomingCall(channelId).then(() => {
     self.clearCall(closure_0);
@@ -805,7 +805,7 @@ prototype["startCall"] = function startCall(arg0) {
 prototype["endCall"] = function endCall(channelId) {
   const self = this;
   obj.info("Ending call:", channelId.channelId);
-  obj = self(20926);
+  obj = self(20933);
   const endCallResult = obj.endCall(channelId.channelId);
   return obj.endCall(channelId.channelId).then((result) => {
     self.clearCall(channelId.channelId);
@@ -958,7 +958,7 @@ prototype["handleScreenShareStoreChange"] = function handleScreenShareStoreChang
           const result = self.clearPendingScreenShareOffSync();
           if (tmp3) {
             obj.info("Syncing Discord -> Call Bar screen share state: true");
-            obj = self(20926);
+            obj = self(20933);
             obj.setScreenShareState(self.currentCall.channelId, true, true);
           } else {
             let channelId = self.currentCall.channelId;

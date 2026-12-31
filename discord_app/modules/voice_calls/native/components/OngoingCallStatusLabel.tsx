@@ -1,6 +1,6 @@
-// === Module 15248: OngoingCallStatusLabel ===
+// === Module 15274: OngoingCallStatusLabel ===
 
-// Module 15248 (OngoingCallStatusLabel)
+// Module 15274 (OngoingCallStatusLabel)
 import noop from "module_19" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import CallStore from "CallStore" /* 8202 */;

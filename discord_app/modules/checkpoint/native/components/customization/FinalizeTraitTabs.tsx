@@ -1,14 +1,14 @@
-// === Module 13516: FinalizeTraitTabs ===
+// === Module 13619: FinalizeTraitTabs ===
 
-// Module 13516 (FinalizeTraitTabs)
+// Module 13619 (FinalizeTraitTabs)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
 import Text_Text from "Text/Text" /* 5926 */;
-import CheckpointPressable from "CheckpointPressable" /* 13453 */;
-import showNitroLockedToastDefault from "showNitroLockedToast" /* 13458 */;
+import CheckpointPressable from "CheckpointPressable" /* 13556 */;
+import showNitroLockedToastDefault from "showNitroLockedToast" /* 13561 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 
@@ -336,7 +336,7 @@ export function FinalizeTraitTabs(activeCustomizationOption) {
           showNitroLockedToastDefault(closure_5);
         } else if (closure_8) {
           const obj = { selectedOption: activeCustomizationOption, onSelectOption };
-          ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(13517, dependencyMap.paths), "CheckpointFinalizeTraitPicker", obj);
+          ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(13620, dependencyMap.paths), "CheckpointFinalizeTraitPicker", obj);
         } else if (null != moreTabOption) {
           onSelectOption(tmp3);
         }
@@ -346,7 +346,7 @@ export function FinalizeTraitTabs(activeCustomizationOption) {
       handleTabLayout("more", nativeEvent);
     };
     const obj6 = { color: tmp15, size: "xs" };
-    obj3.trailing = str(tmp2(13518).ChevronSmallDownIcon, obj6);
+    obj3.trailing = str(tmp2(11372).ChevronSmallDownIcon, obj6);
     items2[1] = str(ref2, obj3);
     obj2.children = items2;
     obj.children = tmp20(tmp21, obj2);

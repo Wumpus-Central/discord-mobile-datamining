@@ -1,6 +1,6 @@
-// === Module 18606: useTrackProductCardImpression ===
+// === Module 18625: useTrackProductCardImpression ===
 
-// Module 18606 (useTrackProductCardImpression)
+// Module 18625 (useTrackProductCardImpression)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import CollectiblesUtils from "CollectiblesUtils" /* 8534 */;
 import noop from "module_19" /* 19 */;

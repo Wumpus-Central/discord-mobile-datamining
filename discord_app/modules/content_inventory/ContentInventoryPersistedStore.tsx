@@ -1,6 +1,6 @@
-// === Module 13200: ContentInventoryPersistedStore ===
+// === Module 13303: ContentInventoryPersistedStore ===
 
-// Module 13200 (ContentInventoryPersistedStore)
+// Module 13303 (ContentInventoryPersistedStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;

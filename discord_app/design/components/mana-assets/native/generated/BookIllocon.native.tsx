@@ -1,11 +1,11 @@
-// === Module 14266: BookIllocon ===
+// === Module 14349: BookIllocon ===
 
-// Module 14266 (BookIllocon)
+// Module 14349 (BookIllocon)
 import FastImageDefault from "FastImage" /* 6122 */;
 import assetHelpers from "assetHelpers" /* 7123 */;
-import _modDef14267 from "module_14267" /* 14267 */;
-import _modDef14268 from "module_14268" /* 14268 */;
-import _modDef14269 from "module_14269" /* 14269 */;
+import _modDef14350 from "module_14350" /* 14350 */;
+import _modDef14351 from "module_14351" /* 14351 */;
+import _modDef14352 from "module_14352" /* 14352 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -35,11 +35,11 @@ class BookIllocon {
   }
 }
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef14267 }, 3: null };
-const obj2 = { uri: _modDef14267 };
-obj[2] = { uri: _modDef14268 };
-const obj3 = { uri: _modDef14268 };
-obj[3] = { uri: _modDef14269 };
+let obj = { 1: null, 2: { uri: _modDef14350 }, 3: null };
+const obj2 = { uri: _modDef14350 };
+obj[2] = { uri: _modDef14351 };
+const obj3 = { uri: _modDef14351 };
+obj[3] = { uri: _modDef14352 };
 BookIllocon.asset = { kind: "illocon", width: 64, height: 64 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/BookIllocon.native.tsx");

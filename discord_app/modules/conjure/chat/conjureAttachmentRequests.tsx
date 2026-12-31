@@ -1,6 +1,6 @@
-// === Module 11206: conjureAttachmentRequests ===
+// === Module 11208: conjureAttachmentRequests ===
 
-// Module 11206 (conjureAttachmentRequests)
+// Module 11208 (conjureAttachmentRequests)
 import conjureWorkerFetch from "conjureWorkerFetch" /* 8034 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 

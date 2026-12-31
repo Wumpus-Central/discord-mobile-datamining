@@ -1,12 +1,12 @@
-// === Module 13951: ChatInputRightActions ===
+// === Module 14040: ChatInputRightActions ===
 
-// Module 13951 (ChatInputRightActions)
+// Module 14040 (ChatInputRightActions)
 import nativeDefault from "native" /* 575 */;
 import _modDef1662 from "module_1662" /* 1662 */;
 import native from "native" /* 5431 */;
-import ChatInputActionButtonGiftOrThreadDefault from "ChatInputActionButtonGiftOrThread" /* 13791 */;
-import ChatInputActionButtonTransitionItem from "ChatInputActionButtonTransitionItem" /* 13792 */;
-import useChatInputFloatingBounceDefault from "useChatInputFloatingBounce" /* 13793 */;
+import ChatInputActionButtonTransitionItem from "ChatInputActionButtonTransitionItem" /* 11496 */;
+import useChatInputFloatingBounceDefault from "useChatInputFloatingBounce" /* 11498 */;
+import ChatInputActionButtonGiftOrThreadDefault from "ChatInputActionButtonGiftOrThread" /* 13885 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -99,11 +99,11 @@ function LeftSlot(state) {
   obj2.style = items;
   const tmp = useChatInputFloatingBounceDefault({ visible: state !== native.TransitionStates.YEETED, initiallyVisible: state !== native.TransitionStates.ENTERED, enterDelayMs, onExitComplete: cleanup });
   const merged = Object.assign(ChatInputActionButtonTransitionItem.interactivityProps(isInteractive));
-  obj2.children = metroImportDefault(ChatInputActionButtonGiftOrThreadDefault, { canStartThreads: false, channel, onPress, styleButton: "formatToPlainString", shouldShowThread: "enabled" });
+  obj2.children = metroImportDefault(ChatInputActionButtonGiftOrThreadDefault, { canStartThreads: false, channel, onPress, styleButton: "formatToPlainString", shouldShowThread: "\u0420\u0443\u0441\u0441\u043A\u0438\u0439" });
   return metroImportDefault(_modDef1662.View, obj2);
 }
 const View = fn(17).View;
-const enterDelayMs = fn(13548).CHAT_INPUT_FLOATING_BOUNCE_ENTER_DELAY_MS;
+const enterDelayMs = fn(11497).CHAT_INPUT_FLOATING_BOUNCE_ENTER_DELAY_MS;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
 const createStyles = fn(5398);

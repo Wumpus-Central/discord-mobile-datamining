@@ -1,13 +1,13 @@
-// === Module 11154: useConjureAppLauncherSetting ===
+// === Module 11156: useConjureAppLauncherSetting ===
 
-// Module 11154 (useConjureAppLauncherSetting)
-import conjureViewPlacement from "conjureViewPlacement" /* 11157 */;
-import ConjureViewsActionCreators from "ConjureViewsActionCreators" /* 11159 */;
+// Module 11156 (useConjureAppLauncherSetting)
+import conjureViewPlacement from "conjureViewPlacement" /* 11159 */;
+import ConjureViewsActionCreators from "ConjureViewsActionCreators" /* 11161 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
 import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 8005 */;
-import ConjurePendingViewPlacementStore from "ConjurePendingViewPlacementStore" /* 11155 */;
+import ConjurePendingViewPlacementStore from "ConjurePendingViewPlacementStore" /* 11157 */;
 
 const require = globalThis.__r;
 
@@ -88,58 +88,68 @@ export default function useConjureAppLauncherSetting(arg0) {
     tmp11 = memo.appChannels.length > 0;
   }
   if (null != stateFromStores2) {
-    let tmp12 = null != stateFromStores2.activity || null != stateFromStores2.voiceChannel;
-    const tmp15 = null != stateFromStores2.activity || null != stateFromStores2.voiceChannel;
+    let requestedAppLauncher = null != stateFromStores2.activity || null != stateFromStores2.voiceChannel;
+    const tmp17 = null != stateFromStores2.activity || null != stateFromStores2.voiceChannel;
   } else {
-    if (isConjureLiveResult) {
-      if (null != views) {
-        tmp12 = null != views.mounts.activity || null != views.mounts.voiceChannel;
-        const tmp14 = null != views.mounts.activity || null != views.mounts.voiceChannel;
+    if (!tmp6) {
+      let requestedAppLauncher1;
+      if (views != null) {
+        requestedAppLauncher1 = views.requestedAppLauncher;
+      }
+      if (null != requestedAppLauncher1) {
+        requestedAppLauncher = views.requestedAppLauncher;
       }
     }
-    tmp12 = null != memo;
-    if (tmp12) {
-      tmp12 = null != memo.activity || null != memo.voiceChannel;
-      const tmp13 = null != memo.activity || null != memo.voiceChannel;
+    if (!isConjureLiveResult) {
+      let tmp13 = null != memo;
+      if (tmp13) {
+        tmp13 = null != memo.activity || null != memo.voiceChannel;
+        const tmp14 = null != memo.activity || null != memo.voiceChannel;
+      }
     }
+    let tmp15 = null != views.mounts.activity;
+    if (!tmp15) {
+      views = views.mounts.voiceChannel;
+      tmp15 = null != views;
+    }
+    tmp13 = tmp15;
   }
-  closure_7 = tmp12;
   let obj3 = require("initialize");
-  [tmp17, closure_8] = views.useState(undefined);
-  let tmp18 = tmp17;
-  if (tmp17 == null) {
-    tmp18 = tmp12;
+  [tmp19, closure_8] = views.useState(undefined);
+  let tmp20 = tmp19;
+  if (tmp19 == null) {
+    tmp20 = requestedAppLauncher;
   }
-  closure_9 = tmp18;
-  let tmp19 = tmp11;
+  requestedAppLauncher = tmp20;
+  let tmp21 = tmp11;
   if (tmp11) {
-    tmp19 = undefined !== tmp17;
+    tmp21 = undefined !== tmp19;
   }
-  if (tmp19) {
-    tmp19 = tmp17 !== tmp12;
+  if (tmp21) {
+    tmp21 = tmp19 !== requestedAppLauncher;
   }
-  closure_10 = tmp19;
-  const items7 = [tmp12];
-  const items8 = [tmp18, tmp19, memo, arg0, views1];
+  closure_10 = tmp21;
+  const items7 = [requestedAppLauncher];
+  const items8 = [tmp20, tmp21, memo, arg0, views1];
   const callback = obj5.useCallback((arg0) => {
     let tmp2;
-    if (arg0 !== closure_7) {
+    if (arg0 !== requestedAppLauncher) {
       tmp2 = arg0;
     }
     return closure_1_8(tmp2);
   }, items7);
-  const tmp16 = _slicedToArray(views.useState(undefined), 2);
+  const tmp18 = _slicedToArray(views.useState(undefined), 2);
   return {
     available: tmp11,
-    checked: tmp18,
-    hasEdit: tmp19,
+    checked: tmp20,
+    hasEdit: tmp21,
     onChange: callback,
     submit: views.useCallback(() => {
       if (closure_10) {
         if (null != memo) {
           if (null != views1) {
             let obj4 = { activity: null, voiceChannel: null };
-            if (closure_9) {
+            if (requestedAppLauncher) {
               obj4.activity = conjureViewPlacement.conjureViewForSurface("activity", memo, views1);
               obj4.voiceChannel = conjureViewPlacement.conjureViewForSurface("voice_channel", memo, views1);
               let tmp3 = obj4;

@@ -32,9 +32,6 @@ export function conjureAppRoute(arg0) {
 export function isConjurePagePath(pathname) {
   return null != matchPathCompat.matchPath(pathname, { path: items, exact: true });
 }
-export function isConjureAppPath(pathname) {
-  return null != matchPathCompat.matchPath(pathname, { path: CONJURE_APPResult, exact: true });
-}
 export const CONJURE_SERVER_PROJECT_PATH = CHANNELResult;
 export function conjureServerProjectRoute(result, arg1) {
   return Routes.CHANNEL(result, StaticChannelRoute.CONJURE_PROJECT, arg1);

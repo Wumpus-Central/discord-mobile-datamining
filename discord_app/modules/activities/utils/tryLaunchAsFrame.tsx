@@ -1,10 +1,10 @@
-// === Module 11265: tryLaunchAsFrame ===
+// === Module 11267: tryLaunchAsFrame ===
 
-// Module 11265 (tryLaunchAsFrame)
+// Module 11267 (tryLaunchAsFrame)
 import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5581 */;
 import FramesActionCreatorsDefault from "FramesActionCreators" /* 10108 */;
-import getFrameSurfaces from "getFrameSurfaces" /* 11222 */;
-import openFrameInAppChannelDefault from "openFrameInAppChannel" /* 11266 */;
+import getFrameSurfaces from "getFrameSurfaces" /* 11224 */;
+import openFrameInAppChannelDefault from "openFrameInAppChannel" /* 11268 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
 
 require = fn;

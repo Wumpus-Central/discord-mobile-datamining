@@ -1,27 +1,27 @@
-// === Module 20552: VoicePanelHeaderSpeaker ===
+// === Module 20559: VoicePanelHeaderSpeaker ===
 
-// Module 20552 (VoicePanelHeaderSpeaker)
+// Module 20559 (VoicePanelHeaderSpeaker)
 import util from "util" /* 1114 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import dismissible_content from "dismissible_content" /* 5234 */;
 import NativeViewDefault from "NativeView" /* 6877 */;
 import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 7934 */;
 import showAudioOutputSelector from "showAudioOutputSelector" /* 9507 */;
-import getConsoleIconDefault from "getConsoleIcon" /* 15217 */;
-import VoicePanelIconButtonDefault from "VoicePanelIconButton" /* 20503 */;
-import useSpeakerTooltipsDefault from "useSpeakerTooltips" /* 20555 */;
+import getConsoleIconDefault from "getConsoleIcon" /* 15243 */;
+import VoicePanelIconButtonDefault from "VoicePanelIconButton" /* 20510 */;
+import useSpeakerTooltipsDefault from "useSpeakerTooltips" /* 20562 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import noop from "module_19" /* 19 */;
 import GameConsoleStore from "GameConsoleStore" /* 5589 */;
 import AudioRouteStore from "AudioRouteStore" /* 5619 */;
-import AudioRouteSwitchingStore from "AudioRouteSwitchingStore" /* 20554 */;
+import AudioRouteSwitchingStore from "AudioRouteSwitchingStore" /* 20561 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import SessionsStore from "SessionsStore" /* 5590 */;
 
 require = fn;
 let closure_3 = ["ref"];
 const NativeModules = fn(17).NativeModules;
-const setVoiceUpsellDismissed = fn(20553).setVoiceUpsellDismissed;
+const setVoiceUpsellDismissed = fn(20560).setVoiceUpsellDismissed;
 const PlatformTypes = fn(1071).PlatformTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_14, Fragment: closure_15, jsxs: closure_16 } = jsxProd);
@@ -245,7 +245,7 @@ export default noop.memo(function VoicePanelHeaderSpeaker(isConnectedToVoiceChan
     function renderButton(arg0) {
       let tmp = arg0;
       if (arg0 == null) {
-        const obj = { onPress, ref: "isArray" };
+        const obj = { onPress, ref: "DARK" };
         tmp = obj;
       }
       const obj2 = { targetRef: ref, canShowTooltip: null };

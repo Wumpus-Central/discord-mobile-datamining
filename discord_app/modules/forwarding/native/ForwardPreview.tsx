@@ -1,6 +1,6 @@
-// === Module 15309: ForwardPreview ===
+// === Module 15335: ForwardPreview ===
 
-// Module 15309 (ForwardPreview)
+// Module 15335 (ForwardPreview)
 import apply from "apply" /* 12 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
@@ -15,10 +15,10 @@ import ClipView from "ClipView" /* 9031 */;
 import CirclePlayIcon from "CirclePlayIcon" /* 9650 */;
 import ChatItemDefault from "ChatItem" /* 10257 */;
 import AttachmentIcon2 from "AttachmentIcon" /* 10261 */;
-import ImagesIcon2 from "ImagesIcon" /* 14065 */;
-import ForwardPreviewUtils from "ForwardPreviewUtils" /* 15310 */;
-import MosaicMediaType from "MosaicMediaType" /* 15311 */;
-import CheckpointForwardPreviewDefault from "CheckpointForwardPreview" /* 15312 */;
+import ImagesIcon2 from "ImagesIcon" /* 11485 */;
+import ForwardPreviewUtils from "ForwardPreviewUtils" /* 15336 */;
+import MosaicMediaType from "MosaicMediaType" /* 15337 */;
+import CheckpointForwardPreviewDefault from "CheckpointForwardPreview" /* 15338 */;
 import noop from "module_19" /* 19 */;
 
 const ClipViewDefault = ClipView;

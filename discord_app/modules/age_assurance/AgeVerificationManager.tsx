@@ -1,6 +1,6 @@
-// === Module 20737: AgeVerificationManager ===
+// === Module 20744: AgeVerificationManager ===
 
-// Module 20737 (AgeVerificationManager)
+// Module 20744 (AgeVerificationManager)
 import LoggerDefault from "Logger" /* 3 */;
 import MessageEmbedTypes from "MessageEmbedTypes" /* 1093 */;
 import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 5231 */;
@@ -10,7 +10,7 @@ import MessageActionCreatorsDefault from "MessageActionCreators" /* 6229 */;
 import ChannelMessagesDefault from "ChannelMessages" /* 6723 */;
 import ManualReviewActionCreators from "ManualReviewActionCreators" /* 8415 */;
 import SettingsDefaultFeature from "SettingsDefaultFeature" /* 8510 */;
-import AgeVerificationSystemNotificationUtils from "AgeVerificationSystemNotificationUtils" /* 13166 */;
+import AgeVerificationSystemNotificationUtils from "AgeVerificationSystemNotificationUtils" /* 13269 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ChannelSectionStore from "ChannelSectionStore" /* 8478 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
@@ -141,8 +141,8 @@ const prototype = function AgeVerificationManager() {
               tmp4 = type1 !== tmp3.GUILD_MEDIA;
             }
             if (!tmp4) {
-              closure_1_0(12044).preloadForumThreads(channel);
-              const obj = closure_1_0(12044);
+              closure_1_0(12161).preloadForumThreads(channel);
+              const obj = closure_1_0(12161);
             }
           })(tmp22);
           const currentSidebarChannelId = ChannelSectionStore.getCurrentSidebarChannelId(tmp22);

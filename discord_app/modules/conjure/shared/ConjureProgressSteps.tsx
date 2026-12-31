@@ -1,6 +1,6 @@
-// === Module 11347: ConjureProgressSteps ===
+// === Module 11349: ConjureProgressSteps ===
 
-// Module 11347 (ConjureProgressSteps)
+// Module 11349 (ConjureProgressSteps)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/shared/ConjureProgressSteps.tsx");

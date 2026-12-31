@@ -1,14 +1,14 @@
-// === Module 15582: UserProfileAddGameCoverButton ===
+// === Module 15608: UserProfileAddGameCoverButton ===
 
-// Module 15582 (UserProfileAddGameCoverButton)
+// Module 15608 (UserProfileAddGameCoverButton)
 import nativeDefault from "native" /* 575 */;
-import openUserProfileAddGameActionSheetDefault from "openUserProfileAddGameActionSheet" /* 15537 */;
+import openUserProfileAddGameActionSheetDefault from "openUserProfileAddGameActionSheet" /* 15563 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;
 const jsx = fn(21).jsx;
 const createStyles = fn(5398);
-const obj2 = { button: { aspectRatio: fn(15533).GAME_COVER_ASPECT_RATIO, borderRadius: fn(15533).GAME_COVER_BORDER_RADIUS, backgroundColor: nativeDefault.colors.BACKGROUND_MOD_SUBTLE, alignItems: "center", justifyContent: "center" } };
+const obj2 = { button: { aspectRatio: fn(15559).GAME_COVER_ASPECT_RATIO, borderRadius: fn(15559).GAME_COVER_BORDER_RADIUS, backgroundColor: nativeDefault.colors.BACKGROUND_MOD_SUBTLE, alignItems: "center", justifyContent: "center" } };
 let closure_4 = createStyles.createStyles(obj2);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_profile/native/UserProfileAddGameCoverButton.tsx");

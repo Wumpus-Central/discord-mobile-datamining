@@ -1,9 +1,9 @@
-// === Module 16617: supportsWindowsLoopbackCapture ===
+// === Module 16638: supportsWindowsLoopbackCapture ===
 
-// Module 16617 (supportsWindowsLoopbackCapture)
+// Module 16638 (supportsWindowsLoopbackCapture)
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import DiscordNativeDefault from "DiscordNative" /* 5212 */;
-import _modDef16618 from "module_16618" /* 16618 */;
+import _modDef16639 from "module_16639" /* 16639 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/media_engine/supportsWindowsLoopbackCapture.tsx");
@@ -16,7 +16,7 @@ export default function supportsWindowsLoopbackCapture() {
     if (tmp4 != null) {
       release = tmp4.os.release;
     }
-    isWindowsResult = _modDef16618.satisfies(release, ">=10.0.15063");
+    isWindowsResult = _modDef16639.satisfies(release, ">=10.0.15063");
   }
   return isWindowsResult;
 };

@@ -1,6 +1,6 @@
-// === Module 20233: ChannelPermissionOverwriteEditUtils ===
+// === Module 20245: ChannelPermissionOverwriteEditUtils ===
 
-// Module 20233 (ChannelPermissionOverwriteEditUtils)
+// Module 20245 (ChannelPermissionOverwriteEditUtils)
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
 import PermissionUtils from "PermissionUtils" /* 5335 */;
 import size from "module_2" /* 2 */;

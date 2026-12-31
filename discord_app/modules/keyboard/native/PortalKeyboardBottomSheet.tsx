@@ -1,6 +1,6 @@
-// === Module 13631: PortalKeyboardBottomSheet ===
+// === Module 13726: PortalKeyboardBottomSheet ===
 
-// Module 13631 (PortalKeyboardBottomSheet)
+// Module 13726 (PortalKeyboardBottomSheet)
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
 import _modDef1662 from "module_1662" /* 1662 */;
@@ -10,12 +10,12 @@ import useIsScreenReaderEnabled from "useIsScreenReaderEnabled" /* 5909 */;
 import useMountEffectDefault from "useMountEffect" /* 5935 */;
 import BottomSheetModal from "BottomSheetModal" /* 7162 */;
 import native from "native" /* 9363 */;
-import isChannelFocused from "isChannelFocused" /* 11392 */;
-import useCustomKeyboardBottomSheetConfigDefault from "useCustomKeyboardBottomSheetConfig" /* 13632 */;
-import useAndroidOrientationSheetResyncDefault from "useAndroidOrientationSheetResync" /* 13633 */;
+import isChannelFocused from "isChannelFocused" /* 11586 */;
+import useCustomKeyboardBottomSheetConfigDefault from "useCustomKeyboardBottomSheetConfig" /* 13727 */;
+import useAndroidOrientationSheetResyncDefault from "useAndroidOrientationSheetResync" /* 13728 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import NativeMenuStore from "NativeMenuStore" /* 11416 */;
+import NativeMenuStore from "NativeMenuStore" /* 11610 */;
 
 const require = globalThis.__r;
 const BottomSheetModalDefault = BottomSheetModal;
@@ -406,7 +406,7 @@ export default function PortalKeyboardBottomSheet(isAppsKeyboard) {
   }
   if (tmp50Result) {
     const obj9 = { animatedSheetIndex: animatedIndex };
-    tmp50Result = tmp50(tmp3(11559), obj9);
+    tmp50Result = tmp50(tmp3(11726), obj9);
   }
   items19[1] = tmp50Result;
   items19[2] = closure_7(require("NavScrim").NavScrim, {});

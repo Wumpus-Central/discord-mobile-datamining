@@ -1,10 +1,10 @@
-// === Module 18175: DisplayMediaUploadsSetting ===
+// === Module 18196: DisplayMediaUploadsSetting ===
 
-// Module 18175 (DisplayMediaUploadsSetting)
+// Module 18196 (DisplayMediaUploadsSetting)
 import util from "util" /* 1114 */;
 import UserSettings from "UserSettings" /* 5226 */;
 import SettingsConstants from "SettingsConstants" /* 8658 */;
-import SettingBuilders from "SettingBuilders" /* 12411 */;
+import SettingBuilders from "SettingBuilders" /* 12528 */;
 import size from "module_2" /* 2 */;
 
 const toggle = SettingBuilders.createToggle({

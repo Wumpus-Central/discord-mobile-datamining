@@ -12,7 +12,7 @@ import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 9324 */;
 import _modDef9504 from "module_9504" /* 9504 */;
 import _modDef9505 from "module_9505" /* 9505 */;
 import _modDef9506 from "module_9506" /* 9506 */;
-import useIsVideoModeDefault from "useIsVideoMode" /* 14948 */;
+import useIsVideoModeDefault from "useIsVideoMode" /* 15029 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
@@ -269,7 +269,7 @@ export const useMaskedSpeakerStates = PlatformUtils.isAndroid() ? (() => {
 }) : (() => {
   items = [ChannelStore, SelectedChannelStore, ApplicationStreamingStore, VoiceStateStore, MediaEngineStore, AudioRouteStore];
   const stateFromStoresObject = isEnabled(504).useStateFromStoresObject(items, () => {
-    isVideoMode = isEnabled(14948).isVideoMode(ChannelStore, SelectedChannelStore, ApplicationStreamingStore, VoiceStateStore, MediaEngineStore);
+    isVideoMode = isEnabled(15029).isVideoMode(ChannelStore, SelectedChannelStore, ApplicationStreamingStore, VoiceStateStore, MediaEngineStore);
     currentRouteType = currentRouteType.getCurrentRouteType();
     isEnabled = currentRouteType === isEnabled(5620).RouteTypes.SPEAKER;
     const isBluetoothRoute = currentRouteType === isEnabled(5620).RouteTypes.BLUETOOTH;

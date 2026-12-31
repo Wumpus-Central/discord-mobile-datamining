@@ -1,10 +1,10 @@
-// === Module 11155: ConjurePendingViewPlacementStore ===
+// === Module 11157: ConjurePendingViewPlacementStore ===
 
-// Module 11155 (ConjurePendingViewPlacementStore)
+// Module 11157 (ConjurePendingViewPlacementStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ConjurePublishTypes from "ConjurePublishTypes" /* 11057 */;
-import conjurePendingViewPlacement from "conjurePendingViewPlacement" /* 11156 */;
+import ConjurePublishTypes from "ConjurePublishTypes" /* 11059 */;
+import conjurePendingViewPlacement from "conjurePendingViewPlacement" /* 11158 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 
 require = fn;
@@ -40,12 +40,13 @@ function _toPropertyKey(obj) {
   return text;
 }
 let obj = { byProject: {} };
+let closure_6 = {};
 const PersistedStore = initializeDefault.PersistedStore;
 class ConjurePendingViewPlacementStore extends PersistedStore {
 }
 const prototype = ConjurePendingViewPlacementStore.prototype;
 prototype["initialize"] = function initialize() {
-
+  closure_6 = {};
 };
 prototype["getState"] = function getState() {
   return obj3;
@@ -61,8 +62,9 @@ ConjurePendingViewPlacementStore.displayName = "ConjurePendingViewPlacementStore
 ConjurePendingViewPlacementStore.persistKey = "ConjurePendingViewPlacement";
 const conjurePendingViewPlacementStore = new ConjurePendingViewPlacementStore(DispatcherDefault, {
   CONJURE_PENDING_VIEW_PLACEMENT_SET: function handleSet(arg0) {
-    ({ projectId, placement } = arg0);
+    ({ projectId, placement, baseRequestedAppLauncher } = arg0);
     if (null == placement) {
+      delete tmp2[tmp];
       let flag2 = false;
       if (null != obj3.byProject[projectId]) {
         const byProject = obj3.byProject;
@@ -73,11 +75,15 @@ const conjurePendingViewPlacementStore = new ConjurePendingViewPlacementStore(Di
       }
       return flag2;
     } else {
+      if (baseRequestedAppLauncher == null) {
+        baseRequestedAppLauncher = null;
+      }
+      closure_6[projectId] = baseRequestedAppLauncher;
       let activity;
       if (obj3.byProject[projectId] != null) {
-        activity = tmp2.activity;
+        activity = tmp5.activity;
       }
-      let flag = activity !== placement.activity || tmp2.voiceChannel !== placement.voiceChannel;
+      let flag = activity !== placement.activity || tmp5.voiceChannel !== placement.voiceChannel;
       if (flag) {
         obj = { byProject: null };
         obj3 = {};
@@ -94,50 +100,73 @@ const conjurePendingViewPlacementStore = new ConjurePendingViewPlacementStore(Di
     ({ projectId, views } = arg0);
     if (null != obj3.byProject[projectId]) {
       if (null != views) {
-        const activity = tmp2.activity;
+        const activity = tmp5.activity;
         let voiceChannel = activity;
-        let tmp3 = null != activity;
-        if (tmp3) {
+        let tmp6 = null != activity;
+        if (tmp6) {
           const views2 = views.views;
-          tmp3 = !views2.some((id) => id.id === voiceChannel);
+          tmp6 = !views2.some((id) => id.id === voiceChannel);
         }
-        if (!tmp3) {
-          voiceChannel = tmp2.voiceChannel;
-          let tmp4 = null != voiceChannel;
-          if (tmp4) {
+        if (!tmp6) {
+          voiceChannel = tmp5.voiceChannel;
+          let tmp7 = null != voiceChannel;
+          if (tmp7) {
             const views3 = views.views;
-            tmp4 = !views3.some((id) => id.id === voiceChannel);
+            tmp7 = !views3.some((id) => id.id === voiceChannel);
           }
-          if (!tmp4) {
-            let isConjureLiveResult = ConjurePublishTypes.isConjureLive(tmp);
-            if (isConjureLiveResult) {
-              const result = conjurePendingViewPlacement.conjurePendingViewPlacementDiffers(views, tmp2);
-              let tmp9 = !result;
-              if (!result) {
-                let flag = false;
-                if (null != obj3.byProject[projectId]) {
-                  const byProject = obj3.byProject;
-                  items = [projectId];
-                  const obj2 = { byProject: _objectWithoutProperties(byProject, items.map(_toPropertyKey)) };
-                  obj3 = obj2;
-                  flag = true;
-                }
-                tmp9 = flag;
+          if (!tmp7) {
+            if (null != views.requestedAppLauncher) {
+              let tmp18 = closure_6[projectId];
+              if (tmp18 == null) {
+                tmp18 = null;
               }
-              isConjureLiveResult = tmp9;
-              const tmp5Result = conjurePendingViewPlacement;
+              let tmp19 = views.requestedAppLauncher !== tmp18;
+              if (tmp19) {
+                delete tmp2[tmp];
+                let flag2 = false;
+                if (null != obj3.byProject[projectId]) {
+                  const byProject2 = obj3.byProject;
+                  items = [projectId];
+                  obj = { byProject: _objectWithoutProperties(byProject2, items.map(_toPropertyKey)) };
+                  obj3 = obj;
+                  flag2 = true;
+                }
+                tmp19 = flag2;
+              }
+              return tmp19;
+            } else {
+              let isConjureLiveResult = ConjurePublishTypes.isConjureLive(tmp4);
+              if (isConjureLiveResult) {
+                const result = conjurePendingViewPlacement.conjurePendingViewPlacementDiffers(views, tmp5);
+                let tmp9 = !result;
+                if (!result) {
+                  delete tmp3[tmp];
+                  let flag = false;
+                  if (null != obj3.byProject[projectId]) {
+                    const byProject = obj3.byProject;
+                    const items1 = [projectId];
+                    const obj2 = { byProject: _objectWithoutProperties(byProject, items1.map(_toPropertyKey)) };
+                    obj3 = obj2;
+                    flag = true;
+                  }
+                  tmp9 = flag;
+                }
+                isConjureLiveResult = tmp9;
+                const tmp32Result = conjurePendingViewPlacement;
+              }
+              return isConjureLiveResult;
             }
           }
-          return isConjureLiveResult;
         }
-        let flag2 = false;
+        delete tmp2[tmp];
+        let flag3 = false;
         if (null != obj3.byProject[projectId]) {
-          const byProject2 = obj3.byProject;
-          const items1 = [projectId];
-          obj3 = { byProject: _objectWithoutProperties(byProject2, items1.map(_toPropertyKey)) };
-          flag2 = true;
+          const byProject3 = obj3.byProject;
+          const items2 = [projectId];
+          obj3 = { byProject: _objectWithoutProperties(byProject3, items2.map(_toPropertyKey)) };
+          flag3 = true;
         }
-        isConjureLiveResult = flag2;
+        return flag3;
       }
     }
     return false;

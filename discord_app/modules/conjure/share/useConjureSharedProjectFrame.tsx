@@ -1,10 +1,10 @@
-// === Module 12927: useConjureSharedProjectFrame ===
+// === Module 13039: useConjureSharedProjectFrame ===
 
-// Module 12927 (useConjureSharedProjectFrame)
+// Module 13039 (useConjureSharedProjectFrame)
 import utils_FunctionUtils from "utils/FunctionUtils" /* 5490 */;
 import useChannelName from "useChannelName" /* 6023 */;
-import openFrameDefault from "openFrame" /* 11039 */;
-import getSharedFrameDestinationDefault from "getSharedFrameDestination" /* 12928 */;
+import openFrameDefault from "openFrame" /* 11041 */;
+import getSharedFrameDestinationDefault from "getSharedFrameDestination" /* 13040 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import PermissionStore from "PermissionStore" /* 5330 */;

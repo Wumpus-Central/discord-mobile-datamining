@@ -1,9 +1,9 @@
-// === Module 19031: HubUnreadUtils ===
+// === Module 19050: HubUnreadUtils ===
 
-// Module 19031 (HubUnreadUtils)
+// Module 19050 (HubUnreadUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
-import GuildDirectoryUtils from "GuildDirectoryUtils" /* 13844 */;
-import GuildDirectoryStore from "GuildDirectoryStore" /* 13852 */;
+import GuildDirectoryUtils from "GuildDirectoryUtils" /* 13933 */;
+import GuildDirectoryStore from "GuildDirectoryStore" /* 13941 */;
 import ReadStateStore from "ReadStateStore" /* 5577 */;
 
 const require = globalThis.__r;

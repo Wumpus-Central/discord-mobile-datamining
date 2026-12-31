@@ -1,6 +1,6 @@
-// === Module 17715: BountyVideoEndAppStorePanel ===
+// === Module 17736: BountyVideoEndAppStorePanel ===
 
-// Module 17715 (BountyVideoEndAppStorePanel)
+// Module 17736 (BountyVideoEndAppStorePanel)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef1662 from "module_1662" /* 1662 */;

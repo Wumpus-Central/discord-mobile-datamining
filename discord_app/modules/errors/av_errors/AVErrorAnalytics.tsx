@@ -1,6 +1,6 @@
-// === Module 21481: AVErrorAnalytics ===
+// === Module 21488: AVErrorAnalytics ===
 
-// Module 21481 (AVErrorAnalytics)
+// Module 21488 (AVErrorAnalytics)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import ProcessUtilsDefault from "ProcessUtils" /* 1377 */;
 import CrossPlatformNativeUtilsDefault from "CrossPlatformNativeUtils" /* 5404 */;

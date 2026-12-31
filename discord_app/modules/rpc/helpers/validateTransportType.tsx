@@ -1,6 +1,6 @@
-// === Module 17030: validateTransportType ===
+// === Module 17051: validateTransportType ===
 
-// Module 17030 (validateTransportType)
+// Module 17051 (validateTransportType)
 import Constants from "Constants" /* 1071 */;
 import Constants2 from "Constants" /* 6084 */;
 import RPCErrorDefault from "RPCError" /* 7965 */;

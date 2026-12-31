@@ -1,6 +1,6 @@
-// === Module 12993: MessageGameIconActionSheet ===
+// === Module 13101: MessageGameIconActionSheet ===
 
-// Module 12993 (MessageGameIconActionSheet)
+// Module 13101 (MessageGameIconActionSheet)
 import nativeDefault from "native" /* 575 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2198 */;
 import noop from "module_19" /* 19 */;

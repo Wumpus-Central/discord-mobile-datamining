@@ -1,6 +1,6 @@
-// === Module 16148: GatewaySocket ===
+// === Module 16175: GatewaySocket ===
 
-// Module 16148 (GatewaySocket)
+// Module 16175 (GatewaySocket)
 import LoggerDefault from "Logger" /* 3 */;
 import TTITrackerDefault from "TTITracker" /* 9 */;
 import AppStartPerformanceDefault from "AppStartPerformance" /* 10 */;
@@ -15,13 +15,13 @@ import ClientModDetectionUtils from "ClientModDetectionUtils" /* 1357 */;
 import CrossPlatformNativeUtilsDefault from "CrossPlatformNativeUtils" /* 5404 */;
 import MonitoringAgentDefault from "MonitoringAgent" /* 6162 */;
 import MetricEvents from "MetricEvents" /* 6167 */;
-import GatewayEncodingDefault from "GatewayEncoding" /* 16149 */;
-import GatewaySocketOpCodes2 from "GatewaySocketOpCodes" /* 16152 */;
-import GatewaySocketDispatcherDefault from "GatewaySocketDispatcher" /* 16153 */;
-import GatewaySocketAnalytics from "GatewaySocketAnalytics" /* 16158 */;
-import ConnectionStateDefault from "ConnectionState" /* 16159 */;
-import GatewayCompressionHandler from "GatewayCompressionHandler" /* 16161 */;
-import PauseGatewaySocketAll from "PauseGatewaySocket" /* 16180 */;
+import GatewayEncodingDefault from "GatewayEncoding" /* 16176 */;
+import GatewaySocketOpCodes2 from "GatewaySocketOpCodes" /* 16179 */;
+import GatewaySocketDispatcherDefault from "GatewaySocketDispatcher" /* 16180 */;
+import GatewaySocketAnalytics from "GatewaySocketAnalytics" /* 16185 */;
+import ConnectionStateDefault from "ConnectionState" /* 16186 */;
+import GatewayCompressionHandler from "GatewayCompressionHandler" /* 16188 */;
+import PauseGatewaySocketAll from "PauseGatewaySocket" /* 16207 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import DeveloperOptionsStore from "DeveloperOptionsStore" /* 1365 */;
@@ -193,7 +193,7 @@ prototype["_connect"] = function _connect() {
     if (obj.getIsPaused()) {
       closure_10.info("Skipping _connect because socket is paused");
     } else {
-      self.connectionState = self(16159).CONNECTING;
+      self.connectionState = self(16186).CONNECTING;
       self.nextReconnectIsImmediate = false;
       const algorithm = self.compressionHandler.getAlgorithm();
       name = name.getName();
@@ -806,14 +806,14 @@ prototype["_doIdentify"] = function _doIdentify() {
             const handleIdentifyResult = self.handleIdentify();
             closure_128_0 = handleIdentifyResult;
             if (null !== handleIdentifyResult) {
-              self.connectionState = tmp2(16159).IDENTIFYING;
+              self.connectionState = tmp2(16186).IDENTIFYING;
               const _Date = Date;
               const timestamp = Date.now();
               closure_128_1 = timestamp;
               self.identifyStartTime = timestamp;
               v1 = 1;
               dependencyMap = 1;
-              const obj6 = { value: tmp2(16181)(), done: false };
+              const obj6 = { value: tmp2(16208)(), done: false };
               return obj6;
             } else {
               let num3 = code;
@@ -833,7 +833,7 @@ prototype["_doIdentify"] = function _doIdentify() {
             closure_128_2 = value;
             let tmp55;
             closure_128_3 = tmp3(500).buildQosToken(closure_128_0.userId, closure_129_0.getIsUserActive());
-            if (closure_129_0.connectionState !== tmp2(16159).IDENTIFYING) {
+            if (closure_129_0.connectionState !== tmp2(16186).IDENTIFYING) {
               closure_1_10.warn("Skipping identify because connectionState or identifyStartTime has changed");
             }
             token = closure_128_0.token;
@@ -849,7 +849,7 @@ prototype["_doIdentify"] = function _doIdentify() {
             closure_1_10.verbose("[IDENTIFY]");
             const obj8 = { token, capabilities: null, properties: null, presence: null, compress: null, client_state: null, qos_token: null };
             const obj9 = tmp3(500);
-            obj8.capabilities = tmp3(16182).getClientCapabilities();
+            obj8.capabilities = tmp3(16209).getClientCapabilities();
             obj8.properties = closure_128_6;
             obj8.presence = presence;
             obj8.compress = closure_129_0.compressionHandler.usesLegacyCompression();
@@ -860,8 +860,8 @@ prototype["_doIdentify"] = function _doIdentify() {
             closure_128_9 = JSON.stringify(closure_128_8);
             closure_129_0.identifyUncompressedByteSize = closure_128_9.length;
             const compressionHandler = closure_129_0.compressionHandler;
-            const obj3 = tmp3(16182);
-            closure_129_0.identifyCompressedByteSize = v1(16164).deflate(closure_128_9).length;
+            const obj3 = tmp3(16209);
+            closure_129_0.identifyCompressedByteSize = v1(16191).deflate(closure_128_9).length;
             closure_129_0.identifyCount = closure_129_0.identifyCount + num3;
             let installation_id;
             if (typeof closure_128_6.installation_id === "string") {
@@ -869,10 +869,10 @@ prototype["_doIdentify"] = function _doIdentify() {
             }
             closure_129_0.identifyInstallationToken = installation_id;
             num3 = closure_129_0.send;
-            num3(tmp3(16152).Opcode.IDENTIFY, closure_128_8, false);
+            num3(tmp3(16179).Opcode.IDENTIFY, closure_128_8, false);
             tmp55 = tmp2(1259);
             tmp55.track(constants.SESSION_START_CLIENT, {});
-            const obj4 = v1(16164);
+            const obj4 = v1(16191);
           }
         }
         dependencyMap = 3;

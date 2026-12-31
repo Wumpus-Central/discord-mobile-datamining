@@ -1,6 +1,6 @@
-// === Module 14418: SocialLayerStorefrontGiftPurchaseSection ===
+// === Module 14500: SocialLayerStorefrontGiftPurchaseSection ===
 
-// Module 14418 (SocialLayerStorefrontGiftPurchaseSection)
+// Module 14500 (SocialLayerStorefrontGiftPurchaseSection)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;

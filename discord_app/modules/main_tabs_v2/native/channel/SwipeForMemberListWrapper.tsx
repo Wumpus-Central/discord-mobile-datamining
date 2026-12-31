@@ -1,6 +1,6 @@
-// === Module 19986: SwipeForMemberListWrapper ===
+// === Module 19998: SwipeForMemberListWrapper ===
 
-// Module 19986 (SwipeForMemberListWrapper)
+// Module 19998 (SwipeForMemberListWrapper)
 import LoggerDefault from "Logger" /* 3 */;
 import nativeDefault from "native" /* 575 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1109 */;
@@ -13,11 +13,11 @@ import useBackPressHandlerDefault from "useBackPressHandler" /* 5920 */;
 import ChatInputUtils from "ChatInputUtils" /* 5992 */;
 import useThemeDefault from "useTheme" /* 6215 */;
 import ThemedGradientDefault from "ThemedGradient" /* 10818 */;
-import useChatWidthDefault from "useChatWidth" /* 12446 */;
-import VoicePanelDockScrimDefault from "VoicePanelDockScrim" /* 14343 */;
-import useMainTabsPanelsGestureDefault from "useMainTabsPanelsGesture" /* 18822 */;
-import getJankSurfaceName from "getJankSurfaceName" /* 18833 */;
-import ChannelDetailsDefault from "ChannelDetails" /* 19988 */;
+import useChatWidthDefault from "useChatWidth" /* 12563 */;
+import VoicePanelDockScrimDefault from "VoicePanelDockScrim" /* 14426 */;
+import useMainTabsPanelsGestureDefault from "useMainTabsPanelsGesture" /* 18841 */;
+import getJankSurfaceName from "getJankSurfaceName" /* 18852 */;
+import ChannelDetailsDefault from "ChannelDetails" /* 20000 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -307,12 +307,12 @@ export default function _default(channelId) {
   gesture3 = undefined;
   disallowGesture2 = undefined;
   disallowGesture3 = undefined;
-  const context = obj.useContext(tmp2(12168));
+  const context = obj.useContext(tmp2(12282));
   const gesture2 = context.gesture;
   importDefault = gesture2;
   const disallowGesture = context.disallowGesture;
   dependencyMap = disallowGesture;
-  let context1 = obj.useContext(tmp12(12168).MainTabsChannelScreenStackContext);
+  let context1 = obj.useContext(tmp12(12282).MainTabsChannelScreenStackContext);
   if (context1 == null) {
     context1 = {};
   }
@@ -470,9 +470,9 @@ export default function _default(channelId) {
   const tmp12Result15 = require("module_1662");
   let tmp63 = null;
   if (tmp12Result16.isJankScreenReportingEnabled()) {
-    let obj4 = { position: translateX, openAt: 0, closedAt: maxWidth, resolveOpenName: tmp12(18828).getBaseScreenName, resolveClosedName: tmp12(18828).getBaseScreenName, onCoveringChange: callback2 };
-    tmp63 = navigation(tmp2(18831), obj4);
-    const tmp2Result = tmp2(18831);
+    let obj4 = { position: translateX, openAt: 0, closedAt: maxWidth, resolveOpenName: tmp12(18847).getBaseScreenName, resolveClosedName: tmp12(18847).getBaseScreenName, onCoveringChange: callback2 };
+    tmp63 = navigation(tmp2(18850), obj4);
+    const tmp2Result = tmp2(18850);
   }
   const items30 = [tmp63, ];
   let obj5 = { gesture: memo2, children: null };

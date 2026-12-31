@@ -1,9 +1,9 @@
-// === Module 15090: QuestRewardTile ===
+// === Module 15171: QuestRewardTile ===
 
-// Module 15090 (QuestRewardTile)
+// Module 15171 (QuestRewardTile)
 import AssetUtils from "AssetUtils" /* 10046 */;
 import QuestRewardUtils from "QuestRewardUtils" /* 10051 */;
-import QuestDockRewardTileDefault from "QuestDockRewardTile" /* 15091 */;
+import QuestDockRewardTileDefault from "QuestDockRewardTile" /* 15172 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

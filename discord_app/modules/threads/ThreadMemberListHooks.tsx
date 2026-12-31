@@ -1,9 +1,9 @@
-// === Module 20080: ThreadMemberListHooks ===
+// === Module 20092: ThreadMemberListHooks ===
 
-// Module 20080 (ThreadMemberListHooks)
+// Module 20092 (ThreadMemberListHooks)
 import util from "util" /* 1114 */;
-import GuildSubscriptionsActionCreators from "GuildSubscriptionsActionCreators" /* 12728 */;
-import GuildChannelSubscriptions from "GuildChannelSubscriptions" /* 12729 */;
+import GuildSubscriptionsActionCreators from "GuildSubscriptionsActionCreators" /* 11519 */;
+import GuildChannelSubscriptions from "GuildChannelSubscriptions" /* 11520 */;
 import noop from "module_19" /* 19 */;
 import GuildRoleStore from "GuildRoleStore" /* 5305 */;
 import ThreadMemberListStore from "ThreadMemberListStore" /* 7950 */;

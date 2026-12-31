@@ -1,9 +1,9 @@
-// === Module 12785: sendGameOrganizationInvite ===
+// === Module 12897: sendGameOrganizationInvite ===
 
-// Module 12785 (sendGameOrganizationInvite)
+// Module 12897 (sendGameOrganizationInvite)
 import util from "util" /* 1114 */;
 import shared from "shared" /* 5405 */;
-import GameOrganizationInviteSendActionCreatorsDefault from "GameOrganizationInviteSendActionCreators" /* 12786 */;
+import GameOrganizationInviteSendActionCreatorsDefault from "GameOrganizationInviteSendActionCreators" /* 12898 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;

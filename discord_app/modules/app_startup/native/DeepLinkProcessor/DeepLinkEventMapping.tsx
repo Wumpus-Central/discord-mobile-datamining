@@ -1,7 +1,7 @@
-// === Module 21533: DeepLinkEventMapping ===
+// === Module 21540: DeepLinkEventMapping ===
 
-// Module 21533 (DeepLinkEventMapping)
-import DeepLinkTypes from "DeepLinkTypes" /* 21530 */;
+// Module 21540 (DeepLinkEventMapping)
+import DeepLinkTypes from "DeepLinkTypes" /* 21537 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/app_startup/native/DeepLinkProcessor/DeepLinkEventMapping.tsx");

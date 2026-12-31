@@ -1,12 +1,12 @@
-// === Module 11234: ApplicationCommandQueryApi ===
+// === Module 11236: ApplicationCommandQueryApi ===
 
-// Module 11234 (ApplicationCommandQueryApi)
+// Module 11236 (ApplicationCommandQueryApi)
 import GlobalUtils from "GlobalUtils" /* 1258 */;
 import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8483 */;
 import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8485 */;
 import ApplicationCommandQueryTypes from "ApplicationCommandQueryTypes" /* 10172 */;
 import ApplicationCommandBuiltIns from "ApplicationCommandBuiltIns" /* 10174 */;
-import CommandPermissionUtils from "CommandPermissionUtils" /* 11235 */;
+import CommandPermissionUtils from "CommandPermissionUtils" /* 11237 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import GuildStore from "GuildStore" /* 5262 */;
@@ -540,7 +540,7 @@ export function useCommand(arg0, commandId) {
         }
       }
     }
-    return { command: "channelId", application: "guildId" };
+    return { command: "AnalyticEvents", application: "Symbol" };
   }, items);
 }
 export { useCommandsForApplication };

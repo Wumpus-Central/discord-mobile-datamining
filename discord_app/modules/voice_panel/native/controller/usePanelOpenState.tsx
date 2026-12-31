@@ -1,8 +1,8 @@
-// === Module 20534: usePanelOpenState ===
+// === Module 20541: usePanelOpenState ===
 
-// Module 20534 (usePanelOpenState)
+// Module 20541 (usePanelOpenState)
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1109 */;
-import CallTransferDockedCall from "CallTransferDockedCall" /* 12162 */;
+import CallTransferDockedCall from "CallTransferDockedCall" /* 12276 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import VoicePanelStore from "VoicePanelStore" /* 8179 */;
@@ -10,7 +10,7 @@ import VoicePanelStore from "VoicePanelStore" /* 8179 */;
 const require = globalThis.__r;
 
 require = fn;
-const VoicePanelModes = fn(12136).VoicePanelModes;
+const VoicePanelModes = fn(12251).VoicePanelModes;
 const Constants = fn(1071);
 ({ ComponentActions: metroImportDefault, Routes: closure_8 } = Constants);
 let closure_9 = { code: "(function usePanelOpenStateTsx1(){let[connected]=this.__closure;return{connected:connected.get()};})" };
@@ -79,7 +79,7 @@ export default function usePanelOpenState(arg0, arg1, arg2, arg3) {
           state = state.getState();
           state.closeChannel(componentActionOpen);
         }
-        obj = componentActionOpen(12162);
+        obj = componentActionOpen(12276);
       }
       if (componentActionClose.get() !== constants.PIP) {
         dependencyMap(tmp7.PIP);
@@ -96,10 +96,10 @@ export default function usePanelOpenState(arg0, arg1, arg2, arg3) {
       ComponentDispatch2.unsubscribe(constants.VOICE_PANEL_CLOSE, componentActionClose);
     };
   }, items4);
-  [first, closure_5] = first.useState(() => _undefined2(15083).getHistory().location.pathname);
+  [first, closure_5] = first.useState(() => _undefined2(15164).getHistory().location.pathname);
   const items5 = [arg0, first];
   const effect1 = first.useEffect(() => {
-    closure_0 = _undefined2(15083).addRouteChangeListener((pathname) => {
+    closure_0 = _undefined2(15164).addRouteChangeListener((pathname) => {
       if (first !== pathname.pathname) {
         closure_1_5(tmp);
         const obj2 = { path: null };
@@ -118,7 +118,7 @@ export default function usePanelOpenState(arg0, arg1, arg2, arg3) {
             c1(10109)();
           }
         }
-        obj3 = c0(15076);
+        obj3 = c0(15157);
       }
     });
     return () => {

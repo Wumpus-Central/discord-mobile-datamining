@@ -1,6 +1,6 @@
-// === Module 18655: useSecureFramesVerifiedUsers ===
+// === Module 18674: useSecureFramesVerifiedUsers ===
 
-// Module 18655 (useSecureFramesVerifiedUsers)
+// Module 18674 (useSecureFramesVerifiedUsers)
 import initialize from "initialize" /* 504 */;
 import VerifiedKeyStore from "VerifiedKeyStore" /* 9528 */;
 

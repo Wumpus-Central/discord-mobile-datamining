@@ -1,11 +1,11 @@
-// === Module 12541: ChannelsAndRolesModal ===
+// === Module 12657: ChannelsAndRolesModal ===
 
-// Module 12541 (ChannelsAndRolesModal)
+// Module 12657 (ChannelsAndRolesModal)
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import ModalStackNavigatorDefault from "ModalStackNavigator" /* 10890 */;
-import useGuildOnboardingAvailableDefault from "useGuildOnboardingAvailable" /* 12542 */;
+import useGuildOnboardingAvailableDefault from "useGuildOnboardingAvailable" /* 12658 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import GuildStore from "GuildStore" /* 5262 */;

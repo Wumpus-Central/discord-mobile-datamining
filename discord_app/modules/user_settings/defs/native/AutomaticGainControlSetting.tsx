@@ -1,12 +1,12 @@
-// === Module 17964: AutomaticGainControlSetting ===
+// === Module 17985: AutomaticGainControlSetting ===
 
-// Module 17964 (AutomaticGainControlSetting)
+// Module 17985 (AutomaticGainControlSetting)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1114 */;
 import MediaEngineStore from "MediaEngineStore" /* 2140 */;
 
 require = fn;
-const SettingBuilders = fn(12411);
+const SettingBuilders = fn(12528);
 const toggle = SettingBuilders.createToggle({
   useTitle() {
     const intl = util.intl;
@@ -17,7 +17,7 @@ const toggle = SettingBuilders.createToggle({
     items = [MediaEngineStore];
     return initialize.useStateFromStores(items, () => automaticGainControl.getAutomaticGainControl());
   },
-  onValueChange: fn(14976).handleAutomaticGainControlChange,
+  onValueChange: fn(15057).handleAutomaticGainControlChange,
   useDescription: function useAutomaticGainControlSettingDescription() {
     const intl = util.intl;
     return intl.string(util.t["6EjbvA"]);

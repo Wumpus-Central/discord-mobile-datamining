@@ -1,6 +1,6 @@
-// === Module 17528: FamilyCenterActivityCard ===
+// === Module 17549: FamilyCenterActivityCard ===
 
-// Module 17528 (FamilyCenterActivityCard)
+// Module 17549 (FamilyCenterActivityCard)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
@@ -11,16 +11,16 @@ import Text_Text from "Text/Text" /* 5926 */;
 import useUserLinks from "useUserLinks" /* 8515 */;
 import FamilyCenterUtils from "FamilyCenterUtils" /* 8583 */;
 import _modDef10550 from "module_10550" /* 10550 */;
-import TouchableHitBoxDefault from "TouchableHitBox" /* 13139 */;
-import useAgeSpecificText from "useAgeSpecificText" /* 13178 */;
-import useIsParentExperienceDefault from "useIsParentExperience" /* 13179 */;
-import _modDef17529 from "module_17529" /* 17529 */;
-import FamilyCenterUsernameHeaderDefault from "FamilyCenterUsernameHeader" /* 17531 */;
-import useSelectedTeenUser from "useSelectedTeenUser" /* 17532 */;
-import FamilyCenterActivityTotalDefault from "FamilyCenterActivityTotal" /* 17534 */;
-import FamilyCenterTopActivityDefault from "FamilyCenterTopActivity" /* 17535 */;
-import FamilyCenterActivitySectionDefault from "FamilyCenterActivitySection" /* 17538 */;
-import FamilyCenterSettingsControlsDefault from "FamilyCenterSettingsControls" /* 17545 */;
+import TouchableHitBoxDefault from "TouchableHitBox" /* 13242 */;
+import useAgeSpecificText from "useAgeSpecificText" /* 13281 */;
+import useIsParentExperienceDefault from "useIsParentExperience" /* 13282 */;
+import _modDef17550 from "module_17550" /* 17550 */;
+import FamilyCenterUsernameHeaderDefault from "FamilyCenterUsernameHeader" /* 17552 */;
+import useSelectedTeenUser from "useSelectedTeenUser" /* 17553 */;
+import FamilyCenterActivityTotalDefault from "FamilyCenterActivityTotal" /* 17555 */;
+import FamilyCenterTopActivityDefault from "FamilyCenterTopActivity" /* 17556 */;
+import FamilyCenterActivitySectionDefault from "FamilyCenterActivitySection" /* 17559 */;
+import FamilyCenterSettingsControlsDefault from "FamilyCenterSettingsControls" /* 17566 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -45,7 +45,7 @@ function FamilyCenterActivityCardPrefaceText() {
   let tmp14 = null;
   const ageSpecificText1 = obj6.useAgeSpecificText(intl3.string(_modDef2935.n6LOrh), intl4.string(_modDef2935.JNLpDZ));
   if (!tmp4) {
-    const obj8 = { color: tmp.icon.color, source: _modDef17529, style: tmp.icon };
+    const obj8 = { color: tmp.icon.color, source: _modDef17550, style: tmp.icon };
     tmp14 = React5(native.Icon, obj8);
   }
   items = [tmp14, , ];

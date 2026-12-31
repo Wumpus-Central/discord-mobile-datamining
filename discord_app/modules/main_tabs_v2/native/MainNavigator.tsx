@@ -1,20 +1,20 @@
-// === Module 18757: MainNavigator ===
+// === Module 18776: MainNavigator ===
 
-// Module 18757 (MainNavigator)
+// Module 18776 (MainNavigator)
 import PlatformUtils2 from "PlatformUtils" /* 1383 */;
 import KeyboardUIStore from "KeyboardUIStore" /* 1507 */;
 import KeyboardTypes from "KeyboardTypes" /* 1635 */;
 import ChatInputUtils from "ChatInputUtils" /* 5992 */;
 import getNavigationModalPresentationDefault from "getNavigationModalPresentation" /* 10901 */;
-import StartupProfiler from "StartupProfiler" /* 12464 */;
-import GlobalStatusIndicatorDefault from "GlobalStatusIndicator" /* 14886 */;
-import createAccessibleNativeStackNavigatorDefault from "createAccessibleNativeStackNavigator" /* 16121 */;
-import createChatPanelNativeStackNavigatorDefault from "createChatPanelNativeStackNavigator" /* 18759 */;
-import AutoAnalytics from "AutoAnalytics" /* 20132 */;
-import VisualEffectViewTargetDefault from "VisualEffectViewTarget" /* 20184 */;
-import LaunchPadContainerDefault from "LaunchPadContainer" /* 20418 */;
-import ParentalConsentWarningBannerDefault from "ParentalConsentWarningBanner" /* 20449 */;
-import AppComponents from "AppComponents" /* 20451 */;
+import StartupProfiler from "StartupProfiler" /* 12580 */;
+import GlobalStatusIndicatorDefault from "GlobalStatusIndicator" /* 14967 */;
+import createAccessibleNativeStackNavigatorDefault from "createAccessibleNativeStackNavigator" /* 16148 */;
+import createChatPanelNativeStackNavigatorDefault from "createChatPanelNativeStackNavigator" /* 18778 */;
+import AutoAnalytics from "AutoAnalytics" /* 20144 */;
+import VisualEffectViewTargetDefault from "VisualEffectViewTarget" /* 20196 */;
+import LaunchPadContainerDefault from "LaunchPadContainer" /* 20429 */;
+import ParentalConsentWarningBannerDefault from "ParentalConsentWarningBanner" /* 20460 */;
+import AppComponents from "AppComponents" /* 20462 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
@@ -86,7 +86,7 @@ function getOrbsArcadeGameComponent() {
   return require("OrbsArcadeGameScreen").default;
 }
 const View = fn(17).View;
-let closure_7 = fn(18758).StackNavigationAnimationSettings;
+let closure_7 = fn(18777).StackNavigationAnimationSettings;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_8, DrawerSourceTypes: closure_9 } = Constants);
 const jsxProd = fn(21);

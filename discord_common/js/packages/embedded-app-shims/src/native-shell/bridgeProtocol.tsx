@@ -1,6 +1,6 @@
-// === Module 14833: bridgeProtocol ===
+// === Module 14914: bridgeProtocol ===
 
-// Module 14833 (bridgeProtocol)
+// Module 14914 (bridgeProtocol)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/packages/embedded-app-shims/src/native-shell/bridgeProtocol.tsx");

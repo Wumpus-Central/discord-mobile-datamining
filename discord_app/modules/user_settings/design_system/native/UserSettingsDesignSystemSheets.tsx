@@ -1,6 +1,6 @@
-// === Module 18553: UserSettingsDesignSystemSheets ===
+// === Module 18572: UserSettingsDesignSystemSheets ===
 
-// Module 18553 (UserSettingsDesignSystemSheets)
+// Module 18572 (UserSettingsDesignSystemSheets)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import _modDef5149 from "module_5149" /* 5149 */;
@@ -14,7 +14,7 @@ import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7818 */;
 import ActionSheet from "ActionSheet" /* 7877 */;
 import ActionSheetRow from "ActionSheetRow" /* 7879 */;
 import PromoSheet from "PromoSheet" /* 11006 */;
-import _modDef18554 from "module_18554" /* 18554 */;
+import _modDef18573 from "module_18573" /* 18573 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -152,7 +152,7 @@ function DemoPromoSheet() {
   const obj2 = { graphic: null, gradientColor: "purple", title: "Here's a Promo Sheet", description: "You can use this to promote new features, products, or anything else you'd like!", actions: null };
   const obj3 = { type: "image", src: null, aspectRatio: "16/9" };
   const tmp = React5(components_Button_Button.Button, obj);
-  obj3.src = { uri: _modDef18554 };
+  obj3.src = { uri: _modDef18573 };
   obj2.graphic = obj3;
   obj2.actions = tmp;
   return React5(PromoSheet.PromoSheet, obj2);

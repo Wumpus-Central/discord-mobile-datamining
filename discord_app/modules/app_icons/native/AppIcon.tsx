@@ -1,6 +1,6 @@
-// === Module 18068: AppIcon ===
+// === Module 18089: AppIcon ===
 
-// Module 18068 (AppIcon)
+// Module 18089 (AppIcon)
 import nativeDefault from "native" /* 575 */;
 import FastImageDefault from "FastImage" /* 6122 */;
 import useThemeDefault from "useTheme" /* 6215 */;

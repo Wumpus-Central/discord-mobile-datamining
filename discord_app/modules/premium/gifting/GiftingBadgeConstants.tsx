@@ -1,6 +1,6 @@
-// === Module 14443: GiftingBadgeConstants ===
+// === Module 14525: GiftingBadgeConstants ===
 
-// Module 14443 (GiftingBadgeConstants)
+// Module 14525 (GiftingBadgeConstants)
 import BadgeDirectoryStore from "BadgeDirectoryStore" /* 9095 */;
 import size from "module_2" /* 2 */;
 

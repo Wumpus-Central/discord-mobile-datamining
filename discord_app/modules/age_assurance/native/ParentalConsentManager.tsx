@@ -1,6 +1,6 @@
-// === Module 20879: ParentalConsentManager ===
+// === Module 20886: ParentalConsentManager ===
 
-// Module 20879 (ParentalConsentManager)
+// Module 20886 (ParentalConsentManager)
 import Constants from "Constants" /* 1071 */;
 import AppStoreAgeSignalReport from "AppStoreAgeSignalReport" /* 8394 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7786 */;
@@ -15,7 +15,7 @@ class ParentalConsentManager extends tmp2 {
       CONNECTION_OPEN_SUPPLEMENTAL() {
             const result = applyArgumentsResult(8394).beginAppStoreAgeSignalReport();
             const obj = applyArgumentsResult(8394);
-            const result1 = applyArgumentsResult(20880).beginAppStoreConsentReinstatement();
+            const result1 = applyArgumentsResult(20887).beginAppStoreConsentReinstatement();
           },
       POST_CONNECTION_OPEN() {
             return applyArgumentsResult(8394).startPendingAppStoreAgeSignalReport();
@@ -24,7 +24,7 @@ class ParentalConsentManager extends tmp2 {
             return applyArgumentsResult.handleAppStateUpdate(arg0);
           },
       LOGOUT() {
-            return applyArgumentsResult(20880).cancelAppStoreConsentReinstatement();
+            return applyArgumentsResult(20887).cancelAppStoreConsentReinstatement();
           }
     };
     return applyArgumentsResult;

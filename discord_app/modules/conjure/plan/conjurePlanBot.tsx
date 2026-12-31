@@ -1,9 +1,9 @@
-// === Module 19848: conjurePlanBot ===
+// === Module 11376: conjurePlanBot ===
 
-// Module 19848 (conjurePlanBot)
+// Module 11376 (conjurePlanBot)
 import Server from "Server" /* 2126 */;
 import ConjureProjectTypes from "ConjureProjectTypes" /* 5553 */;
-import conjurePlanTags from "conjurePlanTags" /* 19836 */;
+import conjurePlanTags from "conjurePlanTags" /* 11377 */;
 import size from "module_2" /* 2 */;
 
 function isAppCommand(type) {

@@ -1,6 +1,6 @@
-// === Module 12960: ConjureShareAccess ===
+// === Module 13070: ConjureShareAccess ===
 
-// Module 12960 (ConjureShareAccess)
+// Module 13070 (ConjureShareAccess)
 import nativeDefault from "native" /* 575 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
 import _modDef4499 from "module_4499" /* 4499 */;
@@ -8,7 +8,7 @@ import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835
 import ToastUtils from "ToastUtils" /* 6116 */;
 import ClipboardUtils from "ClipboardUtils" /* 7869 */;
 import showShareActionSheet from "showShareActionSheet" /* 9209 */;
-import ConjureSharingModeSheet from "ConjureSharingModeSheet" /* 11160 */;
+import ConjureSharingModeSheet from "ConjureSharingModeSheet" /* 11162 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -36,7 +36,7 @@ function PublicLinkRows(link) {
   const items2 = [closure_5(link(7023).TableRow, obj2), ];
   const obj4 = { icon: null, label: null, disabled: null, onPress: null };
   const obj3 = { IconComponent: link(6131).LinkIcon };
-  obj4.icon = closure_5(link(7035).TableRowIcon, { IconComponent: link(12970).ShareIcon });
+  obj4.icon = closure_5(link(7035).TableRowIcon, { IconComponent: link(13080).ShareIcon });
   const intl3 = link(1114).intl;
   obj4.label = intl3.string(link(1114).t.RDE0Sc);
   obj4.disabled = disabled;
@@ -78,7 +78,7 @@ export default function ConjureShareAccess(sharing) {
   let tmp8 = !canChange;
   const callback = noop.useCallback(() => {
     const obj = ActionSheetActionCreatorsDefault;
-    obj.openLazy(asyncRequireImpl(11160, dependencyMap.paths), ConjureSharingModeSheet.CONJURE_SHARING_MODE_SHEET_KEY, {
+    obj.openLazy(asyncRequireImpl(11162, dependencyMap.paths), ConjureSharingModeSheet.CONJURE_SHARING_MODE_SHEET_KEY, {
       options,
       value: mode,
       onChange(AUTO_DISMISS) {

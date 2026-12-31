@@ -1,6 +1,6 @@
-// === Module 13502: CheckpointCustomizationStat ===
+// === Module 13605: CheckpointCustomizationStat ===
 
-// Module 13502 (CheckpointCustomizationStat)
+// Module 13605 (CheckpointCustomizationStat)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
@@ -12,14 +12,14 @@ import ChatIcon from "ChatIcon" /* 6962 */;
 import GameControllerIcon from "GameControllerIcon" /* 8098 */;
 import CalendarIcon from "CalendarIcon" /* 9473 */;
 import ServerIcon from "ServerIcon" /* 10997 */;
-import EmojiSlightlySmilingFaceIcon from "EmojiSlightlySmilingFaceIcon" /* 13222 */;
-import MicrophoneIcon from "MicrophoneIcon" /* 13230 */;
-import CheckpointStatNumberDefault from "CheckpointStatNumber" /* 13439 */;
-import CheckpointTextDefault from "CheckpointText" /* 13440 */;
-import CheckpointNumberUtils from "CheckpointNumberUtils" /* 13469 */;
-import CheckpointTagDefault from "CheckpointTag" /* 13478 */;
+import EmojiSlightlySmilingFaceIcon from "EmojiSlightlySmilingFaceIcon" /* 13325 */;
+import MicrophoneIcon from "MicrophoneIcon" /* 13333 */;
+import CheckpointStatNumberDefault from "CheckpointStatNumber" /* 13542 */;
+import CheckpointTextDefault from "CheckpointText" /* 13543 */;
+import CheckpointNumberUtils from "CheckpointNumberUtils" /* 13572 */;
+import CheckpointTagDefault from "CheckpointTag" /* 13581 */;
 import noop from "module_19" /* 19 */;
-import CheckpointStore from "CheckpointStore" /* 13205 */;
+import CheckpointStore from "CheckpointStore" /* 13308 */;
 
 require = fn;
 const View = fn(17).View;

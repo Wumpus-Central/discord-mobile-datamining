@@ -1,6 +1,6 @@
-// === Module 11697: showStickerDetailActionSheet ===
+// === Module 11861: showStickerDetailActionSheet ===
 
-// Module 11697 (showStickerDetailActionSheet)
+// Module 11861 (showStickerDetailActionSheet)
 import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
 import size from "module_2" /* 2 */;
@@ -12,5 +12,5 @@ export function hideStickerDetailActionSheet() {
   ActionSheetActionCreatorsDefault.hideActionSheet(sticker_detail_action_sheet);
 }
 export function showStickerDetailActionSheet(arg0) {
-  ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(11698, dependencyMap.paths), sticker_detail_action_sheet, arg0);
+  ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(11862, dependencyMap.paths), sticker_detail_action_sheet, arg0);
 }

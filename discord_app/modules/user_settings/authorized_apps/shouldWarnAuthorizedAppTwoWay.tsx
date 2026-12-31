@@ -1,6 +1,6 @@
-// === Module 14139: shouldWarnAuthorizedAppTwoWay ===
+// === Module 14226: shouldWarnAuthorizedAppTwoWay ===
 
-// Module 14139 (shouldWarnAuthorizedAppTwoWay)
+// Module 14226 (shouldWarnAuthorizedAppTwoWay)
 import ConsoleOAuthApplications from "ConsoleOAuthApplications" /* 8112 */;
 import size from "module_2" /* 2 */;
 

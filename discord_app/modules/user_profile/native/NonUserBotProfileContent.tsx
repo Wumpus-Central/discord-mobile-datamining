@@ -1,6 +1,6 @@
-// === Module 16346: NonUserBotProfileContent ===
+// === Module 16369: NonUserBotProfileContent ===
 
-// Module 16346 (NonUserBotProfileContent)
+// Module 16369 (NonUserBotProfileContent)
 import UserUtilsDefault from "UserUtils" /* 5599 */;
 import NicknameUtilsDefault from "NicknameUtils" /* 6022 */;
 import ToastUtils from "ToastUtils" /* 6116 */;
@@ -8,8 +8,8 @@ import ClipboardUtils from "ClipboardUtils" /* 7869 */;
 import useProfileThemeDefault from "useProfileTheme" /* 9072 */;
 import UserProfileSharedStylesDefault from "UserProfileSharedStyles" /* 9074 */;
 import useBadgesDefault from "useBadges" /* 9080 */;
-import useUserProfileBannerHeightDefault from "useUserProfileBannerHeight" /* 16341 */;
-import useUserProfileOverscrollStylesDefault from "useUserProfileOverscrollStyles" /* 16347 */;
+import useUserProfileBannerHeightDefault from "useUserProfileBannerHeight" /* 16364 */;
+import useUserProfileOverscrollStylesDefault from "useUserProfileOverscrollStyles" /* 16370 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -51,7 +51,7 @@ export default noop.memo(function NonUserBotProfileContent(scrollPosition) {
     return null;
   } else {
     const obj3 = { user, displayProfile, bannerHeight: tmp9, bannerAnimatedStyle, bannerImageAnimatedStyle, blurAnimatedProps, showBlur };
-    items = [closure_7(tmp(16348), obj3), ];
+    items = [closure_7(tmp(16371), obj3), ];
     const obj4 = { style: contentAnimatedStyle, children: null };
     const obj5 = { user, guildId: null, backgroundColor: null, disableStatus: true };
     let guildId;
@@ -96,11 +96,11 @@ export default noop.memo(function NonUserBotProfileContent(scrollPosition) {
       trackUserProfileAction({ action: "PRESS_PRONOUNS" });
       ToastUtils.presentUserPronouns();
     };
-    obj8.children = closure_7(tmp(15378), obj9);
+    obj8.children = closure_7(tmp(15404), obj9);
     const items3 = [closure_7(View, obj8), ];
     const obj11 = { style: tmp3.cards, children: null };
     const obj12 = { userId: user.id, displayProfile, channel };
-    obj11.children = closure_7(tmp(15390), obj12);
+    obj11.children = closure_7(tmp(15416), obj12);
     items3[1] = closure_7(View, obj11);
     obj6.children = items3;
     items1[1] = closure_8(View, obj6);

@@ -1,6 +1,6 @@
-// === Module 15230: DeleteEventAlert ===
+// === Module 15256: DeleteEventAlert ===
 
-// Module 15230 (DeleteEventAlert)
+// Module 15256 (DeleteEventAlert)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import GuildScheduledEventStore from "GuildScheduledEventStore" /* 6037 */;

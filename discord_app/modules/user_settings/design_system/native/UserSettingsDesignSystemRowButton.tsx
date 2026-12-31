@@ -1,6 +1,6 @@
-// === Module 18510: UserSettingsDesignSystemRowButton ===
+// === Module 18529: UserSettingsDesignSystemRowButton ===
 
-// Module 18510 (UserSettingsDesignSystemRowButton)
+// Module 18529 (UserSettingsDesignSystemRowButton)
 import nativeDefault from "native" /* 575 */;
 import Stack_Stack from "Stack/Stack" /* 5925 */;
 import Text_Text from "Text/Text" /* 5926 */;

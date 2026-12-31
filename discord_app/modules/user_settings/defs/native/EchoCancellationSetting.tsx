@@ -1,12 +1,12 @@
-// === Module 17962: EchoCancellationSetting ===
+// === Module 17983: EchoCancellationSetting ===
 
-// Module 17962 (EchoCancellationSetting)
+// Module 17983 (EchoCancellationSetting)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1114 */;
 import MediaEngineStore from "MediaEngineStore" /* 2140 */;
 
 require = fn;
-const SettingBuilders = fn(12411);
+const SettingBuilders = fn(12528);
 const toggle = SettingBuilders.createToggle({
   useTitle() {
     const intl = util.intl;
@@ -17,7 +17,7 @@ const toggle = SettingBuilders.createToggle({
     items = [MediaEngineStore];
     return initialize.useStateFromStores(items, () => echoCancellation.getEchoCancellation());
   },
-  onValueChange: fn(14976).handleEchoCancellationChange
+  onValueChange: fn(15057).handleEchoCancellationChange
 });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_settings/defs/native/EchoCancellationSetting.tsx");

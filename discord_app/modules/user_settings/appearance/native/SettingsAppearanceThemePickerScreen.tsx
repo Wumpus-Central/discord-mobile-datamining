@@ -1,6 +1,6 @@
-// === Module 17973: SettingsAppearanceThemePickerScreen ===
+// === Module 17994: SettingsAppearanceThemePickerScreen ===
 
-// Module 17973 (SettingsAppearanceThemePickerScreen)
+// Module 17994 (SettingsAppearanceThemePickerScreen)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import preloaded_user_settings from "preloaded_user_settings" /* 1198 */;
@@ -14,16 +14,16 @@ import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7835 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7862 */;
 import useMeasuredLayoutDefault from "useMeasuredLayout" /* 9066 */;
 import StatusBarDefault from "StatusBar" /* 10135 */;
-import ThemeDarkIcon from "ThemeDarkIcon" /* 12089 */;
-import MobileThemesUtils from "MobileThemesUtils" /* 16585 */;
-import HexagonActionCreators from "HexagonActionCreators" /* 17156 */;
-import HexagonCampaignAnalytics from "HexagonCampaignAnalytics" /* 17157 */;
-import UserSettingsAppearanceThemeUtils from "UserSettingsAppearanceThemeUtils" /* 17856 */;
-import ClientThemesBackgroundActionCreators from "ClientThemesBackgroundActionCreators" /* 17857 */;
-import ThemeLightIcon from "ThemeLightIcon" /* 17974 */;
-import ThemeMidnightIcon from "ThemeMidnightIcon" /* 17976 */;
-import HexagonCampaignPreviousPerkValues from "HexagonCampaignPreviousPerkValues" /* 17978 */;
-import SettingsAppearanceChannelListDefault from "SettingsAppearanceChannelList" /* 18001 */;
+import ThemeDarkIcon from "ThemeDarkIcon" /* 12204 */;
+import MobileThemesUtils from "MobileThemesUtils" /* 16606 */;
+import HexagonActionCreators from "HexagonActionCreators" /* 17177 */;
+import HexagonCampaignAnalytics from "HexagonCampaignAnalytics" /* 17178 */;
+import UserSettingsAppearanceThemeUtils from "UserSettingsAppearanceThemeUtils" /* 17877 */;
+import ClientThemesBackgroundActionCreators from "ClientThemesBackgroundActionCreators" /* 17878 */;
+import ThemeLightIcon from "ThemeLightIcon" /* 17995 */;
+import ThemeMidnightIcon from "ThemeMidnightIcon" /* 17997 */;
+import HexagonCampaignPreviousPerkValues from "HexagonCampaignPreviousPerkValues" /* 17999 */;
+import SettingsAppearanceChannelListDefault from "SettingsAppearanceChannelList" /* 18022 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -744,7 +744,7 @@ function ThemePicker(defaultIndex) {
   }
   if ("nitro" === themeSelector) {
     const obj5 = { themes: mobileThemes, currentThemeIndex: themeIndex, isPreview, isSynced, defaultIndex, deviceWidth: rounded, animatedStyles: obj4, hasOnyxNux, onThemeSelected: callback4 };
-    let tmp62 = obj4(tmp6(17979), obj5);
+    let tmp62 = obj4(tmp6(18000), obj5);
     let tmp63 = obj4;
   } else {
     let tmp58;
@@ -788,7 +788,7 @@ function ThemePicker(defaultIndex) {
     }
     _undefined(str);
   }, items17);
-  const memo3 = obj2.useMemo(tmp6(17989), []);
+  const memo3 = obj2.useMemo(tmp6(18010), []);
   const obj10 = { themes: mobileThemes, themeIndex, animatedStyles: obj4, data: memo3, useGradientBackground: "nitro" === themeSelector, isNitroLocked: null };
   let result = tmp14;
   const tmp3Result15 = require("useNavigatorBackPressHandler");
@@ -796,8 +796,8 @@ function ThemePicker(defaultIndex) {
     result = isPreview;
   }
   if (result) {
-    result = tmp3(16585).isNitroGatedMobileTheme(mobileThemes[themeIndex]);
-    const tmp3Result16 = tmp3(16585);
+    result = tmp3(16606).isNitroGatedMobileTheme(mobileThemes[themeIndex]);
+    const tmp3Result16 = tmp3(16606);
   }
   obj10.isNitroLocked = result;
   const tmp63Result = tmp63(SettingsAppearanceChannelListDefault, obj10);
@@ -811,7 +811,7 @@ function ThemePicker(defaultIndex) {
   let tmp63Result2 = null;
   if ("nitro" === themeSelector) {
     const obj12 = { themes: mobileThemes, themeIndex, isDimmed: true };
-    tmp63Result2 = tmp63(tmp6(18010), obj12);
+    tmp63Result2 = tmp63(tmp6(18031), obj12);
   }
   const items19 = [tmp63Result2, ];
   const items20 = [tmp.container, , ];

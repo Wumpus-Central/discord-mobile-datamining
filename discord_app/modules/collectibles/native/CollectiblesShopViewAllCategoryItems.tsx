@@ -1,6 +1,6 @@
-// === Module 18650: CollectiblesShopViewAllCategoryItems ===
+// === Module 18669: CollectiblesShopViewAllCategoryItems ===
 
-// Module 18650 (CollectiblesShopViewAllCategoryItems)
+// Module 18669 (CollectiblesShopViewAllCategoryItems)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import spring_spring from "spring/spring" /* 5937 */;

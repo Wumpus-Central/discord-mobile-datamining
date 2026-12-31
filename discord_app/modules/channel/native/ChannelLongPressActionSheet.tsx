@@ -31,17 +31,17 @@ import showChatGDMCustomizeActionSheetDefault from "showChatGDMCustomizeActionSh
 import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10925 */;
 import openFavoritesGuildMoveToCategoryActionSheetDefault from "openFavoritesGuildMoveToCategoryActionSheet" /* 10999 */;
 import ConjureRemixSheet from "ConjureRemixSheet" /* 11020 */;
-import openConjureHomeScreenDefault from "openConjureHomeScreen" /* 11043 */;
-import ChannelActionSheetUtils from "ChannelActionSheetUtils" /* 11360 */;
-import InappropriateConversationsActionCreators from "InappropriateConversationsActionCreators" /* 11361 */;
-import MessageRequestActionCreators from "MessageRequestActionCreators" /* 11364 */;
-import markChannelUnreadDefault from "markChannelUnread" /* 11369 */;
-import showThreadBrowserModalDefault from "showThreadBrowserModal" /* 11375 */;
-import ChannelCollapseActionCreatorsDefault from "ChannelCollapseActionCreators" /* 11376 */;
-import hideLaunchPadDefault from "hideLaunchPad" /* 14367 */;
-import openAppChannelToChatDefault from "openAppChannelToChat" /* 14368 */;
-import closeAndExitAppChannelDefault from "closeAndExitAppChannel" /* 14369 */;
-import EmbeddedAppShimExperiment from "EmbeddedAppShimExperiment" /* 14401 */;
+import openConjureHomeScreenDefault from "openConjureHomeScreen" /* 11045 */;
+import ChannelActionSheetUtils from "ChannelActionSheetUtils" /* 11554 */;
+import InappropriateConversationsActionCreators from "InappropriateConversationsActionCreators" /* 11555 */;
+import MessageRequestActionCreators from "MessageRequestActionCreators" /* 11558 */;
+import markChannelUnreadDefault from "markChannelUnread" /* 11563 */;
+import showThreadBrowserModalDefault from "showThreadBrowserModal" /* 11569 */;
+import ChannelCollapseActionCreatorsDefault from "ChannelCollapseActionCreators" /* 11570 */;
+import hideLaunchPadDefault from "hideLaunchPad" /* 14450 */;
+import openAppChannelToChatDefault from "openAppChannelToChat" /* 14451 */;
+import closeAndExitAppChannelDefault from "closeAndExitAppChannel" /* 14452 */;
+import EmbeddedAppShimExperiment from "EmbeddedAppShimExperiment" /* 14484 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import ChannelSpoilerAgreeStore from "ChannelSpoilerAgreeStore" /* 6098 */;
@@ -883,7 +883,7 @@ function ChannelLongPressActionSheetConnected(channel) {
             obj44.IconComponent = tmp5(tmp2[76]).ChatIcon;
             obj44.onPress = function onPress() {
               ActionSheetActionCreatorsDefault.hideActionSheet();
-              ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(11377, dependencyMap.paths), { channel });
+              ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(11571, dependencyMap.paths), { channel });
               hideLaunchPadDefault();
             };
             buttons20.push(obj44);

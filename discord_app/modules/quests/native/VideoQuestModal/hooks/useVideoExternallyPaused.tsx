@@ -1,6 +1,6 @@
-// === Module 17830: useVideoExternallyPaused ===
+// === Module 17851: useVideoExternallyPaused ===
 
-// Module 17830 (useVideoExternallyPaused)
+// Module 17851 (useVideoExternallyPaused)
 import initialize from "initialize" /* 504 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import NavigationRouteUtils from "NavigationRouteUtils" /* 5543 */;

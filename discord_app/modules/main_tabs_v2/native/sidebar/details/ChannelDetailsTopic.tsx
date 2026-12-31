@@ -1,6 +1,6 @@
-// === Module 20126: ChannelDetailsTopic ===
+// === Module 20138: ChannelDetailsTopic ===
 
-// Module 20126 (ChannelDetailsTopic)
+// Module 20138 (ChannelDetailsTopic)
 import _modDef1662 from "module_1662" /* 1662 */;
 import UserUtilsDefault from "UserUtils" /* 5599 */;
 import ChannelUtils from "ChannelUtils" /* 6014 */;
@@ -284,7 +284,7 @@ let obj = { hidden: { flex: 1, flexGrow: 1, position: "absolute", opacity: 0 }, 
 const PlatformUtils = fn(1383);
 let obj3 = null;
 if (!PlatformUtils.isAndroid()) {
-  obj3 = { lineHeight: "isArray" };
+  obj3 = { lineHeight: "DARK" };
 }
 let merged = Object.assign(obj3);
 obj.topicText = { paddingVertical: 5 };

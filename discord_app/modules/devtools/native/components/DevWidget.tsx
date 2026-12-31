@@ -1,6 +1,6 @@
-// === Module 18750: DevWidget ===
+// === Module 18769: DevWidget ===
 
-// Module 18750 (DevWidget)
+// Module 18769 (DevWidget)
 import nativeDefault from "native" /* 575 */;
 import _mod1662 from "module_1662" /* 1662 */;
 import _mod1715 from "module_1715" /* 1715 */;
@@ -8,10 +8,10 @@ import spring_spring from "spring/spring" /* 5937 */;
 import springPresets from "springPresets" /* 5943 */;
 import Pressables from "Pressables" /* 7032 */;
 import LegacyBaseButton from "LegacyBaseButton" /* 7190 */;
-import useSafeAreaInsetsSharedValueDefault from "useSafeAreaInsetsSharedValue" /* 12220 */;
-import useWindowDimensionsSharedValueDefault from "useWindowDimensionsSharedValue" /* 13584 */;
-import StaffBadgeIcon from "StaffBadgeIcon" /* 18303 */;
-import VEVOODefault from "VEVOO" /* 18751 */;
+import useWindowDimensionsSharedValueDefault from "useWindowDimensionsSharedValue" /* 11503 */;
+import useSafeAreaInsetsSharedValueDefault from "useSafeAreaInsetsSharedValue" /* 12339 */;
+import StaffBadgeIcon from "StaffBadgeIcon" /* 18324 */;
+import VEVOODefault from "VEVOO" /* 18770 */;
 import noop from "module_19" /* 19 */;
 import DevToolsSettingsStore from "DevToolsSettingsStore" /* 9937 */;
 

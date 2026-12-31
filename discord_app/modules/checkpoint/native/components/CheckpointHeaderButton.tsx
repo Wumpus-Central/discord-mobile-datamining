@@ -1,6 +1,6 @@
-// === Module 13233: CheckpointHeaderButton ===
+// === Module 13336: CheckpointHeaderButton ===
 
-// Module 13233 (CheckpointHeaderButton)
+// Module 13336 (CheckpointHeaderButton)
 import nativeDefault from "native" /* 575 */;
 import noop from "module_19" /* 19 */;
 

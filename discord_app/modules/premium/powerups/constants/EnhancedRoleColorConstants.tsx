@@ -1,6 +1,6 @@
-// === Module 21144: EnhancedRoleColorConstants ===
+// === Module 21151: EnhancedRoleColorConstants ===
 
-// Module 21144 (EnhancedRoleColorConstants)
+// Module 21151 (EnhancedRoleColorConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/premium/powerups/constants/EnhancedRoleColorConstants.tsx");

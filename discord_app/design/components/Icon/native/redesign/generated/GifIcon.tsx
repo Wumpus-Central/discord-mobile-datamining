@@ -1,6 +1,6 @@
-// === Module 11673: GifIcon ===
+// === Module 11838: GifIcon ===
 
-// Module 11673 (GifIcon)
+// Module 11838 (GifIcon)
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage from "BaseIconImage" /* 6121 */;
 import _mod8834 from "module_8834" /* 8834 */;

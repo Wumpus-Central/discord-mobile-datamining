@@ -15,7 +15,7 @@ import GuildScheduledEventsActionCreatorsDefault from "GuildScheduledEventsActio
 import GuildEventRsvpUtils from "GuildEventRsvpUtils" /* 9358 */;
 import useCanInviteForGuildEvent from "useCanInviteForGuildEvent" /* 9460 */;
 import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10925 */;
-import restoreEventRecurrenceDefault from "restoreEventRecurrence" /* 15232 */;
+import restoreEventRecurrenceDefault from "restoreEventRecurrence" /* 15258 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
@@ -126,7 +126,7 @@ export function closeGuildEventListActionSheet() {
 }
 export function openStartGuildEventModal(event, recurrenceId, onCloseActionSheet) {
   ActionSheetActionCreatorsDefault.hideAllActionSheets();
-  ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(15222, dependencyMap.paths), { event, recurrenceId, onCloseActionSheet }, colors);
+  ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(15248, dependencyMap.paths), { event, recurrenceId, onCloseActionSheet }, colors);
 }
 export function openDeleteGuildEventActionSheet(eventId, guildId, recurrenceId) {
   const lazyResult = noop.lazy(() => event(paths[14])(paths[19], paths.paths));
@@ -332,7 +332,7 @@ export function showGuildEventModeratorActionSheet(event, arg1, recurrenceId) {
                 openRsvpPicker(guildScheduledEvent, recurrenceId) {
                   guildId(guild_id[15]).openLazy(id(guild_id[14])(guild_id[26], guild_id.paths), "GuildEventRsvpPickerActionSheet", { event: guildScheduledEvent, recurrenceId, guildId, onRsvp }, "stack");
                 },
-                onRsvp: "d"
+                onRsvp: "round"
               });
             }
       };
@@ -356,7 +356,7 @@ export function showGuildEventModeratorActionSheet(event, arg1, recurrenceId) {
             obj2.label = intl2.string(tmp3(tmp4[23]).t.cK1GGY);
             obj2.onPress = function onPress() {
               ActionSheetActionCreatorsDefault.hideAllActionSheets();
-              ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(15222, dependencyMap.paths), { event, recurrenceId, onCloseActionSheet: "t" }, colors);
+              ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(15248, dependencyMap.paths), { event, recurrenceId, onCloseActionSheet: "t" }, colors);
             };
             items.push(obj2);
           }

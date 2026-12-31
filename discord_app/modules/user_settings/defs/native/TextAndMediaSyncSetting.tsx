@@ -1,13 +1,13 @@
-// === Module 18187: TextAndMediaSyncSetting ===
+// === Module 18208: TextAndMediaSyncSetting ===
 
-// Module 18187 (TextAndMediaSyncSetting)
+// Module 18208 (TextAndMediaSyncSetting)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1114 */;
 import UserSettingsActionCreatorsDefault from "UserSettingsActionCreators" /* 5794 */;
 import SelectivelySyncedUserSettingsStore from "SelectivelySyncedUserSettingsStore" /* 1195 */;
 
 require = fn;
-const SettingBuilders = fn(12411);
+const SettingBuilders = fn(12528);
 const toggle = SettingBuilders.createToggle({
   useTitle() {
     const intl = util.intl;

@@ -1,15 +1,15 @@
-// === Module 18712: ParentalControlsUseDataToImproveDiscordSetting ===
+// === Module 18731: ParentalControlsUseDataToImproveDiscordSetting ===
 
-// Module 18712 (ParentalControlsUseDataToImproveDiscordSetting)
+// Module 18731 (ParentalControlsUseDataToImproveDiscordSetting)
 import util from "util" /* 1114 */;
 import FamilyCenterActionCreatorsDefault from "FamilyCenterActionCreators" /* 8519 */;
-import useParentalControlSettings from "useParentalControlSettings" /* 17452 */;
-import FamilyCenterSaveErrorUtils from "FamilyCenterSaveErrorUtils" /* 17457 */;
+import useParentalControlSettings from "useParentalControlSettings" /* 17473 */;
+import FamilyCenterSaveErrorUtils from "FamilyCenterSaveErrorUtils" /* 17478 */;
 import FamilyCenterStore from "FamilyCenterStore" /* 8516 */;
 
 require = fn;
 const Consents = fn(1071).Consents;
-const SettingBuilders = fn(12411);
+const SettingBuilders = fn(12528);
 const toggle = SettingBuilders.createToggle({
   useTitle() {
     const intl = util.intl;

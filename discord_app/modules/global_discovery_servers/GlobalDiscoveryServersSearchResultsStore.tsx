@@ -1,6 +1,6 @@
-// === Module 16250: GlobalDiscoveryServersSearchResultsStore ===
+// === Module 16277: GlobalDiscoveryServersSearchResultsStore ===
 
-// Module 16250 (GlobalDiscoveryServersSearchResultsStore)
+// Module 16277 (GlobalDiscoveryServersSearchResultsStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import V6OrEarlierAPIError from "V6OrEarlierAPIError" /* 6079 */;

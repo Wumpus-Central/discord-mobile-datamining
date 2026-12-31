@@ -320,11 +320,11 @@ const identity = fn(1261);
 const withEqualityFn = identity.createWithEqualityFn((arg0, arg1) => {
   closure_0 = arg0;
   closure_1 = arg1;
-  let obj = {
+  return {
     isLoading: false,
-    inProgressLocale: "y",
-    error: "unicodeVersion",
-    localeData: "AnalyticEvents",
+    inProgressLocale: "Array",
+    error: "round",
+    localeData: "radii",
     setLoadingStarted(inProgressLocale) {
       return closure_0({ isLoading: true, inProgressLocale });
     },
@@ -343,7 +343,6 @@ const withEqualityFn = identity.createWithEqualityFn((arg0, arg1) => {
       closure_0({ localeData });
     }
   };
-  return obj;
 });
 const size = fn(2);
 const result = size.fileFinishedImporting("intl/IntlLoaderStore.tsx");

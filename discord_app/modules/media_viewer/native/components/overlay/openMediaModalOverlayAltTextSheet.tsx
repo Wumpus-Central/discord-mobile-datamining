@@ -1,6 +1,6 @@
-// === Module 12466: openMediaModalOverlayAltTextSheet ===
+// === Module 12582: openMediaModalOverlayAltTextSheet ===
 
-// Module 12466 (openMediaModalOverlayAltTextSheet)
+// Module 12582 (openMediaModalOverlayAltTextSheet)
 import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
 import size from "module_2" /* 2 */;
@@ -8,5 +8,5 @@ import size from "module_2" /* 2 */;
 const result = size.fileFinishedImporting("modules/media_viewer/native/components/overlay/openMediaModalOverlayAltTextSheet.tsx");
 
 export default function openMediaModalOverlayAltTextSheet(description) {
-  ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(12467, dependencyMap.paths), "MediaModalOverlayAltTextSheet", { description: description.description });
+  ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(12583, dependencyMap.paths), "MediaModalOverlayAltTextSheet", { description: description.description });
 };

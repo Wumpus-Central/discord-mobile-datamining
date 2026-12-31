@@ -1,6 +1,6 @@
-// === Module 15337: MediaMessagePreview ===
+// === Module 15363: MediaMessagePreview ===
 
-// Module 15337 (MediaMessagePreview)
+// Module 15363 (MediaMessagePreview)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
@@ -10,10 +10,10 @@ import LegacyBaseButton from "LegacyBaseButton" /* 7190 */;
 import RowGeneratorDefault from "RowGenerator" /* 8588 */;
 import ReactionActionCreators from "ReactionActionCreators" /* 8629 */;
 import RowGeneratorTypes from "RowGeneratorTypes" /* 8876 */;
-import messages_MessagesUtils from "messages/MessagesUtils" /* 11983 */;
-import MessageDataSnowflakeUtils from "MessageDataSnowflakeUtils" /* 12538 */;
-import handleMessagesTapLink from "handleMessagesTapLink" /* 12605 */;
-import showMediaMessagePreviewActionSheetDefault from "showMediaMessagePreviewActionSheet" /* 15339 */;
+import messages_MessagesUtils from "messages/MessagesUtils" /* 12100 */;
+import MessageDataSnowflakeUtils from "MessageDataSnowflakeUtils" /* 12654 */;
+import handleMessagesTapLink from "handleMessagesTapLink" /* 12721 */;
+import showMediaMessagePreviewActionSheetDefault from "showMediaMessagePreviewActionSheet" /* 15365 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ForumPostMessagesStore from "ForumPostMessagesStore" /* 8451 */;
@@ -342,7 +342,7 @@ export default function MediaMessagePreview(channelId) {
               }
               let obj2 = {
                 allowWithinModal: true,
-                chatInputRef: "Boolean",
+                chatInputRef: "y",
                 handleTransitionToThread(arg0, arg1, source) {
                   channel = channel.getChannel(arg1);
                   if (null != channel) {

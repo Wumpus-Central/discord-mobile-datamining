@@ -1,6 +1,6 @@
-// === Module 16281: NoticeStore ===
+// === Module 16308: NoticeStore ===
 
-// Module 16281 (NoticeStore)
+// Module 16308 (NoticeStore)
 import initializeDefault from "initialize" /* 504 */;
 import Storage4 from "Storage" /* 510 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;

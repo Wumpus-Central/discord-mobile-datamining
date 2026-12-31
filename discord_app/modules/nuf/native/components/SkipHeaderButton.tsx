@@ -1,6 +1,6 @@
-// === Module 14235: SkipHeaderButton ===
+// === Module 14318: SkipHeaderButton ===
 
-// Module 14235 (SkipHeaderButton)
+// Module 14318 (SkipHeaderButton)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import HeaderShared from "HeaderShared" /* 9283 */;

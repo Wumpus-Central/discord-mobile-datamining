@@ -1,6 +1,6 @@
-// === Module 18613: CollectiblesShopCardsGrid ===
+// === Module 18632: CollectiblesShopCardsGrid ===
 
-// Module 18613 (CollectiblesShopCardsGrid)
+// Module 18632 (CollectiblesShopCardsGrid)
 import applyDefault from "apply" /* 12 */;
 import CollectiblesAnalyticsContext from "CollectiblesAnalyticsContext" /* 8940 */;
 import CollectiblesShopCardV2Default from "CollectiblesShopCardV2" /* 9730 */;
@@ -34,14 +34,14 @@ export default function CollectiblesShopCardsGrid(accessibilityLabel) {
   ({ disableBundleStaticBackground: noop, muteBundleStaticBackground: closure_4 } = accessibilityLabel);
   ({ onScroll, paddingTop, paddingBottom, header } = accessibilityLabel);
   const rowContainer = closure_9();
-  const cardLayout = products(18612).useCardLayout();
+  const cardLayout = products(18631).useCardLayout();
   const columns = cardLayout.columns;
   const cardWidth = cardLayout.cardWidth;
   items = [products, columns];
   ({ rowWidth, ref, onLayout } = cardLayout);
   const memo = noop.useMemo(() => applyDefault.chunk(products, columns), items);
   const obj2 = { accessibilityLabel: accessibilityLabel.accessibilityLabel, accessibilityRole: "list", scrollEnabled, showsVerticalScrollIndicator: false, onScroll, ref, onLayout, contentContainerStyle: null, children: null };
-  let obj = products(18612);
+  let obj = products(18631);
   obj2.contentContainerStyle = { gap: products(9730).COLLECTIBLES_SHOP_CARD_GAP, paddingTop, paddingBottom, width: rowWidth, alignSelf: "center" };
   const items1 = [
     header,

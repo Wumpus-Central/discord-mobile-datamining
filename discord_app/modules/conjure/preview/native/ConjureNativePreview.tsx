@@ -1,6 +1,6 @@
-// === Module 19665: ConjureNativePreview ===
+// === Module 19685: ConjureNativePreview ===
 
-// Module 19665 (ConjureNativePreview)
+// Module 19685 (ConjureNativePreview)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
@@ -18,13 +18,13 @@ import PlayIcon from "PlayIcon" /* 8140 */;
 import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8191 */;
 import UserProfileSharedStylesDefault from "UserProfileSharedStyles" /* 9074 */;
 import FramesActionCreatorsDefault from "FramesActionCreators" /* 10108 */;
-import conjurePausedPreviewViews from "conjurePausedPreviewViews" /* 11047 */;
-import restartFrames from "restartFrames" /* 15262 */;
-import UserProfileApplicationWidgetCardDefault from "UserProfileApplicationWidgetCard" /* 15591 */;
-import useEdgeOnlySwipeExitDefault from "useEdgeOnlySwipeExit" /* 19666 */;
-import getInlineFramePresentationDefault from "getInlineFramePresentation" /* 19667 */;
-import useConjureAuthorizePreviewWidgetDefault from "useConjureAuthorizePreviewWidget" /* 19672 */;
-import ConjureProfileWidgetActionButtonDefault from "ConjureProfileWidgetActionButton" /* 19673 */;
+import conjurePausedPreviewViews from "conjurePausedPreviewViews" /* 11049 */;
+import restartFrames from "restartFrames" /* 15288 */;
+import UserProfileApplicationWidgetCardDefault from "UserProfileApplicationWidgetCard" /* 15617 */;
+import useEdgeOnlySwipeExitDefault from "useEdgeOnlySwipeExit" /* 19686 */;
+import getInlineFramePresentationDefault from "getInlineFramePresentation" /* 19687 */;
+import useConjureAuthorizePreviewWidgetDefault from "useConjureAuthorizePreviewWidget" /* 19692 */;
+import ConjureProfileWidgetActionButtonDefault from "ConjureProfileWidgetActionButton" /* 19693 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -616,10 +616,10 @@ function PreviewBot(projectId) {
   } else {
     const obj6 = { style: tmp.dm, children: null };
     const obj7 = { guildId, channelId: stateFromStores.id, chatInputRef: tmp19, screenIndex: "conjure-preview", alwaysRespectKeyboard: true, disableGradient: true, hideSafeAreaBottom: true };
-    const items8 = [closure_24(previewApplicationId(12124), obj7, stateFromStores.id), ];
+    const items8 = [closure_24(previewApplicationId(12239), obj7, stateFromStores.id), ];
     let tmp30Result = null;
     if (tmp7Result4.isAndroid()) {
-      tmp30Result = closure_24(tmp7(19675).PortalKeyboardRenderer, { portal: true });
+      tmp30Result = closure_24(tmp7(19695).PortalKeyboardRenderer, { portal: true });
     }
     items8[1] = tmp30Result;
     obj6.children = items8;
@@ -651,7 +651,7 @@ function PausedPreview(onResume) {
 }
 get_ActivityIndicator = fn(17);
 ({ ActivityIndicator: closure_6, ScrollView: metroImportDefault, View: closure_8, StyleSheet } = get_ActivityIndicator);
-const conjureDesignFeedbackStore = fn(19591);
+const conjureDesignFeedbackStore = fn(19610);
 ({ exitConjureDesignFeedback: closure_14, useConjureDesignFeedback: closure_15 } = conjureDesignFeedbackStore);
 const Constants = fn(1071);
 ({ AnalyticsObjects: closure_18, AnalyticsObjectTypes: closure_19, AnalyticsSections: closure_20, AppStates: closure_21, ME: closure_22 } = Constants);

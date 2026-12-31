@@ -1,6 +1,6 @@
-// === Module 11983: messages/MessagesUtils ===
+// === Module 12100: messages/MessagesUtils ===
 
-// Module 11983 (messages/MessagesUtils)
+// Module 12100 (messages/MessagesUtils)
 import TTITrackerDefault from "TTITracker" /* 9 */;
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import applyDefault from "apply" /* 12 */;
@@ -37,11 +37,11 @@ import MessageReactionsTypes from "MessageReactionsTypes" /* 8630 */;
 import PopularMusicSystemMessageTypes from "PopularMusicSystemMessageTypes" /* 8634 */;
 import ExplicitMediaRedactionModels from "ExplicitMediaRedactionModels" /* 8850 */;
 import QuestActionCreators from "QuestActionCreators" /* 9933 */;
-import reactions_ReactionUtils from "reactions/ReactionUtils" /* 11984 */;
-import computeScrollData from "computeScrollData" /* 12025 */;
-import NativeChatUtilsDefault from "NativeChatUtils" /* 12026 */;
-import MediaPlaybackFacts from "MediaPlaybackFacts" /* 12029 */;
-import MessageImpressionAnalyticsHelpers from "MessageImpressionAnalyticsHelpers" /* 12030 */;
+import reactions_ReactionUtils from "reactions/ReactionUtils" /* 12101 */;
+import computeScrollData from "computeScrollData" /* 12142 */;
+import NativeChatUtilsDefault from "NativeChatUtils" /* 12143 */;
+import MediaPlaybackFacts from "MediaPlaybackFacts" /* 12146 */;
+import MessageImpressionAnalyticsHelpers from "MessageImpressionAnalyticsHelpers" /* 12147 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ReferencedMessageStore from "ReferencedMessageStore" /* 8611 */;

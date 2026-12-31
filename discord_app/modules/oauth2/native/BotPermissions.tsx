@@ -1,6 +1,6 @@
-// === Module 15676: BotPermissions ===
+// === Module 15703: BotPermissions ===
 
-// Module 15676 (BotPermissions)
+// Module 15703 (BotPermissions)
 import nativeDefault from "native" /* 575 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
 import Stack_Stack from "Stack/Stack" /* 5925 */;

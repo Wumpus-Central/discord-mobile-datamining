@@ -1,6 +1,6 @@
-// === Module 14854: getIFrameSandboxAttributes ===
+// === Module 14935: getIFrameSandboxAttributes ===
 
-// Module 14854 (getIFrameSandboxAttributes)
+// Module 14935 (getIFrameSandboxAttributes)
 import size from "module_2" /* 2 */;
 
 let closure_0 = ["allow-pointer-lock", "allow-scripts", "allow-same-origin", "allow-forms"];

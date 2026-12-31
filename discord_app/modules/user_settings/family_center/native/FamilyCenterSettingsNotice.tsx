@@ -1,10 +1,10 @@
-// === Module 17448: FamilyCenterSettingsNotice ===
+// === Module 17469: FamilyCenterSettingsNotice ===
 
-// Module 17448 (FamilyCenterSettingsNotice)
+// Module 17469 (FamilyCenterSettingsNotice)
 import _modDef2935 from "module_2935" /* 2935 */;
 import LayerActionCreators from "LayerActionCreators" /* 8566 */;
 import openLinkedUsersChannelDefault from "openLinkedUsersChannel" /* 10500 */;
-import SafetySettingsNoticeDefault from "SafetySettingsNotice" /* 17311 */;
+import SafetySettingsNoticeDefault from "SafetySettingsNotice" /* 17332 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

@@ -1,6 +1,6 @@
-// === Module 19485: ICYMIShared ===
+// === Module 19504: ICYMIShared ===
 
-// Module 19485 (ICYMIShared)
+// Module 19504 (ICYMIShared)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
@@ -18,7 +18,7 @@ import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8191 */;
 import ClipView from "ClipView" /* 9031 */;
 import ICYMIUtils from "ICYMIUtils" /* 9186 */;
 import ICYMIActionCreatorsDefault from "ICYMIActionCreators" /* 9187 */;
-import openDetailsActionSheet from "openDetailsActionSheet" /* 19486 */;
+import openDetailsActionSheet from "openDetailsActionSheet" /* 19505 */;
 import noop from "module_19" /* 19 */;
 import ThreadMessageStore from "ThreadMessageStore" /* 8455 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
@@ -150,7 +150,7 @@ const Constants = fn(1071);
 ({ AnalyticsObjects: closure_10, AnalyticsObjectTypes: closure_11, AnalyticsPages: closure_12, DEFAULT_ROLE_COLOR_HEX: map1, MAX_MESSAGES_FOR_JUMP: closure_14, MessageFlags: closure_15, Permissions: closure_16, Routes: closure_17 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_18, jsxs: closure_19, Fragment: closure_20 } = jsxProd);
-const createICYMIStyles = fn(19446);
+const createICYMIStyles = fn(19465);
 const nativeID2 = createICYMIStyles.createICYMIStyles((paddingBottom) => {
   let num = 0;
   if (obj.isAndroid()) {

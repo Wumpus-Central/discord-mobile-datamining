@@ -1,12 +1,12 @@
-// === Module 13056: GameInvitesChannelUtils ===
+// === Module 13161: GameInvitesChannelUtils ===
 
-// Module 13056 (GameInvitesChannelUtils)
+// Module 13161 (GameInvitesChannelUtils)
 import _modDef38 from "module_38" /* 38 */;
 import ActivityTypes from "ActivityTypes" /* 5788 */;
 import getThreadAutoArchiveTimeOnceDefault from "getThreadAutoArchiveTimeOnce" /* 6332 */;
 import sanitizeThreadNameDefault from "sanitizeThreadName" /* 9407 */;
 import hasFlagDefault from "hasFlag" /* 9570 */;
-import ForumPostDataLoader from "ForumPostDataLoader" /* 12044 */;
+import ForumPostDataLoader from "ForumPostDataLoader" /* 12161 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 

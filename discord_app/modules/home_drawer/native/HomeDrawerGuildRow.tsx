@@ -1,15 +1,15 @@
-// === Module 19205: HomeDrawerGuildRow ===
+// === Module 19224: HomeDrawerGuildRow ===
 
-// Module 19205 (HomeDrawerGuildRow)
+// Module 19224 (HomeDrawerGuildRow)
 import Text_Text from "Text/Text" /* 5926 */;
 import useChannelName from "useChannelName" /* 6023 */;
-import BellSlashIcon2 from "BellSlashIcon" /* 11371 */;
-import BellZIcon from "BellZIcon" /* 12075 */;
-import StreamingSubtitleDefault from "StreamingSubtitle" /* 19210 */;
-import VoiceSubtitleDefault from "VoiceSubtitle" /* 19211 */;
-import MentionSubtitleDefault from "MentionSubtitle" /* 19212 */;
-import TypingSubtitleDefault from "TypingSubtitle" /* 19214 */;
-import UnreadSubtitleDefault from "UnreadSubtitle" /* 19215 */;
+import BellSlashIcon2 from "BellSlashIcon" /* 11565 */;
+import BellZIcon from "BellZIcon" /* 12190 */;
+import StreamingSubtitleDefault from "StreamingSubtitle" /* 19229 */;
+import VoiceSubtitleDefault from "VoiceSubtitle" /* 19230 */;
+import MentionSubtitleDefault from "MentionSubtitle" /* 19231 */;
+import TypingSubtitleDefault from "TypingSubtitle" /* 19233 */;
+import UnreadSubtitleDefault from "UnreadSubtitle" /* 19234 */;
 import noop from "module_19" /* 19 */;
 import JoinedThreadsStore from "JoinedThreadsStore" /* 5332 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
@@ -311,7 +311,7 @@ export default function HomeDrawerGuildRow(guildId) {
   ({ disableSubtitle, onActiveHookChange } = guildId);
   items = [GuildStore];
   const stateFromStores = guildId(504).useStateFromStores(items, () => GuildStore.getGuild(guildId));
-  const MobileHomeDrawerExperiment = guildId(16584).MobileHomeDrawerExperiment;
+  const MobileHomeDrawerExperiment = guildId(16605).MobileHomeDrawerExperiment;
   let tmp3 = null;
   if (null != stateFromStores) {
     tmp3 = null;

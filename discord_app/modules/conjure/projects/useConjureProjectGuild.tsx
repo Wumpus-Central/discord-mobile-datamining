@@ -1,6 +1,6 @@
-// === Module 19849: useConjureProjectGuild ===
+// === Module 19866: useConjureProjectGuild ===
 
-// Module 19849 (useConjureProjectGuild)
+// Module 19866 (useConjureProjectGuild)
 import GuildStore from "GuildStore" /* 5262 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
 

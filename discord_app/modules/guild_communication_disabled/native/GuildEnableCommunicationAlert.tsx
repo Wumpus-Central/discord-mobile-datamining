@@ -1,6 +1,6 @@
-// === Module 13097: GuildEnableCommunicationAlert ===
+// === Module 13201: GuildEnableCommunicationAlert ===
 
-// Module 13097 (GuildEnableCommunicationAlert)
+// Module 13201 (GuildEnableCommunicationAlert)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import CountDownDefault from "CountDown" /* 10906 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
@@ -26,7 +26,7 @@ export default function GuildEnableCommunicationAlert(guildId) {
   const userId = guildId.userId;
   const merged = Object.assign(guildId, Object.assign({ guildId: 0, userId: 0, onCancel: 0 }));
   _slicedToArray = async function _handleConfirmRemoveTimeout() {
-    await v2(13096).setCommunicationDisabledDuration(guildId, userId);
+    await v2(13200).setCommunicationDisabledDuration(guildId, userId);
     const obj10 = { text: null, variant: "success" };
     const intl2 = tmp3(1114).intl;
     obj10.text = intl2.string(tmp3(1114).t["/Mmbfv"]);

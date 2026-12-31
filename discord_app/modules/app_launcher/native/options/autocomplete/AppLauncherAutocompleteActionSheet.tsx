@@ -1,6 +1,6 @@
-// === Module 13732: AppLauncherAutocompleteActionSheet ===
+// === Module 13827: AppLauncherAutocompleteActionSheet ===
 
-// Module 13732 (AppLauncherAutocompleteActionSheet)
+// Module 13827 (AppLauncherAutocompleteActionSheet)
 import _modDef38 from "module_38" /* 38 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
@@ -9,8 +9,8 @@ import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835
 import Text_Text from "Text/Text" /* 5926 */;
 import _mod6179 from "module_6179" /* 6179 */;
 import TableRow from "TableRow" /* 7023 */;
-import executeCommandDefault from "executeCommand" /* 11227 */;
-import _modDef13729 from "module_13729" /* 13729 */;
+import executeCommandDefault from "executeCommand" /* 11229 */;
+import _modDef13824 from "module_13824" /* 13824 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ApplicationCommandAutocompleteStore from "ApplicationCommandAutocompleteStore" /* 8476 */;
@@ -126,7 +126,7 @@ function Item(arg0) {
   }).exhaustive();
 }
 function AutocompleteFailedEmptyState() {
-  const obj = { style: closure_12().emptyState, lightSource: _modDef13729, darkSource: _modDef13729, title: null };
+  const obj = { style: closure_12().emptyState, lightSource: _modDef13824, darkSource: _modDef13824, title: null };
   const intl = util.intl;
   obj.title = intl.string(util.t.rTAbPn);
   return React6(native.EmptyState, obj);

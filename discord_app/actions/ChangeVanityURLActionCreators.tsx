@@ -1,6 +1,6 @@
-// === Module 21182: ChangeVanityURLActionCreators ===
+// === Module 21189: ChangeVanityURLActionCreators ===
 
-// Module 21182 (ChangeVanityURLActionCreators)
+// Module 21189 (ChangeVanityURLActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;

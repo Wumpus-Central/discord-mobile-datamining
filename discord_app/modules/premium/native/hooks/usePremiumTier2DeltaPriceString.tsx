@@ -1,6 +1,6 @@
-// === Module 14712: usePremiumTier2DeltaPriceString ===
+// === Module 14793: usePremiumTier2DeltaPriceString ===
 
-// Module 14712 (usePremiumTier2DeltaPriceString)
+// Module 14793 (usePremiumTier2DeltaPriceString)
 import BillingUtils from "BillingUtils" /* 5214 */;
 import ProductIds from "ProductIds" /* 8793 */;
 import PremiumBundledPlansUtils from "PremiumBundledPlansUtils" /* 10346 */;

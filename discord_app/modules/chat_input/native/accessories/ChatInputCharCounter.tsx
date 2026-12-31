@@ -1,6 +1,6 @@
-// === Module 13955: ChatInputCharCounter ===
+// === Module 14044: ChatInputCharCounter ===
 
-// Module 13955 (ChatInputCharCounter)
+// Module 14044 (ChatInputCharCounter)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import HapticUtils from "HapticUtils" /* 5837 */;

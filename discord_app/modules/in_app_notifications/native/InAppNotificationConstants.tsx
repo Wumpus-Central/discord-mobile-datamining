@@ -1,6 +1,6 @@
-// === Module 11401: InAppNotificationConstants ===
+// === Module 11595: InAppNotificationConstants ===
 
-// Module 11401 (InAppNotificationConstants)
+// Module 11595 (InAppNotificationConstants)
 import nativeDefault from "native" /* 575 */;
 import _mod1662 from "module_1662" /* 1662 */;
 import size from "module_2" /* 2 */;

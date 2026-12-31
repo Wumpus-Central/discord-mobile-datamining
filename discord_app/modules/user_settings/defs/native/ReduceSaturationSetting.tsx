@@ -1,17 +1,17 @@
-// === Module 18128: ReduceSaturationSetting ===
+// === Module 18149: ReduceSaturationSetting ===
 
-// Module 18128 (ReduceSaturationSetting)
+// Module 18149 (ReduceSaturationSetting)
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
-import CirclePlusIcon from "CirclePlusIcon" /* 12528 */;
-import AccessibilityActionCreators from "AccessibilityActionCreators" /* 16954 */;
-import CircleMinusIcon from "CircleMinusIcon" /* 18023 */;
+import CirclePlusIcon from "CirclePlusIcon" /* 12644 */;
+import AccessibilityActionCreators from "AccessibilityActionCreators" /* 16975 */;
+import CircleMinusIcon from "CircleMinusIcon" /* 18044 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-const SettingBuilders = fn(12411);
+const SettingBuilders = fn(12528);
 const slider = SettingBuilders.createSlider({
   useTitle() {
     const intl = util.intl;

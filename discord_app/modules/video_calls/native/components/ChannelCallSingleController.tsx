@@ -1,6 +1,6 @@
-// === Module 15023: ChannelCallSingleController ===
+// === Module 15104: ChannelCallSingleController ===
 
-// Module 15023 (ChannelCallSingleController)
+// Module 15104 (ChannelCallSingleController)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5786 */;
 import noop from "module_19" /* 19 */;
@@ -32,13 +32,13 @@ export function ChannelCallSingleController(selectedParticipant) {
       return null;
     } else {
       let tmp18 = channel;
-      tmp18 = tmp18(selectedParticipant.user.id === tmp15 ? 15024 : 15026);
+      tmp18 = tmp18(selectedParticipant.user.id === tmp15 ? 15105 : 15107);
       let obj2 = { participant: selectedParticipant, channel };
       <tmp18 participant={selectedParticipant} channel={channel} />;
     }
   } else if (ParticipantTypes.USER === type) {
     let obj = { participant: selectedParticipant, channel };
-    return jsx(channel(15027), { participant: selectedParticipant, channel });
+    return jsx(channel(15108), { participant: selectedParticipant, channel });
   } else if (ParticipantTypes.HIDDEN_STREAM === type) {
     return null;
   } else if (ParticipantTypes.ACTIVITY === type) {

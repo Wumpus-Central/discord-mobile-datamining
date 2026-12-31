@@ -1,6 +1,6 @@
-// === Module 15128: ConjureProjectsSheet ===
+// === Module 15202: ConjureProjectsSheet ===
 
-// Module 15128 (ConjureProjectsSheet)
+// Module 15202 (ConjureProjectsSheet)
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
 import _modDef1662 from "module_1662" /* 1662 */;
@@ -9,11 +9,11 @@ import useMountEffectDefault from "useMountEffect" /* 5935 */;
 import _modDef7589 from "module_7589" /* 7589 */;
 import useConjureEntryPointPlacementDefault from "useConjureEntryPointPlacement" /* 9923 */;
 import ThemedGradientDefault from "ThemedGradient" /* 10818 */;
-import confirmConjureYouBarPinDefault from "confirmConjureYouBarPin" /* 15129 */;
-import ConjureProjectListGradientDefault from "ConjureProjectListGradient" /* 15132 */;
-import useAnimatedKeyboardHeightDefault from "useAnimatedKeyboardHeight" /* 15133 */;
-import ConjureHomePromptComposerDefault from "ConjureHomePromptComposer" /* 15136 */;
-import ConjureProjectGroupListDefault from "ConjureProjectGroupList" /* 15181 */;
+import useAnimatedKeyboardHeightDefault from "useAnimatedKeyboardHeight" /* 11359 */;
+import ConjureHomePromptComposerDefault from "ConjureHomePromptComposer" /* 11389 */;
+import confirmConjureYouBarPinDefault from "confirmConjureYouBarPin" /* 15203 */;
+import ConjureProjectListGradientDefault from "ConjureProjectListGradient" /* 15206 */;
+import ConjureProjectGroupListDefault from "ConjureProjectGroupList" /* 15207 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -104,7 +104,7 @@ export default function ConjureProjectsSheet() {
   dependencyMap = tmp18;
   ref = ref1.useRef(null);
   const tmp3Result5 = expanded(1662);
-  const conjureHomeTarget = expanded(15136).useConjureHomeTarget(ConjureProjectsSheet);
+  const conjureHomeTarget = expanded(11389).useConjureHomeTarget(ConjureProjectsSheet);
   ({ target, setTarget, guilds } = conjureHomeTarget);
   const tmp21 = useConjureEntryPointPlacementDefault(ConjureProjectsSheet);
   let placement;
@@ -112,7 +112,7 @@ export default function ConjureProjectsSheet() {
     placement = tmp21.placement;
   }
   ref1 = ref1.useRef(null);
-  const tmp3Result6 = expanded(15136);
+  const tmp3Result6 = expanded(11389);
   [tmp25, tmp26] = ref(ref1.useState(false), 2);
   const tmp14Result = ref(ref1.useState(false), 2);
   [tmp28, View] = ref(ref1.useState(0), 2);
@@ -156,7 +156,7 @@ export default function ConjureProjectsSheet() {
     }
   }, items3);
   const callback3 = obj5.useCallback((arg0) => {
-    closure_1(11043)(arg0, { entryPoint: "create" });
+    closure_1(11045)(arg0, { entryPoint: "create" });
   }, []);
   useMountEffectDefault(() => {
     first(7989).listMyProjects();
@@ -182,7 +182,7 @@ export default function ConjureProjectsSheet() {
   const items6 = [closure_6(expanded(8273).IconButton, obj11), ];
   let tmp36Result = null;
   if ("you_screen" === placement) {
-    const obj12 = { icon: tmp(11359), variant: "icon-only", size: "sm", accessibilityLabel: null, onPress: null };
+    const obj12 = { icon: tmp(11553), variant: "icon-only", size: "sm", accessibilityLabel: null, onPress: null };
     const intl3 = tmp3(1114).intl;
     obj12.accessibilityLabel = intl3.string(tmp(4499).qCBh6V);
     obj12.onPress = confirmPin;
@@ -207,7 +207,7 @@ export default function ConjureProjectsSheet() {
   const items8 = [closure_7(View, obj7), closure_6(ConjureProjectGroupListDefault, { query: tmp17[0] })];
   obj6.children = items8;
   const items9 = [closure_7(expanded(7162).BottomSheetScrollView, obj6), , , ];
-  const obj14 = { style: null, pointerEvents: "none", children: closure_6(expanded(13812).ChatInputScrimGradient, { inline: true, scrimBase: gradientValue }) };
+  const obj14 = { style: null, pointerEvents: "none", children: closure_6(expanded(13901).ChatInputScrimGradient, { inline: true, scrimBase: gradientValue }) };
   const items10 = [tmp6.scrimLayer, { height: tmp28 }];
   obj14.style = items10;
   items9[1] = closure_6(View, obj14);

@@ -1,9 +1,9 @@
-// === Module 11979: ForumPostTagsActionSheet ===
+// === Module 12096: ForumPostTagsActionSheet ===
 
-// Module 11979 (ForumPostTagsActionSheet)
+// Module 12096 (ForumPostTagsActionSheet)
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
 import ForumActionCreatorsDefault from "ForumActionCreators" /* 9318 */;
-import AvailableForumTagDefault from "AvailableForumTag" /* 11980 */;
+import AvailableForumTagDefault from "AvailableForumTag" /* 12097 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -45,15 +45,15 @@ export default function ForumPostTagsActionSheet(thread) {
     }
   }
   const tmp3 = closure_9();
-  let appliedTags = thread(11524).useAppliedTags(thread);
+  let appliedTags = thread(11691).useAppliedTags(thread);
   if (null != tags) {
     appliedTags = tags;
   }
-  let obj = thread(11524);
+  let obj = thread(11691);
   [first, closure_5] = first.useState(new Set(appliedTags));
   closure_6 = first.size >= closure_6;
   set = new Set(appliedTags);
-  const visibleForumTags = thread(11524).useVisibleForumTags(thread.parentChannel);
+  const visibleForumTags = thread(11691).useVisibleForumTags(thread.parentChannel);
   let obj2 = {
     onDismiss() {
       let tmp;
@@ -70,7 +70,7 @@ export default function ForumPostTagsActionSheet(thread) {
   obj3.subtitle = intl2.string(thread(1114).t["+HS9+m"]);
   obj3.subtitleStyle = tmp3.subtitle;
   obj2.header = toggleTag(thread(7818).BottomSheetTitleHeader, obj3);
-  const tmp4Result = thread(11524);
+  const tmp4Result = thread(11691);
   items = [
     toggleTag(closure_5, {
       style: tmp3.tagsContainer,

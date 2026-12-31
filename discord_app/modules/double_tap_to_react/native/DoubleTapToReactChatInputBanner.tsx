@@ -1,6 +1,6 @@
-// === Module 13831: DoubleTapToReactChatInputBanner ===
+// === Module 13920: DoubleTapToReactChatInputBanner ===
 
-// Module 13831 (DoubleTapToReactChatInputBanner)
+// Module 13920 (DoubleTapToReactChatInputBanner)
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
@@ -16,7 +16,7 @@ import Pressables from "Pressables" /* 7032 */;
 import XSmallIcon from "XSmallIcon" /* 7107 */;
 import EmojiDefault from "Emoji" /* 7799 */;
 import canAddNewReactionsDefault from "canAddNewReactions" /* 8655 */;
-import renderChannelBadge from "renderChannelBadge" /* 13832 */;
+import renderChannelBadge from "renderChannelBadge" /* 13921 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
@@ -152,7 +152,7 @@ function DoubleTapToReactChatInputBannerAnimationContainer(channel) {
   }, []);
   const items5 = [markAsDismissed];
   const callback1 = obj.useCallback(() => {
-    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(13891, dependencyMap.paths), "DoubleTapToReactActionSheet", { emoji });
+    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(13980, dependencyMap.paths), "DoubleTapToReactActionSheet", { emoji });
     _undefined2(ContentDismissActionType.TAKE_ACTION);
   }, items4);
   const callback2 = obj.useCallback(() => {

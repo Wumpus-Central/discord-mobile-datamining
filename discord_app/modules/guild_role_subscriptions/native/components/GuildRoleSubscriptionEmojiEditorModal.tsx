@@ -1,6 +1,6 @@
-// === Module 21388: GuildRoleSubscriptionEmojiEditorModal ===
+// === Module 21395: GuildRoleSubscriptionEmojiEditorModal ===
 
-// Module 21388 (GuildRoleSubscriptionEmojiEditorModal)
+// Module 21395 (GuildRoleSubscriptionEmojiEditorModal)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import AlertActionCreatorsDefault from "AlertActionCreators" /* 5833 */;

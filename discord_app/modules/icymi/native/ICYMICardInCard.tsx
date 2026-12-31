@@ -1,6 +1,6 @@
-// === Module 19487: ICYMICardInCard ===
+// === Module 19506: ICYMICardInCard ===
 
-// Module 19487 (ICYMICardInCard)
+// Module 19506 (ICYMICardInCard)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
@@ -8,8 +8,8 @@ import Text_Text from "Text/Text" /* 5926 */;
 import GuildIcon from "GuildIcon" /* 6874 */;
 import TextIcon2 from "TextIcon" /* 6971 */;
 import ClipView from "ClipView" /* 9031 */;
-import openDetailsActionSheet from "openDetailsActionSheet" /* 19486 */;
-import getIconForChannel from "getIconForChannel" /* 19488 */;
+import openDetailsActionSheet from "openDetailsActionSheet" /* 19505 */;
+import getIconForChannel from "getIconForChannel" /* 19507 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
@@ -41,7 +41,7 @@ const View = fn(17).View;
 const DEFAULT_ROLE_COLOR_HEX = fn(1071).DEFAULT_ROLE_COLOR_HEX;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10, Fragment: closure_11 } = jsxProd);
-const createICYMIStyles = fn(19446);
+const createICYMIStyles = fn(19465);
 let closure_12 = createICYMIStyles.createICYMIStyles((marginHorizontal) => {
   const obj = { container: { marginTop: marginHorizontal.margin }, content: { flex: 1, overflow: "hidden" }, channelNameAndAccessory: { flexDirection: "row", justifyContent: "space-between", alignItems: "center", paddingBottom: nativeDefault.space.PX_4, marginHorizontal: marginHorizontal.margin }, channelNameAndAccessoryLarge: null, header: null, headerInfo: null, title: null, titleLeft: null, subTitleContainer: null, subtitle: null, genContentSubtitle: null, genContentSubtitleChannel: null, subtitleTrailing: null, separator: null, normalContent: null, authorAvatar: null };
   const obj2 = { flexDirection: "row", justifyContent: "space-between", alignItems: "center", paddingBottom: nativeDefault.space.PX_4, marginHorizontal: marginHorizontal.margin };

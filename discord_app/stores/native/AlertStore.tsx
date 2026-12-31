@@ -1,6 +1,6 @@
-// === Module 12481: AlertStore ===
+// === Module 12597: AlertStore ===
 
-// Module 12481 (AlertStore)
+// Module 12597 (AlertStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 

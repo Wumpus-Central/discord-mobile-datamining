@@ -1,9 +1,9 @@
-// === Module 21081: SoundboardRecordingSession ===
+// === Module 21088: SoundboardRecordingSession ===
 
-// Module 21081 (SoundboardRecordingSession)
+// Module 21088 (SoundboardRecordingSession)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
-let closure_1 = fn(13547).VOICE_RECORDING_MIN_DURATION_MILLIS;
+let closure_1 = fn(13648).VOICE_RECORDING_MIN_DURATION_MILLIS;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/soundboard/native/creation/SoundboardRecordingSession.tsx");
 class SoundboardRecordingSession {

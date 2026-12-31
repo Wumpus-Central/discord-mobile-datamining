@@ -1,6 +1,6 @@
-// === Module 15538: UserProfileAddGameActionSheet ===
+// === Module 15564: UserProfileAddGameActionSheet ===
 
-// Module 15538 (UserProfileAddGameActionSheet)
+// Module 15564 (UserProfileAddGameActionSheet)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import getGameMediaRefURLDefault from "getGameMediaRefURL" /* 2161 */;
@@ -13,13 +13,13 @@ import UserProfileGameWidgetTypes from "UserProfileGameWidgetTypes" /* 8043 */;
 import UnknownGameIcon from "UnknownGameIcon" /* 8390 */;
 import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 9094 */;
 import _mod9881 from "module_9881" /* 9881 */;
-import WidgetUtils from "WidgetUtils" /* 11031 */;
-import GamePlatformBadgeRowDefault from "GamePlatformBadgeRow" /* 13898 */;
-import openUserProfileAddGameActionSheet from "openUserProfileAddGameActionSheet" /* 15537 */;
+import WidgetUtils from "WidgetUtils" /* 11033 */;
+import GamePlatformBadgeRowDefault from "GamePlatformBadgeRow" /* 13987 */;
+import openUserProfileAddGameActionSheet from "openUserProfileAddGameActionSheet" /* 15563 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import WidgetStore from "WidgetStore" /* 11030 */;
+import WidgetStore from "WidgetStore" /* 11032 */;
 
 require = fn;
 const View = fn(17).View;

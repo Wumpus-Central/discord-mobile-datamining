@@ -1,6 +1,6 @@
-// === Module 14458: PremiumGiftDuration ===
+// === Module 14540: PremiumGiftDuration ===
 
-// Module 14458 (PremiumGiftDuration)
+// Module 14540 (PremiumGiftDuration)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import useA11yRolesNative from "useA11yRolesNative" /* 5432 */;

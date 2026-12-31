@@ -1,10 +1,10 @@
-// === Module 12623: GuildHighlightsNotificationsActionCreators ===
+// === Module 12739: GuildHighlightsNotificationsActionCreators ===
 
-// Module 12623 (GuildHighlightsNotificationsActionCreators)
+// Module 12739 (GuildHighlightsNotificationsActionCreators)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
-import Constants2 from "Constants" /* 12624 */;
+import Constants2 from "Constants" /* 12740 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -60,5 +60,5 @@ export function openGuildHighlightNotificationForPush(guild_id2, message, notifi
     AnalyticsUtilsDefault.track(AnalyticEvents.FEEDBACK_FORM_SUBMITTED, obj3);
   };
   obj2.feedbackSettings = obj3;
-  obj.openLazy(require("asyncRequireImpl")(12625, dependencyMap.paths), "GuildHighlightsNotifications", obj2);
+  obj.openLazy(require("asyncRequireImpl")(12741, dependencyMap.paths), "GuildHighlightsNotifications", obj2);
 }

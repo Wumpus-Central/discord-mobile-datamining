@@ -1,7 +1,7 @@
-// === Module 14370: useAppChannelClosed ===
+// === Module 14453: useAppChannelClosed ===
 
-// Module 14370 (useAppChannelClosed)
-import useFrameBySurfaceDefault from "useFrameBySurface" /* 14371 */;
+// Module 14453 (useAppChannelClosed)
+import useFrameBySurfaceDefault from "useFrameBySurface" /* 14454 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

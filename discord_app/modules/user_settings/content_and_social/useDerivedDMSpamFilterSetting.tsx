@@ -1,6 +1,6 @@
-// === Module 17475: useDerivedDMSpamFilterSetting ===
+// === Module 17496: useDerivedDMSpamFilterSetting ===
 
-// Module 17475 (useDerivedDMSpamFilterSetting)
+// Module 17496 (useDerivedDMSpamFilterSetting)
 import initialize from "initialize" /* 504 */;
 import preloaded_user_settings from "preloaded_user_settings" /* 1198 */;
 import UserSettings from "UserSettings" /* 5226 */;

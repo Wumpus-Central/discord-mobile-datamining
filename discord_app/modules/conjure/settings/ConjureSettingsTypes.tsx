@@ -1,6 +1,6 @@
-// === Module 11274: ConjureSettingsTypes ===
+// === Module 11276: ConjureSettingsTypes ===
 
-// Module 11274 (ConjureSettingsTypes)
+// Module 11276 (ConjureSettingsTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/settings/ConjureSettingsTypes.tsx");

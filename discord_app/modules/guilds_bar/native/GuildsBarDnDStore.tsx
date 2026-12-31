@@ -1,6 +1,6 @@
-// === Module 19173: GuildsBarDnDStore ===
+// === Module 19192: GuildsBarDnDStore ===
 
-// Module 19173 (GuildsBarDnDStore)
+// Module 19192 (GuildsBarDnDStore)
 import SentryUtilsDefault from "SentryUtils" /* 1245 */;
 import ReactBatchUpdates from "ReactBatchUpdates" /* 1266 */;
 import _mod5314 from "module_5314" /* 5314 */;
@@ -16,7 +16,7 @@ let c5 = -1;
 const withEqualityFn = identity.createWithEqualityFn((arg0, arg1) => {
   _require = arg0;
   closure_1 = arg1;
-  let obj = { dragSpecs: "Boolean", overSpecs: "exports", dropSpecs: "AnalyticEvents", dragRegion: require("module_1662").makeMutable({ min: 0, max: 0 }), gestureState: null, dragDropInProgress: null, listInsets: 5, scrollPosition: 10, windowSize: "context-not-initialized", setStateShallow: "getGuild", dropStart: true, dropComplete: true };
+  let obj = { dragSpecs: "y", overSpecs: "exports", dropSpecs: "AnalyticEvents", dragRegion: require("module_1662").makeMutable({ min: 0, max: 0 }), gestureState: null, dragDropInProgress: null, listInsets: "goat", scrollPosition: 503316804, windowSize: -956300868, setStateShallow: 402653629, dropStart: -603979413, dropComplete: 1358954857 };
   let obj2 = require("module_1662");
   obj.gestureState = require("module_1662").makeMutable(obj);
   let obj3 = require("module_1662");
@@ -55,7 +55,7 @@ const withEqualityFn = identity.createWithEqualityFn((arg0, arg1) => {
       const error = new Error("GuildsBarDnDStore.dropStart: you cannot start a drop while an existing drop is in progress");
       throw error;
     } else {
-      dropSpecs(1266).batchUpdates(() => dropSpecs({ dropSpecs, dragSpecs: "t", overSpecs: "JSON" }));
+      dropSpecs(1266).batchUpdates(() => dropSpecs({ dropSpecs, dragSpecs: "t", overSpecs: "default" }));
       const _clearTimeout = clearTimeout;
       clearTimeout(timeout);
       const _setTimeout = setTimeout;
@@ -80,7 +80,7 @@ const withEqualityFn = identity.createWithEqualityFn((arg0, arg1) => {
     obj2.data = { gestureState: gestureState.get(), dropSpecs, dragSpecs };
     obj.addBreadcrumb(obj2);
     if (null != dropSpecs) {
-      ReactBatchUpdates.batchUpdates(() => closure_1_0({ dropSpecs: "isArray" }));
+      ReactBatchUpdates.batchUpdates(() => closure_1_0({ dropSpecs: "DARK" }));
       const _clearTimeout = clearTimeout;
       clearTimeout(c5);
       if (null == dragSpecs) {

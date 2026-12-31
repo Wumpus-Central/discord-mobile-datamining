@@ -1,20 +1,20 @@
-// === Module 20008: useOnPressSearchItem ===
+// === Module 20020: useOnPressSearchItem ===
 
-// Module 20008 (useOnPressSearchItem)
+// Module 20020 (useOnPressSearchItem)
 import util from "util" /* 1114 */;
 import URLUtilsDefault from "URLUtils" /* 1384 */;
 import LinkingDefault from "Linking" /* 6114 */;
 import ToastUtils from "ToastUtils" /* 6116 */;
 import MaskedLinkUtils from "MaskedLinkUtils" /* 8154 */;
 import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8191 */;
-import SearchPlatformUtils from "SearchPlatformUtils" /* 12487 */;
-import TrackingDefault from "Tracking" /* 12509 */;
-import SearchPlatformActionCreatorsDefault from "SearchPlatformActionCreators" /* 12518 */;
+import SearchPlatformUtils from "SearchPlatformUtils" /* 12603 */;
+import TrackingDefault from "Tracking" /* 12625 */;
+import SearchPlatformActionCreatorsDefault from "SearchPlatformActionCreators" /* 12634 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import ConversationStore from "ConversationStore" /* 8612 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
-import SearchQueryStore from "SearchQueryStore" /* 12502 */;
+import SearchQueryStore from "SearchQueryStore" /* 12618 */;
 
 const require = globalThis.__r;
 const SearchPlatformUtilsDefault = SearchPlatformUtils;
@@ -95,7 +95,7 @@ let closure_20 = async function _handleVoiceOrStageChannelConnectPress(arg0) {
 };
 const SearchConstants = fn(9305);
 ({ SearchMediaTypes: closure_8, SearchHistoryItemTypes: closure_9, SearchQueryTagTypes: closure_10 } = SearchConstants);
-const SearchNavigatorScreens = fn(20009).SearchNavigatorScreens;
+const SearchNavigatorScreens = fn(20021).SearchNavigatorScreens;
 const SearchFilterAddLocations = fn(9304).SearchFilterAddLocations;
 const Constants = fn(1071);
 ({ Routes: map1, ComponentActions: closure_14, ME: closure_15, SearchTypes: closure_16 } = Constants);
@@ -536,11 +536,11 @@ export function useOnPressSearchHistoryText(searchContext) {
     searchContext = text;
     const type = searchContext.type;
     if (constants4.DMS === type) {
-      const result = searchContext(12487).delayUntilNavigationComplete(() => {
+      const result = searchContext(12603).delayUntilNavigationComplete(() => {
         obj = SearchPlatformActionCreatorsDefault;
         return obj.addSearchHistoryItem(closure_0, obj);
       });
-      let obj2 = searchContext(12487);
+      let obj2 = searchContext(12603);
     }
     SearchPlatformActionCreatorsDefault.updateSearchQuery(searchContext, (setTags) => {
       if (null != obj) {

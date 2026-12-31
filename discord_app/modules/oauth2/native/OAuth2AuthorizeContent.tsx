@@ -1,6 +1,6 @@
-// === Module 15681: OAuth2AuthorizeContent ===
+// === Module 15708: OAuth2AuthorizeContent ===
 
-// Module 15681 (OAuth2AuthorizeContent)
+// Module 15708 (OAuth2AuthorizeContent)
 import nativeDefault from "native" /* 575 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1503 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;

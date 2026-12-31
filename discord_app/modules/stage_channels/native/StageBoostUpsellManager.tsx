@@ -1,6 +1,6 @@
-// === Module 20917: StageBoostUpsellManager ===
+// === Module 20924: StageBoostUpsellManager ===
 
-// Module 20917 (StageBoostUpsellManager)
+// Module 20924 (StageBoostUpsellManager)
 import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
 import StageChannelPermissions from "StageChannelPermissions" /* 5257 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;

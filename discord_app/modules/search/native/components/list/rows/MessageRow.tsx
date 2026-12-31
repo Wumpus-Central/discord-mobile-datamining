@@ -1,6 +1,6 @@
-// === Module 20042: MessageRow ===
+// === Module 20054: MessageRow ===
 
-// Module 20042 (MessageRow)
+// Module 20054 (MessageRow)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
@@ -12,13 +12,13 @@ import useMessageAuthorDefault from "useMessageAuthor" /* 6712 */;
 import enhanced_role_colors_EnhancedRoleColorUtils from "enhanced_role_colors/EnhancedRoleColorUtils" /* 8645 */;
 import ChannelListLayoutTypes from "ChannelListLayoutTypes" /* 9306 */;
 import BotTagDefault from "BotTag" /* 9496 */;
-import ChannelRowPreview from "ChannelRowPreview" /* 11420 */;
-import _modDef11451 from "module_11451" /* 11451 */;
-import _modDef11685 from "module_11685" /* 11685 */;
-import BellZIcon from "BellZIcon" /* 12075 */;
-import SearchListRow from "SearchListRow" /* 20020 */;
-import useSearchMessageTimestamp from "useSearchMessageTimestamp" /* 20043 */;
-import PollBadgeDefault from "PollBadge" /* 20044 */;
+import ChannelRowPreview from "ChannelRowPreview" /* 11614 */;
+import _modDef11645 from "module_11645" /* 11645 */;
+import _modDef11850 from "module_11850" /* 11850 */;
+import BellZIcon from "BellZIcon" /* 12190 */;
+import SearchListRow from "SearchListRow" /* 20032 */;
+import useSearchMessageTimestamp from "useSearchMessageTimestamp" /* 20055 */;
+import PollBadgeDefault from "PollBadge" /* 20056 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 import FavoriteStore from "FavoriteStore" /* 5597 */;
@@ -48,12 +48,12 @@ function GuildChannelMessageRowHeader(channel) {
   const tmp7 = useChannelNameDefault(channel);
   const items1 = [closure_11(channel(1189).Icon, { source: channelIcon, size: channel(1189).Icon.Sizes.REFRESH_SMALL_16, style: tmp.channelIcon }), closure_11(channel(5926).Text, { lineClamp: 1, variant: "body-sm/semibold", color: "interactive-text-default", children: tmp7 }), , , ];
   if (muted) {
-    const obj6 = { source: _modDef11451, size: tmp2(1189).Icon.Sizes.EXTRA_SMALL, style: tmp.channelStatus };
+    const obj6 = { source: _modDef11645, size: tmp2(1189).Icon.Sizes.EXTRA_SMALL, style: tmp.channelStatus };
     muted = closure_11(tmp2(1189).Icon, obj6);
   }
   items1[2] = muted;
   if (isFavorite) {
-    const obj7 = { source: _modDef11685, size: tmp2(1189).Icon.Sizes.EXTRA_SMALL, style: tmp.channelStatus };
+    const obj7 = { source: _modDef11850, size: tmp2(1189).Icon.Sizes.EXTRA_SMALL, style: tmp.channelStatus };
     isFavorite = closure_11(tmp2(1189).Icon, obj7);
   }
   items1[3] = isFavorite;
@@ -86,13 +86,13 @@ function PrivateChannelMessageRowLabel(message) {
     }
     tmp = channel.isDM() || channel.isGroupDM();
   }, items1);
-  const searchMessageTimestamp = message(20043).useSearchMessageTimestamp(message, channel);
+  const searchMessageTimestamp = message(20055).useSearchMessageTimestamp(message, channel);
   const obj2 = { style: tmp.labelContainer, children: null };
   const obj3 = { style: tmp.authorRow, children: null };
   ({ timestamp, timestampAccessibilityLabel } = searchMessageTimestamp);
   const items2 = [closure_11(message(5926).Text, { lineClamp: 1, variant: "body-md/semibold", color: "interactive-text-active", children: memo }), , ];
   if (muted) {
-    const obj4 = { source: channel(11451), size: tmp4(1189).Icon.Sizes.EXTRA_SMALL, style: tmp.channelStatus };
+    const obj4 = { source: channel(11645), size: tmp4(1189).Icon.Sizes.EXTRA_SMALL, style: tmp.channelStatus };
     muted = closure_11(tmp4(1189).Icon, obj4);
   }
   items2[1] = muted;
@@ -108,13 +108,13 @@ function PrivateChannelMessageRowLabel(message) {
   let tmp9Result = null;
   if (message.hasFlag(MessageFlags.SUPPRESS_NOTIFICATIONS)) {
     const obj7 = { size: "xs", style: tmp.suppressNotificationsIcon };
-    tmp9Result = closure_11(tmp4(12075).BellZIcon, obj7);
+    tmp9Result = closure_11(tmp4(12190).BellZIcon, obj7);
   }
   items3[2] = tmp9Result;
   let tmp9Result2 = null;
   if (message.isPoll()) {
     const obj8 = { style: tmp.pollBadge };
-    tmp9Result2 = closure_11(channel(20044), obj8);
+    tmp9Result2 = closure_11(channel(20056), obj8);
   }
   items3[3] = tmp9Result2;
   obj2.children = items3;

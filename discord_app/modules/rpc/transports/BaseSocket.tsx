@@ -1,6 +1,6 @@
-// === Module 14845: BaseSocket ===
+// === Module 14926: BaseSocket ===
 
-// Module 14845 (BaseSocket)
+// Module 14926 (BaseSocket)
 import applyDefault from "apply" /* 12 */;
 import RPCErrorDefault from "RPCError" /* 7965 */;
 import Constants from "Constants" /* 1071 */;

@@ -1,6 +1,6 @@
-// === Module 21173: GuildSettingsRoleEditConnectionsControls ===
+// === Module 21180: GuildSettingsRoleEditConnectionsControls ===
 
-// Module 21173 (GuildSettingsRoleEditConnectionsControls)
+// Module 21180 (GuildSettingsRoleEditConnectionsControls)
 import applyDefault from "apply" /* 12 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
@@ -15,12 +15,12 @@ import TableRadioGroup from "TableRadioGroup" /* 7112 */;
 import TableRadioRow from "TableRadioRow" /* 7115 */;
 import ConnectionsUtils from "ConnectionsUtils" /* 7859 */;
 import InlineNotice from "InlineNotice" /* 8270 */;
-import CirclePlusIcon from "CirclePlusIcon" /* 12528 */;
-import GuildSettingsRolesActionCreators from "GuildSettingsRolesActionCreators" /* 21160 */;
-import GuildSettingsRoleEditConnectionConfigurationDefault from "GuildSettingsRoleEditConnectionConfiguration" /* 21174 */;
+import CirclePlusIcon from "CirclePlusIcon" /* 12644 */;
+import GuildSettingsRolesActionCreators from "GuildSettingsRolesActionCreators" /* 21167 */;
+import GuildSettingsRoleEditConnectionConfigurationDefault from "GuildSettingsRoleEditConnectionConfiguration" /* 21181 */;
 import noop from "module_19" /* 19 */;
 import GuildRoleMemberCountStore from "GuildRoleMemberCountStore" /* 7797 */;
-import GuildSettingsRolesStore from "GuildSettingsRolesStore" /* 21142 */;
+import GuildSettingsRolesStore from "GuildSettingsRolesStore" /* 21149 */;
 
 require = fn;
 function HeaderSection(arg0) {
@@ -211,7 +211,7 @@ function AddConnectionButton(locked) {
     obj2.onCompleteIdentityApplication = function onCompleteIdentityApplication(arg0) {
       return closure_1_0(closure_2_9, arg0);
     };
-    obj.openLazy(asyncRequireImpl(21176, dependencyMap.paths), combined, obj2);
+    obj.openLazy(asyncRequireImpl(21183, dependencyMap.paths), combined, obj2);
   };
   return closure_10(components_Button_Button.Button, obj);
 }
@@ -356,7 +356,7 @@ export default function GuildSettingsRolesEditConnectionsControls(guild) {
   const obj9 = {
     handleConnectionTapped(connectionType, applicationId) {
       items = [...memo];
-      const obj = { connectionType, connectionMetadataField: "t", applicationId, operator: "assign", value: "<string:1817313281>" };
+      const obj = { connectionType, connectionMetadataField: "t", applicationId, operator: "fileFinishedImporting", value: null };
       items.push(obj);
       if (AND === ConnectionsUtils.ConnectionConfigurationRuleOperator.AND) {
         if (0 === items.length) {

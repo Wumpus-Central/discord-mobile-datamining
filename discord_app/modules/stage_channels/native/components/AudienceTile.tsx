@@ -1,6 +1,6 @@
-// === Module 15070: AudienceTile ===
+// === Module 15151: AudienceTile ===
 
-// Module 15070 (AudienceTile)
+// Module 15151 (AudienceTile)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
 import useAudienceRequestToSpeakState from "useAudienceRequestToSpeakState" /* 6016 */;
@@ -24,7 +24,7 @@ function RaisedHandIcon(rtsState) {
   if (activeBackground) {
     activeBackground = tmp.activeBackground;
   }
-  const obj = { style: items, children: hasOwnProperty(native.Icon, { style: tmp.raisedHand, source: tmp5(14934), color: PRIMARY_800 }) };
+  const obj = { style: items, children: hasOwnProperty(native.Icon, { style: tmp.raisedHand, source: tmp5(15015), color: PRIMARY_800 }) };
   items[1] = activeBackground;
   return hasOwnProperty(View, obj);
 }

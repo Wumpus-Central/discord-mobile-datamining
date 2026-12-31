@@ -1,19 +1,19 @@
-// === Module 20005: SearchTabsPage ===
+// === Module 20017: SearchTabsPage ===
 
-// Module 20005 (SearchTabsPage)
+// Module 20017 (SearchTabsPage)
 import _modDef38 from "module_38" /* 38 */;
 import useStateFromSharedValueDefault from "useStateFromSharedValue" /* 9111 */;
-import GuildNSFWDefault from "GuildNSFW" /* 12131 */;
-import ChannelSpoilerDefault from "ChannelSpoiler" /* 12133 */;
-import RecentScreenDefault from "RecentScreen" /* 20006 */;
-import PeopleScreenDefault from "PeopleScreen" /* 20075 */;
-import MembersScreenDefault from "MembersScreen" /* 20077 */;
-import ChannelsScreenDefault from "ChannelsScreen" /* 20083 */;
-import MediaScreenDefault from "MediaScreen" /* 20084 */;
-import FilesScreenDefault from "FilesScreen" /* 20093 */;
-import LinksScreenDefault from "LinksScreen" /* 20095 */;
-import MessagesScreenDefault from "MessagesScreen" /* 20102 */;
-import messages_PinsScreenDefault from "messages/PinsScreen" /* 20106 */;
+import GuildNSFWDefault from "GuildNSFW" /* 12246 */;
+import ChannelSpoilerDefault from "ChannelSpoiler" /* 12248 */;
+import RecentScreenDefault from "RecentScreen" /* 20018 */;
+import PeopleScreenDefault from "PeopleScreen" /* 20087 */;
+import MembersScreenDefault from "MembersScreen" /* 20089 */;
+import ChannelsScreenDefault from "ChannelsScreen" /* 20095 */;
+import MediaScreenDefault from "MediaScreen" /* 20096 */;
+import FilesScreenDefault from "FilesScreen" /* 20105 */;
+import LinksScreenDefault from "LinksScreen" /* 20107 */;
+import MessagesScreenDefault from "MessagesScreen" /* 20114 */;
+import messages_PinsScreenDefault from "messages/PinsScreen" /* 20118 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
@@ -75,7 +75,7 @@ function SearchTabsPage(selectMediaTab) {
       return jsx(LinksScreenDefault, { tab, searchContext, isFocused, width });
     } else if (SearchTabs.THREADS === tab) {
       const obj12 = { searchContext };
-      return jsx(searchContext(20096).SearchTabsThreadScreen, { searchContext });
+      return jsx(searchContext(20108).SearchTabsThreadScreen, { searchContext });
     } else if (SearchTabs.MESSAGES === tab) {
       const obj26 = { tab, searchContext, isFocused };
       return jsx(MessagesScreenDefault, { tab, searchContext, isFocused });

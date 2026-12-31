@@ -1,7 +1,7 @@
-// === Module 20335: getPIPBottomOffsetForPIPMode ===
+// === Module 12317: getPIPBottomOffsetForPIPMode ===
 
-// Module 20335 (getPIPBottomOffsetForPIPMode)
-import MorphablePanelConstants from "MorphablePanelConstants" /* 12137 */;
+// Module 12317 (getPIPBottomOffsetForPIPMode)
+import MorphablePanelConstants from "MorphablePanelConstants" /* 12252 */;
 import size from "module_2" /* 2 */;
 
 const items = [{ code: "(function getPIPBottomOffsetForPIPMode_getPIPBottomOffsetForPIPModeTsx1(screenName){let[DEFAULT_CHANNEL_INPUT_HEIGHT,PIP_WINDOW_OFFSET,PIP_AVOIDANCE_TAB_BAR_HEIGHT]=this.__closure;switch(screenName){case'panels':return DEFAULT_CHANNEL_INPUT_HEIGHT+PIP_WINDOW_OFFSET;case'channel':return DEFAULT_CHANNEL_INPUT_HEIGHT+PIP_WINDOW_OFFSET;case'notifications':case'main_tab':case'guilds':return PIP_AVOIDANCE_TAB_BAR_HEIGHT+PIP_WINDOW_OFFSET;default:return 0;}})" }, 60, MorphablePanelConstants.PIP_WINDOW_OFFSET, 46];
@@ -9,12 +9,12 @@ let c0;
 let c1;
 let c2;
 [tmp2, tmp3, tmp4, tmp5] = items;
-function getPIPBottomOffsetForPIPMode(arg0) {
-  if ("panels" !== arg0) {
-    if ("channel" !== arg0) {
-      if ("notifications" !== arg0) {
-        if ("main_tab" !== arg0) {
-          if ("guilds" !== arg0) {
+function getPIPBottomOffsetForPIPMode(currentScreenName) {
+  if ("panels" !== currentScreenName) {
+    if ("channel" !== currentScreenName) {
+      if ("notifications" !== currentScreenName) {
+        if ("main_tab" !== currentScreenName) {
+          if ("guilds" !== currentScreenName) {
             return 0;
           }
         }

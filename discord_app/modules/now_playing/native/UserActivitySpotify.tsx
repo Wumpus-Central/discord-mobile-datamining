@@ -1,11 +1,11 @@
-// === Module 12818: UserActivitySpotify ===
+// === Module 12930: UserActivitySpotify ===
 
-// Module 12818 (UserActivitySpotify)
+// Module 12930 (UserActivitySpotify)
 import native from "native" /* 1189 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;
 import ClientInfoUtilsAll from "ClientInfoUtils" /* 1382 */;
 import _modDef8888 from "module_8888" /* 8888 */;
-import SpotifyUtils from "SpotifyUtils" /* 11264 */;
+import SpotifyUtils from "SpotifyUtils" /* 11266 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 

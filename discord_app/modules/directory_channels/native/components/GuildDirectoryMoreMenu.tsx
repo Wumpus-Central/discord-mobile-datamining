@@ -1,14 +1,14 @@
-// === Module 13853: GuildDirectoryMoreMenu ===
+// === Module 13942: GuildDirectoryMoreMenu ===
 
-// Module 13853 (GuildDirectoryMoreMenu)
+// Module 13942 (GuildDirectoryMoreMenu)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
 import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5834 */;
 import ReportModals from "ReportModals" /* 8492 */;
-import useCanManageGuildDirectoryEntryDefault from "useCanManageGuildDirectoryEntry" /* 13847 */;
-import GuildDirectoryEditDescriptionModalActionCreatorsDefault from "GuildDirectoryEditDescriptionModalActionCreators" /* 13854 */;
-import GuildDirectoryActionCreatorsAll from "GuildDirectoryActionCreators" /* 13856 */;
+import useCanManageGuildDirectoryEntryDefault from "useCanManageGuildDirectoryEntry" /* 13936 */;
+import GuildDirectoryEditDescriptionModalActionCreatorsDefault from "GuildDirectoryEditDescriptionModalActionCreators" /* 13943 */;
+import GuildDirectoryActionCreatorsAll from "GuildDirectoryActionCreators" /* 13945 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -61,7 +61,7 @@ export default function GuildDirectoryMoreMenu(entry) {
     const obj3 = { label: null, IconComponent: null, variant: "destructive", action: null };
     let intl3 = entry(1114).intl;
     obj3.label = intl3.string(entry(1114).t.Aen9eh);
-    obj3.IconComponent = entry(11646).FlagIcon;
+    obj3.IconComponent = entry(11811).FlagIcon;
     obj3.action = function handleReport() {
       const result = ReportModals.showReportModalForGuildDirectoryEntry(entry);
     };

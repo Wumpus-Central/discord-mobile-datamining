@@ -116,7 +116,7 @@ export default noop.memo(function UsernameWithEffects(userName) {
   const displayNameStylesFont = userName(9566).useDisplayNameStylesFont({ displayNameStyles: tmp6, ignoreDisabledStylesSetting });
   let tmp10;
   if (null != displayNameStylesFont) {
-    const obj3 = { fontFamily: displayNameStylesFont, lineHeight: "isArray" };
+    const obj3 = { fontFamily: displayNameStylesFont, lineHeight: "DARK" };
     tmp10 = obj3;
   }
   let num = merged.lineClamp;

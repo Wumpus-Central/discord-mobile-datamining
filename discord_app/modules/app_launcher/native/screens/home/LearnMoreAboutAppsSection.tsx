@@ -1,14 +1,14 @@
-// === Module 13648: LearnMoreAboutAppsSection ===
+// === Module 13743: LearnMoreAboutAppsSection ===
 
-// Module 13648 (LearnMoreAboutAppsSection)
+// Module 13743 (LearnMoreAboutAppsSection)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2198 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import LinkingDefault from "Linking" /* 6114 */;
 import Pressables from "Pressables" /* 7032 */;
-import AppLauncherTypes from "AppLauncherTypes" /* 11225 */;
-import TrackSectionHeaderDefault from "TrackSectionHeader" /* 13649 */;
+import AppLauncherTypes from "AppLauncherTypes" /* 11227 */;
+import TrackSectionHeaderDefault from "TrackSectionHeader" /* 13744 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

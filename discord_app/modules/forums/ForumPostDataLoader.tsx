@@ -1,12 +1,12 @@
-// === Module 12044: ForumPostDataLoader ===
+// === Module 12161: ForumPostDataLoader ===
 
-// Module 12044 (ForumPostDataLoader)
+// Module 12161 (ForumPostDataLoader)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import applyDefault from "apply" /* 12 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import ForumPostMessagesStore from "ForumPostMessagesStore" /* 8451 */;
-import ForumPostRecentMessageStore from "ForumPostRecentMessageStore" /* 11514 */;
+import ForumPostRecentMessageStore from "ForumPostRecentMessageStore" /* 11681 */;
 
 const require = globalThis.__r;
 

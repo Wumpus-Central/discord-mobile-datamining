@@ -1,8 +1,8 @@
-// === Module 15513: isMostRecentDeadEndInvite ===
+// === Module 15539: isMostRecentDeadEndInvite ===
 
-// Module 15513 (isMostRecentDeadEndInvite)
+// Module 15539 (isMostRecentDeadEndInvite)
 import Constants from "Constants" /* 1071 */;
-import isInviteActiveDefault from "isInviteActive" /* 12820 */;
+import isInviteActiveDefault from "isInviteActive" /* 12932 */;
 import size from "module_2" /* 2 */;
 
 const ActivityActionTypes = Constants.ActivityActionTypes;

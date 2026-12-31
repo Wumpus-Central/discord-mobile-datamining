@@ -1,10 +1,10 @@
-// === Module 19618: useConjurePreviewPresenceSync ===
+// === Module 19637: useConjurePreviewPresenceSync ===
 
-// Module 19618 (useConjurePreviewPresenceSync)
-import conjurePreviewPresenceConnection from "conjurePreviewPresenceConnection" /* 15695 */;
+// Module 19637 (useConjurePreviewPresenceSync)
+import conjurePreviewPresenceConnection from "conjurePreviewPresenceConnection" /* 15722 */;
 import noop from "module_19" /* 19 */;
 import ConjureConnectionStore from "ConjureConnectionStore" /* 8052 */;
-import ConjurePreviewPresenceStore from "ConjurePreviewPresenceStore" /* 19041 */;
+import ConjurePreviewPresenceStore from "ConjurePreviewPresenceStore" /* 19060 */;
 
 const require = globalThis.__r;
 

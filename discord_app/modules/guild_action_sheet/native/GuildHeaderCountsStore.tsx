@@ -1,6 +1,6 @@
-// === Module 16047: GuildHeaderCountsStore ===
+// === Module 16074: GuildHeaderCountsStore ===
 
-// Module 16047 (GuildHeaderCountsStore)
+// Module 16074 (GuildHeaderCountsStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ChannelMemberStore from "ChannelMemberStore" /* 7975 */;

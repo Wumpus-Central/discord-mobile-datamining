@@ -16,10 +16,10 @@ import GuildActionCreatorsDefault from "GuildActionCreators" /* 6801 */;
 import openQuarantineModeInfoModalDefault from "openQuarantineModeInfoModal" /* 6803 */;
 import showNSFWGuildJoinGate from "showNSFWGuildJoinGate" /* 7897 */;
 import GuildInviteFlags from "GuildInviteFlags" /* 8176 */;
-import CodedLinkActionCreatorsDefault from "CodedLinkActionCreators" /* 12378 */;
-import InviteErrorUtils from "InviteErrorUtils" /* 14301 */;
-import generateDynamicLinkDefault from "generateDynamicLink" /* 15653 */;
-import ProtocolUtilsDefault from "ProtocolUtils" /* 15655 */;
+import CodedLinkActionCreatorsDefault from "CodedLinkActionCreators" /* 12495 */;
+import InviteErrorUtils from "InviteErrorUtils" /* 14384 */;
+import generateDynamicLinkDefault from "generateDynamicLink" /* 15680 */;
+import ProtocolUtilsDefault from "ProtocolUtils" /* 15682 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import GuildScheduledEventStore from "GuildScheduledEventStore" /* 6037 */;
@@ -552,13 +552,13 @@ export default {
                     closure_2 = closure_1_2;
                     if (obj.isDispatching()) {
                       let resolved = Promise.resolve();
-                      let nextPromise = resolved.then(/* F96523 */ function() { ... });
+                      let nextPromise = resolved.then(/* F96560 */ function() { ... });
                     } else {
                       let obj2 = { type: "INVITE_RESOLVE", code: closure_1_0 };
                       closure_2_1(closure_2_3[40]).dispatch(obj2);
                       let invite = closure_2_21.getInvite(closure_1_0);
                       let tmp4Result = closure_2_1(closure_2_3[40]);
-                      nextPromise = closure_2_1(closure_2_3[41])(closure_1_0, closure_1_1, closure_1_2).then(/* F96524 */ function() { ... });
+                      nextPromise = closure_2_1(closure_2_3[41])(closure_1_0, closure_1_1, closure_1_2).then(/* F96561 */ function() { ... });
                       let promise = closure_2_1(closure_2_3[41])(closure_1_0, closure_1_1, closure_1_2);
                     }
                     return nextPromise;
@@ -652,7 +652,7 @@ export default {
       tmp(572).dispatch(obj2);
       dependencyMap = InviteStore.getInvite(code);
       const tmpResult = tmp(572);
-      return tmp(15645)(code, arg1, arg2).then((result) => {
+      return tmp(15672)(code, arg1, arg2).then((result) => {
         ({ invite, code, cancelled, status, rateLimitedLocally } = result);
         if (cancelled) {
           if (closure_2_21.getInvite(code) === closure_3) {
@@ -1925,8 +1925,8 @@ export default {
         hasItem = features.includes(constants3.HUB);
       }
       if (hasItem) {
-        obj(15650).onOpenHubInvite(flags);
-        const obj6 = obj(15650);
+        obj(15677).onOpenHubInvite(flags);
+        const obj6 = obj(15677);
       }
     }
     let num = flags.flags;
@@ -1942,10 +1942,10 @@ export default {
       if (!hasFlagResult) {
         if (flags.new_member) {
           if (tmp6Result3.inviteGuildHasPendingMemberDisabledVerification(guild)) {
-            const result1 = tmp6(15651).openVerificationModalOrTransitionToApplication(guild.id);
-            const tmp6Result4 = tmp6(15651);
+            const result1 = tmp6(15678).openVerificationModalOrTransitionToApplication(guild.id);
+            const tmp6Result4 = tmp6(15678);
           }
-          tmp6Result3 = tmp6(15651);
+          tmp6Result3 = tmp6(15678);
         }
       }
     }
@@ -2409,9 +2409,9 @@ export default {
       const obj4 = require("DynamicLinkTemplates");
     }
     let obj3 = { type: "INVITE_APP_OPENING", code };
-    const attemptId = tmp18(15653).generateAttemptId();
+    const attemptId = tmp18(15680).generateAttemptId();
     inviteType = undefined;
-    const tmp18Result = tmp18(15653);
+    const tmp18Result = tmp18(15680);
     if (inviteType != null) {
       inviteType = inviteType.inviteType;
     }

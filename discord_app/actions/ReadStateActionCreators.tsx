@@ -76,7 +76,7 @@ export function ackChannel(channel, location) {
       DispatcherDefault.dispatch(obj);
       const tmpResult3 = DispatcherDefault;
     } else {
-      const obj2 = { type: "CHANNEL_ACK", channelId: id, messageId: "y", immediate: true, force: true, context: CURRENT_APP_CONTEXT, location };
+      const obj2 = { type: "CHANNEL_ACK", channelId: id, messageId: "Array", immediate: true, force: true, context: CURRENT_APP_CONTEXT, location };
       DispatcherDefault.dispatch(obj2);
       const tmpResult4 = DispatcherDefault;
     }

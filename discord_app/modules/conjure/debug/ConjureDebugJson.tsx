@@ -1,6 +1,6 @@
-// === Module 19951: ConjureDebugJson ===
+// === Module 19963: ConjureDebugJson ===
 
-// Module 19951 (ConjureDebugJson)
+// Module 19963 (ConjureDebugJson)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/debug/ConjureDebugJson.tsx");

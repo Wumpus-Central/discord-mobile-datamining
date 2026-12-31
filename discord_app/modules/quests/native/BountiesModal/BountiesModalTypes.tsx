@@ -1,6 +1,6 @@
-// === Module 17661: BountiesModalTypes ===
+// === Module 17682: BountiesModalTypes ===
 
-// Module 17661 (BountiesModalTypes)
+// Module 17682 (BountiesModalTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/quests/native/BountiesModal/BountiesModalTypes.tsx");

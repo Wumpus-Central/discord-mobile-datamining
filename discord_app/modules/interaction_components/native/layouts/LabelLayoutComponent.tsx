@@ -1,6 +1,6 @@
-// === Module 13015: LabelLayoutComponent ===
+// === Module 13123: LabelLayoutComponent ===
 
-// Module 13015 (LabelLayoutComponent)
+// Module 13123 (LabelLayoutComponent)
 import Server from "Server" /* 2126 */;
 import Input from "Input" /* 7137 */;
 import ComponentStateContext from "ComponentStateContext" /* 8862 */;

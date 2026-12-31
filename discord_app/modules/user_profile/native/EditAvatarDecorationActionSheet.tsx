@@ -1,8 +1,8 @@
-// === Module 15436: EditAvatarDecorationActionSheet ===
+// === Module 15462: EditAvatarDecorationActionSheet ===
 
-// Module 15436 (EditAvatarDecorationActionSheet)
+// Module 15462 (EditAvatarDecorationActionSheet)
 import useShopProductItems from "useShopProductItems" /* 8906 */;
-import EditAvatarDecorationSection from "EditAvatarDecorationSection" /* 15438 */;
+import EditAvatarDecorationSection from "EditAvatarDecorationSection" /* 15464 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 8538 */;
@@ -136,7 +136,7 @@ function AvatarDecorationSectionPreview(previewSkuId) {
   const obj3 = { user, guildId, pendingAvatarSrc, pendingAvatarDecoration: memo, size: null };
   const tmp = closure_13();
   obj3.size = tmp10(1189).AvatarSizes.EDIT_AVATAR_DECORATION;
-  const items1 = [closure_10(purchase(9091), obj3), closure_10(purchase(15444), { user, guildId, pendingAvatarSrc, pendingAvatarDecoration: memo })];
+  const items1 = [closure_10(purchase(9091), obj3), closure_10(purchase(15470), { user, guildId, pendingAvatarSrc, pendingAvatarDecoration: memo })];
   obj.children = items1;
   return closure_11(View, obj);
 }

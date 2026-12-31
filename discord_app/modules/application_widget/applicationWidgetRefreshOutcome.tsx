@@ -1,6 +1,6 @@
-// === Module 15611: applicationWidgetRefreshOutcome ===
+// === Module 15637: applicationWidgetRefreshOutcome ===
 
-// Module 15611 (applicationWidgetRefreshOutcome)
+// Module 15637 (applicationWidgetRefreshOutcome)
 import util from "util" /* 1114 */;
 import _modDef3879 from "module_3879" /* 3879 */;
 import size from "module_2" /* 2 */;

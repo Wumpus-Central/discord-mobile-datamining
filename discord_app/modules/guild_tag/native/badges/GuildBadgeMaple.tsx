@@ -1,8 +1,8 @@
-// === Module 16018: GuildBadgeMaple ===
+// === Module 16045: GuildBadgeMaple ===
 
-// Module 16018 (GuildBadgeMaple)
+// Module 16045 (GuildBadgeMaple)
 import inlineStyles from "inlineStyles" /* 8276 */;
-import GuildBadgeUtils from "GuildBadgeUtils" /* 15983 */;
+import GuildBadgeUtils from "GuildBadgeUtils" /* 16010 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

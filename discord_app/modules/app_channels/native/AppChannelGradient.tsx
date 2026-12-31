@@ -1,6 +1,6 @@
-// === Module 19664: AppChannelGradient ===
+// === Module 19684: AppChannelGradient ===
 
-// Module 19664 (AppChannelGradient)
+// Module 19684 (AppChannelGradient)
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
 import useToken from "useToken" /* 5917 */;

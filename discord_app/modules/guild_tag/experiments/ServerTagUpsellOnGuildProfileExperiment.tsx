@@ -1,6 +1,6 @@
-// === Module 15208: ServerTagUpsellOnGuildProfileExperiment ===
+// === Module 15234: ServerTagUpsellOnGuildProfileExperiment ===
 
-// Module 15208 (ServerTagUpsellOnGuildProfileExperiment)
+// Module 15234 (ServerTagUpsellOnGuildProfileExperiment)
 import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 

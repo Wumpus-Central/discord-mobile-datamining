@@ -1,8 +1,8 @@
-// === Module 14528: useTieredTenureBadgeForUser ===
+// === Module 14609: useTieredTenureBadgeForUser ===
 
-// Module 14528 (useTieredTenureBadgeForUser)
+// Module 14609 (useTieredTenureBadgeForUser)
 import TieredTenureBadgeUtils from "TieredTenureBadgeUtils" /* 8047 */;
-import PremiumPerkGates from "PremiumPerkGates" /* 12744 */;
+import PremiumPerkGates from "PremiumPerkGates" /* 12856 */;
 import UserProfileStore from "UserProfileStore" /* 8041 */;
 import UserStore from "UserStore" /* 1392 */;
 

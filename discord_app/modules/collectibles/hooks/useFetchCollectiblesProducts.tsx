@@ -1,6 +1,6 @@
-// === Module 14476: useFetchCollectiblesProducts ===
+// === Module 14557: useFetchCollectiblesProducts ===
 
-// Module 14476 (useFetchCollectiblesProducts)
+// Module 14557 (useFetchCollectiblesProducts)
 import CollectiblesItemType from "CollectiblesItemType" /* 2121 */;
 import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8521 */;
 import _slicedToArray from "module_32" /* 32 */;

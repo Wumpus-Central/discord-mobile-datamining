@@ -1,15 +1,15 @@
-// === Module 14180: ChatPlaceholder ===
+// === Module 14264: ChatPlaceholder ===
 
-// Module 14180 (ChatPlaceholder)
+// Module 14264 (ChatPlaceholder)
 import nativeDefault from "native" /* 575 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1503 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
 import _modDef1662 from "module_1662" /* 1662 */;
 import useKeyboardAnimatedValueDefault from "useKeyboardAnimatedValue" /* 6871 */;
 import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7519 */;
-import useChatPlaceholderAnimatedStylesDefault from "useChatPlaceholderAnimatedStyles" /* 14181 */;
-import getChatPlaceholderRowHeightDefault from "getChatPlaceholderRowHeight" /* 14182 */;
-import ChatPlaceholderRowDefault from "ChatPlaceholderRow" /* 14183 */;
+import useChatPlaceholderAnimatedStylesDefault from "useChatPlaceholderAnimatedStyles" /* 14265 */;
+import getChatPlaceholderRowHeightDefault from "getChatPlaceholderRowHeight" /* 14266 */;
+import ChatPlaceholderRowDefault from "ChatPlaceholderRow" /* 14267 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;

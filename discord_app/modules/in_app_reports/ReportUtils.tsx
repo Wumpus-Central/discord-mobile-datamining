@@ -231,7 +231,7 @@ function genSubmitData(version, name, arr, email_token) {
   if (str == null) {
     str = "en";
   }
-  let obj2 = { channel_id: "t", message_id: "unicodeVersion", stage_instance_id: "accessible", guild_id: "version", guild_scheduled_event_id: "JSON", user_id: "fileBytes", email_token: "HTTP", application_id: "AnalyticEvents", entrypoint: "AnalyticEvents", widget_id: "AnalyticEvents" };
+  let obj2 = { channel_id: "t", message_id: "unicodeVersion", stage_instance_id: "body", guild_id: "Boolean", guild_scheduled_event_id: "_desired", user_id: "match", email_token: "count", application_id: "includes", entrypoint: "string", widget_id: "user" };
   obj.language = str;
   obj.breadcrumbs = arr.map((nodeRef) => nodeRef.nodeRef);
   obj.elements = arr.reduce((acc, item) => {

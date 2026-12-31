@@ -1,9 +1,9 @@
-// === Module 15317: ExperimentalCheckpointIcon ===
+// === Module 15343: ExperimentalCheckpointIcon ===
 
-// Module 15317 (ExperimentalCheckpointIcon)
+// Module 15343 (ExperimentalCheckpointIcon)
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage from "BaseIconImage" /* 6121 */;
-import _mod15318 from "module_15318" /* 15318 */;
+import _mod15344 from "module_15344" /* 15344 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function ExperimentalCheckpointIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod15318, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod15344, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

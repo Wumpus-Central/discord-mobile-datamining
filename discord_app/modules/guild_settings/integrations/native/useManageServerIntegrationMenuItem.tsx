@@ -1,6 +1,6 @@
-// === Module 16367: useManageServerIntegrationMenuItem ===
+// === Module 16390: useManageServerIntegrationMenuItem ===
 
-// Module 16367 (useManageServerIntegrationMenuItem)
+// Module 16390 (useManageServerIntegrationMenuItem)
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
 import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9446 */;
 import ApplicationCommandIndexStore from "ApplicationCommandIndexStore" /* 10166 */;

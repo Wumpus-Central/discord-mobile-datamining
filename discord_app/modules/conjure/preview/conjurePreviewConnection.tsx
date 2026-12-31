@@ -1,6 +1,7 @@
-// === Module 11150: conjurePreviewConnection ===
+// === Module 11152: conjurePreviewConnection ===
 
-// Module 11150 (conjurePreviewConnection)
+// Module 11152 (conjurePreviewConnection)
+import discord_common_shallowEqual from "discord_common/shallowEqual" /* 558 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ConjureActionCreators from "ConjureActionCreators" /* 7989 */;
 import conjureProjectSockets from "conjureProjectSockets" /* 8001 */;
@@ -8,10 +9,10 @@ import prefetchConjurePreviewFrame from "prefetchConjurePreviewFrame" /* 8004 */
 import UserApplicationIdentityActionCreatorsDefault from "UserApplicationIdentityActionCreators" /* 8030 */;
 import conjurePreviewControlLease from "conjurePreviewControlLease" /* 8038 */;
 import ConjurePlatformUtilsDefault from "ConjurePlatformUtils" /* 8069 */;
-import ConjurePreviewActionCreators from "ConjurePreviewActionCreators" /* 11045 */;
-import ConjurePublishActionCreators from "ConjurePublishActionCreators" /* 11064 */;
-import conjurePreviewClaims from "conjurePreviewClaims" /* 11151 */;
-import conjureChatConnection from "conjureChatConnection" /* 11152 */;
+import ConjurePreviewActionCreators from "ConjurePreviewActionCreators" /* 11047 */;
+import ConjurePublishActionCreators from "ConjurePublishActionCreators" /* 11066 */;
+import conjurePreviewClaims from "conjurePreviewClaims" /* 11153 */;
+import conjureChatConnection from "conjureChatConnection" /* 11154 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import UserStore from "UserStore" /* 1392 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
@@ -82,22 +83,6 @@ let closure_6 = async function _refetchWidgetData() {
     }
   }
 };
-function sendPreviewSurfaceOrder(projectId, order) {
-  const conjureSocket = conjureProjectSockets.getConjureSocket(projectId);
-  if (null == conjureSocket) {
-    return false;
-  } else {
-    try {
-      const result = conjureSocket.sendPreviewSurfaceOrder(order);
-      map.delete(projectId);
-      const obj2 = { type: "CONJURE_PREVIEW_SURFACE_ORDER_SET", projectId, order };
-      DispatcherDefault.dispatch(obj2);
-      return true;
-    } catch (err) {
-      return false;
-    }
-  }
-}
 function settleCoverCapture(arg0, arg1) {
   value = map1.get(arg0);
   if (null != value) {
@@ -367,6 +352,7 @@ let closure_17 = async function _getClientCaptureUploadUrl() {
   return "" + closure_129_0.baseUrl + "/agent/screenshots?" + uRLSearchParams;
 };
 const map = new Map();
+const set = new Set();
 const map1 = new Map();
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/preview/conjurePreviewConnection.tsx");
@@ -460,21 +446,54 @@ export const previewFrameHandlers = {
   overlay_background(blur, projectId) {
     DispatcherDefault.dispatch({ type: "CONJURE_OVERLAY_BACKGROUND_SET", projectId: projectId.projectId, blur: blur.blur, imageEtag: blur.image_etag });
   },
-  preview_surface_order(order, arg1) {
-    ({ projectId, ws } = arg1);
+  preview_surface_order(order, projectId) {
+    projectId = projectId.projectId;
+    set.add(projectId);
     value = map.get(projectId);
-    if (null == value) {
-      const obj3 = { type: "CONJURE_PREVIEW_SURFACE_ORDER_SET", projectId, order: order.order };
-      DispatcherDefault.dispatch(obj3);
-    } else {
-      map.delete(projectId);
-      try {
-        const result = ws.sendPreviewSurfaceOrder(value);
-        const obj5 = { type: "CONJURE_PREVIEW_SURFACE_ORDER_SET", projectId, order: value };
-        DispatcherDefault.dispatch(obj5);
-      } catch (err) {
+    if (null != value) {
+      if (0 === value.inFlight) {
+        if (!obj8.areArraysShallowEqual(value.order, order.order)) {
+          order = value.order;
+          let num = 0;
+          if (tmp3) {
+            const value2 = map.get(projectId);
+            let num2;
+            if (value2 != null) {
+              num2 = value2.inFlight;
+            }
+            if (num2 == null) {
+              num2 = 0;
+            }
+            num = num2 + 1;
+          }
+          const obj3 = { order, inFlight: num };
+          let result = map.set(projectId, obj3);
+          tmp3 = set.has(projectId) && (function sendPreviewSurfaceOrder(projectId, order) {
+            const conjureSocket = require("conjureProjectSockets").getConjureSocket(projectId);
+            if (null == conjureSocket) {
+              return false;
+            } else {
+              try {
+                const result = conjureSocket.sendPreviewSurfaceOrder(order);
+                return true;
+              } catch (err) {
+                return false;
+              }
+            }
+          })(projectId, order);
+          const obj5 = { type: "CONJURE_PREVIEW_SURFACE_ORDER_SET", projectId, order };
+          DispatcherDefault.dispatch(obj5);
+        }
+        obj8 = discord_common_shallowEqual;
+      }
+      if (value.inFlight > 1) {
+        value.inFlight = value.inFlight - 1;
+      } else {
+        map.delete(projectId);
       }
     }
+    DispatcherDefault.dispatch({ type: "CONJURE_PREVIEW_SURFACE_ORDER_SET", projectId, order: order.order });
+    const obj7 = { type: "CONJURE_PREVIEW_SURFACE_ORDER_SET", projectId, order: order.order };
   },
   game_captures(captures, projectId) {
     DispatcherDefault.dispatch({ type: "CONJURE_GAME_CAPTURES_SET", projectId: projectId.projectId, captures: captures.captures, selectedId: captures.selected_id });
@@ -554,15 +573,50 @@ export function sendOverlayBackgroundBlur(projectId, arg1) {
     }
   }
 }
-export { sendPreviewSurfaceOrder };
 export function savePreviewSurfaceOrder(id, order) {
-  if (!sendPreviewSurfaceOrder(id, order)) {
-    items = [];
-    HermesBuiltin.arraySpread(order, 0);
-    const result = map.set(id, items);
-    const obj2 = { type: "CONJURE_PREVIEW_SURFACE_ORDER_SET", projectId: id, order };
-    DispatcherDefault.dispatch(obj2);
+  let hasItem = set.has(id);
+  if (hasItem) {
+    hasItem = (function sendPreviewSurfaceOrder(projectId, order) {
+      const conjureSocket = require("conjureProjectSockets").getConjureSocket(projectId);
+      if (null == conjureSocket) {
+        return false;
+      } else {
+        try {
+          const result = conjureSocket.sendPreviewSurfaceOrder(order);
+          return true;
+        } catch (err) {
+          return false;
+        }
+      }
+    })(id, order);
   }
+  let num2 = 0;
+  if (hasItem) {
+    value = map.get(id);
+    let num3;
+    if (value != null) {
+      num3 = value.inFlight;
+    }
+    if (num3 == null) {
+      num3 = 0;
+    }
+    num2 = num3 + 1;
+  }
+  const result = map.set(id, { order, inFlight: num2 });
+  DispatcherDefault.dispatch({ type: "CONJURE_PREVIEW_SURFACE_ORDER_SET", projectId: id, order });
+  const obj = { order, inFlight: num2 };
+  const obj3 = { type: "CONJURE_PREVIEW_SURFACE_ORDER_SET", projectId: id, order };
+}
+export function markPreviewSurfaceOrderUnsent(projectId) {
+  set.delete(projectId);
+  value = map.get(projectId);
+  if (null != value) {
+    value.inFlight = 0;
+  }
+}
+export function clearPendingPreviewSurfaceOrders() {
+  map.clear();
+  set.clear();
 }
 export function requestConjureCoverCapture(projectId) {
   _require = projectId;

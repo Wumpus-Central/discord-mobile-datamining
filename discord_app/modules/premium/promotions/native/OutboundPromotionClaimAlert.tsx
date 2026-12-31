@@ -1,6 +1,6 @@
-// === Module 14725: OutboundPromotionClaimAlert ===
+// === Module 14806: OutboundPromotionClaimAlert ===
 
-// Module 14725 (OutboundPromotionClaimAlert)
+// Module 14806 (OutboundPromotionClaimAlert)
 import nativeDefault from "native" /* 575 */;
 import LinkingDefault from "Linking" /* 6114 */;
 import ClipboardUtils from "ClipboardUtils" /* 7869 */;

@@ -1,6 +1,6 @@
-// === Module 20425: LaunchPad ===
+// === Module 20436: LaunchPad ===
 
-// Module 20425 (LaunchPad)
+// Module 20436 (LaunchPad)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
@@ -11,21 +11,21 @@ import ChatInputUtils from "ChatInputUtils" /* 5992 */;
 import Pressables from "Pressables" /* 7032 */;
 import AutocompleterDefault from "Autocompleter" /* 9226 */;
 import createAutocompleterResultForChannelIdDefault from "createAutocompleterResultForChannelId" /* 9237 */;
-import hideLaunchPadDefault from "hideLaunchPad" /* 14367 */;
-import RouteManagerDefault from "RouteManager" /* 15083 */;
-import DevToolsNavigator from "DevToolsNavigator" /* 17123 */;
+import hideLaunchPadDefault from "hideLaunchPad" /* 14450 */;
+import RouteManagerDefault from "RouteManager" /* 15164 */;
+import DevToolsNavigator from "DevToolsNavigator" /* 17144 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ActionSheetStore from "ActionSheetStore" /* 5836 */;
 import ChannelListStore from "ChannelListStore" /* 9990 */;
-import NavigationHistoryStore_mod from "NavigationHistoryStore" /* 11393 */;
+import NavigationHistoryStore_mod from "NavigationHistoryStore" /* 11587 */;
 import ActiveJoinedThreadsStore from "ActiveJoinedThreadsStore" /* 6330 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import DeveloperExperimentStore from "DeveloperExperimentStore" /* 9938 */;
 import GuildReadStateStore from "GuildReadStateStore" /* 9286 */;
 import GuildStore from "GuildStore" /* 5262 */;
-import PrivateChannelReadStateStore from "PrivateChannelReadStateStore" /* 16316 */;
+import PrivateChannelReadStateStore from "PrivateChannelReadStateStore" /* 16343 */;
 import ReadStateStore from "ReadStateStore" /* 5577 */;
 import SortedGuildStore from "SortedGuildStore" /* 6263 */;
 import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6266 */;
@@ -66,7 +66,7 @@ function createAndAppendChannel(item10022, set, items) {
   }
 }
 const View = fn(17).View;
-let NavigationHistoryStore = fn(11393);
+let NavigationHistoryStore = fn(11587);
 ({ CHANNEL_PREFIX: closure_8, getIdFromHistoryItem: closure_9, GUILD_PREFIX: closure_10 } = NavigationHistoryStore);
 let NavigationHistoryStore = NavigationHistoryStore_mod;
 const ChannelRecord = fn(5253);
@@ -751,14 +751,14 @@ export default noop.memo(function LaunchPad(arg0) {
   let tmp59Result = 0 === str.trim().length && first3 === constants3.SEARCH;
   if (tmp59Result) {
     const obj9 = { selectedGuildId: first1, setSelectedGuild: tmp22, unreadPrivateChannelIds: stateFromStores, unreadGuilds: stateFromStoresArray, guildHistory: memo, visible };
-    tmp59Result = closure_27(tmp43(20426), obj9);
+    tmp59Result = closure_27(tmp43(20437), obj9);
   }
   items20[1] = tmp59Result;
   const obj10 = { style: tmp.launchPadContent, children: null };
   if (first3 === constants3.SEARCH) {
     if (tmp56) {
       const obj11 = { results, query: str };
-      let tmp59Result2 = closure_27(tmp16(20433).SearchResults, obj11);
+      let tmp59Result2 = closure_27(tmp16(20444).SearchResults, obj11);
     }
     obj10.children = tmp59Result2;
     items20[2] = closure_27(View, obj10);
@@ -785,13 +785,13 @@ export default noop.memo(function LaunchPad(arg0) {
     obj12.history = channelHistory;
     obj12.expandedHistory = tmp3;
     obj12.toggleExpandedHistory = callback;
-    tmp59Result2 = closure_27(tmp16(20433).InitialResults, obj12);
+    tmp59Result2 = closure_27(tmp16(20444).InitialResults, obj12);
   } else if (first3 === constants3.DEV_TOOLS) {
-    tmp59Result2 = closure_27(tmp43(18492), {});
+    tmp59Result2 = closure_27(tmp43(18511), {});
   } else if (first3 === constants3.MEMBERS) {
-    tmp59Result2 = closure_27(tmp43(20446), {});
+    tmp59Result2 = closure_27(tmp43(20457), {});
   } else {
-    tmp59Result2 = closure_27(tmp43(20447), {});
+    tmp59Result2 = closure_27(tmp43(20458), {});
   }
   tmp56 = str.trim().length > 0;
 });

@@ -1,6 +1,6 @@
-// === Module 15444: AvatarGrid ===
+// === Module 15470: AvatarGrid ===
 
-// Module 15444 (AvatarGrid)
+// Module 15470 (AvatarGrid)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
 import noop from "module_19" /* 19 */;

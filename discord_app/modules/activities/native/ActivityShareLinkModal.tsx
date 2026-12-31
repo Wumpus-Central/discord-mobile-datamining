@@ -1,6 +1,6 @@
-// === Module 17019: ActivityShareLinkModal ===
+// === Module 17040: ActivityShareLinkModal ===
 
-// Module 17019 (ActivityShareLinkModal)
+// Module 17040 (ActivityShareLinkModal)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import ToastUtils from "ToastUtils" /* 6116 */;
@@ -8,8 +8,8 @@ import LinkIcon from "LinkIcon" /* 6131 */;
 import ClipboardUtils from "ClipboardUtils" /* 7869 */;
 import HeaderActionButton from "HeaderActionButton" /* 8093 */;
 import formatResults from "formatResults" /* 9223 */;
-import getApplicationInstallURL from "getApplicationInstallURL" /* 13686 */;
-import openActivityShareLinkModal from "openActivityShareLinkModal" /* 17018 */;
+import getApplicationInstallURL from "getApplicationInstallURL" /* 13781 */;
+import openActivityShareLinkModal from "openActivityShareLinkModal" /* 17039 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -130,7 +130,7 @@ export default function ActivityShareLinkModal(applicationId) {
           throw value;
         } else if (arg0 !== 2) {
           closure_128_0 = value.filter(tmp2(1258).isNotNullish);
-          closure_128_1 = tmp2(17020).resolveActivityShareMessageContent(closure_129_4, closure_129_15, closure_129_13);
+          closure_128_1 = tmp2(17041).resolveActivityShareMessageContent(closure_129_4, closure_129_15, closure_129_13);
           closure_129_7(true);
           const item = closure_128_0.forEach((() => {
             closure_0 = closure_1_3(function*(arg0) {
@@ -195,7 +195,7 @@ export default function ActivityShareLinkModal(applicationId) {
               return applyArgumentsResult;
             };
           })());
-          let obj5 = tmp2(17020);
+          let obj5 = tmp2(17041);
           let obj7 = { text: null };
           const intl = tmp2(1114).intl;
           const obj8 = { applicationName: closure_129_15.name };
@@ -203,8 +203,8 @@ export default function ActivityShareLinkModal(applicationId) {
           tmp3(6117).open("ACTIVITY_SHARE_LINK_SUCCESS", obj7);
           closure_129_5(true, closure_129_8);
           let obj6 = tmp3(6117);
-          const result = tmp2(17018).closeActivityShareLinkModal();
-          const obj9 = tmp2(17018);
+          const result = tmp2(17039).closeActivityShareLinkModal();
+          const obj9 = tmp2(17039);
         }
         c3 = 3;
         let obj = { value, done: true };

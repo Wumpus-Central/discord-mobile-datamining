@@ -1,6 +1,6 @@
-// === Module 20014: usePlaceholderStyles ===
+// === Module 20026: usePlaceholderStyles ===
 
-// Module 20014 (usePlaceholderStyles)
+// Module 20026 (usePlaceholderStyles)
 import initialize from "initialize" /* 504 */;
 import native from "native" /* 1189 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1503 */;

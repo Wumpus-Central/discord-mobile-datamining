@@ -1,17 +1,17 @@
-// === Module 20223: EasyChannelPermissionSettings ===
+// === Module 20235: EasyChannelPermissionSettings ===
 
-// Module 20223 (EasyChannelPermissionSettings)
+// Module 20235 (EasyChannelPermissionSettings)
 import nativeDefault from "native" /* 575 */;
 import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5786 */;
 import AlertActionCreatorsDefault from "AlertActionCreators" /* 5833 */;
 import ChannelPermissionsUtilsAll from "ChannelPermissionsUtils" /* 9400 */;
 import ChannelSettingsPermissionsActionCreators from "ChannelSettingsPermissionsActionCreators" /* 9401 */;
 import ChannelOverwritesItemDefault from "ChannelOverwritesItem" /* 9429 */;
-import channel_permissions_ChannelPermissionsUtils from "channel_permissions/ChannelPermissionsUtils" /* 12762 */;
+import channel_permissions_ChannelPermissionsUtils from "channel_permissions/ChannelPermissionsUtils" /* 12874 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import ChannelSettingsPermissionsStore from "ChannelSettingsPermissionsStore" /* 20224 */;
+import ChannelSettingsPermissionsStore from "ChannelSettingsPermissionsStore" /* 20236 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
 import GuildRoleStore from "GuildRoleStore" /* 5305 */;
@@ -231,7 +231,7 @@ function ChannelPermissionSettingsBasicView(channel) {
   const sortedGuildRoles = stateFromStoresObject.sortedGuildRoles;
   const items1 = [navigation];
   const layoutEffect = togglePrivateChannel.useLayoutEffect(() => {
-    navigation.setOptions({ headerRight: "isArray" });
+    navigation.setOptions({ headerRight: "DARK" });
   }, items1);
   const items2 = [guild, sortedGuildRoles, channel];
   const memo = togglePrivateChannel.useMemo(() => {

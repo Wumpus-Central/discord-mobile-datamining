@@ -1,6 +1,6 @@
-// === Module 17514: FamilyCenterParentVerificationNotice ===
+// === Module 17535: FamilyCenterParentVerificationNotice ===
 
-// Module 17514 (FamilyCenterParentVerificationNotice)
+// Module 17535 (FamilyCenterParentVerificationNotice)
 import _mod17 from "module_17" /* 17 */;
 import jsxProd from "jsxProd" /* 21 */;
 import nativeDefault from "native" /* 575 */;
@@ -8,8 +8,8 @@ import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 606
 import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8207 */;
 import InlineNotice from "InlineNotice" /* 8270 */;
 import useIsInAdultAgeGroupDefault from "useIsInAdultAgeGroup" /* 8579 */;
-import useUserAgeGroupDefault from "useUserAgeGroup" /* 17505 */;
-import FamilyCenterAgeConfirmationCopy from "FamilyCenterAgeConfirmationCopy" /* 17511 */;
+import useUserAgeGroupDefault from "useUserAgeGroup" /* 17526 */;
+import FamilyCenterAgeConfirmationCopy from "FamilyCenterAgeConfirmationCopy" /* 17532 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 

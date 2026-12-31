@@ -1,10 +1,10 @@
-// === Module 12057: SavedMessagesStore ===
+// === Module 12174: SavedMessagesStore ===
 
-// Module 12057 (SavedMessagesStore)
+// Module 12174 (SavedMessagesStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import MessageRecordUtils from "MessageRecordUtils" /* 6336 */;
-import SavedMessagesTypes from "SavedMessagesTypes" /* 12053 */;
+import SavedMessagesTypes from "SavedMessagesTypes" /* 12170 */;
 import UserStore from "UserStore" /* 1392 */;
 
 require = fn;
@@ -139,7 +139,7 @@ let closure_7 = 0;
 let set = new Set();
 const set1 = new Set();
 let nextBefore = null;
-let FAILED = fn(12053).BookmarksFetchState.LOADED_FINISHED;
+let FAILED = fn(12170).BookmarksFetchState.LOADED_FINISHED;
 let c12 = false;
 let c13 = null;
 const set2 = new Set();

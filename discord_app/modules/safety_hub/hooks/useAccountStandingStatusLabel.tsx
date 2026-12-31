@@ -1,11 +1,11 @@
-// === Module 17363: useAccountStandingStatusLabel ===
+// === Module 17384: useAccountStandingStatusLabel ===
 
-// Module 17363 (useAccountStandingStatusLabel)
+// Module 17384 (useAccountStandingStatusLabel)
 import util from "util" /* 1114 */;
-import useSafetyHubAccountStanding from "useSafetyHubAccountStanding" /* 13142 */;
-import useSafetyHubInitialized from "useSafetyHubInitialized" /* 13163 */;
-import useSafetyHubFetchError from "useSafetyHubFetchError" /* 17364 */;
-import SafetyHubAccountStandingLabels from "SafetyHubAccountStandingLabels" /* 17365 */;
+import useSafetyHubAccountStanding from "useSafetyHubAccountStanding" /* 13245 */;
+import useSafetyHubInitialized from "useSafetyHubInitialized" /* 13266 */;
+import useSafetyHubFetchError from "useSafetyHubFetchError" /* 17385 */;
+import SafetyHubAccountStandingLabels from "SafetyHubAccountStandingLabels" /* 17386 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/safety_hub/hooks/useAccountStandingStatusLabel.tsx");

@@ -1,6 +1,6 @@
-// === Module 11031: WidgetUtils ===
+// === Module 11033: WidgetUtils ===
 
-// Module 11031 (WidgetUtils)
+// Module 11033 (WidgetUtils)
 import applyDefault from "apply" /* 12 */;
 import util from "util" /* 1114 */;
 import GameWidgetLimits from "GameWidgetLimits" /* 7001 */;
@@ -8,13 +8,13 @@ import utils from "utils" /* 7003 */;
 import UserProfileGameWidgetTypes from "UserProfileGameWidgetTypes" /* 8043 */;
 import UserProfileClipsGalleryWidgetTypes from "UserProfileClipsGalleryWidgetTypes" /* 8046 */;
 import useGame2 from "useGame" /* 9574 */;
-import UserWidgetLimits from "UserWidgetLimits" /* 11033 */;
-import WidgetActionCreatorsDefault from "WidgetActionCreators" /* 11034 */;
-import WidgetGameTag from "WidgetGameTag" /* 11035 */;
+import UserWidgetLimits from "UserWidgetLimits" /* 11035 */;
+import WidgetActionCreatorsDefault from "WidgetActionCreators" /* 11036 */;
+import WidgetGameTag from "WidgetGameTag" /* 11037 */;
 import _slicedToArray from "module_32" /* 32 */;
 import UserStore from "UserStore" /* 1392 */;
 import UserProfileStore from "UserProfileStore" /* 8041 */;
-import WidgetStore from "WidgetStore" /* 11030 */;
+import WidgetStore from "WidgetStore" /* 11032 */;
 
 require = fn;
 function getCurrentWidgets() {
@@ -164,7 +164,7 @@ function reorderMovableWidgets(isBoardWidget, dragIndex, dropIndex) {
   }
 }
 const WIDGET_TITLES_BY_TYPE = fn(8044).WIDGET_TITLES_BY_TYPE;
-let closure_8 = fn(11032).USER_WIDGET_CLIPS_GALLERY_MAX_LENGTH;
+let closure_8 = fn(11034).USER_WIDGET_CLIPS_GALLERY_MAX_LENGTH;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/user_profile/WidgetUtils.tsx");
 

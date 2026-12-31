@@ -1,6 +1,6 @@
-// === Module 11236: isApplicationAgeRestricted ===
+// === Module 11238: isApplicationAgeRestricted ===
 
-// Module 11236 (isApplicationAgeRestricted)
+// Module 11238 (isApplicationAgeRestricted)
 import utils from "utils" /* 7003 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
 

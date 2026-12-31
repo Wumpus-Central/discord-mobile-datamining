@@ -1,7 +1,7 @@
-// === Module 20033: getScaledChannelRowHeight ===
+// === Module 20045: getScaledChannelRowHeight ===
 
-// Module 20033 (getScaledChannelRowHeight)
-import getLayoutStylesDefault from "getLayoutStyles" /* 20031 */;
+// Module 20045 (getScaledChannelRowHeight)
+import getLayoutStylesDefault from "getLayoutStyles" /* 20043 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/launchpad/native/shared/getScaledChannelRowHeight.tsx");

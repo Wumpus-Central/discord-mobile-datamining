@@ -1,6 +1,6 @@
-// === Module 21115: CommandPermissionLockout ===
+// === Module 21122: CommandPermissionLockout ===
 
-// Module 21115 (CommandPermissionLockout)
+// Module 21122 (CommandPermissionLockout)
 import util from "util" /* 1114 */;
 import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8485 */;
 import ChannelPermissionsUtils from "ChannelPermissionsUtils" /* 9400 */;

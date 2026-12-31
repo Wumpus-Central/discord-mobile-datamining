@@ -1,9 +1,9 @@
-// === Module 20801: FeedbackConfig ===
+// === Module 20808: FeedbackConfig ===
 
-// Module 20801 (FeedbackConfig)
+// Module 20808 (FeedbackConfig)
 import RTCConnectionStore from "RTCConnectionStore" /* 5595 */;
 
-const Constants = fn(12626);
+const Constants = fn(12742);
 ({ FeedbackGroup, FeedbackType } = Constants);
 const obj = { chance: 0.2, cooldown: 86400000 };
 const obj2 = {};

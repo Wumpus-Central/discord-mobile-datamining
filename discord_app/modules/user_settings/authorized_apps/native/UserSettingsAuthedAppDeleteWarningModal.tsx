@@ -1,11 +1,11 @@
-// === Module 14137: UserSettingsAuthedAppDeleteWarningModal ===
+// === Module 14224: UserSettingsAuthedAppDeleteWarningModal ===
 
-// Module 14137 (UserSettingsAuthedAppDeleteWarningModal)
+// Module 14224 (UserSettingsAuthedAppDeleteWarningModal)
 import util from "util" /* 1114 */;
 import AlertModal from "AlertModal" /* 5852 */;
-import InfoBox from "InfoBox" /* 12396 */;
-import isSocialLayerApplication from "isSocialLayerApplication" /* 14138 */;
-import shouldWarnAuthorizedAppTwoWayDefault from "shouldWarnAuthorizedAppTwoWay" /* 14139 */;
+import InfoBox from "InfoBox" /* 12513 */;
+import isSocialLayerApplication from "isSocialLayerApplication" /* 14225 */;
+import shouldWarnAuthorizedAppTwoWayDefault from "shouldWarnAuthorizedAppTwoWay" /* 14226 */;
 import jsxProd from "jsxProd" /* 21 */;
 import size from "module_2" /* 2 */;
 

@@ -1,6 +1,6 @@
-// === Module 17901: QuestDockPlayableBody ===
+// === Module 17922: QuestDockPlayableBody ===
 
-// Module 17901 (QuestDockPlayableBody)
+// Module 17922 (QuestDockPlayableBody)
 import QuestTypes from "QuestTypes" /* 6275 */;
 import AdCreativeType from "AdCreativeType" /* 6279 */;
 import AnalyticsTypes from "AnalyticsTypes" /* 9947 */;
@@ -58,7 +58,7 @@ export default noop.memo(function QuestDockPlayableBody() {
             setRestingQuestDockMode(constants.COLLAPSED);
             v1 = 1;
             v3 = 1;
-            const obj6 = { value: v1(17902)(questDockPlayable, analyticsLocations, tmp11), done: false };
+            const obj6 = { value: v1(17923)(questDockPlayable, analyticsLocations, tmp11), done: false };
             return obj6;
           }
         } else if (arg0 === 1) {

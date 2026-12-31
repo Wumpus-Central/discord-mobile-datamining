@@ -1,7 +1,7 @@
-// === Module 13238: useCheckpointForegroundTracking ===
+// === Module 13341: useCheckpointForegroundTracking ===
 
-// Module 13238 (useCheckpointForegroundTracking)
-import CheckpointSessionAnalyticsManagerDefault from "CheckpointSessionAnalyticsManager" /* 13204 */;
+// Module 13341 (useCheckpointForegroundTracking)
+import CheckpointSessionAnalyticsManagerDefault from "CheckpointSessionAnalyticsManager" /* 13307 */;
 import noop from "module_19" /* 19 */;
 import AppStateStore from "AppStateStore" /* 2127 */;
 

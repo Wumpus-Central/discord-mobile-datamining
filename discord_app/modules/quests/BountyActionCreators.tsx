@@ -1,6 +1,6 @@
-// === Module 12230: BountyActionCreators ===
+// === Module 12349: BountyActionCreators ===
 
-// Module 12230 (BountyActionCreators)
+// Module 12349 (BountyActionCreators)
 import LoggerDefault from "Logger" /* 3 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;

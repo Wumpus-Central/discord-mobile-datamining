@@ -1,6 +1,6 @@
-// === Module 18952: RedesignVoiceUserSummary ===
+// === Module 18971: RedesignVoiceUserSummary ===
 
-// Module 18952 (RedesignVoiceUserSummary)
+// Module 18971 (RedesignVoiceUserSummary)
 import ChannelUtils from "ChannelUtils" /* 6014 */;
 import noop from "module_19" /* 19 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;
@@ -24,7 +24,7 @@ export default function RedesignVoiceUserSummary(channels) {
   const items3 = [channels, stateFromStores1, stateFromStores];
   const stageIcon = stateFromStores1.useMemo(() => ChannelUtils.isAnyVoiceStateStage(channels, stateFromStores1, stateFromStores), items3);
   const obj2 = channels(stateFromStores[4]);
-  const obj4 = { channels, selectedChannelId: "isArray", selectedVoiceChannelId: stateFromStores1, voiceStates: stateFromStores };
+  const obj4 = { channels, selectedChannelId: "DARK", selectedVoiceChannelId: stateFromStores1, voiceStates: stateFromStores };
   const summarizedVoiceUsers = channels(stateFromStores[5]).computeSummarizedVoiceUsers(obj4);
   const users = summarizedVoiceUsers.filter((item) => null != item);
   return jsx(guildId(stateFromStores[6]), { users, max: 8, renderIcon: true, guildId, stageIcon });

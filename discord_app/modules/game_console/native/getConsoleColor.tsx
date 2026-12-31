@@ -1,6 +1,6 @@
-// === Module 20635: getConsoleColor ===
+// === Module 20642: getConsoleColor ===
 
-// Module 20635 (getConsoleColor)
+// Module 20642 (getConsoleColor)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;

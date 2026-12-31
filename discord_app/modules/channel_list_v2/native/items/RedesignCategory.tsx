@@ -1,6 +1,6 @@
-// === Module 18930: RedesignCategory ===
+// === Module 18949: RedesignCategory ===
 
-// Module 18930 (RedesignCategory)
+// Module 18949 (RedesignCategory)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
@@ -9,10 +9,10 @@ import CircleXIcon from "CircleXIcon" /* 7146 */;
 import OptInChannelsActionCreators from "OptInChannelsActionCreators" /* 7781 */;
 import Sheet_showSimpleActionSheet from "Sheet/showSimpleActionSheet" /* 7875 */;
 import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10879 */;
-import CategoryCollapseActionCreators from "CategoryCollapseActionCreators" /* 12551 */;
-import useFavoritesGuildCategoryAddActionDefault from "useFavoritesGuildCategoryAddAction" /* 14375 */;
-import useFavoritesGuildCategoryFullNoticeDefault from "useFavoritesGuildCategoryFullNotice" /* 18931 */;
-import useFavoritesGuildCategoryLongPressDefault from "useFavoritesGuildCategoryLongPress" /* 18932 */;
+import CategoryCollapseActionCreators from "CategoryCollapseActionCreators" /* 12667 */;
+import useFavoritesGuildCategoryAddActionDefault from "useFavoritesGuildCategoryAddAction" /* 14458 */;
+import useFavoritesGuildCategoryFullNoticeDefault from "useFavoritesGuildCategoryFullNotice" /* 18950 */;
+import useFavoritesGuildCategoryLongPressDefault from "useFavoritesGuildCategoryLongPress" /* 18951 */;
 import noop from "module_19" /* 19 */;
 import RecentlyActiveCollapseStore from "RecentlyActiveCollapseStore" /* 9995 */;
 import CategoryCollapseStore from "CategoryCollapseStore" /* 7785 */;
@@ -58,7 +58,7 @@ function renderCategoryItem(muted) {
     Icon = trailingAction.Icon;
   }
   if (Icon == null) {
-    Icon = trailingAction(14338).PlusMediumIcon;
+    Icon = trailingAction(14421).PlusMediumIcon;
   }
   if (null == trailingAction) {
     const items1 = [tmp35Result, , ];
@@ -260,7 +260,7 @@ export function CategoryChannel(channel) {
   colors = nativeDefault.colors;
   const obj7 = {};
   const merged1 = Object.assign(merged);
-  obj7.icon = closure_12(channel(13518).ChevronSmallDownIcon, { size: "xxs", color: merged.muted ? colors.ICON_MUTED : colors.TEXT_SUBTLE, style: collapsed2 ? obj3 : obj4 });
+  obj7.icon = closure_12(channel(11372).ChevronSmallDownIcon, { size: "xxs", color: merged.muted ? colors.ICON_MUTED : colors.TEXT_SUBTLE, style: collapsed2 ? obj3 : obj4 });
   obj7.accessibilityState = { expanded: !collapsed2 };
   return renderCategoryItem(obj7);
 }
@@ -284,7 +284,7 @@ export function RecentlyActiveCategory(guildId) {
   colors = stateFromStores(575).colors;
   obj3 = {};
   const merged1 = Object.assign(merged);
-  obj3.icon = closure_12(tmp2(13518).ChevronSmallDownIcon, { size: "xxs", color: merged.muted ? colors.ICON_MUTED : colors.TEXT_SUBTLE, style: collapsed ? obj3 : obj4 });
+  obj3.icon = closure_12(tmp2(11372).ChevronSmallDownIcon, { size: "xxs", color: merged.muted ? colors.ICON_MUTED : colors.TEXT_SUBTLE, style: collapsed ? obj3 : obj4 });
   obj3.accessibilityState = { expanded: !collapsed };
   return renderCategoryItem(obj3);
 }

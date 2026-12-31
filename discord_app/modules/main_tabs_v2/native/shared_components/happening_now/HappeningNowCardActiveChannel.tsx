@@ -1,21 +1,21 @@
-// === Module 18914: HappeningNowCardActiveChannel ===
+// === Module 18933: HappeningNowCardActiveChannel ===
 
-// Module 18914 (HappeningNowCardActiveChannel)
+// Module 18933 (HappeningNowCardActiveChannel)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import applyDefault from "apply" /* 12 */;
 import router_utils from "router_utils" /* 1100 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import noop from "module_19" /* 19 */;
-import ActiveChannelsStore from "ActiveChannelsStore" /* 16251 */;
+import ActiveChannelsStore from "ActiveChannelsStore" /* 16278 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
-import TypingStore from "TypingStore" /* 13049 */;
+import TypingStore from "TypingStore" /* 13154 */;
 import UserStore from "UserStore" /* 1392 */;
 
 require = fn;
 const View = fn(17).View;
-const MAX_STORED_MESSAGES = fn(16251).MAX_STORED_MESSAGES;
-let closure_10 = fn(18006).HappeningNowCardTrackingType;
+const MAX_STORED_MESSAGES = fn(16278).MAX_STORED_MESSAGES;
+let closure_10 = fn(18027).HappeningNowCardTrackingType;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_11, Routes: closure_12 } = Constants);
 const jsxProd = fn(21);

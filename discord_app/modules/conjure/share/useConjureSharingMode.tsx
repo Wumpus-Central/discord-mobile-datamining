@@ -1,6 +1,6 @@
-// === Module 11084: useConjureSharingMode ===
+// === Module 11086: useConjureSharingMode ===
 
-// Module 11084 (useConjureSharingMode)
+// Module 11086 (useConjureSharingMode)
 import util from "util" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;

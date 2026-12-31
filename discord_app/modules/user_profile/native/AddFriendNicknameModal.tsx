@@ -1,6 +1,6 @@
-// === Module 16372: AddFriendNicknameModal ===
+// === Module 16395: AddFriendNicknameModal ===
 
-// Module 16372 (AddFriendNicknameModal)
+// Module 16395 (AddFriendNicknameModal)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;

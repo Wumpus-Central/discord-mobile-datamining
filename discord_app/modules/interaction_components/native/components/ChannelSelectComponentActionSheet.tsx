@@ -1,6 +1,6 @@
-// === Module 13001: ChannelSelectComponentActionSheet ===
+// === Module 13109: ChannelSelectComponentActionSheet ===
 
-// Module 13001 (ChannelSelectComponentActionSheet)
+// Module 13109 (ChannelSelectComponentActionSheet)
 import native from "native" /* 1189 */;
 import SearchableSelectActionComponentUtils from "SearchableSelectActionComponentUtils" /* 8870 */;
 import NativeSearchableSelectActionComponentUtils from "NativeSearchableSelectActionComponentUtils" /* 8872 */;

@@ -1,6 +1,6 @@
-// === Module 14444: GiftingBadgeProgress ===
+// === Module 14526: GiftingBadgeProgress ===
 
-// Module 14444 (GiftingBadgeProgress)
+// Module 14526 (GiftingBadgeProgress)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import _modDef3031 from "module_3031" /* 3031 */;

@@ -1,7 +1,7 @@
-// === Module 14530: useNextTenureBadge ===
+// === Module 14611: useNextTenureBadge ===
 
-// Module 14530 (useNextTenureBadge)
-import useTenureBadging from "useTenureBadging" /* 14527 */;
+// Module 14611 (useNextTenureBadge)
+import useTenureBadging from "useTenureBadging" /* 14608 */;
 import PremiumConstants from "PremiumConstants" /* 1394 */;
 import size from "module_2" /* 2 */;
 

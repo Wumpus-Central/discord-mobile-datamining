@@ -1,6 +1,6 @@
-// === Module 11388: NotificationTextUtils ===
+// === Module 11582: NotificationTextUtils ===
 
-// Module 11388 (NotificationTextUtils)
+// Module 11582 (NotificationTextUtils)
 import LoggerDefault from "Logger" /* 3 */;
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1114 */;
@@ -19,10 +19,10 @@ import SystemMessageUtilsDefault from "SystemMessageUtils" /* 8671 */;
 import MessageParserDefault from "MessageParser" /* 8828 */;
 import IsolateString from "IsolateString" /* 8832 */;
 import getDisplayFilenameDefault from "getDisplayFilename" /* 9110 */;
-import ChannelVisibilityUtils from "ChannelVisibilityUtils" /* 11390 */;
-import ThreadNotificationSettings from "ThreadNotificationSettings" /* 11391 */;
-import isChannelFocused from "isChannelFocused" /* 11392 */;
-import FocusModeUtils from "FocusModeUtils" /* 11396 */;
+import ChannelVisibilityUtils from "ChannelVisibilityUtils" /* 11584 */;
+import ThreadNotificationSettings from "ThreadNotificationSettings" /* 11585 */;
+import isChannelFocused from "isChannelFocused" /* 11586 */;
+import FocusModeUtils from "FocusModeUtils" /* 11590 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5249 */;
 import LurkingStore from "LurkingStore" /* 5331 */;
 import MessageRequestStore from "MessageRequestStore" /* 5575 */;
@@ -38,7 +38,7 @@ import SelfPresenceStore from "SelfPresenceStore" /* 7976 */;
 import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6266 */;
 import UserRequiredActionStore from "UserRequiredActionStore" /* 5244 */;
 import UserStore from "UserStore" /* 1392 */;
-import RpcNotificationSettingsStore from "RpcNotificationSettingsStore" /* 11389 */;
+import RpcNotificationSettingsStore from "RpcNotificationSettingsStore" /* 11583 */;
 
 const isForwardMessageDefault = isForwardMessage;
 

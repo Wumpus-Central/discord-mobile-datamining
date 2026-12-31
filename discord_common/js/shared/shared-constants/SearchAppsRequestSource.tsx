@@ -1,6 +1,6 @@
-// === Module 13621: SearchAppsRequestSource ===
+// === Module 13716: SearchAppsRequestSource ===
 
-// Module 13621 (SearchAppsRequestSource)
+// Module 13716 (SearchAppsRequestSource)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/SearchAppsRequestSource.tsx");

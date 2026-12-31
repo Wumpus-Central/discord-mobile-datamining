@@ -1,6 +1,6 @@
-// === Module 20194: useOwnsAnyBadge ===
+// === Module 20206: useOwnsAnyBadge ===
 
-// Module 20194 (useOwnsAnyBadge)
+// Module 20206 (useOwnsAnyBadge)
 import useBadgesDefault from "useBadges" /* 9080 */;
 import UserStore from "UserStore" /* 1392 */;
 import BadgeDirectoryStore from "BadgeDirectoryStore" /* 9095 */;

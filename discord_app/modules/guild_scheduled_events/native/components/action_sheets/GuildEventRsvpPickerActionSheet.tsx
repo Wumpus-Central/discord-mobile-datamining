@@ -1,6 +1,6 @@
-// === Module 15231: GuildEventRsvpPickerActionSheet ===
+// === Module 15257: GuildEventRsvpPickerActionSheet ===
 
-// Module 15231 (GuildEventRsvpPickerActionSheet)
+// Module 15257 (GuildEventRsvpPickerActionSheet)
 import nativeDefault from "native" /* 575 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
 import GuildScheduledEventModalActionCreators from "GuildScheduledEventModalActionCreators" /* 9348 */;

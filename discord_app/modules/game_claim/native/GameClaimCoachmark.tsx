@@ -1,6 +1,6 @@
-// === Module 19009: GameClaimCoachmark ===
+// === Module 19028: GameClaimCoachmark ===
 
-// Module 19009 (GameClaimCoachmark)
+// Module 19028 (GameClaimCoachmark)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import Text_Text from "Text/Text" /* 5926 */;
@@ -10,10 +10,10 @@ import useScaledTextLineHeight from "useScaledTextLineHeight" /* 5964 */;
 import Card from "Card" /* 7025 */;
 import Pressables from "Pressables" /* 7032 */;
 import XSmallIcon from "XSmallIcon" /* 7107 */;
-import LinkExternalSmallIcon from "LinkExternalSmallIcon" /* 13070 */;
-import useGameNameAndCoverImageDefault from "useGameNameAndCoverImage" /* 15553 */;
-import GameClaimCardStack from "GameClaimCardStack" /* 19010 */;
-import UnclaimedGamesActionCreators from "UnclaimedGamesActionCreators" /* 19011 */;
+import LinkExternalSmallIcon from "LinkExternalSmallIcon" /* 13174 */;
+import useGameNameAndCoverImageDefault from "useGameNameAndCoverImage" /* 15579 */;
+import GameClaimCardStack from "GameClaimCardStack" /* 19029 */;
+import UnclaimedGamesActionCreators from "UnclaimedGamesActionCreators" /* 19030 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 

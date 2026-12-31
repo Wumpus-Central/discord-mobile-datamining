@@ -1,11 +1,11 @@
-// === Module 13032: ForumPostGridHeader ===
+// === Module 13137: ForumPostGridHeader ===
 
-// Module 13032 (ForumPostGridHeader)
-import ForumPostPinIconDefault from "ForumPostPinIcon" /* 13033 */;
-import ForumPostUsername from "ForumPostUsername" /* 13035 */;
-import ForumPostTimestampDefault from "ForumPostTimestamp" /* 13044 */;
-import ForumPostNewTagDefault from "ForumPostNewTag" /* 13045 */;
-import ForumPostTitleDefault from "ForumPostTitle" /* 13046 */;
+// Module 13137 (ForumPostGridHeader)
+import ForumPostPinIconDefault from "ForumPostPinIcon" /* 13138 */;
+import ForumPostUsername from "ForumPostUsername" /* 13140 */;
+import ForumPostTimestampDefault from "ForumPostTimestamp" /* 13149 */;
+import ForumPostNewTagDefault from "ForumPostNewTag" /* 13150 */;
+import ForumPostTitleDefault from "ForumPostTitle" /* 13151 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

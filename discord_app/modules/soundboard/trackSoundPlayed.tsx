@@ -1,9 +1,9 @@
-// === Module 14967: trackSoundPlayed ===
+// === Module 15048: trackSoundPlayed ===
 
-// Module 14967 (trackSoundPlayed)
+// Module 15048 (trackSoundPlayed)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import SoundboardTypes from "SoundboardTypes" /* 6913 */;
-import isKnownNitroPremiumSoundDefault from "isKnownNitroPremiumSound" /* 14968 */;
+import isKnownNitroPremiumSoundDefault from "isKnownNitroPremiumSound" /* 15049 */;
 import RunningGameStore from "RunningGameStore" /* 2148 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import RTCConnectionStore from "RTCConnectionStore" /* 5595 */;

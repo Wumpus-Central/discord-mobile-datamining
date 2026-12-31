@@ -1,6 +1,6 @@
-// === Module 15221: GuildEventCard ===
+// === Module 15247: GuildEventCard ===
 
-// Module 15221 (GuildEventCard)
+// Module 15247 (GuildEventCard)
 import nativeDefault from "native" /* 575 */;
 import ButtonGroup from "ButtonGroup" /* 6258 */;
 import GuildEventCardComponents from "GuildEventCardComponents" /* 9459 */;

@@ -1,9 +1,9 @@
-// === Module 18934: FavoritesGuildCategoryActionSheet ===
+// === Module 18953: FavoritesGuildCategoryActionSheet ===
 
-// Module 18934 (FavoritesGuildCategoryActionSheet)
+// Module 18953 (FavoritesGuildCategoryActionSheet)
 import ToastUtils from "ToastUtils" /* 6116 */;
 import ClipboardUtils from "ClipboardUtils" /* 7869 */;
-import openFavoritesGuildCategorySettingsModalDefault from "openFavoritesGuildCategorySettingsModal" /* 18935 */;
+import openFavoritesGuildCategorySettingsModalDefault from "openFavoritesGuildCategorySettingsModal" /* 18954 */;
 import noop from "module_19" /* 19 */;
 import FavoriteStore from "FavoriteStore" /* 5597 */;
 
@@ -11,7 +11,7 @@ require = fn;
 function FavoritesGuildCategoryActionSheetConnected(category) {
   category = category.category;
   const onClose = category.onClose;
-  const tmp3 = onClose(14375)(category);
+  const tmp3 = onClose(14458)(category);
   dependencyMap = tmp3;
   const DeveloperMode = category(5226).DeveloperMode;
   const setting = DeveloperMode.useSetting();
@@ -48,7 +48,7 @@ function FavoritesGuildCategoryActionSheetConnected(category) {
     const obj9 = { label: null, icon: null, onPress: null };
     const intl2 = tmp4(1114).intl;
     obj9.label = intl2.string(tmp4(1114).t["2visC6"]);
-    const obj10 = { IconComponent: tmp4(11928).IdIcon };
+    const obj10 = { IconComponent: tmp4(12092).IdIcon };
     obj9.icon = closure_5(tmp4(7879).ActionSheetRow.Icon, obj10);
     obj9.onPress = function onPress() {
       ClipboardUtils.copy(category.id);

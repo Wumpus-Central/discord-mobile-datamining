@@ -1,6 +1,6 @@
-// === Module 15420: OrbBadgeCollectedModal ===
+// === Module 15446: OrbBadgeCollectedModal ===
 
-// Module 15420 (OrbBadgeCollectedModal)
+// Module 15446 (OrbBadgeCollectedModal)
 import nativeDefault from "native" /* 575 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5974 */;
 import NavigatorHeader from "NavigatorHeader" /* 7051 */;
@@ -27,7 +27,7 @@ function OrbBadgeCollectedRootScreen(modalKey) {
   }, items2);
   if (stateFromStores) {
     const obj3 = { source: null, style: null };
-    const obj4 = { uri: onPressViewBadge(15106) };
+    const obj4 = { uri: onPressViewBadge(15187) };
     obj3.source = obj4;
     obj3.style = tmp.background;
     let tmp9Result = closure_6(onPressViewBadge(6122), obj3);
@@ -36,9 +36,9 @@ function OrbBadgeCollectedRootScreen(modalKey) {
     const tmp15 = onPressViewBadge(6122);
   } else {
     const obj5 = { source: null, poster: null, style: null, resizeMode: "contain", muted: true, pauseWhileAppInactive: true, paused: false };
-    const obj6 = { uri: onPressViewBadge(15107) };
+    const obj6 = { uri: onPressViewBadge(15188) };
     obj5.source = obj6;
-    obj5.poster = onPressViewBadge(15106);
+    obj5.poster = onPressViewBadge(15187);
     obj5.style = tmp.background;
     tmp9Result = closure_6(tmp2(9142).VideoComponent, obj5);
     tmp12 = onPressViewBadge;

@@ -1,6 +1,6 @@
-// === Module 15846: NewUserUtils ===
+// === Module 15873: NewUserUtils ===
 
-// Module 15846 (NewUserUtils)
+// Module 15873 (NewUserUtils)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import router_utils from "router_utils" /* 1100 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
@@ -9,14 +9,14 @@ import ModalActionCreatorsDefault from "ModalActionCreators" /* 5974 */;
 import NativePermissionManagerModuleDefault from "NativePermissionManagerModule" /* 6762 */;
 import WaterwheelsDiscoverExperiment from "WaterwheelsDiscoverExperiment" /* 9185 */;
 import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10925 */;
-import NewUserAnalyticsUtils from "NewUserAnalyticsUtils" /* 14221 */;
-import nuf_NUFActionCreators from "nuf/NUFActionCreators" /* 14331 */;
-import NewUserModalTypes from "NewUserModalTypes" /* 15845 */;
-import MobileOnboardingFrictionExperimentDefault from "MobileOnboardingFrictionExperiment" /* 15848 */;
-import InterestPickerExperiment from "InterestPickerExperiment" /* 15850 */;
-import WaterwheelsDiscoverNavigation from "WaterwheelsDiscoverNavigation" /* 15852 */;
+import NewUserAnalyticsUtils from "NewUserAnalyticsUtils" /* 14304 */;
+import nuf_NUFActionCreators from "nuf/NUFActionCreators" /* 14414 */;
+import NewUserModalTypes from "NewUserModalTypes" /* 15872 */;
+import MobileOnboardingFrictionExperimentDefault from "MobileOnboardingFrictionExperiment" /* 15875 */;
+import InterestPickerExperiment from "InterestPickerExperiment" /* 15877 */;
+import WaterwheelsDiscoverNavigation from "WaterwheelsDiscoverNavigation" /* 15879 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ParentalConsentStore from "ParentalConsentStore" /* 15847 */;
+import ParentalConsentStore from "ParentalConsentStore" /* 15874 */;
 import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7642 */;
 import UserStore from "UserStore" /* 1392 */;
 import NewUserStore from "NewUserStore" /* 5980 */;
@@ -249,12 +249,12 @@ let closure_23 = async function _getNextOnboardingStep() {
     }
   }
 };
-const NewUserTypes = fn(14244).NewUserTypes;
-const NotificationPermissionConstants = fn(13929);
+const NewUserTypes = fn(14327).NewUserTypes;
+const NotificationPermissionConstants = fn(14018);
 ({ EventActionLocation: closure_9, EventActionType: closure_10 } = NotificationPermissionConstants);
 const Constants = fn(1071);
 ({ PlatformTypes: closure_11, Routes: closure_12 } = Constants);
-const ContactPermissions = fn(14216).ContactPermissions;
+const ContactPermissions = fn(14299).ContactPermissions;
 let closure_14 = fn(6748).NotificationAuthorizationStatus;
 const NewUserUtils = "NewUserUtils";
 let obj2 = { key: "enable-notification", shouldShowStep: null };
@@ -489,7 +489,7 @@ let items = [
       return tmp;
     }
   },
-  { key: "steam-contact-sync", shouldShowStep: fn(15851).isSteamFriendMatchingEnabled },
+  { key: "steam-contact-sync", shouldShowStep: fn(15878).isSteamFriendMatchingEnabled },
   {
     key: "connect-guardian",
     shouldShowStep() {
@@ -546,7 +546,7 @@ let obj4 = {
     return tmp2;
   }
 };
-let obj5 = { key: "steam-contact-sync", shouldShowStep: fn(15851).isSteamFriendMatchingEnabled };
+let obj5 = { key: "steam-contact-sync", shouldShowStep: fn(15878).isSteamFriendMatchingEnabled };
 items[7] = {
   key: "accept-invite",
   shouldShowStep: fn(10925).hasDeferredInvite,

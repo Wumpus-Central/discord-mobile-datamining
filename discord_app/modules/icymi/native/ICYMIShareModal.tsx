@@ -1,14 +1,14 @@
-// === Module 19496: ICYMIShareModal ===
+// === Module 19515: ICYMIShareModal ===
 
-// Module 19496 (ICYMIShareModal)
+// Module 19515 (ICYMIShareModal)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import components_Button_Button from "components/Button/Button" /* 5940 */;
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 6117 */;
 import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7519 */;
 import ShareEventUtils from "ShareEventUtils" /* 9462 */;
-import useShareChatInputActions from "useShareChatInputActions" /* 15307 */;
-import ShareChatInputDefault from "ShareChatInput" /* 15319 */;
+import useShareChatInputActions from "useShareChatInputActions" /* 15333 */;
+import ShareChatInputDefault from "ShareChatInput" /* 15345 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
@@ -305,7 +305,7 @@ export function GameShareModal(content) {
             const obj6 = { channel: entry, content: "", entry, whenReady: false, doNotNotifyOnError: true, location: constants2.ICYMI };
             c5 = 2;
             c6 = 1;
-            const obj7 = { value: entry(19497).sendMessageWithEmbed(obj6), done: false };
+            const obj7 = { value: entry(19516).sendMessageWithEmbed(obj6), done: false };
             return obj7;
           }
         } else if (1 === tmp7) {

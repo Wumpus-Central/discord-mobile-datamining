@@ -1,6 +1,6 @@
-// === Module 16521: useProfileSectionTabs ===
+// === Module 16542: useProfileSectionTabs ===
 
-// Module 16521 (useProfileSectionTabs)
+// Module 16542 (useProfileSectionTabs)
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

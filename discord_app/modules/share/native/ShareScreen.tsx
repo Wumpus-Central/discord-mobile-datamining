@@ -1,18 +1,18 @@
-// === Module 15955: ShareScreen ===
+// === Module 15982: ShareScreen ===
 
-// Module 15955 (ShareScreen)
+// Module 15982 (ShareScreen)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
 import Pressables from "Pressables" /* 7032 */;
-import EditableShareAttachmentsDefault from "EditableShareAttachments" /* 15957 */;
-import ShareAttachmentsDefault from "ShareAttachments" /* 15959 */;
-import ShareEmbedDefault from "ShareEmbed" /* 15963 */;
+import EditableShareAttachmentsDefault from "EditableShareAttachments" /* 15984 */;
+import ShareAttachmentsDefault from "ShareAttachments" /* 15986 */;
+import ShareEmbedDefault from "ShareEmbed" /* 15990 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import MultiAccountStore from "MultiAccountStore" /* 13932 */;
-import MultiAccountSwitchStore from "MultiAccountSwitchStore" /* 15956 */;
+import MultiAccountStore from "MultiAccountStore" /* 14021 */;
+import MultiAccountSwitchStore from "MultiAccountSwitchStore" /* 15983 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
 import UserStore from "UserStore" /* 1392 */;

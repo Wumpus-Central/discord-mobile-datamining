@@ -1,34 +1,34 @@
-// === Module 18306: DevToolsScreens ===
+// === Module 18327: DevToolsScreens ===
 
-// Module 18306 (DevToolsScreens)
-import DevToolsExperimentsScreen from "DevToolsExperimentsScreen" /* 12980 */;
-import DevToolsAnalyticsScreen from "DevToolsAnalyticsScreen" /* 18307 */;
-import openBuildOverridesSettings from "openBuildOverridesSettings" /* 18308 */;
-import DevToolsLoggingFlagsScreen from "DevToolsLoggingFlagsScreen" /* 18311 */;
-import DevToolsLocalMessageCache from "DevToolsLocalMessageCache" /* 18312 */;
-import DevToolsGeneratedTestUsersScreen from "DevToolsGeneratedTestUsersScreen" /* 18313 */;
-import DevToolsDataStorageScreen from "DevToolsDataStorageScreen" /* 18339 */;
-import UserSettingsDesignSystemsScreen from "UserSettingsDesignSystemsScreen" /* 18340 */;
-import DevToolsDismissableContentsScreen from "DevToolsDismissableContentsScreen" /* 18341 */;
-import GameCommunityUpsellDevTools from "GameCommunityUpsellDevTools" /* 18345 */;
-import IntlTestingSettingsPage from "IntlTestingSettingsPage" /* 18348 */;
-import DevToolsOTATestScreen from "DevToolsOTATestScreen" /* 18383 */;
-import DevToolsProfilingScreen from "DevToolsProfilingScreen" /* 18387 */;
-import DevToolsBountyQaScreen from "DevToolsBountyQaScreen" /* 18392 */;
-import DevToolsQuickActionsScreen from "DevToolsQuickActionsScreen" /* 18393 */;
-import DevToolsRevenuePlaygroundScreen from "DevToolsRevenuePlaygroundScreen" /* 18420 */;
-import DevToolsCampaignsScreen from "DevToolsCampaignsScreen" /* 18444 */;
-import UserSettingsSurveyChangelogOverride from "UserSettingsSurveyChangelogOverride" /* 18450 */;
-import DevToolsTogglesScreen from "DevToolsTogglesScreen" /* 18452 */;
-import DevToolsComponentsTestingScreen from "DevToolsComponentsTestingScreen" /* 18454 */;
-import DevToolsShopScreen from "DevToolsShopScreen" /* 18455 */;
-import CollectiblesTool from "CollectiblesTool" /* 18456 */;
-import SlayerStorefrontDevTools from "SlayerStorefrontDevTools" /* 18458 */;
-import DevToolsActionSheetsScreen from "DevToolsActionSheetsScreen" /* 18459 */;
-import DevToolsAccountLinkingScreen from "DevToolsAccountLinkingScreen" /* 18466 */;
-import DevToolsPerformanceTestingScreen from "DevToolsPerformanceTestingScreen" /* 18467 */;
-import DevToolsInAppNotificationTestingScreen from "DevToolsInAppNotificationTestingScreen" /* 18468 */;
-import DevToolsDisplayNameEffectsBenchmarkScreen from "DevToolsDisplayNameEffectsBenchmarkScreen" /* 18469 */;
+// Module 18327 (DevToolsScreens)
+import DevToolsExperimentsScreen from "DevToolsExperimentsScreen" /* 13088 */;
+import DevToolsAnalyticsScreen from "DevToolsAnalyticsScreen" /* 18328 */;
+import openBuildOverridesSettings from "openBuildOverridesSettings" /* 18329 */;
+import DevToolsLoggingFlagsScreen from "DevToolsLoggingFlagsScreen" /* 18332 */;
+import DevToolsLocalMessageCache from "DevToolsLocalMessageCache" /* 18333 */;
+import DevToolsGeneratedTestUsersScreen from "DevToolsGeneratedTestUsersScreen" /* 18334 */;
+import DevToolsDataStorageScreen from "DevToolsDataStorageScreen" /* 18358 */;
+import UserSettingsDesignSystemsScreen from "UserSettingsDesignSystemsScreen" /* 18359 */;
+import DevToolsDismissableContentsScreen from "DevToolsDismissableContentsScreen" /* 18360 */;
+import GameCommunityUpsellDevTools from "GameCommunityUpsellDevTools" /* 18364 */;
+import IntlTestingSettingsPage from "IntlTestingSettingsPage" /* 18367 */;
+import DevToolsOTATestScreen from "DevToolsOTATestScreen" /* 18402 */;
+import DevToolsProfilingScreen from "DevToolsProfilingScreen" /* 18406 */;
+import DevToolsBountyQaScreen from "DevToolsBountyQaScreen" /* 18411 */;
+import DevToolsQuickActionsScreen from "DevToolsQuickActionsScreen" /* 18412 */;
+import DevToolsRevenuePlaygroundScreen from "DevToolsRevenuePlaygroundScreen" /* 18439 */;
+import DevToolsCampaignsScreen from "DevToolsCampaignsScreen" /* 18463 */;
+import UserSettingsSurveyChangelogOverride from "UserSettingsSurveyChangelogOverride" /* 18469 */;
+import DevToolsTogglesScreen from "DevToolsTogglesScreen" /* 18471 */;
+import DevToolsComponentsTestingScreen from "DevToolsComponentsTestingScreen" /* 18473 */;
+import DevToolsShopScreen from "DevToolsShopScreen" /* 18474 */;
+import CollectiblesTool from "CollectiblesTool" /* 18475 */;
+import SlayerStorefrontDevTools from "SlayerStorefrontDevTools" /* 18477 */;
+import DevToolsActionSheetsScreen from "DevToolsActionSheetsScreen" /* 18478 */;
+import DevToolsAccountLinkingScreen from "DevToolsAccountLinkingScreen" /* 18485 */;
+import DevToolsPerformanceTestingScreen from "DevToolsPerformanceTestingScreen" /* 18486 */;
+import DevToolsInAppNotificationTestingScreen from "DevToolsInAppNotificationTestingScreen" /* 18487 */;
+import DevToolsDisplayNameEffectsBenchmarkScreen from "DevToolsDisplayNameEffectsBenchmarkScreen" /* 18488 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -77,49 +77,49 @@ const obj2 = {
 };
 obj.buildOverride = {
   headerTitle: "Build Overrides",
-  Icon: fn(12944).RefreshIcon,
+  Icon: fn(13055).RefreshIcon,
   onPress() {
     const result = openBuildOverridesSettings.openBuildOverridesSettings();
   }
 };
 const obj3 = {
   headerTitle: "Build Overrides",
-  Icon: fn(12944).RefreshIcon,
+  Icon: fn(13055).RefreshIcon,
   onPress() {
     const result = openBuildOverridesSettings.openBuildOverridesSettings();
   }
 };
 obj.experiments = {
   headerTitle: "Experiment Overrides",
-  Icon: fn(18309).BeakerIcon,
+  Icon: fn(18330).BeakerIcon,
   render() {
     return jsx(DevToolsExperimentsScreen.default, {});
   }
 };
 const obj4 = {
   headerTitle: "Experiment Overrides",
-  Icon: fn(18309).BeakerIcon,
+  Icon: fn(18330).BeakerIcon,
   render() {
     return jsx(DevToolsExperimentsScreen.default, {});
   }
 };
 obj.loggingFlags = {
   headerTitle: "Logging Flags",
-  Icon: fn(15254).PaperIcon,
+  Icon: fn(15280).PaperIcon,
   render() {
     return jsx(DevToolsLoggingFlagsScreen.default, {});
   }
 };
 const obj5 = {
   headerTitle: "Logging Flags",
-  Icon: fn(15254).PaperIcon,
+  Icon: fn(15280).PaperIcon,
   render() {
     return jsx(DevToolsLoggingFlagsScreen.default, {});
   }
 };
 obj.cacheStats = {
   headerTitle: "Cache Stats",
-  Icon: fn(15254).PaperIcon,
+  Icon: fn(15280).PaperIcon,
   predicate() {
     return false;
   },
@@ -129,7 +129,7 @@ obj.cacheStats = {
 };
 const obj6 = {
   headerTitle: "Cache Stats",
-  Icon: fn(15254).PaperIcon,
+  Icon: fn(15280).PaperIcon,
   predicate() {
     return false;
   },
@@ -139,70 +139,70 @@ const obj6 = {
 };
 obj.generatedTestUsers = {
   headerTitle: "Generated Test Users",
-  Icon: fn(11280).UserIcon,
+  Icon: fn(11282).UserIcon,
   render() {
     return jsx(DevToolsGeneratedTestUsersScreen.default, {});
   }
 };
 const obj7 = {
   headerTitle: "Generated Test Users",
-  Icon: fn(11280).UserIcon,
+  Icon: fn(11282).UserIcon,
   render() {
     return jsx(DevToolsGeneratedTestUsersScreen.default, {});
   }
 };
 obj.dataStorage = {
   headerTitle: "Data Storage",
-  Icon: fn(13017).FileUpIcon,
+  Icon: fn(11487).FileUpIcon,
   render() {
     return jsx(DevToolsDataStorageScreen.default, {});
   }
 };
 const obj8 = {
   headerTitle: "Data Storage",
-  Icon: fn(13017).FileUpIcon,
+  Icon: fn(11487).FileUpIcon,
   render() {
     return jsx(DevToolsDataStorageScreen.default, {});
   }
 };
 obj.designSystems = {
   headerTitle: "Design Systems",
-  Icon: fn(17967).PaintPaletteIcon,
+  Icon: fn(17988).PaintPaletteIcon,
   render() {
     return jsx(UserSettingsDesignSystemsScreen.default, {});
   }
 };
 const obj9 = {
   headerTitle: "Design Systems",
-  Icon: fn(17967).PaintPaletteIcon,
+  Icon: fn(17988).PaintPaletteIcon,
   render() {
     return jsx(UserSettingsDesignSystemsScreen.default, {});
   }
 };
 obj.dismissibleContent = {
   headerTitle: "Dismissible Contents",
-  Icon: fn(15254).PaperIcon,
+  Icon: fn(15280).PaperIcon,
   render() {
     return jsx(DevToolsDismissableContentsScreen.default, {});
   }
 };
 const obj10 = {
   headerTitle: "Dismissible Contents",
-  Icon: fn(15254).PaperIcon,
+  Icon: fn(15280).PaperIcon,
   render() {
     return jsx(DevToolsDismissableContentsScreen.default, {});
   }
 };
 obj.gameCommunityUpsell = {
   headerTitle: "Game Community Upsell",
-  Icon: fn(15254).PaperIcon,
+  Icon: fn(15280).PaperIcon,
   render() {
     return jsx(GameCommunityUpsellDevTools.default, {});
   }
 };
 const obj11 = {
   headerTitle: "Game Community Upsell",
-  Icon: fn(15254).PaperIcon,
+  Icon: fn(15280).PaperIcon,
   render() {
     return jsx(GameCommunityUpsellDevTools.default, {});
   }
@@ -237,14 +237,14 @@ const obj13 = {
 };
 obj.profiling = {
   headerTitle: "Profiling",
-  Icon: fn(12759).TimerIcon,
+  Icon: fn(12871).TimerIcon,
   render() {
     return jsx(DevToolsProfilingScreen.default, {});
   }
 };
 const obj14 = {
   headerTitle: "Profiling",
-  Icon: fn(12759).TimerIcon,
+  Icon: fn(12871).TimerIcon,
   render() {
     return jsx(DevToolsProfilingScreen.default, {});
   }
@@ -265,42 +265,42 @@ const obj15 = {
 };
 obj.quickActions = {
   headerTitle: "Quick Actions",
-  Icon: fn(11168).MagicWandIcon,
+  Icon: fn(11170).MagicWandIcon,
   render() {
     return jsx(DevToolsQuickActionsScreen.default, {});
   }
 };
 const obj16 = {
   headerTitle: "Quick Actions",
-  Icon: fn(11168).MagicWandIcon,
+  Icon: fn(11170).MagicWandIcon,
   render() {
     return jsx(DevToolsQuickActionsScreen.default, {});
   }
 };
 obj.revenuePlayground = {
   headerTitle: "Revenue Playground",
-  Icon: fn(13183).PiggyBankIcon,
+  Icon: fn(13286).PiggyBankIcon,
   render() {
     return jsx(DevToolsRevenuePlaygroundScreen.default, {});
   }
 };
 const obj17 = {
   headerTitle: "Revenue Playground",
-  Icon: fn(13183).PiggyBankIcon,
+  Icon: fn(13286).PiggyBankIcon,
   render() {
     return jsx(DevToolsRevenuePlaygroundScreen.default, {});
   }
 };
 obj.campaigns = {
   headerTitle: "Campaigns",
-  Icon: fn(13183).PiggyBankIcon,
+  Icon: fn(13286).PiggyBankIcon,
   render() {
     return jsx(DevToolsCampaignsScreen.default, {});
   }
 };
 const obj18 = {
   headerTitle: "Campaigns",
-  Icon: fn(13183).PiggyBankIcon,
+  Icon: fn(13286).PiggyBankIcon,
   render() {
     return jsx(DevToolsCampaignsScreen.default, {});
   }
@@ -321,84 +321,84 @@ const obj19 = {
 };
 obj.toggles = {
   headerTitle: "Toggles (Design, Reporting, etc)",
-  Icon: fn(18062).EyeDropperIcon,
+  Icon: fn(18083).EyeDropperIcon,
   render() {
     return jsx(DevToolsTogglesScreen.default, {});
   }
 };
 const obj20 = {
   headerTitle: "Toggles (Design, Reporting, etc)",
-  Icon: fn(18062).EyeDropperIcon,
+  Icon: fn(18083).EyeDropperIcon,
   render() {
     return jsx(DevToolsTogglesScreen.default, {});
   }
 };
 obj.components = {
   headerTitle: "Bot Components Testing",
-  Icon: fn(12705).RobotIcon,
+  Icon: fn(12819).RobotIcon,
   render() {
     return jsx(DevToolsComponentsTestingScreen.default, {});
   }
 };
 const obj21 = {
   headerTitle: "Bot Components Testing",
-  Icon: fn(12705).RobotIcon,
+  Icon: fn(12819).RobotIcon,
   render() {
     return jsx(DevToolsComponentsTestingScreen.default, {});
   }
 };
 obj.shop = {
   headerTitle: "Shop",
-  Icon: fn(13693).ShopIcon,
+  Icon: fn(13788).ShopIcon,
   render() {
     return jsx(DevToolsShopScreen.default, {});
   }
 };
 const obj22 = {
   headerTitle: "Shop",
-  Icon: fn(13693).ShopIcon,
+  Icon: fn(13788).ShopIcon,
   render() {
     return jsx(DevToolsShopScreen.default, {});
   }
 };
 obj.shopProductPreview = {
   headerTitle: "Collectibles Tool",
-  Icon: fn(13693).ShopIcon,
+  Icon: fn(13788).ShopIcon,
   render() {
     return jsx(CollectiblesTool.default, {});
   }
 };
 const obj23 = {
   headerTitle: "Collectibles Tool",
-  Icon: fn(13693).ShopIcon,
+  Icon: fn(13788).ShopIcon,
   render() {
     return jsx(CollectiblesTool.default, {});
   }
 };
 obj.slayerStorefront = {
   headerTitle: "Slayer Storefront",
-  Icon: fn(13693).ShopIcon,
+  Icon: fn(13788).ShopIcon,
   render() {
     return jsx(SlayerStorefrontDevTools.default, {});
   }
 };
 const obj24 = {
   headerTitle: "Slayer Storefront",
-  Icon: fn(13693).ShopIcon,
+  Icon: fn(13788).ShopIcon,
   render() {
     return jsx(SlayerStorefrontDevTools.default, {});
   }
 };
 obj.actionSheets = {
   headerTitle: "Action Sheets",
-  Icon: fn(18319).CompassIcon,
+  Icon: fn(11385).CompassIcon,
   render() {
     return jsx(DevToolsActionSheetsScreen.default, {});
   }
 };
 const obj25 = {
   headerTitle: "Action Sheets",
-  Icon: fn(18319).CompassIcon,
+  Icon: fn(11385).CompassIcon,
   render() {
     return jsx(DevToolsActionSheetsScreen.default, {});
   }
@@ -419,21 +419,21 @@ const obj26 = {
 };
 obj.performanceTesting = {
   headerTitle: "Performance Testing",
-  Icon: fn(12843).SpeedometerIcon,
+  Icon: fn(12955).SpeedometerIcon,
   render() {
     return jsx(DevToolsPerformanceTestingScreen.default, {});
   }
 };
 const obj27 = {
   headerTitle: "Performance Testing",
-  Icon: fn(12843).SpeedometerIcon,
+  Icon: fn(12955).SpeedometerIcon,
   render() {
     return jsx(DevToolsPerformanceTestingScreen.default, {});
   }
 };
 obj.inAppNotificationTesting = {
   headerTitle: "In App Notification Testing",
-  Icon: fn(11168).MagicWandIcon,
+  Icon: fn(11170).MagicWandIcon,
   render() {
     return jsx(DevToolsInAppNotificationTestingScreen.default, {});
   }
@@ -441,14 +441,14 @@ obj.inAppNotificationTesting = {
 const obj29 = { displayNameEffectsBenchmark: null };
 const obj28 = {
   headerTitle: "In App Notification Testing",
-  Icon: fn(11168).MagicWandIcon,
+  Icon: fn(11170).MagicWandIcon,
   render() {
     return jsx(DevToolsInAppNotificationTestingScreen.default, {});
   }
 };
 obj29.displayNameEffectsBenchmark = {
   headerTitle: "Display Name Effects Benchmark",
-  Icon: fn(17967).PaintPaletteIcon,
+  Icon: fn(17988).PaintPaletteIcon,
   render() {
     return jsx(DevToolsDisplayNameEffectsBenchmarkScreen.default, {});
   }

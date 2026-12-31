@@ -1,6 +1,6 @@
-// === Module 14000: ChatBeginningRow ===
+// === Module 14089: ChatBeginningRow ===
 
-// Module 14000 (ChatBeginningRow)
+// Module 14089 (ChatBeginningRow)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
@@ -42,15 +42,15 @@ import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8995 */;
 import BellIcon from "BellIcon" /* 9464 */;
 import PencilIcon from "PencilIcon" /* 10248 */;
 import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10925 */;
-import openConjureHomeScreenDefault from "openConjureHomeScreen" /* 11043 */;
-import openGroupDMAddMembers from "openGroupDMAddMembers" /* 12740 */;
-import showChatGDMUpsellActionSheetDefault from "showChatGDMUpsellActionSheet" /* 12754 */;
-import channel_permissions_ChannelPermissionsUtils from "channel_permissions/ChannelPermissionsUtils" /* 12762 */;
-import _modDef14002 from "module_14002" /* 14002 */;
-import ChannelAccessInfoDefault from "ChannelAccessInfo" /* 14003 */;
-import _modDef14136 from "module_14136" /* 14136 */;
-import UserSettingsAuthedAppDeleteWarningModalDefault from "UserSettingsAuthedAppDeleteWarningModal" /* 14137 */;
-import PortalAccessibilityWorkaroundViewDefault from "PortalAccessibilityWorkaroundView" /* 14177 */;
+import openConjureHomeScreenDefault from "openConjureHomeScreen" /* 11045 */;
+import openGroupDMAddMembers from "openGroupDMAddMembers" /* 12852 */;
+import showChatGDMUpsellActionSheetDefault from "showChatGDMUpsellActionSheet" /* 12866 */;
+import channel_permissions_ChannelPermissionsUtils from "channel_permissions/ChannelPermissionsUtils" /* 12874 */;
+import _modDef14091 from "module_14091" /* 14091 */;
+import ChannelAccessInfoDefault from "ChannelAccessInfo" /* 14092 */;
+import _modDef14223 from "module_14223" /* 14223 */;
+import UserSettingsAuthedAppDeleteWarningModalDefault from "UserSettingsAuthedAppDeleteWarningModal" /* 14224 */;
+import PortalAccessibilityWorkaroundViewDefault from "PortalAccessibilityWorkaroundView" /* 14261 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
@@ -179,7 +179,7 @@ function LinkManageButtons(arg0) {
     items = [, ];
     ({ ctaButton: arr[0], subtitle: arr[1] } = tmp);
     obj3.style = items;
-    const obj4 = { source: _modDef14002, size: native.IconSizes.REFRESH_SMALL_16, color: token };
+    const obj4 = { source: _modDef14091, size: native.IconSizes.REFRESH_SMALL_16, color: token };
     const items1 = [closure_44(native.Icon, obj4), ];
     const obj5 = { style: null, variant: "body-sm/medium", color: "text-link", children: null };
     const items2 = [, ];
@@ -299,9 +299,9 @@ function ChatBeginningRowThread(channel) {
   const tmp3 = useChannelNameDefault(channel);
   const result = channel(9400).isPrivateGuildChannel(channel);
   const obj = channel(9400);
-  const appliedTags = channel(11524).useAppliedTags(channel);
-  const obj2 = channel(11524);
-  const isGameInvitesPost = channel(13056).useIsGameInvitesPost(channel);
+  const appliedTags = channel(11691).useAppliedTags(channel);
+  const obj2 = channel(11691);
+  const isGameInvitesPost = channel(13161).useIsGameInvitesPost(channel);
   channel(504);
   [][0] = ForumPostMessagesStore;
   let tmp10Result = null;
@@ -410,7 +410,7 @@ function ChatBeginningRowGuild(guild) {
 function DMSpamButton(channel) {
   channel = channel.channel;
   const user = channel.user;
-  const dMMessageToReport = channel(14130).useDMMessageToReport(channel, user.id, true === user.bot);
+  const dMMessageToReport = channel(14217).useDMMessageToReport(channel, user.id, true === user.bot);
   const message = dMMessageToReport.message;
   if (!channel.showingSpamBanner) {
     if (dMMessageToReport.isReportable) {
@@ -443,7 +443,7 @@ function DeauthorizeAppButton(application) {
       let obj2 = { size: "sm", variant: "secondary", text: null, icon: null, onPress: null };
       const intl = tmp2(1114).intl;
       obj2.text = intl.string(tmp2(1114).t.xUqheM);
-      let obj3 = { size: tmp2(1189).Icon.Sizes.SMALL, source: _modDef14136, style: tmp.appDMButtonIcon };
+      let obj3 = { size: tmp2(1189).Icon.Sizes.SMALL, source: _modDef14223, style: tmp.appDMButtonIcon };
       obj2.icon = closure_44(tmp2(1189).Icon, obj3);
       obj2.onPress = function onPress() {
         useAlertStore.openAlert("confirm-delete-authed-app", closure_2_44(UserSettingsAuthedAppDeleteWarningModalDefault, {
@@ -518,7 +518,7 @@ function MuteAppButton(channel) {
       stringResult = string(t.w4m945);
     }
     obj2.text = stringResult;
-    let obj3 = { size: tmp2(1189).Icon.Sizes.SMALL, source: stateFromStores(stateFromStores ? 11372 : 8623), color: null, style: null };
+    let obj3 = { size: tmp2(1189).Icon.Sizes.SMALL, source: stateFromStores(stateFromStores ? 11566 : 8623), color: null, style: null };
     let WHITE;
     if (!stateFromStores) {
       WHITE = tmp8(575).unsafe_rawColors.WHITE;
@@ -538,7 +538,7 @@ function MuteAppButton(channel) {
         ToastActionCreatorsDefault.open("NOTIFICATIONS_UNMUTED", obj2);
       } else {
         const obj3 = { channel };
-        ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(14140, dependencyMap.paths), "MessageNotificationChannelActionSheet", obj3);
+        ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(14227, dependencyMap.paths), "MessageNotificationChannelActionSheet", obj3);
         const tmpResult2 = ActionSheetActionCreatorsDefault;
       }
     };
@@ -581,9 +581,9 @@ function ChatBeginningRowDM(channel) {
   if (id == null) {
     id = closure_30;
   }
-  let tmp4Result = user(14132)(id);
+  let tmp4Result = user(14219)(id);
   id = tmp4Result;
-  const tmp4 = user(14132);
+  const tmp4 = user(14219);
   items = [AuthorizedAppsStore];
   const stateFromStoresObject = channel(504).useStateFromStoresObject(items, () => {
     id = undefined;
@@ -609,16 +609,16 @@ function ChatBeginningRowDM(channel) {
   if (tmp4Result != null) {
     id1 = tmp4Result.id;
   }
-  let tmp2ResultResult = user(14133)(id1, user.bot);
+  let tmp2ResultResult = user(14220)(id1, user.bot);
   let id2;
-  const tmp2Result = user(14133);
+  const tmp2Result = user(14220);
   if (tmp4Result != null) {
     id2 = tmp4Result.id;
   }
-  const tmp2Result1Result = user(14141)({ applicationId: id2, botUser: user, shouldFetch: false, location: "ChatBeginningRow" });
-  const tmp2Result4 = user(14141);
+  const tmp2Result1Result = user(14228)({ applicationId: id2, botUser: user, shouldFetch: false, location: "ChatBeginningRow" });
+  const tmp2Result4 = user(14228);
   let items3 = [user, channel];
-  const isEmptyMessageRequestChat = channel(14142).useIsEmptyMessageRequestChat(channel.id);
+  const isEmptyMessageRequestChat = channel(14229).useIsEmptyMessageRequestChat(channel.id);
   const effect = authorizedAppsFetchState.useEffect(() => {
     let guild_id;
     ({ id, getAvatarURL } = user);
@@ -697,7 +697,7 @@ function ChatBeginningRowDM(channel) {
     let tmp22Result6 = null;
     if (user.isProvisional) {
       let obj12 = { style: tmp.provisionalAccountExplainer, userId: user.id, iconSize: 14 };
-      tmp22Result6 = closure_44(tmp7(14168).ChatProvisionalAccountExplainerCard, obj12);
+      tmp22Result6 = closure_44(tmp7(14252).ChatProvisionalAccountExplainerCard, obj12);
     }
     items5[4] = tmp22Result6;
     let tmp25Result;
@@ -721,7 +721,7 @@ function ChatBeginningRowDM(channel) {
                   user(5974).popWithKey(closure_1_42);
                 }
             };
-            ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(14143, dependencyMap.paths), "MutualGuildsActionSheet", obj2);
+            ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(14230, dependencyMap.paths), "MutualGuildsActionSheet", obj2);
           }
         }
         const substr = stateFromStores.slice(0, num2);
@@ -736,7 +736,7 @@ function ChatBeginningRowDM(channel) {
                   return closure_1_44(user(dependencyMap[104]), obj, guild.id);
                 })
         };
-        const items6 = [closure_44(tmp7(14156).GuildIconPile, obj14), ];
+        const items6 = [closure_44(tmp7(14243).GuildIconPile, obj14), ];
         let obj15 = { style: tmp.mutualGuildsLabel, variant: "body-sm/medium", color: "text-default", children: null };
         let intl5 = tmp7(1114).intl;
         const obj16 = { count: stateFromStores.length };
@@ -877,7 +877,7 @@ function ChatBeginningRowDM(channel) {
             } else {
               tmp4Result2 = null;
               if (constants8.PENDING_OUTGOING === stateFromStores) {
-                const obj14 = { text: null, size: "sm", variant: "active", disabled: true, onPress: "Boolean" };
+                const obj14 = { text: null, size: "sm", variant: "active", disabled: true, onPress: "y" };
                 const intl9 = util.intl;
                 obj14.text = intl9.string(util.t.xMH6vD);
                 tmp4Result2 = closure_2_44(components_Button_Button.Button, obj14);
@@ -903,14 +903,14 @@ function ChatBeginningRowDM(channel) {
     let tmp22Result10 = null;
     if (isEmptyMessageRequestChat) {
       const obj24 = { style: tmp.dmEmptyChat };
-      tmp22Result10 = closure_44(tmp2(14172), obj24);
+      tmp22Result10 = closure_44(tmp2(14256), obj24);
     }
     const obj25 = { children: null };
     items5[7] = tmp22Result10;
     obj25.children = items5;
     return closure_46(closure_45, obj25);
   }
-  const tmp7Result = channel(14142);
+  const tmp7Result = channel(14229);
 }
 function ChatBeginningRowButton(style) {
   const obj = { style: style.style, children: closure_1_44(RowButton.RowButton, { onPress, icon: closure_1_44(RowButton.RowButton.Icon, { IconComponent, variant: iconVariant }), label: title, subLabel: subtitle, trailing }) };
@@ -1017,9 +1017,9 @@ function ChatBeginningRowGroupDM(channel) {
     obj = DismissibleContentUnsafeUtils;
   }, items4);
   let obj = channel(504);
-  let obj2 = first(12746);
+  let obj2 = first(12858);
   const obj3 = { location: GroupDMChatBeginning };
-  const groupDMNitroAudience = channel(12741).useGroupDMNitroAudience();
+  const groupDMNitroAudience = channel(12853).useGroupDMNitroAudience();
   const recipients = channel.recipients;
   let num;
   if (recipients != null) {
@@ -1030,10 +1030,10 @@ function ChatBeginningRowGroupDM(channel) {
   }
   const sum = num + 1;
   let enabled = stateFromStores;
-  let obj4 = channel(12741);
+  let obj4 = channel(12853);
   if (stateFromStores) {
-    enabled = tmp7(12741).isGroupDMNitroUpsellAudience(groupDMNitroAudience);
-    const tmp7Result = tmp7(12741);
+    enabled = tmp7(12853).isGroupDMNitroUpsellAudience(groupDMNitroAudience);
+    const tmp7Result = tmp7(12853);
   }
   if (enabled) {
     enabled = obj2.useConfig(obj3).enabled;
@@ -1042,12 +1042,12 @@ function ChatBeginningRowGroupDM(channel) {
     enabled = sum >= tmp16;
   }
   let obj5 = { audience: groupDMNitroAudience, location: GroupDMChatBeginning, acquisitionStrategy: null };
-  tmp16 = first(12742)();
-  obj5.acquisitionStrategy = channel(12741).GroupDMNitroAcquisitionStrategy.MARKETING;
-  const tmp2Result = first(12750);
+  tmp16 = first(12854)();
+  obj5.acquisitionStrategy = channel(12853).GroupDMNitroAcquisitionStrategy.MARKETING;
+  const tmp2Result = first(12862);
   let obj6 = { style: tmp.centerHeader, children: null };
   const obj7 = { style: tmp.avatarRedesign, channel, size: null, accessible: false };
-  const tmp2ResultResult = first(12750)(obj5);
+  const tmp2ResultResult = first(12862)(obj5);
   obj7.size = channel(1189).AvatarSizes.XXLARGE;
   const items5 = [closure_44(first(10255), obj7), , , ];
   const obj8 = { style: tmp.dmTitle, variant: null, color: "mobile-text-heading-primary", children: null };
@@ -1085,7 +1085,7 @@ function ChatBeginningRowGroupDM(channel) {
     } else {
       tmp21Result = null;
       if (stateFromStores) {
-        const obj13 = { style: tmp.gdmInviteFriends, onPress: callback2, IconComponent: tmp7(11356).GroupPlusIcon, iconVariant: "default", title: null };
+        const obj13 = { style: tmp.gdmInviteFriends, onPress: callback2, IconComponent: tmp7(11550).GroupPlusIcon, iconVariant: "default", title: null };
         const intl2 = tmp7(1114).intl;
         obj13.title = intl2.string(tmp7(1114).t["LR+Ptf"]);
         tmp21Result = closure_44(ChatBeginningRowButton, obj13);
@@ -1115,7 +1115,7 @@ function ChatBeginningRowGroupDM(channel) {
     let tmp21Result4 = null;
     if (channel.hasFlag(ChannelFlags.IS_JOIN_REQUEST_INTERVIEW_CHANNEL)) {
       const obj15 = { channelId: channel.id };
-      tmp21Result4 = closure_44(tmp2(14173), obj15);
+      tmp21Result4 = closure_44(tmp2(14257), obj15);
     }
     const obj16 = { children: null };
     items6[2] = tmp21Result4;
@@ -1134,11 +1134,11 @@ const isGuildOwner = fn(5268).isGuildOwner;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_25, AnalyticsPages: closure_26, AnalyticsSections: closure_27, ChannelSettingsSections: closure_28, ChannelTypes: closure_29, EMPTY_STRING_SNOWFLAKE_ID: closure_30, GuildSettingsSections: closure_31, HelpdeskArticles: closure_32, InstantInviteSources: items, Permissions: closure_34, RelationshipTypes: closure_35, UPLOAD_MEDIUM_SIZE: closure_36, WELCOME_OLD_GUILD_AGE_THRESHOLD: closure_37 } = Constants);
 const ChannelFlags = fn(5256).ChannelFlags;
-const number = fn(12743).MAX_GROUP_DM_NITRO_PARTICIPANTS;
-const GuildProgressConstants = fn(14001);
+const number = fn(12855).MAX_GROUP_DM_NITRO_PARTICIPANTS;
+const GuildProgressConstants = fn(14090);
 ({ AnalyticsActions: closure_40, AnalyticsSetupTypes: closure_41 } = GuildProgressConstants);
-let closure_42 = fn(13975).MOBILE_MESSAGE_REQUESTS_MODAL_KEY;
-let closure_43 = fn(12290).BLOCK_CONFIRMATION_ACTION_SHEET_KEY;
+let closure_42 = fn(14064).MOBILE_MESSAGE_REQUESTS_MODAL_KEY;
+let closure_43 = fn(12409).BLOCK_CONFIRMATION_ACTION_SHEET_KEY;
 const jsxProd = fn(21);
 ({ jsx: closure_44, Fragment: closure_45, jsxs: closure_46 } = jsxProd);
 const createStyles = fn(5398);

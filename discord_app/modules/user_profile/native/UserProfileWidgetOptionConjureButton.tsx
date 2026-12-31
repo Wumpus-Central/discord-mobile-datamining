@@ -1,13 +1,11 @@
-// === Module 16501: UserProfileWidgetOptionConjureButton ===
+// === Module 16523: UserProfileWidgetOptionConjureButton ===
 
-// Module 16501 (UserProfileWidgetOptionConjureButton)
+// Module 16523 (UserProfileWidgetOptionConjureButton)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import Text_Text from "Text/Text" /* 5926 */;
-import MagicWandIcon from "MagicWandIcon" /* 11168 */;
+import MagicWandIcon from "MagicWandIcon" /* 11170 */;
 import noop from "module_19" /* 19 */;
-
-const require = globalThis.__r;
 
 require = fn;
 const Pressable = fn(17).Pressable;
@@ -25,10 +23,9 @@ export default function UserProfileWidgetOptionConjureButton(arg0) {
     padding = padding(575).space.PX_12;
   }
   dependencyMap = closure_7();
-  let obj = {
+  const obj = {
     onPress: noop.useCallback(() => {
-      const obj = require("ActionSheetActionCreators");
-      obj.showActionSheet({ content: closure_1_5(padding(button[6]), {}), key: require("ConjureCustomWidgetSheet").CONJURE_CUSTOM_WIDGET_SHEET_KEY, stackingBehavior: "stack" });
+      padding(button[5])({ surface: "profile_widget", guildId: null });
     }, []),
     accessibilityRole: "button",
     style(pressed) {

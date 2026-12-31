@@ -1,6 +1,6 @@
-// === Module 11418: MessagePreviewText ===
+// === Module 11612: MessagePreviewText ===
 
-// Module 11418 (MessagePreviewText)
+// Module 11612 (MessagePreviewText)
 import nativeDefault from "native" /* 575 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
 import MessageEmbedTypes from "MessageEmbedTypes" /* 1093 */;
@@ -10,12 +10,12 @@ import FastImageDefault from "FastImage" /* 6122 */;
 import useMessageAuthor from "useMessageAuthor" /* 6712 */;
 import isForwardMessageDefault from "isForwardMessage" /* 6794 */;
 import ChannelListLayoutTypes from "ChannelListLayoutTypes" /* 9306 */;
-import InAppNotificationUtils from "InAppNotificationUtils" /* 11400 */;
-import useTruncatedGradientColorsDefault from "useTruncatedGradientColors" /* 11419 */;
-import ChannelRowPreview from "ChannelRowPreview" /* 11420 */;
-import usePreviewableMedia from "usePreviewableMedia" /* 11439 */;
-import usePreviewableMediaText from "usePreviewableMediaText" /* 11442 */;
-import useGetInitialMessagePreview from "useGetInitialMessagePreview" /* 11443 */;
+import InAppNotificationUtils from "InAppNotificationUtils" /* 11594 */;
+import useTruncatedGradientColorsDefault from "useTruncatedGradientColors" /* 11613 */;
+import ChannelRowPreview from "ChannelRowPreview" /* 11614 */;
+import usePreviewableMedia from "usePreviewableMedia" /* 11633 */;
+import usePreviewableMediaText from "usePreviewableMediaText" /* 11636 */;
+import useGetInitialMessagePreview from "useGetInitialMessagePreview" /* 11637 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 
@@ -133,7 +133,7 @@ function EmbedCard(embed) {
   return React6(View, obj2);
 }
 const View = fn(17).View;
-const InAppNotificationConstants = fn(11401);
+const InAppNotificationConstants = fn(11595);
 ({ IN_APP_NOTIFICATION_MAX_HEIGHT: closure_6, NOTIFICATION_PREVIEW_LINE_CLAMP: metroImportDefault } = InAppNotificationConstants);
 const Fonts = fn(1082).Fonts;
 const jsxProd = fn(21);

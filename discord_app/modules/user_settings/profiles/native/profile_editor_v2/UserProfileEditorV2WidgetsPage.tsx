@@ -1,6 +1,6 @@
-// === Module 17212: UserProfileEditorV2WidgetsPage ===
+// === Module 17233: UserProfileEditorV2WidgetsPage ===
 
-// Module 17212 (UserProfileEditorV2WidgetsPage)
+// Module 17233 (UserProfileEditorV2WidgetsPage)
 import initialize from "initialize" /* 504 */;
 import UserProfileGameWidgetTypes from "UserProfileGameWidgetTypes" /* 8043 */;
 import noop from "module_19" /* 19 */;

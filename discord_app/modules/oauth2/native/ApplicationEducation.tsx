@@ -1,6 +1,6 @@
-// === Module 15669: ApplicationEducation ===
+// === Module 15696: ApplicationEducation ===
 
-// Module 15669 (ApplicationEducation)
+// Module 15696 (ApplicationEducation)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import Text_Text from "Text/Text" /* 5926 */;
@@ -9,8 +9,8 @@ import FriendsIcon from "FriendsIcon" /* 6120 */;
 import useIsSocialLayerParentApplicationDefault from "useIsSocialLayerParentApplication" /* 8080 */;
 import GameControllerIcon from "GameControllerIcon" /* 8098 */;
 import SettingsIcon from "SettingsIcon" /* 10947 */;
-import ChatSmileIcon from "ChatSmileIcon" /* 15670 */;
-import AuthorizeFormSeparator from "AuthorizeFormSeparator" /* 15672 */;
+import ChatSmileIcon from "ChatSmileIcon" /* 15697 */;
+import AuthorizeFormSeparator from "AuthorizeFormSeparator" /* 15699 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

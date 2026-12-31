@@ -1,6 +1,6 @@
-// === Module 12183: LeakyBucket ===
+// === Module 12297: LeakyBucket ===
 
-// Module 12183 (LeakyBucket)
+// Module 12297 (LeakyBucket)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/packages/leaky-bucket/LeakyBucket.tsx");

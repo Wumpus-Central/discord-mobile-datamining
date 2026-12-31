@@ -1,6 +1,6 @@
-// === Module 17216: UserProfileEditorV2WishlistPage ===
+// === Module 17237: UserProfileEditorV2WishlistPage ===
 
-// Module 17216 (UserProfileEditorV2WishlistPage)
+// Module 17237 (UserProfileEditorV2WishlistPage)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
@@ -34,10 +34,10 @@ function WishlistContent(userId) {
     let obj2 = { containerWidth: width, sidePadding: 0 };
     tmp5 = obj2;
   }
-  const tmp4 = editingDisabled(16366);
-  ({ cardWidth: c4, rowWidth } = editingDisabled(16366)(tmp5));
+  const tmp4 = editingDisabled(16389);
+  ({ cardWidth: c4, rowWidth } = editingDisabled(16389)(tmp5));
   let WishlistEmptyState = _require;
-  const tmp4Result = editingDisabled(16366)(tmp5);
+  const tmp4Result = editingDisabled(16389)(tmp5);
   items = [wishlist];
   let items1 = [userId];
   stateFromStores = require("initialize").useStateFromStores(items, () => UserProfileStore.getFirstWishlistId(closure_0), items1);
@@ -87,7 +87,7 @@ function WishlistContent(userId) {
       obj2.productLines = tmp3;
       const result = UserProfileAnalyticsUtils.trackUserProfileWishlistAction(obj2);
       const obj4 = { wishlistId: stateFromStores, analyticsLocations, isUserProfileEditingRefresh: true };
-      ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(16547, dependencyMap.paths), "EditWishlistActionSheet", obj4);
+      ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(16568, dependencyMap.paths), "EditWishlistActionSheet", obj4);
     }
   }, items4);
   _require = analyticsLocations(function*(arg0) {
@@ -184,7 +184,7 @@ function WishlistContent(userId) {
   if (null != stateFromStores) {
     let obj10 = { size: "sm", variant: "secondary", icon: null, onPress: null, disabled: null, accessibilityLabel: null };
     const obj11 = { size: "sm", color: tmp2(575).colors.CONTROL_SECONDARY_TEXT_DEFAULT };
-    obj10.icon = closure_12(WishlistEmptyState(13708).ArrowsUpDownIcon, obj11);
+    obj10.icon = closure_12(WishlistEmptyState(13803).ArrowsUpDownIcon, obj11);
     obj10.onPress = callback1;
     obj10.disabled = editingDisabled;
     const intl3 = WishlistEmptyState(1114).intl;
@@ -205,7 +205,7 @@ function WishlistContent(userId) {
     }
   }
   if (0 === memo.length) {
-    WishlistEmptyState = WishlistEmptyState(16539).WishlistEmptyState;
+    WishlistEmptyState = WishlistEmptyState(16560).WishlistEmptyState;
     obj = {};
     closure_12(WishlistEmptyState, obj);
   } else {

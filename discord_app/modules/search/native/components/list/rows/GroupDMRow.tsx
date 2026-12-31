@@ -1,12 +1,12 @@
-// === Module 20021: rows/GroupDMRow ===
+// === Module 20033: rows/GroupDMRow ===
 
-// Module 20021 (rows/GroupDMRow)
+// Module 20033 (rows/GroupDMRow)
 import native from "native" /* 1189 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import useChannelNameDefault from "useChannelName" /* 6023 */;
 import GroupDMAvatarDefault from "GroupDMAvatar" /* 10255 */;
 import useRecipientsLabel from "useRecipientsLabel" /* 10877 */;
-import SearchListRow from "SearchListRow" /* 20020 */;
+import SearchListRow from "SearchListRow" /* 20032 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

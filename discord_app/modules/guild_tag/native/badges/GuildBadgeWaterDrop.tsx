@@ -1,8 +1,8 @@
-// === Module 15985: GuildBadgeWaterDrop ===
+// === Module 16012: GuildBadgeWaterDrop ===
 
-// Module 15985 (GuildBadgeWaterDrop)
+// Module 16012 (GuildBadgeWaterDrop)
 import inlineStyles from "inlineStyles" /* 8276 */;
-import GuildBadgeUtils from "GuildBadgeUtils" /* 15983 */;
+import GuildBadgeUtils from "GuildBadgeUtils" /* 16010 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

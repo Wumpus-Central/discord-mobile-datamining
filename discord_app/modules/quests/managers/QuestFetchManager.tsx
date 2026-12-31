@@ -1,6 +1,6 @@
-// === Module 21444: QuestFetchManager ===
+// === Module 21451: QuestFetchManager ===
 
-// Module 21444 (QuestFetchManager)
+// Module 21451 (QuestFetchManager)
 import DurationsDefault from "Durations" /* 1088 */;
 import SentryUtilsDefault from "SentryUtils" /* 1245 */;
 import QuestsEligibility from "QuestsEligibility" /* 9922 */;

@@ -1,6 +1,6 @@
-// === Module 11395: hasSecondaryViewChat ===
+// === Module 11589: hasSecondaryViewChat ===
 
-// Module 11395 (hasSecondaryViewChat)
+// Module 11589 (hasSecondaryViewChat)
 import Constants from "Constants" /* 1071 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import ChannelRecord from "ChannelRecord" /* 5253 */;

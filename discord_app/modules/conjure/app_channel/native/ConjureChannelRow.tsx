@@ -1,12 +1,12 @@
-// === Module 19035: ConjureChannelRow ===
+// === Module 19054: ConjureChannelRow ===
 
-// Module 19035 (ConjureChannelRow)
+// Module 19054 (ConjureChannelRow)
 import nativeDefault from "native" /* 575 */;
 import router_utils from "router_utils" /* 1100 */;
 import _modDef4499 from "module_4499" /* 4499 */;
-import BaseChannelItemDefault from "BaseChannelItem" /* 13888 */;
-import useConjureGuildUnreadSummaryDefault from "useConjureGuildUnreadSummary" /* 19036 */;
-import ConjureNumberBadgeDefault from "ConjureNumberBadge" /* 19047 */;
+import BaseChannelItemDefault from "BaseChannelItem" /* 13977 */;
+import useConjureGuildUnreadSummaryDefault from "useConjureGuildUnreadSummary" /* 19055 */;
+import ConjureNumberBadgeDefault from "ConjureNumberBadge" /* 19066 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -33,34 +33,34 @@ export default function ConjureChannelRow(arg0) {
   }, items);
   ({ hasUnread, badgeCount } = useConjureGuildUnreadSummaryDefault(id));
   const tmp5 = useConjureGuildUnreadSummaryDefault(id);
-  const conjureServerOtherActiveUsers = id(19037).useConjureServerOtherActiveUsers(id);
+  const conjureServerOtherActiveUsers = id(19056).useConjureServerOtherActiveUsers(id);
   if (true === selected) {
-    let SELECTED = tmp6(13888).ChannelModes.SELECTED;
+    let SELECTED = tmp6(13977).ChannelModes.SELECTED;
   } else {
-    const ChannelModes = tmp6(13888).ChannelModes;
+    const ChannelModes = tmp6(13977).ChannelModes;
     SELECTED = hasUnread ? ChannelModes.UNREAD_IMPORTANT : ChannelModes.DEFAULT;
   }
   const intl = tmp6(1114).intl;
-  const obj = id(19037);
-  const result = id(19038).isConjureStaffOnlyServer(guild);
+  const obj = id(19056);
+  const result = id(19057).isConjureStaffOnlyServer(guild);
   const tmp3Result = _modDef4499;
   const stringResult = intl.string(result ? tmp3Result["4orqSc"] : tmp3Result.uk6jhJ);
-  const tmp6Result = id(19038);
-  const result1 = id(15163).formatConjureActiveUsersAriaLabel(conjureServerOtherActiveUsers);
+  const tmp6Result = id(19057);
+  const result1 = id(11516).formatConjureActiveUsersAriaLabel(conjureServerOtherActiveUsers);
   let combined = stringResult;
   if (null != result1) {
     const _HermesInternal = HermesInternal;
     combined = "" + stringResult + ", " + result1;
   }
   const obj2 = { onPress: callback, style: tmp.container, accessible: true, accessibilityRole: "button", accessibilityLabel: combined, accessibilityState: { selected }, mode: SELECTED, unread: hasUnread, name: null, icon: null, channelInfo: null };
-  const tmp6Result2 = id(15163);
-  obj2.name = closure_7(id(13888).BaseChannelName, { name: stringResult, mode: SELECTED });
+  const tmp6Result2 = id(11516);
+  obj2.name = closure_7(id(13977).BaseChannelName, { name: stringResult, mode: SELECTED });
   const tmp3Result2 = BaseChannelItemDefault;
-  obj2.icon = closure_7(id(13888).BaseChannelIcon, { mode: SELECTED, IconComponent: id(11168).MagicWandIcon });
+  obj2.icon = closure_7(id(13977).BaseChannelIcon, { mode: SELECTED, IconComponent: id(11170).MagicWandIcon });
   if (conjureServerOtherActiveUsers.length > 0) {
     const obj4 = { style: tmp.trailing, children: null };
     const obj5 = { users: conjureServerOtherActiveUsers, guildId: id, size: "sm", maxAvatars: 3, accessible: false };
-    const items1 = [closure_7(tmp6(19040).ConjureBouncingAvatarPile, obj5), ];
+    const items1 = [closure_7(tmp6(19059).ConjureBouncingAvatarPile, obj5), ];
     let tmp13Result = null;
     if (badgeCount > 0) {
       const obj6 = { value: badgeCount };

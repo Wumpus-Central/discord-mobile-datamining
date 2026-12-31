@@ -1,6 +1,6 @@
-// === Module 19813: ? ===
+// === Module 19834: ? ===
 
-// Module 19813
+// Module 19834
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/DogIllocon-3x.png.js");

@@ -1,6 +1,6 @@
-// === Module 19727: confirmManagedCopyEdit ===
+// === Module 19745: confirmManagedCopyEdit ===
 
-// Module 19727 (confirmManagedCopyEdit)
+// Module 19745 (confirmManagedCopyEdit)
 import util from "util" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import AlertModal from "AlertModal" /* 5852 */;

@@ -1,11 +1,11 @@
-// === Module 19352: CallTransferActionCreators ===
+// === Module 19371: CallTransferActionCreators ===
 
-// Module 19352 (CallTransferActionCreators)
+// Module 19371 (CallTransferActionCreators)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import AudioActionCreatorsDefault from "AudioActionCreators" /* 5753 */;
-import CallTransferTypes from "CallTransferTypes" /* 12164 */;
-import CallTransferSession from "CallTransferSession" /* 12167 */;
+import CallTransferTypes from "CallTransferTypes" /* 12278 */;
+import CallTransferSession from "CallTransferSession" /* 12281 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import MediaEngineStore from "MediaEngineStore" /* 2140 */;
 

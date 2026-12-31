@@ -1,6 +1,6 @@
-// === Module 11648: useExpressionPickerCategoriesPlaceholderConfig ===
+// === Module 11813: useExpressionPickerCategoriesPlaceholderConfig ===
 
-// Module 11648 (useExpressionPickerCategoriesPlaceholderConfig)
+// Module 11813 (useExpressionPickerCategoriesPlaceholderConfig)
 import nativeDefault from "native" /* 575 */;
 import FastestListPropsPlaceholder from "FastestListPropsPlaceholder" /* 7599 */;
 import noop from "module_19" /* 19 */;

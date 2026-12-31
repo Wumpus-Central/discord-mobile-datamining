@@ -1,14 +1,14 @@
-// === Module 15179: ConjureHomeTargetPicker ===
+// === Module 11538: ConjureHomeTargetPicker ===
 
-// Module 15179 (ConjureHomeTargetPicker)
+// Module 11538 (ConjureHomeTargetPicker)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5835 */;
 import TableRowIcon from "TableRowIcon" /* 7035 */;
-import UserIcon from "UserIcon" /* 11280 */;
-import ConjureServerPickerSheetDefault from "ConjureServerPickerSheet" /* 11351 */;
-import conjureTarget from "conjureTarget" /* 15137 */;
+import UserIcon from "UserIcon" /* 11282 */;
+import conjureTarget from "conjureTarget" /* 11353 */;
+import ConjureServerPickerSheetDefault from "ConjureServerPickerSheet" /* 11547 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -28,97 +28,81 @@ const result = size.fileFinishedImporting("modules/conjure/home/native/ConjureHo
 export default function ConjureHomeTargetPicker(target) {
   target = target.target;
   const onChange = target.onChange;
+  let placeholder = target.placeholder;
   let guilds;
-  let found;
+  let guildIcon;
   const tmp = closure_8();
   guilds = onChange(guilds[5])(target.guilds);
   let intl = target(guilds[6]).intl;
   const stringResult = intl.string(onChange(guilds[7]).UPLaGM);
-  noop = stringResult;
-  let tmp6 = null;
-  if (target !== target(guilds[8]).CONJURE_TARGET_USER) {
-    found = guilds.find((id) => id.id === target);
-    if (found == null) {
-      found = null;
+  c3 = stringResult;
+  if (placeholder == null) {
+    const intl2 = tmp4(tmp3[6]).intl;
+    placeholder = intl2.string(tmp2(tmp3[7]).AP5DwF);
+  }
+  guildIcon = null;
+  if (null != target) {
+    guildIcon = null;
+    if (target !== tmp4(tmp3[8]).CONJURE_TARGET_USER) {
+      let found = guilds.find((id) => id.id === target);
+      if (found == null) {
+        found = null;
+      }
+      guildIcon = found;
     }
-    tmp6 = found;
   }
-  found = tmp6;
-  let name;
-  if (tmp6 != null) {
-    name = tmp6.name;
+  if (null != target) {
+    let name;
+    if (guildIcon != null) {
+      name = guildIcon.name;
+    }
+    if (name == null) {
+      name = stringResult;
+    }
+    placeholder = name;
   }
-  if (name == null) {
-    name = stringResult;
-  }
-  const intl2 = tmp4(tmp3[6]).intl;
-  const formatToPlainStringResult = intl2.formatToPlainString(onChange(guilds[7]).Lyx6pW, { name });
+  const intl3 = tmp4(tmp3[6]).intl;
+  const formatToPlainStringResult = intl3.formatToPlainString(onChange(guilds[7]).Lyx6pW, { name: placeholder });
   let tmp10 = null != onChange;
   if (tmp10) {
     tmp10 = guilds.length > 0;
   }
   let id;
-  if (tmp6 != null) {
-    id = tmp6.id;
+  if (guildIcon != null) {
+    id = guildIcon.id;
   }
   items = [id, onChange, guilds, target, stringResult];
-  const callback = noop.useCallback(() => {
-    if (null != onChange) {
-      const obj2 = { key: CONJURE_HOME_TARGET_SHEET, stackingBehavior: "stack", content: null };
-      const obj4 = { sheetKey: CONJURE_HOME_TARGET_SHEET, title: null, guilds: null, selectedGuildId: null, onPick: null, otherOption: null };
-      const obj3 = ActionSheetActionCreators;
-      const intl = util.intl;
-      obj4.title = intl.string(_modDef4499.NyVn6T);
-      obj4.guilds = guilds;
-      let id;
-      if (found != null) {
-        id = found.id;
+  if (null == target) {
+    if (tmp10) {
+      let obj2 = { scaleAmountInPx: 4, style: tmp.pill, onPress: tmp12, accessibilityRole: "button", accessibilityLabel: formatToPlainStringResult, children: null };
+      const items1 = [null, , ];
+      let str = "text-default";
+      if (null == target) {
+        str = "text-subtle";
       }
-      if (id == null) {
-        id = null;
-      }
-      obj4.selectedGuildId = id;
-      obj4.onPick = function onPick(id) {
-        return onChange(id.id);
-      };
-      const obj = { label, icon: null, selected: null, onPick: null };
-      const obj5 = { IconComponent: UserIcon.UserIcon };
-      obj.icon = hasOwnProperty(TableRowIcon.TableRowIcon, obj5);
-      obj.selected = target === conjureTarget.CONJURE_TARGET_USER;
-      obj.onPick = function onPick() {
-        return onChange(target(arr[8]).CONJURE_TARGET_USER);
-      };
-      obj4.otherOption = obj;
-      obj2.content = hasOwnProperty(ConjureServerPickerSheetDefault, obj4);
-      obj3.showActionSheet(obj2);
+      let obj3 = { variant: "body-xs/medium", color: str, lineClamp: 1, style: tmp.label, children: placeholder };
+      items1[1] = closure_5(tmp4(tmp3[14]).Text, obj3);
+      let obj4 = { size: "xxs", color: tmp2(tmp3[4]).colors.ICON_SUBTLE, accessible: false };
+      items1[2] = closure_5(tmp4(tmp3[16]).ChevronSmallDownIcon, obj4);
+      obj2.children = items1;
+      let tmp18Result = closure_6(tmp4(tmp3[15]).PressableScale, obj2);
+    } else {
+      let obj5 = { style: tmp.pill, accessible: true, accessibilityLabel: formatToPlainStringResult, children: null };
+      const items2 = [null, ];
+      const obj6 = { variant: "body-xs/medium", color: "text-subtle", lineClamp: 1, style: tmp.label, children: placeholder };
+      items2[1] = closure_5(tmp4(tmp3[14]).Text, obj6);
+      obj5.children = items2;
+      tmp18Result = closure_6(guildIcon, obj5);
     }
-  }, items);
-  if (null != tmp6) {
-    let obj2 = { guild: tmp6, size: tmp4(tmp3[13]).GuildIconSizes.XXSMALL, selected: false, style: tmp.guildIcon };
-    let tmp15 = closure_5(tmp2(tmp3[13]), obj2);
-    let tmp16 = closure_5;
+    return tmp18Result;
+  } else if (null != guildIcon) {
+    const obj7 = { guild: guildIcon, size: tmp4(tmp3[13]).GuildIconSizes.XXSMALL, selected: false, style: null };
+    guildIcon = tmp.guildIcon;
+    obj7.style = guildIcon;
+    let tmp14 = closure_5(tmp2(tmp3[13]), obj7);
     const tmp2Result = tmp2(tmp3[13]);
   } else {
     let obj = { size: "xxs", color: tmp2(tmp3[4]).colors.ICON_SUBTLE, accessible: false };
-    tmp15 = closure_5(tmp4(tmp3[12]).UserIcon, obj);
-    tmp16 = closure_5;
+    tmp14 = closure_5(tmp4(tmp3[12]).UserIcon, obj);
   }
-  if (tmp10) {
-    let obj3 = { scaleAmountInPx: 4, style: tmp.pill, onPress: callback, accessibilityRole: "button", accessibilityLabel: formatToPlainStringResult, children: null };
-    const items1 = [tmp15, , ];
-    let obj4 = { variant: "body-xs/medium", color: "text-default", lineClamp: 1, style: tmp.label, children: name };
-    items1[1] = tmp16(tmp4(tmp3[14]).Text, obj4);
-    let obj5 = { size: "xxs", color: tmp2(tmp3[4]).colors.ICON_SUBTLE, accessible: false };
-    items1[2] = tmp16(tmp4(tmp3[16]).ChevronSmallDownIcon, obj5);
-    obj3.children = items1;
-    let tmp19Result = closure_6(tmp4(tmp3[15]).PressableScale, obj3);
-  } else {
-    const obj6 = { style: tmp.pill, accessible: true, accessibilityLabel: formatToPlainStringResult, children: null };
-    const items2 = [tmp15, ];
-    const obj7 = { variant: "body-xs/medium", color: "text-subtle", lineClamp: 1, style: tmp.label, children: name };
-    items2[1] = tmp16(tmp4(tmp3[14]).Text, obj7);
-    obj6.children = items2;
-    tmp19Result = closure_6(found, obj6);
-  }
-  return tmp19Result;
 };

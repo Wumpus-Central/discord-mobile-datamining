@@ -1,6 +1,6 @@
-// === Module 15405: ShopNitroUpsellPromoSheet ===
+// === Module 15431: ShopNitroUpsellPromoSheet ===
 
-// Module 15405 (ShopNitroUpsellPromoSheet)
+// Module 15431 (ShopNitroUpsellPromoSheet)
 import util from "util" /* 1114 */;
 import components_Button_Button from "components/Button/Button" /* 5940 */;
 import ButtonGroup from "ButtonGroup" /* 6258 */;
@@ -11,7 +11,7 @@ import usePremiumFeatureUpsellGetNitroDefault from "usePremiumFeatureUpsellGetNi
 import NitroUpsellButtonDefault from "NitroUpsellButton" /* 10276 */;
 import PremiumFeatureUpsellUtils from "PremiumFeatureUpsellUtils" /* 10292 */;
 import PromoSheet from "PromoSheet" /* 11006 */;
-import DiscountsMegaphoneSpotIllustration from "DiscountsMegaphoneSpotIllustration" /* 15406 */;
+import DiscountsMegaphoneSpotIllustration from "DiscountsMegaphoneSpotIllustration" /* 15432 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

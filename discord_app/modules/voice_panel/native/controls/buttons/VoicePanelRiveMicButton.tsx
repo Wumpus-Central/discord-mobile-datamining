@@ -1,10 +1,10 @@
-// === Module 14990: VoicePanelRiveMicButton ===
+// === Module 15071: VoicePanelRiveMicButton ===
 
-// Module 14990 (VoicePanelRiveMicButton)
+// Module 15071 (VoicePanelRiveMicButton)
 import MicrophoneRive from "MicrophoneRive" /* 5519 */;
 import IconSize from "IconSize" /* 7155 */;
 import MicrophoneSlashIcon from "MicrophoneSlashIcon" /* 9521 */;
-import MicrophoneIcon2 from "MicrophoneIcon" /* 13230 */;
+import MicrophoneIcon2 from "MicrophoneIcon" /* 13333 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

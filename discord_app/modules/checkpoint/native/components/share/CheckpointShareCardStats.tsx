@@ -1,6 +1,6 @@
-// === Module 13229: CheckpointShareCardStats ===
+// === Module 13332: CheckpointShareCardStats ===
 
-// Module 13229 (CheckpointShareCardStats)
+// Module 13332 (CheckpointShareCardStats)
 import nativeDefault from "native" /* 575 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;
 import getDevicePixelRatioDefault from "getDevicePixelRatio" /* 2031 */;
@@ -11,7 +11,7 @@ import GameControllerIcon from "GameControllerIcon" /* 8098 */;
 import UnknownGameIcon from "UnknownGameIcon" /* 8390 */;
 import ReactionIcon from "ReactionIcon" /* 9723 */;
 import ServerIcon from "ServerIcon" /* 10997 */;
-import MicrophoneIcon from "MicrophoneIcon" /* 13230 */;
+import MicrophoneIcon from "MicrophoneIcon" /* 13333 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

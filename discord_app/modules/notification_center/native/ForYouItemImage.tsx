@@ -1,6 +1,6 @@
-// === Module 19415: ForYouItemImage ===
+// === Module 19434: ForYouItemImage ===
 
-// Module 19415 (ForYouItemImage)
+// Module 19434 (ForYouItemImage)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
 import Pressables from "Pressables" /* 7032 */;
@@ -12,7 +12,7 @@ import UserStore from "UserStore" /* 1392 */;
 require = fn;
 const View = fn(17).View;
 const getGuildAcronym = fn(5268).getGuildAcronym;
-const Constants = fn(19416);
+const Constants = fn(19435);
 ({ FRIEND_BACKGROUND, MESSAGE_BACKGROUND, PROFILE_BACKGROUND } = Constants);
 const jsx = fn(21).jsx;
 let createStyles = fn(5398);

@@ -1,13 +1,13 @@
-// === Module 19314: useVoicePanelVideoToggle ===
+// === Module 19333: useVoicePanelVideoToggle ===
 
-// Module 19314 (useVoicePanelVideoToggle)
+// Module 19333 (useVoicePanelVideoToggle)
 import util from "util" /* 1114 */;
 import useAlertStore from "useAlertStore" /* 5848 */;
 import StreamPermissionUtils from "StreamPermissionUtils" /* 6012 */;
 import CallsUtils from "CallsUtils" /* 9500 */;
 import openIgnoreThermalStateAlert from "openIgnoreThermalStateAlert" /* 10163 */;
-import VoicePanelVideoGuardErrorAlert from "VoicePanelVideoGuardErrorAlert" /* 15275 */;
-import VoicePanelNoVideoPermissionsAlert from "VoicePanelNoVideoPermissionsAlert" /* 19315 */;
+import VoicePanelVideoGuardErrorAlert from "VoicePanelVideoGuardErrorAlert" /* 15301 */;
+import VoicePanelNoVideoPermissionsAlert from "VoicePanelNoVideoPermissionsAlert" /* 19334 */;
 import noop from "module_19" /* 19 */;
 import ChannelCallLifecycleStore from "ChannelCallLifecycleStore" /* 10140 */;
 import ChannelStore from "ChannelStore" /* 5250 */;

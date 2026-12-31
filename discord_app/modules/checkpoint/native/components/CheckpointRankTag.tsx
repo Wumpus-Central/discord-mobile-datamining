@@ -1,7 +1,7 @@
-// === Module 13477: CheckpointRankTag ===
+// === Module 13580: CheckpointRankTag ===
 
-// Module 13477 (CheckpointRankTag)
-import CheckpointTagDefault from "CheckpointTag" /* 13478 */;
+// Module 13580 (CheckpointRankTag)
+import CheckpointTagDefault from "CheckpointTag" /* 13581 */;
 import noop from "module_19" /* 19 */;
 
 const jsxs = fn(21).jsxs;

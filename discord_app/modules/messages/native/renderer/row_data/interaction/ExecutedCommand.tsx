@@ -1,6 +1,6 @@
-// === Module 15457: ExecutedCommand ===
+// === Module 15483: ExecutedCommand ===
 
-// Module 15457 (ExecutedCommand)
+// Module 15483 (ExecutedCommand)
 import _mod17 from "module_17" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -12,9 +12,9 @@ import useMessageAuthor from "useMessageAuthor" /* 6712 */;
 import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8483 */;
 import enhanced_role_colors_EnhancedRoleColorUtils from "enhanced_role_colors/EnhancedRoleColorUtils" /* 8645 */;
 import createDisplayNameStylesMobile from "createDisplayNameStylesMobile" /* 8647 */;
-import AppLauncherUtils from "AppLauncherUtils" /* 11223 */;
-import ActivitiesInTextUtils from "ActivitiesInTextUtils" /* 11255 */;
-import ApplicationInteractionInfoUtils from "ApplicationInteractionInfoUtils" /* 12619 */;
+import AppLauncherUtils from "AppLauncherUtils" /* 11225 */;
+import ActivitiesInTextUtils from "ActivitiesInTextUtils" /* 11257 */;
+import ApplicationInteractionInfoUtils from "ApplicationInteractionInfoUtils" /* 12735 */;
 import UserRecord from "UserRecord" /* 1411 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import UserStore from "UserStore" /* 1392 */;

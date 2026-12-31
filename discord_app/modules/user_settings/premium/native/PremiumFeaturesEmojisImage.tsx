@@ -1,19 +1,19 @@
-// === Module 14615: PremiumFeaturesEmojisImage ===
+// === Module 14696: PremiumFeaturesEmojisImage ===
 
-// Module 14615 (PremiumFeaturesEmojisImage)
+// Module 14696 (PremiumFeaturesEmojisImage)
 import FastImageDefault from "FastImage" /* 6122 */;
 import assetHelpers from "assetHelpers" /* 7123 */;
-import _modDef14616 from "module_14616" /* 14616 */;
-import _modDef14617 from "module_14617" /* 14617 */;
+import _modDef14697 from "module_14697" /* 14697 */;
+import _modDef14698 from "module_14698" /* 14698 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef14616 }, 3: null };
-const obj2 = { uri: _modDef14616 };
-obj[2] = { uri: _modDef14616 };
-const obj3 = { uri: _modDef14616 };
-obj[3] = { uri: _modDef14617 };
+let obj = { 1: null, 2: { uri: _modDef14697 }, 3: null };
+const obj2 = { uri: _modDef14697 };
+obj[2] = { uri: _modDef14697 };
+const obj3 = { uri: _modDef14697 };
+obj[3] = { uri: _modDef14698 };
 let closure_5 = { width: 314, height: 195 };
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_settings/premium/native/PremiumFeaturesEmojisImage.tsx");

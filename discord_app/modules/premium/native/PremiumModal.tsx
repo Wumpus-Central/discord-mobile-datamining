@@ -3,8 +3,8 @@
 // Module 10451 (PremiumModal)
 import NavigatorHeader from "NavigatorHeader" /* 7051 */;
 import UserSettingsPremiumDefault from "UserSettingsPremium" /* 10452 */;
-import PremiumPlanSelectDefault from "PremiumPlanSelect" /* 14700 */;
-import UserSettingsPremiumGiftingDefault from "UserSettingsPremiumGifting" /* 14717 */;
+import PremiumPlanSelectDefault from "PremiumPlanSelect" /* 14781 */;
+import UserSettingsPremiumGiftingDefault from "UserSettingsPremiumGifting" /* 14798 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

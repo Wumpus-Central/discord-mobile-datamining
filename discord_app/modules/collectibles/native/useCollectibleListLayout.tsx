@@ -1,6 +1,6 @@
-// === Module 15439: useCollectibleListLayout ===
+// === Module 15465: useCollectibleListLayout ===
 
-// Module 15439 (useCollectibleListLayout)
+// Module 15465 (useCollectibleListLayout)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/collectibles/native/useCollectibleListLayout.tsx");

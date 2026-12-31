@@ -1,11 +1,11 @@
-// === Module 19711: conjureSettingsAsks ===
+// === Module 19729: conjureSettingsAsks ===
 
-// Module 19711 (conjureSettingsAsks)
+// Module 19729 (conjureSettingsAsks)
 import util from "util" /* 1114 */;
 import conjureChatTurns from "conjureChatTurns" /* 7982 */;
-import conjureSettingsRequest from "conjureSettingsRequest" /* 11188 */;
-import conjureRemixSettingsRequest from "conjureRemixSettingsRequest" /* 19712 */;
-import conjureSettingsSummary from "conjureSettingsSummary" /* 19713 */;
+import conjureSettingsRequest from "conjureSettingsRequest" /* 11190 */;
+import conjureRemixSettingsRequest from "conjureRemixSettingsRequest" /* 19730 */;
+import conjureSettingsSummary from "conjureSettingsSummary" /* 19731 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import ConjureChatStore from "ConjureChatStore" /* 7981 */;

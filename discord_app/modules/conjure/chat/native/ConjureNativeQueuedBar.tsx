@@ -1,6 +1,6 @@
-// === Module 15160: ConjureNativeQueuedBar ===
+// === Module 11511: ConjureNativeQueuedBar ===
 
-// Module 15160 (ConjureNativeQueuedBar)
+// Module 11511 (ConjureNativeQueuedBar)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
@@ -8,11 +8,11 @@ import _modDef4499 from "module_4499" /* 4499 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import Pressables from "Pressables" /* 7032 */;
 import XSmallIcon from "XSmallIcon" /* 7107 */;
-import FileIcon from "FileIcon" /* 11208 */;
-import ArrowAngleLeftUpIcon from "ArrowAngleLeftUpIcon" /* 12695 */;
-import ChevronSmallDownIcon from "ChevronSmallDownIcon" /* 13518 */;
-import ChevronSmallUpIcon from "ChevronSmallUpIcon" /* 14467 */;
-import conjureQueuedMessage from "conjureQueuedMessage" /* 15161 */;
+import FileIcon from "FileIcon" /* 11210 */;
+import ChevronSmallDownIcon from "ChevronSmallDownIcon" /* 11372 */;
+import ArrowAngleLeftUpIcon from "ArrowAngleLeftUpIcon" /* 11379 */;
+import conjureQueuedMessage from "conjureQueuedMessage" /* 11512 */;
+import ChevronSmallUpIcon from "ChevronSmallUpIcon" /* 11513 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1392 */;

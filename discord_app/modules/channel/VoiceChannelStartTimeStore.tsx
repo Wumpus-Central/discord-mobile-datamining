@@ -1,6 +1,6 @@
-// === Module 12368: VoiceChannelStartTimeStore ===
+// === Module 12485: VoiceChannelStartTimeStore ===
 
-// Module 12368 (VoiceChannelStartTimeStore)
+// Module 12485 (VoiceChannelStartTimeStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;

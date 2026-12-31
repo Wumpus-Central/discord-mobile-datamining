@@ -1,6 +1,6 @@
-// === Module 14459: PremiumGiftPurchaseButton ===
+// === Module 14541: PremiumGiftPurchaseButton ===
 
-// Module 14459 (PremiumGiftPurchaseButton)
+// Module 14541 (PremiumGiftPurchaseButton)
 import nativeDefault from "native" /* 575 */;
 import ChatInputUtils from "ChatInputUtils" /* 5992 */;
 import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7519 */;
@@ -91,7 +91,7 @@ export default function PremiumGiftPurchaseButton(defaultSelection) {
     }
   }, items2);
   const tmp4Result = defaultSelection(504);
-  const product = defaultSelection(12388).useFetchCollectiblesProduct(selectedGiftingPromotionReward).product;
+  const product = defaultSelection(12505).useFetchCollectiblesProduct(selectedGiftingPromotionReward).product;
   let tmp14 = null != product;
   if (tmp14) {
     tmp14 = product.items.length > 0;

@@ -1,9 +1,9 @@
-// === Module 12507: TwitterNeutralIcon ===
+// === Module 12623: TwitterNeutralIcon ===
 
-// Module 12507 (TwitterNeutralIcon)
+// Module 12623 (TwitterNeutralIcon)
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage from "BaseIconImage" /* 6121 */;
-import _mod12508 from "module_12508" /* 12508 */;
+import _mod12624 from "module_12624" /* 12624 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function TwitterNeutralIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod12508, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod12624, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

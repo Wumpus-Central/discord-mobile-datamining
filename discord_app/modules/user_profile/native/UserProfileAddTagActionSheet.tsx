@@ -1,12 +1,12 @@
-// === Module 15564: UserProfileAddTagActionSheet ===
+// === Module 15590: UserProfileAddTagActionSheet ===
 
-// Module 15564 (UserProfileAddTagActionSheet)
+// Module 15590 (UserProfileAddTagActionSheet)
 import nativeDefault from "native" /* 575 */;
 import TableCheckboxRow from "TableCheckboxRow" /* 7022 */;
 import TableRowGroup from "TableRowGroup" /* 7114 */;
 import UserProfileGameWidgetTypes from "UserProfileGameWidgetTypes" /* 8043 */;
-import UserProfileGameWidgetConstants from "UserProfileGameWidgetConstants" /* 15533 */;
-import UserProfileGameWidgetTagMetadata from "UserProfileGameWidgetTagMetadata" /* 15534 */;
+import UserProfileGameWidgetConstants from "UserProfileGameWidgetConstants" /* 15559 */;
+import UserProfileGameWidgetTagMetadata from "UserProfileGameWidgetTagMetadata" /* 15560 */;
 import noop from "module_19" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 

@@ -1,10 +1,10 @@
-// === Module 15161: conjureQueuedMessage ===
+// === Module 11512: conjureQueuedMessage ===
 
-// Module 15161 (conjureQueuedMessage)
+// Module 11512 (conjureQueuedMessage)
 import util from "util" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import shared from "shared" /* 5405 */;
-import conjureChatConnection from "conjureChatConnection" /* 11152 */;
+import conjureChatConnection from "conjureChatConnection" /* 11154 */;
 import noop from "module_19" /* 19 */;
 import ConjureChatStore from "ConjureChatStore" /* 7981 */;
 

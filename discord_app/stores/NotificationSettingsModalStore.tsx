@@ -1,6 +1,6 @@
-// === Module 20938: NotificationSettingsModalStore ===
+// === Module 20945: NotificationSettingsModalStore ===
 
-// Module 20938 (NotificationSettingsModalStore)
+// Module 20945 (NotificationSettingsModalStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ChannelRecord from "ChannelRecord" /* 5253 */;

@@ -1,8 +1,8 @@
-// === Module 12429: UserProfileEmbedFrameFetches ===
+// === Module 12546: UserProfileEmbedFrameFetches ===
 
-// Module 12429 (UserProfileEmbedFrameFetches)
+// Module 12546 (UserProfileEmbedFrameFetches)
 import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8521 */;
-import getUserProfileEmbedProfileFrame from "getUserProfileEmbedProfileFrame" /* 12427 */;
+import getUserProfileEmbedProfileFrame from "getUserProfileEmbedProfileFrame" /* 12544 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8522 */;
 

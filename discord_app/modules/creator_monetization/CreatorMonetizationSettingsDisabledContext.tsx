@@ -1,6 +1,6 @@
-// === Module 21358: CreatorMonetizationSettingsDisabledContext ===
+// === Module 21365: CreatorMonetizationSettingsDisabledContext ===
 
-// Module 21358 (CreatorMonetizationSettingsDisabledContext)
+// Module 21365 (CreatorMonetizationSettingsDisabledContext)
 import CreatorMonetizationRestrictionsHooks from "CreatorMonetizationRestrictionsHooks" /* 7913 */;
 import noop from "module_19" /* 19 */;
 

@@ -1,10 +1,10 @@
-// === Module 21467: AVErrorStreamViewHighPacketLoss ===
+// === Module 21474: AVErrorStreamViewHighPacketLoss ===
 
-// Module 21467 (AVErrorStreamViewHighPacketLoss)
+// Module 21474 (AVErrorStreamViewHighPacketLoss)
 import AVError from "AVError" /* 5812 */;
 import StreamKeyUtils from "StreamKeyUtils" /* 5988 */;
-import AVErrorContext from "AVErrorContext" /* 21463 */;
-import AVErrorUtils from "AVErrorUtils" /* 21466 */;
+import AVErrorContext from "AVErrorContext" /* 21470 */;
+import AVErrorUtils from "AVErrorUtils" /* 21473 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5987 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import StreamRTCConnectionStore from "StreamRTCConnectionStore" /* 5983 */;

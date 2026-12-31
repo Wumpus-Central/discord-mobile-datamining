@@ -1,6 +1,6 @@
-// === Module 17167: BackIconWithBadge ===
+// === Module 17188: BackIconWithBadge ===
 
-// Module 17167 (BackIconWithBadge)
+// Module 17188 (BackIconWithBadge)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
 import ArrowLargeLeftIcon from "ArrowLargeLeftIcon" /* 7055 */;

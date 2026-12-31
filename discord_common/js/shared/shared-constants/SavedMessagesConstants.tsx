@@ -1,6 +1,6 @@
-// === Module 12064: SavedMessagesConstants ===
+// === Module 12181: SavedMessagesConstants ===
 
-// Module 12064 (SavedMessagesConstants)
+// Module 12181 (SavedMessagesConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/SavedMessagesConstants.tsx");

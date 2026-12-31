@@ -1,20 +1,20 @@
-// === Module 13761: useCreatePollFormData ===
+// === Module 13856: useCreatePollFormData ===
 
-// Module 13761 (useCreatePollFormData)
+// Module 13856 (useCreatePollFormData)
 import util from "util" /* 1114 */;
 import PollsUtils from "PollsUtils" /* 8627 */;
-import PollsActionCreatorsDefault from "PollsActionCreators" /* 12676 */;
-import useRequestDefault from "useRequest" /* 13762 */;
-import PollUploadAttachmentActionCreatorsAll from "PollUploadAttachmentActionCreators" /* 13763 */;
-import PollAttachmentUtils from "PollAttachmentUtils" /* 13764 */;
-import PollTypes from "PollTypes" /* 13765 */;
+import PollsActionCreatorsDefault from "PollsActionCreators" /* 12792 */;
+import useRequestDefault from "useRequest" /* 13857 */;
+import PollUploadAttachmentActionCreatorsAll from "PollUploadAttachmentActionCreators" /* 13858 */;
+import PollAttachmentUtils from "PollAttachmentUtils" /* 13859 */;
+import PollTypes from "PollTypes" /* 13860 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 function createPollCreationImageForMedia(mediaURL, status) {
-  const obj = { mediaAttachmentState: { status, mediaURL }, emoji: "t", stickerId: "JSON" };
+  const obj = { mediaAttachmentState: { status, mediaURL }, emoji: "t", stickerId: "default" };
   return obj;
 }
 const PollsConstants = fn(8631);
@@ -214,17 +214,17 @@ export default function useCreatePollCommonData(id, arg1, arg2, initialQuestion)
   const callback5 = obj.useCallback((arg0, arg1, arg2) => {
     const objectURL = URL.createObjectURL(arg2);
     callback3(arg0, arg1);
-    const obj = { mediaAttachmentState: { status: PollTypes.PollMediaUploadAttachmentStatus.PREPARING, mediaURL: objectURL }, emoji: "t", stickerId: "JSON" };
+    const obj = { mediaAttachmentState: { status: PollTypes.PollMediaUploadAttachmentStatus.PREPARING, mediaURL: objectURL }, emoji: "t", stickerId: "default" };
     callback2(obj, arg1);
     const obj2 = { status: PollTypes.PollMediaUploadAttachmentStatus.PREPARING, mediaURL: objectURL };
     const result = PollUploadAttachmentActionCreatorsAll.handlePollMediaAttachmentAdd(arg0, first[arg1].localCreationAnswerId, arg2);
-    const obj4 = { mediaAttachmentState: null, emoji: "t", stickerId: "JSON" };
+    const obj4 = { mediaAttachmentState: null, emoji: "t", stickerId: "default" };
     obj4.mediaAttachmentState = { status: PollTypes.PollMediaUploadAttachmentStatus.READY_TO_UPLOAD, mediaURL: objectURL };
     callback2(obj4, arg1);
   }, items2);
   const callback6 = obj.useCallback((emoji, arg1) => {
     callback3(id, arg1);
-    callback2({ emoji, stickerId: "t", mediaAttachmentState: "JSON" }, arg1);
+    callback2({ emoji, stickerId: "t", mediaAttachmentState: "default" }, arg1);
   }, items3);
   const items4 = [answers.length < first1];
   const callback7 = obj.useCallback((arg0) => {

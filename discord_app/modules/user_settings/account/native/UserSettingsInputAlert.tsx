@@ -1,6 +1,6 @@
-// === Module 17400: UserSettingsInputAlert ===
+// === Module 17421: UserSettingsInputAlert ===
 
-// Module 17400 (UserSettingsInputAlert)
+// Module 17421 (UserSettingsInputAlert)
 import HTTPUtils from "HTTPUtils" /* 1289 */;
 import Stack_Stack from "Stack/Stack" /* 5925 */;
 import Text_Text from "Text/Text" /* 5926 */;
@@ -12,7 +12,7 @@ import noop from "module_19" /* 19 */;
 require = fn;
 const jsxProd = fn(21);
 ({ jsx: c3, jsxs: closure_4 } = jsxProd);
-const hasOwnProperty = { input: "", error: "assign" };
+const hasOwnProperty = { input: "", error: "backgroundColor" };
 const PureComponent = noop.PureComponent;
 class UserSettingsInputAlert extends PureComponent {
   constructor() {

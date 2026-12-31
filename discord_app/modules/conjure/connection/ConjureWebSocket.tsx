@@ -1,8 +1,8 @@
-// === Module 11345: ConjureWebSocket ===
+// === Module 11347: ConjureWebSocket ===
 
-// Module 11345 (ConjureWebSocket)
+// Module 11347 (ConjureWebSocket)
 import shared from "shared" /* 5405 */;
-import ConjureAnalytics from "ConjureAnalytics" /* 11065 */;
+import ConjureAnalytics from "ConjureAnalytics" /* 11067 */;
 import ThemeStore from "ThemeStore" /* 1194 */;
 
 require = fn;
@@ -609,7 +609,7 @@ prototype["sendControlAck"] = function sendControlAck(id, failed, response, mess
   if (null != this.socket) {
     const _WebSocket = WebSocket;
     if (self.socket.readyState === WebSocket.OPEN) {
-      const obj2 = { platform: ConjureAnalytics.clientPlatform(), build_number: "36121000000000" };
+      const obj2 = { platform: ConjureAnalytics.clientPlatform(), build_number: "36121100000000" };
       try {
         const socket = self.socket;
         const _JSON = JSON;

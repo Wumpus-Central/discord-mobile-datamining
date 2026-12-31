@@ -1,6 +1,6 @@
-// === Module 19674: useConjureProfileWidgetAction ===
+// === Module 19694: useConjureProfileWidgetAction ===
 
-// Module 19674 (useConjureProfileWidgetAction)
+// Module 19694 (useConjureProfileWidgetAction)
 import utils_FunctionUtils from "utils/FunctionUtils" /* 5490 */;
 import UserActionCreators from "UserActionCreators" /* 8051 */;
 import noop from "module_19" /* 19 */;
@@ -17,7 +17,7 @@ const result = size.fileFinishedImporting("modules/conjure/preview/useConjurePro
 
 export default function useConjureProfileWidgetAction(install_scope, arg1) {
   _require = install_scope;
-  let tmp2 = stateFromStores(11071)(install_scope);
+  let tmp2 = stateFromStores(11073)(install_scope);
   items = [AuthenticationStore];
   stateFromStores = require("initialize").useStateFromStores(items, () => id.getId());
   let tmp5 = arg1;

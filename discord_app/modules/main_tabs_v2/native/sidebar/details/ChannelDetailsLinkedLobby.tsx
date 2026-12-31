@@ -1,6 +1,6 @@
-// === Module 20125: ChannelDetailsLinkedLobby ===
+// === Module 20137: ChannelDetailsLinkedLobby ===
 
-// Module 20125 (ChannelDetailsLinkedLobby)
+// Module 20137 (ChannelDetailsLinkedLobby)
 import nativeDefault from "native" /* 575 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2198 */;
 import useGetOrFetchApplications from "useGetOrFetchApplications" /* 7841 */;

@@ -1,6 +1,6 @@
-// === Module 19481: useICYMIReloadHandler ===
+// === Module 19500: useICYMIReloadHandler ===
 
-// Module 19481 (useICYMIReloadHandler)
+// Module 19500 (useICYMIReloadHandler)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 
@@ -36,7 +36,7 @@ export function useICYMIReloadHandler(showDot) {
             const obj4 = { value, done: true };
             return obj4;
           } else {
-            const ICYMIAnalytics = tmp2(16949).ICYMIAnalytics;
+            const ICYMIAnalytics = tmp2(16970).ICYMIAnalytics;
             let str = "NoDotShown";
             if (tmp2) {
               str = "DotShown";

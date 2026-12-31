@@ -1,6 +1,6 @@
-// === Module 11375: showThreadBrowserModal ===
+// === Module 11569: showThreadBrowserModal ===
 
-// Module 11375 (showThreadBrowserModal)
+// Module 11569 (showThreadBrowserModal)
 import RootNavigationRef from "RootNavigationRef" /* 5544 */;
 import ThreadUtils from "ThreadUtils" /* 8486 */;
 import ChannelDetailsConstants from "ChannelDetailsConstants" /* 10882 */;

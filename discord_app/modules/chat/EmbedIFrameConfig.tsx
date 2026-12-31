@@ -1,6 +1,6 @@
-// === Module 15347: EmbedIFrameConfig ===
+// === Module 15373: EmbedIFrameConfig ===
 
-// Module 15347 (EmbedIFrameConfig)
+// Module 15373 (EmbedIFrameConfig)
 import Constants from "Constants" /* 1071 */;
 import URLUtilsDefault from "URLUtils" /* 1384 */;
 import size from "module_2" /* 2 */;

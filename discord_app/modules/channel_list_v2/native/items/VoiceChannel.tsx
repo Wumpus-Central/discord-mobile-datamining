@@ -1,11 +1,11 @@
-// === Module 19068: VoiceChannel ===
+// === Module 19087: VoiceChannel ===
 
-// Module 19068 (VoiceChannel)
+// Module 19087 (VoiceChannel)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import getChannelA11yLabelDefault from "getChannelA11yLabel" /* 9457 */;
 import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10879 */;
-import useEmbeddedAppsForChannelDefault from "useEmbeddedAppsForChannel" /* 13610 */;
+import useEmbeddedAppsForChannelDefault from "useEmbeddedAppsForChannel" /* 13705 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import CollapsedVoiceChannelStore from "CollapsedVoiceChannelStore" /* 9991 */;

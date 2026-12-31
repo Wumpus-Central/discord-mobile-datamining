@@ -1,18 +1,18 @@
-// === Module 17492: UseDataToCustomizeDiscordSetting ===
+// === Module 17513: UseDataToCustomizeDiscordSetting ===
 
-// Module 17492 (UseDataToCustomizeDiscordSetting)
+// Module 17513 (UseDataToCustomizeDiscordSetting)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1114 */;
 import AlertActionCreatorsDefault from "AlertActionCreators" /* 5833 */;
 import common_AlertDefault from "common/Alert" /* 5958 */;
-import useParentalControlSettings from "useParentalControlSettings" /* 17452 */;
-import ConsentActionCreators from "ConsentActionCreators" /* 17490 */;
-import showDataPrivacyRateLimitAlert from "showDataPrivacyRateLimitAlert" /* 17491 */;
+import useParentalControlSettings from "useParentalControlSettings" /* 17473 */;
+import ConsentActionCreators from "ConsentActionCreators" /* 17511 */;
+import showDataPrivacyRateLimitAlert from "showDataPrivacyRateLimitAlert" /* 17512 */;
 import ConsentStore from "ConsentStore" /* 6077 */;
 
 require = fn;
 const Consents = fn(1071).Consents;
-const SettingBuilders = fn(12411);
+const SettingBuilders = fn(12528);
 const toggle = SettingBuilders.createToggle({
   useTitle() {
     const intl = util.intl;

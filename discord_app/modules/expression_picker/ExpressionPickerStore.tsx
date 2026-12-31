@@ -1,6 +1,6 @@
-// === Module 19371: ExpressionPickerStore ===
+// === Module 19390: ExpressionPickerStore ===
 
-// Module 19371 (ExpressionPickerStore)
+// Module 19390 (ExpressionPickerStore)
 import ExpressionPickerConstants from "ExpressionPickerConstants" /* 1230 */;
 import uniqueIdDefault from "uniqueId" /* 5934 */;
 import identity_mod from "module_1261" /* 1261 */;
@@ -55,8 +55,8 @@ export function closeExpressionPicker(arg0, arg1, toggle) {
   if (!tmp2) {
     if (null !== state.activeView) {
       if (null != toggle) {
-        const result = state(11565).setExpressionPickerCloseReason(toggle);
-        const obj = state(11565);
+        const result = state(11732).setExpressionPickerCloseReason(toggle);
+        const obj = state(11732);
       }
       state(1266).batchUpdates(() => {
         const obj = { activeView: null, activeViewType: null, activeChannelId: null, showEmojiPacks: false, showSelectedEmojiPackId: "t", lastActiveView: activeView.activeView };
@@ -176,11 +176,11 @@ export function toggleExpressionPicker(activeView, activeViewType, activeChannel
 }
 export function setExpressionPickerView(activeView) {
   _require = activeView;
-  require("ReactBatchUpdates").batchUpdates(() => withEqualityFnResult.setState({ activeView, lastActiveView: withEqualityFnResult.getState().activeView, showEmojiPacks: false, showSelectedEmojiPackId: "assign" }));
+  require("ReactBatchUpdates").batchUpdates(() => withEqualityFnResult.setState({ activeView, lastActiveView: withEqualityFnResult.getState().activeView, showEmojiPacks: false, showSelectedEmojiPackId: "backgroundColor" }));
 }
 export function setShowEmojiPacks(showEmojiPacks) {
   _require = showEmojiPacks;
-  require("ReactBatchUpdates").batchUpdates(() => withEqualityFnResult.setState({ showEmojiPacks, showSelectedEmojiPackId: "isArray" }));
+  require("ReactBatchUpdates").batchUpdates(() => withEqualityFnResult.setState({ showEmojiPacks, showSelectedEmojiPackId: "DARK" }));
 }
 export function setSearchQuery(searchQuery) {
   _require = searchQuery;

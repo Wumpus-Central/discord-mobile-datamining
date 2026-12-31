@@ -1,6 +1,6 @@
-// === Module 16335: useCanShowConjureContextualEntryPoint ===
+// === Module 11356: useCanShowConjureContextualEntryPoint ===
 
-// Module 16335 (useCanShowConjureContextualEntryPoint)
+// Module 11356 (useCanShowConjureContextualEntryPoint)
 import ConjureGuildExperiment from "ConjureGuildExperiment" /* 5791 */;
 import size from "module_2" /* 2 */;
 

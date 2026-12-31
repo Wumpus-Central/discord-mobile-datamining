@@ -1,6 +1,6 @@
-// === Module 14377: FavoritesGuildAddChannelModal ===
+// === Module 14460: FavoritesGuildAddChannelModal ===
 
-// Module 14377 (FavoritesGuildAddChannelModal)
+// Module 14460 (FavoritesGuildAddChannelModal)
 import nativeDefault from "native" /* 575 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
@@ -24,7 +24,7 @@ export default function FavoritesGuildAddChannelModal(parentId) {
   dependencyMap = undefined;
   let height;
   const tmp = closure_11();
-  first(14379)(parentId.source);
+  first(14462)(parentId.source);
   [first, dependencyMap] = noop.useState([]);
   const callback = noop.useCallback((arg0) => {
     closure_2(arg0);
@@ -81,8 +81,8 @@ export default function FavoritesGuildAddChannelModal(parentId) {
             obj8.parentId = parentId;
             parentId(11000).addFavoriteChannels(obj8);
             const obj2 = parentId(11000);
-            const result = parentId(14376).closeFavoritesGuildAddChannelModal();
-            const obj4 = parentId(14376);
+            const result = parentId(14459).closeFavoritesGuildAddChannelModal();
+            const obj4 = parentId(14459);
           } else {
             const intl = parentId(1114).intl;
             parentId(6116).presentError(intl.string(parentId(1114).t.R0RpRX));
@@ -107,10 +107,10 @@ export default function FavoritesGuildAddChannelModal(parentId) {
   };
   let obj2 = { title: null, onClose: null };
   const tmp2 = first;
-  const tmp4 = first(14378)();
+  const tmp4 = first(14461)();
   let intl = parentId(1114).intl;
   obj2.title = intl.string(first(4077).Rp35U1);
-  obj2.onClose = parentId(14376).closeFavoritesGuildAddChannelModal;
+  obj2.onClose = parentId(14459).closeFavoritesGuildAddChannelModal;
   const items2 = [closure_9(first(9282), obj2), ];
   let obj3 = { style: tmp.container, children: null };
   const items3 = [closure_9(first(10818), { absolute: true }), , ];
@@ -122,12 +122,12 @@ export default function FavoritesGuildAddChannelModal(parentId) {
   }
   obj4.insetEnd = num;
   obj4.disableSelection = first.length >= closure_7;
-  items3[1] = closure_9(first(14380), obj4);
+  items3[1] = closure_9(first(14463), obj4);
   let obj5 = { isVisible: first.length > 0, floatingBackgroundColor: tmp.container.backgroundColor, text: null, onPress: null };
-  const tmp14 = first(14380);
-  obj5.text = parentId(14392).getFavoritesAddButtonLabel(first.length);
+  const tmp14 = first(14463);
+  obj5.text = parentId(14475).getFavoritesAddButtonLabel(first.length);
   obj5.onPress = callback1;
-  items3[2] = closure_9(parentId(14390).ModalFloatingAction, obj5);
+  items3[2] = closure_9(parentId(14473).ModalFloatingAction, obj5);
   obj3.children = items3;
   items2[1] = closure_10(View, obj3);
   obj.children = items2;

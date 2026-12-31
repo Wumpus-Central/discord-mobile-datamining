@@ -1,6 +1,6 @@
-// === Module 13488: CheckpointGameTimeStatsScreen ===
+// === Module 13591: CheckpointGameTimeStatsScreen ===
 
-// Module 13488 (CheckpointGameTimeStatsScreen)
+// Module 13591 (CheckpointGameTimeStatsScreen)
 import _mod17 from "module_17" /* 17 */;
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
@@ -9,17 +9,17 @@ import _modDef3715 from "module_3715" /* 3715 */;
 import CheckpointConstants from "CheckpointConstants" /* 6339 */;
 import CheckpointStatsUtils from "CheckpointStatsUtils" /* 6710 */;
 import CalendarIcon from "CalendarIcon" /* 9473 */;
-import CheckpointScreenDefault from "CheckpointScreen" /* 13438 */;
-import CheckpointTextDefault from "CheckpointText" /* 13440 */;
-import CheckpointApngPlayerDefault from "CheckpointApngPlayer" /* 13442 */;
-import useIsCheckpointWide from "useIsCheckpointWide" /* 13448 */;
-import CheckpointGlobalStatNumberDefault from "CheckpointGlobalStatNumber" /* 13467 */;
-import CheckpointCountUpStatNumberDefault from "CheckpointCountUpStatNumber" /* 13468 */;
-import CheckpointNumberUtils from "CheckpointNumberUtils" /* 13469 */;
-import CheckpointEmphasisDefault from "CheckpointEmphasis" /* 13470 */;
-import _modDef13489 from "module_13489" /* 13489 */;
-import _modDef13490 from "module_13490" /* 13490 */;
-import CheckpointStore from "CheckpointStore" /* 13205 */;
+import CheckpointScreenDefault from "CheckpointScreen" /* 13541 */;
+import CheckpointTextDefault from "CheckpointText" /* 13543 */;
+import CheckpointApngPlayerDefault from "CheckpointApngPlayer" /* 13545 */;
+import useIsCheckpointWide from "useIsCheckpointWide" /* 13551 */;
+import CheckpointGlobalStatNumberDefault from "CheckpointGlobalStatNumber" /* 13570 */;
+import CheckpointCountUpStatNumberDefault from "CheckpointCountUpStatNumber" /* 13571 */;
+import CheckpointNumberUtils from "CheckpointNumberUtils" /* 13572 */;
+import CheckpointEmphasisDefault from "CheckpointEmphasis" /* 13573 */;
+import _modDef13592 from "module_13592" /* 13592 */;
+import _modDef13593 from "module_13593" /* 13593 */;
+import CheckpointStore from "CheckpointStore" /* 13308 */;
 import jsxProd from "jsxProd" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
@@ -107,8 +107,8 @@ export default function CheckpointGameTimeStatsScreen() {
   const tmp5Result = CheckpointStatsUtils;
   const obj7 = { animatedUri: null, staticUri: null, style: null };
   const tmp2Result5 = CheckpointScreenDefault;
-  obj7.animatedUri = _modDef13489;
-  obj7.staticUri = _modDef13490;
+  obj7.animatedUri = _modDef13592;
+  obj7.staticUri = _modDef13593;
   const items2 = [tmp.image, ];
   let wideImage = tmp4;
   if (tmp4) {

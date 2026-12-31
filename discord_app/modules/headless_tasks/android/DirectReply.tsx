@@ -1,6 +1,6 @@
-// === Module 21576: DirectReply ===
+// === Module 21583: DirectReply ===
 
-// Module 21576 (DirectReply)
+// Module 21583 (DirectReply)
 import LoggerDefault from "Logger" /* 3 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 

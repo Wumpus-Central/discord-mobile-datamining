@@ -1,6 +1,6 @@
-// === Module 19939: ConjurePerfTraceRounding ===
+// === Module 19951: ConjurePerfTraceRounding ===
 
-// Module 19939 (ConjurePerfTraceRounding)
+// Module 19951 (ConjurePerfTraceRounding)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/debug/perf_trace/ConjurePerfTraceRounding.tsx");

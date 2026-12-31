@@ -1,22 +1,25 @@
-// === Module 20476: ConjureAppPictureInPicture ===
+// === Module 20483: ConjureAppPictureInPicture ===
 
-// Module 20476 (ConjureAppPictureInPicture)
+// Module 20483 (ConjureAppPictureInPicture)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import _mod1715 from "module_1715" /* 1715 */;
 import _modDef4499 from "module_4499" /* 4499 */;
+import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5581 */;
+import getChannelIdForEmbeddedSurfaceDefault from "getChannelIdForEmbeddedSurface" /* 5588 */;
 import GuildIconDefault from "GuildIcon" /* 6874 */;
 import LegacyBaseButton from "LegacyBaseButton" /* 7190 */;
 import getGuildIdForEmbeddedSurfaceDefault from "getGuildIdForEmbeddedSurface" /* 7969 */;
 import useAccessibilityPressDefault from "useAccessibilityPress" /* 9437 */;
-import conjureBackgroundFrames from "conjureBackgroundFrames" /* 12196 */;
-import conjureFrameSound from "conjureFrameSound" /* 12200 */;
-import getConjureAppSoundButton from "getConjureAppSoundButton" /* 12201 */;
-import XSmallBoldIcon from "XSmallBoldIcon" /* 12365 */;
-import FrameRenderTargetDefault from "FrameRenderTarget" /* 12946 */;
-import conjureAppPictureInPictureLayout from "conjureAppPictureInPictureLayout" /* 20474 */;
-import conjureAppPictureInPictureActions2 from "conjureAppPictureInPictureActions" /* 20477 */;
+import conjureBackgroundFrames from "conjureBackgroundFrames" /* 12310 */;
+import AppChannelTransition from "AppChannelTransition" /* 12314 */;
+import conjureAppPictureInPictureLayout from "conjureAppPictureInPictureLayout" /* 12315 */;
+import conjureFrameSound from "conjureFrameSound" /* 12320 */;
+import getConjureAppSoundButton from "getConjureAppSoundButton" /* 12321 */;
+import XSmallBoldIcon from "XSmallBoldIcon" /* 12482 */;
+import FrameRenderTargetDefault from "FrameRenderTarget" /* 13057 */;
+import conjureAppPictureInPictureActions2 from "conjureAppPictureInPictureActions" /* 20484 */;
 import noop from "module_19" /* 19 */;
 import FramesStore from "FramesStore" /* 5579 */;
 import GuildStore from "GuildStore" /* 5262 */;
@@ -79,7 +82,6 @@ function BadgeButton(arg0) {
     const Gesture = LegacyBaseButton.Gesture;
     const TapResult = Gesture.Tap();
     const runOnJSResult = Gesture.Tap().runOnJS(true);
-    const maxDurationResult = Gesture.Tap().runOnJS(true).maxDuration(10000);
     items = [closure_20, c1];
     c0 = undefined;
     [tmp2, tmp3] = items;
@@ -93,7 +95,7 @@ function BadgeButton(arg0) {
     ConjureAppPictureInPictureTsx2.__closure = items1;
     ConjureAppPictureInPictureTsx2.__workletHash = 4904964564806;
     ConjureAppPictureInPictureTsx2.__initData = tmp2;
-    const maxDistanceResult = Gesture.Tap().runOnJS(true).maxDuration(10000).maxDistance(MIN_PAN_GESTURE_MOVE);
+    const maxDistanceResult = Gesture.Tap().runOnJS(true).maxDistance(MIN_PAN_GESTURE_MOVE);
     const tmp = c1;
     const items2 = [closure_21, tmp, c0];
     c0 = undefined;
@@ -113,7 +115,7 @@ function BadgeButton(arg0) {
     ConjureAppPictureInPictureTsx3.__closure = items3;
     ConjureAppPictureInPictureTsx3.__workletHash = 10360025582443;
     ConjureAppPictureInPictureTsx3.__initData = tmp4;
-    return Gesture.Tap().runOnJS(true).maxDuration(10000).maxDistance(MIN_PAN_GESTURE_MOVE).onBegin(ConjureAppPictureInPictureTsx2).onFinalize(ConjureAppPictureInPictureTsx3);
+    return Gesture.Tap().runOnJS(true).maxDistance(MIN_PAN_GESTURE_MOVE).onBegin(ConjureAppPictureInPictureTsx2).onFinalize(ConjureAppPictureInPictureTsx3);
   }, items2);
   const obj3 = { gesture: memo, children: null };
   const obj4 = { style: null, accessible: true, accessibilityRole: "button", accessibilityLabel };
@@ -172,7 +174,7 @@ const View = fn(17).View;
 let ThemeTypes = fn(1071).ThemeTypes;
 const FramesConstants = fn(5580);
 ({ asLaunched: closure_8, FrameLayoutModes } = FramesConstants);
-const MIN_PAN_GESTURE_MOVE = fn(12137).MIN_PAN_GESTURE_MOVE;
+const MIN_PAN_GESTURE_MOVE = fn(12252).MIN_PAN_GESTURE_MOVE;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
 let DeviceUtils = fn(5355);
@@ -185,7 +187,7 @@ let closure_13 = { mass: 0.25, damping: 40, stiffness: 300, overshootClamping: t
 let closure_14 = { mass: 0.4, damping: 22, stiffness: 220 };
 let obj = { size: "xs", color: nativeDefault.colors.ICON_STRONG };
 const sum = nativeDefault.space.PX_24 + 2 * nativeDefault.space.PX_6;
-let presentation = { layoutMode: FrameLayoutModes.PIP, portraitSafeAreasConfig: fn(20330).DEFAULT_PORTRAIT_LETTERBOX_CONFIG };
+let presentation = { layoutMode: FrameLayoutModes.PIP, portraitSafeAreasConfig: fn(20342).DEFAULT_PORTRAIT_LETTERBOX_CONFIG };
 const createStyles = fn(5398);
 let obj3 = { window: null, content: null, mask: null, card: null, badge: null, badgeButton: null, soundButton: null, closeButton: null };
 const rect = { position: "absolute", top: 0, left: 0, borderRadius: nativeDefault.radii.lg, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST };
@@ -224,15 +226,16 @@ export default noop.memo(function ConjureAppPictureInPicture(frameId) {
   _require = frameId;
   const stackOffset = frameId.stackOffset;
   importDefault = stackOffset;
-  ({ size, windowWidth, windowHeight, safeArea, avoidance } = frameId);
-  dependencyMap = avoidance;
+  size = frameId.size;
+  dependencyMap = size;
+  ({ windowWidth, windowHeight, safeArea, avoidance } = frameId);
+  safeArea = avoidance;
   const closeTargetCenter = frameId.closeTargetCenter;
-  safeArea = closeTargetCenter;
+  c4 = closeTargetCenter;
   const closeTargetShown = frameId.closeTargetShown;
-  c4 = closeTargetShown;
+  c5 = closeTargetShown;
   const closeTargetHovered = frameId.closeTargetHovered;
-  c5 = closeTargetHovered;
-  ThemeTypes = undefined;
+  c6 = closeTargetHovered;
   c8 = undefined;
   c9 = undefined;
   c10 = undefined;
@@ -243,13 +246,15 @@ export default noop.memo(function ConjureAppPictureInPicture(frameId) {
   c15 = undefined;
   let presentation;
   c17 = undefined;
+  let callback2;
+  let callback4;
   let callback5;
   let memo1;
   let tmp = c17();
   items = [c5];
   let items1 = [frameId];
   const stateFromStores = require("initialize").useStateFromStores(items, () => React5(FramesStore.getFrame(c0)), items1);
-  c6 = stateFromStores;
+  ThemeTypes = stateFromStores;
   obj = require("initialize");
   let applicationId;
   if (stateFromStores != null) {
@@ -263,10 +268,10 @@ export default noop.memo(function ConjureAppPictureInPicture(frameId) {
   if (str == null) {
     str = "";
   }
-  ThemeTypes = str;
+  c8 = str;
   let obj2 = require("useGetOrFetchApplications");
   const tmp7 = 2 === require("EmbeddedAppShimExperiment").useEmbeddedAppShimVersion(require("conjureAppPictureInPictureActions").CONJURE_APP_PICTURE_IN_PICTURE_LOCATION);
-  c8 = tmp7;
+  c9 = tmp7;
   let items2 = [closure_25, require("conjureAppPictureInPictureLayout").getPictureInPictureBounds, windowWidth, windowHeight, safeArea, size];
   _require = undefined;
   importDefault = undefined;
@@ -286,51 +291,89 @@ export default noop.memo(function ConjureAppPictureInPicture(frameId) {
   ConjureAppPictureInPictureTsx4.__initData = tmp8;
   let items4 = [windowWidth, windowHeight, safeArea, size];
   const callback = safeArea.useCallback(ConjureAppPictureInPictureTsx4, items4);
-  c9 = callback;
+  c10 = callback;
   const tmp2Result = require("EmbeddedAppShimExperiment");
   const tmp2Result9 = require("module_1662");
   const sharedValue = tmp2Result9.useSharedValue(require("conjureAppPictureInPictureLayout").getStackedPosition(stackOffset, callback(avoidance.get())));
-  c10 = sharedValue;
+  height = sharedValue;
   const tmp2Result10 = require("conjureAppPictureInPictureLayout");
   const sharedValue1 = require("module_1662").useSharedValue(sharedValue.get());
-  height = sharedValue1;
+  c12 = sharedValue1;
   const tmp2Result11 = require("module_1662");
   const sharedValue2 = require("module_1662").useSharedValue(false);
-  c12 = sharedValue2;
+  c13 = sharedValue2;
+  let tmp17 = null;
+  if (null != stateFromStores) {
+    tmp17 = null;
+    if (stateFromStores.surface.type === tmp2(5581).EmbeddedSurfaceType.APP_CHANNEL) {
+      tmp17 = getChannelIdForEmbeddedSurfaceDefault(stateFromStores.surface);
+    }
+  }
+  c14 = tmp17;
   let items5 = [avoidance, callback, stackOffset, sharedValue2, sharedValue];
   const effect = obj4.useEffect(() => {
     if (!_undefined6.get()) {
-      const result = _undefined5.set(conjureAppPictureInPictureLayout.getStackedPosition(c1, width(windowHeight.get())));
+      const result = height.set(conjureAppPictureInPictureLayout.getStackedPosition(c1, _undefined5(safeArea.get())));
     }
   }, items5);
+  let items6 = [tmp17, avoidance, callback, sharedValue, , ];
+  ({ height: arr7[4], width: arr7[5] } = size);
+  const effect1 = obj4.useEffect(() => {
+    if (null != c14) {
+      function getLiveRect() {
+        value = height.get();
+        const point = getLiveRect(styles[28]).clampToBounds(value, _undefined5(safeArea.get()));
+        size = { x: point.x, y: point.y, width: styles.width, height: styles.height };
+        return size;
+      }
+      let result = _undefined(windowHeight[31]).registerAppChannelPipRect(tmp, getLiveRect);
+      return () => {
+        const result = AppChannelTransition.unregisterAppChannelPipRect(c14, getLiveRect);
+      };
+    }
+  }, items6);
   const tmp2Result12 = require("module_1662");
   const sharedValue3 = require("module_1662").useSharedValue(false);
-  c13 = sharedValue3;
+  c15 = sharedValue3;
   const tmp2Result13 = require("module_1662");
   const sharedValue4 = require("module_1662").useSharedValue(false);
-  c14 = sharedValue4;
+  presentation = sharedValue4;
   const tmp2Result14 = require("module_1662");
   const sharedValue5 = require("module_1662").useSharedValue(false);
-  let items6 = [frameId];
+  let items7 = [avoidance, frameId, callback, sharedValue, , ];
+  ({ height: arr8[4], width: arr8[5] } = size);
   const callback1 = obj4.useCallback(() => {
     const tmp = React5(FramesStore.getFrame(c0));
     if (null != tmp) {
-      const result = conjureBackgroundFrames.returnToConjureFrameSurface(tmp);
+      if (tmp.surface.type === EmbeddedSurfaceType.EmbeddedSurfaceType.APP_CHANNEL) {
+        const tmp6 = getChannelIdForEmbeddedSurfaceDefault(tmp.surface);
+        if (null != tmp6) {
+          value = height.get();
+          const tmp3Result = conjureAppPictureInPictureLayout;
+          const clampToBoundsResult = conjureAppPictureInPictureLayout.clampToBounds(value, _undefined5(safeArea.get()));
+          size = { x: null, y: null, width: null, height: null };
+          ({ x: obj4.x, y: obj4.y } = clampToBoundsResult);
+          ({ width: obj4.width, height: obj4.height } = c2);
+          const result = AppChannelTransition.setAppChannelTransitionOrigin(tmp6, size, "pip");
+          const tmp3Result3 = AppChannelTransition;
+        }
+      }
+      const result1 = conjureBackgroundFrames.returnToConjureFrameSurface(tmp);
+      const tmp3Result4 = conjureBackgroundFrames;
     }
-  }, items6);
-  c15 = callback1;
-  let items7 = [frameId, str];
-  const callback2 = obj4.useCallback(() => conjureAppPictureInPictureActions2.showConjureAppPictureInPictureActions(c0, c7), items7);
-  presentation = callback2;
-  let items8 = [frameId];
+  }, items7);
+  c17 = callback1;
+  let items8 = [frameId, str];
+  callback2 = obj4.useCallback(() => conjureAppPictureInPictureActions2.showConjureAppPictureInPictureActions(c0, c8), items8);
+  let items9 = [frameId];
   const callback3 = obj4.useCallback(() => {
-    const timerId = setTimeout(() => c1(c2[30])(_undefined), 180);
-  }, items8);
-  let items9 = [closure_26, sharedValue5, require("module_1715").scheduleOnRN, callback3];
+    const timerId = setTimeout(() => c1(c2[33])(_undefined), 180);
+  }, items9);
+  const items10 = [closure_26, sharedValue5, require("module_1715").scheduleOnRN, callback3];
   _require = undefined;
   importDefault = undefined;
   dependencyMap = undefined;
-  [tmp24, tmp25, tmp26, tmp27] = items9;
+  [tmp27, tmp28, tmp29, tmp30] = items10;
   class ConjureAppPictureInPictureTsx5 {
     constructor() {
       result = closure_0.set(true);
@@ -338,19 +381,19 @@ export default noop.memo(function ConjureAppPictureInPicture(frameId) {
       return;
     }
   }
-  const items10 = [tmp25, tmp26, tmp27];
-  ConjureAppPictureInPictureTsx5.__closure = items10;
+  const items11 = [tmp28, tmp29, tmp30];
+  ConjureAppPictureInPictureTsx5.__closure = items11;
   ConjureAppPictureInPictureTsx5.__workletHash = 6488143319835;
-  ConjureAppPictureInPictureTsx5.__initData = tmp24;
-  const items11 = [sharedValue5, callback3];
-  const callback4 = obj4.useCallback(ConjureAppPictureInPictureTsx5, items11);
-  callback5 = obj4.useCallback(() => _undefined(windowHeight[32]).triggerHapticFeedback(_undefined(windowHeight[32]).HapticFeedbackTypes.IMPACT_MEDIUM), []);
-  const items12 = [avoidance, callback4, sharedValue1, sharedValue3, callback, callback5, sharedValue2, callback1, sharedValue4, sharedValue, callback2, closeTargetCenter, closeTargetHovered, closeTargetShown];
+  ConjureAppPictureInPictureTsx5.__initData = tmp27;
+  const items12 = [sharedValue5, callback3];
+  callback4 = obj4.useCallback(ConjureAppPictureInPictureTsx5, items12);
+  callback5 = obj4.useCallback(() => _undefined(windowHeight[35]).triggerHapticFeedback(_undefined(windowHeight[35]).HapticFeedbackTypes.IMPACT_MEDIUM), []);
+  const items13 = [avoidance, callback4, sharedValue1, sharedValue3, callback, callback5, sharedValue2, callback1, sharedValue4, sharedValue, callback2, closeTargetCenter, closeTargetHovered, closeTargetShown];
   const memo = obj4.useMemo(() => {
     const Gesture = LegacyBaseButton.Gesture;
     const PanResult = Gesture.Pan();
     const maxPointersResult = Gesture.Pan().maxPointers(1);
-    items = [closure_27, c12, c11, conjureAppPictureInPictureLayout.clampToBounds, c10, c9, c2, c13, c4];
+    items = [closure_27, c13, c12, conjureAppPictureInPictureLayout.clampToBounds, c11, c10, c3, c15, c5];
     c0 = undefined;
     c1 = undefined;
     c2 = undefined;
@@ -375,9 +418,9 @@ export default noop.memo(function ConjureAppPictureInPicture(frameId) {
     ConjureAppPictureInPictureTsx6.__workletHash = 8281085916212;
     ConjureAppPictureInPictureTsx6.__initData = tmp9;
     const minDistanceResult = Gesture.Pan().maxPointers(1).minDistance(MIN_PAN_GESTURE_MOVE);
-    const tmp6 = c2;
-    const tmp8 = c4;
-    const items2 = [closure_28, c11, c10, conjureAppPictureInPictureLayout.isOverCloseTarget, c3, c14, c5, _mod1715.scheduleOnRN, callback5];
+    const tmp6 = c3;
+    const tmp8 = c5;
+    const items2 = [closure_28, c12, c11, conjureAppPictureInPictureLayout.isOverCloseTarget, c4, c16, c6, _mod1715.scheduleOnRN, callback5];
     c0 = undefined;
     c1 = undefined;
     c2 = undefined;
@@ -413,8 +456,8 @@ export default noop.memo(function ConjureAppPictureInPicture(frameId) {
     ConjureAppPictureInPictureTsx7.__workletHash = 1820802032611;
     ConjureAppPictureInPictureTsx7.__initData = tmp20;
     const onStartResult = Gesture.Pan().maxPointers(1).minDistance(MIN_PAN_GESTURE_MOVE).onStart(ConjureAppPictureInPictureTsx6);
-    const tmp19 = c5;
-    const items4 = [closure_29, c14, c17, c10, conjureAppPictureInPictureLayout.getSnappedPosition, c9, tmp6];
+    const tmp19 = c6;
+    const items4 = [closure_29, c16, callback4, c11, conjureAppPictureInPictureLayout.getSnappedPosition, c10, tmp6];
     c0 = undefined;
     c1 = undefined;
     c2 = undefined;
@@ -446,7 +489,7 @@ export default noop.memo(function ConjureAppPictureInPicture(frameId) {
     ConjureAppPictureInPictureTsx8.__workletHash = 2102313652243;
     ConjureAppPictureInPictureTsx8.__initData = tmp29;
     const onUpdateResult = Gesture.Pan().maxPointers(1).minDistance(MIN_PAN_GESTURE_MOVE).onStart(ConjureAppPictureInPictureTsx6).onUpdate(ConjureAppPictureInPictureTsx7);
-    const items6 = [closure_30, c13, c14, tmp8, tmp19];
+    const items6 = [closure_30, c15, c16, tmp8, tmp19];
     c0 = undefined;
     c1 = undefined;
     c2 = undefined;
@@ -472,9 +515,9 @@ export default noop.memo(function ConjureAppPictureInPicture(frameId) {
     const runOnJSResult = Gesture2.LongPress().runOnJS(true);
     const minDurationResult = Gesture2.LongPress().runOnJS(true).minDuration(400);
     const Gesture3 = LegacyBaseButton.Gesture;
-    const onStartResult1 = Gesture2.LongPress().runOnJS(true).minDuration(400).onStart(c16);
+    const onStartResult1 = Gesture2.LongPress().runOnJS(true).minDuration(400).onStart(callback2);
     const TapResult = Gesture3.Tap();
-    const items8 = [closure_31, c15];
+    const items8 = [closure_31, c17];
     c0 = undefined;
     [tmp43, tmp44] = items8;
     class ConjureAppPictureInPictureTsx10 {
@@ -493,11 +536,11 @@ export default noop.memo(function ConjureAppPictureInPicture(frameId) {
     const runOnJSResult1 = Gesture3.Tap().runOnJS(true);
     const Gesture4 = LegacyBaseButton.Gesture;
     return Gesture4.Race(onFinalizeResult, onStartResult1, Gesture3.Tap().runOnJS(true).onEnd(ConjureAppPictureInPictureTsx10));
-  }, items12);
+  }, items13);
   ({ width, height } = size);
   ({ x, y } = closeTargetCenter);
   const tmp2Result15 = require("module_1662");
-  const items13 = [closure_32, sharedValue3, sharedValue4, sharedValue5, sharedValue, require("conjureAppPictureInPictureLayout").clampToBounds, callback, avoidance, 1.05, x, width, y, height, 0.4, c13, c14, require("timing/timing").withTiming, 180, require("spring/spring").withSpring];
+  const items14 = [closure_32, sharedValue3, sharedValue4, sharedValue5, sharedValue, require("conjureAppPictureInPictureLayout").clampToBounds, callback, avoidance, 1.05, x, width, y, height, 0.4, c13, c14, require("timing/timing").withTiming, 180, require("spring/spring").withSpring];
   _require = undefined;
   importDefault = undefined;
   dependencyMap = undefined;
@@ -516,7 +559,7 @@ export default noop.memo(function ConjureAppPictureInPicture(frameId) {
   c15 = undefined;
   presentation = undefined;
   c17 = undefined;
-  [tmp31, tmp32, tmp33, tmp34, tmp35, tmp36, tmp37, tmp38, tmp39, tmp40, tmp41, tmp42, tmp43, tmp44, tmp45, tmp46, tmp47, tmp48, tmp49] = items13;
+  [tmp34, tmp35, tmp36, tmp37, tmp38, tmp39, tmp40, tmp41, tmp42, tmp43, tmp44, tmp45, tmp46, tmp47, tmp48, tmp49, tmp50, tmp51, tmp52] = items14;
   class ConjureAppPictureInPictureTsx11 {
     constructor() {
       value = closure_0.get();
@@ -596,15 +639,15 @@ export default noop.memo(function ConjureAppPictureInPicture(frameId) {
       return;
     }
   }
-  const items14 = [tmp32, tmp33, tmp34, tmp35, tmp36, tmp37, tmp38, tmp39, tmp40, tmp41, tmp42, tmp43, tmp44, tmp45, tmp46, tmp47, tmp48, tmp49];
-  ConjureAppPictureInPictureTsx11.__closure = items14;
+  const items15 = [tmp35, tmp36, tmp37, tmp38, tmp39, tmp40, tmp41, tmp42, tmp43, tmp44, tmp45, tmp46, tmp47, tmp48, tmp49, tmp50, tmp51, tmp52];
+  ConjureAppPictureInPictureTsx11.__closure = items15;
   ConjureAppPictureInPictureTsx11.__workletHash = 15844268533119;
-  ConjureAppPictureInPictureTsx11.__initData = tmp31;
-  const items15 = [stateFromStores, str, tmp7];
+  ConjureAppPictureInPictureTsx11.__initData = tmp34;
+  const items16 = [stateFromStores, str, tmp7];
   const animatedStyle = require("module_1662").useAnimatedStyle(ConjureAppPictureInPictureTsx11);
   memo1 = obj4.useMemo(() => {
-    if (null != c6) {
-      const conjureAppPictureInPictureActions = conjureAppPictureInPictureActions2.getConjureAppPictureInPictureActions(tmp, c7, c8);
+    if (null != c7) {
+      const conjureAppPictureInPictureActions = conjureAppPictureInPictureActions2.getConjureAppPictureInPictureActions(tmp, c8, c9);
       let mapped = conjureAppPictureInPictureActions.map((label, index) => {
         let str = "activate";
         if (0 !== index) {
@@ -617,14 +660,14 @@ export default noop.memo(function ConjureAppPictureInPicture(frameId) {
       mapped = [];
     }
     return mapped;
-  }, items15);
+  }, items16);
   [][0] = memo1;
-  let tmp53Result2 = null;
+  let tmp56Result2 = null;
   if (null != stateFromStores) {
     let obj3 = { theme: ThemeTypes.DARK, children: null };
     const obj5 = { style: null, children: null };
-    const items16 = [tmp.window, animatedStyle];
-    obj5.style = items16;
+    const items17 = [tmp.window, animatedStyle];
+    obj5.style = items17;
     const obj6 = { gesture: memo, children: null };
     const obj7 = { style: tmp.content, accessible: true, accessibilityRole: "button", accessibilityLabel: null, accessibilityHint: null, accessibilityActions: null, onAccessibilityAction: null, children: null };
     const intl = tmp2(1114).intl;
@@ -633,27 +676,27 @@ export default noop.memo(function ConjureAppPictureInPicture(frameId) {
     const intl2 = tmp2(1114).intl;
     obj7.accessibilityHint = intl2.string(tmp2(1114).t.X2x0MF);
     obj7.accessibilityActions = memo1.map((name) => ({ name: name.name, label: name.label }));
-    obj7.onAccessibilityAction = tmp51;
+    obj7.onAccessibilityAction = tmp54;
     const obj9 = { style: tmp.mask, pointerEvents: "none", accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants", children: null };
-    const obj10 = { frameId, level: tmp2(12194).FrameStackLevel.AboveAppContent, presentation };
-    const items17 = [c10(FrameRenderTargetDefault, obj10), ];
-    let tmp53Result = null;
+    const obj10 = { frameId, level: tmp2(12308).FrameStackLevel.AboveAppContent, presentation };
+    const items18 = [c10(FrameRenderTargetDefault, obj10), ];
+    let tmp56Result = null;
     if (c12) {
       const obj11 = { frame: stateFromStores, appName: str };
-      tmp53Result = tmp53(callback5, obj11);
+      tmp56Result = tmp56(callback2, obj11);
     }
-    items17[1] = tmp53Result;
-    obj9.children = items17;
+    items18[1] = tmp56Result;
+    obj9.children = items18;
     obj7.children = height(c4, obj9);
     obj6.children = c10(c4, obj7);
-    const items18 = [c10(tmp2(7190).GestureDetector, obj6), , ];
+    const items19 = [c10(tmp2(7190).GestureDetector, obj6), , ];
     const obj12 = { frame: stateFromStores, canMute: tmp7 };
-    items18[1] = c10(SoundBadge, obj12);
+    items19[1] = c10(SoundBadge, obj12);
     const obj13 = { onPress: callback4 };
-    items18[2] = c10(CloseButton, obj13);
-    obj5.children = items18;
+    items19[2] = c10(CloseButton, obj13);
+    obj5.children = items19;
     obj3.children = height(_modDef1662.View, obj5);
-    tmp53Result2 = tmp53(tmp2(5431).ThemeContextProvider, obj3);
+    tmp56Result2 = tmp56(tmp2(5431).ThemeContextProvider, obj3);
   }
-  return tmp53Result2;
+  return tmp56Result2;
 });

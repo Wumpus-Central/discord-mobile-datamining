@@ -1,6 +1,6 @@
-// === Module 11326: conjureDefaultAppIcon ===
+// === Module 11328: conjureDefaultAppIcon ===
 
-// Module 11326 (conjureDefaultAppIcon)
+// Module 11328 (conjureDefaultAppIcon)
 import _modDef671 from "module_671" /* 671 */;
 import ColorUtils from "ColorUtils" /* 5395 */;
 import GuildProfileConstants from "GuildProfileConstants" /* 9580 */;

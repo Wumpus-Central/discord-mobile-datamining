@@ -1,6 +1,6 @@
-// === Module 15225: StartEventPlatformUtils ===
+// === Module 15251: StartEventPlatformUtils ===
 
-// Module 15225 (StartEventPlatformUtils)
+// Module 15251 (StartEventPlatformUtils)
 import _modDef38 from "module_38" /* 38 */;
 import router_utils from "router_utils" /* 1100 */;
 import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6240 */;

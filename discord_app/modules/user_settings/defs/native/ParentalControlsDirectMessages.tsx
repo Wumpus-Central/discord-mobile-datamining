@@ -1,14 +1,14 @@
-// === Module 18703: ParentalControlsDirectMessages ===
+// === Module 18722: ParentalControlsDirectMessages ===
 
-// Module 18703 (ParentalControlsDirectMessages)
+// Module 18722 (ParentalControlsDirectMessages)
 import util from "util" /* 1114 */;
-import useParentalControlSettings from "useParentalControlSettings" /* 17452 */;
-import ParentalControlledUserSettings from "ParentalControlledUserSettings" /* 17453 */;
-import FamilyCenterSaveErrorUtils from "FamilyCenterSaveErrorUtils" /* 17457 */;
+import useParentalControlSettings from "useParentalControlSettings" /* 17473 */;
+import ParentalControlledUserSettings from "ParentalControlledUserSettings" /* 17474 */;
+import FamilyCenterSaveErrorUtils from "FamilyCenterSaveErrorUtils" /* 17478 */;
 import FamilyCenterStore from "FamilyCenterStore" /* 8516 */;
 
 require = fn;
-const SettingBuilders = fn(12411);
+const SettingBuilders = fn(12528);
 const toggle = SettingBuilders.createToggle({
   useTitle() {
     const intl = util.intl;

@@ -1,6 +1,6 @@
-// === Module 18826: isJankScreenReportingEnabled ===
+// === Module 18845: isJankScreenReportingEnabled ===
 
-// Module 18826 (isJankScreenReportingEnabled)
+// Module 18845 (isJankScreenReportingEnabled)
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import libdiscoreExperiments from "libdiscoreExperiments" /* 5274 */;
 import DeviceUtils from "DeviceUtils" /* 5355 */;

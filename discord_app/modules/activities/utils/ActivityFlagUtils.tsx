@@ -1,6 +1,6 @@
-// === Module 12828: ActivityFlagUtils ===
+// === Module 12940: ActivityFlagUtils ===
 
-// Module 12828 (ActivityFlagUtils)
+// Module 12940 (ActivityFlagUtils)
 import Storage2 from "Storage" /* 510 */;
 import FlagUtils from "FlagUtils" /* 1410 */;
 import UserSettings from "UserSettings" /* 5226 */;

@@ -1,6 +1,6 @@
-// === Module 12523: NewMessageUserList ===
+// === Module 12639: NewMessageUserList ===
 
-// Module 12523 (NewMessageUserList)
+// Module 12639 (NewMessageUserList)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import UserUtilsDefault from "UserUtils" /* 5599 */;

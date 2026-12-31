@@ -1,6 +1,6 @@
-// === Module 15411: ProductDetailsActionSheetPurchaseSection ===
+// === Module 15437: ProductDetailsActionSheetPurchaseSection ===
 
-// Module 15411 (ProductDetailsActionSheetPurchaseSection)
+// Module 15437 (ProductDetailsActionSheetPurchaseSection)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import SentryUtilsDefault from "SentryUtils" /* 1245 */;
@@ -14,7 +14,7 @@ import ModalActionCreatorsDefault from "ModalActionCreators" /* 5974 */;
 import ReleaseChannelUtils from "ReleaseChannelUtils" /* 6163 */;
 import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7835 */;
 import OrbsIcon from "OrbsIcon" /* 8957 */;
-import openGiftModal from "openGiftModal" /* 14421 */;
+import openGiftModal from "openGiftModal" /* 14503 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
@@ -135,7 +135,7 @@ function VCButton(balance) {
   items = [navigation, product, balance, analyticsLocations, stageCollectibleChangeForEditProfile];
   closure_8 = noop.useCallback(() => {
     ActionSheetActionCreatorsDefault.hideAllActionSheets();
-    ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(15413, dependencyMap.paths), {
+    ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(15439, dependencyMap.paths), {
       skuId: product.skuId,
       analyticsLocations,
       onCheckoutSuccess(arg0) {
@@ -150,7 +150,7 @@ function VCButton(balance) {
               },
             orbBalancePriorToPurchase
           };
-          product(5974).pushLazy(balance(2128)(15420, dependencyMap.paths), obj3, modalKey);
+          product(5974).pushLazy(balance(2128)(15446, dependencyMap.paths), obj3, modalKey);
           const tmp4Result = product(5974);
         } else {
           const ALL = balance(1074).FractionalPremiumSKUsSets.ALL;
@@ -174,8 +174,8 @@ function VCButton(balance) {
               navigation.navigate(constants2.PREMIUM_MANAGE_PLAN);
               product(5835).hideActionSheet();
             };
-            tmp4Result3.openLazy(balance(2128)(15421, dependencyMap.paths), "FractionalNitroCollectedActionSheet", obj4);
-            const tmp10 = balance(2128)(15421, dependencyMap.paths);
+            tmp4Result3.openLazy(balance(2128)(15447, dependencyMap.paths), "FractionalNitroCollectedActionSheet", obj4);
+            const tmp10 = balance(2128)(15447, dependencyMap.paths);
           } else {
             const obj5 = { product, useCategoryImage: true, showOrbBalancePill: true, orbBalancePriorToPurchase, stageCollectibleChangeForEditProfile };
             product(10628).open(obj5);

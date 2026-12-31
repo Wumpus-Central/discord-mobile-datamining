@@ -1,6 +1,6 @@
-// === Module 19659: ConjureAddToServerIncludes ===
+// === Module 19678: ConjureAddToServerIncludes ===
 
-// Module 19659 (ConjureAddToServerIncludes)
+// Module 19678 (ConjureAddToServerIncludes)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
@@ -11,8 +11,8 @@ import AppsIcon2 from "AppsIcon" /* 6997 */;
 import TableRow from "TableRow" /* 7023 */;
 import ConjureViewsTypes from "ConjureViewsTypes" /* 8007 */;
 import BottomSheetTextInput from "BottomSheetTextInput" /* 9434 */;
-import conjurePublishIncludeIcons from "conjurePublishIncludeIcons" /* 12950 */;
-import ConjurePrivateAppChannelCheckboxDefault from "ConjurePrivateAppChannelCheckbox" /* 19660 */;
+import conjurePublishIncludeIcons from "conjurePublishIncludeIcons" /* 13061 */;
+import ConjurePrivateAppChannelCheckboxDefault from "ConjurePrivateAppChannelCheckbox" /* 19679 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;

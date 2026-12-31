@@ -1,6 +1,6 @@
-// === Module 15498: ? ===
+// === Module 15524: ? ===
 
-// Module 15498
+// Module 15524
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/images/native/quests/quests_embed_mobile_missing-3x.png.js");

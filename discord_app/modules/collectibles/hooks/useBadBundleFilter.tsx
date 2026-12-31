@@ -1,6 +1,6 @@
-// === Module 17734: useBadBundleFilter ===
+// === Module 17755: useBadBundleFilter ===
 
-// Module 17734 (useBadBundleFilter)
+// Module 17755 (useBadBundleFilter)
 import _mod19 from "module_19" /* 19 */;
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import PremiumUtilsDefault from "PremiumUtils" /* 2183 */;

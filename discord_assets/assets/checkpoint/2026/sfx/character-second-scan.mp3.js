@@ -1,6 +1,6 @@
-// === Module 13245: ? ===
+// === Module 13348: ? ===
 
-// Module 13245
+// Module 13348
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/sfx/character-second-scan.mp3.js");

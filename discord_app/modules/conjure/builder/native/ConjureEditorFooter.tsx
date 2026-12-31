@@ -1,6 +1,6 @@
-// === Module 19689: ConjureEditorFooter ===
+// === Module 19709: ConjureEditorFooter ===
 
-// Module 19689 (ConjureEditorFooter)
+// Module 19709 (ConjureEditorFooter)
 import nativeDefault from "native" /* 575 */;
 import _mod1662 from "module_1662" /* 1662 */;
 import timing_timing from "timing/timing" /* 5952 */;
@@ -25,10 +25,10 @@ const end = { x: 1, y: 0.5 };
 const createStyles = fn(5398);
 let obj = { footer: { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_8, paddingHorizontal: nativeDefault.space.PX_12, paddingVertical: nativeDefault.space.PX_4 }, prompt: null, workingTint: null, promptPress: null, promptText: null, statusLine: null, avatarWrap: null, avatarHalo: null, avatarInner: null, unreadBadge: null };
 let obj3 = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_8, paddingHorizontal: nativeDefault.space.PX_12, paddingVertical: nativeDefault.space.PX_4 };
-obj.prompt = { flex: 1, flexDirection: "row", alignItems: "center", minHeight: fn(19690).CONJURE_EDITOR_BUTTON_SIZES.lg, borderWidth: fn(5945).BUTTON_BORDER_WIDTH, borderRadius: nativeDefault.radii.round, overflow: "hidden" };
+obj.prompt = { flex: 1, flexDirection: "row", alignItems: "center", minHeight: fn(19710).CONJURE_EDITOR_BUTTON_SIZES.lg, borderWidth: fn(5945).BUTTON_BORDER_WIDTH, borderRadius: nativeDefault.radii.round, overflow: "hidden" };
 const rect = { position: "absolute", top: -fn(5945).BUTTON_BORDER_WIDTH, bottom: -fn(5945).BUTTON_BORDER_WIDTH, left: -fn(5945).BUTTON_BORDER_WIDTH, right: -fn(5945).BUTTON_BORDER_WIDTH, opacity: 0.18 };
 obj.workingTint = rect;
-let obj4 = { flex: 1, flexDirection: "row", alignItems: "center", minHeight: fn(19690).CONJURE_EDITOR_BUTTON_SIZES.lg, borderWidth: fn(5945).BUTTON_BORDER_WIDTH, borderRadius: nativeDefault.radii.round, overflow: "hidden" };
+let obj4 = { flex: 1, flexDirection: "row", alignItems: "center", minHeight: fn(19710).CONJURE_EDITOR_BUTTON_SIZES.lg, borderWidth: fn(5945).BUTTON_BORDER_WIDTH, borderRadius: nativeDefault.radii.round, overflow: "hidden" };
 obj.promptPress = { flex: 1, alignSelf: "stretch", flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_10, paddingLeft: nativeDefault.space.PX_16, paddingRight: nativeDefault.space.PX_6 - fn(5945).BUTTON_BORDER_WIDTH };
 obj.promptText = { flex: 1 };
 obj.statusLine = { flex: 1, overflow: "hidden" };

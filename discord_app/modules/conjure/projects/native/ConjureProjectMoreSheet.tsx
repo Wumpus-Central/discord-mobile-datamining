@@ -1,23 +1,23 @@
-// === Module 19626: ConjureProjectMoreSheet ===
+// === Module 19645: ConjureProjectMoreSheet ===
 
-// Module 19626 (ConjureProjectMoreSheet)
+// Module 19645 (ConjureProjectMoreSheet)
 import nativeDefault from "native" /* 575 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
 import Text_Text from "Text/Text" /* 5926 */;
-import pinConjureApp from "pinConjureApp" /* 11040 */;
-import ConjureSettingsSheet from "ConjureSettingsSheet" /* 11070 */;
-import ConjureProjectIconDefault from "ConjureProjectIcon" /* 11321 */;
-import useConjureProjectPeople from "useConjureProjectPeople" /* 12938 */;
-import openConjureShareSheetDefault from "openConjureShareSheet" /* 12958 */;
-import conjureHomeProjectState from "conjureHomeProjectState" /* 15114 */;
-import showConjureMoveProjectSheetDefault from "showConjureMoveProjectSheet" /* 19634 */;
+import pinConjureApp from "pinConjureApp" /* 11042 */;
+import ConjureSettingsSheet from "ConjureSettingsSheet" /* 11072 */;
+import ConjureProjectIconDefault from "ConjureProjectIcon" /* 11323 */;
+import useConjureProjectPeople from "useConjureProjectPeople" /* 11484 */;
+import openConjureShareSheetDefault from "openConjureShareSheet" /* 13068 */;
+import conjureHomeProjectState from "conjureHomeProjectState" /* 15195 */;
+import showConjureMoveProjectSheetDefault from "showConjureMoveProjectSheet" /* 19653 */;
 import noop from "module_19" /* 19 */;
 import ConjurePinnedAppsStore from "ConjurePinnedAppsStore" /* 7994 */;
 
 const require = globalThis.__r;
 
 const util = obj(1114);
-const _modDef4499 = UjN3eF(4499);
+const _modDef4499 = LF5BJo(4499);
 const UserUtils = obj(5599);
 require = fn;
 function MoreHeader(project) {
@@ -29,7 +29,7 @@ function MoreHeader(project) {
   ({ creator, originalCreator } = conjureProjectPeople);
   const result = conjureHomeProjectState.conjureProjectActivityTimeLabel(project, "full");
   const obj4 = { style: tmp.header, children: null };
-  let UjN3eF = importDefault;
+  let LF5BJo = importDefault;
   items = [metroImportDefault(ConjureProjectIconDefault, { project, size: "card" }), ];
   const obj5 = { style: tmp.titles, children: null };
   const items1 = [metroImportDefault(Text_Text.Text, { variant: "heading-lg/semibold", accessibilityRole: "header", children: project.name }), ];
@@ -59,12 +59,12 @@ function MoreHeader(project) {
       const obj11 = { variant: "body-sm/normal", color: "text-subtle", lineClamp: 1, style: tmp.author, children: null };
       if (null != originalCreator) {
         const intl3 = util.intl;
-        UjN3eF = _modDef4499.UjN3eF;
+        LF5BJo = _modDef4499.LF5BJo;
         const obj12 = { name: UserUtils.getName(creator), originalName: null };
         obj = UserUtils;
         name = obj.getName(originalCreator);
         obj12.originalName = name;
-        let formatToPlainStringResult = intl3.formatToPlainString(UjN3eF, obj12);
+        let formatToPlainStringResult = intl3.formatToPlainString(LF5BJo, obj12);
         const objResult = UserUtils;
       } else {
         const intl2 = util.intl;

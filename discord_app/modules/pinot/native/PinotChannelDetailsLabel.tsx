@@ -1,6 +1,6 @@
-// === Module 20124: PinotChannelDetailsLabel ===
+// === Module 20136: PinotChannelDetailsLabel ===
 
-// Module 20124 (PinotChannelDetailsLabel)
+// Module 20136 (PinotChannelDetailsLabel)
 import nativeDefault from "native" /* 575 */;
 import _modDef3783 from "module_3783" /* 3783 */;
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 6117 */;
@@ -52,5 +52,5 @@ export function PinotChannelDetailsLabel(channel) {
   } else {
     return null;
   }
-  obj = stringResult1(12327);
+  obj = stringResult1(12446);
 }

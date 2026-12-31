@@ -1,6 +1,6 @@
-// === Module 13528: getEmbeddedActivityLaunchability ===
+// === Module 13629: getEmbeddedActivityLaunchability ===
 
-// Module 13528 (getEmbeddedActivityLaunchability)
+// Module 13629 (getEmbeddedActivityLaunchability)
 import util from "util" /* 1114 */;
 import AgeGateUtils from "AgeGateUtils" /* 6069 */;
 import useIsActivitiesEnabledForCurrentPlatform from "useIsActivitiesEnabledForCurrentPlatform" /* 10156 */;

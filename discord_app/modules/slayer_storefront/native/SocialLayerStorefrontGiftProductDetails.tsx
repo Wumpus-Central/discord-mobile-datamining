@@ -1,6 +1,6 @@
-// === Module 14417: SocialLayerStorefrontGiftProductDetails ===
+// === Module 14499: SocialLayerStorefrontGiftProductDetails ===
 
-// Module 14417 (SocialLayerStorefrontGiftProductDetails)
+// Module 14499 (SocialLayerStorefrontGiftProductDetails)
 import nativeDefault from "native" /* 575 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;
 import FastImageDefault from "FastImage" /* 6122 */;

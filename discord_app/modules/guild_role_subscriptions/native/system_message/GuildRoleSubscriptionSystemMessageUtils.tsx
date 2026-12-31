@@ -1,6 +1,6 @@
-// === Module 13080: system_message/GuildRoleSubscriptionSystemMessageUtils ===
+// === Module 13184: system_message/GuildRoleSubscriptionSystemMessageUtils ===
 
-// Module 13080 (system_message/GuildRoleSubscriptionSystemMessageUtils)
+// Module 13184 (system_message/GuildRoleSubscriptionSystemMessageUtils)
 import Constants from "Constants" /* 1071 */;
 import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5786 */;
 import MessageActionCreatorsDefault from "MessageActionCreators" /* 6229 */;

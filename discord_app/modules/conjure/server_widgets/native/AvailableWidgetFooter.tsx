@@ -1,15 +1,17 @@
-// === Module 16487: AvailableWidgetFooter ===
+// === Module 16510: AvailableWidgetFooter ===
 
-// Module 16487 (AvailableWidgetFooter)
+// Module 16510 (AvailableWidgetFooter)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
+import utils_FunctionUtils from "utils/FunctionUtils" /* 5490 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import components_Button_Button from "components/Button/Button" /* 5940 */;
 import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5978 */;
 import transitionToGuild from "transitionToGuild" /* 9204 */;
 import PlusSmallIcon from "PlusSmallIcon" /* 9766 */;
+import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 import GuildChannelStore from "GuildChannelStore" /* 5329 */;
@@ -21,9 +23,57 @@ function CreatorLine(creator) {
   const guildId = creator.guildId;
   const member = creator.member;
   dependencyMap = undefined;
-  let processColorStringsArray;
-  let roleStyle;
-  items = [roleStyle];
+  function openConjure() {
+    utils_FunctionUtils.ignoreErrors((async () => {
+      if (v3 === 2) {
+        v3 = 3;
+        throw new TypeError("Generator functions may not be called on executing generators");
+      } else if (tmp3 === 3) {
+        if (arg0 === 1) {
+          throw value;
+        } else if (arg0 === 2) {
+          const obj2 = { value, done: true };
+          return obj2;
+        } else {
+          return { value: "JSON", done: null };
+        }
+      } else {
+        try {
+          v3 = 2;
+          if (0 === c1) {
+            if (arg0 === 1) {
+              v3 = 3;
+              throw value;
+            } else if (arg0 === 2) {
+              v3 = 3;
+              const obj3 = { value, done: true };
+              return obj3;
+            } else {
+              c1 = 1;
+              v3 = 1;
+              const obj4 = { value: v3(paths[16])(paths[15], paths.paths), done: false };
+              return obj4;
+            }
+          } else if (arg0 === 1) {
+            v3 = 3;
+            throw value;
+          } else if (arg0 === 2) {
+            v3 = 3;
+            const obj = { value, done: true };
+            return obj;
+          } else {
+            value.default({ surface: "profile_widget", guildId: null });
+            v3 = 3;
+            return { value: "JSON", done: null };
+          }
+        } catch (tmp8) {
+          v3 = tmp;
+          throw tmp8;
+        }
+      }
+    })());
+  }
+  items = [AccessibilityStore];
   const stateFromStores = creator(504).useStateFromStores(items, () => roleStyle.roleStyle);
   let tmp5 = null;
   if ("username" === stateFromStores) {
@@ -36,20 +86,34 @@ function CreatorLine(creator) {
     }
     tmp5 = colorString;
   }
-  dependencyMap = closure_10(tmp5);
   let obj = creator(504);
+  const tmp4Result = closure_12(tmp5);
   let colorStrings;
   if (member != null) {
     colorStrings = member.colorStrings;
   }
-  processColorStringsArray = creator(8645).useProcessColorStringsArray(colorStrings);
-  const tmpResult = creator(8645);
-  roleStyle = creator(8645).useIsRoleStyleAndRoleColorsEligibleForERC(guildId, creator.id, stateFromStores, processColorStringsArray);
-  const obj2 = {
-    variant: "body-sm/normal",
-    color: "text-subtle",
-    lineClamp: 1,
-    accessible: true,
+  const processColorStringsArray = creator(8645).useProcessColorStringsArray(colorStrings);
+  let tmpResult = creator(8645);
+  const isRoleStyleAndRoleColorsEligibleForERC = creator(8645).useIsRoleStyleAndRoleColorsEligibleForERC(guildId, creator.id, stateFromStores, processColorStringsArray);
+  const tmpResult4 = creator(8645);
+  const tmp11 = guildId(11356)(null, "AvailableWidgetFooter");
+  dependencyMap = creator(9925).useIsConjureMobileEnabled(tmp11, "AvailableWidgetFooter");
+  const intl = tmp(1114).intl;
+  let obj2 = {
+    conjureHook(children, arg1) {
+      if (closure_2) {
+        const obj2 = { variant: "body-sm/normal", color: "text-subtle", accessibilityRole: "button", onPress: openConjure, children };
+        let tmpResult = React6(Text_Text.Text, obj2, arg1);
+      } else {
+        const obj = { children };
+        tmpResult = React6(noop.Fragment, obj, arg1);
+      }
+      return tmpResult;
+    },
+    name: null
+  };
+  let obj3 = {
+    variant: "body-sm/medium",
     accessibilityRole: "link",
     onPress: function openCreator() {
       const obj = { userId: creator.id, channelId: null };
@@ -61,36 +125,33 @@ function CreatorLine(creator) {
       obj.channelId = id;
       showUserProfileActionSheetDefault(obj);
     },
+    style: tmp4Result.name,
+    gradientColors: null,
     children: null
   };
-  const intl = tmp(1114).intl;
+  let tmp13;
+  if (isRoleStyleAndRoleColorsEligibleForERC) {
+    tmp13 = processColorStringsArray;
+  }
+  obj3.gradientColors = tmp13;
   let nick;
   if (member != null) {
     nick = member.nick;
   }
   if (nick == null) {
     nick = tmp(5599).getName(creator);
-    const tmpResult4 = tmp(5599);
+    const tmpResult6 = tmp(5599);
   }
-  obj2.children = intl.format(guildId(4499)["9Gdk53"], {
-    name: nick,
-    creatorHook(children, id) {
-      const obj = { variant: "body-sm/medium", style: name.name, gradientColors: null, children: null };
-      let tmp2;
-      if (closure_4) {
-        tmp2 = processColorStringsArray;
-      }
-      obj.gradientColors = tmp2;
-      obj.children = children;
-      return metroImportDefault(Text_Text.Text, obj, id);
-    }
-  });
-  return closure_7(creator(5926).Text, obj2);
+  let obj4 = { variant: "body-sm/normal", color: "text-subtle", lineClamp: 1, children: null };
+  obj3.children = nick;
+  obj2.name = closure_9(creator(5926).Text, obj3, "name");
+  obj4.children = intl.format(guildId(4499).j0iDW9, obj2);
+  return closure_9(creator(5926).Text, obj4);
 }
 const View = fn(17).View;
 const CARD_PADDING = fn(7888).CARD_PADDING;
 const jsxProd = fn(21);
-({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
+({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
 let createStyles = fn(5398);
 let obj2 = { footer: { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_8, marginHorizontal: -CARD_PADDING, marginBottom: -CARD_PADDING, marginTop: CARD_PADDING, paddingHorizontal: CARD_PADDING, paddingVertical: nativeDefault.space.PX_12, backgroundColor: nativeDefault.colors.BACKGROUND_MOD_SUBTLE, borderTopWidth: 1, borderStyle: "dashed", borderTopColor: nativeDefault.colors.BORDER_SUBTLE }, server: null, copy: null, attribution: null, avatar: null, lines: null };
 let obj3 = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_8, marginHorizontal: -CARD_PADDING, marginBottom: -CARD_PADDING, marginTop: CARD_PADDING, paddingHorizontal: CARD_PADDING, paddingVertical: nativeDefault.space.PX_12, backgroundColor: nativeDefault.colors.BACKGROUND_MOD_SUBTLE, borderTopWidth: 1, borderStyle: "dashed", borderTopColor: nativeDefault.colors.BORDER_SUBTLE };
@@ -102,9 +163,9 @@ obj2.attribution = { flexDirection: "row", alignItems: "center", gap: nativeDefa
 let size = { width: nativeDefault.space.PX_32, height: nativeDefault.space.PX_32, borderRadius: nativeDefault.radii.round, flexShrink: 0 };
 obj2.avatar = size;
 obj2.lines = { flex: 1 };
-let closure_9 = createStyles.createStyles(obj2);
+let closure_11 = createStyles.createStyles(obj2);
 createStyles = fn(5398);
-let closure_10 = createStyles.createStyles((arg0) => {
+let closure_12 = createStyles.createStyles((arg0) => {
   let TEXT_SUBTLE = arg0;
   if (arg0 == null) {
     TEXT_SUBTLE = nativeDefault.colors.TEXT_SUBTLE;
@@ -116,25 +177,25 @@ const result = size.fileFinishedImporting("modules/conjure/server_widgets/native
 
 export default function AvailableWidgetFooter(arg0) {
   ({ variant, children, onAdd, adding, disabled } = arg0);
-  const tmp = closure_9();
+  const tmp = closure_11();
   const obj = { style: null, children: null };
   items = [tmp.footer, tmp[variant]];
   obj.style = items;
-  const items1 = [metroImportDefault(View, { style: tmp.lines, children }), ];
-  const obj3 = { variant: "primary", size: "sm", icon: metroImportDefault(PlusSmallIcon.PlusSmallIcon, { size: "xs" }), text: null, loading: null, disabled: null, onPress: null };
+  const items1 = [React6(View, { style: tmp.lines, children }), ];
+  const obj3 = { variant: "primary", size: "sm", icon: React6(PlusSmallIcon.PlusSmallIcon, { size: "xs" }), text: null, loading: null, disabled: null, onPress: null };
   const intl = util.intl;
   obj3.text = intl.string(_modDef4499.j6ztO0);
   obj3.loading = adding;
   obj3.disabled = disabled;
   obj3.onPress = onAdd;
-  items1[1] = metroImportDefault(components_Button_Button.Button, obj3);
+  items1[1] = React6(components_Button_Button.Button, obj3);
   obj.children = items1;
-  return React5(View, obj);
+  return refs(View, obj);
 };
 export function ServerWidgetAttribution(guild) {
   guild = guild.guild;
   const creator = guild.creator;
-  const tmp = closure_9();
+  const tmp = closure_11();
   let id;
   if (creator != null) {
     id = creator.id;
@@ -155,7 +216,7 @@ export function ServerWidgetAttribution(guild) {
     let tmp15 = null != creator;
     if (tmp15) {
       const obj4 = { creator, guildId: guild.id, member: stateFromStores };
-      tmp15 = closure_7(CreatorLine, obj4);
+      tmp15 = closure_9(CreatorLine, obj4);
     }
     const items3 = [tmp15, ];
     const obj5 = {
@@ -178,11 +239,11 @@ export function ServerWidgetAttribution(guild) {
         }
     };
     obj5.children = intl.formatToPlainString(id(4499).CbSGXO, obj6);
-    items3[1] = closure_7(tmp3(5926).Text, obj5);
+    items3[1] = closure_9(tmp3(5926).Text, obj5);
     obj3.children = items3;
-    items2[1] = closure_8(View, obj3);
+    items2[1] = closure_10(View, obj3);
     obj2.children = items2;
-    return closure_8(View, obj2);
+    return closure_10(View, obj2);
   } else {
     let avatar;
     if (stateFromStores != null) {
@@ -195,7 +256,7 @@ export function ServerWidgetAttribution(guild) {
       guildMemberAvatarSource = creator.getAvatarSource(guild.id, false, 64);
     }
     const obj7 = { source: guildMemberAvatarSource, style: tmp.avatar, accessible: false, importantForAccessibility: "no-hide-descendants" };
-    closure_7(id(6122), obj7);
+    closure_9(id(6122), obj7);
     const tmp11 = id(6122);
   }
   let obj = guild(504);

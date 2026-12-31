@@ -1,6 +1,6 @@
-// === Module 17717: BountiesModalContent ===
+// === Module 17738: BountiesModalContent ===
 
-// Module 17717 (BountiesModalContent)
+// Module 17738 (BountiesModalContent)
 import nativeDefault from "native" /* 575 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1109 */;
 import timing_timing from "timing/timing" /* 5952 */;
@@ -12,8 +12,8 @@ import QuestDataUtils from "QuestDataUtils" /* 9941 */;
 import AnalyticsTypes from "AnalyticsTypes" /* 9947 */;
 import AppStoreOverlayTelemetryManager from "AppStoreOverlayTelemetryManager" /* 10074 */;
 import VideoQuestUtils from "VideoQuestUtils" /* 10101 */;
-import QuestContentImpressionTracker from "QuestContentImpressionTracker" /* 15097 */;
-import BountiesModalActionCreatorsDefault from "BountiesModalActionCreators" /* 17659 */;
+import QuestContentImpressionTracker from "QuestContentImpressionTracker" /* 15178 */;
+import BountiesModalActionCreatorsDefault from "BountiesModalActionCreators" /* 17680 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -382,7 +382,7 @@ function BountiesModalContentWithAppStore(arg0) {
 }
 const View = fn(17).View;
 const BOUNTY_ORB_AMOUNT = fn(6272).BOUNTY_ORB_AMOUNT;
-const BountiesModalConstants = fn(17663);
+const BountiesModalConstants = fn(17684);
 ({ getBountyVideoEndAppStoreSheetHeight: closure_9, getBountyVideoEndPeekTargetScale: closure_10 } = BountiesModalConstants);
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_11, ComponentActions: closure_12 } = Constants);

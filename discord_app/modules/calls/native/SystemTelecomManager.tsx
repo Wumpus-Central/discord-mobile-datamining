@@ -1,6 +1,6 @@
-// === Module 16957: SystemTelecomManager ===
+// === Module 16978: SystemTelecomManager ===
 
-// Module 16957 (SystemTelecomManager)
+// Module 16978 (SystemTelecomManager)
 import LoggerDefault from "Logger" /* 3 */;
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
@@ -14,9 +14,9 @@ import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators"
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7862 */;
 import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8191 */;
 import CallActionCreatorsDefault from "CallActionCreators" /* 8193 */;
-import RequestGatewaySocketAll from "RequestGatewaySocket" /* 11534 */;
-import SystemTelecomPlatform from "SystemTelecomPlatform" /* 16959 */;
-import SystemTelecomUtils from "SystemTelecomUtils" /* 16960 */;
+import RequestGatewaySocketAll from "RequestGatewaySocket" /* 11701 */;
+import SystemTelecomPlatform from "SystemTelecomPlatform" /* 16980 */;
+import SystemTelecomUtils from "SystemTelecomUtils" /* 16981 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import GatewayConnectionStore from "GatewayConnectionStore" /* 5981 */;
@@ -29,7 +29,7 @@ import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;
 import UserStore from "UserStore" /* 1392 */;
 import VoiceStateStore from "VoiceStateStore" /* 5591 */;
 import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5596 */;
-import NativeSystemTelecomModule from "NativeSystemTelecomModule" /* 16958 */;
+import NativeSystemTelecomModule from "NativeSystemTelecomModule" /* 16979 */;
 import LifecycleManager from "LifecycleManager" /* 2130 */;
 
 require = fn;
@@ -309,7 +309,7 @@ class SystemTelecomManager {
       }
     };
     obj.handleSessionStart = function handleSessionStart() {
-      obj = obj(16959);
+      obj = obj(16980);
       obj.flushCallPushToken();
     };
     obj.handleConnectionOpen = function handleConnectionOpen(user) {
@@ -417,7 +417,7 @@ class SystemTelecomManager {
       const item = voiceStates.forEach((channelId) => {
         channelId = channelId.channelId;
         ({ guildId, userId, sessionId, selfVideo } = channelId);
-        obj = obj(16960);
+        obj = obj(16981);
         if (obj.isSystemTelecomEnabledForChannel(guildId, channelId)) {
           if (null != channelId) {
             if (userId === currentUserId.currentUserId) {
@@ -584,21 +584,21 @@ prototype["startCall"] = function startCall(arg0) {
                 const result = self.updateActiveCallStatus();
                 const obj9 = tmp5(1273);
                 const _HermesInternal = HermesInternal;
-                tmp29(11534).setRequestedBy("call:" + obj6.uuid);
-                const obj10 = tmp29(11534);
+                tmp29(11701).setRequestedBy("call:" + obj6.uuid);
+                const obj10 = tmp29(11701);
                 if (obj11.isSystemTelecomEnabled()) {
-                  const obj2 = tmp3(16958);
+                  const obj2 = tmp3(16979);
                   ({ uuid, handle } = obj6);
                   const tmp42Result = tmp5(6023);
                   const startOutgoingCallResult = obj2.startOutgoingCall(uuid, handle, tmp5(6023).computeChannelName(obj6.channel, UserStore, RelationshipStore), obj6.video);
-                  tmp3(16958).setCallMuted(obj6.uuid, obj6.muted);
+                  tmp3(16979).setCallMuted(obj6.uuid, obj6.muted);
                   dependencyMap = 1;
                   c4 = 2;
                   c5 = 1;
                   const obj7 = { value: startOutgoingCallResult, done: false };
                   return obj7;
                 }
-                obj11 = tmp5(16960);
+                obj11 = tmp5(16981);
               }
             }
           }

@@ -1,15 +1,15 @@
-// === Module 19025: GuildRoleSubscriptionsChannelLongPressActionSheet ===
+// === Module 19044: GuildRoleSubscriptionsChannelLongPressActionSheet ===
 
-// Module 19025 (GuildRoleSubscriptionsChannelLongPressActionSheet)
+// Module 19044 (GuildRoleSubscriptionsChannelLongPressActionSheet)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
 import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7818 */;
 import ActionSheet from "ActionSheet" /* 7877 */;
 import Form from "Form" /* 8420 */;
-import ChannelActionSheetUtils from "ChannelActionSheetUtils" /* 11360 */;
-import _modDef14364 from "module_14364" /* 14364 */;
-import _modDef18924 from "module_18924" /* 18924 */;
+import ChannelActionSheetUtils from "ChannelActionSheetUtils" /* 11554 */;
+import _modDef14447 from "module_14447" /* 14447 */;
+import _modDef18943 from "module_18943" /* 18943 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -31,14 +31,14 @@ export default function GuildRoleSubscriptionsChannelLongPressActionSheet(arg0) 
   const obj2 = { leading: null, title: null };
   const obj3 = { style: closure_7().headerIcon, children: null };
   const tmp = closure_7();
-  obj3.children = closure_5(native.Icon, { disableColor: true, source: _modDef14364 });
+  obj3.children = closure_5(native.Icon, { disableColor: true, source: _modDef14447 });
   obj2.leading = closure_5(View, obj3);
   const intl = util.intl;
   obj2.title = intl.string(util.t["KzCF/6"]);
   items = [closure_5(BottomSheetTitleHeader.BottomSheetTitleHeader, obj2), ];
   const obj5 = { leading: null, label: null, onPress: null };
-  const obj4 = { disableColor: true, source: _modDef14364 };
-  obj5.leading = closure_5(native.Icon, { source: _modDef18924 });
+  const obj4 = { disableColor: true, source: _modDef14447 };
+  obj5.leading = closure_5(native.Icon, { source: _modDef18943 });
   const obj7 = { text: null };
   const intl2 = util.intl;
   obj7.text = intl2.string(util.t.WqhZss);

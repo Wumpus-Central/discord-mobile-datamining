@@ -1,13 +1,13 @@
-// === Module 11343: startConjureScopeMigration ===
+// === Module 11345: startConjureScopeMigration ===
 
-// Module 11343 (startConjureScopeMigration)
+// Module 11345 (startConjureScopeMigration)
 import util from "util" /* 1114 */;
 import retryAsyncDefault from "retryAsync" /* 1495 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import createNonce from "createNonce" /* 11024 */;
-import conjureUserMessageLimit from "conjureUserMessageLimit" /* 11341 */;
-import conjureSendToProject from "conjureSendToProject" /* 11344 */;
-import openConjureProjectInBuilderDefault from "openConjureProjectInBuilder" /* 11346 */;
+import conjureUserMessageLimit from "conjureUserMessageLimit" /* 11344 */;
+import conjureSendToProject from "conjureSendToProject" /* 11346 */;
+import openConjureProjectInBuilderDefault from "openConjureProjectInBuilder" /* 11348 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 8005 */;
 
@@ -101,7 +101,7 @@ let closure_9 = async function _sendWithRetry(arg0) {
   }
 };
 function sendConjureScopeMigration(id, removed) {
-  obj = id(11057);
+  obj = id(11059);
   const publishStatus = ConjurePublishStatusStore.getPublishStatus(id.id);
   let publishState;
   if (publishStatus != null) {

@@ -1,6 +1,6 @@
-// === Module 17524: FamilyCenterFeatureRow ===
+// === Module 17545: FamilyCenterFeatureRow ===
 
-// Module 17524 (FamilyCenterFeatureRow)
+// Module 17545 (FamilyCenterFeatureRow)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import _modDef2935 from "module_2935" /* 2935 */;
@@ -10,11 +10,11 @@ import TableRow from "TableRow" /* 7023 */;
 import TableRowGroup from "TableRowGroup" /* 7114 */;
 import EyeIcon from "EyeIcon" /* 7152 */;
 import _modDef10954 from "module_10954" /* 10954 */;
-import useAgeSpecificText from "useAgeSpecificText" /* 13178 */;
-import _modDef13885 from "module_13885" /* 13885 */;
-import QrCodeIcon from "QrCodeIcon" /* 17523 */;
-import _modDef17525 from "module_17525" /* 17525 */;
-import ChatCheckIcon from "ChatCheckIcon" /* 17526 */;
+import useAgeSpecificText from "useAgeSpecificText" /* 13281 */;
+import _modDef13974 from "module_13974" /* 13974 */;
+import QrCodeIcon from "QrCodeIcon" /* 17544 */;
+import _modDef17546 from "module_17546" /* 17546 */;
+import ChatCheckIcon from "ChatCheckIcon" /* 17547 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -44,13 +44,13 @@ export default function FamilyCenterFeatureRows() {
   const intl6 = util.intl;
   const obj4 = { icon: null, IconComponent: null, header: null, description: null };
   const ageSpecificText2 = obj3.useAgeSpecificText(intl5.string(_modDef2935["+pi4Yt"]), intl6.string(_modDef2935["1xPTwE"]));
-  obj4.icon = _modDef17525;
+  obj4.icon = _modDef17546;
   obj4.IconComponent = ChatCheckIcon.ChatCheckIcon;
   const intl7 = util.intl;
   obj4.header = intl7.string(_modDef2935["001l3m"]);
   obj4.description = ageSpecificText;
   items = [obj4, , ];
-  const obj5 = { icon: _modDef13885, IconComponent: EyeIcon.EyeIcon, header: null, description: null };
+  const obj5 = { icon: _modDef13974, IconComponent: EyeIcon.EyeIcon, header: null, description: null };
   const intl8 = util.intl;
   obj5.header = intl8.string(_modDef2935.yipAeP);
   obj5.description = ageSpecificText1;

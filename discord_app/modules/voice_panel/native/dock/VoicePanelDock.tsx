@@ -1,6 +1,6 @@
-// === Module 19309: VoicePanelDock ===
+// === Module 19328: VoicePanelDock ===
 
-// Module 19309 (VoicePanelDock)
+// Module 19328 (VoicePanelDock)
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
 import _mod1662 from "module_1662" /* 1662 */;
 import _mod1715 from "module_1715" /* 1715 */;
@@ -10,13 +10,13 @@ import timing_timing from "timing/timing" /* 5952 */;
 import LegacyBaseButton from "LegacyBaseButton" /* 7190 */;
 import ContextMenu from "ContextMenu" /* 10249 */;
 import ContextMenuConstants from "ContextMenuConstants" /* 10250 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 12135 */;
-import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 12140 */;
-import VoicePanelSheetMorph from "VoicePanelSheetMorph" /* 12253 */;
-import useMeasureDockGlowOffsetDefault from "useMeasureDockGlowOffset" /* 19308 */;
-import useVoicePanelDockContextMenuItemsDefault from "useVoicePanelDockContextMenuItems" /* 19310 */;
-import VoicePanelDockDragHandleDefault from "VoicePanelDockDragHandle" /* 19331 */;
-import VoicePanelDockStatusDisplayDefault from "VoicePanelDockStatusDisplay" /* 19332 */;
+import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 11502 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 12250 */;
+import VoicePanelSheetMorph from "VoicePanelSheetMorph" /* 12372 */;
+import useMeasureDockGlowOffsetDefault from "useMeasureDockGlowOffset" /* 19327 */;
+import useVoicePanelDockContextMenuItemsDefault from "useVoicePanelDockContextMenuItems" /* 19329 */;
+import VoicePanelDockDragHandleDefault from "VoicePanelDockDragHandle" /* 19350 */;
+import VoicePanelDockStatusDisplayDefault from "VoicePanelDockStatusDisplay" /* 19351 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 
@@ -66,7 +66,7 @@ function DockPressTargetGuard(arg0) {
   items = [ChannelStore];
   const items1 = [channelId];
   const stateFromStores = channelId(504).useStateFromStores(items, () => ChannelStore.getChannel(channelId), items1);
-  channelId(12162);
+  channelId(12276);
   if (null == stateFromStores) {
     return null;
   } else if (tmp5) {
@@ -87,10 +87,10 @@ function DockPressTargetGuard(arg0) {
 }
 get_ActivityIndicator = fn(17);
 ({ Pressable: closure_4, View: hasOwnProperty } = get_ActivityIndicator);
-const VoicePanelModes = fn(12136).VoicePanelModes;
-const VoicePanelDockConstants = fn(12160);
+const VoicePanelModes = fn(12251).VoicePanelModes;
+const VoicePanelDockConstants = fn(12274);
 ({ DOCK_EXPAND_GESTURE_CANCEL_DISTANCE: closure_8, DOCK_PULL_SNAP_DISTANCE: closure_9, DOCK_PULL_SNAP_GIVE: closure_10, DOCK_TAP_MAX_MOVEMENT: closure_11, DOCK_GAP, DOCK_PADDING_TOP, DOCK_ROW_HEIGHT } = VoicePanelDockConstants);
-const GestureConstants = fn(12161);
+const GestureConstants = fn(12275);
 ({ FLING_MIN_DISTANCE: closure_12, FLING_MIN_VELOCITY: map1, PULL_GESTURE_ACTIVATION_DISTANCE: closure_14, PULL_GESTURE_RESISTANCE: closure_15, PULL_GESTURE_SNAP_TIMING: closure_16, PULL_GESTURE_UNSNAP_TIMING: closure_17 } = GestureConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_18, Fragment: closure_19, jsxs: closure_20 } = jsxProd);
@@ -738,14 +738,14 @@ export default noop.memo(function VoicePanelDock(isInSlot) {
   if (null != dockedSessionId) {
     const obj8 = { children: null };
     const obj9 = { channelId, onPress: callback1 };
-    const items25 = [tmp74(tmp5(19337).CallTransferRemoteControlsButton, obj9), ];
+    const items25 = [tmp74(tmp5(19356).CallTransferRemoteControlsButton, obj9), ];
     const obj10 = { channelId, sessionId: dockedSessionId };
-    items25[1] = tmp74(tmp5(19337).CallTransferButton, obj10);
+    items25[1] = tmp74(tmp5(19356).CallTransferButton, obj10);
     obj8.children = items25;
     let tmp74Result = closure_20(closure_19, obj8);
   } else {
     const obj11 = { measureGlowOffset };
-    tmp74Result = tmp74(tmp2(19361), obj11);
+    tmp74Result = tmp74(tmp2(19380), obj11);
   }
   items24[1] = tmp74Result;
   obj6.children = items24;

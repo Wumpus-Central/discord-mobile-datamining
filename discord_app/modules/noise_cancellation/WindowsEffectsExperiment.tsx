@@ -1,6 +1,6 @@
-// === Module 14979: WindowsEffectsExperiment ===
+// === Module 15060: WindowsEffectsExperiment ===
 
-// Module 14979 (WindowsEffectsExperiment)
+// Module 15060 (WindowsEffectsExperiment)
 import ApexExperimentStore from "ApexExperimentStore" /* 1249 */;
 
 const require = fn;

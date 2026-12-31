@@ -1,6 +1,6 @@
-// === Module 17846: useShallowArrayMemo ===
+// === Module 17867: useShallowArrayMemo ===
 
-// Module 17846 (useShallowArrayMemo)
+// Module 17867 (useShallowArrayMemo)
 import discord_common_shallowEqual from "discord_common/shallowEqual" /* 558 */;
 import useMemoWithEqualityFunctionDefault from "useMemoWithEqualityFunction" /* 8942 */;
 import size from "module_2" /* 2 */;

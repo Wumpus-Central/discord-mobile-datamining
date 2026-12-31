@@ -1,6 +1,6 @@
-// === Module 14901: StageMusicManager ===
+// === Module 14982: StageMusicManager ===
 
-// Module 14901 (StageMusicManager)
+// Module 14982 (StageMusicManager)
 import StageChannelParticipants from "StageChannelParticipants" /* 6250 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import MediaEngineStore from "MediaEngineStore" /* 2140 */;
@@ -8,7 +8,7 @@ import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;
 import VoiceStateStore from "VoiceStateStore" /* 5591 */;
 import StageChannelParticipantStore from "StageChannelParticipantStore" /* 6246 */;
 import StageInstanceStore from "StageInstanceStore" /* 5254 */;
-import StageMusicStore from "StageMusicStore" /* 14899 */;
+import StageMusicStore from "StageMusicStore" /* 14980 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7786 */;
 
 const require = globalThis.__r;
@@ -69,7 +69,7 @@ function checkVoiceStates() {
   }
 }
 let c9 = false;
-const SoundUtils = fn(11408);
+const SoundUtils = fn(11602);
 let closure_10 = SoundUtils.createSound("stage_waiting", "stage_waiting", MediaEngineStore.getOutputVolume() / 400);
 class StageMusicManager extends tmp2 {
   constructor() {

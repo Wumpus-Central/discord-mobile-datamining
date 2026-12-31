@@ -1,6 +1,6 @@
-// === Module 12246: useAdRefreshLoop ===
+// === Module 12365: useAdRefreshLoop ===
 
-// Module 12246 (useAdRefreshLoop)
+// Module 12365 (useAdRefreshLoop)
 import _mod19 from "module_19" /* 19 */;
 import QuestConstants from "QuestConstants" /* 6272 */;
 import QuestsEligibility from "QuestsEligibility" /* 9922 */;

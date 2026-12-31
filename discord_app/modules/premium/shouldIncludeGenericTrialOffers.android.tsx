@@ -1,6 +1,6 @@
-// === Module 15805: shouldIncludeGenericTrialOffers ===
+// === Module 15832: shouldIncludeGenericTrialOffers ===
 
-// Module 15805 (shouldIncludeGenericTrialOffers)
+// Module 15832 (shouldIncludeGenericTrialOffers)
 import GenericUserOffersAndroidExperiment from "GenericUserOffersAndroidExperiment" /* 8802 */;
 import size from "module_2" /* 2 */;
 

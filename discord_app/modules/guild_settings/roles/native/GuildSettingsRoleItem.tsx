@@ -1,6 +1,6 @@
-// === Module 21154: GuildSettingsRoleItem ===
+// === Module 21161: GuildSettingsRoleItem ===
 
-// Module 21154 (GuildSettingsRoleItem)
+// Module 21161 (GuildSettingsRoleItem)
 import nativeDefault from "native" /* 575 */;
 import GuildActionCreatorsDefault from "GuildActionCreators" /* 6801 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
@@ -127,7 +127,7 @@ export default noop.memo(function GuildSettingsRoleItem(guildId) {
                   } else if (closure_1_5) {
                     c1 = 1;
                     c2 = 1;
-                    const obj6 = { value: tmp2(12568).putRoleConnectionsConfigurations(guildId, tmp2.id, []), done: false };
+                    const obj6 = { value: tmp2(12684).putRoleConnectionsConfigurations(guildId, tmp2.id, []), done: false };
                     return obj6;
                   }
                 } else if (arg0 === 1) {
@@ -274,7 +274,7 @@ export default noop.memo(function GuildSettingsRoleItem(guildId) {
     }
     let tmp26Result = null;
     if (null != prop) {
-      const obj24 = { size: tmp5(onMoveUp[30]).Icon.Sizes.REFRESH_SMALL_16, source: require("module_11583"), "aria-label": null, style: null };
+      const obj24 = { size: tmp5(onMoveUp[30]).Icon.Sizes.REFRESH_SMALL_16, source: require("module_11750"), "aria-label": null, style: null };
       const intl7 = tmp5(onMoveUp[12]).intl;
       obj24["aria-label"] = intl7.string(tmp5(onMoveUp[12]).t.a2Ak8b);
       obj24.style = tmp4.sparkleIcon;

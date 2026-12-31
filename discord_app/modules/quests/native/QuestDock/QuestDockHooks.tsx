@@ -1,6 +1,6 @@
-// === Module 12215: QuestDockHooks ===
+// === Module 12335: QuestDockHooks ===
 
-// Module 12215 (QuestDockHooks)
+// Module 12335 (QuestDockHooks)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1503 */;
@@ -17,16 +17,16 @@ import AnalyticsTypes from "AnalyticsTypes" /* 9947 */;
 import captureAdUserActionTypes from "captureAdUserActionTypes" /* 10037 */;
 import AssetUtils from "AssetUtils" /* 10046 */;
 import cheapWorkletShallowEqual from "cheapWorkletShallowEqual" /* 10149 */;
-import QuestDockUtils from "QuestDockUtils" /* 12171 */;
-import useYouBarTotalHeight from "useYouBarTotalHeight" /* 12206 */;
-import useYouBarMargins from "useYouBarMargins" /* 12208 */;
-import QuestDockGestureContext from "QuestDockGestureContext" /* 12216 */;
-import QuestDockExternalCoordinationContext from "QuestDockExternalCoordinationContext" /* 12218 */;
-import useSafeAreaInsetsSharedValueDefault from "useSafeAreaInsetsSharedValue" /* 12220 */;
-import AdCreativeUtils from "AdCreativeUtils" /* 12222 */;
+import QuestDockUtils from "QuestDockUtils" /* 12285 */;
+import useYouBarTotalHeight from "useYouBarTotalHeight" /* 12326 */;
+import useYouBarMargins from "useYouBarMargins" /* 12328 */;
+import QuestDockGestureContext from "QuestDockGestureContext" /* 12336 */;
+import QuestDockExternalCoordinationContext from "QuestDockExternalCoordinationContext" /* 12337 */;
+import useSafeAreaInsetsSharedValueDefault from "useSafeAreaInsetsSharedValue" /* 12339 */;
+import AdCreativeUtils from "AdCreativeUtils" /* 12341 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import QuestDockStore from "QuestDockStore" /* 12170 */;
+import QuestDockStore from "QuestDockStore" /* 12284 */;
 
 const require = globalThis.__r;
 
@@ -59,12 +59,12 @@ function useActionSheetPressHandler(bountyCreative, stack, arg2) {
     obj2.sourceQuestContent = QUEST_BAR_MOBILE2;
     obj2.impressionId = questImpressionId;
     obj.captureAdUserAction(obj2);
-    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(12223, dependencyMap.paths), "QuestDockContextMenuActionSheet", { creative, impressionId: questImpressionId, onClose, onNavigateAway }, closure_1);
+    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(12342, dependencyMap.paths), "QuestDockContextMenuActionSheet", { creative, impressionId: questImpressionId, onClose, onNavigateAway }, closure_1);
   }, items);
 }
 const QuestConstants = fn(6272);
 ({ DEFAULT_PORTRAIT_ASPECT_RATIO: closure_6, QuestDockMode } = QuestConstants);
-const QuestDockConstants = fn(12172);
+const QuestDockConstants = fn(12286);
 ({ QUEST_DOCK_CLOSED_HEIGHT: closure_8, QUEST_DOCK_COLLAPSED_HEIGHT: closure_9, QUEST_DOCK_EXTERNAL_OFFSET_CLOSED: closure_10, QUEST_DOCK_EXTERNAL_OFFSET_COLLAPSED_WITH_YOU_BAR: closure_11, QUEST_DOCK_EXTERNAL_OFFSET_EXPANDED_WITH_YOU_BAR: closure_12, QUEST_DOCK_VERTICAL_EDGE_GUTTER_EXPANDED: map1 } = QuestDockConstants);
 ({ CLOSED: closure_14, COLLAPSED: closure_15, EXPANDED: closure_16, RESET_TO_PREVIOUS: closure_17, SOFT_DISMISSED: closure_18 } = QuestDockMode);
 let closure_19 = { code: "(function QuestDockHooksTsx1(){let[restingQuestDockMode,minExpandedContentHeight,windowDimensions,safeArea,youBarHorizontalMargin]=this.__closure;return{restingQuestDockMode:restingQuestDockMode.get(),minExpandedContentHeight:minExpandedContentHeight.get(),windowWidth:windowDimensions.get().width,windowHeight:windowDimensions.get().height,safeArea:safeArea.get(),youBarHorizontalMargin:youBarHorizontalMargin};})" };

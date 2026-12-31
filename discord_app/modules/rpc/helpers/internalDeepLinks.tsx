@@ -1,6 +1,6 @@
-// === Module 17015: internalDeepLinks ===
+// === Module 17036: internalDeepLinks ===
 
-// Module 17015 (internalDeepLinks)
+// Module 17036 (internalDeepLinks)
 import URLUtilsDefault from "URLUtils" /* 1384 */;
 import openURL from "openURL" /* 6110 */;
 import _slicedToArray from "module_32" /* 32 */;

@@ -1,6 +1,6 @@
-// === Module 11622: useMaybeAddPollsMarketingEasterEggNote ===
+// === Module 11787: useMaybeAddPollsMarketingEasterEggNote ===
 
-// Module 11622 (useMaybeAddPollsMarketingEasterEggNote)
+// Module 11787 (useMaybeAddPollsMarketingEasterEggNote)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1114 */;
 import LocaleStore from "LocaleStore" /* 2199 */;

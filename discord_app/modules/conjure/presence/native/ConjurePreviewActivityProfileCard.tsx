@@ -1,17 +1,17 @@
-// === Module 19042: ConjurePreviewActivityProfileCard ===
+// === Module 19061: ConjurePreviewActivityProfileCard ===
 
-// Module 19042 (ConjurePreviewActivityProfileCard)
+// Module 19061 (ConjurePreviewActivityProfileCard)
 import nativeDefault from "native" /* 575 */;
 import components_Button_Button from "components/Button/Button" /* 5940 */;
 import MaskedLinkUtils from "MaskedLinkUtils" /* 8154 */;
-import LinkExternalSmallIcon from "LinkExternalSmallIcon" /* 13070 */;
-import joinConjurePreviewActivityDefault from "joinConjurePreviewActivity" /* 19044 */;
+import LinkExternalSmallIcon from "LinkExternalSmallIcon" /* 13174 */;
+import joinConjurePreviewActivityDefault from "joinConjurePreviewActivity" /* 19063 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
-import ConjurePreviewPauseStore from "ConjurePreviewPauseStore" /* 11046 */;
+import ConjurePreviewPauseStore from "ConjurePreviewPauseStore" /* 11048 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
-import ConjurePreviewPresenceStore from "ConjurePreviewPresenceStore" /* 19041 */;
+import ConjurePreviewPresenceStore from "ConjurePreviewPresenceStore" /* 19060 */;
 
 require = fn;
 function MaybeLink(href) {

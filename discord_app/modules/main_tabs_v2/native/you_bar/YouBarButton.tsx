@@ -1,6 +1,6 @@
-// === Module 19288: YouBarButton ===
+// === Module 19307: YouBarButton ===
 
-// Module 19288 (YouBarButton)
+// Module 19307 (YouBarButton)
 import nativeDefault from "native" /* 575 */;
 import IconButton from "IconButton" /* 8273 */;
 import ClipView from "ClipView" /* 9031 */;
@@ -85,7 +85,7 @@ class YouBarButtonIcon {
     items2[0] = memo;
     items2[1] = hasBadge;
     memo1 = obj2.useMemo(() => {
-      const rect = { position: "absolute", left: size2 - badgeSize + num3, top: size2 - badgeSize + num4, right: "assign", bottom: "required", padding: "_desired", minWidth: "isArray" };
+      const rect = { position: "absolute", left: size2 - badgeSize + num3, top: size2 - badgeSize + num4, right: "backgroundColor", bottom: "props", padding: "jsx", minWidth: "t" };
       return rect;
     }, items1);
     obj6 = { style: { position: "relative", height: tmp, width: tmp }, children: null };
@@ -123,7 +123,7 @@ class YouBarButtonContainer {
   }
 }
 const View = fn(17).View;
-const YouBarConstants = fn(12207);
+const YouBarConstants = fn(12327);
 ({ YOU_BAR_BUTTON_HIT_SLOP: hasOwnProperty, YOU_BAR_BUTTON_ICON_SIZE: closure_6 } = YouBarConstants);
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);

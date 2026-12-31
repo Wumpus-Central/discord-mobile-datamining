@@ -1,6 +1,6 @@
-// === Module 18543: UserSettingsDesignSystemNavigator ===
+// === Module 18562: UserSettingsDesignSystemNavigator ===
 
-// Module 18543 (UserSettingsDesignSystemNavigator)
+// Module 18562 (UserSettingsDesignSystemNavigator)
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import components_Button_Button from "components/Button/Button" /* 5940 */;
@@ -13,8 +13,8 @@ import TableRowGroup from "TableRowGroup" /* 7114 */;
 import Navigator from "Navigator" /* 7535 */;
 import ModalScreen from "ModalScreen" /* 8215 */;
 import ModalContent from "ModalContent" /* 8217 */;
-import ModalFooter from "ModalFooter" /* 12889 */;
-import ModalDisclaimer from "ModalDisclaimer" /* 16123 */;
+import ModalFooter from "ModalFooter" /* 13001 */;
+import ModalDisclaimer from "ModalDisclaimer" /* 16150 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -135,7 +135,7 @@ function DemoNavigator(arg0) {
     obj7.headerLeft = NavigatorHeader.getHeaderBackButton();
     obj7.headerRight = NavigatorHeader.getHeaderCloseButton(ModalActionCreatorsDefault.pop);
     obj7.headerTitle = function headerTitle() {
-      return closure_1_7(closure_1_0(7051).NavigatorHeader, { title: constants.ICON, icon: closure_1_7(closure_1_0(18544).SparklesIcon, { size: "sm" }) });
+      return closure_1_7(closure_1_0(7051).NavigatorHeader, { title: constants.ICON, icon: closure_1_7(closure_1_0(18563).SparklesIcon, { size: "sm" }) });
     };
     obj7.render = function render() {
       return closure_1_7(closure_1_15, { title: constants.ICON, description: "The icon sits before the title." });

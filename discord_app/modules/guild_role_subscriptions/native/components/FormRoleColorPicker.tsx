@@ -1,6 +1,6 @@
-// === Module 21398: FormRoleColorPicker ===
+// === Module 21405: FormRoleColorPicker ===
 
-// Module 21398 (FormRoleColorPicker)
+// Module 21405 (FormRoleColorPicker)
 import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
 import noop from "module_19" /* 19 */;
@@ -25,13 +25,13 @@ export default function FormRoleColorPicker(color) {
   const onChange = color.onChange;
   items = [color, onChange];
   const callback = noop.useCallback(() => {
-    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(19179, dependencyMap.paths), "RoleColorPicker", { color, onSelect: onChange });
+    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(19198, dependencyMap.paths), "RoleColorPicker", { color, onSelect: onChange });
   }, items);
   const obj = { leading: null, label: null, disabled: null, onPress: null };
   const tmp = closure_6();
-  obj.leading = jsx(onChange(13075), { color, style: tmp.rowColorBlock, onSelect: callback });
+  obj.leading = jsx(onChange(13179), { color, style: tmp.rowColorBlock, onSelect: callback });
   const obj2 = { color, style: tmp.rowColorBlock, onSelect: callback };
-  const tmp3 = onChange(15950);
+  const tmp3 = onChange(15977);
   obj.label = color(1089).int2hex(color);
   obj.disabled = flag;
   obj.onPress = callback;

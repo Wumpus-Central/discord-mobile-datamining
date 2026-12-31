@@ -1,6 +1,6 @@
-// === Module 15097: QuestContentImpressionTracker ===
+// === Module 15178: QuestContentImpressionTracker ===
 
-// Module 15097 (QuestContentImpressionTracker)
+// Module 15178 (QuestContentImpressionTracker)
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import AppStateStore from "AppStateStore" /* 2127 */;
@@ -150,9 +150,9 @@ function AdContentImpressionTrackerBaseNative(skipRemountKey) {
     obj7.adCreativeType = skipRemountKey.adCreativeType;
     tmp19 = obj7;
   }
-  return createElement(adContentIds2(15099).QuestContentImpressionTracker, tmp19);
+  return createElement(adContentIds2(15180).QuestContentImpressionTracker, tmp19);
 }
-let closure_6 = fn(15098).MIN_QUEST_CONTENT_VISIBILITY_PERCENTAGE;
+let closure_6 = fn(15179).MIN_QUEST_CONTENT_VISIBILITY_PERCENTAGE;
 const AppStates = fn(1071).AppStates;
 const createElement = fn(19).createElement;
 const jsx = fn(21).jsx;

@@ -1,10 +1,10 @@
-// === Module 13463: CheckpointStatsIntroScreen ===
+// === Module 13566: CheckpointStatsIntroScreen ===
 
-// Module 13463 (CheckpointStatsIntroScreen)
+// Module 13566 (CheckpointStatsIntroScreen)
 import nativeDefault from "native" /* 575 */;
-import CheckpointScreenDefault from "CheckpointScreen" /* 13438 */;
-import CheckpointTextDefault from "CheckpointText" /* 13440 */;
-import useIsCheckpointWideDefault from "useIsCheckpointWide" /* 13448 */;
+import CheckpointScreenDefault from "CheckpointScreen" /* 13541 */;
+import CheckpointTextDefault from "CheckpointText" /* 13543 */;
+import useIsCheckpointWideDefault from "useIsCheckpointWide" /* 13551 */;
 import noop from "module_19" /* 19 */;
 
 const View = fn(17).View;

@@ -1,6 +1,6 @@
-// === Module 17139: UserProfileEditBannerButton ===
+// === Module 17160: UserProfileEditBannerButton ===
 
-// Module 17139 (UserProfileEditBannerButton)
+// Module 17160 (UserProfileEditBannerButton)
 import nativeDefault from "native" /* 575 */;
 import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5978 */;
 import Pressables from "Pressables" /* 7032 */;
@@ -8,11 +8,11 @@ import useMeasuredLayoutDefault from "useMeasuredLayout" /* 9066 */;
 import UserProfileBannerDefault from "UserProfileBanner" /* 9081 */;
 import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 9094 */;
 import PencilIcon from "PencilIcon" /* 10248 */;
-import useUserProfileBannerHeightDefault from "useUserProfileBannerHeight" /* 16341 */;
+import useUserProfileBannerHeightDefault from "useUserProfileBannerHeight" /* 16364 */;
 import noop from "module_19" /* 19 */;
 import ProfileCustomizationNavigationStore from "ProfileCustomizationNavigationStore" /* 10644 */;
 
-const EditButtonDefault = tmp(17140);
+const EditButtonDefault = tmp(17161);
 require = fn;
 function ProfilePreviewButton(userId) {
   userId = userId.userId;

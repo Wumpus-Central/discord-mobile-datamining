@@ -1,6 +1,6 @@
-// === Module 17737: BountiesCtaHeader ===
+// === Module 17758: BountiesCtaHeader ===
 
-// Module 17737 (BountiesCtaHeader)
+// Module 17758 (BountiesCtaHeader)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
@@ -12,12 +12,12 @@ import common_Video from "common/Video" /* 9142 */;
 import AnalyticsActions from "AnalyticsActions" /* 9936 */;
 import AnalyticsTypes from "AnalyticsTypes" /* 9947 */;
 import AssetUtils from "AssetUtils" /* 10046 */;
-import BountiesModalActionCreatorsDefault from "BountiesModalActionCreators" /* 17659 */;
-import BountiesModalTypes from "BountiesModalTypes" /* 17661 */;
-import _modDef17714 from "module_17714" /* 17714 */;
-import openBountiesNuxPromoSheetDefault from "openBountiesNuxPromoSheet" /* 17724 */;
-import BountiesBannerBackgroundDefault from "BountiesBannerBackground" /* 17738 */;
-import _modDef17739 from "module_17739" /* 17739 */;
+import BountiesModalActionCreatorsDefault from "BountiesModalActionCreators" /* 17680 */;
+import BountiesModalTypes from "BountiesModalTypes" /* 17682 */;
+import _modDef17735 from "module_17735" /* 17735 */;
+import openBountiesNuxPromoSheetDefault from "openBountiesNuxPromoSheet" /* 17745 */;
+import BountiesBannerBackgroundDefault from "BountiesBannerBackground" /* 17759 */;
+import _modDef17760 from "module_17760" /* 17760 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
@@ -28,9 +28,9 @@ function StarfieldBackground(isInView) {
   items = [AccessibilityStore];
   let stateFromStores = initialize.useStateFromStores(items, () => useReducedMotion.useReducedMotion);
   const obj2 = { source: null, poster: null, posterResizeMode: "cover", style: null, resizeMode: "cover", muted: true, disableFocus: true, preventsDisplaySleepDuringVideoPlayback: false, paused: null, importantForAccessibility: "no-hide-descendants" };
-  obj2.source = { uri: _modDef17714 };
-  const obj3 = { uri: _modDef17714 };
-  const result = AssetUtils.convertVideoToFirstFrameImageWithMediaProxy(_modDef17714);
+  obj2.source = { uri: _modDef17735 };
+  const obj3 = { uri: _modDef17735 };
+  const result = AssetUtils.convertVideoToFirstFrameImageWithMediaProxy(_modDef17735);
   obj2.poster = result;
   obj2.style = timestampProducer.absoluteFillObject;
   if (!stateFromStores) {
@@ -107,7 +107,7 @@ function BountiesCtaHeaderInner(bounties) {
   items3[1] = headerRoundedBottom;
   const obj4 = { uri: null, isInView: null, style: null, children: null };
   let obj = bounties(504);
-  obj4.uri = _modDef17739;
+  obj4.uri = _modDef17760;
   obj4.isInView = isInView;
   const items4 = [tmp.header, , ];
   let headerWithFooter = tmp7Result;

@@ -1,9 +1,9 @@
-// === Module 20726: AcceptInviteModal ===
+// === Module 20733: AcceptInviteModal ===
 
-// Module 20726 (AcceptInviteModal)
+// Module 20733 (AcceptInviteModal)
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1267 */;
 import InviteCodeUtils from "InviteCodeUtils" /* 6026 */;
-import AcceptInviteContainerDefault from "AcceptInviteContainer" /* 14293 */;
+import AcceptInviteContainerDefault from "AcceptInviteContainer" /* 14376 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;

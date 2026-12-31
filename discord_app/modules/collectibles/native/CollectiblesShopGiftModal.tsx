@@ -1,15 +1,15 @@
-// === Module 14422: CollectiblesShopGiftModal ===
+// === Module 14504: CollectiblesShopGiftModal ===
 
-// Module 14422 (CollectiblesShopGiftModal)
+// Module 14504 (CollectiblesShopGiftModal)
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
 import NavigatorHeader from "NavigatorHeader" /* 7051 */;
 import Navigator from "Navigator" /* 7535 */;
 import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8521 */;
-import generated_NoResults from "generated/NoResults" /* 12012 */;
-import openGiftModal from "openGiftModal" /* 14421 */;
-import CollectiblesShopCheckoutDetailsDefault from "CollectiblesShopCheckoutDetails" /* 14424 */;
-import CollectiblesShopGiftPurchaseSectionDefault from "CollectiblesShopGiftPurchaseSection" /* 14427 */;
+import generated_NoResults from "generated/NoResults" /* 12129 */;
+import openGiftModal from "openGiftModal" /* 14503 */;
+import CollectiblesShopCheckoutDetailsDefault from "CollectiblesShopCheckoutDetails" /* 14506 */;
+import CollectiblesShopGiftPurchaseSectionDefault from "CollectiblesShopGiftPurchaseSection" /* 14509 */;
 import noop from "module_19" /* 19 */;
 import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8522 */;
 

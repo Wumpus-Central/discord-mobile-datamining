@@ -1,6 +1,6 @@
-// === Module 17539: FamilyCenterActivityRow ===
+// === Module 17560: FamilyCenterActivityRow ===
 
-// Module 17539 (FamilyCenterActivityRow)
+// Module 17560 (FamilyCenterActivityRow)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import _modDef38 from "module_38" /* 38 */;
 import nativeDefault from "native" /* 575 */;
@@ -9,9 +9,9 @@ import UserUtilsDefault from "UserUtils" /* 5599 */;
 import GuildIconDefault from "GuildIcon" /* 6874 */;
 import GuildBadgeDefault from "GuildBadge" /* 6878 */;
 import FamilyCenterUtils from "FamilyCenterUtils" /* 8583 */;
-import FamilyCenterActivityPurchaseRowDefault from "FamilyCenterActivityPurchaseRow" /* 17540 */;
-import FamilyCenterActivityGiftRowUtils from "FamilyCenterActivityGiftRowUtils" /* 17543 */;
-import FamilyCenterActivityGiftRowDefault from "FamilyCenterActivityGiftRow" /* 17544 */;
+import FamilyCenterActivityPurchaseRowDefault from "FamilyCenterActivityPurchaseRow" /* 17561 */;
+import FamilyCenterActivityGiftRowUtils from "FamilyCenterActivityGiftRowUtils" /* 17564 */;
+import FamilyCenterActivityGiftRowDefault from "FamilyCenterActivityGiftRow" /* 17565 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1392 */;
 import FamilyCenterStore from "FamilyCenterStore" /* 8516 */;

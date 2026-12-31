@@ -1,10 +1,10 @@
-// === Module 19044: joinConjurePreviewActivity ===
+// === Module 19063: joinConjurePreviewActivity ===
 
-// Module 19044 (joinConjurePreviewActivity)
+// Module 19063 (joinConjurePreviewActivity)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import FramesConstants from "FramesConstants" /* 5580 */;
 import conjurePreviewSurface from "conjurePreviewSurface" /* 8009 */;
-import Constants from "Constants" /* 11217 */;
+import Constants from "Constants" /* 11219 */;
 import size from "module_2" /* 2 */;
 
 const isLaunched = FramesConstants.isLaunched;

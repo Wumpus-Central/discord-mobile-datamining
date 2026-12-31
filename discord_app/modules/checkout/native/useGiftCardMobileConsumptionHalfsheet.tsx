@@ -1,6 +1,6 @@
-// === Module 14586: useGiftCardMobileConsumptionHalfsheet ===
+// === Module 14667: useGiftCardMobileConsumptionHalfsheet ===
 
-// Module 14586 (useGiftCardMobileConsumptionHalfsheet)
+// Module 14667 (useGiftCardMobileConsumptionHalfsheet)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
 import dismissible_content from "dismissible_content" /* 5234 */;
@@ -8,7 +8,7 @@ import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835
 import actions_BillingActionCreators from "actions/BillingActionCreators" /* 6157 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import WalletBalanceStore from "WalletBalanceStore" /* 14587 */;
+import WalletBalanceStore from "WalletBalanceStore" /* 14668 */;
 import PaymentSourceStore from "PaymentSourceStore" /* 2185 */;
 
 require = fn;
@@ -21,8 +21,8 @@ const size = fn(2);
 const result = size.fileFinishedImporting("modules/checkout/native/useGiftCardMobileConsumptionHalfsheet.tsx");
 
 export function useGiftCardMobileConsumptionHalfsheet() {
-  enabled = enabled(14588).useGiftCardsExperimentConfig({ location: "useGiftCardMobileConsumptionHalfsheet" }).enabled;
-  obj = enabled(14588);
+  enabled = enabled(14669).useGiftCardsExperimentConfig({ location: "useGiftCardMobileConsumptionHalfsheet" }).enabled;
+  obj = enabled(14669);
   let tmp = enabled;
   items = [markAsDismissed];
   let items1 = [enabled];
@@ -126,7 +126,7 @@ export function useGiftCardMobileConsumptionHalfsheet() {
         c0 = false;
         obj = DispatcherDefault;
         const subscription = obj.subscribe("SHOW_ACTION_SHEET", handleShow);
-        const promise = asyncRequireImpl(14589, dependencyMap.paths);
+        const promise = asyncRequireImpl(14670, dependencyMap.paths);
         promise.catch(() => {
           let tmp = c0;
           if (!c0) {

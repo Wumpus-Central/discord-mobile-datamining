@@ -1,6 +1,6 @@
-// === Module 19435: ForYouShowAllRow ===
+// === Module 19454: ForYouShowAllRow ===
 
-// Module 19435 (ForYouShowAllRow)
+// Module 19454 (ForYouShowAllRow)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
@@ -10,10 +10,10 @@ import Text_Text from "Text/Text" /* 5926 */;
 import useFontScale from "useFontScale" /* 5947 */;
 import Pressables from "Pressables" /* 7032 */;
 import _modDef7811 from "module_7811" /* 7811 */;
-import ChannelListLayout from "ChannelListLayout" /* 11425 */;
-import AvatarDuoPile from "AvatarDuoPile" /* 16124 */;
-import ChannelPressableWrapper from "ChannelPressableWrapper" /* 19430 */;
-import ChannelWrapper from "ChannelWrapper" /* 19431 */;
+import ChannelListLayout from "ChannelListLayout" /* 11619 */;
+import AvatarDuoPile from "AvatarDuoPile" /* 16151 */;
+import ChannelPressableWrapper from "ChannelPressableWrapper" /* 19449 */;
+import ChannelWrapper from "ChannelWrapper" /* 19450 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -52,7 +52,7 @@ function ForYouShowAllRow(panelVariant) {
 }
 const View = fn(17).View;
 const AnalyticEvents = fn(1071).AnalyticEvents;
-const Sections = fn(14238).Sections;
+const Sections = fn(14321).Sections;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, Fragment: closure_8, jsxs: closure_9 } = jsxProd);
 const createStyles = fn(5398);

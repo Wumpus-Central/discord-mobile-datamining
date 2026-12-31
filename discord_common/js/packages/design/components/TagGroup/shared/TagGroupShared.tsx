@@ -1,6 +1,6 @@
-// === Module 11177: TagGroupShared ===
+// === Module 11179: TagGroupShared ===
 
-// Module 11177 (TagGroupShared)
+// Module 11179 (TagGroupShared)
 import size from "module_2" /* 2 */;
 
 let closure_0 = { xs: "body-xs/normal", sm: "body-sm/normal", md: "body-md/normal" };

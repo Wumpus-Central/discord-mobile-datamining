@@ -1,8 +1,8 @@
-// === Module 19494: ContentInventoryEntryRow ===
+// === Module 19513: ContentInventoryEntryRow ===
 
-// Module 19494 (ContentInventoryEntryRow)
-import GamingLikeEntryRowDefault from "GamingLikeEntryRow" /* 19495 */;
-import CustomStatusEntryRowDefault from "CustomStatusEntryRow" /* 19502 */;
+// Module 19513 (ContentInventoryEntryRow)
+import GamingLikeEntryRowDefault from "GamingLikeEntryRow" /* 19514 */;
+import CustomStatusEntryRowDefault from "CustomStatusEntryRow" /* 19521 */;
 import noop from "module_19" /* 19 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
 

@@ -1,18 +1,18 @@
-// === Module 19992: layout/SearchBar ===
+// === Module 20004: layout/SearchBar ===
 
-// Module 19992 (layout/SearchBar)
+// Module 20004 (layout/SearchBar)
 import util from "util" /* 1114 */;
 import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5407 */;
 import useChannelName from "useChannelName" /* 6023 */;
-import SearchPlatformUtils from "SearchPlatformUtils" /* 12487 */;
-import TrackingDefault from "Tracking" /* 12509 */;
-import SearchPlatformActionCreatorsDefault from "SearchPlatformActionCreators" /* 12518 */;
+import SearchPlatformUtils from "SearchPlatformUtils" /* 12603 */;
+import TrackingDefault from "Tracking" /* 12625 */;
+import SearchPlatformActionCreatorsDefault from "SearchPlatformActionCreators" /* 12634 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
 import UserStore from "UserStore" /* 1392 */;
-import SearchQueryStore from "SearchQueryStore" /* 12502 */;
+import SearchQueryStore from "SearchQueryStore" /* 12618 */;
 
 const SearchPlatformUtilsDefault = SearchPlatformUtils;
 

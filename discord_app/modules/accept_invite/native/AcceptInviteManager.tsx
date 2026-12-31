@@ -1,13 +1,13 @@
-// === Module 20725: AcceptInviteManager ===
+// === Module 20732: AcceptInviteManager ===
 
-// Module 20725 (AcceptInviteManager)
+// Module 20732 (AcceptInviteManager)
 import router_utils from "router_utils" /* 1100 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5974 */;
 import InviteTypeUtils from "InviteTypeUtils" /* 6036 */;
 import DisplayedInviteActionCreators from "DisplayedInviteActionCreators" /* 9713 */;
-import FriendInviteUtils from "FriendInviteUtils" /* 20727 */;
+import FriendInviteUtils from "FriendInviteUtils" /* 20734 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
@@ -135,7 +135,7 @@ const prototype = function AcceptInviteManager() {
         } else {
           ActionSheetActionCreatorsDefault.hideActionSheet();
           const obj4 = { code, isRegistration: applyArgumentsResult._isRegistration, deeplinkAttemptId, inviteInstanceId };
-          ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(20726, dependencyMap.paths), obj4, ACCEPT_INVITE_MODAL_KEY);
+          ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(20733, dependencyMap.paths), obj4, ACCEPT_INVITE_MODAL_KEY);
           flag = false;
         }
       }

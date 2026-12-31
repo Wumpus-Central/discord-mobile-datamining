@@ -16,10 +16,10 @@ import safeTransitionTo from "safeTransitionTo" /* 7903 */;
 import InstantInviteActionCreatorsDefault from "InstantInviteActionCreators" /* 8162 */;
 import QuestUtils from "QuestUtils" /* 9927 */;
 import SocialLayerStorefrontNativeActionCreators from "SocialLayerStorefrontNativeActionCreators" /* 10752 */;
-import GamesActionCreatorsDefault from "GamesActionCreators" /* 11216 */;
-import SuspiciousDownloadModalActionCreatorsDefault from "SuspiciousDownloadModalActionCreators" /* 12711 */;
-import activityBookmarkUtils from "activityBookmarkUtils" /* 13530 */;
-import openConjureProjectLinkSheet from "openConjureProjectLinkSheet" /* 15658 */;
+import GamesActionCreatorsDefault from "GamesActionCreators" /* 11218 */;
+import SuspiciousDownloadModalActionCreatorsDefault from "SuspiciousDownloadModalActionCreators" /* 12825 */;
+import activityBookmarkUtils from "activityBookmarkUtils" /* 13631 */;
+import openConjureProjectLinkSheet from "openConjureProjectLinkSheet" /* 15685 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
@@ -75,7 +75,7 @@ let closure_20 = async function _openInviteModal() {
             const obj4 = { value, done: true };
             return obj4;
           } else {
-            const obj5 = { type: "DISPLAYED_INVITE_SHOW", code, username: "t", deeplinkAttemptId: "JSON", invite_instance_id };
+            const obj5 = { type: "DISPLAYED_INVITE_SHOW", code, username: "t", deeplinkAttemptId: "backgroundColor", invite_instance_id };
             c3 = 1;
             c2 = 1;
             const obj6 = { value: DispatcherDefault.dispatch(obj5), done: false };
@@ -311,7 +311,7 @@ export default function getOnClick(url) {
         if (_undefined.type !== CodedLink.CodedLinkType.APP_DIRECTORY_STOREFRONT) {
           let result = storefrontMessageEmbedCodedLink.parseStorefrontSkuCodedLink(code);
           if (result == null) {
-            result = { applicationId: "channelId", skuId: "guildId" };
+            result = { applicationId: "AnalyticEvents", skuId: "Symbol" };
           }
           const tmp3Result = storefrontMessageEmbedCodedLink;
         }
@@ -324,7 +324,7 @@ export default function getOnClick(url) {
         openURLDefault(closure_0);
         return true;
       }
-      result = { applicationId: code, skuId: "isArray" };
+      result = { applicationId: code, skuId: "DARK" };
     };
   }
   if (null != findCodedLinkResult) {
@@ -407,7 +407,7 @@ export default function getOnClick(url) {
         }
         [closure_0, closure_1] = _undefined.code.split("-");
         const tmp2 = _slicedToArray(_undefined.code.split("-"), 2);
-        asyncRequireImpl(15657, dependencyMap.paths).then((openGuildProductLink) => {
+        asyncRequireImpl(15684, dependencyMap.paths).then((openGuildProductLink) => {
           openGuildProductLink.openGuildProductLink(url, analyticsLocations);
         });
         return true;

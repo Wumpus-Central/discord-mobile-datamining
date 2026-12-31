@@ -1,6 +1,6 @@
-// === Module 18121: FloatingApplyButton ===
+// === Module 18142: FloatingApplyButton ===
 
-// Module 18121 (FloatingApplyButton)
+// Module 18142 (FloatingApplyButton)
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
 import _modDef1662 from "module_1662" /* 1662 */;

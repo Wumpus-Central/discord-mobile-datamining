@@ -1,9 +1,9 @@
-// === Module 12804: AppLauncherContext ===
+// === Module 12916: AppLauncherContext ===
 
-// Module 12804 (AppLauncherContext)
+// Module 12916 (AppLauncherContext)
 import _mod1662 from "module_1662" /* 1662 */;
-import AppLauncherTypes from "AppLauncherTypes" /* 11225 */;
-import useDefaultAppLauncherWidth from "useDefaultAppLauncherWidth" /* 12805 */;
+import AppLauncherTypes from "AppLauncherTypes" /* 11227 */;
+import useDefaultAppLauncherWidth from "useDefaultAppLauncherWidth" /* 12917 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -84,7 +84,7 @@ export function useAppLauncherContext() {
     }
   });
   items = [defaultAppLauncherWidth, TEXT, ref, sharedValue, sharedValue1];
-  const memo = noop.useMemo(() => ({ keyboardCloseReasonRef, bottomSheetIndex: sharedValue, bottomSheetPosition: sharedValue1, bottomSheetExpandReasonRef, chatInputRef: ref, width: defaultAppLauncherWidth, entrypoint: TEXT, onActivityItemSelected: "Boolean" }), items);
+  const memo = noop.useMemo(() => ({ keyboardCloseReasonRef, bottomSheetIndex: sharedValue, bottomSheetPosition: sharedValue1, bottomSheetExpandReasonRef, chatInputRef: ref, width: defaultAppLauncherWidth, entrypoint: TEXT, onActivityItemSelected: "y" }), items);
   context = noop.useContext(context);
   if (context == null) {
     context = memo;

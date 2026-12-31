@@ -1,8 +1,8 @@
-// === Module 12063: SavedMessageHelpers ===
+// === Module 12180: SavedMessageHelpers ===
 
-// Module 12063 (SavedMessageHelpers)
+// Module 12180 (SavedMessageHelpers)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import SavedMessagesStore from "SavedMessagesStore" /* 12057 */;
+import SavedMessagesStore from "SavedMessagesStore" /* 12174 */;
 
 const require = fn;
 let closure_8 = async function _addOrUpdateSavedMessage(arg0) {
@@ -83,8 +83,8 @@ let closure_8 = async function _addOrUpdateSavedMessage(arg0) {
                           const intl5 = tmp9(1114).intl;
                           obj3.cancelText = intl5.string(closure_0(1114).t.ZGbTcy);
                           obj3.onCancel = function onCancel() {
-                            const SavedMessageSortTypes = displayToast(12053).SavedMessageSortTypes;
-                            return displayToast(12052).showForLaterModal(closure_0 ? SavedMessageSortTypes.REMINDER : SavedMessageSortTypes.BOOKMARK);
+                            const SavedMessageSortTypes = displayToast(12170).SavedMessageSortTypes;
+                            return displayToast(12169).showForLaterModal(closure_0 ? SavedMessageSortTypes.REMINDER : SavedMessageSortTypes.BOOKMARK);
                           };
                           closure_1(5833).show(obj3);
                           return null;
@@ -273,7 +273,7 @@ let closure_9 = async function _removeSavedMessage(arg0) {
   }
 };
 const AbortCodes = fn(1071).AbortCodes;
-const SavedMessagesConstants = fn(12064);
+const SavedMessagesConstants = fn(12181);
 ({ SAVED_BOOKMARKS_MAX: closure_6, SAVED_REMINDERS_MAX: metroImportDefault } = SavedMessagesConstants);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/saved_messages/SavedMessageHelpers.native.tsx");

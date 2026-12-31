@@ -1,12 +1,12 @@
-// === Module 20329: OrbsArcadeGameScreen ===
+// === Module 20341: OrbsArcadeGameScreen ===
 
-// Module 20329 (OrbsArcadeGameScreen)
+// Module 20341 (OrbsArcadeGameScreen)
 import nativeDefault from "native" /* 575 */;
 import Link from "Link" /* 1510 */;
 import leaveFrame from "leaveFrame" /* 8039 */;
 import noop from "module_19" /* 19 */;
 import FramesStore from "FramesStore" /* 5579 */;
-import OrbsArcadeStore from "OrbsArcadeStore" /* 17746 */;
+import OrbsArcadeStore from "OrbsArcadeStore" /* 17767 */;
 
 require = fn;
 const View = fn(17).View;
@@ -15,7 +15,7 @@ const FramesConstants = fn(5580);
 ({ getFrameLaunchParams: closure_8, isLaunched: closure_9, FrameLayoutModes } = FramesConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
-const presentation = { layoutMode: FrameLayoutModes.FOCUSED, portraitSafeAreasConfig: fn(20330).DEFAULT_PORTRAIT_SAFE_AREAS_CONFIG };
+const presentation = { layoutMode: FrameLayoutModes.FOCUSED, portraitSafeAreasConfig: fn(20342).DEFAULT_PORTRAIT_SAFE_AREAS_CONFIG };
 const createStyles = fn(5398);
 const obj2 = { container: { flex: 1, backgroundColor: nativeDefault.colors.BLACK }, wrapper: null, header: null };
 let obj3 = { flex: 1, backgroundColor: nativeDefault.colors.BLACK };

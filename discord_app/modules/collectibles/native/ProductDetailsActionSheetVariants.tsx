@@ -1,6 +1,6 @@
-// === Module 15410: ProductDetailsActionSheetVariants ===
+// === Module 15436: ProductDetailsActionSheetVariants ===
 
-// Module 15410 (ProductDetailsActionSheetVariants)
+// Module 15436 (ProductDetailsActionSheetVariants)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import Pressables from "Pressables" /* 7032 */;

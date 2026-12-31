@@ -1,6 +1,6 @@
-// === Module 15879: LocalSvg ===
+// === Module 15906: LocalSvg ===
 
-// Module 15879 (LocalSvg)
+// Module 15906 (LocalSvg)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;

@@ -1,11 +1,11 @@
-// === Module 17459: SensitiveContentFiltersNotices ===
+// === Module 17480: SensitiveContentFiltersNotices ===
 
-// Module 17459 (SensitiveContentFiltersNotices)
+// Module 17480 (SensitiveContentFiltersNotices)
 import util from "util" /* 1114 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2198 */;
 import LinkingDefault from "Linking" /* 6114 */;
 import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8207 */;
-import SafetySettingsNoticeDefault from "SafetySettingsNotice" /* 17311 */;
+import SafetySettingsNoticeDefault from "SafetySettingsNotice" /* 17332 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -21,7 +21,7 @@ export function SensitiveContentFiltersTeenNotice() {
   let obj = require("AgeNoticeSettingsNoticesLazy");
   _require = require("SensitiveMediaGoreRedactionSettingsUtils").useSensitiveContentFilterHelpArticle();
   if (isAgeNoticeSettingsNoticeEnabled) {
-    let tmp4Result = jsx(tmp(17449).ContentFiltersTeenNotice, {});
+    let tmp4Result = jsx(tmp(17470).ContentFiltersTeenNotice, {});
   } else {
     const obj3 = {
       label: tmp(1114).t.EUo0yj,

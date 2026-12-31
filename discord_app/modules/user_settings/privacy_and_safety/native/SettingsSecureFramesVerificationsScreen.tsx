@@ -1,6 +1,6 @@
-// === Module 18661: SettingsSecureFramesVerificationsScreen ===
+// === Module 18680: SettingsSecureFramesVerificationsScreen ===
 
-// Module 18661 (SettingsSecureFramesVerificationsScreen)
+// Module 18680 (SettingsSecureFramesVerificationsScreen)
 import util from "util" /* 1114 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import SecureFramesUtils from "SecureFramesUtils" /* 9544 */;
@@ -105,7 +105,7 @@ export default function SettingsSecureFramesVerificationsScreen() {
     navigation.setOptions(obj);
   });
   const obj4 = navigation(5599);
-  secureFramesUserVerifiedKeys = userId(18657).useSecureFramesUserVerifiedKeys(userId);
+  secureFramesUserVerifiedKeys = userId(18676).useSecureFramesUserVerifiedKeys(userId);
   const items1 = [userId, secureFramesUserVerifiedKeys];
   const items2 = [navigation, secureFramesUserVerifiedKeys];
   const memo = secureFramesUserVerifiedKeys.useMemo(() => {
@@ -126,7 +126,7 @@ export default function SettingsSecureFramesVerificationsScreen() {
   }, items2);
   const obj6 = { style: tmp.list, children: null };
   const obj7 = { keyExtractor, getItemType, renderItem, data: memo, contentContainerStyle: tmp.listContent, ListFooterComponent: null };
-  const obj5 = userId(18657);
+  const obj5 = userId(18676);
   obj7.ListFooterComponent = <View style={tmp.listFooter}><ClearVerificationsListFooter userId={userId} /></View>;
   obj6.children = jsx(userId(7793).FlashList, { keyExtractor, getItemType, renderItem, data: memo, contentContainerStyle: tmp.listContent, ListFooterComponent: null });
   return <View style={tmp.list}>{null}</View>;

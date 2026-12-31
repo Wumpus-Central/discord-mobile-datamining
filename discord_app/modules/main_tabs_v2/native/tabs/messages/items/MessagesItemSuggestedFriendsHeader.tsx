@@ -1,6 +1,6 @@
-// === Module 18922: MessagesItemSuggestedFriendsHeader ===
+// === Module 18941: MessagesItemSuggestedFriendsHeader ===
 
-// Module 18922 (MessagesItemSuggestedFriendsHeader)
+// Module 18941 (MessagesItemSuggestedFriendsHeader)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import _mod1662 from "module_1662" /* 1662 */;

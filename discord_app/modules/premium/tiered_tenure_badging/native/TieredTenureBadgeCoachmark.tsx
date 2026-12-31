@@ -1,10 +1,10 @@
-// === Module 15385: TieredTenureBadgeCoachmark ===
+// === Module 15411: TieredTenureBadgeCoachmark ===
 
-// Module 15385 (TieredTenureBadgeCoachmark)
+// Module 15411 (TieredTenureBadgeCoachmark)
 import util from "util" /* 1114 */;
 import dismissible_content from "dismissible_content" /* 5234 */;
 import FastImageDefault from "FastImage" /* 6122 */;
-import useMobileTenureBadgeImages from "useMobileTenureBadgeImages" /* 14531 */;
+import useMobileTenureBadgeImages from "useMobileTenureBadgeImages" /* 14612 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -84,6 +84,6 @@ export default function TieredTenureBadgeCoachmark(arg0) {
     return obj;
   }, items2);
   const tmpResult3 = tieredTenureBadgeData(9915);
-  const coachmark = tieredTenureBadgeData(12002).useCoachmark(targetRef, memo);
+  const coachmark = tieredTenureBadgeData(12119).useCoachmark(targetRef, memo);
   return null;
 };

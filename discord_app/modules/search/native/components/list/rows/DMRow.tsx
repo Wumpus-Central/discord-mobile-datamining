@@ -1,6 +1,6 @@
-// === Module 20019: DMRow ===
+// === Module 20031: DMRow ===
 
-// Module 20019 (DMRow)
+// Module 20031 (DMRow)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
 import UserUtils from "UserUtils" /* 5599 */;
@@ -8,7 +8,7 @@ import Text_Text from "Text/Text" /* 5926 */;
 import _modDef9431 from "module_9431" /* 9431 */;
 import BotTagDefault from "BotTag" /* 9496 */;
 import ActivityStatusDefault from "ActivityStatus" /* 10828 */;
-import _modDef14657 from "module_14657" /* 14657 */;
+import _modDef14738 from "module_14738" /* 14738 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -171,7 +171,7 @@ export default noop.memo(function DMRow(user) {
       let tmp4Result3 = null != premiumSince;
       if (tmp4Result3) {
         const obj6 = { style: title.tag, children: null };
-        const obj7 = { size: native.Icon.Sizes.REFRESH_SMALL_16, source: _modDef14657, disableColor: true };
+        const obj7 = { size: native.Icon.Sizes.REFRESH_SMALL_16, source: _modDef14738, disableColor: true };
         obj6.children = state(native.Icon, obj7);
         tmp4Result3 = state(timestampProducer, obj6);
       }

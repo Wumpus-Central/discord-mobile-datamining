@@ -1,6 +1,6 @@
-// === Module 13706: CommandListSortButton ===
+// === Module 13801: CommandListSortButton ===
 
-// Module 13706 (CommandListSortButton)
+// Module 13801 (CommandListSortButton)
 import nativeDefault from "native" /* 575 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
@@ -8,7 +8,7 @@ import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
-const CommandListSortOrder = fn(13690).CommandListSortOrder;
+const CommandListSortOrder = fn(13785).CommandListSortOrder;
 const ANDROID_FOREGROUND_RIPPLE = fn(1193).ANDROID_FOREGROUND_RIPPLE;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
@@ -37,7 +37,7 @@ export default function CommandListSortButton(sortOrder) {
     activeOpacity: 0.8,
     style: tmp.container,
     onPress: function handlePress() {
-      ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(13707, dependencyMap.paths), "CommandListSortActionSheet", {
+      ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(13802, dependencyMap.paths), "CommandListSortActionSheet", {
         sortOrder,
         onSortOptionPress,
         onClose() {
@@ -48,7 +48,7 @@ export default function CommandListSortButton(sortOrder) {
     children: null
   };
   const obj2 = { style: tmp.button, children: null };
-  items = [closure_6(sortOrder(5926).Text, { variant: "body-sm/medium", color: "text-default", children: stringResult }), closure_6(sortOrder(13518).ChevronSmallDownIcon, { size: "xs", color: onSortOptionPress(575).colors.TEXT_DEFAULT })];
+  items = [closure_6(sortOrder(5926).Text, { variant: "body-sm/medium", color: "text-default", children: stringResult }), closure_6(sortOrder(11372).ChevronSmallDownIcon, { size: "xs", color: onSortOptionPress(575).colors.TEXT_DEFAULT })];
   obj2.children = items;
   obj.children = closure_7(View, obj2);
   return closure_6(sortOrder(7032).PressableOpacity, obj);

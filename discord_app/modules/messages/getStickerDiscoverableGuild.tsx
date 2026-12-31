@@ -1,6 +1,6 @@
-// === Module 11700: getStickerDiscoverableGuild ===
+// === Module 11864: getStickerDiscoverableGuild ===
 
-// Module 11700 (getStickerDiscoverableGuild)
+// Module 11864 (getStickerDiscoverableGuild)
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;
 import GuildDiscoveryUtils from "GuildDiscoveryUtils" /* 9203 */;

@@ -1,6 +1,6 @@
-// === Module 16705: WarningCircle ===
+// === Module 16726: WarningCircle ===
 
-// Module 16705 (WarningCircle)
+// Module 16726 (WarningCircle)
 import inlineStyles from "inlineStyles" /* 8276 */;
 import noop from "module_19" /* 19 */;
 

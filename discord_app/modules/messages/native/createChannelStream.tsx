@@ -1,12 +1,12 @@
-// === Module 13536: createChannelStream ===
+// === Module 13637: createChannelStream ===
 
-// Module 13536 (createChannelStream)
+// Module 13637 (createChannelStream)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import UnlinkedGamePlayerPlaceholders from "UnlinkedGamePlayerPlaceholders" /* 8643 */;
-import isNewMessageGroupDefault from "isNewMessageGroup" /* 12604 */;
-import tryInjectMessage from "tryInjectMessage" /* 13537 */;
-import PushFeedbackStore from "PushFeedbackStore" /* 12373 */;
-import EditMessageStore from "EditMessageStore" /* 12375 */;
+import isNewMessageGroupDefault from "isNewMessageGroup" /* 12720 */;
+import tryInjectMessage from "tryInjectMessage" /* 13638 */;
+import PushFeedbackStore from "PushFeedbackStore" /* 12490 */;
+import EditMessageStore from "EditMessageStore" /* 12492 */;
 import UploadStore from "UploadStore" /* 8615 */;
 
 const require = globalThis.__r;

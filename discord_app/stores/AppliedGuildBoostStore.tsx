@@ -1,6 +1,6 @@
-// === Module 14097: AppliedGuildBoostStore ===
+// === Module 14184: AppliedGuildBoostStore ===
 
-// Module 14097 (AppliedGuildBoostStore)
+// Module 14184 (AppliedGuildBoostStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 

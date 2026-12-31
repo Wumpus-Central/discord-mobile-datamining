@@ -1,17 +1,17 @@
-// === Module 18706: ParentalControlsFriendRequestsMutualFriendsSetting ===
+// === Module 18725: ParentalControlsFriendRequestsMutualFriendsSetting ===
 
-// Module 18706 (ParentalControlsFriendRequestsMutualFriendsSetting)
+// Module 18725 (ParentalControlsFriendRequestsMutualFriendsSetting)
 import util from "util" /* 1114 */;
 import FlagUtilsAll from "FlagUtils" /* 1410 */;
 import UserSettingsUtils from "UserSettingsUtils" /* 7531 */;
-import ParentalControlledUserSettings from "ParentalControlledUserSettings" /* 17453 */;
-import FamilyCenterSaveErrorUtils from "FamilyCenterSaveErrorUtils" /* 17457 */;
+import ParentalControlledUserSettings from "ParentalControlledUserSettings" /* 17474 */;
+import FamilyCenterSaveErrorUtils from "FamilyCenterSaveErrorUtils" /* 17478 */;
 import noop from "module_19" /* 19 */;
 import FamilyCenterStore from "FamilyCenterStore" /* 8516 */;
 
 require = fn;
 const FriendSourceFlags = fn(1071).FriendSourceFlags;
-const SettingBuilders = fn(12411);
+const SettingBuilders = fn(12528);
 const toggle = SettingBuilders.createToggle({
   useTitle() {
     const intl = util.intl;
@@ -20,7 +20,7 @@ const toggle = SettingBuilders.createToggle({
   parent: fn(8658).MobileUserSettings.FAMILY_CENTER_PARENTAL_CONTROLS_SETTINGS,
   useValue: function useFriendRequestsMutualFriendsSettingValue() {
     const selectedTeenId = controlledSetting(8582).useSelectedTeenId();
-    const ParentalControlledFriendSourceFlags = controlledSetting(17453).ParentalControlledFriendSourceFlags;
+    const ParentalControlledFriendSourceFlags = controlledSetting(17474).ParentalControlledFriendSourceFlags;
     controlledSetting = ParentalControlledFriendSourceFlags.useControlledSetting(selectedTeenId);
     items = [controlledSetting];
     return noop.useMemo(() => UserSettingsUtils.computeFlags(controlledSetting), items).mutualFriends;

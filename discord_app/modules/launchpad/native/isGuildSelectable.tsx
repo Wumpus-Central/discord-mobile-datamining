@@ -1,6 +1,6 @@
-// === Module 20432: isGuildSelectable ===
+// === Module 20443: isGuildSelectable ===
 
-// Module 20432 (isGuildSelectable)
+// Module 20443 (isGuildSelectable)
 import StageInstanceStore from "StageInstanceStore" /* 5254 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5987 */;
 import GuildReadStateStore from "GuildReadStateStore" /* 9286 */;

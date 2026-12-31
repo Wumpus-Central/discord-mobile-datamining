@@ -13,7 +13,7 @@ import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5578 */;
-import PopoutWindowStore from "PopoutWindowStore" /* 12614 */;
+import PopoutWindowStore from "PopoutWindowStore" /* 12730 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildStore from "GuildStore" /* 5262 */;
@@ -304,7 +304,7 @@ let closure_24 = async function _runPrimaryAppCommandOrJoinEmbeddedActivity(arg0
                 application = application.getApplication(arg0);
                 const result = closure_1_0(2160).supportsEmbeddedSurface(application, closure_1_0(5581).EmbeddedSurfaceType.MAIN);
                 const obj = closure_1_0(2160);
-                const result1 = closure_1_0(11255).isActivityInTextSupportedForChannel(type);
+                const result1 = closure_1_0(11257).isActivityInTextSupportedForChannel(type);
                 if (tmp2) {
                   tmp2 = result;
                 }
@@ -623,7 +623,7 @@ let closure_26 = async function _maybeSendPrimaryAppCommand(arg0) {
                     };
                   }
                 };
-                nonce(11227)(obj);
+                nonce(11229)(obj);
               });
               c5 = 7;
               c6 = 1;

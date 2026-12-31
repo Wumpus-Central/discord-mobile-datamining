@@ -1,10 +1,10 @@
-// === Module 16963: NotificationSettingsConstants ===
+// === Module 16984: NotificationSettingsConstants ===
 
-// Module 16963 (NotificationSettingsConstants)
+// Module 16984 (NotificationSettingsConstants)
 import util from "util" /* 1114 */;
 import _modDef3395 from "module_3395" /* 3395 */;
-import NotifSettings from "NotifSettings" /* 16964 */;
-import NotifTypes from "NotifTypes" /* 16965 */;
+import NotifSettings from "NotifSettings" /* 16985 */;
+import NotifTypes from "NotifTypes" /* 16986 */;
 import size from "module_2" /* 2 */;
 
 const obj = { badge: true, visibility: "popup", vibrate: true, sound: true };

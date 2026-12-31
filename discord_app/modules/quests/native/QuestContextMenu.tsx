@@ -1,6 +1,6 @@
-// === Module 17824: QuestContextMenu ===
+// === Module 17845: QuestContextMenu ===
 
-// Module 17824 (QuestContextMenu)
+// Module 17845 (QuestContextMenu)
 import util from "util" /* 1114 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5407 */;
@@ -18,9 +18,9 @@ import AnalyticsTypes from "AnalyticsTypes" /* 9947 */;
 import captureAdUserActionTypes from "captureAdUserActionTypes" /* 10037 */;
 import QuestCopyUtils from "QuestCopyUtils" /* 10056 */;
 import QuestPlatformUtils from "QuestPlatformUtils" /* 10073 */;
-import QuestDisclosureModalActionCreatorsDefault from "QuestDisclosureModalActionCreators" /* 12237 */;
-import LinkExternalSmallIcon from "LinkExternalSmallIcon" /* 13070 */;
-import _modDef17786 from "module_17786" /* 17786 */;
+import QuestDisclosureModalActionCreatorsDefault from "QuestDisclosureModalActionCreators" /* 12356 */;
+import LinkExternalSmallIcon from "LinkExternalSmallIcon" /* 13174 */;
+import _modDef17807 from "module_17807" /* 17807 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import noop from "module_19" /* 19 */;
 import QuestStore from "QuestStore" /* 9897 */;
@@ -136,7 +136,7 @@ export default noop.memo(function QuestContextMenu(children) {
     const intl = util.intl;
     obj2.label = intl.string(util.t.GcsZKJ);
     obj2.action = callback2;
-    obj2.iconSource = _modDef17786;
+    obj2.iconSource = _modDef17807;
     items[1] = obj2;
     if (flag) {
       const obj3 = { label: null, IconComponent: null, action: null };

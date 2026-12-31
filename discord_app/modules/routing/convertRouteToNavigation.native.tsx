@@ -1,6 +1,6 @@
-// === Module 15085: convertRouteToNavigation ===
+// === Module 15166: convertRouteToNavigation ===
 
-// Module 15085 (convertRouteToNavigation)
+// Module 15166 (convertRouteToNavigation)
 import Constants from "Constants" /* 1071 */;
 import ChannelConstants from "ChannelConstants" /* 5256 */;
 import NavigationRouteUtils from "NavigationRouteUtils" /* 5543 */;
@@ -10,7 +10,7 @@ import matchPathCompat from "matchPathCompat" /* 5557 */;
 import RouteUtils from "RouteUtils" /* 5570 */;
 import ConjureGuildExperiment from "ConjureGuildExperiment" /* 5791 */;
 import openChannelSecondaryViewChat from "openChannelSecondaryViewChat" /* 9308 */;
-import openConjureHomeScreenDefault from "openConjureHomeScreen" /* 11043 */;
+import openConjureHomeScreenDefault from "openConjureHomeScreen" /* 11045 */;
 import size from "module_2" /* 2 */;
 
 const Routes = Constants.Routes;
@@ -103,7 +103,7 @@ export function convertRouteToNavigation(pathname) {
                   const tmpResult26 = NavigationRouteUtils;
                 }
                 if (tmp19) {
-                  const obj11 = { channelId, guildId, messageId, subRouteId: tmp15, conjureListFromChannels: null, replaceChannelAndFixRoot: "d" };
+                  const obj11 = { channelId, guildId, messageId, subRouteId: tmp15, conjureListFromChannels: null, replaceChannelAndFixRoot: "round" };
                   let tmp20 = channelId === StaticChannelRoute.CONJURE_PROJECT;
                   if (tmp20) {
                     tmp20 = null == tmp15;

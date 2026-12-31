@@ -1,8 +1,8 @@
-// === Module 11098: applicationWidgetSurfaces ===
+// === Module 11100: applicationWidgetSurfaces ===
 
-// Module 11098 (applicationWidgetSurfaces)
-import ApplicationWidgetConfigSurface from "ApplicationWidgetConfigSurface" /* 11099 */;
-import resolvedValuesFromUserApplicationIdentityProfile from "resolvedValuesFromUserApplicationIdentityProfile" /* 11100 */;
+// Module 11100 (applicationWidgetSurfaces)
+import ApplicationWidgetConfigSurface from "ApplicationWidgetConfigSurface" /* 11101 */;
+import resolvedValuesFromUserApplicationIdentityProfile from "resolvedValuesFromUserApplicationIdentityProfile" /* 11102 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/user_profile/applicationWidgetSurfaces.tsx");

@@ -1,12 +1,12 @@
-// === Module 13084: GuildAntiRaidActionCreators ===
+// === Module 13188: GuildAntiRaidActionCreators ===
 
-// Module 13084 (GuildAntiRaidActionCreators)
+// Module 13188 (GuildAntiRaidActionCreators)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;
 import _modDef2178 from "module_2178" /* 2178 */;
 import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5786 */;
 import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9446 */;
-import getGuildSafetyAlertsChannelIdDefault from "getGuildSafetyAlertsChannelId" /* 11405 */;
+import getGuildSafetyAlertsChannelIdDefault from "getGuildSafetyAlertsChannelId" /* 11599 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import GuildStore from "GuildStore" /* 5262 */;
 

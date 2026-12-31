@@ -1,12 +1,12 @@
-// === Module 14582: AppIconUtils ===
+// === Module 14663: AppIconUtils ===
 
-// Module 14582 (AppIconUtils)
+// Module 14663 (AppIconUtils)
 import LoggerDefault from "Logger" /* 3 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import MetaQuestUtils from "MetaQuestUtils" /* 1634 */;
 import AppIconTypes from "AppIconTypes" /* 5424 */;
 import useMountEffectDefault from "useMountEffect" /* 5935 */;
-import NativeAppIconModuleDefault from "NativeAppIconModule" /* 14583 */;
+import NativeAppIconModuleDefault from "NativeAppIconModule" /* 14664 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;

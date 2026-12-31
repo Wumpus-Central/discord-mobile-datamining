@@ -1,6 +1,6 @@
-// === Module 15046: useIsGuestOrLurker ===
+// === Module 15127: useIsGuestOrLurker ===
 
-// Module 15046 (useIsGuestOrLurker)
+// Module 15127 (useIsGuestOrLurker)
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
 import GuildStore from "GuildStore" /* 5262 */;
 

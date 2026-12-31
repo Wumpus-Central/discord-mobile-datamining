@@ -1,6 +1,6 @@
-// === Module 15938: ActivateDeviceSharedStyles ===
+// === Module 15965: ActivateDeviceSharedStyles ===
 
-// Module 15938 (ActivateDeviceSharedStyles)
+// Module 15965 (ActivateDeviceSharedStyles)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/activate_device/native/ActivateDeviceSharedStyles.tsx");

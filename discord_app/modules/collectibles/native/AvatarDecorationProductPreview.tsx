@@ -1,6 +1,6 @@
-// === Module 15395: AvatarDecorationProductPreview ===
+// === Module 15421: AvatarDecorationProductPreview ===
 
-// Module 15395 (AvatarDecorationProductPreview)
+// Module 15421 (AvatarDecorationProductPreview)
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
 import useShopProductItems from "useShopProductItems" /* 8906 */;
@@ -25,8 +25,8 @@ export default function AvatarDecorationProductPreview(product) {
     const intl = util.intl;
     const obj4 = { a11y_text: firstAvatarDecoration.label };
     obj3.accessibilityLabel = intl.formatToPlainString(util.t.Do2lxE, obj4);
-    const obj5 = { user: currentUser, guildId: "isArray", size: native.AvatarSizes.GIFT_START, avatarDecoration: firstAvatarDecoration, animate: null };
-    obj3.children = jsx(native.Avatar, { user: currentUser, guildId: "isArray", size: native.AvatarSizes.GIFT_START, avatarDecoration: firstAvatarDecoration, animate: null });
+    const obj5 = { user: currentUser, guildId: "DARK", size: native.AvatarSizes.GIFT_START, avatarDecoration: firstAvatarDecoration, animate: null };
+    obj3.children = jsx(native.Avatar, { user: currentUser, guildId: "DARK", size: native.AvatarSizes.GIFT_START, avatarDecoration: firstAvatarDecoration, animate: null });
     tmp5 = <View style={tmp.fullSizePreview} pointerEvents="box-none" accessibilityLabel={null} accessibilityRole="image" accessible>{null}</View>;
   }
   return tmp5;

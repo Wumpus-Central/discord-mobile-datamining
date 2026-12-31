@@ -1,10 +1,10 @@
-// === Module 21447: MessageSendFailureNotificationManager ===
+// === Module 21454: MessageSendFailureNotificationManager ===
 
-// Module 21447 (MessageSendFailureNotificationManager)
+// Module 21454 (MessageSendFailureNotificationManager)
 import util from "util" /* 1114 */;
-import InAppNotificationUtils from "InAppNotificationUtils" /* 11400 */;
-import InAppNotificationActionCreatorsDefault from "InAppNotificationActionCreators" /* 11402 */;
-import PushNotificationDefault from "PushNotification" /* 13925 */;
+import InAppNotificationUtils from "InAppNotificationUtils" /* 11594 */;
+import InAppNotificationActionCreatorsDefault from "InAppNotificationActionCreators" /* 11596 */;
+import PushNotificationDefault from "PushNotification" /* 14014 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5768 */;
 import UserStore from "UserStore" /* 1392 */;
@@ -76,7 +76,7 @@ function handleMessageCreate(message) {
 }
 const Constants = fn(1071);
 ({ InAppNotificationTypes: metroImportDefault, MessageStates: closure_8 } = Constants);
-const LocalNotificationTypes = fn(16271).LocalNotificationTypes;
+const LocalNotificationTypes = fn(16298).LocalNotificationTypes;
 const prototype = function MessageSendFailureNotificationManager() {
   const applyArgumentsResult = HermesBuiltin.applyArguments(new.target, new.target);
   applyArgumentsResult.actions = { MESSAGE_CREATE: handleMessageCreate, MESSAGE_SEND_FAILED: handleMessageSendFailure };

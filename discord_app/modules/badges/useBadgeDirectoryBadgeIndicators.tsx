@@ -1,10 +1,10 @@
-// === Module 14488: useBadgeDirectoryBadgeIndicators ===
+// === Module 14569: useBadgeDirectoryBadgeIndicators ===
 
-// Module 14488 (useBadgeDirectoryBadgeIndicators)
+// Module 14569 (useBadgeDirectoryBadgeIndicators)
 import BadgeDirectoryActionCreators from "BadgeDirectoryActionCreators" /* 9100 */;
-import BadgeUtils from "BadgeUtils" /* 14487 */;
+import BadgeUtils from "BadgeUtils" /* 14568 */;
 import noop from "module_19" /* 19 */;
-import BadgeDirectorySeenStore from "BadgeDirectorySeenStore" /* 14489 */;
+import BadgeDirectorySeenStore from "BadgeDirectorySeenStore" /* 14570 */;
 
 require = fn;
 const size = fn(2);

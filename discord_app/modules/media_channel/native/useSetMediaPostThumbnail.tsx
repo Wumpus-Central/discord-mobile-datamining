@@ -1,6 +1,6 @@
-// === Module 11935: useSetMediaPostThumbnail ===
+// === Module 11406: useSetMediaPostThumbnail ===
 
-// Module 11935 (useSetMediaPostThumbnail)
+// Module 11406 (useSetMediaPostThumbnail)
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7862 */;
 import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 10183 */;

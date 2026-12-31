@@ -1,8 +1,8 @@
-// === Module 21039: GuildSettingsModalIntegrationsApps ===
+// === Module 21046: GuildSettingsModalIntegrationsApps ===
 
-// Module 21039 (GuildSettingsModalIntegrationsApps)
+// Module 21046 (GuildSettingsModalIntegrationsApps)
 import noop from "module_19" /* 19 */;
-import ApplicationSubscriptionsStore from "ApplicationSubscriptionsStore" /* 21029 */;
+import ApplicationSubscriptionsStore from "ApplicationSubscriptionsStore" /* 21036 */;
 
 const require = fn;
 const jsxProd = fn(21);
@@ -35,10 +35,10 @@ export default function GuildSettingsModalIntegrationsApps(guildId) {
     children: apps.map((integrationId) => {
       closure_0 = integrationId;
       ({ application, integration } = integrationId);
-      const integrationHasBotResult = guildId(21040).integrationHasBot(application, integration);
+      const integrationHasBotResult = guildId(21047).integrationHasBot(application, integration);
       const hasItem = set.has(application.id);
-      const obj = guildId(21040);
-      const result = guildId(21040).integrationHasCommands(application, integration, closure_2);
+      const obj = guildId(21047);
+      const result = guildId(21047).integrationHasCommands(application, integration, closure_2);
       let tmp6;
       if (closure_5 != null) {
         tmp6 = closure_5(application);
@@ -52,15 +52,15 @@ export default function GuildSettingsModalIntegrationsApps(guildId) {
         const obj5 = { variant, color, lineClamp: 1, style: name.name, children: application.name };
         items = [closure_1_4(guildId(5926).Text, obj5), ];
         const obj6 = { size: "xs", color: apps(575).colors.ICON_SUBTLE };
-        items[1] = closure_1_4(guildId(17910).TicketIcon, obj6);
+        items[1] = closure_1_4(guildId(17931).TicketIcon, obj6);
         obj4.children = items;
         name = closure_1_5(guildId(5925).Stack, obj4);
       } else {
         name = application.name;
       }
       const obj7 = { label: name, subLabel: null, icon: null, trailing: null, arrow: true, onPress: null };
-      const obj2 = guildId(21040);
-      obj7.subLabel = guildId(21040).getIntegrationAddedLabel(integration);
+      const obj2 = guildId(21047);
+      obj7.subLabel = guildId(21047).getIntegrationAddedLabel(integration);
       obj7.icon = tmp6;
       if (!integrationHasBotResult) {
         obj7.trailing = tmp16Result;
@@ -73,23 +73,23 @@ export default function GuildSettingsModalIntegrationsApps(guildId) {
       let tmp9Result = null;
       if (integrationHasBotResult) {
         const obj9 = { size: "sm", color: apps(575).colors.ICON_SUBTLE };
-        tmp9Result = closure_1_4(guildId(12705).RobotIcon, obj9);
+        tmp9Result = closure_1_4(guildId(12819).RobotIcon, obj9);
       }
       const items1 = [tmp9Result, , ];
       let tmp9Result3 = null;
       if (hasItem) {
         const obj10 = { size: "sm", color: apps(575).colors.ICON_SUBTLE };
-        tmp9Result3 = closure_1_4(guildId(20119).WebhookIcon, obj10);
+        tmp9Result3 = closure_1_4(guildId(20131).WebhookIcon, obj10);
       }
       items1[1] = tmp9Result3;
       let tmp9Result4 = null;
       if (result) {
         const obj11 = { size: "sm", color: apps(575).colors.ICON_SUBTLE };
-        tmp9Result4 = closure_1_4(guildId(12802).SlashBoxIcon, obj11);
+        tmp9Result4 = closure_1_4(guildId(12914).SlashBoxIcon, obj11);
       }
       items1[2] = tmp9Result4;
       obj8.children = items1;
-      const tmpResult = guildId(21040);
+      const tmpResult = guildId(21047);
       tmp16Result = closure_1_5(guildId(5925).Stack, obj8);
     })
   });

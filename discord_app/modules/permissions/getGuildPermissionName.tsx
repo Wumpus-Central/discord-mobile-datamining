@@ -1,6 +1,6 @@
-// === Module 19843: getGuildPermissionName ===
+// === Module 19862: getGuildPermissionName ===
 
-// Module 19843 (getGuildPermissionName)
+// Module 19862 (getGuildPermissionName)
 import permissions from "permissions" /* 7993 */;
 import size from "module_2" /* 2 */;
 

@@ -1,12 +1,12 @@
-// === Module 15114: conjureHomeProjectState ===
+// === Module 15195: conjureHomeProjectState ===
 
-// Module 15114 (conjureHomeProjectState)
+// Module 15195 (conjureHomeProjectState)
 import _modDef4499 from "module_4499" /* 4499 */;
 import getTimestampString from "getTimestampString" /* 6350 */;
 import conjureUnread from "conjureUnread" /* 7997 */;
 import conjureProjectMute from "conjureProjectMute" /* 7998 */;
-import ConjurePublishTypes from "ConjurePublishTypes" /* 11057 */;
-import conjureRailActivity from "conjureRailActivity" /* 15115 */;
+import ConjurePublishTypes from "ConjurePublishTypes" /* 11059 */;
+import conjureRailActivity from "conjureRailActivity" /* 11544 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
 import ReadStateStore from "ReadStateStore" /* 5577 */;
 import ConjureChatStore from "ConjureChatStore" /* 7981 */;
@@ -195,9 +195,9 @@ export function useConjureProjectItemState(project) {
     num = 0;
   }
   closure_1 = tmp;
-  let result = id(11057).conjureProjectHasBuild(project, null);
+  let result = id(11059).conjureProjectHasBuild(project, null);
   dependencyMap = result;
-  let obj = id(11057);
+  let obj = id(11059);
   items = [id, num > 0, result];
   return id(504).useStateFromStoresObject(items, () => {
     const publishStatus = ConjurePublishStatusStore.getPublishStatus(id);

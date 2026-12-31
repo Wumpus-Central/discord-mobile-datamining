@@ -1,6 +1,6 @@
-// === Module 19742: allowConjureBotPermissions ===
+// === Module 19763: allowConjureBotPermissions ===
 
-// Module 19742 (allowConjureBotPermissions)
+// Module 19763 (allowConjureBotPermissions)
 import ConjureActionCreators from "ConjureActionCreators" /* 7989 */;
 import conjureBotPermissions from "conjureBotPermissions" /* 7992 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;

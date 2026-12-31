@@ -1,12 +1,12 @@
-// === Module 12928: getSharedFrameDestination ===
+// === Module 13040: getSharedFrameDestination ===
 
-// Module 12928 (getSharedFrameDestination)
+// Module 13040 (getSharedFrameDestination)
 import GuildRecord from "GuildRecord" /* 5268 */;
 import ConjureProjectTypes from "ConjureProjectTypes" /* 5553 */;
 import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5581 */;
-import ConjurePublishTypes from "ConjurePublishTypes" /* 11057 */;
-import getFrameSurfaces from "getFrameSurfaces" /* 11222 */;
-import findLoadedAppChannelDefault from "findLoadedAppChannel" /* 12929 */;
+import ConjurePublishTypes from "ConjurePublishTypes" /* 11059 */;
+import getFrameSurfaces from "getFrameSurfaces" /* 11224 */;
+import findLoadedAppChannelDefault from "findLoadedAppChannel" /* 13041 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 8005 */;
 import size from "module_2" /* 2 */;

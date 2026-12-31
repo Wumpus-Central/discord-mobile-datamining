@@ -1,6 +1,6 @@
-// === Module 12774: GameOrganizationIcon ===
+// === Module 12886: GameOrganizationIcon ===
 
-// Module 12774 (GameOrganizationIcon)
+// Module 12886 (GameOrganizationIcon)
 import nativeDefault from "native" /* 575 */;
 import ImageProxyUtils from "ImageProxyUtils" /* 2166 */;
 import FastImageDefault from "FastImage" /* 6122 */;
@@ -12,7 +12,7 @@ get_ActivityIndicator = fn(17);
 ({ StyleSheet: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-let obj = { guild: fn(12775).GuildFallbackAbstractUI, character: fn(12779).CharacterFallbackAbstractUI };
+let obj = { guild: fn(12887).GuildFallbackAbstractUI, character: fn(12891).CharacterFallbackAbstractUI };
 const createStyles = fn(5398);
 let closure_10 = createStyles.createStyles((width, borderRadius) => {
   obj = { icon: null, dimmedOverlay: null };

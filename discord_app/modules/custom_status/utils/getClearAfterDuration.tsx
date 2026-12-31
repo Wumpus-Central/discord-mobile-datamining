@@ -1,8 +1,8 @@
-// === Module 15372: getClearAfterDuration ===
+// === Module 15398: getClearAfterDuration ===
 
-// Module 15372 (getClearAfterDuration)
+// Module 15398 (getClearAfterDuration)
 import _modDef38 from "module_38" /* 38 */;
-import Constants from "Constants" /* 15368 */;
+import Constants from "Constants" /* 15394 */;
 import size from "module_2" /* 2 */;
 
 const ClearAfterValues = Constants.ClearAfterValues;

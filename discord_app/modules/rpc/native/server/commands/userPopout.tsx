@@ -1,10 +1,10 @@
-// === Module 17061: userPopout ===
+// === Module 17082: userPopout ===
 
-// Module 17061 (userPopout)
+// Module 17082 (userPopout)
 import Constants from "Constants" /* 1071 */;
 import Constants2 from "Constants" /* 6084 */;
-import commands_userProfile from "commands/userProfile" /* 17037 */;
-import CONTEXT_MENU_ICON_NAMES from "CONTEXT_MENU_ICON_NAMES" /* 16985 */;
+import commands_userProfile from "commands/userProfile" /* 17058 */;
+import CONTEXT_MENU_ICON_NAMES from "CONTEXT_MENU_ICON_NAMES" /* 17006 */;
 import size from "module_2" /* 2 */;
 
 const RPCCommands = Constants.RPCCommands;

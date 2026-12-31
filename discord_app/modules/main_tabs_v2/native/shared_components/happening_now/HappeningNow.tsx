@@ -1,24 +1,24 @@
-// === Module 18884: HappeningNow ===
+// === Module 18903: HappeningNow ===
 
-// Module 18884 (HappeningNow)
+// Module 18903 (HappeningNow)
 import apply from "apply" /* 12 */;
 import nativeDefault from "native" /* 575 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import LegacyBaseButton from "LegacyBaseButton" /* 7190 */;
-import updateSharedValueIfChanged from "updateSharedValueIfChanged" /* 12140 */;
-import HappeningNowAnalytics from "HappeningNowAnalytics" /* 18885 */;
-import happeningNowRankingUtils from "happeningNowRankingUtils" /* 18893 */;
-import HappeningNowCardPlaceholder from "HappeningNowCardPlaceholder" /* 18895 */;
-import HappeningNowCardLiveStageDefault from "HappeningNowCardLiveStage" /* 18896 */;
-import HappeningNowCardUnifiedVCDefault from "HappeningNowCardUnifiedVC" /* 18898 */;
-import HappeningNowCardActivityDefault from "HappeningNowCardActivity" /* 18899 */;
-import HappeningNowCardEmbeddedActivityDefault from "HappeningNowCardEmbeddedActivity" /* 18911 */;
-import HappeningNowCardVoiceDefault from "HappeningNowCardVoice" /* 18912 */;
-import HappeningNowCardEventDefault from "HappeningNowCardEvent" /* 18913 */;
-import HappeningNowCardActiveChannelDefault from "HappeningNowCardActiveChannel" /* 18914 */;
-import HappeningNowCardUserDefault from "HappeningNowCardUser" /* 18915 */;
-import HappeningNowActions from "HappeningNowActions" /* 18916 */;
+import updateSharedValueIfChanged from "updateSharedValueIfChanged" /* 11502 */;
+import HappeningNowAnalytics from "HappeningNowAnalytics" /* 18904 */;
+import happeningNowRankingUtils from "happeningNowRankingUtils" /* 18912 */;
+import HappeningNowCardPlaceholder from "HappeningNowCardPlaceholder" /* 18914 */;
+import HappeningNowCardLiveStageDefault from "HappeningNowCardLiveStage" /* 18915 */;
+import HappeningNowCardUnifiedVCDefault from "HappeningNowCardUnifiedVC" /* 18917 */;
+import HappeningNowCardActivityDefault from "HappeningNowCardActivity" /* 18918 */;
+import HappeningNowCardEmbeddedActivityDefault from "HappeningNowCardEmbeddedActivity" /* 18930 */;
+import HappeningNowCardVoiceDefault from "HappeningNowCardVoice" /* 18931 */;
+import HappeningNowCardEventDefault from "HappeningNowCardEvent" /* 18932 */;
+import HappeningNowCardActiveChannelDefault from "HappeningNowCardActiveChannel" /* 18933 */;
+import HappeningNowCardUserDefault from "HappeningNowCardUser" /* 18934 */;
+import HappeningNowActions from "HappeningNowActions" /* 18935 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -173,7 +173,7 @@ function getItemType(kind) {
 }
 get_ActivityIndicator = fn(17);
 ({ ScrollView: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
-const HappeningNowConstants = fn(18006);
+const HappeningNowConstants = fn(18027);
 ({ HAPPENING_NOW_CARD_WIDTH_NORMAL_WITH_MARGIN: metroImportDefault, HAPPENING_NOW_CARD_WIDTH_XSMALL_WITH_MARGIN: closure_8, HAPPENING_NOW_PANELS_CONTAINER_PADDING, HappeningNowKindIds: closure_9 } = HappeningNowConstants);
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const jsx = fn(21).jsx;
@@ -200,7 +200,7 @@ export default noop.memo(function HappeningNow(listRef) {
   let callback2;
   let tmp = closure_13();
   const isFocused1 = listRef(children[14]).useIsFocused();
-  const obj2 = { withoutUserCards: "JSON", guildId: "t", showMultipleActivitiesPerChannel: "useAnimatedReaction::OnChange", isFocused: isFocused1 };
+  const obj2 = { withoutUserCards: "JSON", guildId: "t", showMultipleActivitiesPerChannel: "body-xs/medium", isFocused: isFocused1 };
   const tmp7 = _slicedToArray(isFocused1(children[15])(listRef.cards, obj2), 2);
   children = tmp7[0];
   _slicedToArray = tmp8;

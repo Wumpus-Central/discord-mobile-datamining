@@ -1,6 +1,6 @@
-// === Module 15355: getMediaViewerStateForScreen ===
+// === Module 15381: getMediaViewerStateForScreen ===
 
-// Module 15355 (getMediaViewerStateForScreen)
+// Module 15381 (getMediaViewerStateForScreen)
 import MediaSourceUtil from "MediaSourceUtil" /* 9109 */;
 import size from "module_2" /* 2 */;
 

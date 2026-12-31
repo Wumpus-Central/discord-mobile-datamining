@@ -1,6 +1,6 @@
-// === Module 15440: CollectiblesEditUserProfileListItems ===
+// === Module 15466: CollectiblesEditUserProfileListItems ===
 
-// Module 15440 (CollectiblesEditUserProfileListItems)
+// Module 15466 (CollectiblesEditUserProfileListItems)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
@@ -111,7 +111,7 @@ export function EditCollectiblesListItemShop(analyticsSource) {
     }, items)
   };
   const merged1 = Object.assign(merged);
-  const items1 = [closure_7(analyticsSource(1189).Icon, { source: analyticsLocations(15441), size: analyticsSource(1189).IconSizes.LARGE }), , ];
+  const items1 = [closure_7(analyticsSource(1189).Icon, { source: analyticsLocations(15467), size: analyticsSource(1189).IconSizes.LARGE }), , ];
   const obj3 = { variant: "body-sm/medium", color: "mobile-text-heading-primary", style: tmp2.optionCellText, children: null };
   const intl = analyticsSource(1114).intl;
   obj3.children = intl.string(analyticsSource(1114).t.pWG4ze);

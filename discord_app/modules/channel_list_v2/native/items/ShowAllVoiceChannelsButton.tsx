@@ -1,7 +1,7 @@
-// === Module 19014: ShowAllVoiceChannelsButton ===
+// === Module 19033: ShowAllVoiceChannelsButton ===
 
-// Module 19014 (ShowAllVoiceChannelsButton)
-import VoiceCategoryActionCreators from "VoiceCategoryActionCreators" /* 19015 */;
+// Module 19033 (ShowAllVoiceChannelsButton)
+import VoiceCategoryActionCreators from "VoiceCategoryActionCreators" /* 19034 */;
 import noop from "module_19" /* 19 */;
 import ChannelListVoiceCategoryStore from "ChannelListVoiceCategoryStore" /* 9997 */;
 

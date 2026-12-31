@@ -1,13 +1,13 @@
-// === Module 15136: ConjureHomePromptComposer ===
+// === Module 11389: ConjureHomePromptComposer ===
 
-// Module 15136 (ConjureHomePromptComposer)
+// Module 11389 (ConjureHomePromptComposer)
 import nativeDefault from "native" /* 575 */;
 import mergeProps from "mergeProps" /* 5534 */;
 import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5835 */;
-import ConjureEffortPicker from "ConjureEffortPicker" /* 11333 */;
-import ConjureLandingModelChoices from "ConjureLandingModelChoices" /* 11338 */;
-import conjureTarget from "conjureTarget" /* 15137 */;
-import useConjureProjects from "useConjureProjects" /* 15138 */;
+import ConjureEffortPicker from "ConjureEffortPicker" /* 11335 */;
+import ConjureLandingModelChoices from "ConjureLandingModelChoices" /* 11340 */;
+import conjureTarget from "conjureTarget" /* 11353 */;
+import useConjureProjects from "useConjureProjects" /* 11367 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -23,8 +23,9 @@ const result = size.fileFinishedImporting("modules/conjure/home/native/ConjureHo
 
 export default function ConjureHomePromptComposer(target) {
   target = target.target;
-  ({ guilds, modelSettings, onChangeModelSettings, disabled } = target);
-  ({ onChangeTarget, onCreated, placeholder } = target);
+  ({ guilds, onTargetRequired } = target);
+  ({ modelSettings, onChangeModelSettings, disabled } = target);
+  ({ onChangeTarget, targetPlaceholder, composePrompt, onCreated, placeholder } = target);
   if (disabled === undefined) {
     disabled = false;
   }
@@ -37,14 +38,17 @@ export default function ConjureHomePromptComposer(target) {
     focusRequest = null;
   }
   const onSendingChange = target.onSendingChange;
+  const ref = target.ref;
+  noop = undefined;
   modelSettings = undefined;
   onChangeModelSettings = undefined;
   let sending;
-  _slicedToArray = modelSettings.useRef(null);
-  items = [target.ref];
-  const memo = modelSettings.useMemo(() => mergeProps.mergeRefs(closure_3, ref), items);
-  const tmp2 = closure_8();
-  [tmp5, tmp6] = modelSettings.useState(null);
+  let handleSend;
+  noop = noop.useRef(null);
+  items = [ref];
+  const memo = noop.useMemo(() => mergeProps.mergeRefs(closure_4, ref), items);
+  const tmp2 = handleSend();
+  [tmp5, tmp6] = ref(noop.useState(null), 2);
   if (null != onChangeModelSettings) {
     if (modelSettings == null) {
       modelSettings = null;
@@ -54,7 +58,7 @@ export default function ConjureHomePromptComposer(target) {
   if (onChangeModelSettings == null) {
     onChangeModelSettings = tmp6;
   }
-  onSendingChange(target.ref[9])();
+  onTargetRequired(onSendingChange[9])();
   const items1 = [tmp5, onChangeModelSettings];
   const callback = obj.useCallback(() => {
     const obj2 = { key: ConjureEffortPicker.CONJURE_EFFORT_PICKER_SHEET_KEY, stackingBehavior: "stack", content: null };
@@ -74,6 +78,7 @@ export default function ConjureHomePromptComposer(target) {
     }
     return clearResult;
   }, []);
+  let tmp13 = null;
   const callback2 = obj.useCallback((arg0, arg1, arg2) => {
     let flag = null != ref.current;
     if (flag) {
@@ -83,50 +88,72 @@ export default function ConjureHomePromptComposer(target) {
     }
     return flag;
   }, []);
-  let tmp14 = null;
-  if (target !== target(target.ref[6]).CONJURE_TARGET_USER) {
-    tmp14 = target;
+  if (null != target) {
+    tmp13 = null;
+    if (target !== target(tmp8[6]).CONJURE_TARGET_USER) {
+      tmp13 = target;
+    }
   }
-  const tmp15 = onSendingChange(target.ref[13])({ guildId: tmp14, modelSettings: tmp5, onCreated, onResetComposer: callback1, onRestoreComposer: callback2, composerReady: flag });
+  const tmp15 = onTargetRequired(onSendingChange[13])({ guildId: tmp13, modelSettings: tmp5, composePrompt, onCreated, onResetComposer: callback1, onRestoreComposer: callback2, composerReady: flag });
   sending = tmp15.sending;
-  const items2 = [onSendingChange, sending];
+  handleSend = tmp15.handleSend;
+  const items2 = [handleSend, onTargetRequired, target];
+  const items3 = [onSendingChange, sending];
+  const callback3 = obj.useCallback((arg0, arg1) => {
+    if (null == target) {
+      if (onTargetRequired != null) {
+        tmp5();
+      }
+      let resolved = Promise.resolve(false);
+    } else {
+      resolved = handleSend(arg0, arg1);
+    }
+    return resolved;
+  }, items2);
   const effect = obj.useEffect(() => {
     if (onSendingChange != null) {
       tmp(sending);
     }
-  }, items2);
+  }, items3);
   if (!sending) {
     sending = disabled;
   }
-  const tmp4 = _slicedToArray(modelSettings.useState(null), 2);
+  let someResult = null == target;
+  if (!someResult) {
+    someResult = target === target(tmp8[6]).CONJURE_TARGET_USER;
+  }
+  if (!someResult) {
+    someResult = guilds.some((id) => id.id === target);
+  }
   let obj2 = { projectId: null, canSend: true, running: false, onSendFiles: null, sending: null, focusRequest: null, onFocusChange: null, ref: null, placeholder: null, stackedAccessory: null };
-  const tmp17 = target === target(target.ref[6]).CONJURE_TARGET_USER || guilds.some((id) => id.id === target);
-  obj2.projectId = target(target.ref[15]).CONJURE_HOME_DRAFT_KEY;
-  obj2.onSendFiles = tmp15.handleSend;
+  const tmp4 = ref(noop.useState(null), 2);
+  obj2.projectId = target(onSendingChange[15]).CONJURE_HOME_DRAFT_KEY;
+  obj2.onSendFiles = callback3;
   obj2.sending = sending;
   obj2.focusRequest = focusRequest;
   obj2.onFocusChange = target.onFocusChange;
   obj2.ref = memo;
   obj2.placeholder = placeholder;
   let obj3 = { style: tmp2.composerAccessory, children: null };
-  if (tmp17) {
-    const obj4 = { target, guilds, onChange: onChangeTarget };
-    let tmp18Result = tmp18(tmp7(tmp8[16]), obj4);
+  if (someResult) {
+    const obj4 = { target, guilds, onChange: onChangeTarget, placeholder: targetPlaceholder };
+    let tmp20Result = tmp20(tmp7(tmp8[16]), obj4);
   } else {
-    tmp18Result = tmp18(tmp21, {});
+    tmp20Result = tmp20(tmp24, {});
   }
-  const items3 = [tmp18Result, ];
+  const items4 = [tmp20Result, ];
   const obj5 = { IconComponent: null, onPress: null, disabled: null, accessibilityLabel: null };
-  const tmp7Result = onSendingChange(target.ref[14]);
-  obj5.IconComponent = target(target.ref[18]).FiltersHorizontalIcon;
+  const tmp23 = sending;
+  const tmp7Result = onTargetRequired(onSendingChange[14]);
+  obj5.IconComponent = target(onSendingChange[18]).FiltersHorizontalIcon;
   obj5.onPress = callback;
   obj5.disabled = sending;
-  const intl = tmp13(tmp8[19]).intl;
-  obj5.accessibilityLabel = intl.string(onSendingChange(target.ref[20])["k2JN/p"]);
-  items3[1] = sending(onSendingChange(target.ref[17]), obj5);
-  obj3.children = items3;
-  obj2.stackedAccessory = closure_7(onChangeModelSettings, obj3);
-  return sending(tmp7Result, obj2);
+  const intl = tmp22(tmp8[19]).intl;
+  obj5.accessibilityLabel = intl.string(onTargetRequired(onSendingChange[20])["k2JN/p"]);
+  items4[1] = onChangeModelSettings(onTargetRequired(onSendingChange[17]), obj5);
+  obj3.children = items4;
+  obj2.stackedAccessory = tmp23(modelSettings, obj3);
+  return onChangeModelSettings(tmp7Result, obj2);
 };
 export function useConjureHomeTarget(ConjureHomeLanding) {
   const setTarget = _slicedToArray(noop.useState(conjureTarget.CONJURE_TARGET_USER), 2);

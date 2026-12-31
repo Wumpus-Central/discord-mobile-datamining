@@ -1,17 +1,17 @@
-// === Module 14018: GameServerActionCreators ===
+// === Module 14107: GameServerActionCreators ===
 
-// Module 14018 (GameServerActionCreators)
+// Module 14107 (GameServerActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;
 import StoreUtils from "StoreUtils" /* 6156 */;
 import gameServerResponseToInstanceDefault from "gameServerResponseToInstance" /* 8696 */;
-import GameServerMocks from "GameServerMocks" /* 14020 */;
-import GameServerStatus from "GameServerStatus" /* 14021 */;
-import regionResponseToRegionDefault from "regionResponseToRegion" /* 14023 */;
+import GameServerMocks from "GameServerMocks" /* 14109 */;
+import GameServerStatus from "GameServerStatus" /* 14110 */;
+import regionResponseToRegionDefault from "regionResponseToRegion" /* 14112 */;
 import LocaleStore from "LocaleStore" /* 2199 */;
 import UserStore from "UserStore" /* 1392 */;
-import OwnedGameServersStore from "OwnedGameServersStore" /* 14019 */;
+import OwnedGameServersStore from "OwnedGameServersStore" /* 14108 */;
 
 const require = globalThis.__r;
 
@@ -317,10 +317,10 @@ export function wakeMyGameServer(arg0) {
   return HTTP.post({ url: constants.GAME_SERVER_ME_WAKE(arg0), rejectWithError: true }).then((body) => {
     body = body.body;
     let tmp3 = body;
-    if (body.status === closure_0(14021).GameServerStatus.SLEEPING) {
+    if (body.status === closure_0(14110).GameServerStatus.SLEEPING) {
       const obj2 = {};
       const merged = Object.assign(body);
-      obj2.status = closure_0(14021).GameServerStatus.STARTING;
+      obj2.status = closure_0(14110).GameServerStatus.STARTING;
       tmp3 = obj2;
     }
     const obj3 = { type: "GAME_SERVER_UPDATE", guildId: "t", gameServer: tmp3 };

@@ -1,20 +1,20 @@
-// === Module 20204: ChannelSettingsModal ===
+// === Module 20216: ChannelSettingsModal ===
 
-// Module 20204 (ChannelSettingsModal)
+// Module 20216 (ChannelSettingsModal)
 import nativeDefault from "native" /* 575 */;
-import ChannelSettingsNotificationsDefault from "ChannelSettingsNotifications" /* 11446 */;
-import messages_PinsScreenDefault from "messages/PinsScreen" /* 20106 */;
-import ChannelSettingsOverviewDefault from "ChannelSettingsOverview" /* 20205 */;
-import MessagePreviewDefault from "MessagePreview" /* 20220 */;
-import EasyChannelPermissionSettingsDefault from "EasyChannelPermissionSettings" /* 20223 */;
-import ChannelSettingsPermissionsListDefault from "ChannelSettingsPermissionsList" /* 20230 */;
-import ChannelSettingsPermissionsOverridesDefault from "ChannelSettingsPermissionsOverrides" /* 20231 */;
-import ChannelSettingsIntegrationsOverviewDefault from "ChannelSettingsIntegrationsOverview" /* 20238 */;
-import IntegrationsSettingsWebhooksOverviewDefault from "IntegrationsSettingsWebhooksOverview" /* 20241 */;
-import ChannelSettingsChangeCategoryDefault from "ChannelSettingsChangeCategory" /* 20257 */;
-import ChannelSettingsChangeRTCRegionDefault from "ChannelSettingsChangeRTCRegion" /* 20258 */;
-import ChannelSettingsEditForumTagDefault from "ChannelSettingsEditForumTag" /* 20259 */;
-import ChannelSettingsChangeDefaultForumLayoutDefault from "ChannelSettingsChangeDefaultForumLayout" /* 20260 */;
+import ChannelSettingsNotificationsDefault from "ChannelSettingsNotifications" /* 11640 */;
+import messages_PinsScreenDefault from "messages/PinsScreen" /* 20118 */;
+import ChannelSettingsOverviewDefault from "ChannelSettingsOverview" /* 20217 */;
+import MessagePreviewDefault from "MessagePreview" /* 20232 */;
+import EasyChannelPermissionSettingsDefault from "EasyChannelPermissionSettings" /* 20235 */;
+import ChannelSettingsPermissionsListDefault from "ChannelSettingsPermissionsList" /* 20242 */;
+import ChannelSettingsPermissionsOverridesDefault from "ChannelSettingsPermissionsOverrides" /* 20243 */;
+import ChannelSettingsIntegrationsOverviewDefault from "ChannelSettingsIntegrationsOverview" /* 20250 */;
+import IntegrationsSettingsWebhooksOverviewDefault from "IntegrationsSettingsWebhooksOverview" /* 20253 */;
+import ChannelSettingsChangeCategoryDefault from "ChannelSettingsChangeCategory" /* 20269 */;
+import ChannelSettingsChangeRTCRegionDefault from "ChannelSettingsChangeRTCRegion" /* 20270 */;
+import ChannelSettingsEditForumTagDefault from "ChannelSettingsEditForumTag" /* 20271 */;
+import ChannelSettingsChangeDefaultForumLayoutDefault from "ChannelSettingsChangeDefaultForumLayout" /* 20272 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;

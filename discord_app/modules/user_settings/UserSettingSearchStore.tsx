@@ -1,6 +1,6 @@
-// === Module 17315: UserSettingSearchStore ===
+// === Module 17336: UserSettingSearchStore ===
 
-// Module 17315 (UserSettingSearchStore)
+// Module 17336 (UserSettingSearchStore)
 import ZustandStore from "ZustandStore" /* 5996 */;
 import size from "module_2" /* 2 */;
 

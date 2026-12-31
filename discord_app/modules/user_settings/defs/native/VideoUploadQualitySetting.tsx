@@ -1,15 +1,15 @@
-// === Module 18178: VideoUploadQualitySetting ===
+// === Module 18199: VideoUploadQualitySetting ===
 
-// Module 18178 (VideoUploadQualitySetting)
+// Module 18199 (VideoUploadQualitySetting)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1114 */;
 import UserSettings from "UserSettings" /* 5226 */;
-import UserSettingsText from "UserSettingsText" /* 18177 */;
+import UserSettingsText from "UserSettingsText" /* 18198 */;
 import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1196 */;
 
 require = fn;
 const VideoQualitySettings = fn(1196).VideoQualitySettings;
-const SettingBuilders = fn(12411);
+const SettingBuilders = fn(12528);
 const radio = SettingBuilders.createRadio({
   useTitle() {
     const intl = util.intl;

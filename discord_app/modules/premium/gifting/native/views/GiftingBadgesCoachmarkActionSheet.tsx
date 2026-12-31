@@ -1,6 +1,6 @@
-// === Module 20365: GiftingBadgesCoachmarkActionSheet ===
+// === Module 20376: GiftingBadgesCoachmarkActionSheet ===
 
-// Module 20365 (GiftingBadgesCoachmarkActionSheet)
+// Module 20376 (GiftingBadgesCoachmarkActionSheet)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef3031 from "module_3031" /* 3031 */;
@@ -11,7 +11,7 @@ import AnalyticsLocationDefault from "AnalyticsLocation" /* 7862 */;
 import BadgeId from "BadgeId" /* 8980 */;
 import utils_openGiftModal from "utils/openGiftModal" /* 10676 */;
 import GiftingBadgeIconDefault from "GiftingBadgeIcon" /* 10703 */;
-import _modDef20366 from "module_20366" /* 20366 */;
+import _modDef20377 from "module_20377" /* 20377 */;
 import noop from "module_19" /* 19 */;
 import BadgeDirectoryStore from "BadgeDirectoryStore" /* 9095 */;
 
@@ -93,7 +93,7 @@ function NewBadgeCoachmark(markAsDismissed) {
   const obj2 = { style: tmp.container, children: null };
   let obj3 = { style: tmp.graphicContainer, children: null };
   const obj4 = { source: null, style: null };
-  const obj5 = { uri: _modDef20366 };
+  const obj5 = { uri: _modDef20377 };
   obj4.source = obj5;
   obj4.style = tmp.newBadgeImage;
   obj3.children = closure_7(FastImageDefault, obj4);
@@ -113,7 +113,7 @@ function NewBadgeCoachmark(markAsDismissed) {
   const obj10 = { grow: true, text: null, icon: null, onPress: null };
   const intl3 = markAsDismissed(1114).intl;
   obj10.text = intl3.string(_modDef3031.DZnomS);
-  obj10.icon = closure_7(markAsDismissed(13182).GiftIcon, { size: "sm", color: nativeDefault.colors.CONTROL_PRIMARY_TEXT_DEFAULT });
+  obj10.icon = closure_7(markAsDismissed(13285).GiftIcon, { size: "sm", color: nativeDefault.colors.CONTROL_PRIMARY_TEXT_DEFAULT });
   obj10.onPress = callback;
   obj9.children = closure_7(markAsDismissed(5940).Button, obj10);
   items2[2] = closure_7(View, obj9);

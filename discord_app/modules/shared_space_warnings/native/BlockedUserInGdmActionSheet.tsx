@@ -1,6 +1,6 @@
-// === Module 20915: BlockedUserInGdmActionSheet ===
+// === Module 20922: BlockedUserInGdmActionSheet ===
 
-// Module 20915 (BlockedUserInGdmActionSheet)
+// Module 20922 (BlockedUserInGdmActionSheet)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
@@ -9,7 +9,7 @@ import Text_Text from "Text/Text" /* 5926 */;
 import NicknameUtilsDefault from "NicknameUtils" /* 6022 */;
 import TableRow from "TableRow" /* 7023 */;
 import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8191 */;
-import SharedSpacesWarningActionCreators from "SharedSpacesWarningActionCreators" /* 20916 */;
+import SharedSpacesWarningActionCreators from "SharedSpacesWarningActionCreators" /* 20923 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import UserStore from "UserStore" /* 1392 */;
@@ -88,7 +88,7 @@ function UserCalloutAvatars(userIds) {
       obj3.size = REFRESH_MEDIUM_32;
       let tmp6 = closure_10(tmp(1189).Avatar, obj3);
     } else {
-      tmp6 = closure_10(tmp(11280).UserIcon, {});
+      tmp6 = closure_10(tmp(11282).UserIcon, {});
     }
   } else {
     const obj4 = { users: found, size: tmp(1189).AvatarSizes.REFRESH_MEDIUM_32 };
@@ -134,7 +134,7 @@ function BlockedUserInGDMDescription(arg0) {
   }
 }
 const View = fn(17).View;
-const SharedSpaceWarningConstants = fn(16295);
+const SharedSpaceWarningConstants = fn(16322);
 ({ BlockWarningEngagements: metroImportDefault, GdmWarningMedium: closure_8 } = SharedSpaceWarningConstants);
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const jsxProd = fn(21);

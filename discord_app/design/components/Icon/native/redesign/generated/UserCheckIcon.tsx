@@ -1,6 +1,6 @@
-// === Module 16452: UserCheckIcon ===
+// === Module 16475: UserCheckIcon ===
 
-// Module 16452 (UserCheckIcon)
+// Module 16475 (UserCheckIcon)
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage from "BaseIconImage" /* 6121 */;
 import _mod8821 from "module_8821" /* 8821 */;

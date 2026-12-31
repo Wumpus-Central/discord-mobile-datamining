@@ -1,6 +1,6 @@
-// === Module 11702: StickersPremiumUpsellAlert ===
+// === Module 11866: StickersPremiumUpsellAlert ===
 
-// Module 11702 (StickersPremiumUpsellAlert)
+// Module 11866 (StickersPremiumUpsellAlert)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
@@ -8,9 +8,9 @@ import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import Pressables from "Pressables" /* 7032 */;
 import openPremiumModalDefault from "openPremiumModal" /* 10450 */;
-import _modDef11703 from "module_11703" /* 11703 */;
-import _modDef11704 from "module_11704" /* 11704 */;
-import _modDef11705 from "module_11705" /* 11705 */;
+import _modDef11867 from "module_11867" /* 11867 */;
+import _modDef11868 from "module_11868" /* 11868 */;
+import _modDef11869 from "module_11869" /* 11869 */;
 import noop from "module_19" /* 19 */;
 import IAPStore from "IAPStore" /* 6205 */;
 
@@ -39,7 +39,7 @@ const jsxProd = fn(21);
 ({ jsx: map1, jsxs: closure_14 } = jsxProd);
 let items = [
   {
-    icon: _modDef11703,
+    icon: _modDef11867,
     description() {
       const intl = util.intl;
       return intl.string(util.t.uAfKTe);
@@ -50,7 +50,7 @@ let items = [
 
 ];
 let obj = {
-  icon: _modDef11703,
+  icon: _modDef11867,
   description() {
     const intl = util.intl;
     return intl.string(util.t.uAfKTe);
@@ -58,21 +58,21 @@ let obj = {
   color: nativeDefault.unsafe_rawColors.PREMIUM_PERK_PURPLE
 };
 items[1] = {
-  icon: _modDef11704,
+  icon: _modDef11868,
   description() {
     const intl = util.intl;
     return intl.formatToPlainString(util.t.aVSVBO, { numFreeGuildSubscriptions });
   }
 };
 let obj2 = {
-  icon: _modDef11704,
+  icon: _modDef11868,
   description() {
     const intl = util.intl;
     return intl.formatToPlainString(util.t.aVSVBO, { numFreeGuildSubscriptions });
   }
 };
 items[2] = {
-  icon: _modDef11705,
+  icon: _modDef11869,
   description() {
     const intl = util.intl;
     return intl.string(util.t.pqHIf7);
@@ -82,7 +82,7 @@ items[2] = {
 const createStyles = fn(5398);
 let obj5 = { alert: { paddingTop: 18 }, shortHeightAlert: { height: 500 }, content: { alignItems: "center" }, closeContainer: { flexDirection: "row-reverse", width: "100%", marginBottom: 16 }, description: { textAlign: "center", lineHeight: 20 }, perks: null, perkRow: null, lastPerkRow: null, perkIcon: null, perkText: null, imageHeader: null };
 let obj3 = {
-  icon: _modDef11705,
+  icon: _modDef11869,
   description() {
     const intl = util.intl;
     return intl.string(util.t.pqHIf7);
@@ -156,7 +156,7 @@ export default function StickersPremiumUpsellAlert(arg0) {
   };
   const obj6 = { source: null, style: null };
   const obj4 = { source: analyticsLocations(8094) };
-  obj6.source = analyticsLocations(11706);
+  obj6.source = analyticsLocations(11870);
   obj6.style = tmp.imageHeader;
   const items2 = [closure_13(analyticsLocations(6122), obj6), , ];
   const obj7 = { style: tmp.description, variant: "body-md/medium", children: null };

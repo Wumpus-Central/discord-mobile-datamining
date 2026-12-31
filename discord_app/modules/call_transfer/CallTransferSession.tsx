@@ -1,6 +1,6 @@
-// === Module 12167: CallTransferSession ===
+// === Module 12281: CallTransferSession ===
 
-// Module 12167 (CallTransferSession)
+// Module 12281 (CallTransferSession)
 import GameConsoleStore from "GameConsoleStore" /* 5589 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5250 */;

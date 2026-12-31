@@ -1,6 +1,6 @@
-// === Module 11475: serializeAppStartLogs ===
+// === Module 11669: serializeAppStartLogs ===
 
-// Module 11475 (serializeAppStartLogs)
+// Module 11669 (serializeAppStartLogs)
 import applyDefault from "apply" /* 12 */;
 import ThreadUtils from "ThreadUtils" /* 8486 */;
 import size from "module_2" /* 2 */;

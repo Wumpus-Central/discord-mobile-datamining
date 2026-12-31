@@ -1,10 +1,10 @@
-// === Module 11204: conjureStoredAttachments ===
+// === Module 11206: conjureStoredAttachments ===
 
-// Module 11204 (conjureStoredAttachments)
+// Module 11206 (conjureStoredAttachments)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import conjureAttachmentRequests from "conjureAttachmentRequests" /* 11206 */;
+import conjureAttachmentRequests from "conjureAttachmentRequests" /* 11208 */;
 import noop from "module_19" /* 19 */;
-import ConjureStoredAttachmentStore from "ConjureStoredAttachmentStore" /* 11205 */;
+import ConjureStoredAttachmentStore from "ConjureStoredAttachmentStore" /* 11207 */;
 
 const require = globalThis.__r;
 

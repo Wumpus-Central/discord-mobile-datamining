@@ -1,6 +1,6 @@
-// === Module 14428: useMobileCollectiblesPurchaseSKU ===
+// === Module 14510: useMobileCollectiblesPurchaseSKU ===
 
-// Module 14428 (useMobileCollectiblesPurchaseSKU)
+// Module 14510 (useMobileCollectiblesPurchaseSKU)
 import initialize from "initialize" /* 504 */;
 import collectibles_CollectiblesUtils from "collectibles/CollectiblesUtils" /* 9747 */;
 import useMobilePurchaseSKUDefault from "useMobilePurchaseSKU" /* 10764 */;

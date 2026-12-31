@@ -1,14 +1,14 @@
-// === Module 18015: LightModeThemeSetting ===
+// === Module 18036: LightModeThemeSetting ===
 
-// Module 18015 (LightModeThemeSetting)
+// Module 18036 (LightModeThemeSetting)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1114 */;
-import useSyncedModeThemeName from "useSyncedModeThemeName" /* 18016 */;
+import useSyncedModeThemeName from "useSyncedModeThemeName" /* 18037 */;
 import ThemeStore from "ThemeStore" /* 1194 */;
 
 require = fn;
 const SystemTheme = fn(1197).SystemTheme;
-const SettingBuilders = fn(12411);
+const SettingBuilders = fn(12528);
 const route = SettingBuilders.createRoute({
   useTitle() {
     const intl = util.intl;

@@ -1,8 +1,8 @@
-// === Module 13774: EditPollCreationImageAltTextModal ===
+// === Module 13869: EditPollCreationImageAltTextModal ===
 
-// Module 13774 (EditPollCreationImageAltTextModal)
+// Module 13869 (EditPollCreationImageAltTextModal)
 import nativeDefault from "native" /* 575 */;
-import EditPollCreationImageAltTextModalActionCreators from "EditPollCreationImageAltTextModalActionCreators" /* 13773 */;
+import EditPollCreationImageAltTextModalActionCreators from "EditPollCreationImageAltTextModalActionCreators" /* 13868 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -31,7 +31,7 @@ export default function EditPollCreationImageAltTextModal(imageSize) {
   imageSize = imageSize.imageSize;
   value = undefined;
   const tmp = closure_10();
-  const tmp4 = value(13771)(channelId, answer.localCreationAnswerId, answer.image, imageSize, imageSize);
+  const tmp4 = value(13866)(channelId, answer.localCreationAnswerId, answer.image, imageSize, imageSize);
   const upload = tmp4.upload;
   let str;
   if (upload != null) {
@@ -51,7 +51,7 @@ export default function EditPollCreationImageAltTextModal(imageSize) {
   }, items);
   const obj2 = { top: true, style: tmp.container, children: null };
   const obj3 = { style: tmp.header, children: null };
-  const obj4 = { onPress: onSave(13773).closeEditPollCreationImageAltTextModal, activeOpacity: 0.5, accessibilityRole: "button", accessibilityLabel: null, children: null };
+  const obj4 = { onPress: onSave(13868).closeEditPollCreationImageAltTextModal, activeOpacity: 0.5, accessibilityRole: "button", accessibilityLabel: null, children: null };
   const intl = onSave(1114).intl;
   obj4.accessibilityLabel = intl.string(onSave(1114).t.cpT0Cq);
   obj4.children = closure_8(onSave(1189).Icon, { source: value(8094) });
@@ -79,7 +79,7 @@ export default function EditPollCreationImageAltTextModal(imageSize) {
   const tmp2Result = value(6869);
   const intl4 = onSave(1114).intl;
   obj13.children = intl4.string(onSave(1114).t["/2Gnoa"]);
-  items4[1] = closure_8(value(13775), obj13);
+  items4[1] = closure_8(value(13870), obj13);
   const obj14 = { showTopContainer: false, showBorder: false, multiline: false, value, onChange: tmp5[1], clearButtonVisibility: onSave(1189).ClearButtonVisibility.WITH_CONTENT, style: tmp.textInput, textContentType: "none", maxLength: MAX_POLL_ANSWER_LENGTH, autoFocus: true, autoCorrect: true, accessibilityLabel: null };
   const intl5 = onSave(1114).intl;
   obj14.accessibilityLabel = intl5.string(onSave(1114).t["/2Gnoa"]);

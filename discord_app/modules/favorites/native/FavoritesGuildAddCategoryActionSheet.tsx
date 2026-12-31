@@ -1,6 +1,6 @@
-// === Module 18975: FavoritesGuildAddCategoryActionSheet ===
+// === Module 18994: FavoritesGuildAddCategoryActionSheet ===
 
-// Module 18975 (FavoritesGuildAddCategoryActionSheet)
+// Module 18994 (FavoritesGuildAddCategoryActionSheet)
 import nativeDefault from "native" /* 575 */;
 import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5835 */;
 import FavoritesActionCreators from "FavoritesActionCreators" /* 11000 */;

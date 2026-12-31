@@ -1,12 +1,12 @@
-// === Module 20483: useHandleOAuthNavigation ===
+// === Module 20490: useHandleOAuthNavigation ===
 
-// Module 20483 (useHandleOAuthNavigation)
+// Module 20490 (useHandleOAuthNavigation)
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1109 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const ComponentActions = fn(1071).ComponentActions;
-let closure_5 = fn(12943).OAUTH2_AUTHORIZE_MODAL_KEY;
+let closure_5 = fn(13054).OAUTH2_AUTHORIZE_MODAL_KEY;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/activities/utils/native/useHandleOAuthNavigation.tsx");
 

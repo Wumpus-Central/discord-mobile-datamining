@@ -1,6 +1,6 @@
-// === Module 20965: guildSpaceWidgetLayout ===
+// === Module 20972: guildSpaceWidgetLayout ===
 
-// Module 20965 (guildSpaceWidgetLayout)
+// Module 20972 (guildSpaceWidgetLayout)
 import size from "module_2" /* 2 */;
 
 function byOrder(position, position2) {

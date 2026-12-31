@@ -1,7 +1,7 @@
-// === Module 12799: TTIMeasurementView ===
+// === Module 12911: TTIMeasurementView ===
 
-// Module 12799 (TTIMeasurementView)
-import TTIMeasurementNativeComponentDefault from "TTIMeasurementNativeComponent" /* 12800 */;
+// Module 12911 (TTIMeasurementView)
+import TTIMeasurementNativeComponentDefault from "TTIMeasurementNativeComponent" /* 12912 */;
 import requireNativeComponentOrDefault from "requireNativeComponentOrDefault" /* 5915 */;
 
 const obj = { componentName: "DCDTTIMeasurementView", componentFoundInstance: null };

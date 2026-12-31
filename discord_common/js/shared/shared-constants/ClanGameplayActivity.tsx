@@ -1,6 +1,6 @@
-// === Module 15198: ClanGameplayActivity ===
+// === Module 15224: ClanGameplayActivity ===
 
-// Module 15198 (ClanGameplayActivity)
+// Module 15224 (ClanGameplayActivity)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/ClanGameplayActivity.tsx");

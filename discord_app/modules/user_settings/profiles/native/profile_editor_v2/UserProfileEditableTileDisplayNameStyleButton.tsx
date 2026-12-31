@@ -1,6 +1,6 @@
-// === Module 17185: UserProfileEditableTileDisplayNameStyleButton ===
+// === Module 17206: UserProfileEditableTileDisplayNameStyleButton ===
 
-// Module 17185 (UserProfileEditableTileDisplayNameStyleButton)
+// Module 17206 (UserProfileEditableTileDisplayNameStyleButton)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import noop from "module_19" /* 19 */;
@@ -21,8 +21,8 @@ export default function _default(disabled) {
   const tmp = closure_8();
   const nativeStackNavigation = guildId(1509).useNativeStackNavigation();
   const obj = guildId(1509);
-  const displayNameAfterSave = guildId(17186).useDisplayNameAfterSave(user, guildId);
-  const obj2 = guildId(17186);
+  const displayNameAfterSave = guildId(17207).useDisplayNameAfterSave(user, guildId);
+  const obj2 = guildId(17207);
   const guildMemberOrUserPendingDisplayNameStyles = guildId(8907).useGuildMemberOrUserPendingDisplayNameStyles(user, guildId);
   ({ userDisplayNameStyles, guildDisplayNameStyles, pendingDisplayNameStyles } = guildMemberOrUserPendingDisplayNameStyles);
   const obj3 = guildId(8907);
@@ -36,11 +36,11 @@ export default function _default(disabled) {
   const obj4 = guildId(8907);
   const intl = guildId(1114).intl;
   obj5.accessibilityLabel = intl.string(guildId(1114).t.vKBV4A);
-  const tmp10 = nativeStackNavigation(17178);
-  obj5.accessibilityValue = guildId(17179).getDisplayNameStyleAccessibleValue(profilePreviewValue);
+  const tmp10 = nativeStackNavigation(17199);
+  obj5.accessibilityValue = guildId(17200).getDisplayNameStyleAccessibleValue(profilePreviewValue);
   const obj7 = { style: tmp.preview, accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants", children: null };
   const obj8 = { userId: user.id, userName: displayNameAfterSave, pendingDisplayNameStyles: null, ignoreDisabledStylesSetting: true, effectDisplayType: null, variant: "heading-xl/semibold", defaultColor: "text-muted", lineClamp: 1 };
-  const obj6 = guildId(17179);
+  const obj6 = guildId(17200);
   if (profilePreviewValue == null) {
     profilePreviewValue = null;
   }

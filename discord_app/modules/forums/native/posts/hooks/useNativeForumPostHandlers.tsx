@@ -1,6 +1,6 @@
-// === Module 11513: useNativeForumPostHandlers ===
+// === Module 11680: useNativeForumPostHandlers ===
 
-// Module 11513 (useNativeForumPostHandlers)
+// Module 11680 (useNativeForumPostHandlers)
 import _modDef38 from "module_38" /* 38 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import HapticUtils from "HapticUtils" /* 5837 */;
@@ -12,16 +12,16 @@ import utils_ChannelUtils from "utils/ChannelUtils" /* 6921 */;
 import Tracking from "Tracking" /* 8448 */;
 import MessageReactionsTypes from "MessageReactionsTypes" /* 8630 */;
 import openMediaModal from "openMediaModal" /* 9103 */;
-import showLongPressForumPostActionSheetDefault from "showLongPressForumPostActionSheet" /* 11515 */;
-import messages_MessagesUtils from "messages/MessagesUtils" /* 11983 */;
-import reactions_ReactionUtils from "reactions/ReactionUtils" /* 11984 */;
+import showLongPressForumPostActionSheetDefault from "showLongPressForumPostActionSheet" /* 11682 */;
+import messages_MessagesUtils from "messages/MessagesUtils" /* 12100 */;
+import reactions_ReactionUtils from "reactions/ReactionUtils" /* 12101 */;
 import noop from "module_19" /* 19 */;
 import ActionSheetStore from "ActionSheetStore" /* 5836 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
 import UserStore from "UserStore" /* 1392 */;
 import ForumPostMessagesStore from "ForumPostMessagesStore" /* 8451 */;
-import ForumPostRecentMessageStore from "ForumPostRecentMessageStore" /* 11514 */;
+import ForumPostRecentMessageStore from "ForumPostRecentMessageStore" /* 11681 */;
 
 require = fn;
 const Constants = fn(1071);

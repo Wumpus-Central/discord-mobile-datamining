@@ -1,12 +1,12 @@
-// === Module 16383: AddOrOpenAppButton ===
+// === Module 16406: AddOrOpenAppButton ===
 
-// Module 16383 (AddOrOpenAppButton)
+// Module 16406 (AddOrOpenAppButton)
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
 import ToastUtils from "ToastUtils" /* 6116 */;
 import ClipboardUtils from "ClipboardUtils" /* 7869 */;
-import ApplicationUtils from "ApplicationUtils" /* 12982 */;
-import getApplicationInstallURL from "getApplicationInstallURL" /* 13686 */;
-import useIsAppDMDefault from "useIsAppDM" /* 13700 */;
+import ApplicationUtils from "ApplicationUtils" /* 13090 */;
+import getApplicationInstallURL from "getApplicationInstallURL" /* 13781 */;
+import useIsAppDMDefault from "useIsAppDM" /* 13795 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -27,7 +27,7 @@ function AddAppButton(application) {
   const customInstallUrl = application.customInstallUrl;
   if (null != customInstallUrl) {
     if (!obj2.isDiscordUrl(customInstallUrl)) {
-      let PlusSmallIcon = application(13070).LinkExternalSmallIcon;
+      let PlusSmallIcon = application(13174).LinkExternalSmallIcon;
       let tmp6 = application;
     }
     const items1 = [application];

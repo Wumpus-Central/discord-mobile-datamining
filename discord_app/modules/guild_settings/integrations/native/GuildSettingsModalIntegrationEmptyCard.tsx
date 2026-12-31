@@ -1,6 +1,6 @@
-// === Module 21038: GuildSettingsModalIntegrationEmptyCard ===
+// === Module 21045: GuildSettingsModalIntegrationEmptyCard ===
 
-// Module 21038 (GuildSettingsModalIntegrationEmptyCard)
+// Module 21045 (GuildSettingsModalIntegrationEmptyCard)
 import Text_Text from "Text/Text" /* 5926 */;
 import Card from "Card" /* 7025 */;
 import noop from "module_19" /* 19 */;

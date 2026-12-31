@@ -1,6 +1,6 @@
-// === Module 11337: useConjureLandingModelCatalog ===
+// === Module 11339: useConjureLandingModelCatalog ===
 
-// Module 11337 (useConjureLandingModelCatalog)
+// Module 11339 (useConjureLandingModelCatalog)
 import HTTPUtils from "HTTPUtils" /* 1289 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
@@ -103,8 +103,8 @@ let closure_11 = async function _loadConjureLandingModelCatalog(arg0) {
   }
 };
 const Endpoints = fn(1071).Endpoints;
-let obj = { tiers: fn(11338).CONJURE_LANDING_TIER_SEATS, choices: null };
-const ConjureLandingModelChoices = fn(11338);
+let obj = { tiers: fn(11340).CONJURE_LANDING_TIER_SEATS, choices: null };
+const ConjureLandingModelChoices = fn(11340);
 obj.choices = ConjureLandingModelChoices.landingModelChoices();
 let closure_9 = null;
 let closure_10 = 0;

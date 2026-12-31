@@ -187,6 +187,13 @@ export function parseConjureViewsStatus(views) {
         obj6 = {};
       }
       const merged2 = Object.assign(obj6);
+      if (typeof views.requested_app_launcher === "boolean") {
+        const obj7 = { requestedAppLauncher: views.requested_app_launcher };
+        let obj8 = obj7;
+      } else {
+        obj8 = {};
+      }
+      const merged3 = Object.assign(obj8);
       return obj;
     } else {
       const prop1 = views.renamable_app_channel_ids;
@@ -196,7 +203,7 @@ export function parseConjureViewsStatus(views) {
       } else {
         found2 = [];
       }
-      const obj7 = { renamableAppChannelIds: found2 };
+      const obj9 = { renamableAppChannelIds: found2 };
     }
   } else {
     return null;
@@ -206,13 +213,13 @@ export function sameConjureViewsStatus(views1, views) {
   let prop3 = views;
   if (null != views1) {
     if (null != views) {
-      let isEqualResult = views1.placed === views.placed;
+      let isEqualResult = views1.placed === views.placed && views1.requestedAppLauncher === views.requestedAppLauncher;
       if (isEqualResult) {
         const missingViews = views1.missingViews;
         const missingViews1 = views.missingViews;
         prop3 = missingViews1;
         isEqualResult = missingViews.length === missingViews1.length && missingViews.every((item, index) => item === suggestedSurfaces1[index]);
-        const tmp = missingViews.length === missingViews1.length && missingViews.every((item, index) => item === suggestedSurfaces1[index]);
+        let tmp2 = missingViews.length === missingViews1.length && missingViews.every((item, index) => item === suggestedSurfaces1[index]);
       }
       if (isEqualResult) {
         let prop = views1.renamableAppChannelIds;

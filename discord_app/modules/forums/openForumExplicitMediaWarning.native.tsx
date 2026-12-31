@@ -1,6 +1,6 @@
-// === Module 14753: openForumExplicitMediaWarning ===
+// === Module 14834: openForumExplicitMediaWarning ===
 
-// Module 14753 (openForumExplicitMediaWarning)
+// Module 14834 (openForumExplicitMediaWarning)
 import jsxProd from "jsxProd" /* 21 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
 import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5834 */;
@@ -14,7 +14,7 @@ export default function openForumExplicitMediaWarning(arg0, arg1) {
   importDefault = arg1;
   actions_AlertActionCreatorsDefault.openLazy({
     importer() {
-      return asyncRequireImpl(14754, dependencyMap.paths).then((result) => {
+      return asyncRequireImpl(14835, dependencyMap.paths).then((result) => {
         closure_0 = result.default;
         return (arg0) => {
           const obj = {};

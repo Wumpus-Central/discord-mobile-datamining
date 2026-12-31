@@ -1,6 +1,6 @@
-// === Module 11529: useCreateThread ===
+// === Module 11696: useCreateThread ===
 
-// Module 11529 (useCreateThread)
+// Module 11696 (useCreateThread)
 import MessageActionCreatorsDefault from "MessageActionCreators" /* 6229 */;
 import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7835 */;
 import MessageParserDefault from "MessageParser" /* 8828 */;
@@ -60,7 +60,7 @@ export function useCreateForumPost(parentChannel) {
     return (async (arg0) => {
       analyticsLocations = tmp4;
       closure_129_0 = guildId;
-      const obj7 = new analyticsLocations(11530)();
+      const obj7 = new analyticsLocations(11697)();
       closure_129_1 = obj7;
       const maxFileSizeResult = guildId(6743).maxFileSize(guildId.getGuildId());
       closure_129_2 = maxFileSizeResult;

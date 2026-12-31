@@ -1,6 +1,6 @@
-// === Module 11383: GuildIncidentsStore ===
+// === Module 11577: GuildIncidentsStore ===
 
-// Module 11383 (GuildIncidentsStore)
+// Module 11577 (GuildIncidentsStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import GuildAntiRaidUtils from "GuildAntiRaidUtils" /* 8711 */;

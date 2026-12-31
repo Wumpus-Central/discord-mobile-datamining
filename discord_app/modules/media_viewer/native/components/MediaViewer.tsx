@@ -1,6 +1,6 @@
-// === Module 15353: MediaViewer ===
+// === Module 15379: MediaViewer ===
 
-// Module 15353 (MediaViewer)
+// Module 15379 (MediaViewer)
 import _mod1662 from "module_1662" /* 1662 */;
 import _mod1715 from "module_1715" /* 1715 */;
 import useBackPressHandlerDefault from "useBackPressHandler" /* 5920 */;
@@ -12,10 +12,10 @@ import MediaViewerDimensionsContext from "MediaViewerDimensionsContext" /* 9137 
 import DeviceOrientation from "DeviceOrientation" /* 9172 */;
 import StatusBarDefault from "StatusBar" /* 10135 */;
 import HomeIndicatorDefault from "HomeIndicator" /* 10137 */;
-import MediaViewerEntranceJankExperiment from "MediaViewerEntranceJankExperiment" /* 15338 */;
-import useMediaViewerClosePositionDefault from "useMediaViewerClosePosition" /* 15354 */;
-import useMediaViewerPanGesture from "useMediaViewerPanGesture" /* 15356 */;
-import MediaViewerPagerDefault from "MediaViewerPager" /* 15357 */;
+import MediaViewerEntranceJankExperiment from "MediaViewerEntranceJankExperiment" /* 15364 */;
+import useMediaViewerClosePositionDefault from "useMediaViewerClosePosition" /* 15380 */;
+import useMediaViewerPanGesture from "useMediaViewerPanGesture" /* 15382 */;
+import MediaViewerPagerDefault from "MediaViewerPager" /* 15383 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

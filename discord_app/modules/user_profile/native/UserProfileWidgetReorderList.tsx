@@ -1,9 +1,9 @@
-// === Module 15570: UserProfileWidgetReorderList ===
+// === Module 15596: UserProfileWidgetReorderList ===
 
-// Module 15570 (UserProfileWidgetReorderList)
+// Module 15596 (UserProfileWidgetReorderList)
 import useStableCallbackDefault from "useStableCallback" /* 7511 */;
-import useReorderableItemDefault from "useReorderableItem" /* 15571 */;
-import useReorderAutoScrollDefault from "useReorderAutoScroll" /* 15572 */;
+import useReorderableItemDefault from "useReorderableItem" /* 15597 */;
+import useReorderAutoScrollDefault from "useReorderAutoScroll" /* 15598 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;

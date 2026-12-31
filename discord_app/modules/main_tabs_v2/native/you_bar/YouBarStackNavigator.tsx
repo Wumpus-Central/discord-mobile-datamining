@@ -1,7 +1,7 @@
-// === Module 18835: YouBarStackNavigator ===
+// === Module 18854: YouBarStackNavigator ===
 
-// Module 18835 (YouBarStackNavigator)
-import notifications_Notifications from "notifications/Notifications" /* 19395 */;
+// Module 18854 (YouBarStackNavigator)
+import notifications_Notifications from "notifications/Notifications" /* 19414 */;
 import noop from "module_19" /* 19 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5768 */;

@@ -1,9 +1,9 @@
-// === Module 11665: GIFPickerSearchSuggestions ===
+// === Module 11830: GIFPickerSearchSuggestions ===
 
-// Module 11665 (GIFPickerSearchSuggestions)
+// Module 11830 (GIFPickerSearchSuggestions)
 import nativeDefault from "native" /* 575 */;
 import noop from "module_19" /* 19 */;
-import GIFPickerViewStore from "GIFPickerViewStore" /* 11655 */;
+import GIFPickerViewStore from "GIFPickerViewStore" /* 11820 */;
 
 const require = fn;
 const View = fn(17).View;

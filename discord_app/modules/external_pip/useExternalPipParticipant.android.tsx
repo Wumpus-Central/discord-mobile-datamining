@@ -1,11 +1,11 @@
-// === Module 20467: useExternalPipParticipant ===
+// === Module 20478: useExternalPipParticipant ===
 
-// Module 20467 (useExternalPipParticipant)
-import participantHasVideo from "participantHasVideo" /* 12141 */;
-import VoicePanelPIPUtils from "VoicePanelPIPUtils" /* 20468 */;
+// Module 20478 (useExternalPipParticipant)
+import participantHasVideo from "participantHasVideo" /* 12255 */;
+import VoicePanelPIPUtils from "VoicePanelPIPUtils" /* 20479 */;
 import noop from "module_19" /* 19 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5578 */;
-import PIPSpeakerStore from "PIPSpeakerStore" /* 16303 */;
+import PIPSpeakerStore from "PIPSpeakerStore" /* 16330 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5987 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import MediaEngineStore from "MediaEngineStore" /* 2140 */;
@@ -44,8 +44,8 @@ function getExternalPipSelectedParticipant(batchedStoreListener, selectedPartici
   }
 }
 const ParticipantTypes = fn(5593).ParticipantTypes;
-const VoicePanelModes = fn(12136).VoicePanelModes;
-let closure_9 = { participantType: "formatToPlainString", selectedParticipantId: "default", selectedParticipantSpeaking: 0, selectedParticipantStreamId: null, selectedParticipantUserId: "requireExternalGestureToFail" };
+const VoicePanelModes = fn(12251).VoicePanelModes;
+let closure_9 = { participantType: "formatToPlainString", selectedParticipantId: "default", selectedParticipantSpeaking: 0, selectedParticipantStreamId: null, selectedParticipantUserId: "MEDIA_ENGINE_APPLY_MEDIA_FILTER_SETTINGS" };
 let items = [ChannelRTCStore, ApplicationStreamingStore, AuthenticationStore, MediaEngineStore];
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/external_pip/useExternalPipParticipant.android.tsx");

@@ -1,6 +1,6 @@
-// === Module 15076: RouteManagerUtils ===
+// === Module 15157: RouteManagerUtils ===
 
-// Module 15076 (RouteManagerUtils)
+// Module 15157 (RouteManagerUtils)
 import LoggerDefault from "Logger" /* 3 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import router_utils from "router_utils" /* 1100 */;
@@ -11,11 +11,11 @@ import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators"
 import Client from "Client" /* 6725 */;
 import GuildActionCreatorsDefault from "GuildActionCreators" /* 6801 */;
 import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 9324 */;
-import hasSecondaryViewChatDefault from "hasSecondaryViewChat" /* 11395 */;
-import MemoryRouter from "MemoryRouter" /* 15077 */;
-import DefaultRouteActionCreators from "DefaultRouteActionCreators" /* 15082 */;
-import RouteManagerDefault from "RouteManager" /* 15083 */;
-import conjureRouteRewriterDefault from "conjureRouteRewriter" /* 15086 */;
+import hasSecondaryViewChatDefault from "hasSecondaryViewChat" /* 11589 */;
+import MemoryRouter from "MemoryRouter" /* 15158 */;
+import DefaultRouteActionCreators from "DefaultRouteActionCreators" /* 15163 */;
+import RouteManagerDefault from "RouteManager" /* 15164 */;
+import conjureRouteRewriterDefault from "conjureRouteRewriter" /* 15167 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import DefaultRouteStore from "DefaultRouteStore" /* 5546 */;
@@ -109,7 +109,7 @@ function saveLastNonVoiceRouteListener(pathname) {
   const obj2 = { path: items, strict: false, exact: false };
 }
 function updateSelectedChannelListener(location, arg1) {
-  const matchPathResult = channel2(15077).matchPath(location.pathname, { path: items, strict: false, exact: false });
+  const matchPathResult = channel2(15158).matchPath(location.pathname, { path: items, strict: false, exact: false });
   let params;
   if (matchPathResult != null) {
     params = matchPathResult.params;
@@ -210,8 +210,8 @@ function updateSelectedChannelListener(location, arg1) {
     isGuildStageVoiceResult1 = SelectedChannelStore.getVoiceChannelId() === channel2.id;
   }
   if (isGuildStageVoiceResult1) {
-    isGuildStageVoiceResult1 = !tmp(12095).isStageUnifiedCall(channel2, "RouteManagerUtils");
-    const tmpResult7 = tmp(12095);
+    isGuildStageVoiceResult1 = !tmp(12210).isStageUnifiedCall(channel2, "RouteManagerUtils");
+    const tmpResult7 = tmp(12210);
   }
   if (isGuildStageVoiceResult1) {
     const guild1 = GuildActionCreatorsDefault.selectGuild(voiceGuildId2);
@@ -223,7 +223,7 @@ function updateSelectedChannelListener(location, arg1) {
     obj12.isAppStartupNavigation = tmp19;
     const channel3 = SelectedChannelActionCreatorsDefault.selectChannel(obj12);
   }
-  const obj = channel2(15077);
+  const obj = channel2(15158);
   const obj2 = { path: items, strict: false, exact: false };
   const obj4 = { match: matchPathResult, location };
   const tmpResult8 = channel2(5543);

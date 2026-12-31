@@ -1,6 +1,6 @@
-// === Module 17918: LoadingIndicator ===
+// === Module 17939: LoadingIndicator ===
 
-// Module 17918 (LoadingIndicator)
+// Module 17939 (LoadingIndicator)
 import noop from "module_19" /* 19 */;
 
 const ActivityIndicator = fn(17).ActivityIndicator;

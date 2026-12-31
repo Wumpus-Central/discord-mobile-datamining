@@ -1,9 +1,9 @@
-// === Module 15304: VideoDenyIcon ===
+// === Module 15330: VideoDenyIcon ===
 
-// Module 15304 (VideoDenyIcon)
+// Module 15330 (VideoDenyIcon)
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage from "BaseIconImage" /* 6121 */;
-import _mod15305 from "module_15305" /* 15305 */;
+import _mod15331 from "module_15331" /* 15331 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function VideoDenyIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod15305, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod15331, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

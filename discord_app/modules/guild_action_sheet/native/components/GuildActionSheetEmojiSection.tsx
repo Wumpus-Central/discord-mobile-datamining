@@ -1,6 +1,6 @@
-// === Module 16057: GuildActionSheetEmojiSection ===
+// === Module 16084: GuildActionSheetEmojiSection ===
 
-// Module 16057 (GuildActionSheetEmojiSection)
+// Module 16084 (GuildActionSheetEmojiSection)
 import nativeDefault from "native" /* 575 */;
 import PremiumUtilsDefault from "PremiumUtils" /* 2183 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;

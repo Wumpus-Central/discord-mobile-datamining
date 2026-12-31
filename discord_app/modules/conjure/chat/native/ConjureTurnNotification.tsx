@@ -1,7 +1,7 @@
-// === Module 12099: ConjureTurnNotification ===
+// === Module 12214: ConjureTurnNotification ===
 
-// Module 12099 (ConjureTurnNotification)
-import openConjureHomeScreenDefault from "openConjureHomeScreen" /* 11043 */;
+// Module 12214 (ConjureTurnNotification)
+import openConjureHomeScreenDefault from "openConjureHomeScreen" /* 11045 */;
 import noop from "module_19" /* 19 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5768 */;
@@ -9,7 +9,7 @@ import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
 
 const require = fn;
 const StaticChannelRoute = fn(5256).StaticChannelRoute;
-const lineClamp = fn(11401).NOTIFICATION_PREVIEW_LINE_CLAMP;
+const lineClamp = fn(11595).NOTIFICATION_PREVIEW_LINE_CLAMP;
 const jsx = fn(21).jsx;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/chat/native/ConjureTurnNotification.tsx");

@@ -1,6 +1,6 @@
-// === Module 14853: shimVersion ===
+// === Module 14934: shimVersion ===
 
-// Module 14853 (shimVersion)
+// Module 14934 (shimVersion)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/packages/embedded-app-shims/src/shared/shimVersion.tsx");

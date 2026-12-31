@@ -1,6 +1,6 @@
-// === Module 14072: useGuildBoostPurchaseHandler ===
+// === Module 14159: useGuildBoostPurchaseHandler ===
 
-// Module 14072 (useGuildBoostPurchaseHandler)
+// Module 14159 (useGuildBoostPurchaseHandler)
 import LoggerDefault from "Logger" /* 3 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;

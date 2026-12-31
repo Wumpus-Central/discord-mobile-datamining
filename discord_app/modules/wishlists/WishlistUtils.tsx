@@ -1,6 +1,6 @@
-// === Module 16451: WishlistUtils ===
+// === Module 16474: WishlistUtils ===
 
-// Module 16451 (WishlistUtils)
+// Module 16474 (WishlistUtils)
 import util from "util" /* 1114 */;
 import StorefrontUtils from "StorefrontUtils" /* 7927 */;
 import _slicedToArray from "module_32" /* 32 */;

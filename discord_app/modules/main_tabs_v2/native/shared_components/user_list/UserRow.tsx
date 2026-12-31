@@ -204,7 +204,7 @@ const jsxProd = fn(21);
 ({ jsx: closure_16, jsxs: closure_17, Fragment: closure_18 } = jsxProd);
 const PlatformUtils = fn(1363);
 if (PlatformUtils.isIOS()) {
-  let obj = { lineHeight: "isArray" };
+  let obj = { lineHeight: "DARK" };
 }
 let closure_20 = { CALL: "call", MESSAGE: "message", ACCEPT: "accept", DECLINE: "decline", CANCEL: "cancel", ACCEPT_SUGGESTION: "accept-suggestion", IGNORE_SUGGESTION: "ignore-suggestion", TOGGLE: "toggle" };
 let createStyles = fn(5398);
@@ -313,7 +313,7 @@ export default noop.memo(function UserRow(type) {
   const memo = flag3.useMemo(() => {
     items = [];
     if (NONE !== UserRowModes.ACTIONS) {
-      let obj2 = { accessibilityActions: items, actions: "isArray" };
+      let obj2 = { accessibilityActions: items, actions: "DARK" };
       return obj2;
     } else {
       if (constants.PENDING_INCOMING === type) {

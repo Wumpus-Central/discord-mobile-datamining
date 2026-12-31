@@ -1,13 +1,13 @@
-// === Module 19748: ConjureTipCallout ===
+// === Module 19769: ConjureTipCallout ===
 
-// Module 19748 (ConjureTipCallout)
+// Module 19769 (ConjureTipCallout)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import XSmallIcon from "XSmallIcon" /* 7107 */;
 import IconButton from "IconButton" /* 8273 */;
-import ConjureNativeCardSurfaceDefault from "ConjureNativeCardSurface" /* 11184 */;
-import ConjureTipGutterRowDefault from "ConjureTipGutterRow" /* 19745 */;
+import ConjureNativeCardSurfaceDefault from "ConjureNativeCardSurface" /* 11186 */;
+import ConjureTipGutterRowDefault from "ConjureTipGutterRow" /* 19766 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

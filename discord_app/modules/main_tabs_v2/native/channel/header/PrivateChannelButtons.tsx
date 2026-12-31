@@ -1,6 +1,6 @@
-// === Module 15271: PrivateChannelButtons ===
+// === Module 15297: PrivateChannelButtons ===
 
-// Module 15271 (PrivateChannelButtons)
+// Module 15297 (PrivateChannelButtons)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
@@ -14,12 +14,12 @@ import conjureDMAppChannel from "conjureDMAppChannel" /* 7908 */;
 import openChannelSecondaryViewChatDefault from "openChannelSecondaryViewChat" /* 9308 */;
 import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 9324 */;
 import getPrivateChannelCallDefault from "getPrivateChannelCall" /* 10822 */;
-import useSearchContext from "useSearchContext" /* 12486 */;
-import TrackingDefault from "Tracking" /* 12509 */;
-import ConfirmStartCall from "ConfirmStartCall" /* 15274 */;
-import VoicePanelVideoGuardErrorAlert from "VoicePanelVideoGuardErrorAlert" /* 15275 */;
-import ChannelHeader from "ChannelHeader" /* 15276 */;
-import SafetyToolsButton from "SafetyToolsButton" /* 15301 */;
+import useSearchContext from "useSearchContext" /* 12602 */;
+import TrackingDefault from "Tracking" /* 12625 */;
+import ConfirmStartCall from "ConfirmStartCall" /* 15300 */;
+import VoicePanelVideoGuardErrorAlert from "VoicePanelVideoGuardErrorAlert" /* 15301 */;
+import ChannelHeader from "ChannelHeader" /* 15302 */;
+import SafetyToolsButton from "SafetyToolsButton" /* 15327 */;
 import noop from "module_19" /* 19 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5578 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
@@ -88,9 +88,9 @@ export default noop.memo(function PrivateChannelButtons(channelId) {
     return isInChannelResult;
   }, items2);
   const tmp2Result = channelId(504);
-  inappropriateConversationSafetyToolsWarningForChannel = channelId(12306).useInappropriateConversationSafetyToolsWarningForChannel(channelId);
+  inappropriateConversationSafetyToolsWarningForChannel = channelId(12425).useInappropriateConversationSafetyToolsWarningForChannel(channelId);
   closure_6 = tmp7;
-  const tmp2Result9 = channelId(12306);
+  const tmp2Result9 = channelId(12425);
   const items3 = [visibleParticipants, totalParticipantCount];
   let stateFromStores2 = channelId(504).useStateFromStores(items3, () => {
     let type;
@@ -118,7 +118,7 @@ export default noop.memo(function PrivateChannelButtons(channelId) {
   const tmp2Result10 = channelId(504);
   const items4 = [callParticipants];
   const stateFromStores3 = channelId(504).useStateFromStores(items4, () => callParticipants.supports(constants2.VIDEO));
-  const VideoGuardExperiment = tmp2(15272).VideoGuardExperiment;
+  const VideoGuardExperiment = tmp2(15298).VideoGuardExperiment;
   const videoEnabled = VideoGuardExperiment.useConfig({ location: "PrivateChannelButtons" }).videoEnabled;
   closure_7 = tmp10;
   const tmp2Result11 = channelId(504);
@@ -167,7 +167,7 @@ export default noop.memo(function PrivateChannelButtons(channelId) {
     tmp15 = callParticipants.length > 0;
   }
   closure_11 = tmp15;
-  const tmp17 = screenIndex(15273)({ context: { type: "channel", channel: stateFromStores } });
+  const tmp17 = screenIndex(15299)({ context: { type: "channel", channel: stateFromStores } });
   application = tmp17.application;
   let obj2 = { context: { type: "channel", channel: stateFromStores } };
   const tmp2Result13 = channelId(504);
@@ -250,7 +250,7 @@ export default noop.memo(function PrivateChannelButtons(channelId) {
       const obj2 = { settings_type: "user", destination_pane: constants2.SETTINGS_APP_DMS_MENU, source_page: "app_dm_settings", application_id: application.id };
       AppAnalyticsUtilsDefault.trackWithMetadata(constants.SETTINGS_PANE_VIEWED, obj2);
       const obj4 = { userId: recipientId, channel: stateFromStores, application };
-      ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(15299, dependencyMap.paths), "AppDMOptionsBottomSheet", obj4);
+      ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(15325, dependencyMap.paths), "AppDMOptionsBottomSheet", obj4);
     }
   }, items11);
   if (inappropriateConversationSafetyToolsWarningForChannel != null) {
@@ -289,7 +289,7 @@ export default noop.memo(function PrivateChannelButtons(channelId) {
     };
     const intl7 = tmp2(1114).intl;
     obj3.accessibilityLabel = intl7.string(tmp2(1114).t["+KSnWX"]);
-    obj3.children = closure_21(tmp2(15302).WindowLaunchIcon, { size: "sm" });
+    obj3.children = closure_21(tmp2(15328).WindowLaunchIcon, { size: "sm" });
     let tmp31Result = closure_21(tmp2(7032).PressableOpacity, obj3);
   } else if (tmp17.isAppDM) {
     let tmp50Result2 = null;
@@ -330,7 +330,7 @@ export default noop.memo(function PrivateChannelButtons(channelId) {
         obj6.accessibilityLabel = intl4.string(tmp2(1114).t.kkKapG);
         const items14 = [closure_21(tmp2(6962).ChatIcon, { size: "sm" }), ];
         if (hasUnread) {
-          let tmp55Result = closure_21(tmp2(15258).ButtonBadge, { badgePosition: "right" });
+          let tmp55Result = closure_21(tmp2(15284).ButtonBadge, { badgePosition: "right" });
         } else {
           tmp55Result = null;
         }
@@ -418,7 +418,7 @@ export default noop.memo(function PrivateChannelButtons(channelId) {
                   if (0 === index) {
                     num = nativeDefault.space.PX_4;
                   }
-                  obj = { style: { marginLeft: num }, user: user.user, guildId: "isArray", size: native.AvatarSizes.XSMALL, cutout: "absolute" };
+                  obj = { style: { marginLeft: num }, user: user.user, guildId: "DARK", size: native.AvatarSizes.XSMALL, cutout: "absolute" };
                   if (index !== diff) {
                     const tmp7 = obj;
                   }
@@ -467,9 +467,9 @@ export default noop.memo(function PrivateChannelButtons(channelId) {
             const intl2 = tmp2(1114).intl;
             obj17.accessibilityLabel = intl2.string(tmp2(1114).t.oCqlGG);
             if (videoEnabled) {
-              let VideoDenyIcon = tmp2(11421).VideoIcon;
+              let VideoDenyIcon = tmp2(11615).VideoIcon;
             } else {
-              VideoDenyIcon = tmp2(15304).VideoDenyIcon;
+              VideoDenyIcon = tmp2(15330).VideoDenyIcon;
             }
             obj17.children = tmp39(VideoDenyIcon, { size: "sm" });
             tmp39(tmp2(7032).PressableOpacity, obj17);

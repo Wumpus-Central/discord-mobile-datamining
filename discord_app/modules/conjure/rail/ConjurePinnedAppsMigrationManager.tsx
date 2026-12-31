@@ -1,6 +1,6 @@
-// === Module 20768: ConjurePinnedAppsMigrationManager ===
+// === Module 20775: ConjurePinnedAppsMigrationManager ===
 
-// Module 20768 (ConjurePinnedAppsMigrationManager)
+// Module 20775 (ConjurePinnedAppsMigrationManager)
 import conjureLegacyPinnedApps from "conjureLegacyPinnedApps" /* 7995 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;

@@ -1,6 +1,6 @@
-// === Module 12765: ChannelDetailsUtils ===
+// === Module 12877: ChannelDetailsUtils ===
 
-// Module 12765 (ChannelDetailsUtils)
+// Module 12877 (ChannelDetailsUtils)
 import ChannelTypes from "ChannelTypes" /* 1092 */;
 import ChannelDetailsConstants from "ChannelDetailsConstants" /* 10882 */;
 import size from "module_2" /* 2 */;

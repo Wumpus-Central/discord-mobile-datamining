@@ -1,6 +1,6 @@
-// === Module 11230: numberParts ===
+// === Module 11232: numberParts ===
 
-// Module 11230 (numberParts)
+// Module 11232 (numberParts)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("intl/number-parts.tsx");

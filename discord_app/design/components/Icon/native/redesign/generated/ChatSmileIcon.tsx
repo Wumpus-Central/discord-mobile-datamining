@@ -1,9 +1,9 @@
-// === Module 15670: ChatSmileIcon ===
+// === Module 15697: ChatSmileIcon ===
 
-// Module 15670 (ChatSmileIcon)
+// Module 15697 (ChatSmileIcon)
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage from "BaseIconImage" /* 6121 */;
-import _mod15671 from "module_15671" /* 15671 */;
+import _mod15698 from "module_15698" /* 15698 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function ChatSmileIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod15671, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod15698, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

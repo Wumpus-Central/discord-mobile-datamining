@@ -1,6 +1,6 @@
-// === Module 20081: GroupDMNitroUpsellBanner ===
+// === Module 20093: GroupDMNitroUpsellBanner ===
 
-// Module 20081 (GroupDMNitroUpsellBanner)
+// Module 20093 (GroupDMNitroUpsellBanner)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
@@ -9,10 +9,10 @@ import Text_Text from "Text/Text" /* 5926 */;
 import spring_spring from "spring/spring" /* 5937 */;
 import components_Button_Button from "components/Button/Button" /* 5940 */;
 import _modDef8790 from "module_8790" /* 8790 */;
-import GroupDMNitroUpsellModel from "GroupDMNitroUpsellModel" /* 12741 */;
-import GroupDMNitroCapExperimentDefault from "GroupDMNitroCapExperiment" /* 12746 */;
-import useGroupDMNitroUpsellActionDefault from "useGroupDMNitroUpsellAction" /* 12750 */;
-import GroupDMNitroCapBannerDefault from "GroupDMNitroCapBanner" /* 20082 */;
+import GroupDMNitroUpsellModel from "GroupDMNitroUpsellModel" /* 12853 */;
+import GroupDMNitroCapExperimentDefault from "GroupDMNitroCapExperiment" /* 12858 */;
+import useGroupDMNitroUpsellActionDefault from "useGroupDMNitroUpsellAction" /* 12862 */;
+import GroupDMNitroCapBannerDefault from "GroupDMNitroCapBanner" /* 20094 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
@@ -160,7 +160,7 @@ function FloatingBanner(children) {
 }
 get_ActivityIndicator = fn(17);
 ({ StyleSheet: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
-const number = fn(12743).MAX_GROUP_DM_NITRO_PARTICIPANTS;
+const number = fn(12855).MAX_GROUP_DM_NITRO_PARTICIPANTS;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
 const PX_40 = nativeDefault.space.PX_40;

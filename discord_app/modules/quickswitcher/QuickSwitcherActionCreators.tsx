@@ -1,6 +1,6 @@
-// === Module 14382: QuickSwitcherActionCreators ===
+// === Module 14465: QuickSwitcherActionCreators ===
 
-// Module 14382 (QuickSwitcherActionCreators)
+// Module 14465 (QuickSwitcherActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import router_utils from "router_utils" /* 1100 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
@@ -18,15 +18,15 @@ import transitionToGuild from "transitionToGuild" /* 9204 */;
 import sortByMatchScore from "sortByMatchScore" /* 9225 */;
 import GameProfileActionCreatorsDefault from "GameProfileActionCreators" /* 9603 */;
 import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9608 */;
-import DimensionActionCreatorsDefault from "DimensionActionCreators" /* 12445 */;
-import ChannelTabRoutes from "ChannelTabRoutes" /* 14384 */;
-import TabsExperiment from "TabsExperiment" /* 14385 */;
-import ChannelTabsActionCreators from "ChannelTabsActionCreators" /* 14386 */;
-import PlaygroundAccessExperiment from "PlaygroundAccessExperiment" /* 14387 */;
-import showChannelTabLimitToast from "showChannelTabLimitToast" /* 14388 */;
+import DimensionActionCreatorsDefault from "DimensionActionCreators" /* 12562 */;
+import ChannelTabRoutes from "ChannelTabRoutes" /* 14467 */;
+import TabsExperiment from "TabsExperiment" /* 14468 */;
+import ChannelTabsActionCreators from "ChannelTabsActionCreators" /* 14469 */;
+import PlaygroundAccessExperiment from "PlaygroundAccessExperiment" /* 14470 */;
+import showChannelTabLimitToast from "showChannelTabLimitToast" /* 14471 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
-import ChannelTabsStore from "ChannelTabsStore" /* 14383 */;
+import ChannelTabsStore from "ChannelTabsStore" /* 14466 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import LibraryApplicationStore from "LibraryApplicationStore" /* 2172 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;
@@ -562,7 +562,7 @@ export function switchToResultInNewTab(type) {
                       return obj7;
                     } else {
                       closure_128_0 = value;
-                      const obj = tmp5(14386);
+                      const obj = tmp5(14469);
                       const obj8 = { sourceTabId: closure_129_3, newTabPickerSelection: closure_129_2 };
                       obj.openChannelTabActive(closure_128_0, null, closure_129_1, obj8);
                       c3 = 3;
@@ -619,7 +619,7 @@ export function switchToResultInNewTab(type) {
                       return obj7;
                     } else {
                       closure_128_0 = value;
-                      const obj = tmp5(14386);
+                      const obj = tmp5(14469);
                       const obj8 = { sourceTabId: closure_129_3, newTabPickerSelection: closure_129_2 };
                       obj.openChannelTabActive(closure_128_0, null, closure_129_1, obj8);
                       c3 = 3;

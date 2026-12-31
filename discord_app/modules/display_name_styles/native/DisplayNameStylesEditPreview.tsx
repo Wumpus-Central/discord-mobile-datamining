@@ -1,6 +1,6 @@
-// === Module 18067: DisplayNameStylesEditPreview ===
+// === Module 18088: DisplayNameStylesEditPreview ===
 
-// Module 18067 (DisplayNameStylesEditPreview)
+// Module 18088 (DisplayNameStylesEditPreview)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
@@ -14,7 +14,7 @@ import useAvatarDecoration from "useAvatarDecoration" /* 10134 */;
 import usePendingAvatarSettingsDefault from "usePendingAvatarSettings" /* 10667 */;
 import UsernameWithEffectsDefault from "UsernameWithEffects" /* 10668 */;
 import types from "types" /* 10669 */;
-import useMaxDisplayNameLineHeight from "useMaxDisplayNameLineHeight" /* 15379 */;
+import useMaxDisplayNameLineHeight from "useMaxDisplayNameLineHeight" /* 15405 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8899 */;

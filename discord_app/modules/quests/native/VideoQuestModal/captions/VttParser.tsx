@@ -1,6 +1,6 @@
-// === Module 17819: VttParser ===
+// === Module 17840: VttParser ===
 
-// Module 17819 (VttParser)
+// Module 17840 (VttParser)
 import size from "module_2" /* 2 */;
 
 const prototype = function VttParserError(arg0, error) {

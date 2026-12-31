@@ -1,6 +1,6 @@
-// === Module 12454: useFetchSocialLayerStorefrontEmbedWishlist ===
+// === Module 12571: useFetchSocialLayerStorefrontEmbedWishlist ===
 
-// Module 12454 (useFetchSocialLayerStorefrontEmbedWishlist)
+// Module 12571 (useFetchSocialLayerStorefrontEmbedWishlist)
 import WishlistFetchSource from "WishlistFetchSource" /* 8992 */;
 import WishlistActionCreatorsDefault from "WishlistActionCreators" /* 8993 */;
 import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8995 */;
@@ -13,7 +13,7 @@ import UserStore from "UserStore" /* 1392 */;
 const require = globalThis.__r;
 
 require = fn;
-let closure_8 = { user: "Array", profile: "formatToPlainString", wishlistId: "data", wishlist: "app", updatedAt: "overlay", storedUpdatedAt: "profile_widget", fetching: "bot", error: "automod" };
+let closure_8 = { user: "isArray", profile: "formatToPlainString", wishlistId: "data", wishlist: "2026-11-mobile-voice-message-playback-speed", updatedAt: "user", storedUpdatedAt: null, fetching: null, error: "Daily limit" };
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/slayer_storefront/native/useFetchSocialLayerStorefrontEmbedWishlist.tsx");
 

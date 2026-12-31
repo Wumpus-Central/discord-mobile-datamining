@@ -1,6 +1,6 @@
-// === Module 15222: StartEventModal ===
+// === Module 15248: StartEventModal ===
 
-// Module 15222 (StartEventModal)
+// Module 15248 (StartEventModal)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
@@ -8,7 +8,7 @@ import Text_Text from "Text/Text" /* 5926 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5974 */;
 import Pressables from "Pressables" /* 7032 */;
 import _modDef7625 from "module_7625" /* 7625 */;
-import GuildEventCardDefault from "GuildEventCard" /* 15221 */;
+import GuildEventCardDefault from "GuildEventCard" /* 15247 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;

@@ -1,6 +1,6 @@
-// === Module 17087: BaseSoundboardManager ===
+// === Module 17108: BaseSoundboardManager ===
 
-// Module 17087 (BaseSoundboardManager)
+// Module 17108 (BaseSoundboardManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import MediaEngineStore from "MediaEngineStore" /* 2140 */;

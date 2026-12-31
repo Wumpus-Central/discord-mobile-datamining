@@ -15,7 +15,7 @@ import ApplicationCommandIndexActionCreators from "ApplicationCommandIndexAction
 import CommandPermissionContext from "CommandPermissionContext" /* 10171 */;
 import ApplicationCommandQueryTypes from "ApplicationCommandQueryTypes" /* 10172 */;
 import ApplicationCommandBuiltIns from "ApplicationCommandBuiltIns" /* 10174 */;
-import CommandPermissionUtils from "CommandPermissionUtils" /* 11235 */;
+import CommandPermissionUtils from "CommandPermissionUtils" /* 11237 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;

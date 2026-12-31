@@ -1,6 +1,6 @@
-// === Module 17880: QuestDockHeaderSeparator ===
+// === Module 17901: QuestDockHeaderSeparator ===
 
-// Module 17880 (QuestDockHeaderSeparator)
+// Module 17901 (QuestDockHeaderSeparator)
 import nativeDefault from "native" /* 575 */;
 import noop from "module_19" /* 19 */;
 

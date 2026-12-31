@@ -1,11 +1,11 @@
-// === Module 15163: useConjureOtherActiveUsers ===
+// === Module 11516: useConjureOtherActiveUsers ===
 
-// Module 15163 (useConjureOtherActiveUsers)
+// Module 11516 (useConjureOtherActiveUsers)
 import util from "util" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import conjureProjectMute from "conjureProjectMute" /* 7998 */;
-import conjureMessageAuthors from "conjureMessageAuthors" /* 12462 */;
-import ListUtils from "ListUtils" /* 14159 */;
+import conjureMessageAuthors from "conjureMessageAuthors" /* 11026 */;
+import ListUtils from "ListUtils" /* 11517 */;
 import noop from "module_19" /* 19 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
 import UserStore from "UserStore" /* 1392 */;

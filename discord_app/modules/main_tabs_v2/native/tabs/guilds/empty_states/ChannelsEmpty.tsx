@@ -1,12 +1,12 @@
-// === Module 19091: ChannelsEmpty ===
+// === Module 19110: ChannelsEmpty ===
 
-// Module 19091 (ChannelsEmpty)
+// Module 19110 (ChannelsEmpty)
 import nativeDefault from "native" /* 575 */;
 import FastImageDefault from "FastImage" /* 6122 */;
 import CreateChannelModalActionCreatorsDefault from "CreateChannelModalActionCreators" /* 9403 */;
 import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9446 */;
-import _modDef19092 from "module_19092" /* 19092 */;
-import _modDef19093 from "module_19093" /* 19093 */;
+import _modDef19111 from "module_19111" /* 19111 */;
+import _modDef19112 from "module_19112" /* 19112 */;
 import noop from "module_19" /* 19 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
 
@@ -50,13 +50,13 @@ export default noop.memo(function ChannelsEmpty(guild) {
   const obj = guild(563);
   const obj3 = { style: null, children: null };
   const items4 = [tmp.wrapper, ];
-  const obj2 = guild(12206);
-  items4[1] = { paddingBottom: guild(12206).useYouBarTotalHeight(16) };
+  const obj2 = guild(12326);
+  items4[1] = { paddingBottom: guild(12326).useYouBarTotalHeight(16) };
   obj3.style = items4;
   if (canCustomizeGuild) {
     const obj5 = { style: tmp.personalizeButtonWrapper, children: null };
     const obj6 = { icon: null, label: null, onPress: null };
-    const obj7 = { source: _modDef19092, disableColor: true };
+    const obj7 = { source: _modDef19111, disableColor: true };
     obj6.icon = closure_7(tmp2(1189).Icon, obj7);
     const intl = tmp2(1114).intl;
     obj6.label = intl.string(tmp2(1114).t["Yhi9/N"]);
@@ -67,8 +67,8 @@ export default noop.memo(function ChannelsEmpty(guild) {
   const items5 = [canCustomizeGuild, ];
   const obj8 = { style: tmp.content, children: null };
   const obj9 = { source: null };
-  const obj4 = { paddingBottom: guild(12206).useYouBarTotalHeight(16) };
-  obj9.source = _modDef19093;
+  const obj4 = { paddingBottom: guild(12326).useYouBarTotalHeight(16) };
+  obj9.source = _modDef19112;
   const items6 = [closure_7(FastImageDefault, obj9), , , ];
   const obj10 = { color: "mobile-text-heading-primary", variant: "heading-sm/semibold", style: null, children: null };
   const items7 = [, ];

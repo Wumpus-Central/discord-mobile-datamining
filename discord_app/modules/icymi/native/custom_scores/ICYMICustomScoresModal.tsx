@@ -1,6 +1,6 @@
-// === Module 19449: ICYMICustomScoresModal ===
+// === Module 19468: ICYMICustomScoresModal ===
 
-// Module 19449 (ICYMICustomScoresModal)
+// Module 19468 (ICYMICustomScoresModal)
 import nativeDefault from "native" /* 575 */;
 import noop from "module_19" /* 19 */;
 
@@ -48,7 +48,7 @@ export default function ICYMICustomScoresModal() {
         return obj;
       },
       getComponent() {
-        return closure_0(19450).default;
+        return closure_0(19469).default;
       }
     }),
     closure_3(closure_5.Screen, {
@@ -58,7 +58,7 @@ export default function ICYMICustomScoresModal() {
         return obj;
       },
       getComponent() {
-        return closure_0(19451).default;
+        return closure_0(19470).default;
       }
     })
   ];

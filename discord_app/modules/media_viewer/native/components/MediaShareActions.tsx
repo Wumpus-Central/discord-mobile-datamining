@@ -21,9 +21,9 @@ import MediaSourceUtil from "MediaSourceUtil" /* 9109 */;
 import showShareActionSheet from "showShareActionSheet" /* 9209 */;
 import ForwardModalUtils from "ForwardModalUtils" /* 9217 */;
 import ForwardingIconDefault from "ForwardingIcon" /* 9279 */;
-import ChatArrowRightIcon from "ChatArrowRightIcon" /* 12073 */;
-import ShareIcon from "ShareIcon" /* 12970 */;
-import WindowLaunchIcon from "WindowLaunchIcon" /* 15302 */;
+import ChatArrowRightIcon from "ChatArrowRightIcon" /* 11489 */;
+import ShareIcon from "ShareIcon" /* 13080 */;
+import WindowLaunchIcon from "WindowLaunchIcon" /* 15328 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import ICYMIStore from "ICYMIStore" /* 9175 */;
@@ -213,7 +213,7 @@ function useMediaShareActions(source) {
       if ("embed" !== source.accessoryType) {
         const attachmentId = source.attachmentId;
         if (null != attachmentId) {
-          const obj3 = { message: stateFromStores, source: "media-viewer", initialSelectedDestinations: "t", forwardOptions: "Application ID" };
+          const obj3 = { message: stateFromStores, source: "media-viewer", initialSelectedDestinations: "t", forwardOptions: "native-settings" };
           const obj4 = { onlyAttachmentIds: null };
           items = [attachmentId];
           obj4.onlyAttachmentIds = items;
@@ -221,7 +221,7 @@ function useMediaShareActions(source) {
           ForwardModalUtils.openForwardModal(obj3);
         }
       } else {
-        const obj6 = { message: stateFromStores, source: "media-viewer", initialSelectedDestinations: "t", forwardOptions: "Application ID" };
+        const obj6 = { message: stateFromStores, source: "media-viewer", initialSelectedDestinations: "t", forwardOptions: "native-settings" };
         const obj7 = { onlyEmbedIndices: null };
         const items1 = [source.mediaIndex];
         obj7.onlyEmbedIndices = items1;
@@ -251,7 +251,7 @@ function useMediaShareActions(source) {
       const obj2 = { messageId: null, channelId: null, attachmentId: null };
       ({ messageId: obj3.messageId, channelId: obj3.channelId } = source);
       obj2.attachmentId = attachmentId;
-      ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(12669, dependencyMap.paths), closure_12, obj2);
+      ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(12785, dependencyMap.paths), closure_12, obj2);
       const tmpResult = ActionSheetActionCreatorsDefault;
     }
     tmp5 = null != attachmentId && null != source.channelId && null != source.messageId;

@@ -1,6 +1,6 @@
-// === Module 15897: InterestGuildActions ===
+// === Module 15924: InterestGuildActions ===
 
-// Module 15897 (InterestGuildActions)
+// Module 15924 (InterestGuildActions)
 import MemberVerificationTypes from "MemberVerificationTypes" /* 5771 */;
 import GuildActionCreatorsDefault from "GuildActionCreators" /* 6801 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;

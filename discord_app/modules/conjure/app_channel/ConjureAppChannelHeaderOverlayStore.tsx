@@ -1,6 +1,6 @@
-// === Module 14847: ConjureAppChannelHeaderOverlayStore ===
+// === Module 14928: ConjureAppChannelHeaderOverlayStore ===
 
-// Module 14847 (ConjureAppChannelHeaderOverlayStore)
+// Module 14928 (ConjureAppChannelHeaderOverlayStore)
 import noop from "module_19" /* 19 */;
 import Dispatcher from "Dispatcher" /* 572 */;
 

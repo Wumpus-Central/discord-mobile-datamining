@@ -1,11 +1,11 @@
-// === Module 14003: ChannelAccessInfo ===
+// === Module 14092: ChannelAccessInfo ===
 
-// Module 14003 (ChannelAccessInfo)
+// Module 14092 (ChannelAccessInfo)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
 import ChannelPermissionsUtils from "ChannelPermissionsUtils" /* 9400 */;
-import channel_permissions_ChannelPermissionsUtils from "channel_permissions/ChannelPermissionsUtils" /* 12762 */;
+import channel_permissions_ChannelPermissionsUtils from "channel_permissions/ChannelPermissionsUtils" /* 12874 */;
 import noop from "module_19" /* 19 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
 import GuildRoleStore from "GuildRoleStore" /* 5305 */;
@@ -123,7 +123,7 @@ export default function ChannelAccessInfo(guild) {
     }
     obj10 = { children: null };
     const MEMBERS = constants.MEMBERS;
-    channel(14002);
+    channel(14091);
     const items5 = [renderCounts(MEMBERS, existingMembers.length, 0, tmp2(6980).GroupIcon), ];
     const ROLES = constants.ROLES;
     channel(9432);
@@ -135,7 +135,7 @@ export default function ChannelAccessInfo(guild) {
   obj3.children = closure_9(closure_10, obj10);
   const items6 = [closure_8(View, obj3), ];
   const tmp2Result = guild(9400);
-  items6[1] = closure_8(guild(1189).Icon, { source: tmp16(14004), size: guild(1189).Icon.Sizes.SMALL });
+  items6[1] = closure_8(guild(1189).Icon, { source: tmp16(14093), size: guild(1189).Icon.Sizes.SMALL });
   obj2.children = items6;
   items2[1] = closure_9(guild(7032).PressableOpacity, obj2);
   obj11.children = items2;

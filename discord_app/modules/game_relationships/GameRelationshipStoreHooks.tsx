@@ -1,6 +1,6 @@
-// === Module 16454: GameRelationshipStoreHooks ===
+// === Module 16477: GameRelationshipStoreHooks ===
 
-// Module 16454 (GameRelationshipStoreHooks)
+// Module 16477 (GameRelationshipStoreHooks)
 import _slicedToArray from "module_32" /* 32 */;
 import GameRelationshipStore from "GameRelationshipStore" /* 10017 */;
 

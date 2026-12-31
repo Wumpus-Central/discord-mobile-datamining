@@ -1,6 +1,6 @@
-// === Module 20268: ChannelSecondaryViewChatNavigator ===
+// === Module 20280: ChannelSecondaryViewChatNavigator ===
 
-// Module 20268 (ChannelSecondaryViewChatNavigator)
+// Module 20280 (ChannelSecondaryViewChatNavigator)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
@@ -9,10 +9,10 @@ import DeviceUtils from "DeviceUtils" /* 5355 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import ActionSheetHeaderBar from "ActionSheetHeaderBar" /* 7824 */;
 import IconButton from "IconButton" /* 8273 */;
-import ChannelContainer from "ChannelContainer" /* 11380 */;
-import ChatViewDefault from "ChatView" /* 12124 */;
-import ChevronSmallDownIcon from "ChevronSmallDownIcon" /* 13518 */;
-import PortalKeyboardRenderer from "PortalKeyboardRenderer" /* 19675 */;
+import ChevronSmallDownIcon from "ChevronSmallDownIcon" /* 11372 */;
+import ChannelContainer from "ChannelContainer" /* 11574 */;
+import ChatViewDefault from "ChatView" /* 12239 */;
+import PortalKeyboardRenderer from "PortalKeyboardRenderer" /* 19695 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

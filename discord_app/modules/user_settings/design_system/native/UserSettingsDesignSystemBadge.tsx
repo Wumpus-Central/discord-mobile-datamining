@@ -1,6 +1,6 @@
-// === Module 18551: UserSettingsDesignSystemBadge ===
+// === Module 18570: UserSettingsDesignSystemBadge ===
 
-// Module 18551 (UserSettingsDesignSystemBadge)
+// Module 18570 (UserSettingsDesignSystemBadge)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
 import Stack_Stack from "Stack/Stack" /* 5925 */;
@@ -13,10 +13,10 @@ import TextInput from "TextInput" /* 7136 */;
 import TableSwitchRow from "TableSwitchRow" /* 7880 */;
 import TagIcon from "TagIcon" /* 9063 */;
 import StarIcon3 from "StarIcon" /* 10086 */;
-import ExperimentalCommonIcon from "ExperimentalCommonIcon" /* 14497 */;
-import ExperimentalRareIcon from "ExperimentalRareIcon" /* 14499 */;
-import ExperimentalEpicIcon from "ExperimentalEpicIcon" /* 14501 */;
-import ExperimentalMythicIcon2 from "ExperimentalMythicIcon" /* 14503 */;
+import ExperimentalCommonIcon from "ExperimentalCommonIcon" /* 14578 */;
+import ExperimentalRareIcon from "ExperimentalRareIcon" /* 14580 */;
+import ExperimentalEpicIcon from "ExperimentalEpicIcon" /* 14582 */;
+import ExperimentalMythicIcon2 from "ExperimentalMythicIcon" /* 14584 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

@@ -1,6 +1,6 @@
-// === Module 17202: UserPrimaryGuildListBottomSheet ===
+// === Module 17223: UserPrimaryGuildListBottomSheet ===
 
-// Module 17202 (UserPrimaryGuildListBottomSheet)
+// Module 17223 (UserPrimaryGuildListBottomSheet)
 import applyDefault from "apply" /* 12 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
@@ -9,8 +9,8 @@ import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835
 import GuildIconDefault from "GuildIcon" /* 6874 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7862 */;
 import Form from "Form" /* 8420 */;
-import GuildTagAnalytics from "GuildTagAnalytics" /* 15209 */;
-import openGuildTagCreateFlowDefault from "openGuildTagCreateFlow" /* 15210 */;
+import GuildTagAnalytics from "GuildTagAnalytics" /* 15235 */;
+import openGuildTagCreateFlowDefault from "openGuildTagCreateFlow" /* 15236 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -87,7 +87,7 @@ let closure_11 = noop.memo(function Item(item) {
   } else {
     tmp10Result = null;
     if (showNoneIcon) {
-      const obj5 = { IconComponent: tmp7(12296).DenyIcon };
+      const obj5 = { IconComponent: tmp7(12415).DenyIcon };
       tmp10Result = closure_7(tmp7(7023).TableRow.Icon, obj5);
     }
   }
@@ -149,7 +149,7 @@ export default function UserPrimaryGuildListBottomSheet(availableGuilds) {
   const tmp7 = isUserProfileEditingRefresh(noop.useState(""), 2);
   first = tmp7[0];
   ref = noop.useRef(null);
-  const guildTagCreationUpsell = tmp6(15206).useGuildTagCreationUpsell(UserPrimaryGuildListBottomSheet);
+  const guildTagCreationUpsell = tmp6(15232).useGuildTagCreationUpsell(UserPrimaryGuildListBottomSheet);
   ({ creatableGuilds: c7, isUpsellVisible } = guildTagCreationUpsell);
   items = [availableGuilds];
   memo = noop.useMemo(() => applyDefault.sortBy(availableGuilds, (name) => name.name.toLowerCase()), items);
@@ -227,7 +227,7 @@ export default function UserPrimaryGuildListBottomSheet(availableGuilds) {
   obj5.onChange = tmp7[1];
   const tmp16 = c7(tmp6(7587).SearchBar, obj5);
   const obj6 = { scrollable: true, startExpanded: !isUserProfileEditingRefresh, header: null, children: null };
-  const tmp6Result = tmp6(15206);
+  const tmp6Result = tmp6(15232);
   const items5 = [c7(first, { style: tmp.titleContainer, children: c7(tmp6(5926).Text, { variant: "heading-lg/semibold", color: "mobile-text-heading-primary", accessibilityRole: "header", children: stringResult }) }), ];
   const obj8 = { style: tmp.searchContainer, children: null };
   let tmp17Result = tmp16;

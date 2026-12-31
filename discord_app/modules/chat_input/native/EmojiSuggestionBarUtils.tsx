@@ -1,6 +1,6 @@
-// === Module 13945: EmojiSuggestionBarUtils ===
+// === Module 14034: EmojiSuggestionBarUtils ===
 
-// Module 13945 (EmojiSuggestionBarUtils)
+// Module 14034 (EmojiSuggestionBarUtils)
 import _mod1662 from "module_1662" /* 1662 */;
 import _mod1715 from "module_1715" /* 1715 */;
 import native from "native" /* 5431 */;
@@ -175,7 +175,7 @@ export function useEmojiSuggestionBarState(merged, MAX_SUGGESTIONS_LARGE, minUnl
   const stateFromStores = chatInputRef(504).useStateFromStores(items, () => setDataImmediate.useReducedMotion);
   obj2 = chatInputRef(504);
   analyticsLocations = chatInputStateRef(7835)(chatInputStateRef(7862).EMOJI_SUGGESTIONS).analyticsLocations;
-  const tmp5 = chatInputStateRef(13905)(tmp[1], 16);
+  const tmp5 = chatInputStateRef(13994)(tmp[1], 16);
   setData = tmp5.setData;
   setDataImmediate = tmp5.setDataImmediate;
   const items1 = [setData];
@@ -188,7 +188,7 @@ export function useEmojiSuggestionBarState(merged, MAX_SUGGESTIONS_LARGE, minUnl
   obj3.enabled = focused;
   obj3.maxCount = MAX_SUGGESTIONS_LARGE;
   obj3.minUnlockedEmojis = minUnlockedEmojis;
-  const tmp7Result = chatInputStateRef(13946)(obj3);
+  const tmp7Result = chatInputStateRef(14035)(obj3);
   unlockedEmojis = tmp7Result.unlockedEmojis;
   queryEnd = tmp7Result.queryEnd;
   clear = tmp7Result.clear;
@@ -232,7 +232,7 @@ export function useEmojiSuggestionBarState(merged, MAX_SUGGESTIONS_LARGE, minUnl
       ref = queryEnd + combined.length;
     }
   }, items2);
-  const tmp7 = chatInputStateRef(13946);
+  const tmp7 = chatInputStateRef(14035);
   return {
     unlockedEmojis,
     lockedEmojis: tmp7Result.lockedEmojis,

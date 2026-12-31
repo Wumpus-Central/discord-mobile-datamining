@@ -1,13 +1,13 @@
-// === Module 19043: conjurePreviewPresenceDisplay ===
+// === Module 19062: conjurePreviewPresenceDisplay ===
 
-// Module 19043 (conjurePreviewPresenceDisplay)
+// Module 19062 (conjurePreviewPresenceDisplay)
 import util from "util" /* 1114 */;
 import hasFlagDefault from "hasFlag" /* 9570 */;
-import conjureMessageAuthors from "conjureMessageAuthors" /* 12462 */;
+import conjureMessageAuthors from "conjureMessageAuthors" /* 11026 */;
 import noop from "module_19" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import UserStore from "UserStore" /* 1392 */;
-import ConjurePreviewPresenceStore from "ConjurePreviewPresenceStore" /* 19041 */;
+import ConjurePreviewPresenceStore from "ConjurePreviewPresenceStore" /* 19060 */;
 
 const require = globalThis.__r;
 

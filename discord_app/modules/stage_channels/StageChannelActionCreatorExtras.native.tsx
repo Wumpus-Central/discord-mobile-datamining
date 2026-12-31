@@ -9,7 +9,7 @@ import ModalActionCreatorsDefault from "ModalActionCreators" /* 5974 */;
 import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5978 */;
 import useStageBlockedUsersCount from "useStageBlockedUsersCount" /* 8418 */;
 import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 9324 */;
-import StageChannelUnifiedCallExperiment from "StageChannelUnifiedCallExperiment" /* 12095 */;
+import StageChannelUnifiedCallExperiment from "StageChannelUnifiedCallExperiment" /* 12210 */;
 import VoicePanelStore from "VoicePanelStore" /* 8179 */;
 
 require = fn;
@@ -54,7 +54,7 @@ export function openStageSettingsSheet(channelId, onOpenRTCDebugOverlay) {
   ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(8419, dependencyMap.paths), metroImportDefault, { channelId, onOpenRTCDebugOverlay });
 }
 export function openEndStageModal(channel) {
-  ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(15640, dependencyMap.paths), React5, { channel });
+  ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(15667, dependencyMap.paths), React5, { channel });
 }
 export { openStageChannel };
 export function showPlatformUserProfile(arg0) {

@@ -1,12 +1,12 @@
-// === Module 13952: EmojiSuggestionChatButton ===
+// === Module 14041: EmojiSuggestionChatButton ===
 
-// Module 13952 (EmojiSuggestionChatButton)
+// Module 14041 (EmojiSuggestionChatButton)
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import _mod1715 from "module_1715" /* 1715 */;
 import spring_spring from "spring/spring" /* 5937 */;
 import LegacyBaseButton from "LegacyBaseButton" /* 7190 */;
-import EmojiSuggestionBarUtils from "EmojiSuggestionBarUtils" /* 13945 */;
+import EmojiSuggestionBarUtils from "EmojiSuggestionBarUtils" /* 14034 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ThemeStore from "ThemeStore" /* 1194 */;

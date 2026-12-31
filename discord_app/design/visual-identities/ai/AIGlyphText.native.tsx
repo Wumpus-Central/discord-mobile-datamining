@@ -1,8 +1,8 @@
-// === Module 15171: AIGlyphText ===
+// === Module 11530: AIGlyphText ===
 
-// Module 15171 (AIGlyphText)
+// Module 11530 (AIGlyphText)
 import useToken from "useToken" /* 5917 */;
-import AIGlyphFont from "AIGlyphFont" /* 15172 */;
+import AIGlyphFont from "AIGlyphFont" /* 11531 */;
 import noop from "module_19" /* 19 */;
 import module_1662 from "module_1662" /* 1662 */;
 

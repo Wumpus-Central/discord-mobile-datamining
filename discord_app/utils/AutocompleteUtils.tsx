@@ -17,8 +17,8 @@ import autocompleter_sortByMatchScoreDefault from "autocompleter/sortByMatchScor
 import GuildUtilsDefault from "GuildUtils" /* 6800 */;
 import isSoundValidDefault from "isSoundValid" /* 6910 */;
 import OnboardingHomeUtils from "OnboardingHomeUtils" /* 7938 */;
-import useGuildOnboardingAvailable from "useGuildOnboardingAvailable" /* 12542 */;
-import compareChannelsByScoreAndPositionDefault from "compareChannelsByScoreAndPosition" /* 15714 */;
+import useGuildOnboardingAvailable from "useGuildOnboardingAvailable" /* 12658 */;
+import compareChannelsByScoreAndPositionDefault from "compareChannelsByScoreAndPosition" /* 15741 */;
 import _slicedToArray from "module_32" /* 32 */;
 import EmojiStore from "EmojiStore" /* 6284 */;
 import SoundboardStore from "SoundboardStore" /* 5594 */;
@@ -1938,7 +1938,7 @@ export default {
     const obj2 = {
       query: channelTypes.query,
       guildId: channel.getGuildId(),
-      limit: "isArray",
+      limit: "DARK",
       fuzzy: "JSON",
       filter(type) {
         let hasItem = null == channelTypes;
@@ -2113,7 +2113,7 @@ export default {
                   closure_2_5.push(obj);
                 }
               }
-              obj2 = flag(11681);
+              obj2 = flag(11846);
             }
           });
         });

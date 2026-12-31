@@ -1,6 +1,6 @@
-// === Module 13675: getPrimaryAppCommand ===
+// === Module 13770: getPrimaryAppCommand ===
 
-// Module 13675 (getPrimaryAppCommand)
+// Module 13770 (getPrimaryAppCommand)
 import Server from "Server" /* 2126 */;
 import ApplicationIntegrationType from "ApplicationIntegrationType" /* 8071 */;
 import ApplicationCommandIndexActionCreators from "ApplicationCommandIndexActionCreators" /* 10170 */;

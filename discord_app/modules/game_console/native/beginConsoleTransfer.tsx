@@ -1,8 +1,8 @@
-// === Module 14995: beginConsoleTransfer ===
+// === Module 15076: beginConsoleTransfer ===
 
-// Module 14995 (beginConsoleTransfer)
-import GameConsoleActionCreators from "GameConsoleActionCreators" /* 14996 */;
-import transferToXboxDefault from "transferToXbox" /* 15008 */;
+// Module 15076 (beginConsoleTransfer)
+import GameConsoleActionCreators from "GameConsoleActionCreators" /* 15077 */;
+import transferToXboxDefault from "transferToXbox" /* 15089 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;

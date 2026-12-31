@@ -1,11 +1,11 @@
-// === Module 19938: ConjurePerfTraceFormat ===
+// === Module 19950: ConjurePerfTraceFormat ===
 
-// Module 19938 (ConjurePerfTraceFormat)
+// Module 19950 (ConjurePerfTraceFormat)
 import util from "util" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
-import ConjurePerfTraceLayout from "ConjurePerfTraceLayout" /* 15693 */;
-import ConjurePerfTraceRounding from "ConjurePerfTraceRounding" /* 19939 */;
-import ConjureTimeFormat from "ConjureTimeFormat" /* 19940 */;
+import ConjurePerfTraceLayout from "ConjurePerfTraceLayout" /* 15720 */;
+import ConjurePerfTraceRounding from "ConjurePerfTraceRounding" /* 19951 */;
+import ConjureTimeFormat from "ConjureTimeFormat" /* 19952 */;
 import _slicedToArray from "module_32" /* 32 */;
 
 require = fn;

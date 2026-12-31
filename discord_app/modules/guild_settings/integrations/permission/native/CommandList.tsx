@@ -1,8 +1,8 @@
-// === Module 21124: CommandList ===
+// === Module 21131: CommandList ===
 
-// Module 21124 (CommandList)
+// Module 21131 (CommandList)
 import nativeDefault from "native" /* 575 */;
-import GuildSettingsModalIntegrationEmptyCardDefault from "GuildSettingsModalIntegrationEmptyCard" /* 21038 */;
+import GuildSettingsModalIntegrationEmptyCardDefault from "GuildSettingsModalIntegrationEmptyCard" /* 21045 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;
@@ -18,7 +18,7 @@ export default function CommandList(onPressCommand) {
   let TableRowGroup = onPressCommand;
   let obj = dependencyMap;
   const tmp = closure_5();
-  const integrationPermissionCommandSearch = onPressCommand(21125).useIntegrationPermissionCommandSearch();
+  const integrationPermissionCommandSearch = onPressCommand(21132).useIntegrationPermissionCommandSearch();
   ({ results, isLoaded } = integrationPermissionCommandSearch);
   if (isLoaded) {
     if (0 !== tmp4) {
@@ -40,9 +40,9 @@ export default function CommandList(onPressCommand) {
           children: results.map((type) => {
                   closure_0 = type;
                   if (type.type === onPressCommand(2126).ApplicationCommandType.CHAT) {
-                    let PaperIcon = onPressCommand(12802).SlashBoxIcon;
+                    let PaperIcon = onPressCommand(12914).SlashBoxIcon;
                   } else {
-                    PaperIcon = onPressCommand(15254).PaperIcon;
+                    PaperIcon = onPressCommand(15280).PaperIcon;
                   }
                   const obj = { icon: closure_1_3(onPressCommand(7023).TableRow.Icon, { IconComponent: PaperIcon }), label: onPressCommand(8484).commandName(type.type, type.displayName), trailing: null, arrow: true, onPress: null };
                   let permissions = type.permissions;
@@ -76,7 +76,7 @@ export default function CommandList(onPressCommand) {
       closure_4(TableRowGroup(5925).Stack, obj3);
     }
   }
-  let obj2 = onPressCommand(21125);
+  let obj2 = onPressCommand(21132);
   let intl = TableRowGroup(1114).intl;
   const string = intl.string;
   const t = TableRowGroup(1114).t;

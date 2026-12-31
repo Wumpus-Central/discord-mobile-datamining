@@ -1,10 +1,10 @@
-// === Module 16390: conjurePresenceActivityImage ===
+// === Module 16413: conjurePresenceActivityImage ===
 
-// Module 16390 (conjurePresenceActivityImage)
-import _modDef16391 from "module_16391" /* 16391 */;
-import _modDef16392 from "module_16392" /* 16392 */;
+// Module 16413 (conjurePresenceActivityImage)
+import _modDef16414 from "module_16414" /* 16414 */;
+import _modDef16415 from "module_16415" /* 16415 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/presence/conjurePresenceActivityImage.native.tsx");
 
-export default { light: _modDef16391, dark: _modDef16392 };
+export default { light: _modDef16414, dark: _modDef16415 };

@@ -1,19 +1,19 @@
-// === Module 12212: QuestHooks ===
+// === Module 12332: QuestHooks ===
 
-// Module 12212 (QuestHooks)
+// Module 12332 (QuestHooks)
 import QuestTypes from "QuestTypes" /* 6275 */;
 import AdCreativeType from "AdCreativeType" /* 6279 */;
 import ApplicationActionCreatorsDefault from "ApplicationActionCreators" /* 7836 */;
 import QuestTaskUtils from "QuestTaskUtils" /* 9944 */;
 import AssetUtils from "AssetUtils" /* 10046 */;
-import useQuestForPlacement from "useQuestForPlacement" /* 12244 */;
+import useQuestForPlacement from "useQuestForPlacement" /* 12363 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import ActionSheetStore from "ActionSheetStore" /* 5836 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
 import BountyStore from "BountyStore" /* 9932 */;
 import QuestStore from "QuestStore" /* 9897 */;
-import PlayableStore from "PlayableStore" /* 12213 */;
+import PlayableStore from "PlayableStore" /* 12333 */;
 
 const require = globalThis.__r;
 

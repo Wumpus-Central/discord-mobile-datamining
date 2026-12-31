@@ -11,8 +11,8 @@ import useIsActivityFocusedDefault from "useIsActivityFocused" /* 10129 */;
 import usePipPositionDefault from "usePipPosition" /* 10141 */;
 import PictureInPicture from "PictureInPicture" /* 10142 */;
 import useActionBarHeightDefault from "useActionBarHeight" /* 10150 */;
-import PopoutMenuDefault from "PopoutMenu" /* 14759 */;
-import PictureInPictureVideoDefault from "PictureInPictureVideo" /* 14760 */;
+import PopoutMenuDefault from "PopoutMenu" /* 14840 */;
+import PictureInPictureVideoDefault from "PictureInPictureVideo" /* 14841 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5249 */;
@@ -284,8 +284,8 @@ export default function CameraPreviewContainer(channel) {
     tmp12 = stateFromStores1;
   }
   const obj3 = channel(504);
-  const isStreamFocused = channel(14869).useIsStreamFocused(channel.id);
-  const tmp4Result = channel(14869);
+  const isStreamFocused = channel(14950).useIsStreamFocused(channel.id);
+  const tmp4Result = channel(14950);
   const isViewingActivity = channel(10147).useIsViewingActivity({ channelId: channel.id });
   const obj4 = { channelId: channel.id };
   const tmp4Result7 = channel(10147);
@@ -441,7 +441,7 @@ export default function CameraPreviewContainer(channel) {
   if (flag2) {
     flag2 = flag;
   }
-  flag(14870)(channel);
+  flag(14951)(channel);
   if (tmp9) {
     if (!stateFromStores6) {
       let tmp25 = null;

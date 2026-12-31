@@ -1,18 +1,18 @@
-// === Module 20420: LaunchPadWrapper ===
+// === Module 20431: LaunchPadWrapper ===
 
-// Module 20420 (LaunchPadWrapper)
+// Module 20431 (LaunchPadWrapper)
 import nativeDefault from "native" /* 575 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1109 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import HapticUtils from "HapticUtils" /* 5837 */;
-import LaunchPadPullTabCache from "LaunchPadPullTabCache" /* 20422 */;
+import LaunchPadPullTabCache from "LaunchPadPullTabCache" /* 20433 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, Pressable: closure_6, TouchableOpacity: metroImportDefault, StyleSheet: closure_8 } = get_ActivityIndicator);
-const LaunchPadTypes = fn(12407).LaunchPadTypes;
+const LaunchPadTypes = fn(12524).LaunchPadTypes;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_10, ComponentActions: closure_11 } = Constants);
 const jsxProd = fn(21);

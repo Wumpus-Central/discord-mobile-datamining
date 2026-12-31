@@ -1,6 +1,6 @@
-// === Module 19128: DiscoverConnectionCard ===
+// === Module 19147: DiscoverConnectionCard ===
 
-// Module 19128 (DiscoverConnectionCard)
+// Module 19147 (DiscoverConnectionCard)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import util from "util" /* 1114 */;
@@ -14,8 +14,8 @@ import FastImageDefault from "FastImage" /* 6122 */;
 import LinkIcon from "LinkIcon" /* 6131 */;
 import PlatformsDefault from "Platforms" /* 7644 */;
 import ExperimentalGameControllerLinkIcon from "ExperimentalGameControllerLinkIcon" /* 9709 */;
-import WaterwheelsSectionLabelDefault from "WaterwheelsSectionLabel" /* 19129 */;
-import _mod19130 from "module_19130" /* 19130 */;
+import WaterwheelsSectionLabelDefault from "WaterwheelsSectionLabel" /* 19148 */;
+import _mod19149 from "module_19149" /* 19149 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -130,7 +130,7 @@ export default function DiscoverConnectionCard(onPress) {
   items6[2] = { backgroundColor: color };
   const obj20 = { accessible: false, source: null, style: null };
   const alphaResult = _modDef671(token2).alpha(0);
-  obj20.source = _mod19130;
+  obj20.source = _mod19149;
   obj20.style = tmp.steamIcon;
   obj19.children = React4(FastImageDefault, obj20);
   items5[1] = React4(React3, obj19);

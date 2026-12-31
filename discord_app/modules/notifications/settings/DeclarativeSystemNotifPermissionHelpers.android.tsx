@@ -1,16 +1,16 @@
-// === Module 18736: DeclarativeSystemNotifPermissionHelpers ===
+// === Module 18755: DeclarativeSystemNotifPermissionHelpers ===
 
-// Module 18736 (DeclarativeSystemNotifPermissionHelpers)
+// Module 18755 (DeclarativeSystemNotifPermissionHelpers)
 import _mod17 from "module_17" /* 17 */;
 import ClientInfoUtilsAll from "ClientInfoUtils" /* 1382 */;
 import DeviceUtils from "DeviceUtils" /* 5355 */;
 import NativeDeviceSettingsModuleDefault from "NativeDeviceSettingsModule" /* 6764 */;
-import NotificationSettingsConstants from "NotificationSettingsConstants" /* 16963 */;
-import NotifSettings from "NotifSettings" /* 16964 */;
+import NotificationSettingsConstants from "NotificationSettingsConstants" /* 16984 */;
+import NotifSettings from "NotifSettings" /* 16985 */;
 import size from "module_2" /* 2 */;
 
 function refreshSystemNotifPermissions() {
-  const tmp = settings(16970);
+  const tmp = settings(16991);
   let androidNotifChannelStates;
   if (tmp != null) {
     const getAndroidNotifChannelStates = tmp.getAndroidNotifChannelStates;
@@ -36,9 +36,9 @@ function refreshSystemNotifPermissions() {
       }
       continue;
     }
-    settings = androidNotifChannelStates(16967).getAssignedNotifSettingsAndMappings().settings;
+    settings = androidNotifChannelStates(16988).getAssignedNotifSettingsAndMappings().settings;
     const _Map = Map;
-    const obj2 = androidNotifChannelStates(16967);
+    const obj2 = androidNotifChannelStates(16988);
     const _Object = Object;
     const entries = Object.entries(obj);
     let found = entries.filter((item) => {

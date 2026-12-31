@@ -1,6 +1,6 @@
-// === Module 18772: useIdentityRegistrationStep ===
+// === Module 18791: useIdentityRegistrationStep ===
 
-// Module 18772 (useIdentityRegistrationStep)
+// Module 18791 (useIdentityRegistrationStep)
 import util from "util" /* 1114 */;
 import PhoneOrEmailUtils from "PhoneOrEmailUtils" /* 7510 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
@@ -10,9 +10,9 @@ import noop from "module_19" /* 19 */;
 const require = globalThis.__r;
 
 require = fn;
-const RegistrationUIStore = fn(18763);
+const RegistrationUIStore = fn(18782);
 ({ setRegistrationErrors: closure_6, updateRegistrationOptions: metroImportDefault, useRegistrationUIStore: closure_8 } = RegistrationUIStore);
-const RegistrationConstants = fn(18764);
+const RegistrationConstants = fn(18783);
 ({ authStateToRegisterTransitionStep: closure_9, RegisterTransitionSteps: closure_10, RegistrationTransitionActionTypes: closure_11 } = RegistrationConstants);
 const AbortCodes = fn(1071).AbortCodes;
 const size = fn(2);
@@ -147,7 +147,7 @@ export function useIdentityRegistrationStep(REGISTER_IDENTITY, inputMode) {
             obj13.phone = closure_130_1;
             obj13.sourceState = sourceState;
             obj13.onPhoneTokenReceived = function onPhoneTokenReceived(phoneToken) {
-              const obj = { email: "isArray", phone, phoneToken };
+              const obj = { email: "DARK", phone, phoneToken };
               closure_7(obj);
               const obj2 = { step: constants.PHONE_VERIFICATION, toStep: closure_0(navigation[14]).getNextRegistrationTransitionStep(closure_0), actionType: constants2.SUCCESS };
               closure_3(obj2);

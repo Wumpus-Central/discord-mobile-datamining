@@ -1,6 +1,6 @@
-// === Module 12714: HighlightedCodeText ===
+// === Module 12828: HighlightedCodeText ===
 
-// Module 12714 (HighlightedCodeText)
+// Module 12828 (HighlightedCodeText)
 import nativeDefault from "native" /* 575 */;
 import MobileCodeHighlighter from "MobileCodeHighlighter" /* 8745 */;
 import SyntaxHighlighter from "SyntaxHighlighter" /* 8746 */;

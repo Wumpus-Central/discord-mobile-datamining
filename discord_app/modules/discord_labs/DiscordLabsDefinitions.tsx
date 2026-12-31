@@ -1,19 +1,19 @@
-// === Module 16224: DiscordLabsDefinitions ===
+// === Module 16251: DiscordLabsDefinitions ===
 
-// Module 16224 (DiscordLabsDefinitions)
-import TestLabs from "TestLabs" /* 16225 */;
-import LabsFeedbackPrompts from "LabsFeedbackPrompts" /* 16228 */;
+// Module 16251 (DiscordLabsDefinitions)
+import TestLabs from "TestLabs" /* 16252 */;
+import LabsFeedbackPrompts from "LabsFeedbackPrompts" /* 16255 */;
 import UserStore from "UserStore" /* 1392 */;
 
 require = fn;
-let TEST_LABS = fn(16225).TEST_LABS;
+let TEST_LABS = fn(16252).TEST_LABS;
 const set = new Set(TEST_LABS.map((labId) => labId.labId));
-const TEST_LABS1 = fn(16225).TEST_LABS;
+const TEST_LABS1 = fn(16252).TEST_LABS;
 const set1 = new Set(TEST_LABS1.map((labId) => labId.labId));
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/discord_labs/DiscordLabsDefinitions.tsx");
 
-export const LAB_DEFINITIONS = fn(16225).TEST_LABS;
+export const LAB_DEFINITIONS = fn(16252).TEST_LABS;
 export function isDefinedLab(arg0) {
   let hasItem1 = set.has(arg0);
   if (hasItem1) {

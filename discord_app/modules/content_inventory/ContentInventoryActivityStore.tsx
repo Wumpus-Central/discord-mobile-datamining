@@ -1,6 +1,6 @@
-// === Module 16220: ContentInventoryActivityStore ===
+// === Module 16247: ContentInventoryActivityStore ===
 
-// Module 16220 (ContentInventoryActivityStore)
+// Module 16247 (ContentInventoryActivityStore)
 import applyDefault from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;

@@ -1,6 +1,6 @@
-// === Module 15442: EditCollectiblesPreviewDetails ===
+// === Module 15468: EditCollectiblesPreviewDetails ===
 
-// Module 15442 (EditCollectiblesPreviewDetails)
+// Module 15468 (EditCollectiblesPreviewDetails)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1114 */;
 import PremiumUtilsDefault from "PremiumUtils" /* 2183 */;

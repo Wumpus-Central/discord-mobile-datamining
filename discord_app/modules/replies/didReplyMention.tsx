@@ -1,6 +1,6 @@
-// === Module 15445: didReplyMention ===
+// === Module 15471: didReplyMention ===
 
-// Module 15445 (didReplyMention)
+// Module 15471 (didReplyMention)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/replies/didReplyMention.tsx");

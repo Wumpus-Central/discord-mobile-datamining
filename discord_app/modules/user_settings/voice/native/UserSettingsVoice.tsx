@@ -1,25 +1,25 @@
-// === Module 14950: UserSettingsVoice ===
+// === Module 15031: UserSettingsVoice ===
 
-// Module 14950 (UserSettingsVoice)
+// Module 15031 (UserSettingsVoice)
 import util from "util" /* 1114 */;
 import Stack_Stack from "Stack/Stack" /* 5925 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import TableRowGroup from "TableRowGroup" /* 7114 */;
 import common_SafeAreaView from "common/SafeAreaView" /* 7791 */;
-import MobileAudioOutputExperimentDefault from "MobileAudioOutputExperiment" /* 14953 */;
-import useIsVideoBackgroundEnabledDefault from "useIsVideoBackgroundEnabled" /* 14954 */;
-import UserSettingsVoiceInputOptionsDefault from "UserSettingsVoiceInputOptions" /* 14956 */;
-import UserSettingsVoiceOutputOptionsDefault from "UserSettingsVoiceOutputOptions" /* 14958 */;
-import UserSettingsSoundboardVolumeDefault from "UserSettingsSoundboardVolume" /* 14963 */;
-import UserSettingsVoiceOverlayDefault from "UserSettingsVoiceOverlay" /* 14973 */;
-import UserSettingsVoiceProcessingDefault from "UserSettingsVoiceProcessing" /* 14975 */;
-import VideoBackgroundOptionsRadioGroupDefault from "VideoBackgroundOptionsRadioGroup" /* 14983 */;
+import MobileAudioOutputExperimentDefault from "MobileAudioOutputExperiment" /* 15034 */;
+import useIsVideoBackgroundEnabledDefault from "useIsVideoBackgroundEnabled" /* 15035 */;
+import UserSettingsVoiceInputOptionsDefault from "UserSettingsVoiceInputOptions" /* 15037 */;
+import UserSettingsVoiceOutputOptionsDefault from "UserSettingsVoiceOutputOptions" /* 15039 */;
+import UserSettingsSoundboardVolumeDefault from "UserSettingsSoundboardVolume" /* 15044 */;
+import UserSettingsVoiceOverlayDefault from "UserSettingsVoiceOverlay" /* 15054 */;
+import UserSettingsVoiceProcessingDefault from "UserSettingsVoiceProcessing" /* 15056 */;
+import VideoBackgroundOptionsRadioGroupDefault from "VideoBackgroundOptionsRadioGroup" /* 15064 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
-const isMobileOverlaySupported = fn(14951).isMobileOverlaySupported;
-const guideURL = fn(14952).USER_SETTINGS_VOICE_GUILD_URL;
+const isMobileOverlaySupported = fn(15032).isMobileOverlaySupported;
+const guideURL = fn(15033).USER_SETTINGS_VOICE_GUILD_URL;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
 const createStyles = fn(5398);

@@ -1,6 +1,6 @@
-// === Module 20597: GameTagChiplet ===
+// === Module 20604: GameTagChiplet ===
 
-// Module 20597 (GameTagChiplet)
+// Module 20604 (GameTagChiplet)
 import FastImageDefault from "FastImage" /* 6122 */;
 import GuildTag from "GuildTag" /* 9577 */;
 import useOpenGameProfileModalDefault from "useOpenGameProfileModal" /* 9599 */;

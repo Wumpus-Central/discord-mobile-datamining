@@ -1,8 +1,8 @@
-// === Module 19945: useConjurePerfTraceTree ===
+// === Module 19957: useConjurePerfTraceTree ===
 
-// Module 19945 (useConjurePerfTraceTree)
-import ConjurePerfTraceLayout from "ConjurePerfTraceLayout" /* 15693 */;
-import ConjurePerfTraceCategories from "ConjurePerfTraceCategories" /* 19942 */;
+// Module 19957 (useConjurePerfTraceTree)
+import ConjurePerfTraceLayout from "ConjurePerfTraceLayout" /* 15720 */;
+import ConjurePerfTraceCategories from "ConjurePerfTraceCategories" /* 19954 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

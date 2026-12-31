@@ -1,6 +1,6 @@
-// === Module 20202: UserProfileYourFriendsCard ===
+// === Module 20214: UserProfileYourFriendsCard ===
 
-// Module 20202 (UserProfileYourFriendsCard)
+// Module 20214 (UserProfileYourFriendsCard)
 import applyDefault from "apply" /* 12 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
 import _slicedToArray from "module_32" /* 32 */;
@@ -79,13 +79,13 @@ export default function UserProfileYourFriendsCard(navigateToFriends) {
         items = [{ translateX: 4 * (first.length - 1 - index) }];
         obj2.transform = items;
         obj.style = obj2;
-        const obj4 = { user, guildId: "isArray", size: closure_0(1189).AvatarSizes.XSMALL, cutout: null };
+        const obj4 = { user, guildId: "DARK", size: closure_0(1189).AvatarSizes.XSMALL, cutout: null };
         let tmp3;
         if (index < first.length - 1) {
           tmp3 = closure_2_11;
         }
         obj4.cutout = tmp3;
-        obj.children = jsx(closure_0(1189).CutoutableAvatarImage, { user, guildId: "isArray", size: closure_0(1189).AvatarSizes.XSMALL, cutout: null });
+        obj.children = jsx(closure_0(1189).CutoutableAvatarImage, { user, guildId: "DARK", size: closure_0(1189).AvatarSizes.XSMALL, cutout: null });
         return <gameRelationshipsByType key={user.id} style={null}>{null}</gameRelationshipsByType>;
       })}</View>
     };
@@ -95,13 +95,13 @@ export default function UserProfileYourFriendsCard(navigateToFriends) {
       items = [{ translateX: 4 * (first.length - 1 - index) }];
       obj2.transform = items;
       obj.style = obj2;
-      const obj4 = { user, guildId: "isArray", size: closure_0(1189).AvatarSizes.XSMALL, cutout: null };
+      const obj4 = { user, guildId: "DARK", size: closure_0(1189).AvatarSizes.XSMALL, cutout: null };
       let tmp3;
       if (index < first.length - 1) {
         tmp3 = closure_2_11;
       }
       obj4.cutout = tmp3;
-      obj.children = jsx(closure_0(1189).CutoutableAvatarImage, { user, guildId: "isArray", size: closure_0(1189).AvatarSizes.XSMALL, cutout: null });
+      obj.children = jsx(closure_0(1189).CutoutableAvatarImage, { user, guildId: "DARK", size: closure_0(1189).AvatarSizes.XSMALL, cutout: null });
       return <gameRelationshipsByType key={user.id} style={null}>{null}</gameRelationshipsByType>;
     })}</View></View>;
   }, items3);

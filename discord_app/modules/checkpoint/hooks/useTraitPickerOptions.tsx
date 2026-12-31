@@ -1,13 +1,13 @@
-// === Module 13512: useTraitPickerOptions ===
+// === Module 13615: useTraitPickerOptions ===
 
-// Module 13512 (useTraitPickerOptions)
+// Module 13615 (useTraitPickerOptions)
 import util from "util" /* 1114 */;
 import CheckpointTraitRarity from "CheckpointTraitRarity" /* 6340 */;
 import CheckpointCharacterAssets from "CheckpointCharacterAssets" /* 6386 */;
 import CheckpointCustomizationUtils from "CheckpointCustomizationUtils" /* 6707 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1392 */;
-import CheckpointStore from "CheckpointStore" /* 13205 */;
+import CheckpointStore from "CheckpointStore" /* 13308 */;
 
 require = fn;
 const size = fn(2);

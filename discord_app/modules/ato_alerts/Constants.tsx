@@ -1,6 +1,6 @@
-// === Module 12272: Constants ===
+// === Module 12391: Constants ===
 
-// Module 12272 (Constants)
+// Module 12391 (Constants)
 import util from "util" /* 1114 */;
 import size from "module_2" /* 2 */;
 

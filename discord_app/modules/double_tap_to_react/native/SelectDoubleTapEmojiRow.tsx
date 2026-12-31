@@ -1,11 +1,11 @@
-// === Module 13892: SelectDoubleTapEmojiRow ===
+// === Module 13981: SelectDoubleTapEmojiRow ===
 
-// Module 13892 (SelectDoubleTapEmojiRow)
+// Module 13981 (SelectDoubleTapEmojiRow)
 import nativeDefault from "native" /* 575 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;
 import EmojiDefault from "Emoji" /* 7799 */;
 import MessageReactionsTypes from "MessageReactionsTypes" /* 8630 */;
-import openEmojiPickerActionSheet from "openEmojiPickerActionSheet" /* 11996 */;
+import openEmojiPickerActionSheet from "openEmojiPickerActionSheet" /* 12113 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 
@@ -152,7 +152,7 @@ export default noop.memo(function SelectDoubleTapEmojiRow(selectedEmoji) {
   const obj4 = {
     accessibilityRole: "button",
     onPress() {
-      const obj2 = { onPressEmoji, channel: "isArray", pickerIntention: constants.DEFAULT_REACT_EMOJI, reactionType: MessageReactionsTypes.ReactionTypes.NORMAL, startExpanded: null };
+      const obj2 = { onPressEmoji, channel: "DARK", pickerIntention: constants.DEFAULT_REACT_EMOJI, reactionType: MessageReactionsTypes.ReactionTypes.NORMAL, startExpanded: null };
       const result = openEmojiPickerActionSheet.openEmojiPickerActionSheet(obj2, "stack");
     },
     style: null,

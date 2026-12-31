@@ -1,8 +1,8 @@
-// === Module 16020: GuildBadgeButterfly ===
+// === Module 16047: GuildBadgeButterfly ===
 
-// Module 16020 (GuildBadgeButterfly)
+// Module 16047 (GuildBadgeButterfly)
 import inlineStyles from "inlineStyles" /* 8276 */;
-import GuildBadgeUtils from "GuildBadgeUtils" /* 15983 */;
+import GuildBadgeUtils from "GuildBadgeUtils" /* 16010 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

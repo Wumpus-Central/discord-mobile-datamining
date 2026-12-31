@@ -1,6 +1,6 @@
-// === Module 11083: conjureSharingFlags ===
+// === Module 11085: conjureSharingFlags ===
 
-// Module 11083 (conjureSharingFlags)
+// Module 11085 (conjureSharingFlags)
 import ConjureProjectTypes from "ConjureProjectTypes" /* 5553 */;
 import size from "module_2" /* 2 */;
 

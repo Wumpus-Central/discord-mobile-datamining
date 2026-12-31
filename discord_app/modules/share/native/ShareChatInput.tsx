@@ -1,6 +1,6 @@
-// === Module 15319: ShareChatInput ===
+// === Module 15345: ShareChatInput ===
 
-// Module 15319 (ShareChatInput)
+// Module 15345 (ShareChatInput)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import Pressables from "Pressables" /* 7032 */;

@@ -1,10 +1,10 @@
-// === Module 20994: DefaultKeywordListTriggerFields ===
+// === Module 21001: DefaultKeywordListTriggerFields ===
 
-// Module 20994 (DefaultKeywordListTriggerFields)
+// Module 21001 (DefaultKeywordListTriggerFields)
 import noop from "module_19" /* 19 */;
 
 const require = fn;
-const maxWordCount = fn(13122).MAX_KEYWORDS_PER_ALLOWLIST_DEFAULT_KEYWORD_RULE;
+const maxWordCount = fn(13226).MAX_KEYWORDS_PER_ALLOWLIST_DEFAULT_KEYWORD_RULE;
 const jsxProd = fn(21);
 ({ jsx: closure_4, Fragment: hasOwnProperty, jsxs: closure_6 } = jsxProd);
 const size = fn(2);

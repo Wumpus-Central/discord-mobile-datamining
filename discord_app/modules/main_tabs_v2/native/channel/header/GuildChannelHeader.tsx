@@ -1,16 +1,16 @@
-// === Module 15287: GuildChannelHeader ===
+// === Module 15313: GuildChannelHeader ===
 
-// Module 15287 (GuildChannelHeader)
+// Module 15313 (GuildChannelHeader)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2198 */;
 import useChannelName from "useChannelName" /* 6023 */;
 import utils_ChannelUtils from "utils/ChannelUtils" /* 6921 */;
-import ChannelHeader from "ChannelHeader" /* 15276 */;
-import openConjureAppChannelSheetDefault from "openConjureAppChannelSheet" /* 15289 */;
+import ChannelHeader from "ChannelHeader" /* 15302 */;
+import openConjureAppChannelSheetDefault from "openConjureAppChannelSheet" /* 15315 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ChannelMemberCountStore from "ChannelMemberCountStore" /* 15288 */;
+import ChannelMemberCountStore from "ChannelMemberCountStore" /* 15314 */;
 import GatewayConnectionStore from "GatewayConnectionStore" /* 5981 */;
 import ChannelMemberStore from "ChannelMemberStore" /* 7975 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
@@ -69,7 +69,7 @@ function GuildChannelMemberCount(channel) {
     const count = ChannelMemberCountStore.requestCount(channel.guild_id, channel.id);
   }, items1);
   if (null == total) {
-    const tmpResult = tmp(12344);
+    const tmpResult = tmp(12463);
     return tmpResult.renderMemberCountText(online, total, flag, tmp(7155).ICON_SIZE[token]);
   }
   const obj2 = channel(504);
@@ -133,7 +133,7 @@ function ChannelLinkedLobbyCoachmark(guild) {
     return obj;
   }, items1);
   let obj = guild(9915);
-  const coachmark = guild(12002).useCoachmark(guild.iconRef, memo);
+  const coachmark = guild(12119).useCoachmark(guild.iconRef, memo);
   return null;
 }
 const View = fn(17).View;

@@ -1,6 +1,6 @@
-// === Module 12732: useCanInviteGuildIds ===
+// === Module 12844: useCanInviteGuildIds ===
 
-// Module 12732 (useCanInviteGuildIds)
+// Module 12844 (useCanInviteGuildIds)
 import noop from "module_19" /* 19 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
 import GuildRoleStore from "GuildRoleStore" /* 5305 */;

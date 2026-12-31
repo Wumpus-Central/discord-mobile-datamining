@@ -1,13 +1,13 @@
-// === Module 20893: PhoenixRolloutManager ===
+// === Module 20900: PhoenixRolloutManager ===
 
-// Module 20893 (PhoenixRolloutManager)
+// Module 20900 (PhoenixRolloutManager)
 import LoggerDefault from "Logger" /* 3 */;
-import PhoenixLaunchState from "PhoenixLaunchState" /* 14520 */;
-import LaunchClient from "LaunchClient" /* 14522 */;
-import PhoenixInstallRollout from "PhoenixInstallRollout" /* 14523 */;
-import PhoenixRolloutExperiment from "PhoenixRolloutExperiment" /* 20894 */;
+import PhoenixLaunchState from "PhoenixLaunchState" /* 14601 */;
+import LaunchClient from "LaunchClient" /* 14603 */;
+import PhoenixInstallRollout from "PhoenixInstallRollout" /* 14604 */;
+import PhoenixRolloutExperiment from "PhoenixRolloutExperiment" /* 20901 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import MultiAccountStore from "MultiAccountStore" /* 13932 */;
+import MultiAccountStore from "MultiAccountStore" /* 14021 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7786 */;
 
@@ -389,7 +389,7 @@ function enqueuePhoenixRollout() {
 }
 const logger = new LoggerDefault("PhoenixRolloutManager");
 const PhoenixRolloutManager = "PhoenixRolloutManager";
-let LEGACY = fn(14522).LaunchClient.LEGACY;
+let LEGACY = fn(14603).LaunchClient.LEGACY;
 let closure_17 = Promise.resolve();
 class PhoenixRolloutManager extends tmp3 {
   constructor() {

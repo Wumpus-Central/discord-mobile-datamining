@@ -1,6 +1,6 @@
-// === Module 18055: DisplayNameStylesColorPickerConstants ===
+// === Module 18076: DisplayNameStylesColorPickerConstants ===
 
-// Module 18055 (DisplayNameStylesColorPickerConstants)
+// Module 18076 (DisplayNameStylesColorPickerConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/display_name_styles/native/DisplayNameStylesColorPickerConstants.tsx");

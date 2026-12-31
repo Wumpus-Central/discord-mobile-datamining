@@ -1,6 +1,6 @@
-// === Module 15009: getXboxURIForChannel ===
+// === Module 15090: getXboxURIForChannel ===
 
-// Module 15009 (getXboxURIForChannel)
+// Module 15090 (getXboxURIForChannel)
 import util from "util" /* 1114 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;
 import useChannelName from "useChannelName" /* 6023 */;

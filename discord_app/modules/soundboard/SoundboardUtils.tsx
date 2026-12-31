@@ -1,6 +1,6 @@
-// === Module 14964: SoundboardUtils ===
+// === Module 15045: SoundboardUtils ===
 
-// Module 14964 (SoundboardUtils)
+// Module 15045 (SoundboardUtils)
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
@@ -11,11 +11,11 @@ import UserUtils from "UserUtils" /* 5599 */;
 import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5786 */;
 import SoundboardTypes from "SoundboardTypes" /* 6913 */;
 import NitroPremiumSoundUtils from "NitroPremiumSoundUtils" /* 6914 */;
-import SoundboardActionCreators from "SoundboardActionCreators" /* 12390 */;
-import useMuteStates from "useMuteStates" /* 13961 */;
-import VoiceChannelEffectsActionCreators from "VoiceChannelEffectsActionCreators" /* 14965 */;
-import getCurrentVoiceChannelDefault from "getCurrentVoiceChannel" /* 14969 */;
-import getSoundboardSectionKindDefault from "getSoundboardSectionKind" /* 14972 */;
+import SoundboardActionCreators from "SoundboardActionCreators" /* 12507 */;
+import useMuteStates from "useMuteStates" /* 14050 */;
+import VoiceChannelEffectsActionCreators from "VoiceChannelEffectsActionCreators" /* 15046 */;
+import getCurrentVoiceChannelDefault from "getCurrentVoiceChannel" /* 15050 */;
+import getSoundboardSectionKindDefault from "getSoundboardSectionKind" /* 15053 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
@@ -211,9 +211,9 @@ let closure_21 = async function _maybePlayCustomJoinSound(arg0) {
                 tmp26 = null;
                 if (!closure_130_20(closure_129_1)) {
                   (function playCustomJoinSound(sound, id) {
-                    closure_1_0(12390).playSoundLocally(id, sound);
-                    const obj = closure_1_0(12390);
-                    const result = closure_1_0(14965).sendVoiceChannelCustomCallSoundEffect(id, sound, false);
+                    closure_1_0(12507).playSoundLocally(id, sound);
+                    const obj = closure_1_0(12507);
+                    const result = closure_1_0(15046).sendVoiceChannelCustomCallSoundEffect(id, sound, false);
                   })(closure_129_4, closure_129_1.id);
                 }
               }

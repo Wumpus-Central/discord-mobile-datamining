@@ -1,6 +1,6 @@
-// === Module 12427: getUserProfileEmbedProfileFrame ===
+// === Module 12544: getUserProfileEmbedProfileFrame ===
 
-// Module 12427 (getUserProfileEmbedProfileFrame)
+// Module 12544 (getUserProfileEmbedProfileFrame)
 import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8522 */;
 import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 8538 */;
 

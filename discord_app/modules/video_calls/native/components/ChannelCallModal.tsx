@@ -10,11 +10,11 @@ import VoiceChatHooks from "VoiceChatHooks" /* 10124 */;
 import RevealProvider from "RevealProvider" /* 10128 */;
 import useIsActivityFocusedDefault from "useIsActivityFocused" /* 10129 */;
 import CameraPreviewDefault from "CameraPreview" /* 10138 */;
-import ChannelCallModalManagerDefault from "ChannelCallModalManager" /* 14871 */;
-import ChannelCallNavigatorDefault from "ChannelCallNavigator" /* 14872 */;
-import PanGestureAnimationsDefault from "PanGestureAnimations" /* 15075 */;
-import RouteManagerUtils from "RouteManagerUtils" /* 15076 */;
-import useModalPanGestureDefault from "useModalPanGesture" /* 15087 */;
+import ChannelCallModalManagerDefault from "ChannelCallModalManager" /* 14952 */;
+import ChannelCallNavigatorDefault from "ChannelCallNavigator" /* 14953 */;
+import PanGestureAnimationsDefault from "PanGestureAnimations" /* 15156 */;
+import RouteManagerUtils from "RouteManagerUtils" /* 15157 */;
+import useModalPanGestureDefault from "useModalPanGesture" /* 15168 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5578 */;
@@ -71,8 +71,8 @@ let closure_18 = noop.memo(function NavigatorContainer(arg0) {
     if (null != first) {
       ChannelCallModalManagerDefault.initialize(tmp);
       return () => {
-        closure_1_1(14871).terminate();
-        const obj = closure_1_1(14871);
+        closure_1_1(14952).terminate();
+        const obj = closure_1_1(14952);
         closure_1_1(10135).setHidden(false);
         const obj2 = closure_1_1(10135);
         if (!obj3.isModalOpen(closure_1_31)) {
@@ -419,7 +419,7 @@ let closure_30 = noop.memo(function SwipeableCallModal(channelId) {
     const obj15 = { channel: stateFromStores };
     items23[1] = closure_15(ChannelCallCameraPreview, obj15);
     obj12.children = items23;
-    obj11.children = closure_16(tmp(11379).VoiceChatNavigationContext.Provider, obj12);
+    obj11.children = closure_16(tmp(11573).VoiceChatNavigationContext.Provider, obj12);
     obj10.children = closure_15(tmp12(1662).View, obj11);
     obj9.children = closure_15(tmp(7190).GestureDetector, obj10);
     tmp66 = closure_15(tmp(7835).AnalyticsLocationProvider, obj9);

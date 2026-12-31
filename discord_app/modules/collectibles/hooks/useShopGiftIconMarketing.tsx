@@ -1,6 +1,6 @@
-// === Module 15412: useShopGiftIconMarketing ===
+// === Module 15438: useShopGiftIconMarketing ===
 
-// Module 15412 (useShopGiftIconMarketing)
+// Module 15438 (useShopGiftIconMarketing)
 import StringUtils from "StringUtils" /* 2162 */;
 import MarketingSurfaceType from "MarketingSurfaceType" /* 9833 */;
 import usePromotionMarketingSurface from "usePromotionMarketingSurface" /* 10618 */;

@@ -1,6 +1,6 @@
-// === Module 16421: UserProfileActivityButtons ===
+// === Module 16444: UserProfileActivityButtons ===
 
-// Module 16421 (UserProfileActivityButtons)
+// Module 16444 (UserProfileActivityButtons)
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
@@ -16,10 +16,10 @@ import authorizeConnectionDefault from "authorizeConnection" /* 8089 */;
 import StageChannelModalActionCreators from "StageChannelModalActionCreators" /* 8177 */;
 import isStreamingDefault from "isStreaming" /* 9092 */;
 import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 9324 */;
-import GamesActionCreatorsDefault from "GamesActionCreators" /* 11216 */;
-import getActivityChannelIdDefault from "getActivityChannelId" /* 16422 */;
-import getActivityJoinability from "getActivityJoinability" /* 16423 */;
-import getStreamURLDefault from "getStreamURL" /* 16424 */;
+import GamesActionCreatorsDefault from "GamesActionCreators" /* 11218 */;
+import getActivityChannelIdDefault from "getActivityChannelId" /* 16445 */;
+import getActivityJoinability from "getActivityJoinability" /* 16446 */;
+import getStreamURLDefault from "getStreamURL" /* 16447 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5249 */;
@@ -170,8 +170,8 @@ export function PlayOnSpotifyButton(arg0) {
       obj.onPress = asyncGeneratorStep(async () => {
         require({ action: "PRESS_PLAY_ON_SPOTIFY_BUTTON" });
         await v3(tmp14[34]).openUrl(constants.TRACK, sync_id, () => {
-          v3(12818).attributeInstall();
-          const obj = v3(12818);
+          v3(12930).attributeInstall();
+          const obj = v3(12930);
           closure_1_1(6114).openURL(constants.APP_STORE);
         });
         await "JSON";

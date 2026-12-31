@@ -1,6 +1,6 @@
-// === Module 20402: ? ===
+// === Module 20413: ? ===
 
-// Module 20402
+// Module 20413
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/BundleAbstractUI-1x.png.js");

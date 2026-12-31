@@ -1,14 +1,14 @@
-// === Module 19229: HomeDrawerDM ===
+// === Module 19248: HomeDrawerDM ===
 
-// Module 19229 (HomeDrawerDM)
+// Module 19248 (HomeDrawerDM)
 import Text_Text from "Text/Text" /* 5926 */;
 import useChannelName from "useChannelName" /* 6023 */;
 import ChannelListLayoutTypes from "ChannelListLayoutTypes" /* 9306 */;
-import BellSlashIcon2 from "BellSlashIcon" /* 11371 */;
-import ChannelRowPreview from "ChannelRowPreview" /* 11420 */;
-import BellZIcon from "BellZIcon" /* 12075 */;
-import HomeDrawerExperiment from "HomeDrawerExperiment" /* 16584 */;
-import useMessagePreviewsDefault from "useMessagePreviews" /* 18028 */;
+import BellSlashIcon2 from "BellSlashIcon" /* 11565 */;
+import ChannelRowPreview from "ChannelRowPreview" /* 11614 */;
+import BellZIcon from "BellZIcon" /* 12190 */;
+import HomeDrawerExperiment from "HomeDrawerExperiment" /* 16605 */;
+import useMessagePreviewsDefault from "useMessagePreviews" /* 18049 */;
 import noop from "module_19" /* 19 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
 import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6266 */;
@@ -37,9 +37,9 @@ function HomeDrawerDMExpandedChildren(channel) {
     return tmp2;
   });
   let obj2 = channel(504);
-  const tmp3 = useMessagePreviewsDefault(channel, { unread: channel(19230).useBaseChannelUnreadBadgeState(channel, false).unread });
+  const tmp3 = useMessagePreviewsDefault(channel, { unread: channel(19249).useBaseChannelUnreadBadgeState(channel, false).unread });
   closure_4 = tmp3;
-  const obj3 = channel(19230);
+  const obj3 = channel(19249);
   const items2 = [UserGuildSettingsStore];
   const stateFromStores1 = channel(504).useStateFromStores(items2, () => UserGuildSettingsStore.getChannelMuteConfig(channel.guild_id, channel.id));
   const items3 = [stateFromStores1];
@@ -95,7 +95,7 @@ function HomeDrawerDMExpandedChildren(channel) {
     }
     return tmp2;
   }, items5);
-  return closure_10(channel(19194).HomeDrawerSharedItem, { title, subtitle });
+  return closure_10(channel(19213).HomeDrawerSharedItem, { title, subtitle });
 }
 const View = fn(17).View;
 const isMultiUserDM = fn(5253).isMultiUserDM;

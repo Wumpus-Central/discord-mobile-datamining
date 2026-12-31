@@ -1,6 +1,6 @@
-// === Module 14051: useCalculatePowerupCardStatus ===
+// === Module 14140: useCalculatePowerupCardStatus ===
 
-// Module 14051 (useCalculatePowerupCardStatus)
+// Module 14140 (useCalculatePowerupCardStatus)
 import util from "util" /* 1114 */;
 import _modDef2967 from "module_2967" /* 2967 */;
 import noop from "module_19" /* 19 */;

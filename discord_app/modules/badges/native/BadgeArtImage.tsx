@@ -1,6 +1,6 @@
-// === Module 14486: BadgeArtImage ===
+// === Module 14567: BadgeArtImage ===
 
-// Module 14486 (BadgeArtImage)
+// Module 14567 (BadgeArtImage)
 import DurationsDefault from "Durations" /* 1088 */;
 import TimeUtils from "TimeUtils" /* 5607 */;
 import FastImageDefault from "FastImage" /* 6122 */;

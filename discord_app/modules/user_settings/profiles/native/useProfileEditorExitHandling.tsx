@@ -1,9 +1,9 @@
-// === Module 17164: useProfileEditorExitHandling ===
+// === Module 17185: useProfileEditorExitHandling ===
 
-// Module 17164 (useProfileEditorExitHandling)
+// Module 17185 (useProfileEditorExitHandling)
 import UserSettingsAccountActionCreators from "UserSettingsAccountActionCreators" /* 7522 */;
-import WidgetActionCreatorsDefault from "WidgetActionCreators" /* 11034 */;
-import maybeShowUnsavedChangesAlertDefault from "maybeShowUnsavedChangesAlert" /* 15374 */;
+import WidgetActionCreatorsDefault from "WidgetActionCreators" /* 11036 */;
+import maybeShowUnsavedChangesAlertDefault from "maybeShowUnsavedChangesAlert" /* 15400 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -32,7 +32,7 @@ export default function useProfileEditorExitHandling(hasUnsavedChanges) {
     const result = hasUnsavedChanges(7522).resetAndCloseUserProfileForm();
     closure_1_6.resetState();
     const obj = hasUnsavedChanges(7522);
-    shouldBlockExit(11034).clearPendingWidgets();
+    shouldBlockExit(11036).clearPendingWidgets();
   }, []);
   items = [onSave];
   onSave = first.useCallback(onSave(function*() {

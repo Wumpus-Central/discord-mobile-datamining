@@ -1,6 +1,6 @@
-// === Module 18586: useHasExpiredShopBlocks ===
+// === Module 18605: useHasExpiredShopBlocks ===
 
-// Module 18586 (useHasExpiredShopBlocks)
+// Module 18605 (useHasExpiredShopBlocks)
 import _slicedToArray from "module_32" /* 32 */;
 
 const require = fn;

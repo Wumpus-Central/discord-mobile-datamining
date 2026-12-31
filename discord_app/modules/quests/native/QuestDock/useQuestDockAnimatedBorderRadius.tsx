@@ -1,8 +1,8 @@
-// === Module 17863: useQuestDockAnimatedBorderRadius ===
+// === Module 17884: useQuestDockAnimatedBorderRadius ===
 
-// Module 17863 (useQuestDockAnimatedBorderRadius)
+// Module 17884 (useQuestDockAnimatedBorderRadius)
 import _mod1662 from "module_1662" /* 1662 */;
-import QuestDockExternalCoordinationContext from "QuestDockExternalCoordinationContext" /* 12218 */;
+import QuestDockExternalCoordinationContext from "QuestDockExternalCoordinationContext" /* 12337 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

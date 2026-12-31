@@ -1,6 +1,6 @@
-// === Module 13506: TraitOptionItem ===
+// === Module 13609: TraitOptionItem ===
 
-// Module 13506 (TraitOptionItem)
+// Module 13609 (TraitOptionItem)
 import nativeDefault from "native" /* 575 */;
 import useA11yRolesNative from "useA11yRolesNative" /* 5432 */;
 import FastImageDefault from "FastImage" /* 6122 */;

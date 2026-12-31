@@ -1,6 +1,6 @@
-// === Module 19732: conjureBotPermissionsTip ===
+// === Module 19753: conjureBotPermissionsTip ===
 
-// Module 19732 (conjureBotPermissionsTip)
+// Module 19753 (conjureBotPermissionsTip)
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
 import size from "module_2" /* 2 */;
 

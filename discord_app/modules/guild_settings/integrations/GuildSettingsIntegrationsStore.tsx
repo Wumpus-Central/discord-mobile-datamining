@@ -1,11 +1,11 @@
-// === Module 21100: GuildSettingsIntegrationsStore ===
+// === Module 21107: GuildSettingsIntegrationsStore ===
 
-// Module 21100 (GuildSettingsIntegrationsStore)
+// Module 21107 (GuildSettingsIntegrationsStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import WebhooksActionCreatorsDefault from "WebhooksActionCreators" /* 20243 */;
+import WebhooksActionCreatorsDefault from "WebhooksActionCreators" /* 20255 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
-import WebhooksStore from "WebhooksStore" /* 20242 */;
+import WebhooksStore from "WebhooksStore" /* 20254 */;
 import GuildSettingsStore from "GuildSettingsStore" /* 9447 */;
 import apply from "apply" /* 12 */;
 

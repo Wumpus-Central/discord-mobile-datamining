@@ -1,6 +1,6 @@
-// === Module 20932: FavoriteManager ===
+// === Module 20939: FavoriteManager ===
 
-// Module 20932 (FavoriteManager)
+// Module 20939 (FavoriteManager)
 import FavoritesUtils from "FavoritesUtils" /* 5602 */;
 import FavoritesActionCreators from "FavoritesActionCreators" /* 11000 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
@@ -197,7 +197,7 @@ let closure_18 = async function _handleThreadUpdate(arg0) {
   iter.next();
   return iter;
 };
-const FavoritesGuildSuggestionsStore = fn(19021);
+const FavoritesGuildSuggestionsStore = fn(19040);
 ({ NO_SUGGESTIONS: hasOwnProperty, setFavoritesGuildSuggestions: closure_6 } = FavoritesGuildSuggestionsStore);
 const NOOP = fn(1071).NOOP;
 const prototype = function FavoriteManager() {

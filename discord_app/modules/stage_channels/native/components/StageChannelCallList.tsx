@@ -1,20 +1,20 @@
-// === Module 15041: StageChannelCallList ===
+// === Module 15122: StageChannelCallList ===
 
-// Module 15041 (StageChannelCallList)
+// Module 15122 (StageChannelCallList)
 import _modDef38 from "module_38" /* 38 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
 import StageChannelParticipants from "StageChannelParticipants" /* 6250 */;
-import UserSummaryItemDefault from "UserSummaryItem" /* 12567 */;
-import SpeakerTile from "SpeakerTile" /* 15043 */;
-import StageSectionHeaderDefault from "StageSectionHeader" /* 15050 */;
-import StageGridRowDefault from "StageGridRow" /* 15051 */;
-import AudienceGridRowDefault from "AudienceGridRow" /* 15068 */;
+import UserSummaryItemDefault from "UserSummaryItem" /* 12683 */;
+import SpeakerTile from "SpeakerTile" /* 15124 */;
+import StageSectionHeaderDefault from "StageSectionHeader" /* 15131 */;
+import StageGridRowDefault from "StageGridRow" /* 15132 */;
+import AudienceGridRowDefault from "AudienceGridRow" /* 15149 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
-const StageChannelListStore = fn(15042);
+const StageChannelListStore = fn(15123);
 ({ useActiveSpeakerPillScrollHandler: hasOwnProperty, useActiveSpeakerPillState: closure_6 } = StageChannelListStore);
 const MAX_AUDIENCE_ROW_LIMIT = fn(6243).MAX_AUDIENCE_ROW_LIMIT;
 const jsxProd = fn(21);
@@ -285,9 +285,9 @@ export default function StageChannelCallList(channel) {
   channel = channel.channel;
   let width;
   let isScreenLandscape;
-  const throttleDurationForChannel = width(14919).useThrottleDurationForChannel(channel.id);
+  const throttleDurationForChannel = width(15000).useThrottleDurationForChannel(channel.id);
   width = isScreenLandscape(1503)().width;
-  let obj = width(14919);
+  let obj = width(15000);
   isScreenLandscape = width(10161).useIsScreenLandscape();
   items = [width, isScreenLandscape];
   const memo = noop.useMemo(() => {
@@ -303,6 +303,6 @@ export default function StageChannelCallList(channel) {
     return obj;
   }, items);
   const obj2 = width(10161);
-  const tmp4 = _slicedToArray(width(14919).useStageChannelParticipantsListThrottled(channel.id, memo, throttleDurationForChannel, true), 2);
+  const tmp4 = _slicedToArray(width(15000).useStageChannelParticipantsListThrottled(channel.id, memo, throttleDurationForChannel, true), 2);
   return closure_8(closure_12, { channel, listSections: tmp4[0], rowsBySection: tmp4[1] });
 };

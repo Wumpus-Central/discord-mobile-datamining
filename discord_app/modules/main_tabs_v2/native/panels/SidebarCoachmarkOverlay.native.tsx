@@ -1,6 +1,6 @@
-// === Module 18834: SidebarCoachmarkOverlay ===
+// === Module 18853: SidebarCoachmarkOverlay ===
 
-// Module 18834 (SidebarCoachmarkOverlay)
+// Module 18853 (SidebarCoachmarkOverlay)
 import useInitialValueDefault from "useInitialValue" /* 6885 */;
 import LayerContext from "LayerContext" /* 7828 */;
 import _slicedToArray from "module_32" /* 32 */;

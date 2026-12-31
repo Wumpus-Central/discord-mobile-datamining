@@ -1,12 +1,12 @@
-// === Module 12536: SmartSearchActionCreators ===
+// === Module 12652: SmartSearchActionCreators ===
 
-// Module 12536 (SmartSearchActionCreators)
+// Module 12652 (SmartSearchActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import SmartSearchResultsStoreDefault from "SmartSearchResultsStore" /* 12491 */;
-import SmartSearchAnalyticsManagerDefault from "SmartSearchAnalyticsManager" /* 12517 */;
+import SmartSearchResultsStoreDefault from "SmartSearchResultsStore" /* 12607 */;
+import SmartSearchAnalyticsManagerDefault from "SmartSearchAnalyticsManager" /* 12633 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
-import SuggestedSearchStore from "SuggestedSearchStore" /* 12488 */;
+import SuggestedSearchStore from "SuggestedSearchStore" /* 12604 */;
 
 const require = fn;
 let closure_9 = async function _fetchAnswer(arg0) {
@@ -157,18 +157,18 @@ let closure_9 = async function _fetchAnswer(arg0) {
           })(closure_129_11.body.message_citations);
           closure_129_13 = (function resolveSearchStatus(search_status, length) {
             if ("not_qualified" === search_status) {
-              return closure_1_0(12492).SmartSearchStatus.NOT_QUALIFIED;
+              return closure_1_0(12608).SmartSearchStatus.NOT_QUALIFIED;
             } else if ("no_results" === search_status) {
-              return closure_1_0(12492).SmartSearchStatus.EMPTY;
+              return closure_1_0(12608).SmartSearchStatus.EMPTY;
             } else if ("success" === search_status) {
               if (length > 0) {
-                let EMPTY = closure_1_0(12492).SmartSearchStatus.LOADED;
+                let EMPTY = closure_1_0(12608).SmartSearchStatus.LOADED;
               } else {
-                EMPTY = closure_1_0(12492).SmartSearchStatus.EMPTY;
+                EMPTY = closure_1_0(12608).SmartSearchStatus.EMPTY;
               }
               return EMPTY;
             } else {
-              return closure_1_0(12492).SmartSearchStatus.ERROR;
+              return closure_1_0(12608).SmartSearchStatus.ERROR;
             }
           })(closure_129_11.body.search_status, closure_129_12.length);
           const obj15 = { type: "SMART_SEARCH_FETCH_SUCCESS", smartSearchQuery, smartSearchStatus: closure_129_13, answerText: closure_129_11.body.answer_text, citations: closure_129_12, messages: null };
@@ -204,7 +204,7 @@ let closure_9 = async function _fetchAnswer(arg0) {
   }
 };
 SmartSearchResultsStoreDefault;
-let closure_7 = fn(12489).SMART_SEARCH_REQUEST_TIMEOUT_MS;
+let closure_7 = fn(12605).SMART_SEARCH_REQUEST_TIMEOUT_MS;
 const Endpoints = fn(1071).Endpoints;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/intelligence_layer/search/SmartSearchActionCreators.tsx");

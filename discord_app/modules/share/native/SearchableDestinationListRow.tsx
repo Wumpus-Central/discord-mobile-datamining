@@ -1,6 +1,6 @@
-// === Module 19022: SearchableDestinationListRow ===
+// === Module 19041: SearchableDestinationListRow ===
 
-// Module 19022 (SearchableDestinationListRow)
+// Module 19041 (SearchableDestinationListRow)
 import formatResults from "formatResults" /* 9223 */;
 import sortByMatchScore from "sortByMatchScore" /* 9225 */;
 import noop from "module_19" /* 19 */;

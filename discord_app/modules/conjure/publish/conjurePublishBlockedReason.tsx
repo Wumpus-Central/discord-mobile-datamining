@@ -1,6 +1,6 @@
-// === Module 11059: conjurePublishBlockedReason ===
+// === Module 11061: conjurePublishBlockedReason ===
 
-// Module 11059 (conjurePublishBlockedReason)
+// Module 11061 (conjurePublishBlockedReason)
 import util from "util" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import size from "module_2" /* 2 */;

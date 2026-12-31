@@ -1,13 +1,13 @@
-// === Module 20087: BaseMessagesScreen ===
+// === Module 20099: BaseMessagesScreen ===
 
-// Module 20087 (BaseMessagesScreen)
-import SearchPlatformUtilsDefault from "SearchPlatformUtils" /* 12487 */;
-import SearchUtils from "SearchUtils" /* 12495 */;
-import TrackingDefault from "Tracking" /* 12509 */;
-import SearchHistoricalIndexingHeaderDefault from "SearchHistoricalIndexingHeader" /* 20090 */;
+// Module 20099 (BaseMessagesScreen)
+import SearchPlatformUtilsDefault from "SearchPlatformUtils" /* 12603 */;
+import SearchUtils from "SearchUtils" /* 12611 */;
+import TrackingDefault from "Tracking" /* 12625 */;
+import SearchHistoricalIndexingHeaderDefault from "SearchHistoricalIndexingHeader" /* 20102 */;
 import noop from "module_19" /* 19 */;
 import SearchMessageStore from "SearchMessageStore" /* 8479 */;
-import SearchQueryStore from "SearchQueryStore" /* 12502 */;
+import SearchQueryStore from "SearchQueryStore" /* 12618 */;
 
 require = fn;
 const SearchTabs = fn(9305).SearchTabs;

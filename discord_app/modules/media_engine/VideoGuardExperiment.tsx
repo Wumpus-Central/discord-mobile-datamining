@@ -1,6 +1,6 @@
-// === Module 15272: VideoGuardExperiment ===
+// === Module 15298: VideoGuardExperiment ===
 
-// Module 15272 (VideoGuardExperiment)
+// Module 15298 (VideoGuardExperiment)
 import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 

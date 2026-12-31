@@ -1,6 +1,6 @@
-// === Module 14424: CollectiblesShopCheckoutDetails ===
+// === Module 14506: CollectiblesShopCheckoutDetails ===
 
-// Module 14424 (CollectiblesShopCheckoutDetails)
+// Module 14506 (CollectiblesShopCheckoutDetails)
 import nativeDefault from "native" /* 575 */;
 import FractionalPremiumSKUs from "FractionalPremiumSKUs" /* 1074 */;
 import util from "util" /* 1114 */;
@@ -20,7 +20,7 @@ import _modDef9736 from "module_9736" /* 9736 */;
 import FractionalNitroCoinIllustration from "FractionalNitroCoinIllustration" /* 9737 */;
 import collectibles_CollectiblesUtils from "collectibles/CollectiblesUtils" /* 9747 */;
 import getProductName from "getProductName" /* 9762 */;
-import _modDef14425 from "module_14425" /* 14425 */;
+import _modDef14507 from "module_14507" /* 14507 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -31,7 +31,7 @@ function ProfileEffectAssetPreview(item) {
   if (null != tmp4) {
     const obj = { style: tmp.profileEffectContainer, children: null };
     const obj2 = { source: null, accessibilityLabel: null, style: null, resizeMode: "cover" };
-    const obj3 = { uri: _modDef14425 };
+    const obj3 = { uri: _modDef14507 };
     obj2.source = obj3;
     obj2.accessibilityLabel = tmp4.accessibilityLabel;
     obj2.style = tmp.profileEffect;

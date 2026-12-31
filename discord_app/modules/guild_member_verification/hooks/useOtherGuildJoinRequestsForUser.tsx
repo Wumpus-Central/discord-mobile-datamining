@@ -1,6 +1,6 @@
-// === Module 19586: useOtherGuildJoinRequestsForUser ===
+// === Module 19605: useOtherGuildJoinRequestsForUser ===
 
-// Module 19586 (useOtherGuildJoinRequestsForUser)
+// Module 19605 (useOtherGuildJoinRequestsForUser)
 import GuildJoinRequestActionCreatorsDefault from "GuildJoinRequestActionCreators" /* 6821 */;
 import noop from "module_19" /* 19 */;
 import GuildJoinRequestStore from "GuildJoinRequestStore" /* 6231 */;

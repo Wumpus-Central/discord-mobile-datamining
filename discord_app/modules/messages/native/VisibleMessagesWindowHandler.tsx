@@ -1,6 +1,6 @@
-// === Module 12147: VisibleMessagesWindowHandler ===
+// === Module 12261: VisibleMessagesWindowHandler ===
 
-// Module 12147 (VisibleMessagesWindowHandler)
+// Module 12261 (VisibleMessagesWindowHandler)
 import RowGeneratorConstants from "RowGeneratorConstants" /* 8589 */;
 import size from "module_2" /* 2 */;
 

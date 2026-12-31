@@ -1,6 +1,6 @@
-// === Module 20285: useMutualGuilds ===
+// === Module 20297: useMutualGuilds ===
 
-// Module 20285 (useMutualGuilds)
+// Module 20297 (useMutualGuilds)
 import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8995 */;
 import noop from "module_19" /* 19 */;
 import UserProfileStore from "UserProfileStore" /* 8041 */;

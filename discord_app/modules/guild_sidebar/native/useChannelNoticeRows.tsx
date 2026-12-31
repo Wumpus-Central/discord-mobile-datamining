@@ -1,11 +1,11 @@
-// === Module 19102: useChannelNoticeRows ===
+// === Module 19121: useChannelNoticeRows ===
 
-// Module 19102 (useChannelNoticeRows)
+// Module 19121 (useChannelNoticeRows)
 import dismissible_content from "dismissible_content" /* 5234 */;
 import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 7934 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import GuildProgressStore from "GuildProgressStore" /* 14008 */;
+import GuildProgressStore from "GuildProgressStore" /* 14097 */;
 import GuildChannelStore from "GuildChannelStore" /* 5329 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import UserStore from "UserStore" /* 1392 */;

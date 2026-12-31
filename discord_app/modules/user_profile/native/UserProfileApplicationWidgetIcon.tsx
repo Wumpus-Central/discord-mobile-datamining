@@ -1,6 +1,6 @@
-// === Module 15612: UserProfileApplicationWidgetIcon ===
+// === Module 15638: UserProfileApplicationWidgetIcon ===
 
-// Module 15612 (UserProfileApplicationWidgetIcon)
+// Module 15638 (UserProfileApplicationWidgetIcon)
 import jsxProd from "jsxProd" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import FastImageDefault from "FastImage" /* 6122 */;

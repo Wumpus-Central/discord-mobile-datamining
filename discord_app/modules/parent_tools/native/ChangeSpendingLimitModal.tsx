@@ -1,6 +1,6 @@
-// === Module 17546: ChangeSpendingLimitModal ===
+// === Module 17567: ChangeSpendingLimitModal ===
 
-// Module 17546 (ChangeSpendingLimitModal)
+// Module 17567 (ChangeSpendingLimitModal)
 import nativeDefault from "native" /* 575 */;
 import _modDef2935 from "module_2935" /* 2935 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5974 */;
@@ -130,7 +130,7 @@ function ChangeSpendingLimitScreen(teenId) {
       items4[1] = closure_7(tmp2(5940).Button, obj15);
       obj14.children = items4;
       obj13.children = closure_8(tmp2(6258).ButtonGroup, obj14);
-      items3[1] = closure_7(tmp2(12889).ModalFooter, obj13);
+      items3[1] = closure_7(tmp2(13001).ModalFooter, obj13);
       obj12.children = items3;
       return closure_8(tmp2(8215).ModalScreen, obj12);
     } else if (isOverspending) {
@@ -165,7 +165,7 @@ function ChangeSpendingLimitScreen(teenId) {
     obj26.text = intl.string(tmp2(1114).t["ETE/oC"]);
     obj26.onPress = ModalActionCreatorsDefault.pop;
     obj25.children = closure_7(tmp2(5940).Button, obj26);
-    items6[1] = closure_7(tmp2(12889).ModalFooter, obj25);
+    items6[1] = closure_7(tmp2(13001).ModalFooter, obj25);
     obj22.children = items6;
     return closure_8(tmp2(8215).ModalScreen, obj22);
   }
@@ -218,5 +218,5 @@ export default function ChangeSpendingLimitModal(teenId) {
   let obj = { initialRouteName: "CHANGE_SPENDING_LIMIT", screens: memo, headerBackTitle: null };
   let intl = teenId(1114).intl;
   obj.headerBackTitle = intl.string(teenId(1114).t["13/7kX"]);
-  return closure_7(teenId(12725).Modal, obj);
+  return closure_7(teenId(12839).Modal, obj);
 };

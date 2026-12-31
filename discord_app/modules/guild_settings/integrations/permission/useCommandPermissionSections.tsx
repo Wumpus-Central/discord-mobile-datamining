@@ -1,17 +1,17 @@
-// === Module 21114: useCommandPermissionSections ===
+// === Module 21121: useCommandPermissionSections ===
 
-// Module 21114 (useCommandPermissionSections)
+// Module 21121 (useCommandPermissionSections)
 import applyDefault from "apply" /* 12 */;
 import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8483 */;
 import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8485 */;
-import IntegrationPermissionActionCreatorsAll from "IntegrationPermissionActionCreators" /* 21108 */;
-import CommandPermissionLockout from "CommandPermissionLockout" /* 21115 */;
+import IntegrationPermissionActionCreatorsAll from "IntegrationPermissionActionCreators" /* 21115 */;
+import CommandPermissionLockout from "CommandPermissionLockout" /* 21122 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
-import IntegrationPermissionStore from "IntegrationPermissionStore" /* 21105 */;
+import IntegrationPermissionStore from "IntegrationPermissionStore" /* 21112 */;
 
 require = fn;
 const Permissions = fn(1071).Permissions;

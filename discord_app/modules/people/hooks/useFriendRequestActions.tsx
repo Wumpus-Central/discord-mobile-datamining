@@ -1,6 +1,6 @@
-// === Module 16558: useFriendRequestActions ===
+// === Module 16579: useFriendRequestActions ===
 
-// Module 16558 (useFriendRequestActions)
+// Module 16579 (useFriendRequestActions)
 import PeopleUtilsDefault from "PeopleUtils" /* 10823 */;
 import noop from "module_19" /* 19 */;
 

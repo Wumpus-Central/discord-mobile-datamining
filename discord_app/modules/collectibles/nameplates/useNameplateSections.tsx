@@ -1,6 +1,6 @@
-// === Module 17176: useNameplateSections ===
+// === Module 17197: useNameplateSections ===
 
-// Module 17176 (useNameplateSections)
+// Module 17197 (useNameplateSections)
 import util from "util" /* 1114 */;
 import CollectiblesUtils from "CollectiblesUtils" /* 8534 */;
 import _slicedToArray from "module_32" /* 32 */;

@@ -1,6 +1,6 @@
-// === Module 15485: useEmbeddedActivityParticipantAvatarUris ===
+// === Module 15511: useEmbeddedActivityParticipantAvatarUris ===
 
-// Module 15485 (useEmbeddedActivityParticipantAvatarUris)
+// Module 15511 (useEmbeddedActivityParticipantAvatarUris)
 import GlobalUtils from "GlobalUtils" /* 1258 */;
 import noop from "module_19" /* 19 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5249 */;

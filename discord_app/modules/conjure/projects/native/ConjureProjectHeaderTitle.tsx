@@ -1,11 +1,11 @@
-// === Module 19642: ConjureProjectHeaderTitle ===
+// === Module 19661: ConjureProjectHeaderTitle ===
 
-// Module 19642 (ConjureProjectHeaderTitle)
+// Module 19661 (ConjureProjectHeaderTitle)
 import nativeDefault from "native" /* 575 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import GuildIconDefault from "GuildIcon" /* 6874 */;
-import ConjureProjectIconDefault from "ConjureProjectIcon" /* 11321 */;
-import AnimatedPressableOpacityDefault from "AnimatedPressableOpacity" /* 15292 */;
+import ConjureProjectIconDefault from "ConjureProjectIcon" /* 11323 */;
+import AnimatedPressableOpacityDefault from "AnimatedPressableOpacity" /* 15318 */;
 import noop from "module_19" /* 19 */;
 import GuildStore from "GuildStore" /* 5262 */;
 
@@ -80,7 +80,7 @@ export default function ConjureProjectHeaderTitle(onPress) {
     const obj8 = { style: tmp.subtitleRow, children: null };
     if (null == result) {
       const obj9 = { size: "xxs", color: nativeDefault.colors.ICON_MUTED, accessible: false };
-      let tmp18Result = closure_5(tmp5(11280).UserIcon, obj9);
+      let tmp18Result = closure_5(tmp5(11282).UserIcon, obj9);
     } else {
       tmp18Result = null;
       if (null != stateFromStores) {

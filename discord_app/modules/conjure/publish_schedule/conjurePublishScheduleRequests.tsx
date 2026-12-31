@@ -1,8 +1,8 @@
-// === Module 11316: conjurePublishScheduleRequests ===
+// === Module 11318: conjurePublishScheduleRequests ===
 
-// Module 11316 (conjurePublishScheduleRequests)
+// Module 11318 (conjurePublishScheduleRequests)
 import conjureProjectSockets from "conjureProjectSockets" /* 8001 */;
-import ConjurePublishScheduleErrorDefault from "ConjurePublishScheduleError" /* 11317 */;
+import ConjurePublishScheduleErrorDefault from "ConjurePublishScheduleError" /* 11319 */;
 import size from "module_2" /* 2 */;
 
 function rejectPendingPublishSchedule(projectId) {

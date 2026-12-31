@@ -1,6 +1,6 @@
-// === Module 14372: getAppChannelExitDestination ===
+// === Module 14455: getAppChannelExitDestination ===
 
-// Module 14372 (getAppChannelExitDestination)
+// Module 14455 (getAppChannelExitDestination)
 import PseudoGuildLookup from "PseudoGuildLookup" /* 5270 */;
 import useGuildIdForChannelRoute from "useGuildIdForChannelRoute" /* 5967 */;
 import ChannelStore from "ChannelStore" /* 5250 */;

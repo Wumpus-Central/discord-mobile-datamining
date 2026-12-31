@@ -1,9 +1,9 @@
-// === Module 14497: ExperimentalCommonIcon ===
+// === Module 14578: ExperimentalCommonIcon ===
 
-// Module 14497 (ExperimentalCommonIcon)
+// Module 14578 (ExperimentalCommonIcon)
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage from "BaseIconImage" /* 6121 */;
-import _mod14498 from "module_14498" /* 14498 */;
+import _mod14579 from "module_14579" /* 14579 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function ExperimentalCommonIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod14498, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod14579, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

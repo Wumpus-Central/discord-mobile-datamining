@@ -1,6 +1,6 @@
-// === Module 12922: GameOrganizationLinkAccountActionSheet ===
+// === Module 13034: GameOrganizationLinkAccountActionSheet ===
 
-// Module 12922 (GameOrganizationLinkAccountActionSheet)
+// Module 13034 (GameOrganizationLinkAccountActionSheet)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
@@ -12,7 +12,7 @@ import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7818 */;
 import GameIcon from "GameIcon" /* 7845 */;
 import ExperimentalGameControllerLinkIcon from "ExperimentalGameControllerLinkIcon" /* 9709 */;
 import PromoSheet from "PromoSheet" /* 11006 */;
-import GameOrganizationLinkGraphicDefault from "GameOrganizationLinkGraphic" /* 12923 */;
+import GameOrganizationLinkGraphicDefault from "GameOrganizationLinkGraphic" /* 13035 */;
 import UserStore from "UserStore" /* 1392 */;
 
 require = fn;

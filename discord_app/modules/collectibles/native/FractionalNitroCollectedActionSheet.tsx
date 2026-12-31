@@ -1,6 +1,6 @@
-// === Module 15421: FractionalNitroCollectedActionSheet ===
+// === Module 15447: FractionalNitroCollectedActionSheet ===
 
-// Module 15421 (FractionalNitroCollectedActionSheet)
+// Module 15447 (FractionalNitroCollectedActionSheet)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import shared from "shared" /* 5405 */;
@@ -9,14 +9,14 @@ import FastImageDefault from "FastImage" /* 6122 */;
 import FractionalNitroCoinIllustration from "FractionalNitroCoinIllustration" /* 9737 */;
 import _modDef10495 from "module_10495" /* 10495 */;
 import _modDef10496 from "module_10496" /* 10496 */;
-import _modDef15422 from "module_15422" /* 15422 */;
+import _modDef15448 from "module_15448" /* 15448 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 function NitroAcquiredHeader(skuId) {
   const tmp = closure_12();
   const obj = { style: tmp.header, children: null };
-  const obj2 = { source: _modDef15422 };
+  const obj2 = { source: _modDef15448 };
   items = [React6(FastImageDefault, obj2), ];
   const obj3 = { style: tmp.fractionNitroIcon, children: null };
   const size = { skuId: skuId.skuId, width: FractionalNitroCoinIllustration.FRACTIONAL_NITRO_COIN_SIZE.COLLECTED_SHEET, height: FractionalNitroCoinIllustration.FRACTIONAL_NITRO_COIN_SIZE.COLLECTED_SHEET };

@@ -257,8 +257,8 @@ prototype["getProjectsFetchState"] = function getProjectsFetchState() {
 prototype["hasFetchedGuildProjects"] = function hasFetchedGuildProjects(id) {
   return set4.has(id);
 };
-prototype["getGuildProjectsFetchState"] = function getGuildProjectsFetchState(stateFromStores) {
-  let str = map6.get(stateFromStores);
+prototype["getGuildProjectsFetchState"] = function getGuildProjectsFetchState(id) {
+  let str = map6.get(id);
   if (str == null) {
     str = "unattempted";
   }

@@ -1,13 +1,13 @@
-// === Module 19285: YouBarName ===
+// === Module 19304: YouBarName ===
 
-// Module 19285 (YouBarName)
+// Module 19304 (YouBarName)
 import nativeDefault from "native" /* 575 */;
 import GuildTagDefault from "GuildTag" /* 9577 */;
 import UsernameWithEffectsDefault from "UsernameWithEffects" /* 10668 */;
 import useDiscoverableApplicationStream from "useDiscoverableApplicationStream" /* 10830 */;
 import useUserVoiceActivity from "useUserVoiceActivity" /* 10831 */;
-import ChevronSmallDownIcon from "ChevronSmallDownIcon" /* 13518 */;
-import shouldShowActivityStatusDefault from "shouldShowActivityStatus" /* 19286 */;
+import ChevronSmallDownIcon from "ChevronSmallDownIcon" /* 11372 */;
+import shouldShowActivityStatusDefault from "shouldShowActivityStatus" /* 19305 */;
 import noop from "module_19" /* 19 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5987 */;
 import ChannelStore from "ChannelStore" /* 5250 */;

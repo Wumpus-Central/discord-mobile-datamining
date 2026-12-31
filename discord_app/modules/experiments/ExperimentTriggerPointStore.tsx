@@ -1,9 +1,9 @@
-// === Module 16233: ExperimentTriggerPointStore ===
+// === Module 16260: ExperimentTriggerPointStore ===
 
-// Module 16233 (ExperimentTriggerPointStore)
+// Module 16260 (ExperimentTriggerPointStore)
 import initializeDefault from "initialize" /* 504 */;
 import Dispatcher2 from "Dispatcher" /* 572 */;
-import ConnectionOpenTriggerPoint2 from "ConnectionOpenTriggerPoint" /* 16235 */;
+import ConnectionOpenTriggerPoint2 from "ConnectionOpenTriggerPoint" /* 16262 */;
 import ExperimentStore from "ExperimentStore" /* 5824 */;
 import ApexExperimentStore from "ApexExperimentStore" /* 1249 */;
 
@@ -14,7 +14,7 @@ function handleConnectionOpen() {
   const ConnectionOpenTriggerPoint = ConnectionOpenTriggerPoint2.ConnectionOpenTriggerPoint;
   ConnectionOpenTriggerPoint.trigger();
 }
-const DebugExperiment = fn(16234);
+const DebugExperiment = fn(16261);
 const Store = initializeDefault.Store;
 class ExperimentTriggerPointStore extends Store {
   constructor() {

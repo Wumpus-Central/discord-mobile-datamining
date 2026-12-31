@@ -1,10 +1,10 @@
-// === Module 15162: ConjureCollaboratorChatBar ===
+// === Module 11515: ConjureCollaboratorChatBar ===
 
-// Module 15162 (ConjureCollaboratorChatBar)
+// Module 11515 (ConjureCollaboratorChatBar)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
 import conjureAgentHiddenMessages from "conjureAgentHiddenMessages" /* 7987 */;
-import AvatarPile from "AvatarPile" /* 15164 */;
+import AvatarPile from "AvatarPile" /* 11521 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
@@ -36,7 +36,7 @@ export default function ConjureCollaboratorChatBar(projectId) {
   let substr;
   let mapped;
   const tmp = closure_9();
-  arr = arr(15163)(projectId);
+  arr = arr(11516)(projectId);
   items = [ConjureProjectStore];
   const items1 = [projectId];
   dependencyMap = projectId(504).useStateFromStores(items, () => {
@@ -61,10 +61,10 @@ export default function ConjureCollaboratorChatBar(projectId) {
         substr = arr.slice(0, 2);
       }
       mapped = arr.map((item) => projectId(closure_2[10]).getName(item));
-      const listSummaryLabel = tmp4(14159).getListSummaryLabel(mapped, arr.length);
+      const listSummaryLabel = tmp4(11517).getListSummaryLabel(mapped, arr.length);
       const intl = tmp4(1114).intl;
       const obj5 = { users: listSummaryLabel };
-      const tmp4Result = tmp4(14159);
+      const tmp4Result = tmp4(11517);
       const intl2 = tmp4(1114).intl;
       const obj6 = {
         users: listSummaryLabel,

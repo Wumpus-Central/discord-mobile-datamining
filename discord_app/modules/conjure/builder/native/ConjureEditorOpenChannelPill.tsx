@@ -1,12 +1,12 @@
-// === Module 19687: ConjureEditorOpenChannelPill ===
+// === Module 19707: ConjureEditorOpenChannelPill ===
 
-// Module 19687 (ConjureEditorOpenChannelPill)
+// Module 19707 (ConjureEditorOpenChannelPill)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import ArrowAngleRightUpIcon from "ArrowAngleRightUpIcon" /* 9280 */;
-import AnimatedPressableOpacityDefault from "AnimatedPressableOpacity" /* 15292 */;
+import AnimatedPressableOpacityDefault from "AnimatedPressableOpacity" /* 15318 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

@@ -1,6 +1,6 @@
-// === Module 18501: UserSettingsDesignSystemButton ===
+// === Module 18520: UserSettingsDesignSystemButton ===
 
-// Module 18501 (UserSettingsDesignSystemButton)
+// Module 18520 (UserSettingsDesignSystemButton)
 import nativeDefault from "native" /* 575 */;
 import components_Button_Button from "components/Button/Button" /* 5940 */;
 import LinearGradientDefault from "LinearGradient" /* 5953 */;
@@ -15,13 +15,13 @@ import _modDef10981 from "module_10981" /* 10981 */;
 import _modDef10982 from "module_10982" /* 10982 */;
 import _modDef10983 from "module_10983" /* 10983 */;
 import ImageButton from "ImageButton" /* 10985 */;
-import _modDef11372 from "module_11372" /* 11372 */;
-import _modDef11955 from "module_11955" /* 11955 */;
-import ToggleButton from "ToggleButton" /* 16104 */;
-import useToggleButtonProps from "useToggleButtonProps" /* 16105 */;
-import ToggleIconButton from "ToggleIconButton" /* 16106 */;
-import useDesignSystemSettingsStateDefault from "useDesignSystemSettingsState" /* 18502 */;
-import _modDef18503 from "module_18503" /* 18503 */;
+import _modDef11427 from "module_11427" /* 11427 */;
+import _modDef11566 from "module_11566" /* 11566 */;
+import ToggleButton from "ToggleButton" /* 16131 */;
+import useToggleButtonProps from "useToggleButtonProps" /* 16132 */;
+import ToggleIconButton from "ToggleIconButton" /* 16133 */;
+import useDesignSystemSettingsStateDefault from "useDesignSystemSettingsState" /* 18521 */;
+import _modDef18522 from "module_18522" /* 18522 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -71,7 +71,7 @@ function ExampleButton(arg0) {
   obj.size = buttonSize;
   let tmpResult;
   if (showIcon) {
-    tmpResult = _modDef18503;
+    tmpResult = _modDef18522;
   }
   obj.icon = tmpResult;
   obj.iconPosition = iconPosition;
@@ -219,7 +219,7 @@ function ExampleToggleIconButton(variant) {
   return refs(ToggleIconButton.ToggleIconButton, {
     accessibilityLabel: "" + variant + " notifications",
     icon: _modDef8623,
-    selectedIcon: _modDef11372,
+    selectedIcon: _modDef11566,
     pressed,
     onPress() {
       return closure_1(!first);
@@ -398,7 +398,7 @@ export default function UserSettingsDesignSystemButton() {
       return refs(hasOwnProperty, obj, variant);
     })
   };
-  obj25.icon = closure_10(require("components/Button/Button").Button.Icon, { source: _modDef11955 });
+  obj25.icon = closure_10(require("components/Button/Button").Button.Icon, { source: _modDef11427 });
   obj24.children = closure_10(require("components/Button/Button").Button, obj25);
   const items9 = [closure_10(closure_5, obj24), ];
   const obj27 = { style: tmp.buttonContainer, children: null };
@@ -411,7 +411,7 @@ export default function UserSettingsDesignSystemButton() {
     size: "md",
     icon: null
   };
-  const obj26 = { source: _modDef11955 };
+  const obj26 = { source: _modDef11427 };
   obj28.icon = closure_10(require("components/Button/Button").Button.Icon, { variant: "entity", source: _modDef10975 });
   obj27.children = closure_10(require("components/Button/Button").Button, obj28);
   items9[1] = closure_10(closure_5, obj27);
@@ -432,7 +432,7 @@ export default function UserSettingsDesignSystemButton() {
     variant: "secondary",
     text: "Neque porro quisquam est qui dolorem ipsum quia dolor sit amet, consectetur",
     size: "md",
-    icon: _modDef11955
+    icon: _modDef11427
   });
   const items11 = [closure_10(closure_5, obj33), , , ];
   const obj35 = { style: tmp.buttonContainer, children: null };
@@ -443,7 +443,7 @@ export default function UserSettingsDesignSystemButton() {
     variant: "secondary",
     text: "Neque porro quisquam est qui dolorem ipsum quia dolor sit amet, consectetur",
     size: "md",
-    icon: _modDef11955
+    icon: _modDef11427
   };
   obj35.children = closure_10(require("components/Button/Button").Button, {
     onPress() {
@@ -452,7 +452,7 @@ export default function UserSettingsDesignSystemButton() {
     variant: "secondary",
     text: "Neque porro quisquam est qui dolorem ipsum quia dolor sit amet, consectetur",
     size: "md",
-    icon: _modDef11955,
+    icon: _modDef11427,
     iconPosition: "end"
   });
   items11[1] = closure_10(closure_5, obj35);
@@ -497,7 +497,7 @@ export default function UserSettingsDesignSystemButton() {
     variant: "secondary",
     text: "Neque porro quisquam est qui dolorem ipsum quia dolor sit amet, consectetur",
     size: "md",
-    icon: _modDef11955,
+    icon: _modDef11427,
     iconPosition: "end"
   };
   const obj38 = {

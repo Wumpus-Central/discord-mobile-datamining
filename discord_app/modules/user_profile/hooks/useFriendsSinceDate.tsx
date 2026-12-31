@@ -1,6 +1,6 @@
-// === Module 15392: useFriendsSinceDate ===
+// === Module 15418: useFriendsSinceDate ===
 
-// Module 15392 (useFriendsSinceDate)
+// Module 15418 (useFriendsSinceDate)
 import LocaleStore from "LocaleStore" /* 2199 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
 

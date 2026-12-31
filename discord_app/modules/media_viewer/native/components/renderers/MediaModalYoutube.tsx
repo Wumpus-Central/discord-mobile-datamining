@@ -1,6 +1,6 @@
-// === Module 15341: MediaModalYoutube ===
+// === Module 15367: MediaModalYoutube ===
 
-// Module 15341 (MediaModalYoutube)
+// Module 15367 (MediaModalYoutube)
 import MediaViewerAnalyticsManager from "MediaViewerAnalyticsManager" /* 9105 */;
 import MediaModalWebViewBase from "MediaModalWebViewBase" /* 9140 */;
 import _slicedToArray from "module_32" /* 32 */;
@@ -163,7 +163,7 @@ export default noop.memo(function MediaModalYoutube(visible) {
     if (playerState === tmp(9140).PlayerState.ERRORED) {
       if ("embed_not_allowed" === tmp5[0]) {
         let obj2 = { videoId: youtubeVideoIdFromURI.videoId };
-        return jsx(tmp6(15342), { videoId: youtubeVideoIdFromURI.videoId });
+        return jsx(tmp6(15368), { videoId: youtubeVideoIdFromURI.videoId });
       }
     }
     const isAndroidResult = tmp(1383).isAndroid();

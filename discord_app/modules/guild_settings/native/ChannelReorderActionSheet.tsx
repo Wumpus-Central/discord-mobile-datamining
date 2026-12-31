@@ -1,6 +1,6 @@
-// === Module 18969: ChannelReorderActionSheet ===
+// === Module 18988: ChannelReorderActionSheet ===
 
-// Module 18969 (ChannelReorderActionSheet)
+// Module 18988 (ChannelReorderActionSheet)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import _modDef5109 from "module_5109" /* 5109 */;

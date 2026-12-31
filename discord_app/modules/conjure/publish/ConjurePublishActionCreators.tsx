@@ -1,11 +1,11 @@
-// === Module 11064: ConjurePublishActionCreators ===
+// === Module 11066: ConjurePublishActionCreators ===
 
-// Module 11064 (ConjurePublishActionCreators)
+// Module 11066 (ConjurePublishActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ConjureActionCreators from "ConjureActionCreators" /* 7989 */;
 import ApplicationWidgetConfigActions from "ApplicationWidgetConfigActions" /* 8029 */;
 import UserApplicationIdentityActionCreatorsDefault from "UserApplicationIdentityActionCreators" /* 8030 */;
-import ConjureAnalytics from "ConjureAnalytics" /* 11065 */;
+import ConjureAnalytics from "ConjureAnalytics" /* 11067 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ApplicationWidgetConfigStore from "ApplicationWidgetConfigStore" /* 7990 */;
 import FramesStore from "FramesStore" /* 5579 */;

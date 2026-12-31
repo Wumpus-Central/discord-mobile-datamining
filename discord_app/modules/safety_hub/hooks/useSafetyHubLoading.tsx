@@ -1,6 +1,6 @@
-// === Module 17370: useSafetyHubLoading ===
+// === Module 17391: useSafetyHubLoading ===
 
-// Module 17370 (useSafetyHubLoading)
+// Module 17391 (useSafetyHubLoading)
 import initialize from "initialize" /* 504 */;
 import SafetyHubStore from "SafetyHubStore" /* 8239 */;
 

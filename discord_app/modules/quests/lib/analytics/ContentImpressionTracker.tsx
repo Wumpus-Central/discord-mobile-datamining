@@ -1,6 +1,6 @@
-// === Module 15099: ContentImpressionTracker ===
+// === Module 15180: ContentImpressionTracker ===
 
-// Module 15099 (ContentImpressionTracker)
+// Module 15180 (ContentImpressionTracker)
 import MonitoringAgentDefault from "MonitoringAgent" /* 6162 */;
 import MetricEvents from "MetricEvents" /* 6167 */;
 import AdCreativeType from "AdCreativeType" /* 6279 */;
@@ -19,7 +19,7 @@ import QuestStore from "QuestStore" /* 9897 */;
 const require = globalThis.__r;
 
 require = fn;
-const ContentImpressionTrackerConstants = fn(15098);
+const ContentImpressionTrackerConstants = fn(15179);
 ({ HEARTBEAT_SECONDS: closure_6, MIN_QUEST_VIEW_TIME_SECONDS: metroImportDefault, MIN_QUEST_CONTENT_VISIBILITY_PERCENTAGE: closure_8 } = ContentImpressionTrackerConstants);
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const jsx = fn(21).jsx;

@@ -1,9 +1,9 @@
-// === Module 20383: EclairUpsellPromoSheet ===
+// === Module 20394: EclairUpsellPromoSheet ===
 
-// Module 20383 (EclairUpsellPromoSheet)
+// Module 20394 (EclairUpsellPromoSheet)
 import nativeDefault from "native" /* 575 */;
 import openUserSettings from "openUserSettings" /* 8441 */;
-import EclairAnnouncementUtils from "EclairAnnouncementUtils" /* 20381 */;
+import EclairAnnouncementUtils from "EclairAnnouncementUtils" /* 20392 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -66,11 +66,11 @@ export default function EclairUpsellPromoSheet(markAsDismissed) {
     callback(ContentDismissActionType.USER_DISMISS);
   }, items4);
   const tmp6Result = analyticsLocations(10273)(true, callback1, onPress.PREMIUM_UPSELL_FILE_UPLOAD, undefined, items2);
-  const eclairAnnouncementCopy = markAsDismissed(20381).getEclairAnnouncementCopy(markAsDismissed(20382).EclairAnnouncementVariant.UPSELL);
+  const eclairAnnouncementCopy = markAsDismissed(20392).getEclairAnnouncementCopy(markAsDismissed(20393).EclairAnnouncementVariant.UPSELL);
   ({ title, body } = eclairAnnouncementCopy);
   const obj3 = { illustration: null, title: null, description: null, onDismiss: null, actions: null };
   const obj4 = { style: tmp.illustration, children: null };
-  const items5 = [closure_8(markAsDismissed(20375).FileUploadSpotIllustration, { accessible: false, resizeMode: "contain" }), closure_8(markAsDismissed(7039).Badge, { type: "beta", variant: "primary" })];
+  const items5 = [closure_8(markAsDismissed(20386).FileUploadSpotIllustration, { accessible: false, resizeMode: "contain" }), closure_8(markAsDismissed(7039).Badge, { type: "beta", variant: "primary" })];
   obj4.children = items5;
   obj3.illustration = closure_9(callback, obj4);
   obj3.title = title;

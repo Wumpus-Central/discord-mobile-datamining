@@ -1,17 +1,17 @@
-// === Module 15590: UserProfileWidgetSuggestedGames ===
+// === Module 15616: UserProfileWidgetSuggestedGames ===
 
-// Module 15590 (UserProfileWidgetSuggestedGames)
+// Module 15616 (UserProfileWidgetSuggestedGames)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import setAccessibilityFocus from "setAccessibilityFocus" /* 5919 */;
-import useGameNameAndCoverImageDefault from "useGameNameAndCoverImage" /* 15553 */;
-import GameCoverImageDefault from "GameCoverImage" /* 15555 */;
+import useGameNameAndCoverImageDefault from "useGameNameAndCoverImage" /* 15579 */;
+import GameCoverImageDefault from "GameCoverImage" /* 15581 */;
 import noop from "module_19" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 
 const AccessibilityAnnouncer2 = trackUserProfileEditAction(5407);
 const UserProfileAnalyticsUtils = trackUserProfileEditAction(9094);
-const WidgetUtils = trackUserProfileEditAction(11031);
+const WidgetUtils = trackUserProfileEditAction(11033);
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ Pressable: closure_4, View: hasOwnProperty } = get_ActivityIndicator);

@@ -1,6 +1,6 @@
-// === Module 12149: isSelectedFromHomeChannel ===
+// === Module 12263: isSelectedFromHomeChannel ===
 
-// Module 12149 (isSelectedFromHomeChannel)
+// Module 12263 (isSelectedFromHomeChannel)
 import NavigationRouteUtils from "NavigationRouteUtils" /* 5543 */;
 import RootNavigationRef from "RootNavigationRef" /* 5544 */;
 import ChannelSectionStore from "ChannelSectionStore" /* 8478 */;

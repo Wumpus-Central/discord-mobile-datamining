@@ -1,6 +1,6 @@
-// === Module 15232: restoreEventRecurrence ===
+// === Module 15258: restoreEventRecurrence ===
 
-// Module 15232 (restoreEventRecurrence)
+// Module 15258 (restoreEventRecurrence)
 import GuildScheduledEventsActionCreatorsDefault from "GuildScheduledEventsActionCreators" /* 9353 */;
 import size from "module_2" /* 2 */;
 

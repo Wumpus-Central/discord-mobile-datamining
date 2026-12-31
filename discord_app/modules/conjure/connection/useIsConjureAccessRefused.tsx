@@ -1,6 +1,6 @@
-// === Module 19616: useIsConjureAccessRefused ===
+// === Module 19635: useIsConjureAccessRefused ===
 
-// Module 19616 (useIsConjureAccessRefused)
+// Module 19635 (useIsConjureAccessRefused)
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ConjureConnectionStore from "ConjureConnectionStore" /* 8052 */;
 

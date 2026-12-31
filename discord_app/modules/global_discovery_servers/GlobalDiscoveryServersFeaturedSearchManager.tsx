@@ -1,7 +1,7 @@
-// === Module 21456: GlobalDiscoveryServersFeaturedSearchManager ===
+// === Module 21463: GlobalDiscoveryServersFeaturedSearchManager ===
 
-// Module 21456 (GlobalDiscoveryServersFeaturedSearchManager)
-import GlobalDiscoveryServersSearchResultsStoreDefault from "GlobalDiscoveryServersSearchResultsStore" /* 16250 */;
+// Module 21463 (GlobalDiscoveryServersFeaturedSearchManager)
+import GlobalDiscoveryServersSearchResultsStoreDefault from "GlobalDiscoveryServersSearchResultsStore" /* 16277 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7786 */;
 

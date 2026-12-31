@@ -1,6 +1,6 @@
-// === Module 21503: ResendVerificationCodeButton ===
+// === Module 21510: ResendVerificationCodeButton ===
 
-// Module 21503 (ResendVerificationCodeButton)
+// Module 21510 (ResendVerificationCodeButton)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;

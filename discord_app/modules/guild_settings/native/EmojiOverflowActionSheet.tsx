@@ -1,8 +1,8 @@
-// === Module 21047: EmojiOverflowActionSheet ===
+// === Module 21054: EmojiOverflowActionSheet ===
 
-// Module 21047 (EmojiOverflowActionSheet)
+// Module 21054 (EmojiOverflowActionSheet)
 import FastImageDefault from "FastImage" /* 6122 */;
-import EmojiActionCreators from "EmojiActionCreators" /* 11623 */;
+import EmojiActionCreators from "EmojiActionCreators" /* 11788 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 

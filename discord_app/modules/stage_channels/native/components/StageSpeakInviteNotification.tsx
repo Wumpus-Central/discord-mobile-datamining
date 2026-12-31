@@ -1,15 +1,15 @@
-// === Module 12092: StageSpeakInviteNotification ===
+// === Module 12207: StageSpeakInviteNotification ===
 
-// Module 12092 (StageSpeakInviteNotification)
+// Module 12207 (StageSpeakInviteNotification)
 import nativeDefault from "native" /* 575 */;
 import StageChannelActionCreatorExtras from "StageChannelActionCreatorExtras" /* 8178 */;
 import StageChannelActionCreators from "StageChannelActionCreators" /* 8183 */;
-import speakOnStageDefault from "speakOnStage" /* 12098 */;
+import speakOnStageDefault from "speakOnStage" /* 12213 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
-let closure_5 = fn(11401).NOTIFICATION_PREVIEW_LINE_CLAMP;
+let closure_5 = fn(11595).NOTIFICATION_PREVIEW_LINE_CLAMP;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
 const createStyles = fn(5398);
@@ -39,11 +39,11 @@ export default noop.memo(function StageSpeakInviteNotification(notification) {
     stringResult = intl.string(channel(1114).t["/YzI63"]);
   }
   dependencyMap = stringResult;
-  const tmp6 = guild(12093)();
+  const tmp6 = guild(12208)();
   noop = tmp6;
-  isVoicePanelOpen = channel(12094).useIsVoicePanelOpen(channel.id);
-  let obj = channel(12094);
-  handleDismissNotification = channel(11444).useInAppNotificationContext().handleDismissNotification;
+  isVoicePanelOpen = channel(12209).useIsVoicePanelOpen(channel.id);
+  let obj = channel(12209);
+  handleDismissNotification = channel(11638).useInAppNotificationContext().handleDismissNotification;
   ref = noop.useRef(false);
   items = [handleDismissNotification];
   callback = noop.useCallback((arg0) => {
@@ -76,8 +76,8 @@ export default noop.memo(function StageSpeakInviteNotification(notification) {
   }, items3);
   const obj3 = { icon: null, header: null, rightAccessory: null, children: null, onPress: null, notification: null };
   const obj4 = { style: tmp.iconContainer, children: null };
-  const obj2 = channel(11444);
-  obj4.children = ref(channel(12096).HandRequestSpeakIcon, { size: "md", color: guild(575).colors.WHITE });
+  const obj2 = channel(11638);
+  obj4.children = ref(channel(12211).HandRequestSpeakIcon, { size: "md", color: guild(575).colors.WHITE });
   obj3.icon = ref(isVoicePanelOpen, obj4);
   obj3.header = memo;
   const obj6 = { direction: "horizontal", spacing: guild(575).space.PX_8, style: tmp.actions, children: null };
@@ -108,5 +108,5 @@ export default noop.memo(function StageSpeakInviteNotification(notification) {
     callback("notification_clicked");
   };
   obj3.notification = notification;
-  return ref(channel(11454).NotificationPressable, obj3);
+  return ref(channel(11648).NotificationPressable, obj3);
 });

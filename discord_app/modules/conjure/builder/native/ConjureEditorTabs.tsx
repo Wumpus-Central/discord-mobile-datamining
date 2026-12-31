@@ -1,13 +1,13 @@
-// === Module 19685: ConjureEditorTabs ===
+// === Module 19705: ConjureEditorTabs ===
 
-// Module 19685 (ConjureEditorTabs)
+// Module 19705 (ConjureEditorTabs)
 import nativeDefault from "native" /* 575 */;
 import _mod1715 from "module_1715" /* 1715 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import LinearGradientDefault from "LinearGradient" /* 5953 */;
 import _modDef7091 from "module_7091" /* 7091 */;
 import LegacyBaseButton from "LegacyBaseButton" /* 7190 */;
-import AnimatedPressableOpacityDefault from "AnimatedPressableOpacity" /* 15292 */;
+import AnimatedPressableOpacityDefault from "AnimatedPressableOpacity" /* 15318 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -166,10 +166,10 @@ export default function ConjureEditorTabs(targets) {
           const previewTargetKeyResult = targets(8011).previewTargetKey(item);
           closure_1 = previewTargetKeyResult;
           const obj = targets(8011);
-          const obj2 = targets(19686);
+          const obj2 = targets(19706);
           items = [closure_5.tab, ];
           let tabActive = tmp4;
-          const previewTabIconResult = targets(19686).previewTabIcon(item);
+          const previewTabIconResult = targets(19706).previewTabIcon(item);
           if (previewTargetKeyResult === c6) {
             tabActive = closure_5.tabActive;
           }

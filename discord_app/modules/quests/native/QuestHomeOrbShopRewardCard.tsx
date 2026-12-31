@@ -1,6 +1,6 @@
-// === Module 17743: QuestHomeOrbShopRewardCard ===
+// === Module 17764: QuestHomeOrbShopRewardCard ===
 
-// Module 17743 (QuestHomeOrbShopRewardCard)
+// Module 17764 (QuestHomeOrbShopRewardCard)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import CollectiblesProductUtils from "CollectiblesProductUtils" /* 8533 */;
@@ -48,7 +48,7 @@ export default function QuestHomeOrbShopRewardCard(product) {
     const obj2 = { children: null };
     const obj3 = { style: tmp5.assetTile, children: null };
     const obj4 = { product, cardWidth: COLLECTIBLES_SHOP_CARD_WIDTH, cardHeight: COLLECTIBLES_SHOP_CARD_HEIGHT };
-    obj3.children = closure_6(stateFromStores(17744), obj4);
+    obj3.children = closure_6(stateFromStores(17765), obj4);
     const items3 = [closure_6(closure_4, obj3), ];
     const obj5 = { product, collectibleProductState: null, hidePrice: true };
     items3[1] = closure_6(stateFromStores(9746), obj5);

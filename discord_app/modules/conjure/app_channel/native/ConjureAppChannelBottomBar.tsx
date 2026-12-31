@@ -1,6 +1,6 @@
-// === Module 19983: ConjureAppChannelBottomBar ===
+// === Module 19995: ConjureAppChannelBottomBar ===
 
-// Module 19983 (ConjureAppChannelBottomBar)
+// Module 19995 (ConjureAppChannelBottomBar)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
@@ -8,10 +8,10 @@ import _modDef4499 from "module_4499" /* 4499 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import Pressables from "Pressables" /* 7032 */;
 import openChannelSecondaryViewChatDefault from "openChannelSecondaryViewChat" /* 9308 */;
-import ArrowsUpDownIcon from "ArrowsUpDownIcon" /* 13708 */;
-import closeAndExitAppChannelDefault from "closeAndExitAppChannel" /* 14369 */;
-import conjureHeaderOverlayBridge from "conjureHeaderOverlayBridge" /* 14846 */;
-import openConjureAppChannelSheetDefault from "openConjureAppChannelSheet" /* 15289 */;
+import ArrowsUpDownIcon from "ArrowsUpDownIcon" /* 13803 */;
+import closeAndExitAppChannelDefault from "closeAndExitAppChannel" /* 14452 */;
+import conjureHeaderOverlayBridge from "conjureHeaderOverlayBridge" /* 14927 */;
+import openConjureAppChannelSheetDefault from "openConjureAppChannelSheet" /* 15315 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

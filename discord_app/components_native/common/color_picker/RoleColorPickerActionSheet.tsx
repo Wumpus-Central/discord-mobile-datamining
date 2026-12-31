@@ -1,10 +1,10 @@
-// === Module 19179: RoleColorPickerActionSheet ===
+// === Module 19198: RoleColorPickerActionSheet ===
 
-// Module 19179 (RoleColorPickerActionSheet)
+// Module 19198 (RoleColorPickerActionSheet)
 import nativeDefault from "native" /* 575 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
-import showCustomColorPickerActionSheetDefault from "showCustomColorPickerActionSheet" /* 13073 */;
-import ColorBlockDefault from "ColorBlock" /* 13075 */;
+import showCustomColorPickerActionSheetDefault from "showCustomColorPickerActionSheet" /* 13177 */;
+import ColorBlockDefault from "ColorBlock" /* 13179 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

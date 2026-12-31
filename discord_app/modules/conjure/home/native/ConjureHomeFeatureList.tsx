@@ -1,6 +1,6 @@
-// === Module 19921: ConjureHomeFeatureList ===
+// === Module 19934: ConjureHomeFeatureList ===
 
-// Module 19921 (ConjureHomeFeatureList)
+// Module 19934 (ConjureHomeFeatureList)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import util from "util" /* 1114 */;
@@ -8,8 +8,8 @@ import _modDef4499 from "module_4499" /* 4499 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import LinearGradientDefault from "LinearGradient" /* 5953 */;
 import CircleCheckIcon from "CircleCheckIcon" /* 7851 */;
-import ShieldIcon from "ShieldIcon" /* 11354 */;
-import RobotIcon from "RobotIcon" /* 12705 */;
+import ShieldIcon from "ShieldIcon" /* 11383 */;
+import RobotIcon from "RobotIcon" /* 12819 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -131,7 +131,7 @@ const obj32 = { flexDirection: "row", alignItems: "center", gap: nativeDefault.s
 obj.speaking = { borderWidth: 2, borderColor: nativeDefault.colors.STATUS_ONLINE, backgroundColor: nativeDefault.colors.BACKGROUND_BRAND };
 const size12 = { width: 36, height: nativeDefault.space.PX_4 };
 obj.overlayName = size12;
-const rect2 = { top: "isArray", bottom: nativeDefault.space.PX_6, left: nativeDefault.space.PX_6 };
+const rect2 = { top: "DARK", bottom: nativeDefault.space.PX_6, left: nativeDefault.space.PX_6 };
 obj.overlayTimer = rect2;
 const size13 = { width: 20, height: nativeDefault.space.PX_4, backgroundColor: nativeDefault.colors.TEXT_OVERLAY_LIGHT };
 obj.overlayTimerValue = size13;

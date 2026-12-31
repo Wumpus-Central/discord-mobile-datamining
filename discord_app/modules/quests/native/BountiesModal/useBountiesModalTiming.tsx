@@ -1,6 +1,6 @@
-// === Module 17676: useBountiesModalTiming ===
+// === Module 17697: useBountiesModalTiming ===
 
-// Module 17676 (useBountiesModalTiming)
+// Module 17697 (useBountiesModalTiming)
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

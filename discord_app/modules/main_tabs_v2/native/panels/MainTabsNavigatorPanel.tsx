@@ -1,19 +1,24 @@
-// === Module 18818: MainTabsNavigatorPanel ===
+// === Module 18837: MainTabsNavigatorPanel ===
 
-// Module 18818 (MainTabsNavigatorPanel)
+// Module 18837 (MainTabsNavigatorPanel)
 import LoggerDefault from "Logger" /* 3 */;
 import nativeDefault from "native" /* 575 */;
 import RootNavigationRef from "RootNavigationRef" /* 5544 */;
+import useChatLayoutDefault from "useChatLayout" /* 5547 */;
 import transitionToChannel from "transitionToChannel" /* 5966 */;
 import ChatInputUtils from "ChatInputUtils" /* 5992 */;
 import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8191 */;
-import useChannelScreensFromNavigation from "useChannelScreensFromNavigation" /* 18819 */;
-import PanelsNavigationUtils from "PanelsNavigationUtils" /* 18820 */;
-import ChannelScreenAnimatedFrameDefault from "ChannelScreenAnimatedFrame" /* 18825 */;
+import useFoldSeamDefault from "useFoldSeam" /* 12325 */;
+import useChatWidthDefault from "useChatWidth" /* 12563 */;
+import useChannelScreensFromNavigation from "useChannelScreensFromNavigation" /* 18838 */;
+import PanelsNavigationUtils from "PanelsNavigationUtils" /* 18839 */;
+import useMainTabsPanelsGestureDefault from "useMainTabsPanelsGesture" /* 18841 */;
+import ChannelScreenAnimatedFrameDefault from "ChannelScreenAnimatedFrame" /* 18844 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
+const useChannelScreensFromNavigationDefault = useChannelScreensFromNavigation;
 
 require = fn;
 get_ActivityIndicator = fn(17);
@@ -30,7 +35,7 @@ const tmp5 = new LoggerDefault("MainTabsNavigatorPanel");
 obj.containerBackground = { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST };
 obj.tabsContainer = { flex: 1 };
 let closure_14 = createStyles.createStyles(obj);
-let closure_15 = { code: "(function MainTabsNavigatorPanelTsx1(){let[translateX,highestFullyRenderedScreenIndex]=this.__closure;return{opacity:translateX.get()>0&&highestFullyRenderedScreenIndex.get()<1?1:0};})" };
+let closure_15 = { code: "(function MainTabsNavigatorPanelTsx1(){let[translateX,highestFullyRenderedScreenIndex,useGuildAppZoomTransition,maxWidth,interpolate,workletClamp]=this.__closure;const currentTranslateX=translateX.get();const visible=currentTranslateX>0&&highestFullyRenderedScreenIndex.get()<1;if(!useGuildAppZoomTransition){return{opacity:visible?1:0,transform:[{scale:1}]};}const progress=maxWidth>0?Math.max(0,Math.min(1,1-currentTranslateX/maxWidth)):1;return{opacity:visible?1:0,transform:[{scale:interpolate(progress,[0,1],[1,0.94],workletClamp)}]};})" };
 let obj3 = { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST };
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/main_tabs_v2/native/panels/MainTabsNavigatorPanel.tsx");
@@ -41,17 +46,15 @@ export default noop.memo(function MainTabsNavigatorPanel(showHeaderGradient) {
     flag = true;
   }
   _require = undefined;
-  importDefault = undefined;
-  let drawerWidth;
   _slicedToArray = undefined;
   noop = undefined;
-  first1 = undefined;
+  c5 = undefined;
   closure_6 = undefined;
-  closure_7 = undefined;
+  c7 = undefined;
   let first2;
   let handleExit;
   c11 = undefined;
-  let ref3;
+  let ref2;
   let logger;
   let panelGestureContext;
   let translateX;
@@ -64,12 +67,13 @@ export default noop.memo(function MainTabsNavigatorPanel(showHeaderGradient) {
   const navigation = require("Link").useNavigation();
   _require = navigation;
   let obj = require("Link");
-  ({ isChatBesideChannelList, isChatLockedOpen } = require("useChatLayout")());
+  ({ isChatBesideChannelList, isChatLockedOpen } = useChatLayoutDefault());
   importDefault = isChatLockedOpen;
-  let tmp6 = require("useChatLayout")();
-  drawerWidth = require("useDrawerWidth").useDrawerWidth();
+  let tmp6 = useChatLayoutDefault();
+  const drawerWidth = require("useDrawerWidth").useDrawerWidth();
+  dependencyMap = drawerWidth;
   let obj2 = require("useDrawerWidth");
-  const tmp9 = require("useFoldSeam")();
+  const tmp9 = useFoldSeamDefault();
   let seam;
   if (tmp9 != null) {
     seam = tmp9.seam;
@@ -81,22 +85,22 @@ export default noop.memo(function MainTabsNavigatorPanel(showHeaderGradient) {
   noop = noop.useRef(false);
   items = [isChatLockedOpen];
   const layoutEffect = noop.useLayoutEffect(() => {
-    if (ref.current !== current) {
+    if (_undefined2.current !== current) {
       tmp.current = current;
       let obj = require;
       let result = dependencyMap;
       if (current) {
-        obj = obj(18820);
+        obj = obj(18839);
         result = obj.convertPortraitToLandscapeScreens();
       } else {
         obj(5992).dismissKeyboard();
         const objResult = obj(5992);
         const result1 = PanelsNavigationUtils.convertLandscapeToPortraitScreens();
       }
-      closure_4.current = true;
+      c4.current = true;
     }
   }, items);
-  const arr2 = require("useChannelScreensFromNavigation")(navigation);
+  const arr2 = useChannelScreensFromNavigationDefault(navigation);
   const first = arr2[0];
   let type;
   if (first != null) {
@@ -104,11 +108,12 @@ export default noop.memo(function MainTabsNavigatorPanel(showHeaderGradient) {
   }
   const tmp14 = type === require("useChannelScreensFromNavigation").ChannelScreenType.DEFAULT;
   [first1, closure_6] = noop.useState(tmp14);
-  const tmp17 = _slicedToArray(noop.useState(tmp14), 2);
-  closure_7 = tmp17[1];
+  c5 = first1;
+  const tmp8 = useChatWidthDefault();
+  [tmp18, c7] = noop.useState(tmp14);
   first2 = arr2[0];
   noop.useRef(first2);
-  const items1 = [first2];
+  let items1 = [first2];
   const effect = obj3.useEffect(() => {
     closure_9.current = first2;
   }, items1);
@@ -146,8 +151,8 @@ export default noop.memo(function MainTabsNavigatorPanel(showHeaderGradient) {
   closure_129_3 = undefined;
   [first3, closure_129_2] = noop.useState(() => useChannelScreensFromNavigation.isActiveTabsGuilds(_undefined.getState()));
   closure_129_1 = first3;
-  const tmp8 = require("useChatWidth")();
-  [tmp24, closure_129_3] = noop.useState(() => c1);
+  const tmp17 = _slicedToArray(noop.useState(tmp14), 2);
+  [tmp25, closure_129_3] = noop.useState(() => c1);
   const items3 = [navigation];
   const effect1 = obj3.useEffect(() => {
     const rootNavigationRef = _undefined(drawerWidth[10]).getRootNavigationRef();
@@ -156,7 +161,7 @@ export default noop.memo(function MainTabsNavigatorPanel(showHeaderGradient) {
       current = rootNavigationRef.current;
     }
     function handleStateChange() {
-      addListenerResult1(state(drawerWidth[9]).isActiveTabsGuilds(state.getState()));
+      addListenerResult1(state(addListenerResult1[9]).isActiveTabsGuilds(state.getState()));
     }
     _undefined = _undefined.addListener("state", handleStateChange);
     let addListenerResult;
@@ -183,26 +188,26 @@ export default noop.memo(function MainTabsNavigatorPanel(showHeaderGradient) {
   }, items3);
   const items4 = [first3];
   const effect2 = obj3.useEffect(() => {
-    ref(c1);
+    _undefined2(c1);
   }, items4);
   require("MainTabsBackgroundChat");
-  let tmp29 = isChatBesideChannelList;
+  let tmp30 = isChatBesideChannelList;
   if (isChatBesideChannelList) {
-    let tmp30 = isChatBesideChannelList;
+    let tmp31 = isChatBesideChannelList;
     if (!isChatBesideChannelList) {
-      tmp30 = tmp28;
+      tmp31 = tmp29;
     }
-    tmp29 = tmp30;
+    tmp30 = tmp31;
   }
-  c11 = tmp29;
-  ref3 = obj3.useRef(false);
+  c11 = tmp30;
+  ref2 = obj3.useRef(false);
   const items5 = [navigation, handleExit];
   const callback1 = obj3.useCallback((arg0) => {
     closure_6(arg0);
-    closure_7(arg0);
+    _undefined4(arg0);
     closure_12.current = false;
     if (arg0) {
-      if (null != ref2.current) {
+      if (null != ref.current) {
         if ("channel" !== _undefined.getState().routes[_undefined.getState(_undefined).index].name) {
           const rootNavigationRef = RootNavigationRef.getRootNavigationRef();
           let name;
@@ -241,53 +246,76 @@ export default noop.memo(function MainTabsNavigatorPanel(showHeaderGradient) {
   }, items5);
   const callback2 = obj3.useCallback((arg0) => {
     if (arg0) {
-      closure_7(true);
+      _undefined4(true);
     }
   }, []);
-  let tmp34 = null != first2;
+  let tmp35 = null != first2;
   const callback3 = obj3.useCallback(() => {
     const ComponentDispatch = _undefined(drawerWidth[20]).ComponentDispatch;
     ComponentDispatch.dispatch(first2.BOTTOM_CHANNEL_SCREEN_DRAG_START);
     _undefined(drawerWidth[17]).dismissKeyboard();
   }, []);
-  if (tmp34) {
-    tmp34 = first2.type !== tmp2(tmp3[9]).ChannelScreenType.FALLBACK_RENDERED;
+  if (tmp35) {
+    tmp35 = first2.type !== tmp2(18838).ChannelScreenType.FALLBACK_RENDERED;
   }
-  logger = tmp34;
-  let tmp36 = tmp29;
-  const tmp23 = _slicedToArray(noop.useState(() => c1), 2);
-  if (tmp29) {
-    tmp36 = isChatLockedOpen;
+  logger = tmp35;
+  const tmp24 = _slicedToArray(noop.useState(() => c1), 2);
+  let channelId;
+  if (first2 != null) {
+    channelId = first2.channelId;
   }
-  let tmp37 = !tmp36;
-  if (!tmp36) {
-    tmp37 = tmp34;
+  let showCreateThread;
+  if (first2 != null) {
+    showCreateThread = first2.showCreateThread;
   }
-  const obj4 = { canDrag: tmp37, onVisibilityChange: callback1, onPreMovement: callback2, onDragStart: callback3, startShown: null, openWidth: null, foldSeam: null };
+  const tmp38 = require("AppChannelTransition").useIsGuildAppZoomChannel(channelId, showCreateThread) && !isChatBesideChannelList;
+  let tmp40 = tmp30;
+  const tmp2Result6 = require("AppChannelTransition");
+  if (tmp30) {
+    tmp40 = isChatLockedOpen;
+  }
+  let tmp41 = !tmp40;
+  if (!tmp40) {
+    tmp41 = tmp35;
+  }
+  if (tmp41) {
+    tmp41 = !tmp38;
+  }
+  const obj4 = { canDrag: tmp41, onVisibilityChange: callback1, onPreMovement: callback2, onDragStart: callback3, startShown: null, openWidth: null, foldSeam: null, openAnimationConfig: null, closeAnimationConfig: null };
   const first4 = arr2[0];
   let type1;
   if (first4 != null) {
     type1 = first4.type;
   }
   obj4.startShown = type1 === require("useChannelScreensFromNavigation").ChannelScreenType.DEFAULT;
-  let tmp40;
-  if (tmp29) {
-    tmp40 = drawerWidth;
+  let tmp44;
+  if (tmp30) {
+    tmp44 = drawerWidth;
   }
-  obj4.openWidth = tmp40;
+  obj4.openWidth = tmp44;
   obj4.foldSeam = seam;
-  const tmp5ResultResult = require("useMainTabsPanelsGesture")(obj4);
+  let prop;
+  if (tmp38) {
+    prop = tmp2(12314).APP_CHANNEL_ZOOM_OPEN_CONFIG;
+  }
+  obj4.openAnimationConfig = prop;
+  let prop1;
+  if (tmp38) {
+    prop1 = tmp2(12314).APP_CHANNEL_ZOOM_CLOSE_CONFIG;
+  }
+  obj4.closeAnimationConfig = prop1;
+  const tmp5ResultResult = useMainTabsPanelsGestureDefault(obj4);
   panelGestureContext = tmp5ResultResult.panelGestureContext;
   translateX = tmp5ResultResult.translateX;
   movePanel = tmp5ResultResult.movePanel;
   maxWidth = tmp5ResultResult.maxWidth;
   isDraggingRef = tmp5ResultResult.isDraggingRef;
-  const items6 = [tmp29, drawerWidth];
+  const items6 = [tmp30, drawerWidth];
   ({ gesture, isDragging } = tmp5ResultResult);
   const effect3 = obj3.useEffect(() => {
     logger.log("Chat Layout Changed", { isNavigatorPanelsBesideChannelList, drawerWidth });
   }, items6);
-  const items7 = [panelGestureContext, tmp29];
+  const items7 = [panelGestureContext, tmp30];
   obj5 = { handleExit, maxWidth, movePanel, screens: arr2, firstScreen: first2 };
   const memo = obj3.useMemo(() => {
     const obj = {};
@@ -307,7 +335,7 @@ export default noop.memo(function MainTabsNavigatorPanel(showHeaderGradient) {
   const items8 = [type2, translateX, isDraggingRef];
   const effect5 = obj3.useEffect(() => {
     if (!isDraggingRef.current) {
-      current = ref4.current;
+      current = ref3.current;
       ({ maxWidth, movePanel } = current);
       let type;
       ({ handleExit, screens } = current);
@@ -322,10 +350,10 @@ export default noop.memo(function MainTabsNavigatorPanel(showHeaderGradient) {
         }
         const result = translateX.set(num4);
         closure_6(tmp6);
-        closure_7(tmp6);
+        _undefined4(tmp6);
       } else if (tmp6) {
-        if (ref3.current) {
-          ref3.current = false;
+        if (ref2.current) {
+          ref2.current = false;
           if (translateX.get() === maxWidth) {
             handleExit();
           }
@@ -338,13 +366,13 @@ export default noop.memo(function MainTabsNavigatorPanel(showHeaderGradient) {
       }
     }
   }, items8);
-  let channelId;
+  let channelId1;
   if (first2 != null) {
-    channelId = first2.channelId;
+    channelId1 = first2.channelId;
   }
-  const items9 = [channelId];
+  const items9 = [channelId1];
   const effect6 = obj3.useEffect(() => {
-    const firstScreen = ref4.current.firstScreen;
+    const firstScreen = ref3.current.firstScreen;
     let type;
     if (firstScreen != null) {
       type = firstScreen.type;
@@ -357,26 +385,26 @@ export default noop.memo(function MainTabsNavigatorPanel(showHeaderGradient) {
       ChannelActionCreatorsDefault.preload(guildId, firstScreen.channelId);
     }
   }, items9);
-  const items10 = [movePanel, tmp34];
+  const items10 = [movePanel, tmp35];
   callback4 = obj3.useCallback(() => {
     if (closure_13) {
       movePanel(true, false, 0, false);
     }
   }, items10);
-  const items11 = [callback4, first1, isChatLockedOpen, tmp29];
-  if (tmp29) {
+  const items11 = [callback4, first1, isChatLockedOpen, tmp30];
+  if (tmp30) {
     if (isChatLockedOpen) {
-      let tmp51 = arr2.length <= 1;
+      let tmp57 = arr2.length <= 1;
     }
-    let first5 = first1;
+    let tmp58 = first1;
     if (!first1) {
-      let tmp53 = isChatBesideChannelList;
+      let tmp59 = isChatBesideChannelList;
       if (isChatBesideChannelList) {
-        tmp53 = isChatLockedOpen;
+        tmp59 = isChatLockedOpen;
       }
-      first5 = tmp53;
+      tmp58 = tmp59;
     }
-    const items12 = [isChatLockedOpen, tmp29, maxWidth, translateX];
+    const items12 = [isChatLockedOpen, tmp30, maxWidth, translateX];
     const memo1 = obj3.useMemo(() => {
       let tmp = null;
       if (c11) {
@@ -389,44 +417,81 @@ export default noop.memo(function MainTabsNavigatorPanel(showHeaderGradient) {
     if (translateX.get() > 0) {
       num3 = -1;
     }
-    const sharedValue = tmp2(tmp3[24]).useSharedValue(num3);
-    const tmp2Result5 = tmp2(tmp3[24]);
-    const items13 = [translateX, translateX, sharedValue];
+    const sharedValue = tmp2(1662).useSharedValue(num3);
+    const tmp2Result7 = tmp2(1662);
+    const items13 = [translateX, translateX, sharedValue, tmp38, maxWidth, tmp2(1662).interpolate, tmp2(1662).Extrapolation.CLAMP];
     _require = undefined;
     importDefault = undefined;
-    [tmp58, tmp59, tmp60] = items13;
+    dependencyMap = undefined;
+    _slicedToArray = undefined;
+    noop = undefined;
+    c5 = undefined;
+    [tmp64, tmp65, tmp66, tmp67, tmp68, tmp69, tmp70] = items13;
     class MainTabsNavigatorPanelTsx1 {
       constructor() {
-        opacity = 0;
-        if (closure_0.get() > 0) {
-          tmp = closure_1;
-          num2 = 1;
-          opacity = 0;
-          if (closure_1.get() < 1) {
-            opacity = 1;
-          }
+        value = closure_0.get();
+        tmp2 = value > 0;
+        if (tmp2) {
+          tmp3 = closure_1;
+          num = 1;
+          tmp2 = closure_1.get() < 1;
         }
-        return { opacity };
+        if (closure_2) {
+          num3 = 1;
+          num4 = 1;
+          if (closure_3 > 0) {
+            tmp5 = globalThis;
+            _Math = Math;
+            _Math2 = Math;
+            num4 = Math.max(0, Math.min(1, 1 - value / tmp4));
+          }
+          num5 = 0;
+          if (tmp2) {
+            num5 = 1;
+          }
+          obj1 = { opacity: null, transform: null };
+          obj1.opacity = num5;
+          obj4 = { scale: null };
+          tmp6 = closure_4;
+          tmp7 = closure_5;
+          tmp8 = num4;
+          obj4.scale = closure_4(num4, [0, 1], [1, 0.94], closure_5);
+          items = [];
+          items[0] = obj4;
+          obj1.transform = items;
+          return obj1;
+        } else {
+          num2 = 0;
+          if (tmp2) {
+            num2 = 1;
+          }
+          obj = { opacity: null, transform: null };
+          obj.opacity = num2;
+          items1 = [];
+          items1[0] = { scale: 1 };
+          obj.transform = items1;
+          return obj;
+        }
       }
     }
-    const items14 = [tmp59, tmp60];
+    const items14 = [tmp65, tmp66, tmp67, tmp68, tmp69, tmp70];
     MainTabsNavigatorPanelTsx1.__closure = items14;
-    MainTabsNavigatorPanelTsx1.__workletHash = 9133325578128;
-    MainTabsNavigatorPanelTsx1.__initData = tmp58;
-    const animatedStyle = tmp2(tmp3[24]).useAnimatedStyle(MainTabsNavigatorPanelTsx1);
-    const tmp2Result6 = tmp2(tmp3[24]);
-    const tmp62 = tmp5(tmp3[25])("channel_list_scrim");
-    const isCustomThemeActive = tmp2(tmp3[26]).useIsCustomThemeActive();
+    MainTabsNavigatorPanelTsx1.__workletHash = 4121294398312;
+    MainTabsNavigatorPanelTsx1.__initData = tmp64;
+    const animatedStyle = tmp2(1662).useAnimatedStyle(MainTabsNavigatorPanelTsx1);
+    const tmp2Result8 = tmp2(1662);
+    const tmp72 = tmp5(7053)("channel_list_scrim");
+    const isCustomThemeActive = tmp2(9301).useIsCustomThemeActive();
     const obj6 = { value: memo, children: null };
-    const tmp2Result7 = tmp2(tmp3[26]);
-    let tmp66Result = null;
-    if (tmp2Result8.isJankScreenReportingEnabled()) {
+    const tmp2Result9 = tmp2(9301);
+    let tmp76Result = null;
+    if (tmp2Result10.isJankScreenReportingEnabled()) {
       const obj7 = { translateX, maxWidth, channelId: null, showCreateThread: null };
-      let channelId1;
+      let channelId2;
       if (first2 != null) {
-        channelId1 = first2.channelId;
+        channelId2 = first2.channelId;
       }
-      obj7.channelId = channelId1;
+      obj7.channelId = channelId2;
       let flag2;
       if (first2 != null) {
         flag2 = first2.showCreateThread;
@@ -435,10 +500,10 @@ export default noop.memo(function MainTabsNavigatorPanel(showHeaderGradient) {
         flag2 = false;
       }
       obj7.showCreateThread = flag2;
-      tmp66Result = c11(tmp5(tmp3[29]), obj7);
-      const tmp5Result4 = tmp5(tmp3[29]);
+      tmp76Result = c11(tmp5(18846), obj7);
+      const tmp5Result4 = tmp5(18846);
     }
-    const items15 = [tmp66Result, ];
+    const items15 = [tmp76Result, ];
     const obj8 = { gesture, children: null };
     const items16 = [tmp.container, ];
     let containerBackground = !isCustomThemeActive;
@@ -452,82 +517,92 @@ export default noop.memo(function MainTabsNavigatorPanel(showHeaderGradient) {
     const obj11 = { style: null, accessibilityElementsHidden: null, importantForAccessibility: null, children: null };
     const items17 = [tmp.tabsContainer, animatedStyle];
     obj11.style = items17;
-    obj11.accessibilityElementsHidden = !tmp51;
+    obj11.accessibilityElementsHidden = !tmp57;
     obj11.importantForAccessibility = "no-hide-descendants";
-    const items18 = [c11(tmp5(tmp3[32]), {}), ];
-    let tmp69Result;
-    if (tmp62) {
-      const obj12 = { translateX, maxWidth };
-      tmp69Result = tmp69(tmp2(tmp3[33]).MainTabsContentScrim, obj12);
+    const items18 = [c11(tmp5(18854), {}), ];
+    let tmp79Result;
+    if (tmp72) {
+      if (!tmp38) {
+        const obj12 = { translateX, maxWidth };
+        tmp79Result = tmp79(tmp2(19539).MainTabsContentScrim, obj12);
+      }
     }
-    items18[1] = tmp69Result;
+    items18[1] = tmp79Result;
     obj11.children = items18;
-    const items19 = [ref3(tmp5(tmp3[24]).View, obj11), , , , ];
-    let tmp69Result3 = null;
+    const items19 = [ref2(tmp5(1662).View, obj11), , , , ];
+    let tmp79Result3 = null;
     if (flag) {
-      tmp69Result3 = tmp69(tmp5(tmp3[34]), {});
+      tmp79Result3 = tmp79(tmp5(19540), {});
     }
-    items19[1] = tmp69Result3;
+    items19[1] = tmp79Result3;
     if (arr2.length > 0) {
-      const obj13 = { screens: arr2, screenStackActive: first5, screenStackVisible: null, navigationTTIStackVisible: null, translateX: null, isDragging: null, maxWidth: null, highestFullyRenderedScreenIndex: null, shouldFreeze: null, focusChatPressableComponent: null, firstScreenWidth: null, firstScreenFrame: null };
-      let tmp76 = first5;
-      if (!first5) {
-        tmp76 = tmp29;
+      const obj13 = { screens: arr2, screenStackActive: tmp58, screenStackVisible: null, navigationTTIStackVisible: null, translateX: null, isDragging: null, maxWidth: null, highestFullyRenderedScreenIndex: null, shouldFreeze: null, focusChatPressableComponent: null, firstScreenWidth: null, firstScreenFrame: null, useFirstScreenZoomTransition: null };
+      let tmp86 = tmp58;
+      if (!tmp58) {
+        let tmp87 = tmp38;
+        if (tmp38) {
+          tmp87 = tmp18;
+        }
+        tmp86 = tmp87;
       }
-      obj13.screenStackVisible = tmp76;
-      if (!first5) {
-        first5 = tmp17[0];
+      if (!tmp86) {
+        tmp86 = tmp30;
       }
-      obj13.navigationTTIStackVisible = first5;
+      obj13.screenStackVisible = tmp86;
+      if (!tmp58) {
+        tmp58 = tmp18;
+      }
+      obj13.navigationTTIStackVisible = tmp58;
       obj13.translateX = translateX;
       obj13.isDragging = isDragging;
       obj13.maxWidth = maxWidth;
       obj13.highestFullyRenderedScreenIndex = sharedValue;
-      obj13.shouldFreeze = !tmp29;
-      obj13.focusChatPressableComponent = tmp50;
-      let tmp77;
-      if (tmp29) {
+      obj13.shouldFreeze = !tmp30;
+      obj13.focusChatPressableComponent = tmp56;
+      let tmp88;
+      if (tmp30) {
         if (isChatLockedOpen) {
-          tmp77 = tmp8;
+          tmp88 = tmp8;
         }
       }
-      obj13.firstScreenWidth = tmp77;
+      obj13.firstScreenWidth = tmp88;
       obj13.firstScreenFrame = memo1;
-      let tmp69Result4 = tmp69(tmp5(tmp3[35]), obj13);
-      const tmp5Result5 = tmp5(tmp3[35]);
+      obj13.useFirstScreenZoomTransition = tmp38;
+      let tmp79Result4 = tmp79(tmp5(19541), obj13);
+      const tmp5Result5 = tmp5(19541);
     } else {
-      tmp69Result4 = null;
-      if (tmp29) {
-        tmp69Result4 = null;
+      tmp79Result4 = null;
+      if (tmp30) {
+        tmp79Result4 = null;
         if (isChatLockedOpen) {
-          const obj14 = { children: tmp69(tmp5(tmp3[36]), {}) };
-          tmp69Result4 = tmp69(tmp2(tmp3[18]).BackgroundChatPortal, obj14);
+          const obj14 = { children: tmp79(tmp5(20141), {}) };
+          tmp79Result4 = tmp79(tmp2(18840).BackgroundChatPortal, obj14);
         }
       }
     }
-    items19[2] = tmp69Result4;
-    items19[3] = c11(tmp5(tmp3[37]), { placement: "main-tabs" });
+    items19[2] = tmp79Result4;
+    items19[3] = c11(tmp5(19325), { placement: "main-tabs" });
     const obj15 = { placement: "main-tabs", isChannelOpen: first1, activeChannelId: null };
-    let tmp79;
-    tmp2Result8 = tmp2(tmp3[28]);
-    const tmp70 = first1;
-    const tmp71 = !tmp51;
+    let tmp90;
+    tmp2Result10 = tmp2(18845);
+    const tmp80 = c5;
+    const tmp81 = !tmp57;
     if (first1) {
-      let channelId2;
+      let channelId3;
       if (arr2[arr2.length - 1] != null) {
-        channelId2 = tmp80.channelId;
+        channelId3 = tmp91.channelId;
       }
-      tmp79 = channelId2;
+      tmp90 = channelId3;
     }
-    obj15.activeChannelId = tmp79;
-    items19[4] = c11(tmp5(tmp3[38]), obj15);
+    obj15.activeChannelId = tmp90;
+    items19[4] = c11(tmp5(12283), obj15);
     obj10.children = items19;
-    obj9.children = ref3(tmp2(tmp3[31]).SidebarCoachmarkOverlay, obj10);
-    obj8.children = c11(tmp70, obj9);
-    items15[1] = c11(tmp2(tmp3[30]).GestureDetector, obj8);
+    obj9.children = ref2(tmp2(18853).SidebarCoachmarkOverlay, obj10);
+    obj8.children = c11(tmp80, obj9);
+    items15[1] = c11(tmp2(7190).GestureDetector, obj8);
     obj6.children = items15;
-    return ref3(tmp5(tmp3[27]).Provider, obj6);
+    return ref2(tmp5(12282).Provider, obj6);
   }
-  tmp51 = !first1;
-  const tmp5Result = require("useMainTabsPanelsGesture");
+  tmp57 = !first1;
+  const tmp5Result = useMainTabsPanelsGestureDefault;
 });

@@ -1,6 +1,6 @@
-// === Module 14871: ChannelCallModalManager ===
+// === Module 14952: ChannelCallModalManager ===
 
-// Module 14871 (ChannelCallModalManager)
+// Module 14952 (ChannelCallModalManager)
 import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 9324 */;
 import UserStore from "UserStore" /* 1392 */;
 import VoiceStateStore from "VoiceStateStore" /* 5591 */;

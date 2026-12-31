@@ -1,12 +1,12 @@
-// === Module 19498: useReplyActions ===
+// === Module 19517: useReplyActions ===
 
-// Module 19498 (useReplyActions)
+// Module 19517 (useReplyActions)
 import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
 import MessageReactionsTypes from "MessageReactionsTypes" /* 8630 */;
 import ContentInventoryEntryType from "ContentInventoryEntryType" /* 8880 */;
 import ICYMIActionCreatorsDefault from "ICYMIActionCreators" /* 9187 */;
-import openEmojiPickerActionSheet from "openEmojiPickerActionSheet" /* 11996 */;
+import openEmojiPickerActionSheet from "openEmojiPickerActionSheet" /* 12113 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
@@ -229,7 +229,7 @@ export function useReplyActions(content) {
         const obj3 = { itemId: user.id, itemType: str, actionParameters: { actionGestureType: "press", actionTargetElement: "item_container", actionIntentType: "open", actionDestinationType: null } };
         ICYMIActionCreatorsDefault.feedItemActioned(obj3);
         const obj5 = { content: user, author: tmp, sendMessage, onPressEmoji: callback1 };
-        ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(19499, dependencyMap.paths), "ReactActionSheet", obj5);
+        ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(19518, dependencyMap.paths), "ReactActionSheet", obj5);
       }
     }, items6);
     obj2.openEmojiPicker = callback2;

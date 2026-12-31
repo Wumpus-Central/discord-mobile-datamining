@@ -1,6 +1,6 @@
-// === Module 11075: conjureLiveReloadConnection ===
+// === Module 11077: conjureLiveReloadConnection ===
 
-// Module 11075 (conjureLiveReloadConnection)
+// Module 11077 (conjureLiveReloadConnection)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import conjureProjectSockets from "conjureProjectSockets" /* 8001 */;
 import size from "module_2" /* 2 */;

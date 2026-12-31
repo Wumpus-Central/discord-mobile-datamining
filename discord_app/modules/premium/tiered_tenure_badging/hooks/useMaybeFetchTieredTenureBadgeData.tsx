@@ -1,6 +1,6 @@
-// === Module 14595: useMaybeFetchTieredTenureBadgeData ===
+// === Module 14676: useMaybeFetchTieredTenureBadgeData ===
 
-// Module 14595 (useMaybeFetchTieredTenureBadgeData)
+// Module 14676 (useMaybeFetchTieredTenureBadgeData)
 import useMountEffectDefault from "useMountEffect" /* 5935 */;
 import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8995 */;
 import UserStore from "UserStore" /* 1392 */;

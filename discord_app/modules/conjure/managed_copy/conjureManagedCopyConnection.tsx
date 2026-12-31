@@ -1,6 +1,6 @@
-// === Module 11174: conjureManagedCopyConnection ===
+// === Module 11176: conjureManagedCopyConnection ===
 
-// Module 11174 (conjureManagedCopyConnection)
+// Module 11176 (conjureManagedCopyConnection)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import conjureProjectSockets from "conjureProjectSockets" /* 8001 */;
 import ConjureManagedCopyStore from "ConjureManagedCopyStore" /* 8061 */;

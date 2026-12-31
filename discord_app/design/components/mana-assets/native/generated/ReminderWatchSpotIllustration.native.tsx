@@ -1,10 +1,10 @@
-// === Module 12079: ReminderWatchSpotIllustration ===
+// === Module 12194: ReminderWatchSpotIllustration ===
 
-// Module 12079 (ReminderWatchSpotIllustration)
+// Module 12194 (ReminderWatchSpotIllustration)
 import assetHelpers from "assetHelpers" /* 7123 */;
-import _modDef12080 from "module_12080" /* 12080 */;
-import _modDef12081 from "module_12081" /* 12081 */;
-import _modDef12082 from "module_12082" /* 12082 */;
+import _modDef12195 from "module_12195" /* 12195 */;
+import _modDef12196 from "module_12196" /* 12196 */;
+import _modDef12197 from "module_12197" /* 12197 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -39,11 +39,11 @@ class ReminderWatchSpotIllustration {
   }
 }
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef12080 }, 3: null };
-let obj2 = { uri: _modDef12080 };
-obj[2] = { uri: _modDef12081 };
-const obj3 = { uri: _modDef12081 };
-obj[3] = { uri: _modDef12082 };
+let obj = { 1: null, 2: { uri: _modDef12195 }, 3: null };
+let obj2 = { uri: _modDef12195 };
+obj[2] = { uri: _modDef12196 };
+const obj3 = { uri: _modDef12196 };
+obj[3] = { uri: _modDef12197 };
 ReminderWatchSpotIllustration.asset = { kind: "illustration", width: 288, height: 192 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/ReminderWatchSpotIllustration.native.tsx");

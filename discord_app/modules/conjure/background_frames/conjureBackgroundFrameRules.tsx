@@ -1,15 +1,15 @@
-// === Module 12184: conjureBackgroundFrameRules ===
+// === Module 12298: conjureBackgroundFrameRules ===
 
-// Module 12184 (conjureBackgroundFrameRules)
+// Module 12298 (conjureBackgroundFrameRules)
 import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5581 */;
 import conjurePreviewSurface from "conjurePreviewSurface" /* 8009 */;
-import validateConjureAppFrame from "validateConjureAppFrame" /* 12177 */;
-import frameRunsInBackgroundDefault from "frameRunsInBackground" /* 12185 */;
+import validateConjureAppFrame from "validateConjureAppFrame" /* 12291 */;
+import frameRunsInBackgroundDefault from "frameRunsInBackground" /* 12299 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5249 */;
 import FramesStore from "FramesStore" /* 5579 */;
 import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1196 */;
-import VoiceChannelAppStore from "VoiceChannelAppStore" /* 12174 */;
-import ConjureBuilderPreviewStore from "ConjureBuilderPreviewStore" /* 12175 */;
+import VoiceChannelAppStore from "VoiceChannelAppStore" /* 12288 */;
+import ConjureBuilderPreviewStore from "ConjureBuilderPreviewStore" /* 12289 */;
 
 require = fn;
 const FrameIntent = fn(5580).FrameIntent;

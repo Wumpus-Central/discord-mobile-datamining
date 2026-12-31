@@ -1,6 +1,6 @@
-// === Module 19589: ConjureStandaloneScreen ===
+// === Module 19608: ConjureStandaloneScreen ===
 
-// Module 19589 (ConjureStandaloneScreen)
+// Module 19608 (ConjureStandaloneScreen)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import Link from "Link" /* 1510 */;
@@ -9,12 +9,12 @@ import ConjureActivity from "ConjureActivity" /* 5555 */;
 import NavigatorHeader from "NavigatorHeader" /* 7051 */;
 import ConjureActionCreators from "ConjureActionCreators" /* 7989 */;
 import PressableNavigatorBackIcon from "PressableNavigatorBackIcon" /* 9285 */;
-import ConjureChatSceneDefault from "ConjureChatScene" /* 19590 */;
-import conjureStandaloneScenes from "conjureStandaloneScenes" /* 19600 */;
-import ConjureHomeLandingDefault from "ConjureHomeLanding" /* 19904 */;
-import ConjureProjectListDefault from "ConjureProjectList" /* 19923 */;
-import ConjureAddToServerSceneDefault from "ConjureAddToServerScene" /* 19933 */;
-import ConjureDebugSceneDefault from "ConjureDebugScene" /* 19934 */;
+import ConjureChatSceneDefault from "ConjureChatScene" /* 19609 */;
+import conjureStandaloneScenes from "conjureStandaloneScenes" /* 19619 */;
+import ConjureHomeLandingDefault from "ConjureHomeLanding" /* 19917 */;
+import ConjureProjectListDefault from "ConjureProjectList" /* 19936 */;
+import ConjureAddToServerSceneDefault from "ConjureAddToServerScene" /* 19945 */;
+import ConjureDebugSceneDefault from "ConjureDebugScene" /* 19946 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
@@ -43,7 +43,7 @@ function GlobalChatScene(projectId) {
     }
     return result;
   }, items1);
-  return closure_11(fallbackGuildId(19590), { guildId, projectId, entryPoint, onExit });
+  return closure_11(fallbackGuildId(19609), { guildId, projectId, entryPoint, onExit });
 }
 function RoutedProjectOpener(request) {
   request = request.request;

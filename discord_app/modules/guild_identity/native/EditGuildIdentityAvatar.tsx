@@ -1,6 +1,6 @@
-// === Module 17303: EditGuildIdentityAvatar ===
+// === Module 17324: EditGuildIdentityAvatar ===
 
-// Module 17303 (EditGuildIdentityAvatar)
+// Module 17324 (EditGuildIdentityAvatar)
 import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
 import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 10192 */;

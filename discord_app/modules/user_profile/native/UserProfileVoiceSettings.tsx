@@ -1,13 +1,13 @@
-// === Module 16432: UserProfileVoiceSettings ===
+// === Module 16455: UserProfileVoiceSettings ===
 
-// Module 16432 (UserProfileVoiceSettings)
+// Module 16455 (UserProfileVoiceSettings)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import AudioActionCreatorsDefault from "AudioActionCreators" /* 5753 */;
 import PerceptualVolumeUtils from "PerceptualVolumeUtils" /* 5763 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
 import SecureFramesPlatformUtilsDefault from "SecureFramesPlatformUtils" /* 9548 */;
-import UserProfileAlertUtils from "UserProfileAlertUtils" /* 14160 */;
-import completeStreamVolumeMovedTutorialDefault from "completeStreamVolumeMovedTutorial" /* 16435 */;
+import UserProfileAlertUtils from "UserProfileAlertUtils" /* 14244 */;
+import completeStreamVolumeMovedTutorialDefault from "completeStreamVolumeMovedTutorial" /* 16458 */;
 import noop from "module_19" /* 19 */;
 import SoundboardStore from "SoundboardStore" /* 5594 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5987 */;
@@ -282,7 +282,7 @@ function CurrentUserVoiceSettings(channel) {
     if (stateFromStores) {
       let MicrophoneIcon = tmp2(9521).MicrophoneSlashIcon;
     } else {
-      MicrophoneIcon = tmp2(13230).MicrophoneIcon;
+      MicrophoneIcon = tmp2(13333).MicrophoneIcon;
     }
     const obj6 = { children: null };
     obj5.icon = MicrophoneIcon;

@@ -1,8 +1,8 @@
-// === Module 20908: MessageRemindersNotificationManager ===
+// === Module 20915: MessageRemindersNotificationManager ===
 
-// Module 20908 (MessageRemindersNotificationManager)
+// Module 20915 (MessageRemindersNotificationManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import SavedMessagesStore from "SavedMessagesStore" /* 12057 */;
+import SavedMessagesStore from "SavedMessagesStore" /* 12174 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7786 */;
 
 function scheduleNextNotification() {

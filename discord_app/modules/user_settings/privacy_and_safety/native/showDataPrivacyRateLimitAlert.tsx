@@ -1,6 +1,6 @@
-// === Module 17491: showDataPrivacyRateLimitAlert ===
+// === Module 17512: showDataPrivacyRateLimitAlert ===
 
-// Module 17491 (showDataPrivacyRateLimitAlert)
+// Module 17512 (showDataPrivacyRateLimitAlert)
 import util from "util" /* 1114 */;
 import AlertActionCreatorsDefault from "AlertActionCreators" /* 5833 */;
 import size from "module_2" /* 2 */;

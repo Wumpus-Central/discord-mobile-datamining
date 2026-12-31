@@ -1,6 +1,6 @@
-// === Module 14755: DiceRollExperiment ===
+// === Module 14836: DiceRollExperiment ===
 
-// Module 14755 (DiceRollExperiment)
+// Module 14836 (DiceRollExperiment)
 import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 

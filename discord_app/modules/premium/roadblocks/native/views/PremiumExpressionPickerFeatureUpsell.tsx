@@ -1,10 +1,10 @@
-// === Module 11610: PremiumExpressionPickerFeatureUpsell ===
+// === Module 11775: PremiumExpressionPickerFeatureUpsell ===
 
-// Module 11610 (PremiumExpressionPickerFeatureUpsell)
+// Module 11775 (PremiumExpressionPickerFeatureUpsell)
 import nativeDefault from "native" /* 575 */;
 import _mod1662 from "module_1662" /* 1662 */;
 import useKeyboardIsOpenDefault from "useKeyboardIsOpen" /* 7160 */;
-import PremiumFeatureUpsellDefault from "PremiumFeatureUpsell" /* 11611 */;
+import PremiumFeatureUpsellDefault from "PremiumFeatureUpsell" /* 11776 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

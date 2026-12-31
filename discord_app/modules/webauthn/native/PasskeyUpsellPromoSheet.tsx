@@ -1,10 +1,10 @@
-// === Module 18411: PasskeyUpsellPromoSheet ===
+// === Module 18430: PasskeyUpsellPromoSheet ===
 
-// Module 18411 (PasskeyUpsellPromoSheet)
+// Module 18430 (PasskeyUpsellPromoSheet)
 import FastImageDefault from "FastImage" /* 6122 */;
 import NativeCeremoniesDefault from "NativeCeremonies" /* 7496 */;
-import PasskeyUpsellActionCreatorsDefault from "PasskeyUpsellActionCreators" /* 18410 */;
-import PasskeyUpsellManagerDefault from "PasskeyUpsellManager" /* 18413 */;
+import PasskeyUpsellActionCreatorsDefault from "PasskeyUpsellActionCreators" /* 18429 */;
+import PasskeyUpsellManagerDefault from "PasskeyUpsellManager" /* 18432 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -18,7 +18,7 @@ const size = fn(2);
 let result = size.fileFinishedImporting("modules/webauthn/native/PasskeyUpsellPromoSheet.tsx");
 
 export default function PasswordlessUpsellPromoSheet() {
-  let obj = { source: require("module_18412"), style: { height: 190, width: 220, resizeMode: "contain" } };
+  let obj = { source: require("module_18431"), style: { height: 190, width: 220, resizeMode: "contain" } };
   _require = noop.useRef(false);
   let obj2 = { illustration: closure_6(FastImageDefault, obj), title: null, description: null, onDismiss: null, actions: null };
   let intl = require("util").intl;

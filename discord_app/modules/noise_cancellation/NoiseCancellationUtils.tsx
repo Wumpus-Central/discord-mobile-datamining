@@ -1,8 +1,8 @@
-// === Module 14977: NoiseCancellationUtils ===
+// === Module 15058: NoiseCancellationUtils ===
 
-// Module 14977 (NoiseCancellationUtils)
+// Module 15058 (NoiseCancellationUtils)
 import initialize from "initialize" /* 504 */;
-import getEffectiveNoiseCancellationDefault from "getEffectiveNoiseCancellation" /* 14978 */;
+import getEffectiveNoiseCancellationDefault from "getEffectiveNoiseCancellation" /* 15059 */;
 import MediaEngineStore from "MediaEngineStore" /* 2140 */;
 
 require = fn;

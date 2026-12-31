@@ -1,8 +1,8 @@
-// === Module 19650: showConjurePublishSheet ===
+// === Module 19669: showConjurePublishSheet ===
 
-// Module 19650 (showConjurePublishSheet)
-import useConjurePublishAction from "useConjurePublishAction" /* 11086 */;
-import publishConjureChanges from "publishConjureChanges" /* 19645 */;
+// Module 19669 (showConjurePublishSheet)
+import useConjurePublishAction from "useConjurePublishAction" /* 11088 */;
+import publishConjureChanges from "publishConjureChanges" /* 19664 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ConjureManagedCopyStore from "ConjureManagedCopyStore" /* 8061 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
@@ -266,11 +266,3 @@ export default function showConjurePublishSheet() {
 export const CONJURE_PUBLISH_SHEET_KEY = "ConjurePublishSheet";
 export const CONJURE_PUBLISH_CHANGES_SHEET_KEY = "ConjurePublishChangesSheet";
 export const usePublishReviewStatus = obj3;
-export function hasReviewableChanges(conjurePublishChanges) {
-  const changes = conjurePublishChanges.changes;
-  let someResult = conjurePublishChanges.summaryItems.length > 0;
-  if (!someResult) {
-    someResult = changes.some((group) => "cant_add" !== group.group);
-  }
-  return someResult;
-}

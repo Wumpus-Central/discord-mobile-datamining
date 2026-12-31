@@ -1,6 +1,6 @@
-// === Module 16314: isOnXbox ===
+// === Module 16341: isOnXbox ===
 
-// Module 16314 (isOnXbox)
+// Module 16341 (isOnXbox)
 import Constants from "Constants" /* 2153 */;
 import ActivityGamePlatforms from "ActivityGamePlatforms" /* 8110 */;
 import size from "module_2" /* 2 */;

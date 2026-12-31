@@ -1,6 +1,6 @@
-// === Module 18697: useIsAllowGameFriendDMsSettingVisible ===
+// === Module 18716: useIsAllowGameFriendDMsSettingVisible ===
 
-// Module 18697 (useIsAllowGameFriendDMsSettingVisible)
+// Module 18716 (useIsAllowGameFriendDMsSettingVisible)
 import initialize from "initialize" /* 504 */;
 import GameRelationshipStore from "GameRelationshipStore" /* 10017 */;
 

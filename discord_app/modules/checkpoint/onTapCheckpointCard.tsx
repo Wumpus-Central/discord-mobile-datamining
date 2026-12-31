@@ -1,6 +1,6 @@
-// === Module 13202: onTapCheckpointCard ===
+// === Module 13305: onTapCheckpointCard ===
 
-// Module 13202 (onTapCheckpointCard)
+// Module 13305 (onTapCheckpointCard)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 

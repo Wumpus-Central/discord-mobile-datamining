@@ -1,6 +1,6 @@
-// === Module 13042: MessageAttachmentUtils ===
+// === Module 13147: MessageAttachmentUtils ===
 
-// Module 13042 (MessageAttachmentUtils)
+// Module 13147 (MessageAttachmentUtils)
 import util from "util" /* 1114 */;
 import ObscuredMediaUtils from "ObscuredMediaUtils" /* 8845 */;
 import ObscureMediaModels from "ObscureMediaModels" /* 8849 */;

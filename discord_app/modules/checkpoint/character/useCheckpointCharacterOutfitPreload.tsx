@@ -1,6 +1,6 @@
-// === Module 13433: useCheckpointCharacterOutfitPreload ===
+// === Module 13536: useCheckpointCharacterOutfitPreload ===
 
-// Module 13433 (useCheckpointCharacterOutfitPreload)
+// Module 13536 (useCheckpointCharacterOutfitPreload)
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

@@ -1,6 +1,6 @@
-// === Module 17330: UserSettingsChangeUsername ===
+// === Module 17351: UserSettingsChangeUsername ===
 
-// Module 17330 (UserSettingsChangeUsername)
+// Module 17351 (UserSettingsChangeUsername)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import Text_Text from "Text/Text" /* 5926 */;
@@ -13,11 +13,11 @@ require = fn;
 function UsernameStatusMessage(showHint) {
   showHint = showHint.showHint;
   const match = showHint(6179).match(showHint.usernameStatus);
-  let obj = { type: showHint(17331).NameValidationState.ERROR, message: null };
+  let obj = { type: showHint(17352).NameValidationState.ERROR, message: null };
   const P = showHint(6179).P;
   obj.message = P.select();
   const str = showHint(6179);
-  const obj2 = { type: showHint(17331).NameValidationState.AVAILABLE, message: null };
+  const obj2 = { type: showHint(17352).NameValidationState.AVAILABLE, message: null };
   const P2 = showHint(6179).P;
   obj2.message = P2.select();
   const withResult = match.with(obj, (children) => closure_1_11(showHint(5926).Text, { variant: "body-xs/medium", color: "text-feedback-critical", children }));

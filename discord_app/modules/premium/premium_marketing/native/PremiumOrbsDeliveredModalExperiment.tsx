@@ -1,6 +1,6 @@
-// === Module 15813: PremiumOrbsDeliveredModalExperiment ===
+// === Module 15840: PremiumOrbsDeliveredModalExperiment ===
 
-// Module 15813 (PremiumOrbsDeliveredModalExperiment)
+// Module 15840 (PremiumOrbsDeliveredModalExperiment)
 import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 

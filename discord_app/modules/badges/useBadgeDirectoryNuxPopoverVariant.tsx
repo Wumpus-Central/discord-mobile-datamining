@@ -1,8 +1,8 @@
-// === Module 16456: useBadgeDirectoryNuxPopoverVariant ===
+// === Module 16479: useBadgeDirectoryNuxPopoverVariant ===
 
-// Module 16456 (useBadgeDirectoryNuxPopoverVariant)
+// Module 16479 (useBadgeDirectoryNuxPopoverVariant)
 import BadgeDirectoryActionCreators from "BadgeDirectoryActionCreators" /* 9100 */;
-import BadgeDirectoryNuxGraphicUtils from "BadgeDirectoryNuxGraphicUtils" /* 16457 */;
+import BadgeDirectoryNuxGraphicUtils from "BadgeDirectoryNuxGraphicUtils" /* 16480 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import BadgeDirectoryStore from "BadgeDirectoryStore" /* 9095 */;

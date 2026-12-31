@@ -1,6 +1,6 @@
-// === Module 15691: conjureBrowserSessionsConnection ===
+// === Module 15718: conjureBrowserSessionsConnection ===
 
-// Module 15691 (conjureBrowserSessionsConnection)
+// Module 15718 (conjureBrowserSessionsConnection)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import conjureProjectSockets from "conjureProjectSockets" /* 8001 */;
 import size from "module_2" /* 2 */;

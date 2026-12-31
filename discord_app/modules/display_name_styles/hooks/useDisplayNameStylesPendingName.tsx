@@ -1,6 +1,6 @@
-// === Module 17277: useDisplayNameStylesPendingName ===
+// === Module 17298: useDisplayNameStylesPendingName ===
 
-// Module 17277 (useDisplayNameStylesPendingName)
+// Module 17298 (useDisplayNameStylesPendingName)
 import UserUtilsDefault from "UserUtils" /* 5599 */;
 import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8899 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;

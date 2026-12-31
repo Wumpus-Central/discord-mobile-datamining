@@ -1,6 +1,6 @@
-// === Module 17012: validateOpenInviteDialog ===
+// === Module 17033: validateOpenInviteDialog ===
 
-// Module 17012 (validateOpenInviteDialog)
+// Module 17033 (validateOpenInviteDialog)
 import EmbeddedAppTypes from "EmbeddedAppTypes" /* 5587 */;
 import getChannelIdForEmbeddedSurfaceDefault from "getChannelIdForEmbeddedSurface" /* 5588 */;
 import isPostMessageSocketDefault from "isPostMessageSocket" /* 7959 */;
@@ -48,7 +48,7 @@ export function validateOpenInviteDialog(socket) {
           throw tmpResult3;
         } else {
           if (tmp12Result.canViewInviteModal(PermissionStore, guild, channel1)) {
-            const obj5 = { frameId: "isArray", channel: channel1, guild };
+            const obj5 = { frameId: "DARK", channel: channel1, guild };
             return obj5;
           } else {
             const obj6 = { errorCode: RPCErrors.INVALID_PERMISSIONS };

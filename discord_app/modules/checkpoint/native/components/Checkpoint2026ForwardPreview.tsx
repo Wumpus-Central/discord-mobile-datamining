@@ -1,18 +1,18 @@
-// === Module 15316: Checkpoint2026ForwardPreview ===
+// === Module 15342: Checkpoint2026ForwardPreview ===
 
-// Module 15316 (Checkpoint2026ForwardPreview)
+// Module 15342 (Checkpoint2026ForwardPreview)
 import jsxProd from "jsxProd" /* 21 */;
 import CheckpointCardColors from "CheckpointCardColors" /* 6364 */;
 import CheckpointExperiments from "CheckpointExperiments" /* 6711 */;
-import useCheckpointCharacterImagesDefault from "useCheckpointCharacterImages" /* 13224 */;
-import ExperimentalCheckpointIcon from "ExperimentalCheckpointIcon" /* 15317 */;
+import useCheckpointCharacterImagesDefault from "useCheckpointCharacterImages" /* 13327 */;
+import ExperimentalCheckpointIcon from "ExperimentalCheckpointIcon" /* 15343 */;
 import get_ActivityIndicator from "module_17" /* 17 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 
 const nativeDefault = tmp4(575);
 const _modDef1662 = tmp4(1662);
-const CheckpointCharacterCompositeDefault = tmp4(13221);
+const CheckpointCharacterCompositeDefault = tmp4(13324);
 ({ StyleSheet: c3, View: closure_4 } = get_ActivityIndicator);
 const jsx = jsxProd.jsx;
 let obj = { preview: { width: 56, height: 56, alignItems: "center", justifyContent: "center" }, layer: null };

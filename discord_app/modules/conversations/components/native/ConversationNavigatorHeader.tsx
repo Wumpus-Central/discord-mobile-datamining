@@ -1,13 +1,13 @@
-// === Module 12589: ConversationNavigatorHeader ===
+// === Module 12705: ConversationNavigatorHeader ===
 
-// Module 12589 (ConversationNavigatorHeader)
+// Module 12705 (ConversationNavigatorHeader)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import utils_PlatformUtils from "utils/PlatformUtils" /* 1363 */;
 import useToken from "useToken" /* 5917 */;
 import useChannelNameDefault from "useChannelName" /* 6023 */;
 import HeaderShared from "HeaderShared" /* 9283 */;
-import ConversationNavigatorMoreMenuDefault from "ConversationNavigatorMoreMenu" /* 12590 */;
+import ConversationNavigatorMoreMenuDefault from "ConversationNavigatorMoreMenu" /* 12706 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 

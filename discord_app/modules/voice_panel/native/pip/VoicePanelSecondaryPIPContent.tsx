@@ -1,8 +1,8 @@
-// === Module 20625: VoicePanelSecondaryPIPContent ===
+// === Module 20632: VoicePanelSecondaryPIPContent ===
 
-// Module 20625 (VoicePanelSecondaryPIPContent)
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 12135 */;
-import roundToNearestPixelDefault from "roundToNearestPixel" /* 13636 */;
+// Module 20632 (VoicePanelSecondaryPIPContent)
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 12250 */;
+import roundToNearestPixelDefault from "roundToNearestPixel" /* 13731 */;
 import noop from "module_19" /* 19 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5249 */;
 import FramesStore from "FramesStore" /* 5579 */;
@@ -11,15 +11,15 @@ import ChannelStore from "ChannelStore" /* 5250 */;
 const require = globalThis.__r;
 
 const _modDef1662 = tmp(1662);
-const isVoiceEmbeddedActivityDefault = tmp(11253);
-const FrameRenderTargetDefault = tmp(12946);
-const EmbeddedActivityViewDefault = tmp(14822);
-const getActivityContainerPIPStylesSpecDefault = tmp(20488);
+const isVoiceEmbeddedActivityDefault = tmp(11255);
+const FrameRenderTargetDefault = tmp(13057);
+const EmbeddedActivityViewDefault = tmp(14903);
+const getActivityContainerPIPStylesSpecDefault = tmp(20495);
 const require = fn;
 const ActivityPanelModes = fn(5582).ActivityPanelModes;
 const FramesConstants = fn(5580);
 ({ asLaunched: closure_8, FrameLayoutModes: closure_9, getPipOrientationLockStateForFrame: closure_10 } = FramesConstants);
-const ActivityLayoutMode = fn(11217).ActivityLayoutMode;
+const ActivityLayoutMode = fn(11219).ActivityLayoutMode;
 const jsx = fn(21).jsx;
 const createStyles = fn(5398);
 let closure_13 = createStyles.createStyles({ activityContainer: { flex: 1 }, wrapper: { position: "absolute", left: "50%", top: "50%" } });

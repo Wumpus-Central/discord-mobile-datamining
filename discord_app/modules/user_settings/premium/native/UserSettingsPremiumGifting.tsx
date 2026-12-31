@@ -1,6 +1,6 @@
-// === Module 14717: UserSettingsPremiumGifting ===
+// === Module 14798: UserSettingsPremiumGifting ===
 
-// Module 14717 (UserSettingsPremiumGifting)
+// Module 14798 (UserSettingsPremiumGifting)
 import applyDefault from "apply" /* 12 */;
 import nativeDefault from "native" /* 575 */;
 import GiftCodeUtils from "GiftCodeUtils" /* 6154 */;
@@ -10,9 +10,9 @@ import UserSettingsUtils from "UserSettingsUtils" /* 7531 */;
 import EntitlementActionCreators from "EntitlementActionCreators" /* 8573 */;
 import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10326 */;
 import BillingActionCreatorsDefault from "BillingActionCreators" /* 10459 */;
-import GiftedSubscriptionUtils from "GiftedSubscriptionUtils" /* 14718 */;
-import OutboundPromotionCardDefault from "OutboundPromotionCard" /* 14723 */;
-import EntitlementGiftGroupCardDefault from "EntitlementGiftGroupCard" /* 14733 */;
+import GiftedSubscriptionUtils from "GiftedSubscriptionUtils" /* 14799 */;
+import OutboundPromotionCardDefault from "OutboundPromotionCard" /* 14804 */;
+import EntitlementGiftGroupCardDefault from "EntitlementGiftGroupCard" /* 14814 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import BadgeDirectoryStore from "BadgeDirectoryStore" /* 9095 */;

@@ -1,6 +1,6 @@
-// === Module 13959: VoicePanelDockSlotStore ===
+// === Module 14048: VoicePanelDockSlotStore ===
 
-// Module 13959 (VoicePanelDockSlotStore)
+// Module 14048 (VoicePanelDockSlotStore)
 import noop from "module_19" /* 19 */;
 import RTCConnectionStore from "RTCConnectionStore" /* 5595 */;
 

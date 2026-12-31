@@ -1,6 +1,6 @@
-// === Module 18457: ShopSkipCategoriesFilter ===
+// === Module 18476: ShopSkipCategoriesFilter ===
 
-// Module 18457 (ShopSkipCategoriesFilter)
+// Module 18476 (ShopSkipCategoriesFilter)
 import nativeDefault from "native" /* 575 */;
 import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8521 */;
 import noop from "module_19" /* 19 */;

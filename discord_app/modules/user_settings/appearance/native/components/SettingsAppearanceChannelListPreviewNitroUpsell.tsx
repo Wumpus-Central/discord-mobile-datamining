@@ -1,6 +1,6 @@
-// === Module 18013: SettingsAppearanceChannelListPreviewNitroUpsell ===
+// === Module 18034: SettingsAppearanceChannelListPreviewNitroUpsell ===
 
-// Module 18013 (SettingsAppearanceChannelListPreviewNitroUpsell)
+// Module 18034 (SettingsAppearanceChannelListPreviewNitroUpsell)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import LinearGradientDefault from "LinearGradient" /* 5953 */;

@@ -1,6 +1,6 @@
-// === Module 19090: useIsEligibleForTierTemplateUpsell ===
+// === Module 19109: useIsEligibleForTierTemplateUpsell ===
 
-// Module 19090 (useIsEligibleForTierTemplateUpsell)
+// Module 19109 (useIsEligibleForTierTemplateUpsell)
 import GuildStore from "GuildStore" /* 5262 */;
 
 const require = globalThis.__r;

@@ -20,12 +20,12 @@ import isChangelogChannelDefault from "isChangelogChannel" /* 8158 */;
 import GuildReadStateStore from "GuildReadStateStore" /* 9286 */;
 import isOptInEnabled from "isOptInEnabled" /* 9292 */;
 import DiscordAppStateDefault from "DiscordAppState" /* 10062 */;
-import ThreadNotificationSettings from "ThreadNotificationSettings" /* 11391 */;
-import isChannelFocused from "isChannelFocused" /* 11392 */;
-import OverlaySupported from "OverlaySupported" /* 16579 */;
-import OverlayVisibility from "OverlayVisibility" /* 16580 */;
-import MessageRequestUtils from "MessageRequestUtils" /* 16581 */;
-import visibleInlineChannels from "visibleInlineChannels" /* 16583 */;
+import ThreadNotificationSettings from "ThreadNotificationSettings" /* 11585 */;
+import isChannelFocused from "isChannelFocused" /* 11586 */;
+import OverlaySupported from "OverlaySupported" /* 16600 */;
+import OverlayVisibility from "OverlayVisibility" /* 16601 */;
+import MessageRequestUtils from "MessageRequestUtils" /* 16602 */;
+import visibleInlineChannels from "visibleInlineChannels" /* 16604 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5249 */;
@@ -1939,14 +1939,14 @@ prototype2["_ack"] = function _ack(importDefault, ackMessageId) {
         }
         DispatcherDefault.dispatch({ type: "MESSAGE_ACKED" });
         if (closure_2) {
-          asyncRequireImpl(16582, dependencyMap.paths).then((result) => {
+          asyncRequireImpl(16603, dependencyMap.paths).then((result) => {
             let obj = importDefault;
             if (importDefault == null) {
               obj = {};
             }
             result.default(channelId.channelId, obj);
           });
-          const promise = asyncRequireImpl(16582, dependencyMap.paths);
+          const promise = asyncRequireImpl(16603, dependencyMap.paths);
         }
       }
     });
@@ -3274,7 +3274,7 @@ const readStateStoreClass = new ReadStateStoreClass(DispatcherDefault, {
   },
   CHANNEL_LOCAL_ACK: function handleChannelLocalAck(channelId) {
     value = ReadState.get(channelId.channelId);
-    return value.ack({ messageId: "JSON", local: "JSON", immediate: "formatToPlainString", force: "invalid_app_name", isExplicitUserAction: true, trackAnalytics: "/assets/images/platforms" });
+    return value.ack({ messageId: "JSON", local: "JSON", immediate: "formatToPlainString", force: "xxs", isExplicitUserAction: null, trackAnalytics: false });
   },
   CHANNEL_PINS_ACK: function handleChannelPinsAck(channelId) {
     value = ReadState.get(channelId.channelId);

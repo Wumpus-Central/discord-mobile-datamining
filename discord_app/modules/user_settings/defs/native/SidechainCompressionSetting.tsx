@@ -1,6 +1,6 @@
-// === Module 17963: SidechainCompressionSetting ===
+// === Module 17984: SidechainCompressionSetting ===
 
-// Module 17963 (SidechainCompressionSetting)
+// Module 17984 (SidechainCompressionSetting)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1114 */;
 import AudioActionCreatorsDefault from "AudioActionCreators" /* 5753 */;
@@ -8,7 +8,7 @@ import MediaEngineStore from "MediaEngineStore" /* 2140 */;
 
 require = fn;
 const Features = fn(5603).Features;
-const SettingBuilders = fn(12411);
+const SettingBuilders = fn(12528);
 const toggle = SettingBuilders.createToggle({
   useTitle() {
     const intl = util.intl;

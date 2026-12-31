@@ -1,9 +1,9 @@
-// === Module 12332: usePinotMemberCoachmark ===
+// === Module 12451: usePinotMemberCoachmark ===
 
-// Module 12332 (usePinotMemberCoachmark)
+// Module 12451 (usePinotMemberCoachmark)
 import dismissible_content from "dismissible_content" /* 5234 */;
-import useIsPinotMemberCoachmarkEligible from "useIsPinotMemberCoachmarkEligible" /* 12333 */;
-import PinotMemberNoticeActionCreators from "PinotMemberNoticeActionCreators" /* 12336 */;
+import useIsPinotMemberCoachmarkEligible from "useIsPinotMemberCoachmarkEligible" /* 12452 */;
+import PinotMemberNoticeActionCreators from "PinotMemberNoticeActionCreators" /* 12455 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -12,10 +12,10 @@ const size = fn(2);
 const result = size.fileFinishedImporting("modules/pinot/usePinotMemberCoachmark.tsx");
 
 export function usePinotMemberCoachmark(channel, mobile_member_coachmark) {
-  const isPinotMemberCoachmarkEligible = pinotPromotableChannelId(12333).useIsPinotMemberCoachmarkEligible(channel, mobile_member_coachmark);
-  let obj = pinotPromotableChannelId(12333);
-  pinotPromotableChannelId = pinotPromotableChannelId(12328).usePinotPromotableChannelId(channel, mobile_member_coachmark);
-  const obj2 = pinotPromotableChannelId(12328);
+  const isPinotMemberCoachmarkEligible = pinotPromotableChannelId(12452).useIsPinotMemberCoachmarkEligible(channel, mobile_member_coachmark);
+  let obj = pinotPromotableChannelId(12452);
+  pinotPromotableChannelId = pinotPromotableChannelId(12447).usePinotPromotableChannelId(channel, mobile_member_coachmark);
+  const obj2 = pinotPromotableChannelId(12447);
   if (isPinotMemberCoachmarkEligible) {
     items = [tmp(5234).DismissibleContent.PINOT_MEMBER_COACHMARK];
     let items1 = items;

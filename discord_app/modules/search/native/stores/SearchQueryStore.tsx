@@ -1,12 +1,12 @@
-// === Module 12502: SearchQueryStore ===
+// === Module 12618: SearchQueryStore ===
 
-// Module 12502 (SearchQueryStore)
+// Module 12618 (SearchQueryStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import util from "util" /* 1114 */;
 import useChannelName from "useChannelName" /* 6023 */;
-import SearchUtils from "SearchUtils" /* 12495 */;
-import SearchQueryTagManagerDefault from "SearchQueryTagManager" /* 12503 */;
+import SearchUtils from "SearchUtils" /* 12611 */;
+import SearchQueryTagManagerDefault from "SearchQueryTagManager" /* 12619 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
 import UserStore from "UserStore" /* 1392 */;

@@ -1,6 +1,6 @@
-// === Module 16027: GuildActionSheetUtils ===
+// === Module 16054: GuildActionSheetUtils ===
 
-// Module 16027 (GuildActionSheetUtils)
+// Module 16054 (GuildActionSheetUtils)
 import PermissionStore from "PermissionStore" /* 5330 */;
 
 const require = globalThis.__r;

@@ -1,6 +1,6 @@
-// === Module 13445: CheckpointBackground ===
+// === Module 13548: CheckpointBackground ===
 
-// Module 13445 (CheckpointBackground)
+// Module 13548 (CheckpointBackground)
 import noop from "module_19" /* 19 */;
 
 let closure_3 = fn(6339).CHECKPOINT_BACKGROUND_GRADIENT;
@@ -26,7 +26,7 @@ export default function CheckpointBackground(gradientStartColor) {
   }, items);
   const items1 = [closure_5(gradientStartColor(5953), { colors: memo, start: VerticalGradient.START, end: VerticalGradient.END, style: tmp2.background }), ];
   const obj3 = { source: null, style: null, resizeMode: "cover" };
-  const obj4 = { uri: gradientStartColor(13212) };
+  const obj4 = { uri: gradientStartColor(13315) };
   obj3.source = obj4;
   obj3.style = tmp2.background;
   items1[1] = closure_5(gradientStartColor(6122), obj3);

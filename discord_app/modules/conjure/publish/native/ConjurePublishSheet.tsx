@@ -1,6 +1,6 @@
-// === Module 19651: ConjurePublishSheet ===
+// === Module 19670: ConjurePublishSheet ===
 
-// Module 19651 (ConjurePublishSheet)
+// Module 19670 (ConjurePublishSheet)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
@@ -8,8 +8,8 @@ import _modDef4499 from "module_4499" /* 4499 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
 import GuildIcon from "GuildIcon" /* 6874 */;
 import conjureAppInServer from "conjureAppInServer" /* 8040 */;
-import useConjurePublishActionDefault from "useConjurePublishAction" /* 11086 */;
-import showConjurePublishSheet from "showConjurePublishSheet" /* 19650 */;
+import useConjurePublishActionDefault from "useConjurePublishAction" /* 11088 */;
+import showConjurePublishSheet from "showConjurePublishSheet" /* 19669 */;
 import noop from "module_19" /* 19 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
 import UserProfileStore from "UserProfileStore" /* 8041 */;
@@ -46,9 +46,9 @@ function PublishSheetBody(project) {
     tmp11 = "visible" === transitionState;
   }
   const obj2 = { open: tmp11, close: hidePublishSheet, placesViewsAsFirstPublish: null };
-  const tmpResult = publish(19652);
-  obj2.placesViewsAsFirstPublish = project(12949).conjurePlacesViewsAsFirstPublish(project.install_scope, publish.status, stateFromStores);
-  const tmp6Result = project(12949);
+  const tmpResult = publish(19671);
+  obj2.placesViewsAsFirstPublish = project(13060).conjurePlacesViewsAsFirstPublish(project.install_scope, publish.status, stateFromStores);
+  const tmp6Result = project(13060);
   ({ review, saveError, disabled, handlePublish, onConjureIcon } = tmpResult(project, publish, project.entryPoint, obj2));
   if (saveError == null) {
     saveError = publish.failure;
@@ -82,7 +82,7 @@ function PublishSheetBody(project) {
   obj3.footer = closure_9(View, obj4);
   const obj8 = { variant: "primary", size: "md", text: publish.label, disabled, loading: review.saving, onPress: handlePublish };
   const stringResult = intl.string(NEPcoi);
-  obj3.children = closure_8(View, { style: tmp4Result.content, children: closure_8(publish(19657), { review, onConjureIcon }) });
+  obj3.children = closure_8(View, { style: tmp4Result.content, children: closure_8(publish(19676), { review, onConjureIcon }) });
   return closure_8(project(7877).ActionSheet, obj3);
 }
 function PublishDestination(destination) {

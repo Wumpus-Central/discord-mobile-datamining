@@ -1,6 +1,6 @@
-// === Module 16486: conjureWorkerOrigin ===
+// === Module 16509: conjureWorkerOrigin ===
 
-// Module 16486 (conjureWorkerOrigin)
+// Module 16509 (conjureWorkerOrigin)
 import conjureLocalDev from "conjureLocalDev" /* 8003 */;
 import size from "module_2" /* 2 */;
 

@@ -1,6 +1,6 @@
-// === Module 14473: useGiftingPostPurchaseBadge ===
+// === Module 14554: useGiftingPostPurchaseBadge ===
 
-// Module 14473 (useGiftingPostPurchaseBadge)
+// Module 14554 (useGiftingPostPurchaseBadge)
 import BadgeId from "BadgeId" /* 8980 */;
 import BadgeDirectoryActionCreators from "BadgeDirectoryActionCreators" /* 9100 */;
 import noop from "module_19" /* 19 */;
@@ -8,7 +8,7 @@ import BadgeDirectoryStore from "BadgeDirectoryStore" /* 9095 */;
 
 require = fn;
 let closure_5 = fn(9095).getSingleRequirementThreshold;
-const GiftingBadgeConstants = fn(14443);
+const GiftingBadgeConstants = fn(14525);
 ({ getNextTierForProgress: closure_6, getRemainingGiftsToNextTier: metroImportDefault, getTierForProgress: closure_8 } = GiftingBadgeConstants);
 const TierState = { UNLOCKED: "unlocked", CURRENT: "current", LOCKED: "locked" };
 const size = fn(2);

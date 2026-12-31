@@ -1,6 +1,6 @@
-// === Module 14351: ForumPlatformHooks ===
+// === Module 14434: ForumPlatformHooks ===
 
-// Module 14351 (ForumPlatformHooks)
+// Module 14434 (ForumPlatformHooks)
 import NavigationRouteUtils from "NavigationRouteUtils" /* 5543 */;
 import RootNavigationRef from "RootNavigationRef" /* 5544 */;
 import ForumChannelSeenManagerDefault from "ForumChannelSeenManager" /* 9320 */;

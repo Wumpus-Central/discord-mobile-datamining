@@ -1,6 +1,6 @@
-// === Module 11338: ConjureLandingModelChoices ===
+// === Module 11340: ConjureLandingModelChoices ===
 
-// Module 11338 (ConjureLandingModelChoices)
+// Module 11340 (ConjureLandingModelChoices)
 import size from "module_2" /* 2 */;
 
 let closure_0 = { main: [], subagent: [], thinking: ["low", "medium", "high", "xhigh", "max"] };

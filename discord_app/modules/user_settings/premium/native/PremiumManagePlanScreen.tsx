@@ -1,7 +1,7 @@
-// === Module 17625: PremiumManagePlanScreen ===
+// === Module 17646: PremiumManagePlanScreen ===
 
-// Module 17625 (PremiumManagePlanScreen)
-import PremiumManagePlanDefault from "PremiumManagePlan" /* 14648 */;
+// Module 17646 (PremiumManagePlanScreen)
+import PremiumManagePlanDefault from "PremiumManagePlan" /* 14729 */;
 import noop from "module_19" /* 19 */;
 
 const jsx = fn(21).jsx;

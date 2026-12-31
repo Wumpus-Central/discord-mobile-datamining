@@ -1,10 +1,10 @@
-// === Module 17787: OrbsArcadeGameContextMenu ===
+// === Module 17808: OrbsArcadeGameContextMenu ===
 
-// Module 17787 (OrbsArcadeGameContextMenu)
+// Module 17808 (OrbsArcadeGameContextMenu)
 import util from "util" /* 1114 */;
 import CircleQuestionIcon from "CircleQuestionIcon" /* 10662 */;
-import RefreshIcon from "RefreshIcon" /* 12944 */;
-import OrbsArcadeActionCreators from "OrbsArcadeActionCreators" /* 17752 */;
+import RefreshIcon from "RefreshIcon" /* 13055 */;
+import OrbsArcadeActionCreators from "OrbsArcadeActionCreators" /* 17773 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1392 */;
@@ -55,9 +55,9 @@ export default function OrbsArcadeGameContextMenu(game) {
     obj.label = intl.string(util.t["3AT3DL"]);
     obj.IconComponent = CircleQuestionIcon.CircleQuestionIcon;
     obj.action = function action() {
-      const result = game(17755).trackOrbsArcadeCtaClicked(id, game(17755).OrbsArcadeCta.WHAT_IS_ORBS_ARCADE, game(17755).OrbsArcadeCtaLocation.GAME_TILE, surface);
-      const obj = game(17755);
-      const result1 = game(17756).openOrbsArcadeInfoSheet(id.id, surface);
+      const result = game(17776).trackOrbsArcadeCtaClicked(id, game(17776).OrbsArcadeCta.WHAT_IS_ORBS_ARCADE, game(17776).OrbsArcadeCtaLocation.GAME_TILE, surface);
+      const obj = game(17776);
+      const result1 = game(17777).openOrbsArcadeInfoSheet(id.id, surface);
     };
     items = [obj];
     return items;

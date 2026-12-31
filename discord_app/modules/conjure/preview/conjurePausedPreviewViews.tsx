@@ -1,6 +1,6 @@
-// === Module 11047: conjurePausedPreviewViews ===
+// === Module 11049: conjurePausedPreviewViews ===
 
-// Module 11047 (conjurePausedPreviewViews)
+// Module 11049 (conjurePausedPreviewViews)
 import noop from "module_19" /* 19 */;
 
 const map = new Map();

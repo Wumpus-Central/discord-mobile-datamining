@@ -1,6 +1,6 @@
-// === Module 12055: ForLaterModal ===
+// === Module 12172: ForLaterModal ===
 
-// Module 12055 (ForLaterModal)
+// Module 12172 (ForLaterModal)
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
 import native from "native" /* 5431 */;
@@ -8,7 +8,7 @@ import useColorThemeBackgroundDefault from "useColorThemeBackground" /* 5539 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5974 */;
 import HeaderShared from "HeaderShared" /* 9283 */;
 import ThemedGradientDefault from "ThemedGradient" /* 10818 */;
-import ForLaterScreenDefault from "ForLaterScreen" /* 12056 */;
+import ForLaterScreenDefault from "ForLaterScreen" /* 12173 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

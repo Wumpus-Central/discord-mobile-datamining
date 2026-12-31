@@ -1,41 +1,41 @@
-// === Module 14788: VoiceChannelEffectsUtils ===
+// === Module 14869: VoiceChannelEffectsUtils ===
 
-// Module 14788 (VoiceChannelEffectsUtils)
+// Module 14869 (VoiceChannelEffectsUtils)
 import util from "util" /* 1114 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;
 import ImageLoaderUtils from "ImageLoaderUtils" /* 1453 */;
 import UnicodeEmojisDefault from "UnicodeEmojis" /* 5344 */;
 import EmojiUtilsDefault from "EmojiUtils" /* 5348 */;
-import _modDef14790 from "module_14790" /* 14790 */;
-import _modDef14791 from "module_14791" /* 14791 */;
-import _modDef14792 from "module_14792" /* 14792 */;
-import _modDef14793 from "module_14793" /* 14793 */;
-import _modDef14794 from "module_14794" /* 14794 */;
-import _modDef14795 from "module_14795" /* 14795 */;
-import _modDef14796 from "module_14796" /* 14796 */;
-import _modDef14797 from "module_14797" /* 14797 */;
-import _modDef14798 from "module_14798" /* 14798 */;
-import _modDef14799 from "module_14799" /* 14799 */;
-import _modDef14800 from "module_14800" /* 14800 */;
-import _modDef14801 from "module_14801" /* 14801 */;
-import _modDef14802 from "module_14802" /* 14802 */;
-import _modDef14803 from "module_14803" /* 14803 */;
-import _modDef14804 from "module_14804" /* 14804 */;
-import _modDef14805 from "module_14805" /* 14805 */;
-import _modDef14806 from "module_14806" /* 14806 */;
-import _modDef14807 from "module_14807" /* 14807 */;
-import _modDef14808 from "module_14808" /* 14808 */;
-import _modDef14809 from "module_14809" /* 14809 */;
-import _modDef14810 from "module_14810" /* 14810 */;
-import _modDef14811 from "module_14811" /* 14811 */;
+import _modDef14871 from "module_14871" /* 14871 */;
+import _modDef14872 from "module_14872" /* 14872 */;
+import _modDef14873 from "module_14873" /* 14873 */;
+import _modDef14874 from "module_14874" /* 14874 */;
+import _modDef14875 from "module_14875" /* 14875 */;
+import _modDef14876 from "module_14876" /* 14876 */;
+import _modDef14877 from "module_14877" /* 14877 */;
+import _modDef14878 from "module_14878" /* 14878 */;
+import _modDef14879 from "module_14879" /* 14879 */;
+import _modDef14880 from "module_14880" /* 14880 */;
+import _modDef14881 from "module_14881" /* 14881 */;
+import _modDef14882 from "module_14882" /* 14882 */;
+import _modDef14883 from "module_14883" /* 14883 */;
+import _modDef14884 from "module_14884" /* 14884 */;
+import _modDef14885 from "module_14885" /* 14885 */;
+import _modDef14886 from "module_14886" /* 14886 */;
+import _modDef14887 from "module_14887" /* 14887 */;
+import _modDef14888 from "module_14888" /* 14888 */;
+import _modDef14889 from "module_14889" /* 14889 */;
+import _modDef14890 from "module_14890" /* 14890 */;
+import _modDef14891 from "module_14891" /* 14891 */;
+import _modDef14892 from "module_14892" /* 14892 */;
 import UserStore from "UserStore" /* 1392 */;
 import apply from "apply" /* 12 */;
 
 require = fn;
-const VoiceChannelEffectsConstants = fn(14789);
+const VoiceChannelEffectsConstants = fn(14870);
 ({ EMOJI_SIZE: closure_4, VoiceChannelEffectAnimationType } = VoiceChannelEffectsConstants);
-const items = [_modDef14790];
-const items1 = [_modDef14791, _modDef14792, _modDef14793, _modDef14794, _modDef14795, _modDef14796, _modDef14797, _modDef14798, _modDef14799, _modDef14800, _modDef14801, _modDef14802, _modDef14803, _modDef14804, _modDef14805, _modDef14806, _modDef14807, _modDef14808, _modDef14809, _modDef14810, _modDef14811];
+const items = [_modDef14871];
+const items1 = [_modDef14872, _modDef14873, _modDef14874, _modDef14875, _modDef14876, _modDef14877, _modDef14878, _modDef14879, _modDef14880, _modDef14881, _modDef14882, _modDef14883, _modDef14884, _modDef14885, _modDef14886, _modDef14887, _modDef14888, _modDef14889, _modDef14890, _modDef14891, _modDef14892];
 const AnimationTypeToAnimations = { [VoiceChannelEffectAnimationType.BASIC]: items, [VoiceChannelEffectAnimationType.PREMIUM]: items1 };
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/voice_channel_effects/VoiceChannelEffectsUtils.tsx");

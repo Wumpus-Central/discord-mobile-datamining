@@ -1,6 +1,6 @@
-// === Module 15053: CallTile ===
+// === Module 15134: CallTile ===
 
-// Module 15053 (CallTile)
+// Module 15134 (CallTile)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
@@ -10,12 +10,12 @@ import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5970 *
 import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5978 */;
 import _modDef8115 from "module_8115" /* 8115 */;
 import RevealProvider from "RevealProvider" /* 10128 */;
-import TouchableStreamPreviewDefault from "TouchableStreamPreview" /* 15054 */;
-import _modDef15063 from "module_15063" /* 15063 */;
-import _modDef15064 from "module_15064" /* 15064 */;
-import _modDef15065 from "module_15065" /* 15065 */;
-import _modDef15066 from "module_15066" /* 15066 */;
-import ParticipantTitleDefault from "ParticipantTitle" /* 15067 */;
+import TouchableStreamPreviewDefault from "TouchableStreamPreview" /* 15135 */;
+import _modDef15144 from "module_15144" /* 15144 */;
+import _modDef15145 from "module_15145" /* 15145 */;
+import _modDef15146 from "module_15146" /* 15146 */;
+import _modDef15147 from "module_15147" /* 15147 */;
+import ParticipantTitleDefault from "ParticipantTitle" /* 15148 */;
 import noop from "module_19" /* 19 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5987 */;
 import UserStore from "UserStore" /* 1392 */;
@@ -45,17 +45,17 @@ class StreamPreviewTile {
 function ParticipantIcon(participant) {
   participant = participant.participant;
   if (participant.type === constants.STREAM) {
-    let tmp3 = _modDef15063;
+    let tmp3 = _modDef15144;
   } else if (participant.type === tmp2.USER) {
     const voicePlatform = participant.voicePlatform;
     if (constants2.MOBILE === voicePlatform) {
-      tmp3 = _modDef15064;
+      tmp3 = _modDef15145;
     } else if (constants2.XBOX === voicePlatform) {
       tmp3 = _modDef8115;
     } else if (constants2.PLAYSTATION === voicePlatform) {
-      tmp3 = _modDef15065;
+      tmp3 = _modDef15146;
     } else if (constants2.QUEST === voicePlatform) {
-      tmp3 = _modDef15066;
+      tmp3 = _modDef15147;
     }
   }
   let tmp14 = null;

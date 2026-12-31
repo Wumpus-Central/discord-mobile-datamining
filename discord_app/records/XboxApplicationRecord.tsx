@@ -1,6 +1,6 @@
-// === Module 16313: XboxApplicationRecord ===
+// === Module 16340: XboxApplicationRecord ===
 
-// Module 16313 (XboxApplicationRecord)
+// Module 16340 (XboxApplicationRecord)
 import PlatformsDefault from "Platforms" /* 7644 */;
 import ApplicationRecord from "ApplicationRecord" /* 2151 */;
 

@@ -1,6 +1,6 @@
-// === Module 20214: getCannotSwapApplicationText ===
+// === Module 20226: getCannotSwapApplicationText ===
 
-// Module 20214 (getCannotSwapApplicationText)
+// Module 20226 (getCannotSwapApplicationText)
 import LocaleStore from "LocaleStore" /* 2199 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
 

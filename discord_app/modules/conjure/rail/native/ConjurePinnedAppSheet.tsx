@@ -1,14 +1,14 @@
-// === Module 19203: ConjurePinnedAppSheet ===
+// === Module 19222: ConjurePinnedAppSheet ===
 
-// Module 19203 (ConjurePinnedAppSheet)
+// Module 19222 (ConjurePinnedAppSheet)
 import nativeDefault from "native" /* 575 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
-import pinConjureApp from "pinConjureApp" /* 11040 */;
-import ConjureSettingsSheet from "ConjureSettingsSheet" /* 11070 */;
-import ConjureProjectIconDefault from "ConjureProjectIcon" /* 11321 */;
-import useConjureProjectInteractiveTargetsDefault from "useConjureProjectInteractiveTargets" /* 15293 */;
-import ConjureSurfaceOrderSheet from "ConjureSurfaceOrderSheet" /* 15294 */;
+import pinConjureApp from "pinConjureApp" /* 11042 */;
+import ConjureSettingsSheet from "ConjureSettingsSheet" /* 11072 */;
+import ConjureProjectIconDefault from "ConjureProjectIcon" /* 11323 */;
+import useConjureProjectInteractiveTargetsDefault from "useConjureProjectInteractiveTargets" /* 15319 */;
+import ConjureSurfaceOrderSheet from "ConjureSurfaceOrderSheet" /* 15320 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -25,11 +25,11 @@ let result = size.fileFinishedImporting("modules/conjure/rail/native/ConjurePinn
 export default function ConjurePinnedAppSheet(project) {
   project = project.project;
   const tmp = closure_7();
-  let result = project(11048).projectHasFrameSurface(project);
-  let obj = project(11048);
-  const projectHasBotSurfaceResult = project(11048).projectHasBotSurface(project);
-  const obj2 = project(11048);
-  const result1 = project(11048).projectHasProfileWidgetSurface(project);
+  let result = project(11050).projectHasFrameSurface(project);
+  let obj = project(11050);
+  const projectHasBotSurfaceResult = project(11050).projectHasBotSurface(project);
+  const obj2 = project(11050);
+  const result1 = project(11050).projectHasProfileWidgetSurface(project);
   const obj4 = { dismissAccessibilityLabel: null, children: null };
   const intl = project(1114).intl;
   obj4.dismissAccessibilityLabel = intl.string(_modDef4499.OsD9T0);
@@ -47,7 +47,7 @@ export default function ConjurePinnedAppSheet(project) {
       const obj7 = { label: null, icon: null, onPress: null };
       const intl5 = tmp2(1114).intl;
       obj7.label = intl5.string(_modDef4499["i/26hH"]);
-      const obj8 = { IconComponent: tmp2(13708).ArrowsUpDownIcon };
+      const obj8 = { IconComponent: tmp2(13803).ArrowsUpDownIcon };
       obj7.icon = closure_4(tmp2(7035).TableRowIcon, obj8);
       obj7.onPress = function onPress() {
         ActionSheetActionCreatorsDefault.hideActionSheet(ConjurePinnedAppSheet);
@@ -60,7 +60,7 @@ export default function ConjurePinnedAppSheet(project) {
     const obj10 = { label: null, icon: null, onPress: null };
     const intl6 = tmp2(1114).intl;
     obj10.label = intl6.string(_modDef4499.jMMrDM);
-    const obj11 = { IconComponent: tmp2(11168).MagicWandIcon };
+    const obj11 = { IconComponent: tmp2(11170).MagicWandIcon };
     obj10.icon = closure_4(tmp2(7035).TableRowIcon, obj11);
     obj10.onPress = function onPress() {
       ActionSheetActionCreatorsDefault.hideActionSheet(ConjurePinnedAppSheet);
@@ -83,7 +83,7 @@ export default function ConjurePinnedAppSheet(project) {
     const obj15 = { label: null, icon: null, onPress: null };
     const intl8 = tmp2(1114).intl;
     obj15.label = intl8.string(_modDef4499.fQk4Zq);
-    const obj16 = { IconComponent: tmp2(15130).PinUprightSlashIcon };
+    const obj16 = { IconComponent: tmp2(15204).PinUprightSlashIcon };
     obj15.icon = closure_4(tmp2(7035).TableRowIcon, obj16);
     obj15.onPress = function onPress() {
       ActionSheetActionCreatorsDefault.hideActionSheet(ConjurePinnedAppSheet);
@@ -127,17 +127,17 @@ export default function ConjurePinnedAppSheet(project) {
     const obj21 = { label: null, icon: null, onPress: null };
     const intl4 = tmp2(1114).intl;
     obj21.label = intl4.string(_modDef4499["G1zp9+"]);
-    const obj22 = { IconComponent: tmp2(11280).UserIcon };
+    const obj22 = { IconComponent: tmp2(11282).UserIcon };
     obj21.icon = closure_4(tmp2(7035).TableRowIcon, obj22);
     obj21.onPress = function onPress() {
       ActionSheetActionCreatorsDefault.hideActionSheet(ConjurePinnedAppSheet);
-      const result = project(11028).openOwnProfileWidgets();
+      const result = project(11030).openOwnProfileWidgets();
     };
     tmp9Result6 = closure_4(tmp2(7023).TableRow, obj21);
   }
   items3[2] = tmp9Result6;
   tmp8Result = closure_5(tmp2(7114).TableRowGroup, { hasIcons: true, children: items3 });
-  const obj3 = project(11048);
+  const obj3 = project(11050);
   const obj6 = { variant: "heading-lg/semibold", accessibilityRole: "header", lineClamp: 1, style: tmp.title, children: project.name };
 };
 export const CONJURE_PINNED_APP_SHEET_KEY = "ConjurePinnedAppSheet";

@@ -1,18 +1,18 @@
-// === Module 21288: GuildSettingsRoleSubscriptionWelcomeView ===
+// === Module 21295: GuildSettingsRoleSubscriptionWelcomeView ===
 
-// Module 21288 (GuildSettingsRoleSubscriptionWelcomeView)
+// Module 21295 (GuildSettingsRoleSubscriptionWelcomeView)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import NavigatorConstants from "NavigatorConstants" /* 7109 */;
-import ErrorBlockDefault from "ErrorBlock" /* 13768 */;
-import WarningNoticeDefault from "WarningNotice" /* 21290 */;
-import EligibilityActionSheet from "EligibilityActionSheet" /* 21293 */;
-import HowItWorksSectionDefault from "HowItWorksSection" /* 21299 */;
-import CreatorBenefitsSectionDefault from "CreatorBenefitsSection" /* 21312 */;
-import CreatorHighlightSectionDefault from "CreatorHighlightSection" /* 21337 */;
+import ErrorBlockDefault from "ErrorBlock" /* 13863 */;
+import WarningNoticeDefault from "WarningNotice" /* 21297 */;
+import EligibilityActionSheet from "EligibilityActionSheet" /* 21300 */;
+import HowItWorksSectionDefault from "HowItWorksSection" /* 21306 */;
+import CreatorBenefitsSectionDefault from "CreatorBenefitsSection" /* 21319 */;
+import CreatorHighlightSectionDefault from "CreatorHighlightSection" /* 21344 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -101,7 +101,7 @@ function StartEarningButton(isTermsAccepted) {
   const callback = noop.useCallback(() => submitAcceptTermsRequest(), items);
   const callback1 = noop.useCallback(() => {
     const obj = ActionSheetActionCreatorsDefault;
-    return obj.openLazy(asyncRequireImpl(21293, dependencyMap.paths), EligibilityActionSheet.ELIGIBILITY_ACTION_SHEET_KEY, {
+    return obj.openLazy(asyncRequireImpl(21300, dependencyMap.paths), EligibilityActionSheet.ELIGIBILITY_ACTION_SHEET_KEY, {
       eligibility,
       onRequireModeratorMFAClick() {
         navigation.push(constants.SECURITY);
@@ -233,9 +233,9 @@ class MarketingSections {
 }
 get_ActivityIndicator = fn(17);
 ({ View: closure_6, ScrollView: metroImportDefault } = get_ActivityIndicator);
-const React5 = fn(17908).CREATOR_REVENUE_PORTAL_URL;
+const React5 = fn(17929).CREATOR_REVENUE_PORTAL_URL;
 const GuildSettingsSections = fn(1071).GuildSettingsSections;
-const refs = fn(21289).CreatorMonetizationOnboardingMarketingSection;
+const refs = fn(21296).CreatorMonetizationOnboardingMarketingSection;
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12, Fragment: map1 } = jsxProd);
 const createStyles = fn(5398);

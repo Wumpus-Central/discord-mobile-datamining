@@ -1,6 +1,6 @@
-// === Module 16599: OverlayTypes ===
+// === Module 16620: OverlayTypes ===
 
-// Module 16599 (OverlayTypes)
+// Module 16620 (OverlayTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/overlay/OverlayTypes.tsx");

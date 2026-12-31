@@ -1,6 +1,6 @@
-// === Module 11573: EmojiPickerList ===
+// === Module 11740: EmojiPickerList ===
 
-// Module 11573 (EmojiPickerList)
+// Module 11740 (EmojiPickerList)
 import util from "util" /* 1114 */;
 import EmojiUtilsDefault from "EmojiUtils" /* 5348 */;
 import HapticUtils from "HapticUtils" /* 5837 */;
@@ -9,21 +9,21 @@ import ChatInputUtils from "ChatInputUtils" /* 5992 */;
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 6117 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7862 */;
 import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 10192 */;
-import TopEmojisActionCreators from "TopEmojisActionCreators" /* 11563 */;
-import EmojiPickerUtils from "EmojiPickerUtils" /* 11570 */;
-import RoleSubscriptionUpsellUtilsDefault from "RoleSubscriptionUpsellUtils" /* 11579 */;
-import trackEmojiSuggestionSelectedDefault from "trackEmojiSuggestionSelected" /* 11584 */;
-import useEmojiPickerData from "useEmojiPickerData" /* 11585 */;
-import PremiumUpsellSectionDividerDefault from "PremiumUpsellSectionDivider" /* 11588 */;
-import PremiumUpsellGradientBackground from "PremiumUpsellGradientBackground" /* 11589 */;
-import EmojiPickerListComponents from "EmojiPickerListComponents" /* 11591 */;
-import EmojiPickerListRow from "EmojiPickerListRow" /* 11592 */;
-import EmojiPickerPremiumSearchUpsell from "EmojiPickerPremiumSearchUpsell" /* 11596 */;
+import TopEmojisActionCreators from "TopEmojisActionCreators" /* 11730 */;
+import EmojiPickerUtils from "EmojiPickerUtils" /* 11737 */;
+import RoleSubscriptionUpsellUtilsDefault from "RoleSubscriptionUpsellUtils" /* 11746 */;
+import trackEmojiSuggestionSelectedDefault from "trackEmojiSuggestionSelected" /* 11751 */;
+import useEmojiPickerData from "useEmojiPickerData" /* 11752 */;
+import PremiumUpsellSectionDividerDefault from "PremiumUpsellSectionDivider" /* 11755 */;
+import PremiumUpsellGradientBackground from "PremiumUpsellGradientBackground" /* 11756 */;
+import EmojiPickerListComponents from "EmojiPickerListComponents" /* 11758 */;
+import EmojiPickerListRow from "EmojiPickerListRow" /* 11759 */;
+import EmojiPickerPremiumSearchUpsell from "EmojiPickerPremiumSearchUpsell" /* 11763 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const EmojiCategoryTypes = fn(6287).EmojiCategoryTypes;
-const IMAGE_SIZE = fn(11574).IMAGE_SIZE;
+const IMAGE_SIZE = fn(11741).IMAGE_SIZE;
 const Constants = fn(1071);
 ({ AnalyticsObjects: closure_6, AnalyticsPages: metroImportDefault, AnalyticsSections: closure_8, UpsellTypes: closure_9 } = Constants);
 const EmojiConstants = fn(1395);

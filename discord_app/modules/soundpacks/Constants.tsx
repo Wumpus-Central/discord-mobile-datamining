@@ -1,6 +1,6 @@
-// === Module 11410: Constants ===
+// === Module 11604: Constants ===
 
-// Module 11410 (Constants)
+// Module 11604 (Constants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/soundpacks/Constants.tsx");

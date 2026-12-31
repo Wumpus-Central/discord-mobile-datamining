@@ -1,6 +1,6 @@
-// === Module 15962: resolveShareSendOutcome ===
+// === Module 15989: resolveShareSendOutcome ===
 
-// Module 15962 (resolveShareSendOutcome)
+// Module 15989 (resolveShareSendOutcome)
 import formatResults from "formatResults" /* 9223 */;
 import size from "module_2" /* 2 */;
 

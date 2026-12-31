@@ -1,6 +1,6 @@
-// === Module 19520: MainTabsContentScrim ===
+// === Module 19539: MainTabsContentScrim ===
 
-// Module 19520 (MainTabsContentScrim)
+// Module 19539 (MainTabsContentScrim)
 import _mod17 from "module_17" /* 17 */;
 import jsxProd from "jsxProd" /* 21 */;
 import nativeDefault from "native" /* 575 */;

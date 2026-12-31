@@ -1,6 +1,6 @@
-// === Module 18446: useCampaignDismissibleContent ===
+// === Module 18465: useCampaignDismissibleContent ===
 
-// Module 18446 (useCampaignDismissibleContent)
+// Module 18465 (useCampaignDismissibleContent)
 import CampaignDevToolsUtils from "CampaignDevToolsUtils" /* 9880 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
@@ -142,7 +142,7 @@ export default function useCampaignDismissibleContent(arg0, arg1) {
                         return obj3;
                       } else if (dependencyMap !== ref.current) {
                         c1 = 3;
-                        const obj4 = { value: { v: "isArray" }, done: true };
+                        const obj4 = { value: { v: "DARK" }, done: true };
                         return obj4;
                       } else if (next.some((content) => content.content === closure_0)) {
                         c2 = 1;

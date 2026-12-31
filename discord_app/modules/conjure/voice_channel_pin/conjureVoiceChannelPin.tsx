@@ -1,6 +1,6 @@
-// === Module 11063: conjureVoiceChannelPin ===
+// === Module 11065: conjureVoiceChannelPin ===
 
-// Module 11063 (conjureVoiceChannelPin)
+// Module 11065 (conjureVoiceChannelPin)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import conjureProjectSockets from "conjureProjectSockets" /* 8001 */;
 import ChannelSettingsActionCreators from "ChannelSettingsActionCreators" /* 8444 */;

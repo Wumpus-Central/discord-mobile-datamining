@@ -1,6 +1,6 @@
-// === Module 19831: ConjureNativeCollapsibleSection ===
+// === Module 19852: ConjureNativeCollapsibleSection ===
 
-// Module 19831 (ConjureNativeCollapsibleSection)
+// Module 19852 (ConjureNativeCollapsibleSection)
 import nativeDefault from "native" /* 575 */;
 import _modDef1662 from "module_1662" /* 1662 */;
 import _mod1715 from "module_1715" /* 1715 */;

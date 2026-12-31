@@ -1,10 +1,10 @@
-// === Module 20964: editorUtils ===
+// === Module 20971: editorUtils ===
 
-// Module 20964 (editorUtils)
+// Module 20971 (editorUtils)
 import HTTPUtils from "HTTPUtils" /* 1289 */;
 import V6OrEarlierAPIError from "V6OrEarlierAPIError" /* 6079 */;
 import GuildSpaceTypes from "GuildSpaceTypes" /* 10858 */;
-import guildSpaceWidgetLayout from "guildSpaceWidgetLayout" /* 20965 */;
+import guildSpaceWidgetLayout from "guildSpaceWidgetLayout" /* 20972 */;
 import _slicedToArray from "module_32" /* 32 */;
 
 require = fn;
