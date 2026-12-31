@@ -2,11 +2,11 @@
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import AnalyticsUtilsDefault from "../../../../utils/AnalyticsUtils.tsx";
 import ContactSyncModalActionCreators from "../ContactSyncModalActionCreators.tsx";
-import _modDef15820 from "../../../../../_runtime/metro/15820__.js";
+import _modDef15847 from "../../../../../_runtime/metro/15847__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 require = fn;
-const dismissUpsellCTA = fn(14217).dismissUpsellCTA;
+const dismissUpsellCTA = fn(14300).dismissUpsellCTA;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_4, AnalyticsSections: hasOwnProperty } = Constants);
 const jsx = fn(21).jsx;
@@ -57,7 +57,7 @@ export default noop.memo(function ContactSyncUpsellCTA(location) {
       const result = location(7874).showSimpleActionSheet(obj2);
     },
     style: null,
-    iconSource: _modDef15820,
+    iconSource: _modDef15847,
     title: null,
     subtitle: null,
   };
@@ -95,7 +95,7 @@ export default noop.memo(function ContactSyncUpsellCTA(location) {
       const result = location(7874).showSimpleActionSheet(obj2);
     },
     style: null,
-    iconSource: _modDef15820,
+    iconSource: _modDef15847,
     title: null,
     subtitle: null,
   });

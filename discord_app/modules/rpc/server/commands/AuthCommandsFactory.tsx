@@ -910,7 +910,7 @@ export default function createAuthCommandHandlers(arg0, arg1) {
             const tmp36 = new closure_1(7965)(obj3, "Already authing");
             throw tmp36;
           } else {
-            let result = socket(17003).validateSocketFrameVisible(socket);
+            let result = socket(17024).validateSocketFrameVisible(socket);
             socket.authorization.authing = true;
             if ("token" === args.response_type) {
               socket.authorization.authing = false;
@@ -1007,7 +1007,7 @@ export default function createAuthCommandHandlers(arg0, arg1) {
               }
               scope = args.scope;
             }
-            let obj = socket(17003);
+            let obj = socket(17024);
           }
         }
       }

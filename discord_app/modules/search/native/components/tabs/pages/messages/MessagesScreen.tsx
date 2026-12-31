@@ -35,7 +35,7 @@ export default noop.memo(function MessagesScreen(searchContext) {
   const effect = searchMessages.useEffect(() => {
     if (tab === constants.MESSAGES) {
       SmartSearchAnalyticsManagerDefault.setIsTabActive(isFocused, SearchSessionAnalyticsManagerDefault);
-      return () => tab(12517).setIsTabActive(false, tab(12510));
+      return () => tab(12633).setIsTabActive(false, tab(12626));
     }
   }, items);
   searchMessages = searchContext(isFocused[6]).useSearchMessages(searchContext, tab);

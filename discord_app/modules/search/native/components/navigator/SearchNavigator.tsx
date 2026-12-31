@@ -8,7 +8,7 @@ import noop from "../../../../../../_runtime/metro/00019__.js";
 
 require = fn;
 let closure_4 = fn(9304).SearchEntrypointAnalyticsLocations;
-const SearchNavigatorScreens = fn(20009).SearchNavigatorScreens;
+const SearchNavigatorScreens = fn(20021).SearchNavigatorScreens;
 const SearchTypes = fn(1071).SearchTypes;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
@@ -44,7 +44,7 @@ export default noop.memo(function SearchNavigator(route) {
       name: SearchNavigatorScreens.SEARCH_TABS,
       options: { headerShown: false, fullScreenGestureEnabled: true },
       getComponent() {
-        return searchContext(20270).default;
+        return searchContext(20282).default;
       },
     }),
     closure_7(closure_9.Screen, {
@@ -63,7 +63,7 @@ export default noop.memo(function SearchNavigator(route) {
         return obj;
       },
       getComponent() {
-        return searchContext(20265).default;
+        return searchContext(20277).default;
       },
     }),
   ];
@@ -72,7 +72,7 @@ export default noop.memo(function SearchNavigator(route) {
     name: SearchNavigatorScreens.SEARCH_TABS,
     options: { headerShown: false, fullScreenGestureEnabled: true },
     getComponent() {
-      return searchContext(20270).default;
+      return searchContext(20282).default;
     },
   };
   const obj6 = {
@@ -91,12 +91,12 @@ export default noop.memo(function SearchNavigator(route) {
       return obj;
     },
     getComponent() {
-      return searchContext(20265).default;
+      return searchContext(20277).default;
     },
   };
   const tmp3 = AppFrameContainerDefault;
   items1[2] = closure_7(closure_9.Screen, {
-    name: searchContext(12588).ConversationNavigatorScreens.FOCUS,
+    name: searchContext(12704).ConversationNavigatorScreens.FOCUS,
     options(arg0) {
       ({ route, navigation } = arg0);
       const obj = ConversationNavigatorHeader;
@@ -107,7 +107,7 @@ export default noop.memo(function SearchNavigator(route) {
       return obj.conversationNavigatorFocusHeaderOptions(route, navigation, { shouldHandleSafeArea });
     },
     getComponent() {
-      return searchContext(12601).default;
+      return searchContext(12717).default;
     },
   });
   obj3.children = items1;

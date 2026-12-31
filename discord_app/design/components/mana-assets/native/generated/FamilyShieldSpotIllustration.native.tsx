@@ -1,8 +1,8 @@
 // discord_app/design/components/mana-assets/native/generated/FamilyShieldSpotIllustration.native.tsx
 import assetHelpers from "../assetHelpers.native.tsx";
-import _modDef13190 from "../../../../../../discord_assets/assets/mana/asset-library/generated/FamilyShieldSpotIllustration-1x.png.js";
-import _modDef13191 from "../../../../../../discord_assets/assets/mana/asset-library/generated/FamilyShieldSpotIllustration-2x.png.js";
-import _modDef13192 from "../../../../../../discord_assets/assets/mana/asset-library/generated/FamilyShieldSpotIllustration-3x.png.js";
+import _modDef13293 from "../../../../../../discord_assets/assets/mana/asset-library/generated/FamilyShieldSpotIllustration-1x.png.js";
+import _modDef13294 from "../../../../../../discord_assets/assets/mana/asset-library/generated/FamilyShieldSpotIllustration-2x.png.js";
+import _modDef13295 from "../../../../../../discord_assets/assets/mana/asset-library/generated/FamilyShieldSpotIllustration-3x.png.js";
 import noop from "../../../../../../_runtime/metro/00019__.js";
 
 require = fn;
@@ -37,11 +37,11 @@ class FamilyShieldSpotIllustration {
   }
 }
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef13190 }, 3: null };
-let obj2 = { uri: _modDef13190 };
-obj[2] = { uri: _modDef13191 };
-const obj3 = { uri: _modDef13191 };
-obj[3] = { uri: _modDef13192 };
+let obj = { 1: null, 2: { uri: _modDef13293 }, 3: null };
+let obj2 = { uri: _modDef13293 };
+obj[2] = { uri: _modDef13294 };
+const obj3 = { uri: _modDef13294 };
+obj[3] = { uri: _modDef13295 };
 FamilyShieldSpotIllustration.asset = { kind: "illustration", width: 288, height: 162 };
 let size = fn(2);
 const result = size.fileFinishedImporting(

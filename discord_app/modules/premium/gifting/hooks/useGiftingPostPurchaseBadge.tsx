@@ -6,7 +6,7 @@ import BadgeDirectoryStore from "../../../badges/BadgeDirectoryStore.tsx";
 
 require = fn;
 let closure_5 = fn(9095).getSingleRequirementThreshold;
-const GiftingBadgeConstants = fn(14443);
+const GiftingBadgeConstants = fn(14525);
 ({
   getNextTierForProgress: closure_6,
   getRemainingGiftsToNextTier: metroImportDefault,

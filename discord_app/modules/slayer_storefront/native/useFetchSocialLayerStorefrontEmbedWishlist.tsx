@@ -12,14 +12,14 @@ const require = globalThis.__r;
 
 require = fn;
 let closure_8 = {
-  user: "Array",
+  user: "isArray",
   profile: "formatToPlainString",
   wishlistId: "data",
-  wishlist: "app",
-  updatedAt: "overlay",
-  storedUpdatedAt: "profile_widget",
-  fetching: "bot",
-  error: "automod",
+  wishlist: "2026-11-mobile-voice-message-playback-speed",
+  updatedAt: "user",
+  storedUpdatedAt: null,
+  fetching: null,
+  error: "Daily limit",
 };
 const size = fn(2);
 const result = size.fileFinishedImporting(

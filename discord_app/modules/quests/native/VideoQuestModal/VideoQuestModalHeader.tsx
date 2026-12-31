@@ -36,8 +36,8 @@ export default function VideoQuestModalHeader(showCurrentVideoTime) {
   const withTextShadow = showCurrentVideoTime.withTextShadow;
   let textShadow = undefined !== withTextShadow && withTextShadow;
   const tmp2 = closure_7();
-  quest = quest(17800).useVideoQuestModalContext().quest;
-  let obj = quest(17800);
+  quest = quest(17821).useVideoQuestModalContext().quest;
+  let obj = quest(17821);
   const questTaskDetails = quest(9930).useQuestTaskDetails(quest);
   const tmp6 = useVideoQuestUIStore((arg0) => {
     let tmp = arg0.videoProgress[quest.id];
@@ -100,7 +100,7 @@ export default function VideoQuestModalHeader(showCurrentVideoTime) {
   obj4.children = items1;
   const items2 = [
     closure_6(View, obj4),
-    closure_5(questTaskDetails(17821), { iconColor: closeButtonIconColor, onClose }),
+    closure_5(questTaskDetails(17842), { iconColor: closeButtonIconColor, onClose }),
   ];
   obj3.children = items2;
   return closure_6(View, obj3);

@@ -10,9 +10,9 @@ import NewUserStore from "../NewUserStore.tsx";
 import AutomaticLifecycleManager from "../../../lib/AutomaticLifecycleManager.tsx";
 
 require = fn;
-const NewUserTypes = fn(14244).NewUserTypes;
+const NewUserTypes = fn(14327).NewUserTypes;
 const PlatformTypes = fn(1071).PlatformTypes;
-let closure_10 = fn(14298).HUBS_IN_ONBOARDING_COUNTRIES;
+let closure_10 = fn(14381).HUBS_IN_ONBOARDING_COUNTRIES;
 let obj = {
   REGISTRATION: "Registration",
   ADD_AVATAR: "Add Avatar",
@@ -33,7 +33,7 @@ let obj2 = {
     }
     return null == avatar;
   },
-  transitionToStep: fn(15875).openAddAvatarModal,
+  transitionToStep: fn(15902).openAddAvatarModal,
 };
 const items = [obj2, , , , ,];
 let obj3 = {
@@ -55,14 +55,14 @@ let obj3 = {
     }
     return tmp3;
   },
-  transitionToStep: fn(14214).openContactSyncModalOnboarding,
+  transitionToStep: fn(14297).openContactSyncModalOnboarding,
 };
 items[1] = {
   key: obj.DISCOVERABILITY,
   shouldShowStep() {
     return null == ConnectedAccountsStore.getLocalAccount(PlatformTypes.CONTACTS);
   },
-  transitionToStep: fn(14243).openDiscoverabilityModal,
+  transitionToStep: fn(14326).openDiscoverabilityModal,
 };
 items[2] = obj3;
 items[3] = {
@@ -97,7 +97,7 @@ let obj4 = {
   shouldShowStep() {
     return null == ConnectedAccountsStore.getLocalAccount(PlatformTypes.CONTACTS);
   },
-  transitionToStep: fn(14243).openDiscoverabilityModal,
+  transitionToStep: fn(14326).openDiscoverabilityModal,
 };
 items[5] = {
   key: obj.ACCEPT_INVITE,

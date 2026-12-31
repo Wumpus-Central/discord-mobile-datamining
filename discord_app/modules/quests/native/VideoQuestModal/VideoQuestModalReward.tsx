@@ -26,8 +26,8 @@ export default noop.memo(function VideoQuestModalReward(style) {
     str = size;
   }
   ({ withRewardTileAnimation, onTextBlockLayout } = style);
-  quest = quest(17800).useVideoQuestModalContext().quest;
-  const obj = quest(17800);
+  quest = quest(17821).useVideoQuestModalContext().quest;
+  const obj = quest(17821);
   items = [quest.id];
   const questTaskDetails = quest(9930).useQuestTaskDetails(quest);
   const callback = noop.useCallback(() => {

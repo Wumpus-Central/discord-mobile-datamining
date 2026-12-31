@@ -7,8 +7,8 @@ import XSmallIcon from "../../../../design/components/Icon/native/redesign/gener
 import CircleCheckIcon from "../../../../design/components/Icon/native/redesign/generated/CircleCheckIcon.tsx";
 import IconButton from "../../../../design/components/Button/native/IconButton.native.tsx";
 import UploadAttachmentActionCreatorsDefault from "../../../../actions/UploadAttachmentActionCreators.tsx";
-import AttachmentPreview from "../../../media/native/AttachmentPreview.tsx";
 import MediaKeyboardUtils from "../../../media_keyboard/native/MediaKeyboardUtils.tsx";
+import AttachmentPreview from "../../../media/native/AttachmentPreview.tsx";
 import FileUpIcon from "../../../../design/components/Icon/native/redesign/generated/FileUpIcon.tsx";
 import asyncGeneratorStep from "../../../../../_runtime/00005_asyncGeneratorStep.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
@@ -313,7 +313,7 @@ export default function FileUploadActionComponent(maxValues) {
       extensions: allowedExtensions,
       uploadLimit: InteractionModal,
       onDismissKeyboard() {
-        return InteractionModal(11939).hideMediaKeyboardActionSheet();
+        return InteractionModal(11410).hideMediaKeyboardActionSheet();
       },
       onRestoreKeyboard: effectiveUploadLimit,
       onSelectFiles(arg0) {
@@ -367,9 +367,9 @@ export default function FileUploadActionComponent(maxValues) {
           obj.handleViewAllDialog(obj2);
         },
         onManageLimited() {
-          obj = InteractionModal(11938);
+          obj = InteractionModal(11409);
           const result = obj.handleLimitedPickerDialog({
-            onDismissKeyboard: InteractionModal(11939).hideMediaKeyboardActionSheet,
+            onDismissKeyboard: InteractionModal(11410).hideMediaKeyboardActionSheet,
             onRestoreKeyboard,
           });
         },

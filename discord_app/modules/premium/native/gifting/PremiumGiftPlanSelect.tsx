@@ -460,7 +460,7 @@ export default function PremiumGiftPlanSelect(shouldUseDMWishlistGiftingDesign) 
     const items19 = [,];
     ({ headerImageContainer: arr20[0], headerImage: arr20[1] } = tmp13);
     obj25.style = items19;
-    obj25.source = tmp4(14453);
+    obj25.source = tmp4(14535);
     items17[2] = c12(tmp4(6122), obj25);
     const obj26 = { style: null };
     const items20 = [,];
@@ -595,7 +595,7 @@ export default function PremiumGiftPlanSelect(shouldUseDMWishlistGiftingDesign) 
         const tmp4Result8 = tmp4(10712);
       }
     } else {
-      const obj42 = { style: tmp13.avatar, guildId: "isArray", size: "String", user: null };
+      const obj42 = { style: tmp13.avatar, guildId: "DARK", size: "String", user: null };
       const AvatarSizes = tmp(1189).AvatarSizes;
       obj42.size = tmp12 ? AvatarSizes.LARGE_48 : AvatarSizes.XLARGE;
       obj42.user = recipientUser;

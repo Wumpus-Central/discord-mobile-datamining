@@ -308,7 +308,7 @@ export default noop.memo(function VoicePanelSettingsOverview(guildId) {
   }, items9);
   const items11 = [channelId, stateFromStores4];
   const callback4 = stateFromStores1.useCallback(() => {
-    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(19325, dependencyMap.paths), closure_18, { channelId });
+    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(19344, dependencyMap.paths), closure_18, { channelId });
   }, items10);
   const callback5 = stateFromStores1.useCallback(() => {
     if (null != stateFromStores4) {

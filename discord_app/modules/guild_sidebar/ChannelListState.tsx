@@ -285,7 +285,7 @@ class ChannelListImpl {
       rows: null,
       firstVoiceChannel: "t",
       allChannelsById: 0,
-      version: "&Auml;",
+      version: "&angst;",
     });
     merged.id = global;
     obj = closure_25;

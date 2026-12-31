@@ -67,7 +67,7 @@ function GuildChannelMemberCount(channel) {
     const count = ChannelMemberCountStore.requestCount(channel.guild_id, channel.id);
   }, items1);
   if (null == total) {
-    const tmpResult = tmp(12344);
+    const tmpResult = tmp(12463);
     return tmpResult.renderMemberCountText(online, total, flag, tmp(7155).ICON_SIZE[token]);
   }
   const obj2 = channel(504);
@@ -139,7 +139,7 @@ function ChannelLinkedLobbyCoachmark(guild) {
     return obj;
   }, items1);
   let obj = guild(9915);
-  const coachmark = guild(12002).useCoachmark(guild.iconRef, memo);
+  const coachmark = guild(12119).useCoachmark(guild.iconRef, memo);
   return null;
 }
 const View = fn(17).View;

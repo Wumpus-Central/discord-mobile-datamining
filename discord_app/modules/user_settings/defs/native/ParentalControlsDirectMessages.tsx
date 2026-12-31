@@ -6,7 +6,7 @@ import FamilyCenterSaveErrorUtils from "../../../parent_tools/FamilyCenterSaveEr
 import FamilyCenterStore from "../../../parent_tools/FamilyCenterStore.tsx";
 
 require = fn;
-const SettingBuilders = fn(12411);
+const SettingBuilders = fn(12528);
 const toggle = SettingBuilders.createToggle({
   useTitle() {
     const intl = util.intl;

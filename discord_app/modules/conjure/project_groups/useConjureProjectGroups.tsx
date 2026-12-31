@@ -31,12 +31,12 @@ export default function useConjureProjectGroups(arg0) {
         const obj4 = { project: id, turnStartedAt: null, finishedAt: null };
         let conjureTurnStartedAtResult = null;
         if (null != findOpenTurnResult) {
-          conjureTurnStartedAtResult = closure_1_0(15118).conjureTurnStartedAt(findOpenTurnResult);
-          const tmpResult = closure_1_0(15118);
+          conjureTurnStartedAtResult = closure_1_0(11542).conjureTurnStartedAt(findOpenTurnResult);
+          const tmpResult = closure_1_0(11542);
         }
         obj4.turnStartedAt = conjureTurnStartedAtResult;
         obj4.finishedAt = messages.getFinishedAt(id.id);
-        return closure_1_0(15116).conjureProjectActivityAt(obj4);
+        return closure_1_0(11541).conjureProjectActivityAt(obj4);
       }),
     items1,
   );
@@ -99,12 +99,12 @@ export function useConjureProjectActivityTimes(conjureProjectsByActivity) {
         const obj4 = { project: id, turnStartedAt: null, finishedAt: null };
         let conjureTurnStartedAtResult = null;
         if (null != findOpenTurnResult) {
-          conjureTurnStartedAtResult = closure_1_0(15118).conjureTurnStartedAt(findOpenTurnResult);
-          const tmpResult = closure_1_0(15118);
+          conjureTurnStartedAtResult = closure_1_0(11542).conjureTurnStartedAt(findOpenTurnResult);
+          const tmpResult = closure_1_0(11542);
         }
         obj4.turnStartedAt = conjureTurnStartedAtResult;
         obj4.finishedAt = messages.getFinishedAt(id.id);
-        return closure_1_0(15116).conjureProjectActivityAt(obj4);
+        return closure_1_0(11541).conjureProjectActivityAt(obj4);
       }),
     items1,
   );

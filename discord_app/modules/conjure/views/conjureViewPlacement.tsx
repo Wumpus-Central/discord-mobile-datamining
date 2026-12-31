@@ -838,7 +838,7 @@ export function conjureViewPlacementToSend(first1, arg1, mounted) {
   tmp5 = obj;
 }
 export { conjureViewPlacementForMissingViews };
-export function conjureViewPlacementForPublish(views, arg1) {
+export function conjureViewPlacementForPublish(views1, arg1) {
   let obj = arg1;
   if (arg1 === undefined) {
     obj = {};
@@ -847,9 +847,9 @@ export function conjureViewPlacementForPublish(views, arg1) {
   if (flag === undefined) {
     flag = false;
   }
-  if (null != views) {
-    if (views.placed) {
-      const first = views.views[0];
+  if (null != views1) {
+    if (views1.placed) {
+      const first = views1.views[0];
       let id;
       if (first != null) {
         id = first.id;
@@ -857,18 +857,18 @@ export function conjureViewPlacementForPublish(views, arg1) {
       if (id == null) {
         id = null;
       }
-      const tmp4 = conjureViewPlacementForMissingViews(views);
+      const tmp4 = conjureViewPlacementForMissingViews(views1);
       if (null != tmp4) {
         let wire = tmp4.wire;
       } else {
-        wire = { activity: views.mounts.activity, voice_channel: views.mounts.voiceChannel, app_channels: null };
-        const appChannels = views.mounts.appChannels;
+        wire = { activity: views1.mounts.activity, voice_channel: views1.mounts.voiceChannel, app_channels: null };
+        const appChannels = views1.mounts.appChannels;
         wire.app_channels = appChannels.map((name) => ({ name: name.name, view: name.view }));
       }
       if (flag) {
         let activity1 = wire.activity;
         if (activity1 == null) {
-          const first1 = views.mounts.appChannels[0];
+          const first1 = views1.mounts.appChannels[0];
           let view;
           if (first1 != null) {
             view = first1.view;
@@ -878,7 +878,7 @@ export function conjureViewPlacementForPublish(views, arg1) {
         if (activity1 == null) {
           activity1 = null;
         }
-        views = views.views;
+        const views = views1.views;
         set = activity1;
         const first2 = _slicedToArray(views, 1)[0];
         let tmp30 = null;
@@ -891,14 +891,14 @@ export function conjureViewPlacementForPublish(views, arg1) {
         const obj2 = { activity: tmp30, voice_channel: null, app_channels: [] };
         return obj2;
       } else {
-        let tmp5 = null == views.mounts.activity && null == views.mounts.voiceChannel;
+        let tmp5 = null == views1.mounts.activity && null == views1.mounts.voiceChannel;
         if (tmp5) {
-          tmp5 = 0 === views.mounts.appChannels.length;
+          tmp5 = 0 === views1.mounts.appChannels.length;
         }
         const _Set = Set;
         const app_channels = wire.app_channels;
         set = new Set(app_channels.map((view) => view.view));
-        let newViewChannels = views.newViewChannels;
+        let newViewChannels = views1.newViewChannels;
         if (newViewChannels == null) {
           newViewChannels = [];
         }

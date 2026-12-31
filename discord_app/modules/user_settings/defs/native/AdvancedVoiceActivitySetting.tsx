@@ -5,7 +5,7 @@ import AudioActionCreatorsDefault from "../../../../actions/AudioActionCreators.
 import MediaEngineStore from "../../../../stores/MediaEngineStore.tsx";
 
 require = fn;
-const SettingBuilders = fn(12411);
+const SettingBuilders = fn(12528);
 const toggle = SettingBuilders.createToggle({
   useTitle() {
     const intl = util.intl;

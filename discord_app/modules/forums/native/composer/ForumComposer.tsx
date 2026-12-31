@@ -16,12 +16,12 @@ import DraftActionCreatorsDefault from "../../../../actions/DraftActionCreators.
 import MessageParser from "../../../messages/MessageParser.tsx";
 import TagIcon from "../../../../design/components/Icon/native/redesign/generated/TagIcon.tsx";
 import sanitizeThreadNameDefault from "../../../threads/sanitizeThreadName.tsx";
+import ImageCarouselDefault from "../../../../components_native/chat/ImageCarousel.tsx";
+import MediaKeyboardUtils from "../../../media_keyboard/native/MediaKeyboardUtils.tsx";
 import useFocusHandlers from "hooks/useFocusHandlers.tsx";
 import ForumGuidelinesActionSheet from "../ForumGuidelinesActionSheet.tsx";
 import openExpressionPickerActionSheet from "../../../expression_picker/native/openExpressionPickerActionSheet.tsx";
 import DismissibleActionSheet from "../../../dismissible_content/native/DismissibleActionSheet.tsx";
-import ImageCarouselDefault from "../../../../components_native/chat/ImageCarousel.tsx";
-import MediaKeyboardUtils from "../../../media_keyboard/native/MediaKeyboardUtils.tsx";
 import asyncGeneratorStep from "../../../../../_runtime/00005_asyncGeneratorStep.js";
 import _slicedToArray from "../../../../../_runtime/metro/00032__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
@@ -161,12 +161,12 @@ function ActionBar(channel) {
             closure_1_7 !== channel(1635).KeyboardTypes.SYSTEM &&
             closure_1_7 !== channel(1635).KeyboardTypes.EXPRESSION;
         };
-        obj.openLazy(asyncRequireImpl(11979, dependencyMap.paths), "ForumPostTagsActionSheet", obj2);
+        obj.openLazy(asyncRequireImpl(12096, dependencyMap.paths), "ForumPostTagsActionSheet", obj2);
       };
       tmp10 = closure_29(tmp2(8093).HeaderActionButton, obj6);
     }
     items4[1] = tmp10;
-    let tmp18 = lastInput === tmp2(11543).PostComposerInputs.CONTENT;
+    let tmp18 = lastInput === tmp2(11710).PostComposerInputs.CONTENT;
     if (tmp18) {
       const obj7 = {
         accessibilityLabel: null,
@@ -218,7 +218,7 @@ function ActionBar(channel) {
     ({ actionButton: arr7[0], mediaButton: arr7[1] } = tmp);
     obj11.style = items6;
     if (tmp8) {
-      let ImageIcon = tmp2(11977).KeyboardIcon;
+      let ImageIcon = tmp2(12094).KeyboardIcon;
     } else {
       ImageIcon = tmp2(6978).ImageIcon;
     }

@@ -226,8 +226,8 @@ function OrbWalletContent(reopenWallet) {
   return closure_11(hasFetchedChallenges, obj4);
 }
 const View = fn(17).View;
-let closure_7 = fn(16300).OrbChallengesDisplayErrorType;
-let closure_8 = fn(17637).ORB_WALLET_ACTION_SHEET_KEY;
+let closure_7 = fn(16327).OrbChallengesDisplayErrorType;
+let closure_8 = fn(17658).ORB_WALLET_ACTION_SHEET_KEY;
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);

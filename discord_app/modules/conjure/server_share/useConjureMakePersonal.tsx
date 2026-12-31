@@ -163,7 +163,7 @@ export default function useConjureMakePersonal(id) {
           } else {
             dependencyMap = 0;
             closure_129_1(false);
-            tmp3(11343)(closure_129_0, "removed");
+            tmp3(11345)(closure_129_0, "removed");
             integrationStatus = integrationStatus.getIntegrationStatus(closure_129_0.id);
             let prop;
             if (integrationStatus != null) {
@@ -199,8 +199,8 @@ export default function useConjureMakePersonal(id) {
   obj4.destructive = tmp13;
   let result = null;
   if (null != target) {
-    result = tmp4(11182).conjureRemoveAppKeptChannels(target);
-    const tmp4Result = tmp4(11182);
+    result = tmp4(11184).conjureRemoveAppKeptChannels(target);
+    const tmp4Result = tmp4(11184);
   }
   obj4.keptChannels = result;
   obj4.pending = tmp[0];

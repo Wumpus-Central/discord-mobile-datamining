@@ -75,7 +75,7 @@ const SearchConstants = fn(9305);
   SearchListItemTypes: closure_12,
   SearchTabs: map1,
 } = SearchConstants);
-const EMPTY_MEDIA_RESULTS = fn(12504).EMPTY_MEDIA_RESULTS;
+const EMPTY_MEDIA_RESULTS = fn(12620).EMPTY_MEDIA_RESULTS;
 const SearchTypes = fn(1071).SearchTypes;
 const jsx = fn(21).jsx;
 let closure_19 = noop.memo(function RecentScreen(searchContext) {

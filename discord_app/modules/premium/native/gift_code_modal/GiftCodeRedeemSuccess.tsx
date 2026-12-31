@@ -55,11 +55,11 @@ export default function GiftCodeRedeemSuccess(giftCode) {
   items = [SKUStore];
   const stateFromStores = giftCode(504).useStateFromStores(items, () => SKUStore.get(giftCode.skuId));
   let obj = giftCode(504);
-  const getOrFetchSubscriptionPlan = giftCode(12384).useGetOrFetchSubscriptionPlan(giftCode.subscriptionPlanId);
-  const obj2 = giftCode(12384);
+  const getOrFetchSubscriptionPlan = giftCode(12501).useGetOrFetchSubscriptionPlan(giftCode.subscriptionPlanId);
+  const obj2 = giftCode(12501);
   const getOrFetchApplication = giftCode(7841).useGetOrFetchApplication(giftCode.applicationId);
   const obj3 = giftCode(7841);
-  const obj4 = giftCode(12388);
+  const obj4 = giftCode(12505);
   let skuId = null;
   if (obj5.isCollectiblesGiftCode(giftCode)) {
     skuId = giftCode.skuId;

@@ -13,18 +13,18 @@ import UnsyncedUserSettingsStore from "../../../user_settings/UnsyncedUserSettin
 import ConjureProjectStore from "../../projects/ConjureProjectStore.tsx";
 
 require = fn;
-function canFloat(id) {
-  let tmp3 = isConjureAppChannelFrameDefault(id);
+function canFloat(frame) {
+  let tmp3 = isConjureAppChannelFrameDefault(frame);
   if (tmp3) {
-    tmp3 = frameRunsInBackgroundDefault(id, UnsyncedUserSettingsStore);
+    tmp3 = frameRunsInBackgroundDefault(frame, UnsyncedUserSettingsStore);
   }
   if (tmp3) {
     const mainFrame = FramesStore.getMainFrame();
-    id = undefined;
+    let id;
     if (mainFrame != null) {
       id = mainFrame.id;
     }
-    tmp3 = id !== id.id;
+    tmp3 = id !== frame.id;
   }
   return tmp3;
 }
@@ -89,7 +89,9 @@ let result = size.fileFinishedImporting(
   "modules/conjure/background_frames/native/conjureAppPictureInPictureFrames.tsx",
 );
 
+export const MAX_FLOATING_APPS = 2;
 export const FLOATING_APP_STORES = items;
+export { canFloat };
 export function getFloatableFrames() {
   const allFrames = FramesStore.getAllFrames();
   return allFrames.filter(canFloat);

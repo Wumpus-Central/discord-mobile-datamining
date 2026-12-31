@@ -91,7 +91,7 @@ let closure_16 = async function _injectToFrame(arg0) {
     }
   }
 };
-const ConjureAppChannelHeaderOverlayStore = fn(14847);
+const ConjureAppChannelHeaderOverlayStore = fn(14928);
 ({
   getConjureHeaderInsets: hasOwnProperty,
   parseHeaderOverlayMode: closure_6,

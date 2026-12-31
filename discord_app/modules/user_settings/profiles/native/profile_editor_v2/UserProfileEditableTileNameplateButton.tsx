@@ -76,7 +76,7 @@ export default function UserProfileEditableTileNameplateButton(disabled) {
   }
   const items3 = [user, tmp5, guildId];
   const callback = obj3.useCallback(() => {
-    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(17175, dependencyMap.paths), "Edit Nameplate", {
+    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(17196, dependencyMap.paths), "Edit Nameplate", {
       user,
       currentNameplate: guildNameplate,
       guildId,

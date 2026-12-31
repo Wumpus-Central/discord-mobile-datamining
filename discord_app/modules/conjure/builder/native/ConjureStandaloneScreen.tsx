@@ -48,7 +48,7 @@ function GlobalChatScene(projectId) {
     },
     items1,
   );
-  return closure_11(fallbackGuildId(19590), { guildId, projectId, entryPoint, onExit });
+  return closure_11(fallbackGuildId(19609), { guildId, projectId, entryPoint, onExit });
 }
 function RoutedProjectOpener(request) {
   request = request.request;

@@ -13,13 +13,13 @@ import _modDef10981 from "../../../../../_runtime/metro/10981__.js";
 import _modDef10982 from "../../../../../_runtime/metro/10982__.js";
 import _modDef10983 from "../../../../../_runtime/metro/10983__.js";
 import ImageButton from "../../../../design/components/Button/native/ImageButton.native.tsx";
-import _modDef11372 from "../../../../../_runtime/metro/11372__.js";
-import _modDef11955 from "../../../../../_runtime/metro/11955__.js";
+import _modDef11427 from "../../../../../_runtime/metro/11427__.js";
+import _modDef11566 from "../../../../../_runtime/metro/11566__.js";
 import ToggleButton from "../../../../design/components/Button/native/ToggleButton.native.tsx";
 import useToggleButtonProps from "../../../../design/components/Button/native/useToggleButtonProps.native.tsx";
 import ToggleIconButton from "../../../../design/components/Button/native/ToggleIconButton.native.tsx";
 import useDesignSystemSettingsStateDefault from "useDesignSystemSettingsState.tsx";
-import _modDef18503 from "../../../../../_runtime/metro/18503__.js";
+import _modDef18522 from "../../../../../_runtime/metro/18522__.js";
 import _slicedToArray from "../../../../../_runtime/metro/00032__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
@@ -69,7 +69,7 @@ function ExampleButton(arg0) {
   obj.size = buttonSize;
   let tmpResult;
   if (showIcon) {
-    tmpResult = _modDef18503;
+    tmpResult = _modDef18522;
   }
   obj.icon = tmpResult;
   obj.iconPosition = iconPosition;
@@ -217,7 +217,7 @@ function ExampleToggleIconButton(variant) {
   return refs(ToggleIconButton.ToggleIconButton, {
     accessibilityLabel: "" + variant + " notifications",
     icon: _modDef8623,
-    selectedIcon: _modDef11372,
+    selectedIcon: _modDef11566,
     pressed,
     onPress() {
       return closure_1(!first);
@@ -396,7 +396,7 @@ export default function UserSettingsDesignSystemButton() {
       return refs(hasOwnProperty, obj, variant);
     })
   };
-  obj25.icon = closure_10(require("components/Button/Button").Button.Icon, { source: _modDef11955 });
+  obj25.icon = closure_10(require("components/Button/Button").Button.Icon, { source: _modDef11427 });
   obj24.children = closure_10(require("components/Button/Button").Button, obj25);
   const items9 = [closure_10(closure_5, obj24), ];
   const obj27 = { style: tmp.buttonContainer, children: null };
@@ -409,7 +409,7 @@ export default function UserSettingsDesignSystemButton() {
     size: "md",
     icon: null
   };
-  const obj26 = { source: _modDef11955 };
+  const obj26 = { source: _modDef11427 };
   obj28.icon = closure_10(require("components/Button/Button").Button.Icon, { variant: "entity", source: _modDef10975 });
   obj27.children = closure_10(require("components/Button/Button").Button, obj28);
   items9[1] = closure_10(closure_5, obj27);
@@ -430,7 +430,7 @@ export default function UserSettingsDesignSystemButton() {
     variant: "secondary",
     text: "Neque porro quisquam est qui dolorem ipsum quia dolor sit amet, consectetur",
     size: "md",
-    icon: _modDef11955
+    icon: _modDef11427
   });
   const items11 = [closure_10(closure_5, obj33), , , ];
   const obj35 = { style: tmp.buttonContainer, children: null };
@@ -441,7 +441,7 @@ export default function UserSettingsDesignSystemButton() {
     variant: "secondary",
     text: "Neque porro quisquam est qui dolorem ipsum quia dolor sit amet, consectetur",
     size: "md",
-    icon: _modDef11955
+    icon: _modDef11427
   };
   obj35.children = closure_10(require("components/Button/Button").Button, {
     onPress() {
@@ -450,7 +450,7 @@ export default function UserSettingsDesignSystemButton() {
     variant: "secondary",
     text: "Neque porro quisquam est qui dolorem ipsum quia dolor sit amet, consectetur",
     size: "md",
-    icon: _modDef11955,
+    icon: _modDef11427,
     iconPosition: "end"
   });
   items11[1] = closure_10(closure_5, obj35);
@@ -495,7 +495,7 @@ export default function UserSettingsDesignSystemButton() {
     variant: "secondary",
     text: "Neque porro quisquam est qui dolorem ipsum quia dolor sit amet, consectetur",
     size: "md",
-    icon: _modDef11955,
+    icon: _modDef11427,
     iconPosition: "end"
   };
   const obj38 = {

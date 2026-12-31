@@ -294,11 +294,3 @@ export default function showConjurePublishSheet() {
 export const CONJURE_PUBLISH_SHEET_KEY = "ConjurePublishSheet";
 export const CONJURE_PUBLISH_CHANGES_SHEET_KEY = "ConjurePublishChangesSheet";
 export const usePublishReviewStatus = obj3;
-export function hasReviewableChanges(conjurePublishChanges) {
-  const changes = conjurePublishChanges.changes;
-  let someResult = conjurePublishChanges.summaryItems.length > 0;
-  if (!someResult) {
-    someResult = changes.some((group) => "cant_add" !== group.group);
-  }
-  return someResult;
-}

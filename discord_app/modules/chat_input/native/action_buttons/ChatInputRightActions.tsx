@@ -2,9 +2,9 @@
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import _modDef1662 from "../../../../../_runtime/metro/01662__.js";
 import native from "../../../../../discord_common/js/packages/design/native.tsx";
-import ChatInputActionButtonGiftOrThreadDefault from "ChatInputActionButtonGiftOrThread.tsx";
 import ChatInputActionButtonTransitionItem from "ChatInputActionButtonTransitionItem.tsx";
 import useChatInputFloatingBounceDefault from "useChatInputFloatingBounce.tsx";
+import ChatInputActionButtonGiftOrThreadDefault from "ChatInputActionButtonGiftOrThread.tsx";
 import _slicedToArray from "../../../../../_runtime/metro/00032__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
@@ -121,12 +121,12 @@ function LeftSlot(state) {
     channel,
     onPress,
     styleButton: "formatToPlainString",
-    shouldShowThread: "enabled",
+    shouldShowThread: "\u0420\u0443\u0441\u0441\u043A\u0438\u0439",
   });
   return metroImportDefault(_modDef1662.View, obj2);
 }
 const View = fn(17).View;
-const enterDelayMs = fn(13548).CHAT_INPUT_FLOATING_BOUNCE_ENTER_DELAY_MS;
+const enterDelayMs = fn(11497).CHAT_INPUT_FLOATING_BOUNCE_ENTER_DELAY_MS;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
 const createStyles = fn(5398);

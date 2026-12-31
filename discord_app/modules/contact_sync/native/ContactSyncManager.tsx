@@ -115,13 +115,13 @@ let closure_11 = async function _requestAndSyncContacts() {
     }
   }
 };
-const ContactSyncPersistedStore = fn(14217);
+const ContactSyncPersistedStore = fn(14300);
 ({
   setStoredContacts: hasOwnProperty,
   deleteStoredContacts: closure_6,
   useContactSyncStore: metroImportDefault,
 } = ContactSyncPersistedStore);
-const ContactPermissions = fn(14216).ContactPermissions;
+const ContactPermissions = fn(14299).ContactPermissions;
 const PlatformTypes = fn(1071).PlatformTypes;
 const LAST_USER_CONTACTS_REQUEST_TIMESTAMP_KEY = "LAST_USER_CONTACTS_REQUEST_TIMESTAMP_KEY";
 const prototype = function ContactSyncLifecycleManager() {

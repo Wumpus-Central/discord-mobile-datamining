@@ -12,7 +12,7 @@ const HubProgressBarConstants = fn(10936);
 const jsx = fn(21).jsx;
 const createStyles = fn(5398);
 let obj2 = {
-  container: { overflow: "hidden", height: fn(13850).GUILD_DIRECTORY_PROGRESS_BAR_HEIGHT, padding: 16 },
+  container: { overflow: "hidden", height: fn(13939).GUILD_DIRECTORY_PROGRESS_BAR_HEIGHT, padding: 16 },
   icon: { width: 48, height: 48 },
   innerContainer: {
     paddingVertical: 8,
@@ -73,7 +73,7 @@ export default function HubProgressHeader(guild) {
       }
       if (!tmp) {
         const obj2 = { guild, analyticsSource: "Directory Channel Header" };
-        ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(14211, dependencyMap.paths), React4, obj2);
+        ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(14294, dependencyMap.paths), React4, obj2);
       }
     };
     obj5.iconSource = flag(tmp3[14]);

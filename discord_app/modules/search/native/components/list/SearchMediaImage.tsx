@@ -3,8 +3,8 @@ import ImageWarningIcon from "../../../../../design/components/Icon/native/redes
 import ObscureMediaModels from "../../../../explicit_media_redaction/ObscureMediaModels.tsx";
 import MediaSourceUtil from "../../../../media_viewer/native/MediaSourceUtil.tsx";
 import CirclePlayIcon from "../../../../../design/components/Icon/native/redesign/generated/CirclePlayIcon.tsx";
-import AttachmentPreview from "../../../../media/native/AttachmentPreview.tsx";
 import generated_SpoilerIcon from "../../../../../design/components/Icon/native/redesign/generated/SpoilerIcon.tsx";
+import AttachmentPreview from "../../../../media/native/AttachmentPreview.tsx";
 import MessageAttachmentUtils from "../../../../messages/MessageAttachmentUtils.tsx";
 import _slicedToArray from "../../../../../../_runtime/metro/00032__.js";
 import noop from "../../../../../../_runtime/metro/00019__.js";
@@ -179,9 +179,9 @@ export function SearchAttachmentMediaImage(attachment) {
   const merged = Object.assign(attachment, Object.assign({ attachment: 0, channelId: 0, authorId: 0 }));
   dependencyMap = undefined;
   const enabledHarmTypesBitmaskForChannelAndAuthorId = attachment(
-    11459,
+    11653,
   ).useEnabledHarmTypesBitmaskForChannelAndAuthorId(channelId, attachment.authorId);
-  const obj = attachment(11459);
+  const obj = attachment(11653);
   let num = attachment.flags;
   if (num == null) {
     num = 0;
@@ -216,8 +216,8 @@ export function SearchEmbedMediaImage(embed) {
   embed = embed.embed;
   ({ sources: importDefault, messageId: dependencyMap, channelId } = embed);
   const merged = Object.assign(embed, Object.assign({ embed: 0, sources: 0, messageId: 0, channelId: 0, authorId: 0 }));
-  closure_3 = embed(11459).useEnabledHarmTypesBitmaskForChannelAndAuthorId(channelId, embed.authorId);
-  const obj = embed(11459);
+  closure_3 = embed(11653).useEnabledHarmTypesBitmaskForChannelAndAuthorId(channelId, embed.authorId);
+  const obj = embed(11653);
   const tmp2 = embed;
   closure_4 = embed(6097).useIsChannelSpoilerGated(ChannelStore.getChannel(channelId));
   const obj2 = embed(6097);

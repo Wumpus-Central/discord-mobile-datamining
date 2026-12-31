@@ -9,12 +9,12 @@ import DraftActionCreatorsDefault from "../../../actions/DraftActionCreators.tsx
 import FakePlaceholderPrivateChannel from "../../channel/FakePlaceholderPrivateChannel.tsx";
 import MessageParser from "../../messages/MessageParser.tsx";
 import useMessageMaxLength from "../../messages/useMessageMaxLength.tsx";
+import ChatInputParser from "ChatInputParser.tsx";
+import ChatInputNativeCommandsDefault from "ChatInputNativeCommands.tsx";
 import LongPressMessageActionSheetUtils from "../../messages/native/long_press/LongPressMessageActionSheetUtils.tsx";
 import PendingReplyActionCreators from "../../replies/PendingReplyActionCreators.tsx";
 import ChatInputSendUtils from "accessories/ChatInputSendUtils.tsx";
-import ChatInputParser from "ChatInputParser.tsx";
 import ChatInputContentLength from "accessories/ChatInputContentLength.tsx";
-import ChatInputNativeCommandsDefault from "ChatInputNativeCommands.tsx";
 import CharacterLimitOverflowExperiment2 from "../../channel_text_area/experiments/CharacterLimitOverflowExperiment.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
 import ApplicationCommandStore from "../../application_commands/ApplicationCommandStore.tsx";
@@ -571,7 +571,7 @@ export default function useChatInputRefs(chatInputProps) {
           ref4.current.sending = true;
           dependencyMap.cancel();
           if (null != threadCreationCallback) {
-            const text = chatInputTextFieldHeight(13574).getText(channelOnCooldown.current, ref.current, (text) => {
+            const text = chatInputTextFieldHeight(11481).getText(channelOnCooldown.current, ref.current, (text) => {
               const current = chatInputRef.current;
               let result;
               if (current != null) {
@@ -602,7 +602,7 @@ export default function useChatInputRefs(chatInputProps) {
               }
             });
             ref4.current.sending = false;
-            let obj2 = chatInputTextFieldHeight(13574);
+            let obj2 = chatInputTextFieldHeight(11481);
           } else {
             let current = chatInputRef.current;
             let applicationCommandManager = current.getApplicationCommandManager();
@@ -617,12 +617,12 @@ export default function useChatInputRefs(chatInputProps) {
                   const merged = Object.assign(ref.current);
                   obj4.chatInputRef = chatInputRef;
                   obj2.params = obj4;
-                  const result = threadCreationCallback(13021).chatInputSendApplicationCommand(obj2);
+                  const result = threadCreationCallback(13127).chatInputSendApplicationCommand(obj2);
                 },
               );
             }
             if (!sendCommandResult) {
-              const text1 = chatInputTextFieldHeight(13574).getText(channelOnCooldown.current, ref.current, (text) => {
+              const text1 = chatInputTextFieldHeight(11481).getText(channelOnCooldown.current, ref.current, (text) => {
                 if (null != props.current.pendingEdit) {
                   closure_1_8.cancel();
                   const current = chatInputRef.current;
@@ -645,8 +645,8 @@ export default function useChatInputRefs(chatInputProps) {
                     const merged = Object.assign(tmp.current);
                     obj4.chatInputRef = chatInputRef;
                     obj.params = obj4;
-                    const result1 = chatInputProps(13021).chatInputHandleSendText(obj);
-                    const obj3 = chatInputProps(13021);
+                    const result1 = chatInputProps(13127).chatInputHandleSendText(obj);
+                    const obj3 = chatInputProps(13127);
                   }
                 }
                 const keyboardType = chatInputProps(5994).getKeyboardType();
@@ -656,7 +656,7 @@ export default function useChatInputRefs(chatInputProps) {
                 }
                 const obj2 = chatInputProps(5994);
               });
-              let obj = chatInputTextFieldHeight(13574);
+              let obj = chatInputTextFieldHeight(11481);
             }
             ref4.current.sending = false;
           }

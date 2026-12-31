@@ -44,13 +44,13 @@ export function openConjureDestination(destination, transitionToGuildFirst) {
 }
 export function openConjurePatchNotesEditor(editorProps) {
   ActionSheetActionCreatorsDefault.openLazy(
-    asyncRequireImpl(11049, dependencyMap.paths),
+    asyncRequireImpl(11051, dependencyMap.paths),
     "ConjurePublishNotesSheet",
     editorProps,
   );
 }
 export function openConjureAppSettings(projectId, guildId) {
-  ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(11070, dependencyMap.paths), "ConjureSettingsSheet", {
+  ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(11072, dependencyMap.paths), "ConjureSettingsSheet", {
     projectId,
     guildId,
     initialTab: "app",

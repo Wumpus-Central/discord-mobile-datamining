@@ -52,7 +52,7 @@ function DirectMessageIcon(channel) {
     const obj2 = {
       avatarDecoration: stateFromStores.avatarDecoration,
       user: stateFromStores,
-      guildId: "Boolean",
+      guildId: "y",
       size: tmp2(1189).AvatarSizes.NORMAL,
       status: null,
       isMobileOnline: null,

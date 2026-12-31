@@ -1,14 +1,14 @@
 // discord_app/modules/checkpoint/CheckpointSounds.tsx
 import CheckpointNavigation from "CheckpointNavigation.tsx";
-import _modDef13244 from "../../../discord_assets/assets/checkpoint/2026/sfx/character-first-machine-scan.mp3.js";
-import _modDef13245 from "../../../discord_assets/assets/checkpoint/2026/sfx/character-second-scan.mp3.js";
-import _modDef13246 from "../../../discord_assets/assets/checkpoint/2026/sfx/summary-reveal.mp3.js";
-import _modDef13247 from "../../../discord_assets/assets/checkpoint/2026/sfx/transition-data.mp3.js";
-import _modDef13248 from "../../../discord_assets/assets/checkpoint/2026/sfx/transition-lab.mp3.js";
-import _modDef13249 from "../../../discord_assets/assets/checkpoint/2026/sfx/zoom-whoosh.mp3.js";
+import _modDef13347 from "../../../discord_assets/assets/checkpoint/2026/sfx/character-first-machine-scan.mp3.js";
+import _modDef13348 from "../../../discord_assets/assets/checkpoint/2026/sfx/character-second-scan.mp3.js";
+import _modDef13349 from "../../../discord_assets/assets/checkpoint/2026/sfx/summary-reveal.mp3.js";
+import _modDef13350 from "../../../discord_assets/assets/checkpoint/2026/sfx/transition-data.mp3.js";
+import _modDef13351 from "../../../discord_assets/assets/checkpoint/2026/sfx/transition-lab.mp3.js";
+import _modDef13352 from "../../../discord_assets/assets/checkpoint/2026/sfx/zoom-whoosh.mp3.js";
 
 require = fn;
-let items = [_modDef13244, _modDef13245, _modDef13246, _modDef13247, _modDef13248, _modDef13249];
+let items = [_modDef13347, _modDef13348, _modDef13349, _modDef13350, _modDef13351, _modDef13352];
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/checkpoint/CheckpointSounds.tsx");
 
@@ -22,16 +22,16 @@ export function getCheckpointRouteSounds(arg0) {
   }
   if (previousRoute === CheckpointNavigation.CheckpointRoute.FINALIZE_CHARACTER) {
     if (route === CheckpointNavigation.CheckpointRoute.SUMMARY) {
-      const obj = { source: _modDef13246, delayMs: 0 };
+      const obj = { source: _modDef13349, delayMs: 0 };
       items = [obj];
       return items;
     }
   }
   const items1 = [];
   if (route === CheckpointNavigation.CheckpointRoute.INTRODUCTION) {
-    const obj2 = { source: _modDef13244, delayMs: 0 };
+    const obj2 = { source: _modDef13347, delayMs: 0 };
     items1.push(obj2);
-    const obj3 = { source: _modDef13245, delayMs: 2800 };
+    const obj3 = { source: _modDef13348, delayMs: 2800 };
     items1.push(obj3);
   } else {
     let tmp4 = previousRoute !== CheckpointNavigation.CheckpointRoute.HOME;
@@ -41,7 +41,7 @@ export function getCheckpointRouteSounds(arg0) {
     }
     if (tmp4) {
       if (null != tmpResult4.getCheckpointRoutePresentation(route).statsScreen) {
-        const obj4 = { source: _modDef13247, delayMs: 0 };
+        const obj4 = { source: _modDef13350, delayMs: 0 };
         items1.push(obj4);
       }
       tmpResult4 = CheckpointNavigation;
@@ -56,7 +56,7 @@ export function getCheckpointRouteSounds(arg0) {
       tmp7 = tmp8;
     }
     if (tmp7) {
-      const obj5 = { source: _modDef13248, delayMs: 0 };
+      const obj5 = { source: _modDef13351, delayMs: 0 };
       items1.push(obj5);
     }
     const tmpResult5 = CheckpointNavigation;

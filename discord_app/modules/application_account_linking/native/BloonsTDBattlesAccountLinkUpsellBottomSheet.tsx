@@ -22,13 +22,13 @@ export default function BloonsTDBattlesAccountLinkBottomSheet(markAsDismissed) {
     currentUser.getCurrentUser(),
   );
   const obj = BLOONS_TD_BATTLES_2_APPLICATION_ID(563);
-  const accountLinkBottomSheetStyles = BLOONS_TD_BATTLES_2_APPLICATION_ID(20392).useAccountLinkBottomSheetStyles();
+  const accountLinkBottomSheetStyles = BLOONS_TD_BATTLES_2_APPLICATION_ID(20403).useAccountLinkBottomSheetStyles();
   BLOONS_TD_BATTLES_2_APPLICATION_ID = closure_5.BLOONS_TD_BATTLES_2_APPLICATION_ID;
-  const obj2 = BLOONS_TD_BATTLES_2_APPLICATION_ID(20392);
+  const obj2 = BLOONS_TD_BATTLES_2_APPLICATION_ID(20403);
   const getOrFetchApplication = BLOONS_TD_BATTLES_2_APPLICATION_ID(7841).useGetOrFetchApplication(
     BLOONS_TD_BATTLES_2_APPLICATION_ID,
   );
-  const bloonsTDBattlesUpsellExperiment = BLOONS_TD_BATTLES_2_APPLICATION_ID(20393).bloonsTDBattlesUpsellExperiment;
+  const bloonsTDBattlesUpsellExperiment = BLOONS_TD_BATTLES_2_APPLICATION_ID(20404).bloonsTDBattlesUpsellExperiment;
   [][0] = BLOONS_TD_BATTLES_2_APPLICATION_ID;
   if (null != stateFromStores) {
     if (null != getOrFetchApplication) {
@@ -40,9 +40,14 @@ export default function BloonsTDBattlesAccountLinkBottomSheet(markAsDismissed) {
         children: null,
       };
       const obj5 = { game: getOrFetchApplication, size: tmp(7845).GameIconSizes.LARGE };
-      const items1 = [closure_6(GameIconDefault, obj5), closure_6(tmp(20396).UnionOrbsIcon, {})];
-      const obj6 = { guildId: "Array", user: stateFromStores, size: "data", "aria-label": "app" };
-      obj6.size = tmp(15165).AvatarSizes.XXLARGE;
+      const items1 = [closure_6(GameIconDefault, obj5), closure_6(tmp(20407).UnionOrbsIcon, {})];
+      const obj6 = {
+        guildId: "isArray",
+        user: stateFromStores,
+        size: "data",
+        "aria-label": "2026-11-mobile-voice-message-playback-speed",
+      };
+      obj6.size = tmp(11522).AvatarSizes.XXLARGE;
       let username;
       if (stateFromStores != null) {
         username = stateFromStores.username;
@@ -84,7 +89,7 @@ export default function BloonsTDBattlesAccountLinkBottomSheet(markAsDismissed) {
         body: closure_7(tmp(5925).Stack, obj4),
         onSuccess: tmp6,
       };
-      return closure_6(tmp(20392).AccountLinkUpsellBottomSheet, obj12);
+      return closure_6(tmp(20403).AccountLinkUpsellBottomSheet, obj12);
     }
   }
   return null;

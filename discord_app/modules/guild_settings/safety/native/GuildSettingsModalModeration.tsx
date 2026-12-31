@@ -25,9 +25,9 @@ function GuildSettingsOwnerConfiguredContentLevel(guild) {
   const stateFromStores = guild(504).useStateFromStores(items, () => GuildStore.getGuild(guild.id));
   let obj = guild(504);
   const tmp5 = closure_4(stateFromStores);
-  const isAgeRestrictedServerSettingVisible = guild(12130).useIsAgeRestrictedServerSettingVisible(stateFromStores);
-  let obj2 = guild(12130);
-  const restrictedServerSettingNotice = guild(12130).useRestrictedServerSettingNotice(stateFromStores);
+  const isAgeRestrictedServerSettingVisible = guild(12245).useIsAgeRestrictedServerSettingVisible(stateFromStores);
+  let obj2 = guild(12245);
+  const restrictedServerSettingNotice = guild(12245).useRestrictedServerSettingNotice(stateFromStores);
   let tmp10Result = null;
   if (isAgeRestrictedServerSettingVisible) {
     const obj4 = { spacing: nativeDefault.space.PX_8, children: null };
@@ -128,7 +128,7 @@ prototype["renderVerificationLevelSection"] = function renderVerificationLevelSe
     return self.handleVerificationLevelChange(verificationLevel);
   };
   const features = guild.features;
-  const verificationLevelOptions = self(17473).generateVerificationLevelOptions(features.has(constants.COMMUNITY));
+  const verificationLevelOptions = self(17494).generateVerificationLevelOptions(features.has(constants.COMMUNITY));
   obj.children = verificationLevelOptions.map((item) => {
     ({ name, color, value } = item);
     ({ desc, disabled } = item);
@@ -167,7 +167,7 @@ prototype["renderExplicitContentFilter"] = function renderExplicitContentFilter(
     return self.handleExplicitContentFilterChange(explicitContentFilter);
   };
   const features = guild.features;
-  const contentFilterOptions = self(17473).generateContentFilterOptions(features.has(constants.COMMUNITY));
+  const contentFilterOptions = self(17494).generateContentFilterOptions(features.has(constants.COMMUNITY));
   obj.children = contentFilterOptions.map((value) => {
     value = value.value;
     ({ name, desc, disabled } = value);

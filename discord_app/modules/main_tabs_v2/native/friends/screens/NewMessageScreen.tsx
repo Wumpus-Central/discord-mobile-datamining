@@ -17,7 +17,7 @@ import ChannelActionCreatorsDefault from "../../../../../actions/ChannelActionCr
 import FakePlaceholderPrivateChannel from "../../../../channel/FakePlaceholderPrivateChannel.tsx";
 import HeaderShared from "../../shared_components/HeaderShared.tsx";
 import GroupPlusIcon from "../../../../../design/components/Icon/native/redesign/generated/GroupPlusIcon.tsx";
-import _modDef11357 from "../../../../../../_runtime/metro/11357__.js";
+import _modDef11551 from "../../../../../../_runtime/metro/11551__.js";
 import ChatViewDefault from "../../../../chat/native/ChatView.tsx";
 import NewMessageUserListDefault from "../../shared_components/user_list/NewMessageUserList.tsx";
 import NoResultsDefault from "../../shared_components/user_list/NoResults.tsx";
@@ -259,7 +259,7 @@ function ChatPreview(channelId) {
     secondaryTextFieldRef: channelId.tagListInputRef,
   };
   obj4.portal = channelId(1383).isAndroid();
-  items2[1] = closure_17(channelId(19675).PortalKeyboardRenderer, obj4);
+  items2[1] = closure_17(channelId(19695).PortalKeyboardRenderer, obj4);
   obj2.children = items2;
   obj.children = closure_18(View, obj2);
   return closure_17(View, obj);
@@ -505,7 +505,11 @@ export default function NewMessageScreen(navigation) {
         return () => {
           const obj2 = { type: "CHANNEL_DELETE", channel: null };
           const obj = source_page(572);
-          obj2.channel = { id: navigation(8632).FAKE_PLACEHOLDER_PRIVATE_CHANNEL_ID, guild_id: "t", parent_id: "JSON" };
+          obj2.channel = {
+            id: navigation(8632).FAKE_PLACEHOLDER_PRIVATE_CHANNEL_ID,
+            guild_id: "t",
+            parent_id: "default",
+          };
           obj.dispatch(obj2);
         };
       }
@@ -544,8 +548,8 @@ export default function NewMessageScreen(navigation) {
   require("GroupDMNitroUpsellModel");
   enabled = config.enabled;
   if (enabled) {
-    enabled = tmp13(12741).isGroupDMNitroUpsellAudience(tmp23);
-    const tmp13Result = tmp13(12741);
+    enabled = tmp13(12853).isGroupDMNitroUpsellAudience(tmp23);
+    const tmp13Result = tmp13(12853);
   }
   const items7 = [navigation, selectedUserIds.length, FAKE_PLACEHOLDER_PRIVATE_CHANNEL_ID, tmp20, result];
   const layoutEffect = obj.useLayoutEffect(() => {
@@ -710,7 +714,7 @@ export default function NewMessageScreen(navigation) {
     if (constants) {
       if (stateFromStores1) {
         const obj = {
-          icon: _modDef11357,
+          icon: _modDef11551,
           IconComponent: GroupPlusIcon.GroupPlusIcon,
           label: null,
           iconVariant: "default",

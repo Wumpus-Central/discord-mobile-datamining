@@ -20,11 +20,11 @@ function WaterfallRow(node) {
   ({ onSelect: dependencyMap, onToggle: noop, onExpandSubtree: closure_4 } = node);
   const tmp = closure_11();
   const detail = tmp;
-  const perfCategoryColors = node(19937).usePerfCategoryColors();
+  const perfCategoryColors = node(19949).usePerfCategoryColors();
   if (collapsed) {
     let ChevronSmallDownIcon = tmp2(7889).ChevronSmallRightIcon;
   } else {
-    ChevronSmallDownIcon = tmp2(13518).ChevronSmallDownIcon;
+    ChevronSmallDownIcon = tmp2(11372).ChevronSmallDownIcon;
   }
   if (node.failed) {
     let running = tmp.failed;
@@ -64,7 +64,7 @@ function WaterfallRow(node) {
   obj2.accessibilityState = obj3;
   const obj4 = { style: null, children: null };
   const items1 = [tmp.rowTop];
-  let obj = node(19937);
+  let obj = node(19949);
   items1[1] = { paddingLeft: node.depth * selected(575).space.PX_12 };
   obj4.style = items1;
   if (node.children.length > 0) {
@@ -136,7 +136,7 @@ function WaterfallRow(node) {
     children: node.operation,
   };
   const obj5 = { paddingLeft: node.depth * selected(575).space.PX_12 };
-  obj16.children = node(19938).perfNodeDuration(node);
+  obj16.children = node(19950).perfNodeDuration(node);
   items2[7] = tmp13(node(5926).Text, obj16);
   obj4.children = items2;
   const items4 = [closure_9(closure_6, obj4), ,];
@@ -157,8 +157,8 @@ function WaterfallRow(node) {
     const obj21 = { paddingLeft: node.depth * selected(575).space.PX_12 };
     items6[1] = obj21;
     obj20.style = items6;
-    const tmp2Result2 = tmp2(19938);
-    obj20.children = tmp2(19938)
+    const tmp2Result2 = tmp2(19950);
+    obj20.children = tmp2(19950)
       .perfNodeSections(node)
       .map((item) => {
         ({ title, rows } = item);
@@ -201,7 +201,7 @@ function WaterfallRow(node) {
         return React6(timestampProducer, obj, title);
       });
     tmp13Result6 = tmp13(closure_6, obj20);
-    const perfNodeSectionsResult = tmp2(19938).perfNodeSections(node);
+    const perfNodeSectionsResult = tmp2(19950).perfNodeSections(node);
   }
   items4[2] = tmp13Result6;
   obj2.children = items4;

@@ -157,7 +157,7 @@ let closure_33 = {
   code: "(function ConjureAppChannelChatSheetTsx18(finished){let[targetProgress,onCloseSettled,scheduleOnRN]=this.__closure;if(finished===true&&targetProgress===0&&onCloseSettled!=null){scheduleOnRN(onCloseSettled);}})",
 };
 let closure_34 = {
-  code: "(function ConjureAppChannelChatSheetTsx19(event,success){let[dragStart,progress,withSpring,springStandard,_worklet_12861557554136_init_data,onCloseSettled,scheduleOnRN,SETTLE_VELOCITY,SETTLE_FRACTION,_worklet_8522719607831_init_data,onOpenChange]=this.__closure;const fromOpen=dragStart.get()>=0.5;if(!success){const targetProgress=fromOpen?1:0;progress.set(withSpring(targetProgress,springStandard,'respect-motion-settings',function ConjureAppChannelChatSheetTsx17Factory([_worklet_12861557554136_init_data,targetProgress,onCloseSettled,scheduleOnRN]){const ConjureAppChannelChatSheetTsx17=function(finished){if(finished===true&&targetProgress===0&&onCloseSettled!=null){scheduleOnRN(onCloseSettled);}};ConjureAppChannelChatSheetTsx17.__closure=[targetProgress,onCloseSettled,scheduleOnRN];ConjureAppChannelChatSheetTsx17.__workletHash=12861557554136;ConjureAppChannelChatSheetTsx17.__initData=_worklet_12861557554136_init_data;return ConjureAppChannelChatSheetTsx17;}([_worklet_12861557554136_init_data,targetProgress,onCloseSettled,scheduleOnRN])));return;}const p=progress.get();let nextOpen=fromOpen;if(event.velocityY<-SETTLE_VELOCITY){nextOpen=true;}else if(event.velocityY>SETTLE_VELOCITY){nextOpen=false;}else{const threshold=fromOpen?1-SETTLE_FRACTION:SETTLE_FRACTION;nextOpen=p>=threshold;}const targetProgress=nextOpen?1:0;progress.set(withSpring(targetProgress,springStandard,'respect-motion-settings',function ConjureAppChannelChatSheetTsx18Factory([_worklet_8522719607831_init_data,targetProgress,onCloseSettled,scheduleOnRN]){const ConjureAppChannelChatSheetTsx18=function(finished){if(finished===true&&targetProgress===0&&onCloseSettled!=null){scheduleOnRN(onCloseSettled);}};ConjureAppChannelChatSheetTsx18.__closure=[targetProgress,onCloseSettled,scheduleOnRN];ConjureAppChannelChatSheetTsx18.__workletHash=8522719607831;ConjureAppChannelChatSheetTsx18.__initData=_worklet_8522719607831_init_data;return ConjureAppChannelChatSheetTsx18;}([_worklet_8522719607831_init_data,targetProgress,onCloseSettled,scheduleOnRN])));if(nextOpen!==fromOpen)scheduleOnRN(onOpenChange,nextOpen);})",
+  code: "(function ConjureAppChannelChatSheetTsx19(event,success){let[dragStart,progress,withSpring,springStandard,_worklet_12861557554136_init_data,onCloseSettled,scheduleOnRN,onOpenChange,SETTLE_VELOCITY,SETTLE_FRACTION,_worklet_8522719607831_init_data]=this.__closure;const fromOpen=dragStart.get()>=0.5;if(!success){const targetProgress=fromOpen?1:0;progress.set(withSpring(targetProgress,springStandard,'respect-motion-settings',function ConjureAppChannelChatSheetTsx17Factory([_worklet_12861557554136_init_data,targetProgress,onCloseSettled,scheduleOnRN]){const ConjureAppChannelChatSheetTsx17=function(finished){if(finished===true&&targetProgress===0&&onCloseSettled!=null){scheduleOnRN(onCloseSettled);}};ConjureAppChannelChatSheetTsx17.__closure=[targetProgress,onCloseSettled,scheduleOnRN];ConjureAppChannelChatSheetTsx17.__workletHash=12861557554136;ConjureAppChannelChatSheetTsx17.__initData=_worklet_12861557554136_init_data;return ConjureAppChannelChatSheetTsx17;}([_worklet_12861557554136_init_data,targetProgress,onCloseSettled,scheduleOnRN])));scheduleOnRN(onOpenChange,fromOpen);return;}const p=progress.get();let nextOpen=fromOpen;if(event.velocityY<-SETTLE_VELOCITY){nextOpen=true;}else if(event.velocityY>SETTLE_VELOCITY){nextOpen=false;}else{const threshold=fromOpen?1-SETTLE_FRACTION:SETTLE_FRACTION;nextOpen=p>=threshold;}const targetProgress=nextOpen?1:0;progress.set(withSpring(targetProgress,springStandard,'respect-motion-settings',function ConjureAppChannelChatSheetTsx18Factory([_worklet_8522719607831_init_data,targetProgress,onCloseSettled,scheduleOnRN]){const ConjureAppChannelChatSheetTsx18=function(finished){if(finished===true&&targetProgress===0&&onCloseSettled!=null){scheduleOnRN(onCloseSettled);}};ConjureAppChannelChatSheetTsx18.__closure=[targetProgress,onCloseSettled,scheduleOnRN];ConjureAppChannelChatSheetTsx18.__workletHash=8522719607831;ConjureAppChannelChatSheetTsx18.__initData=_worklet_8522719607831_init_data;return ConjureAppChannelChatSheetTsx18;}([_worklet_8522719607831_init_data,targetProgress,onCloseSettled,scheduleOnRN])));scheduleOnRN(onOpenChange,nextOpen);})",
 };
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/app_channel/native/ConjureAppChannelChatSheet.tsx");
@@ -725,10 +725,10 @@ export default function ConjureAppChannelChatSheet(progress) {
       closure_32,
       c5,
       _mod1715.scheduleOnRN,
+      c3,
       750,
       0.22,
       closure_33,
-      c3,
     ];
     c0 = undefined;
     c1 = undefined;
@@ -746,39 +746,39 @@ export default function ConjureAppChannelChatSheet(progress) {
       constructor(arg0, arg1) {
         tmp = closure_0.get() >= 0.5;
         if (arg1) {
-          tmp15 = arg0;
+          tmp17 = arg0;
           obj = closure_1;
           flag = true;
-          if (arg0.velocityY >= -closure_7) {
+          if (arg0.velocityY >= -closure_8) {
             flag = false;
-            if (arg0.velocityY <= tmp17) {
-              tmp18 = closure_8;
+            if (arg0.velocityY <= tmp19) {
+              tmp20 = closure_9;
               if (tmp) {
                 num3 = 1;
-                diff = 1 - tmp18;
+                diff = 1 - tmp20;
               } else {
-                diff = tmp18;
+                diff = tmp20;
               }
-              tmp20 = tmp16 >= diff;
+              tmp22 = tmp18 >= diff;
             }
           }
           num4 = 0;
           if (flag) {
             num4 = 1;
           }
-          tmp21 = closure_3;
-          tmp22 = closure_9;
+          tmp23 = closure_3;
+          tmp24 = closure_10;
           items = [, , ,];
-          items[0] = closure_9;
+          items[0] = closure_10;
           items[1] = num4;
-          tmp23 = closure_5;
+          tmp25 = closure_5;
           items[2] = closure_5;
           items[3] = closure_6;
           closure_0 = undefined;
           closure_1 = undefined;
           closure_2 = undefined;
-          tmp25 = items;
-          [tmp26, tmp27, tmp28, tmp29] = items;
+          tmp27 = items;
+          [tmp28, tmp29, tmp30, tmp31] = items;
           class ConjureAppChannelChatSheetTsx18 {
             constructor(arg0) {
               tmp = true === arg0;
@@ -801,23 +801,22 @@ export default function ConjureAppChannelChatSheet(progress) {
             }
           }
           items1 = [, ,];
-          items1[0] = tmp27;
-          items1[1] = tmp28;
-          items1[2] = tmp29;
+          items1[0] = tmp29;
+          items1[1] = tmp30;
+          items1[2] = tmp31;
           ConjureAppChannelChatSheetTsx18.__closure = items1;
           num5 = 8522719607831;
           ConjureAppChannelChatSheetTsx18.__workletHash = 8522719607831;
-          ConjureAppChannelChatSheetTsx18.__initData = tmp26;
+          ConjureAppChannelChatSheetTsx18.__initData = tmp28;
           str2 = "respect-motion-settings";
-          tmp30 = num4;
-          tmp31 = tmp21;
-          tmp32 = ConjureAppChannelChatSheetTsx18;
-          tmp24 = closure_6;
-          result = obj.set(closure_2(num4, tmp21, "respect-motion-settings", ConjureAppChannelChatSheetTsx18));
-          if (flag !== tmp) {
-            tmp34 = closure_10;
-            tmp24Result = tmp24(closure_10, flag);
-          }
+          tmp32 = num4;
+          tmp33 = tmp23;
+          tmp34 = ConjureAppChannelChatSheetTsx18;
+          tmp26 = closure_6;
+          result = obj.set(closure_2(num4, tmp23, "respect-motion-settings", ConjureAppChannelChatSheetTsx18));
+          tmp36 = closure_7;
+          tmp26Result = tmp26(closure_7, flag);
+          return;
         } else {
           num = 0;
           if (tmp) {
@@ -830,13 +829,12 @@ export default function ConjureAppChannelChatSheet(progress) {
           items2[1] = num;
           tmp5 = closure_5;
           items2[2] = closure_5;
-          tmp6 = closure_6;
           items2[3] = closure_6;
           closure_0 = undefined;
           closure_1 = undefined;
           closure_2 = undefined;
           tmp7 = items2;
-          [tmp8, tmp9, r10028, tmp10] = items2;
+          [tmp8, tmp9, tmp10, r10033] = items2;
           class ConjureAppChannelChatSheetTsx17 {
             constructor(arg0) {
               tmp = true === arg0;
@@ -860,6 +858,7 @@ export default function ConjureAppChannelChatSheet(progress) {
           }
           items3 = [, ,];
           items3[0] = tmp9;
+          items3[1] = tmp10;
           class ConjureAppChannelChatSheetTsx18 {
             constructor(arg0) {
               tmp = true === arg0;
@@ -881,7 +880,6 @@ export default function ConjureAppChannelChatSheet(progress) {
               return;
             }
           }
-          items3[2] = tmp10;
           ConjureAppChannelChatSheetTsx17.__closure = items3;
           num2 = 12861557554136;
           ConjureAppChannelChatSheetTsx17.__workletHash = 12861557554136;
@@ -891,14 +889,17 @@ export default function ConjureAppChannelChatSheet(progress) {
           tmp12 = tmp3;
           tmp13 = ConjureAppChannelChatSheetTsx17;
           tmp2 = closure_1;
+          tmp6 = closure_6;
           result1 = closure_1.set(closure_2(num, tmp3, "respect-motion-settings", ConjureAppChannelChatSheetTsx17));
+          tmp15 = closure_7;
+          tmp6Result = tmp6(closure_7, tmp);
+          return;
         }
-        return;
       }
     }
     const items5 = [tmp22, tmp23, tmp24, tmp25, tmp26, tmp27, tmp28, tmp29, tmp30, tmp31, tmp32];
     ConjureAppChannelChatSheetTsx19.__closure = items5;
-    ConjureAppChannelChatSheetTsx19.__workletHash = 3427004265197;
+    ConjureAppChannelChatSheetTsx19.__workletHash = 5961195242860;
     ConjureAppChannelChatSheetTsx19.__initData = tmp21;
     return Gesture.Pan()
       .activeOffsetY([-10, 10])

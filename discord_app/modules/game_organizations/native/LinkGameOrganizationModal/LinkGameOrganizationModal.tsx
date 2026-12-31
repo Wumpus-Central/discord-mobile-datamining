@@ -23,7 +23,7 @@ function NoLinkableGameOrganizationsModal(game) {
     obj[constants.NO_ORGANIZATIONS] = obj2;
     return obj;
   }, items);
-  return jsx(game(12725).Modal, { screens: navigatorScreens, initialRouteName: constants.NO_ORGANIZATIONS });
+  return jsx(game(12839).Modal, { screens: navigatorScreens, initialRouteName: constants.NO_ORGANIZATIONS });
 }
 function LinkGameOrganizationStepModal(game) {
   game = game.game;
@@ -120,8 +120,8 @@ function LinkGameOrganizationStepModal(game) {
   obj3.headerBackTitle = intl.string(game(gameOrganizations[16]).t["13/7kX"]);
   return callback(game(gameOrganizations[14]).StepModal, obj3);
 }
-const LinkGameOrganizationStep = fn(21185).LinkGameOrganizationStep;
-const LinkGameOrganizationModalConstants = fn(21188);
+const LinkGameOrganizationStep = fn(21192).LinkGameOrganizationStep;
+const LinkGameOrganizationModalConstants = fn(21195);
 ({ LinkGameOrganizationScenes: closure_6, closeLinkGameOrganizationModal: metroImportDefault } =
   LinkGameOrganizationModalConstants);
 const jsx = fn(21).jsx;

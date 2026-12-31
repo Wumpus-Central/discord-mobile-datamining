@@ -108,7 +108,7 @@ export default function UserSettingsStartupTimings() {
             return obj6;
           } else {
             closure_128_0 = value;
-            closure_128_1 = tmp5(11475)(closure_128_0);
+            closure_128_1 = tmp5(11669)(closure_128_0);
             const obj7 = { message: closure_128_1 };
             tmp2(9209).showShareActionSheet(obj7, "Startup Timing");
             c3 = 3;

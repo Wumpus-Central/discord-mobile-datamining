@@ -2073,7 +2073,7 @@ export default {
     const obj2 = {
       query: channelTypes.query,
       guildId: channel.getGuildId(),
-      limit: "isArray",
+      limit: "DARK",
       fuzzy: "JSON",
       filter(type) {
         let hasItem = null == channelTypes;
@@ -2261,7 +2261,7 @@ export default {
                   closure_2_5.push(obj);
                 }
               }
-              obj2 = flag(11681);
+              obj2 = flag(11846);
             }
           });
         });

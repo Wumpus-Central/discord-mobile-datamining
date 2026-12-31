@@ -156,20 +156,20 @@ export function ShopCategory(category) {
   dependencyMap = category(1509).useNavigation();
   const unpublishedAt = category.unpublishedAt;
   let obj = category(1509);
-  const filteredAndSortedProducts = category(17733).useFilteredAndSortedProducts({
+  const filteredAndSortedProducts = category(17754).useFilteredAndSortedProducts({
     products: category.products,
     bypassAndroidUnsyncedFilter: category.isOrbsExclusive,
   });
   const mobileBannerUrl = category.mobileBannerUrl;
-  let obj2 = category(17733);
+  let obj2 = category(17754);
   let obj3 = { products: category.products, bypassAndroidUnsyncedFilter: category.isOrbsExclusive };
-  const collectiblesShopDeepLinkProps = category(18592).useCollectiblesShopDeepLinkProps({
+  const collectiblesShopDeepLinkProps = category(18611).useCollectiblesShopDeepLinkProps({
     products: filteredAndSortedProducts,
   });
   ({ productIndex, initialProductSkuId } = collectiblesShopDeepLinkProps);
   const initialVariantIndex = collectiblesShopDeepLinkProps.initialVariantIndex;
   const ref = unpublishedAt.useRef(null);
-  const obj4 = category(18592);
+  const obj4 = category(18611);
   items = [category.storeListingId];
   const recyclingState = category(7793).useRecyclingState(null, items, () => {
     const current = ref.current;
@@ -182,19 +182,19 @@ export function ShopCategory(category) {
   if (tmp9) {
     tmp9 = productIndex > 0;
   }
-  const obj7 = category(18595);
+  const obj7 = category(18614);
   const scrollToInitialIndexOnce = obj7.useScrollToInitialIndexOnce({
     shouldScroll: tmp9,
     initialScrollIndex: productIndex,
     flashListRef: ref,
-    afterMs: category(18595).INITIAL_SCROLL_DELAY_MS,
+    afterMs: category(18614).INITIAL_SCROLL_DELAY_MS,
     resetKey: category.storeListingId,
   });
   const obj8 = {
     shouldScroll: tmp9,
     initialScrollIndex: productIndex,
     flashListRef: ref,
-    afterMs: category(18595).INITIAL_SCROLL_DELAY_MS,
+    afterMs: category(18614).INITIAL_SCROLL_DELAY_MS,
     resetKey: category.storeListingId,
   };
   collectiblesAnalyticsContext = category(8940).useCollectiblesAnalyticsContext();

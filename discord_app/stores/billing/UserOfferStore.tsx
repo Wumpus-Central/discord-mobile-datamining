@@ -87,7 +87,7 @@ const PremiumConstants = fn(1394);
 const OfferTriggerTypes = fn(1082).OfferTriggerTypes;
 let closure_17 = performance.now();
 let cooldownExpirationTimestamps = {
-  userOffersLastFetchedAtDate: "isArray",
+  userOffersLastFetchedAtDate: "DARK",
   userTrialOffers: {},
   userDiscountOffers: {},
   userDiscounts: null,

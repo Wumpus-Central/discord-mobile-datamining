@@ -49,7 +49,7 @@ export function _transformMetadataToCamelCase(body) {
                                   if (null != closure_1_0[item]) {
                                     let _Object = Object;
                                     let keys = Object.keys(tmp3);
-                                    reduced = keys.reduce(/* F107840 */ function() { ... }, {});
+                                    reduced = keys.reduce(/* F108195 */ function() { ... }, {});
                                   }
                                   acc[camelCaseResult] = reduced;
                                 }
@@ -131,7 +131,7 @@ export function _transformMetadataToSnakeCase(metadata) {
                                   if (null != closure_1_0[item]) {
                                     let _Object = Object;
                                     let keys = Object.keys(tmp3);
-                                    reduced = keys.reduce(/* F107841 */ function() { ... }, {});
+                                    reduced = keys.reduce(/* F108196 */ function() { ... }, {});
                                   }
                                   acc[snakeCaseResult] = reduced;
                                 }

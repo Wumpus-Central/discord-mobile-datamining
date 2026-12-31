@@ -4,8 +4,8 @@ import _modDef4499 from "../intl/ConjureUntranslated.messages.js";
 import ConjureConnectionStore from "../connection/ConjureConnectionStore.tsx";
 import ConjureRemix from "ConjureRemix.tsx";
 import useIsConjureProjectLive from "../publish/useIsConjureProjectLive.tsx";
-import conjureUserMessageLimit from "../chat/conjureUserMessageLimit.tsx";
 import conjureMoveSettling from "../server_share/conjureMoveSettling.tsx";
+import conjureUserMessageLimit from "../chat/conjureUserMessageLimit.tsx";
 import startConjureScopeMigration from "../server_share/startConjureScopeMigration.tsx";
 import size from "../../../../_runtime/metro/00002__.js";
 
@@ -42,8 +42,8 @@ export function conjureCopyConversionMessage(arg0, arg1) {
   return combined;
 }
 export function conjureCopyChangesMaxLength() {
-  let str = arg0;
-  if (arg0 === undefined) {
+  let str = name;
+  if (name === undefined) {
     str = "";
   }
   let str2 = str;
@@ -82,7 +82,7 @@ export function conjureCopyChangesMaxLength() {
   const bound = Math.max(combined.length, combined1.length);
   return conjureUserMessageLimit.CONJURE_USER_MESSAGE_MAX_LENGTH - bound - 2;
 }
-export function conjureCopyKeepsUpdates(project, id, arg2, arg3) {
+export function conjureCopyKeepsUpdates(install_scope, id1, arg2, arg3) {
   let str = arg3;
   if (arg3 === undefined) {
     str = "";
@@ -92,18 +92,18 @@ export function conjureCopyKeepsUpdates(project, id, arg2, arg3) {
     tmp = "" === str.trim();
   }
   if (tmp) {
-    tmp = !ConjureRemix.conjureCopyChangesType(project, id);
+    tmp = !ConjureRemix.conjureCopyChangesType(install_scope, id1);
   }
   return tmp;
 }
-export function conjureCopyAutoPublishes(project, id, arg2, arg3, arg4) {
+export function conjureCopyAutoPublishes(install_scope, id1, arg2, arg3) {
   let str = arg3;
   if (arg3 === undefined) {
     str = "";
   }
   let isConjureProjectLiveResult = arg4;
   if (arg4 === undefined) {
-    isConjureProjectLiveResult = useIsConjureProjectLive.isConjureProjectLive(project);
+    isConjureProjectLiveResult = useIsConjureProjectLive.isConjureProjectLive(install_scope);
   }
   if (str === undefined) {
     str = "";
@@ -113,56 +113,24 @@ export function conjureCopyAutoPublishes(project, id, arg2, arg3, arg4) {
     tmp4 = "" === str.trim();
   }
   if (tmp4) {
-    tmp4 = !ConjureRemix.conjureCopyChangesType(project, id);
+    tmp4 = !ConjureRemix.conjureCopyChangesType(install_scope, id1);
   }
   let tmp7 = tmp4;
   if (tmp7) {
-    tmp7 = null == id || isConjureProjectLiveResult;
-    const tmp9 = null == id || isConjureProjectLiveResult;
+    tmp7 = null == id1 || isConjureProjectLiveResult;
+    const tmp9 = null == id1 || isConjureProjectLiveResult;
   }
   return tmp7;
 }
-export function conjureCopySubmitLabel(hasChanges) {
-  let flag = hasChanges.hasChanges;
-  ({ autoPublishes, keepsUpdates, serverId, changesType } = hasChanges);
-  if (flag === undefined) {
-    flag = false;
-  }
-  let tmp = dependencyMap;
-  const intl = util.intl;
-  const string = intl.string;
-  if (autoPublishes) {
-    if (null != serverId) {
-      tmp = _modDef4499;
-      let HC4Z7C = tmp.eayJhs;
-    } else {
-      HC4Z7C = _modDef4499.HC4Z7C;
-    }
-    string(HC4Z7C);
-  } else {
-    if (keepsUpdates) {
-      let stringResult1 = string(_modDef4499.XWgAfc);
-    } else {
-      if (changesType) {
-        if (!flag) {
-          let v9GD0lR = _modDef4499["9GD0lR"];
-        }
-        stringResult1 = string(v9GD0lR);
-      }
-      v9GD0lR = _modDef4499["xMU5+Y"];
-    }
-    return stringResult1;
-  }
-}
-export function sendConjureCopyFirstMessage(name, id, id, arg3) {
+export function sendConjureCopyFirstMessage(name, id, id1, arg3) {
   let str = arg3;
   if (arg3 === undefined) {
     str = "";
   }
   const trimmed = str.trim();
-  if (obj.conjureCopyChangesType(name, id)) {
+  if (obj.conjureCopyChangesType(name, id1)) {
     let str3 = "removed";
-    if (null != id) {
+    if (null != id1) {
       str3 = "added";
     }
     const result = conjureMoveSettling.startConjureMoveSettling(id);

@@ -28,7 +28,7 @@ export default noop.memo(function GuildRoleConnectionsModal(guildId) {
       return jsx(guildId(8093).HeaderActionButton, { source: onClose(8094), onPress, accessibilityLabel: null });
     };
     obj2.render = function render() {
-      return jsx(onClose(12565), { guildId, onCloseModal });
+      return jsx(onClose(12681), { guildId, onCloseModal });
     };
     obj[GUILD_ROLE_CONNECTIONS_SCREEN] = obj2;
     return obj;

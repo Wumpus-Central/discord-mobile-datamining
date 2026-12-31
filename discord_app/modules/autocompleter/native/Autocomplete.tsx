@@ -37,7 +37,7 @@ const jsxProd = fn(21);
 const createStyles = fn(5398);
 let obj2 = {
   row: {
-    height: fn(11547).AUTOCOMPLETE_ROW_HEIGHT,
+    height: fn(11714).AUTOCOMPLETE_ROW_HEIGHT,
     paddingVertical: 0,
     backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH,
   },
@@ -56,7 +56,7 @@ let obj2 = {
   labelRow: null,
 };
 let obj3 = {
-  height: fn(11547).AUTOCOMPLETE_ROW_HEIGHT,
+  height: fn(11714).AUTOCOMPLETE_ROW_HEIGHT,
   paddingVertical: 0,
   backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH,
 };

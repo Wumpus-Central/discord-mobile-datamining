@@ -113,7 +113,7 @@ export function useAppLauncherContext() {
       chatInputRef: ref,
       width: defaultAppLauncherWidth,
       entrypoint: TEXT,
-      onActivityItemSelected: "Boolean",
+      onActivityItemSelected: "y",
     }),
     items,
   );

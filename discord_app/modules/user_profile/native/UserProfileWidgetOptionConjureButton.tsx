@@ -5,8 +5,6 @@ import Text_Text from "../../../design/components/Text/native/Text.tsx";
 import MagicWandIcon from "../../../design/components/Icon/native/redesign/generated/MagicWandIcon.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
 
-const require = globalThis.__r;
-
 require = fn;
 const Pressable = fn(17).Pressable;
 const jsxProd = fn(21);
@@ -37,14 +35,9 @@ export default function UserProfileWidgetOptionConjureButton(arg0) {
     padding = padding(575).space.PX_12;
   }
   dependencyMap = closure_7();
-  let obj = {
+  const obj = {
     onPress: noop.useCallback(() => {
-      const obj = require("ActionSheetActionCreators");
-      obj.showActionSheet({
-        content: closure_1_5(padding(button[6]), {}),
-        key: require("ConjureCustomWidgetSheet").CONJURE_CUSTOM_WIDGET_SHEET_KEY,
-        stackingBehavior: "stack",
-      });
+      padding(button[5])({ surface: "profile_widget", guildId: null });
     }, []),
     accessibilityRole: "button",
     style(pressed) {

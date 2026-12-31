@@ -1,12 +1,14 @@
 // discord_app/modules/activities/panel/native/pip/usePIPAvoidanceSpecs.tsx
 import _mod1662 from "../../../../../../_runtime/metro/01662__.js";
 import cheapWorkletShallowEqual from "../../../../reanimated/native/cheapWorkletShallowEqual.tsx";
-import updateSharedValueIfChangedDefault from "../../../../reanimated/utils/updateSharedValueIfChanged.native.tsx";
 import useAnimatedKeyboardHeightDefault from "../../../../keyboard/native/useAnimatedKeyboardHeight.tsx";
+import updateSharedValueIfChangedDefault from "../../../../reanimated/utils/updateSharedValueIfChanged.native.tsx";
 import getPIPBottomOffsetForPIPModeDefault from "../../../../panels/morphable/native/getPIPBottomOffsetForPIPMode.tsx";
-import useScreenNameSharedValueDefault from "../../../../panels/morphable/native/useScreenNameSharedValue.tsx";
+import useScreenNameSharedValue from "../../../../panels/morphable/native/useScreenNameSharedValue.tsx";
 import getAdjustedBottomOffsetsDefault from "../../../../panels/morphable/native/getAdjustedBottomOffsets.tsx";
 import size from "../../../../../../_runtime/metro/00002__.js";
+
+const useScreenNameSharedValueDefault = useScreenNameSharedValue;
 
 let closure_3 = {
   code: "(function usePIPAvoidanceSpecsTsx1(){let[keyboardHeight,workletSafeAreaBottom,screenName]=this.__closure;return{keyboardHeight:keyboardHeight.get(),safeAreaBottom:workletSafeAreaBottom,screenName:screenName.get()};})",
@@ -16,19 +18,28 @@ let closure_4 = {
 };
 const result = size.fileFinishedImporting("modules/activities/panel/native/pip/usePIPAvoidanceSpecs.tsx");
 
-export default function usePIPAvoidanceSpecs(bottom) {
-  const sharedValue = _mod1662.useSharedValue({ top: 0, bottom: 0 });
-  const tmp5 = useAnimatedKeyboardHeightDefault();
-  const tmp6 = useScreenNameSharedValueDefault();
-  items = [_undefined3, tmp5, bottom.bottom, tmp6];
-  [tmp7, tmp8, tmp9, tmp10] = items;
+export default function usePIPAvoidanceSpecs(safeAreaBottom) {
+  let obj = _mod1662;
+  const tmp4 = getPIPBottomOffsetForPIPModeDefault;
+  let rect = { top: 0, bottom: null };
+  rect.bottom = getAdjustedBottomOffsetsDefault({
+    screenBottomOffset: tmp4(useScreenNameSharedValue.getCurrentScreenName()),
+    safeAreaBottom: safeAreaBottom.bottom,
+    keyboardHeight: 0,
+  }).bottomOffset;
+  const sharedValue = obj.useSharedValue(rect);
+  const tmp4Result = tmp4(useScreenNameSharedValue.getCurrentScreenName());
+  const tmp7 = useAnimatedKeyboardHeightDefault();
+  const tmp8 = useScreenNameSharedValueDefault();
+  items = [_undefined3, tmp7, safeAreaBottom.bottom, tmp8];
+  [tmp9, tmp10, tmp11, tmp12] = items;
   function usePIPAvoidanceSpecsTsx1() {
     return { keyboardHeight: _undefined.get(), safeAreaBottom, screenName: _undefined2.get() };
   }
-  const items1 = [tmp8, tmp9, tmp10];
+  const items1 = [tmp10, tmp11, tmp12];
   usePIPAvoidanceSpecsTsx1.__closure = items1;
   usePIPAvoidanceSpecsTsx1.__workletHash = 2556146122772;
-  usePIPAvoidanceSpecsTsx1.__initData = tmp7;
+  usePIPAvoidanceSpecsTsx1.__initData = tmp9;
   const items2 = [
     closure_4,
     cheapWorkletShallowEqual.cheapWorkletShallowEqual,
@@ -42,7 +53,7 @@ export default function usePIPAvoidanceSpecs(bottom) {
   c2 = undefined;
   c3 = undefined;
   c4 = undefined;
-  [tmp11, tmp12, tmp13, tmp14, tmp15, tmp16] = items2;
+  [tmp13, tmp14, tmp15, tmp16, tmp17, tmp18] = items2;
   function usePIPAvoidanceSpecsTsx2(screenName, arg1) {
     if (!_undefined(screenName, tmp)) {
       ({ keyboardHeight, safeAreaBottom } = screenName);
@@ -52,10 +63,10 @@ export default function usePIPAvoidanceSpecs(bottom) {
     }
     tmp = arg1;
   }
-  const items3 = [tmp12, tmp13, tmp14, tmp15, tmp16];
+  const items3 = [tmp14, tmp15, tmp16, tmp17, tmp18];
   usePIPAvoidanceSpecsTsx2.__closure = items3;
   usePIPAvoidanceSpecsTsx2.__workletHash = 12351742460170;
-  usePIPAvoidanceSpecsTsx2.__initData = tmp11;
+  usePIPAvoidanceSpecsTsx2.__initData = tmp13;
   const animatedReaction = _mod1662.useAnimatedReaction(usePIPAvoidanceSpecsTsx1, usePIPAvoidanceSpecsTsx2);
   return sharedValue;
 }

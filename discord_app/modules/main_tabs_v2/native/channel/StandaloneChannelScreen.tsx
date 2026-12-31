@@ -464,9 +464,16 @@ export default noop.memo(function StandaloneChannelScreen(guildId) {
                 }
                 if (tmp20) {
                   if (!result) {
-                    const obj13 = { style: memo, children: null };
-                    let tmp43 = null;
+                    let container = memo;
                     const fn = () => conjureDMAppChannel.closeDMAppChannel(stateFromStores.id);
+                    if (tmp38) {
+                      container = memo;
+                      if (!isChatBesideChannelList) {
+                        container = tmp.container;
+                      }
+                    }
+                    const obj13 = { style: container, children: null };
+                    let tmp43 = null;
                     if (tmp36) {
                       tmp43 = null;
                       if (!tmp38) {
@@ -482,11 +489,11 @@ export default noop.memo(function StandaloneChannelScreen(guildId) {
                     }
                     items9[1] = renderHeaderResult;
                     if (tmp36) {
-                      let container = tmp.container;
+                      let container2 = tmp.container;
                     } else {
-                      container = contentContainer;
+                      container2 = contentContainer;
                     }
-                    const obj16 = { style: container, children: null };
+                    const obj16 = { style: container2, children: null };
                     const obj17 = {
                       channel: stateFromStores,
                       headerVisible: !tmp38,

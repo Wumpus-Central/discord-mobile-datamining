@@ -13,7 +13,7 @@ import noop from "../../../../_runtime/metro/00019__.js";
 const GuildIconDefault = GuildIcon;
 
 require = fn;
-const GUILD_ITEM_BADGE_SIZE = fn(19170).GUILD_ITEM_BADGE_SIZE;
+const GUILD_ITEM_BADGE_SIZE = fn(19189).GUILD_ITEM_BADGE_SIZE;
 const jsx = fn(21).jsx;
 const createStyles = fn(5398);
 let obj = { guildIcon: null, geoRestrictedBadge: null };
@@ -38,7 +38,7 @@ export default noop.memo(function GuildsBarGeoRestrictedGuild(restrictedGuild) {
   restrictedGuild = restrictedGuild.restrictedGuild;
   const tmp = closure_5();
   let animatableSourceWithFallback = null;
-  let obj = restrictedGuild(19182);
+  let obj = restrictedGuild(19201);
   const tmp2 = restrictedGuild;
   if (null != restrictedGuild.icon) {
     animatableSourceWithFallback = AvatarUtilsDefault.getAnimatableSourceWithFallback(false, (canAnimate) => {
@@ -75,7 +75,7 @@ export default noop.memo(function GuildsBarGeoRestrictedGuild(restrictedGuild) {
     selected: false,
     unread: false,
     circle: false,
-    styles: restrictedGuild(19182).useGuildsBarAnimatedWrapperStyles({
+    styles: restrictedGuild(19201).useGuildsBarAnimatedWrapperStyles({
       disableSelectedColor: true,
       disableBGColor: true,
     }),
@@ -83,12 +83,12 @@ export default noop.memo(function GuildsBarGeoRestrictedGuild(restrictedGuild) {
     isDragTarget: false,
     config: memo,
     cutouts: items,
-    overState: "Array",
+    overState: "isArray",
     externalChildren: "absolute",
     expandedChildren: 0,
     children: 0,
   };
-  const guildsBarAnimatedWrapperStyles = restrictedGuild(19182).useGuildsBarAnimatedWrapperStyles({
+  const guildsBarAnimatedWrapperStyles = restrictedGuild(19201).useGuildsBarAnimatedWrapperStyles({
     disableSelectedColor: true,
     disableBGColor: true,
   });
@@ -121,7 +121,7 @@ export default noop.memo(function GuildsBarGeoRestrictedGuild(restrictedGuild) {
     selected: false,
     unread: false,
     circle: false,
-    styles: restrictedGuild(19182).useGuildsBarAnimatedWrapperStyles({
+    styles: restrictedGuild(19201).useGuildsBarAnimatedWrapperStyles({
       disableSelectedColor: true,
       disableBGColor: true,
     }),
@@ -129,7 +129,7 @@ export default noop.memo(function GuildsBarGeoRestrictedGuild(restrictedGuild) {
     isDragTarget: false,
     config: memo,
     cutouts: items,
-    overState: "Array",
+    overState: "isArray",
     externalChildren: "absolute",
     expandedChildren: 0,
     children: 0,

@@ -100,11 +100,12 @@ function ConjureChannelSettingRow(def) {
   const items4 = [value];
   const memo = found.useMemo(() => useConjureSettingPickerOptions.conjureSettingPickedIds(value), items4);
   let obj2 = guildId(504);
-  const conjureChannelBotAccessWarning = guildId(11187).useConjureChannelBotAccessWarning(
+  const conjureChannelBotAccessWarning = guildId(11189).useConjureChannelBotAccessWarning(
     projectId,
     guildId,
     isPreview,
     memo,
+    def.channel_access,
   );
   if (null != guildId) {
     if (null != stateFromStores) {
@@ -122,10 +123,10 @@ function ConjureChannelSettingRow(def) {
         const obj6 = {
           variant: "body-xs/medium",
           color: "text-subtle",
-          children: guildId(11195).conjureLinkedNodes(hint, "body-xs/medium", shortLinks),
+          children: guildId(11197).conjureLinkedNodes(hint, "body-xs/medium", shortLinks),
         };
         tmp11Result = closure_14(guildId(5926).Text, obj6);
-        const tmp2Result3 = guildId(11195);
+        const tmp2Result3 = guildId(11197);
       }
       obj5.subLabel = tmp11Result;
       obj5.disabled = disabled;
@@ -198,7 +199,7 @@ function ConjurePickerSettingRow(def) {
   c5 = undefined;
   noop = undefined;
   ({ shortLinks, disabled, fallback } = def);
-  let tmp4 = def(11187)(guildId, def);
+  let tmp4 = def(11189)(guildId, def);
   items = [value];
   const memo = noop.useMemo(() => useConjureSettingPickerOptions.conjureSettingPickedIds(value), items);
   const tmp = closure_19();
@@ -210,23 +211,28 @@ function ConjurePickerSettingRow(def) {
   if ("channel" !== def.type) {
     tmp7 = closure_18;
   }
-  const conjureChannelBotAccessWarning = guildId(11187).useConjureChannelBotAccessWarning(
+  let channel_access;
+  if ("channel" === def.type) {
+    channel_access = def.channel_access;
+  }
+  const conjureChannelBotAccessWarning = guildId(11189).useConjureChannelBotAccessWarning(
     projectId,
     tmp6,
     isPreview,
     tmp7,
+    channel_access,
   );
-  let obj = guildId(11187);
-  let tmp9 = null;
+  let obj = guildId(11189);
+  let tmp10 = null;
   if ("user" === def.type) {
-    tmp9 = guildId;
+    tmp10 = guildId;
   }
-  const conjureMemberRequests = guildId(11162).useConjureMemberRequests(tmp9, memo);
+  const conjureMemberRequests = guildId(11164).useConjureMemberRequests(tmp10, memo);
   if (null != guildId) {
     if (null != tmp4) {
-      const withSavedPicksResult = guildId(11187).withSavedPicks(tmp4, value, (id) => ({ id, label: id }));
+      const withSavedPicksResult = guildId(11189).withSavedPicks(tmp4, value, (id) => ({ id, label: id }));
       c5 = withSavedPicksResult;
-      noop = tmp18;
+      noop = tmp19;
       if (true === def.multiple) {
         const intl2 = guildId(1114).intl;
         let obj2 = { count: memo.length };
@@ -244,18 +250,18 @@ function ConjurePickerSettingRow(def) {
       }
       let obj3 = { style: tmp.linkedField, children: null };
       const obj4 = { label: def.label, subLabel: null, arrow: true, disabled: null, trailing: null, onPress: null };
-      let tmp15Result;
+      let tmp16Result;
       if (null != hint) {
         const obj5 = {
           variant: "body-xs/medium",
           color: "text-subtle",
-          children: guildId(11195).conjureLinkedNodes(hint, "body-xs/medium", shortLinks),
+          children: guildId(11197).conjureLinkedNodes(hint, "body-xs/medium", shortLinks),
         };
-        tmp15Result = closure_14(guildId(5926).Text, obj5);
-        const tmp5Result4 = guildId(11195);
+        tmp16Result = closure_14(guildId(5926).Text, obj5);
+        const tmp5Result4 = guildId(11197);
       }
       const obj6 = { hasIcons: false, children: null };
-      obj4.subLabel = tmp15Result;
+      obj4.subLabel = tmp16Result;
       obj4.disabled = disabled;
       const obj7 = { text: formatToPlainStringResult };
       obj4.trailing = closure_14(guildId(7038).TableRowTrailingText, obj7);
@@ -294,16 +300,16 @@ function ConjurePickerSettingRow(def) {
       };
       obj6.children = closure_14(guildId(7023).TableRow, obj4);
       const items1 = [closure_14(guildId(7114).TableRowGroup, obj6)];
-      let tmp15Result2 = null;
+      let tmp16Result2 = null;
       if (null != conjureChannelBotAccessWarning) {
         const obj8 = {
           variant: "body-xs/normal",
           color: "text-feedback-warning",
           children: conjureChannelBotAccessWarning,
         };
-        tmp15Result2 = closure_14(guildId(5926).Text, obj8);
+        tmp16Result2 = closure_14(guildId(5926).Text, obj8);
       }
-      items1[1] = tmp15Result2;
+      items1[1] = tmp16Result2;
       obj3.children = items1;
       return closure_15(View, obj3);
     }

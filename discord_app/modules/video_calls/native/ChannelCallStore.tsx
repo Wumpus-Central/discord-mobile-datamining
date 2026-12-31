@@ -28,7 +28,7 @@ let obj2 = {};
 let size = {
   x: "t",
   y: "Symbol",
-  width: "y",
+  width: "Array",
   height: "JSON",
   screenOrientation: fn(9172).OrientationType.PORTRAIT,
   hasUserInteractedSinceOrientationChange: true,
@@ -39,7 +39,7 @@ obj2[VoiceCallOverlayType.VOICE_CONTROLS_TOGGLE_BUTTON] = size;
 const size1 = {
   x: "t",
   y: "Symbol",
-  width: "y",
+  width: "Array",
   height: "JSON",
   screenOrientation: fn(9172).OrientationType.PORTRAIT,
   hasUserInteractedSinceOrientationChange: true,

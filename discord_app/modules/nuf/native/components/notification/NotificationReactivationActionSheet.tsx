@@ -4,11 +4,11 @@ import AnalyticsUtilsDefault from "../../../../../utils/AnalyticsUtils.tsx";
 import ActionSheetActionCreatorsDefault from "../../../../action_sheet/native/ActionSheetActionCreators.tsx";
 import FastImageDefault from "../../../../../components_native/common/FastImage.tsx";
 import NotificationPermissionUtil from "../../NotificationPermissionUtil.tsx";
-import _modDef20876 from "../../../../../../_runtime/metro/20876__.js";
+import _modDef20883 from "../../../../../../_runtime/metro/20883__.js";
 import noop from "../../../../../../_runtime/metro/00019__.js";
 
 require = fn;
-const EventActionType = fn(13929).EventActionType;
+const EventActionType = fn(14018).EventActionType;
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
@@ -46,7 +46,7 @@ export default function NotificationReactivationActionSheet(location) {
   let obj = { illustration: null, title: null, description: null, actions: null };
   let obj2 = {
     style: tmp.image,
-    source: _modDef20876,
+    source: _modDef20883,
     resizeMode: "contain",
     accessible: false,
     importantForAccessibility: "no-hide-descendants",

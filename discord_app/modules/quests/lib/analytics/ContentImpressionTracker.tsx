@@ -17,7 +17,7 @@ import QuestStore from "../../QuestStore.tsx";
 const require = globalThis.__r;
 
 require = fn;
-const ContentImpressionTrackerConstants = fn(15098);
+const ContentImpressionTrackerConstants = fn(15179);
 ({
   HEARTBEAT_SECONDS: closure_6,
   MIN_QUEST_VIEW_TIME_SECONDS: metroImportDefault,

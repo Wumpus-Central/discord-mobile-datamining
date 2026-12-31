@@ -16,11 +16,11 @@ import _modDef7487 from "../../../_runtime/metro/07487__.js";
 import PlayIcon from "../../design/components/Icon/native/redesign/generated/PlayIcon.tsx";
 import UploadAttachmentActionCreatorsDefault from "../../actions/UploadAttachmentActionCreators.tsx";
 import VisualEffectViewThemedDefault from "../../modules/visual_effect_view/native/VisualEffectViewThemed.tsx";
-import AttachmentPreviewDefault from "../../modules/media/native/AttachmentPreview.tsx";
 import showUploadPreviewActionSheetDefault from "../../modules/media_uploads/native/showUploadPreviewActionSheet.tsx";
 import trackMediaDraftActionsOpened from "../../modules/media_uploads/trackMediaDraftActionsOpened.tsx";
 import MediaKeyboardUtils from "../../modules/media_keyboard/native/MediaKeyboardUtils.tsx";
-import _modDef11976 from "../../../_runtime/metro/11976__.js";
+import _modDef11462 from "../../../_runtime/metro/11462__.js";
+import AttachmentPreviewDefault from "../../modules/media/native/AttachmentPreview.tsx";
 import noop from "../../../_runtime/metro/00019__.js";
 import UploadAttachmentStore from "../../stores/UploadAttachmentStore.tsx";
 
@@ -462,7 +462,7 @@ class ImageCarouselRow {
 get_ActivityIndicator = fn(17);
 ({ View: closure_4, StyleSheet, ScrollView: hasOwnProperty } = get_ActivityIndicator);
 const DraftType = fn(8449).DraftType;
-const ImageCarouselConstants = fn(11931);
+const ImageCarouselConstants = fn(11401);
 const IMAGE_CAROUSEL_EXPERIMENT_TILE_MARGIN = ImageCarouselConstants.IMAGE_CAROUSEL_EXPERIMENT_TILE_MARGIN;
 const IMAGE_CAROUSEL_TILE_CLOSE_BUTTON_PADDING = ImageCarouselConstants.IMAGE_CAROUSEL_TILE_CLOSE_BUTTON_PADDING;
 let closure_10 = ImageCarouselConstants.IMAGE_CAROUSEL_TILE_HEIGHT;

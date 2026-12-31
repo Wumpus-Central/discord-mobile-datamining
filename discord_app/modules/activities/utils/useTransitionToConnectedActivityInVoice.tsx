@@ -76,12 +76,12 @@ export default function useTransitionToConnectedActivityInVoice(onTransition) {
                 } else {
                   embeddedActivityLocationChannelId = handler(5320).getEmbeddedActivityLocationChannelId(_location2);
                   if (null != embeddedActivityLocationChannelId) {
-                    if (closure_2_1(11253)(embeddedActivityLocationChannelId)) {
+                    if (closure_2_1(11255)(embeddedActivityLocationChannelId)) {
                       if (voiceChannelId.getVoiceChannelId() !== embeddedActivityLocationChannelId) {
                         const obj5 = { channelId: embeddedActivityLocationChannelId };
                         c3 = 2;
                         c4 = 1;
-                        const obj6 = { value: closure_2_1(11254)(obj5), done: false };
+                        const obj6 = { value: closure_2_1(11256)(obj5), done: false };
                         return obj6;
                       }
                     }

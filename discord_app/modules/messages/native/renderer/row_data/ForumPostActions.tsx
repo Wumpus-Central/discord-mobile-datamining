@@ -26,10 +26,11 @@ export function createDefaultReaction(arg0) {
         }
         const obj4 = {
           id: emojiId,
-          name: "Array",
+          name: "isArray",
           animated: customGuildEmoji.animated,
           src: true,
-          displayName: "getLastBreadcrumb",
+          displayName:
+            '(function dispatchCommandNative_Pnpm_dispatchCommandNativeTs1(animatedRef,commandName,args=[]){let[RuntimeKind,logger]=this.__closure;if(globalThis.__RUNTIME_KIND===RuntimeKind.ReactNative){return;}const shadowNodeWrapper=animatedRef.value;if(!shadowNodeWrapper){logger.warn("Tried to dispatch command \\""+commandName+"\\" with an uninitialized ref. Make sure to pass the animated ref to the component before using it.");return;}global._dispatchCommand(shadowNodeWrapper,commandName,args);})',
         };
         const obj5 = { id: emojiId, animated: customGuildEmoji.animated, size: 48 };
         obj4.src = emojiId(str2[10]).getEmojiURL(obj5);
@@ -59,7 +60,7 @@ export function createDefaultReaction(arg0) {
         name: emojiName,
         animated: null,
         src: emojiId(str2[13]).getURL(emojiName),
-        displayName: true,
+        displayName: "t",
       };
       let obj2 = emojiId(str2[13]);
       const obj9 = {

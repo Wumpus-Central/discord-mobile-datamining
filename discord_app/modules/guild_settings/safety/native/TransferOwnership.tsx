@@ -11,7 +11,7 @@ import UserStore from "../../../../stores/UserStore.tsx";
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ View: closure_6, ScrollView: metroImportDefault } = get_ActivityIndicator);
-const TransferOwnershipConstants = fn(13100);
+const TransferOwnershipConstants = fn(13204);
 ({ TransferOwnershipModalScenes: closure_9, TransferOwnershipVerificationTypes: closure_10 } =
   TransferOwnershipConstants);
 const NOOP = fn(1071).NOOP;
@@ -101,8 +101,8 @@ export default function TransferOwnership(guild) {
             v1(9446)
               .transferOwnership(user.id, id.id, MFA)
               .then(() => {
-                v1(13098).close();
-                const obj = v1(13098);
+                v1(13202).close();
+                const obj = v1(13202);
                 v1(9446).close();
                 const obj2 = v1(9446);
                 const result = closure_1_0(6116).showTransferOwnershipSuccess();
@@ -185,7 +185,7 @@ export default function TransferOwnership(guild) {
   const obj9 = { source: null, style: null };
   const obj7 = { paddingTop: toUser(575).space.PX_16, paddingHorizontal: token };
   const tmp12 = c7;
-  obj9.source = toUser(13102);
+  obj9.source = toUser(13206);
   obj9.style = tmp5.arrow;
   const items1 = [closure_12(toUser(6122), obj9), , ,];
   const obj10 = { style: tmp5.avatarsWrapper, children: null };
@@ -194,12 +194,7 @@ export default function TransferOwnership(guild) {
     closure_12(guild(1189).Avatar, { user: stateFromStores, guildId: guild.id, size: guild(1189).AvatarSizes.XXLARGE }),
   ];
   const obj12 = { style: tmp5.avatarFauxBorder, children: null };
-  const obj13 = {
-    user: toUser,
-    guildId: "isArray",
-    size: guild(1189).AvatarSizes.XXLARGE,
-    style: tmp5.otherUserAvatar,
-  };
+  const obj13 = { user: toUser, guildId: "DARK", size: guild(1189).AvatarSizes.XXLARGE, style: tmp5.otherUserAvatar };
   obj12.children = closure_12(guild(1189).Avatar, obj13);
   items2[1] = closure_12(nickname, obj12);
   obj10.children = items2;

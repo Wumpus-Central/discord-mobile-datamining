@@ -332,8 +332,10 @@ function SocialLayerStorefrontProductDetailsModal(skuId) {
       sku_id: skuId,
       guild_id: true,
       application_id: true,
-      cta_type: "getLastBreadcrumb",
-      location_stack: null,
+      cta_type:
+        '(function dispatchCommandNative_Pnpm_dispatchCommandNativeTs1(animatedRef,commandName,args=[]){let[RuntimeKind,logger]=this.__closure;if(globalThis.__RUNTIME_KIND===RuntimeKind.ReactNative){return;}const shadowNodeWrapper=animatedRef.value;if(!shadowNodeWrapper){logger.warn("Tried to dispatch command \\""+commandName+"\\" with an uninitialized ref. Make sure to pass the animated ref to the component before using it.");return;}global._dispatchCommand(shadowNodeWrapper,commandName,args);})',
+      location_stack:
+        "(function getRelativeCoords_Pnpm_getRelativeCoordsTs1(animatedRef,absoluteX,absoluteY){let[measure]=this.__closure;const parentCoords=measure(animatedRef);if(parentCoords===null){return null;}return{x:absoluteX-parentCoords.pageX,y:absoluteY-parentCoords.pageY};})",
     };
     let applicationId;
     if (stateFromStores != null) {
@@ -990,7 +992,7 @@ obj.hero = {
   overflow: "hidden",
   backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH,
 };
-obj.heroLandscape = { flex: 1, minHeight: 140, height: "unicodeVersion" };
+obj.heroLandscape = { flex: 1, minHeight: 140, height: "d" };
 let obj20 = {
   marginHorizontal: nativeDefault.space.PX_16,
   height: fn(10755).MOBILE_HERO_HEIGHT_PX,

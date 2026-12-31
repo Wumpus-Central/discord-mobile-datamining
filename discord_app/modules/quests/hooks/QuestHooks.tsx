@@ -2665,7 +2665,7 @@ export function useFetchQuestHomeBounties(arg0) {
               c3 = 1;
               if (null != closure_0) {
                 if (arr.length > 0) {
-                  const fetchBountyPreview = previewAdCreativeIds(12230).fetchBountyPreview;
+                  const fetchBountyPreview = previewAdCreativeIds(12349).fetchBountyPreview;
                   const VIDEO_MODAL_MOBILE = previewAdCreativeIds(6275).AdPlacement.VIDEO_MODAL_MOBILE;
                   if (closure_2) {
                     c1 = 4;
@@ -2678,13 +2678,13 @@ export function useFetchQuestHomeBounties(arg0) {
                     const obj6 = { value: fetchBountyPreview(arr, VIDEO_MODAL_MOBILE), done: false };
                     return obj6;
                   }
-                  const tmp35 = previewAdCreativeIds(12230);
+                  const tmp35 = previewAdCreativeIds(12349);
                 }
               }
               c1 = 2;
               v3 = 1;
               const obj7 = {
-                value: previewAdCreativeIds(12230).fetchQuestHomeBounties(
+                value: previewAdCreativeIds(12349).fetchQuestHomeBounties(
                   previewAdCreativeIds(6275).AdPlacement.VIDEO_MODAL_MOBILE,
                 ),
                 done: false,

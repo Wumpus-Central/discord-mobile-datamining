@@ -108,7 +108,7 @@ function isConjureItemVisible(fields, components, c1) {
     }
     const label = fields.label;
     if (null != label) {
-      if (label.value_type === tmp(11105).ApplicationWidgetFieldValueType.DATA) {
+      if (label.value_type === tmp(11107).ApplicationWidgetFieldValueType.DATA) {
         if (null == resolveConjureTextField(fields.label, components)) {
           if (
             !closure_4.some((item) => {
@@ -135,7 +135,7 @@ function isConjureItemVisible(fields, components, c1) {
             if (thumbnail != null) {
               value_type = thumbnail.value_type;
             }
-            if (value_type !== tmp(11105).ApplicationWidgetFieldValueType.DATA) {
+            if (value_type !== tmp(11107).ApplicationWidgetFieldValueType.DATA) {
               const current = fields.current;
               let value_type2;
               if (current != null) {
@@ -155,7 +155,7 @@ function hasVisibleConjureSurface(surfaceConfigs, fn, result1) {
     return false;
   } else if (result1) {
     return true;
-  } else if (surfaceConfigs.layout === components(11106).ApplicationWidgetLayoutName.WIDGET_TOP_CONJURE_HERO) {
+  } else if (surfaceConfigs.layout === components(11108).ApplicationWidgetLayoutName.WIDGET_TOP_CONJURE_HERO) {
     const hero = surfaceConfigs.components.hero;
     let fields;
     if (hero != null) {
@@ -166,7 +166,7 @@ function hasVisibleConjureSurface(surfaceConfigs, fn, result1) {
       let tmp10 =
         null != resolveConjureTextField(fields.title, fn) || null != resolveConjureTextField(fields.caption, fn);
       if (!tmp10) {
-        items = [tmp2(11104).ResolvedValueType.MEDIA];
+        items = [tmp2(11106).ResolvedValueType.MEDIA];
         tmp10 = null != fn(fields.thumbnail, items);
       }
       tmp8 = tmp10;
@@ -175,9 +175,9 @@ function hasVisibleConjureSurface(surfaceConfigs, fn, result1) {
   } else {
     const layout = surfaceConfigs.layout;
     const tmp4 =
-      layout === tmp2(11106).ApplicationWidgetLayoutName.WIDGET_BOTTOM_CONJURE_GRID ||
-      layout === tmp2(11106).ApplicationWidgetLayoutName.WIDGET_BOTTOM_CONJURE_DOUBLE_LINE_LIST ||
-      layout === tmp2(11106).ApplicationWidgetLayoutName.WIDGET_BOTTOM_CONJURE_SINGLE_LINE_LIST;
+      layout === tmp2(11108).ApplicationWidgetLayoutName.WIDGET_BOTTOM_CONJURE_GRID ||
+      layout === tmp2(11108).ApplicationWidgetLayoutName.WIDGET_BOTTOM_CONJURE_DOUBLE_LINE_LIST ||
+      layout === tmp2(11108).ApplicationWidgetLayoutName.WIDGET_BOTTOM_CONJURE_SINGLE_LINE_LIST;
     let tmp5 = !tmp4;
     if (tmp4) {
       components = fn;
@@ -211,10 +211,10 @@ function hasVisibleConjureSurface(surfaceConfigs, fn, result1) {
   }
 }
 let obj = {};
-obj[fn(11103).ApplicationWidgetFieldPresentationType.TEXT] = fn(11104).ResolvedValueType.STRING;
-obj[fn(11103).ApplicationWidgetFieldPresentationType.NUMBER] = fn(11104).ResolvedValueType.NUMBER;
-obj[fn(11103).ApplicationWidgetFieldPresentationType.DURATION] = fn(11104).ResolvedValueType.NUMBER;
-obj[fn(11103).ApplicationWidgetFieldPresentationType.IMAGE] = fn(11104).ResolvedValueType.MEDIA;
+obj[fn(11105).ApplicationWidgetFieldPresentationType.TEXT] = fn(11106).ResolvedValueType.STRING;
+obj[fn(11105).ApplicationWidgetFieldPresentationType.NUMBER] = fn(11106).ResolvedValueType.NUMBER;
+obj[fn(11105).ApplicationWidgetFieldPresentationType.DURATION] = fn(11106).ResolvedValueType.NUMBER;
+obj[fn(11105).ApplicationWidgetFieldPresentationType.IMAGE] = fn(11106).ResolvedValueType.MEDIA;
 let closure_4 = ["label", "sublabel", "left_label", "right_label"];
 let set = new Set(["title", "caption", "thumbnail", "label", "sublabel", "left_label", "right_label", "current"]);
 const size = fn(2);

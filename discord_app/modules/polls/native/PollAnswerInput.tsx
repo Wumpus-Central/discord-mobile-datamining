@@ -180,7 +180,7 @@ export default function PollAnswerInput(answer) {
       image: answer.image,
       openExpressionPicker,
       openImageInputActionSheet() {
-        ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(13772, dependencyMap.paths), closure_2_11, {
+        ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(13867, dependencyMap.paths), closure_2_11, {
           channelId,
           index,
           answer,
@@ -208,14 +208,14 @@ export default function PollAnswerInput(answer) {
     submitBehavior: "submit",
     style: null,
     selectionColor: "unicodeVersion",
-    textContentType: null,
-    accessibilityLabel: false,
-    accessibilityHint: false,
-    maxLength: false,
-    returnKeyType: false,
-    required: false,
-    autoCorrect: false,
-    "aria-invalid": false,
+    textContentType: "isArray",
+    accessibilityLabel: "unicodeVersion",
+    accessibilityHint: "next",
+    maxLength: "AnalyticEvents",
+    returnKeyType: "LengthDelimited",
+    required: "t",
+    autoCorrect: "unicodeVersion",
+    "aria-invalid": "JSON",
   };
   const intl = tmp8(tmp9[11]).intl;
   obj5.placeholder = intl.string(answer(channelId[11]).t.NNHVlv);

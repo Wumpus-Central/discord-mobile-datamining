@@ -55,10 +55,10 @@ export default noop.memo(function StickerPicker(channel) {
   noop = undefined;
   ({ bottomSheetRef, bottomSheetIndex, paddingTop, stickerFormats, inPortalKeyboard } = channel);
   let tmp = closure_17();
-  const fetchStickerPacks = channel(11679).useFetchStickerPacks();
-  let obj = channel(11679);
-  const stickerCategories = channel(11682).useStickerCategories(channel);
-  let obj2 = channel(11682);
+  const fetchStickerPacks = channel(11844).useFetchStickerPacks();
+  let obj = channel(11844);
+  const stickerCategories = channel(11847).useStickerCategories(channel);
+  let obj2 = channel(11847);
   items = [StickersStore];
   const stateFromStores = channel(504).useStateFromStores(items, () => StickersStore.hasLoadedStickerPacks);
   const tmp6 = analyticsLocations(noop.useState(0), 2);
@@ -69,7 +69,7 @@ export default noop.memo(function StickerPicker(channel) {
   [tmp11, c4] = analyticsLocations(noop.useState(null), 2);
   const tmp10 = analyticsLocations(noop.useState(null), 2);
   let items1 = [channel];
-  ({ safeAreaStyle, safeAreaBottomKeyboardAware } = onPressSticker(11568)({ hasCategories: true }));
+  ({ safeAreaStyle, safeAreaBottomKeyboardAware } = onPressSticker(11735)({ hasCategories: true }));
   const items2 = [,];
   ({ id: arr4[0], guild_id: arr4[1] } = channel);
   const callback = noop.useCallback((arg0) => {
@@ -192,7 +192,7 @@ export default noop.memo(function StickerPicker(channel) {
   if (stateFromStores) {
     if (0 === stickerCategories.length) {
       let obj8 = { style: tmp.emptyState, children: null };
-      tmp = closure_15(tmp8(11707), {});
+      tmp = closure_15(tmp8(11871), {});
       obj8.children = tmp;
       let tmp18Result2 = closure_15(closure_5, obj8);
     } else {
@@ -209,16 +209,16 @@ export default noop.memo(function StickerPicker(channel) {
         searchResults: tmp11,
         inPortalKeyboard,
       };
-      tmp18Result2 = closure_15(tmp8(11708), obj9);
+      tmp18Result2 = closure_15(tmp8(11872), obj9);
     }
   } else {
     const obj10 = { animating: true, size: "large", style: tmp.loadingIndicator };
     items6[1] = closure_15(closure_6, obj10);
     const obj11 = { categories: stickerCategories, categoryIndex: tmp6[0], style: safeAreaStyle };
-    items6[2] = closure_15(tmp8(11714), obj11);
+    items6[2] = closure_15(tmp8(11878), obj11);
     obj5.children = items6;
     obj4.children = closure_16(closure_5, obj5);
     return closure_15(channel(7835).AnalyticsLocationProvider, obj4);
   }
-  const tmp12 = onPressSticker(11568)({ hasCategories: true });
+  const tmp12 = onPressSticker(11735)({ hasCategories: true });
 });

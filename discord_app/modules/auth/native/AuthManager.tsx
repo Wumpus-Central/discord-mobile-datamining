@@ -11,10 +11,10 @@ import LifecycleManager from "../../../lib/LifecycleManager.tsx";
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ NativeModules: closure_4, Keyboard: hasOwnProperty } = get_ActivityIndicator);
-const PermissionStateType = fn(13924).PermissionStateType;
+const PermissionStateType = fn(14013).PermissionStateType;
 const ME = fn(1071).ME;
 let closure_8 = fn(6748).NotificationAuthorizationStatus;
-const NewUserTypes = fn(14244).NewUserTypes;
+const NewUserTypes = fn(14327).NewUserTypes;
 let closure_10 = { REGISTER: "register", LOGIN: "login" };
 let c11 = null;
 class AuthManager extends tmp3 {
@@ -77,8 +77,8 @@ class AuthManager extends tmp3 {
             closure_129_0();
           }
           const obj6 = { onComplete: closure_129_0 };
-          const result = applyArgumentsResult(18815).showPushNotificationPromptModal(obj6);
-          const obj = applyArgumentsResult(18815);
+          const result = applyArgumentsResult(18834).showPushNotificationPromptModal(obj6);
+          const obj = applyArgumentsResult(18834);
         } catch (tmp19) {
           c4 = tmp;
           throw tmp19;
@@ -105,13 +105,13 @@ class AuthManager extends tmp3 {
     };
     applyArgumentsResult.handleRegisterComplete = function handleRegisterComplete() {
       if (!obj.hasDeferredInvite()) {
-        applyArgumentsResult(14331).setNewUser(constants.ORGANIC_REGISTERED);
-        const tmpResult = applyArgumentsResult(14331);
+        applyArgumentsResult(14414).setNewUser(constants.ORGANIC_REGISTERED);
+        const tmpResult = applyArgumentsResult(14414);
       }
       obj = applyArgumentsResult(10925);
       const result = MobileOnboardingFrictionExperimentDefault.trackMobileOnboardingFrictionExposure("AuthManager");
-      applyArgumentsResult(14243).startOnboarding();
-      const tmpResult2 = applyArgumentsResult(14243);
+      applyArgumentsResult(14326).startOnboarding();
+      const tmpResult2 = applyArgumentsResult(14326);
     };
     applyArgumentsResult.handleLoginWithConnection = function handleLoginWithConnection() {
       const result = applyArgumentsResult.handlePushNotificationOptIn(() => {

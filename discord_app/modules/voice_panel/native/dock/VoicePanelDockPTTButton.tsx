@@ -11,7 +11,7 @@ import MediaEngineStore from "../../../../stores/MediaEngineStore.tsx";
 
 require = fn;
 const View = fn(17).View;
-const VoicePanelDockConstants = fn(12160);
+const VoicePanelDockConstants = fn(12274);
 ({ DOCK_ROW_HEIGHT, DOCK_TILE_SIZE } = VoicePanelDockConstants);
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, Fragment: closure_8, jsxs: closure_9 } = jsxProd);
@@ -132,16 +132,16 @@ export default noop.memo(function VoicePanelDockPTTButton(measureGlowOffset) {
   const tmp5Result3 = channelId(dockPTTMeasureHostRef[9]);
   sharedValue4 = channelId(dockPTTMeasureHostRef[9]).useSharedValue(0);
   let items2 = [sharedValue, sharedValue3, sharedValue4, useReducedMotion];
-  callback = obj.useCallback((_undefined2) => {
+  callback = obj.useCallback((c0) => {
     if (useReducedMotion.get()) {
-      let withTimingResult = timing_timing.withTiming(_undefined2, { duration: 150 });
+      let withTimingResult = timing_timing.withTiming(c0, { duration: 150 });
       const tmp2Result = timing_timing;
     } else {
-      withTimingResult = spring_spring.withSpring(_undefined2, closure_10);
+      withTimingResult = spring_spring.withSpring(c0, closure_10);
       const tmp2Result2 = spring_spring;
     }
     const result = sharedValue.set(withTimingResult);
-    if (0 === _undefined2) {
+    if (0 === c0) {
       if (useReducedMotion.get()) {
         let withTimingResult1 = timing_timing.withTiming(0, { duration: 150 });
         const tmp16Result = timing_timing;

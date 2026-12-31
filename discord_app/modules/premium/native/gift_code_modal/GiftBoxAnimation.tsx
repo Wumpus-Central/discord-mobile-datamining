@@ -22,54 +22,54 @@ export default function GiftBoxAnimation(giftStyle) {
   } else {
     const match = _mod6179.match(giftStyle);
     const withResult = match.with(PremiumGiftStyles.SNOWGLOBE, () =>
-      require("../../../../../_runtime/metro/12398__.js"),
+      require("../../../../../_runtime/metro/12515__.js"),
     );
     const withResult1 = match
-      .with(PremiumGiftStyles.SNOWGLOBE, () => require("../../../../../_runtime/metro/12398__.js"))
-      .with(PremiumGiftStyles.BOX, () => require("../../../../../_runtime/metro/12399__.js"));
+      .with(PremiumGiftStyles.SNOWGLOBE, () => require("../../../../../_runtime/metro/12515__.js"))
+      .with(PremiumGiftStyles.BOX, () => require("../../../../../_runtime/metro/12516__.js"));
     const withResult2 = match
-      .with(PremiumGiftStyles.SNOWGLOBE, () => require("../../../../../_runtime/metro/12398__.js"))
-      .with(PremiumGiftStyles.BOX, () => require("../../../../../_runtime/metro/12399__.js"))
-      .with(PremiumGiftStyles.CUP, () => require("../../../../../_runtime/metro/12400__.js"));
+      .with(PremiumGiftStyles.SNOWGLOBE, () => require("../../../../../_runtime/metro/12515__.js"))
+      .with(PremiumGiftStyles.BOX, () => require("../../../../../_runtime/metro/12516__.js"))
+      .with(PremiumGiftStyles.CUP, () => require("../../../../../_runtime/metro/12517__.js"));
     const withResult3 = match
-      .with(PremiumGiftStyles.SNOWGLOBE, () => require("../../../../../_runtime/metro/12398__.js"))
-      .with(PremiumGiftStyles.BOX, () => require("../../../../../_runtime/metro/12399__.js"))
-      .with(PremiumGiftStyles.CUP, () => require("../../../../../_runtime/metro/12400__.js"))
+      .with(PremiumGiftStyles.SNOWGLOBE, () => require("../../../../../_runtime/metro/12515__.js"))
+      .with(PremiumGiftStyles.BOX, () => require("../../../../../_runtime/metro/12516__.js"))
+      .with(PremiumGiftStyles.CUP, () => require("../../../../../_runtime/metro/12517__.js"))
       .with(PremiumGiftStyles.STANDARD_BOX, () => require("../../../../../_runtime/metro/10782__.js"));
     const withResult4 = match
-      .with(PremiumGiftStyles.SNOWGLOBE, () => require("../../../../../_runtime/metro/12398__.js"))
-      .with(PremiumGiftStyles.BOX, () => require("../../../../../_runtime/metro/12399__.js"))
-      .with(PremiumGiftStyles.CUP, () => require("../../../../../_runtime/metro/12400__.js"))
+      .with(PremiumGiftStyles.SNOWGLOBE, () => require("../../../../../_runtime/metro/12515__.js"))
+      .with(PremiumGiftStyles.BOX, () => require("../../../../../_runtime/metro/12516__.js"))
+      .with(PremiumGiftStyles.CUP, () => require("../../../../../_runtime/metro/12517__.js"))
       .with(PremiumGiftStyles.STANDARD_BOX, () => require("../../../../../_runtime/metro/10782__.js"))
       .with(PremiumGiftStyles.COFFEE, () => require("../../../../../_runtime/metro/10791__.js"));
     const withResult5 = match
-      .with(PremiumGiftStyles.SNOWGLOBE, () => require("../../../../../_runtime/metro/12398__.js"))
-      .with(PremiumGiftStyles.BOX, () => require("../../../../../_runtime/metro/12399__.js"))
-      .with(PremiumGiftStyles.CUP, () => require("../../../../../_runtime/metro/12400__.js"))
+      .with(PremiumGiftStyles.SNOWGLOBE, () => require("../../../../../_runtime/metro/12515__.js"))
+      .with(PremiumGiftStyles.BOX, () => require("../../../../../_runtime/metro/12516__.js"))
+      .with(PremiumGiftStyles.CUP, () => require("../../../../../_runtime/metro/12517__.js"))
       .with(PremiumGiftStyles.STANDARD_BOX, () => require("../../../../../_runtime/metro/10782__.js"))
       .with(PremiumGiftStyles.COFFEE, () => require("../../../../../_runtime/metro/10791__.js"))
       .with(PremiumGiftStyles.CHEST, () => require("../../../../../_runtime/metro/10788__.js"));
     const withResult6 = match
-      .with(PremiumGiftStyles.SNOWGLOBE, () => require("../../../../../_runtime/metro/12398__.js"))
-      .with(PremiumGiftStyles.BOX, () => require("../../../../../_runtime/metro/12399__.js"))
-      .with(PremiumGiftStyles.CUP, () => require("../../../../../_runtime/metro/12400__.js"))
+      .with(PremiumGiftStyles.SNOWGLOBE, () => require("../../../../../_runtime/metro/12515__.js"))
+      .with(PremiumGiftStyles.BOX, () => require("../../../../../_runtime/metro/12516__.js"))
+      .with(PremiumGiftStyles.CUP, () => require("../../../../../_runtime/metro/12517__.js"))
       .with(PremiumGiftStyles.STANDARD_BOX, () => require("../../../../../_runtime/metro/10782__.js"))
       .with(PremiumGiftStyles.COFFEE, () => require("../../../../../_runtime/metro/10791__.js"))
       .with(PremiumGiftStyles.CHEST, () => require("../../../../../_runtime/metro/10788__.js"))
       .with(PremiumGiftStyles.CAKE, () => require("../../../../../_runtime/metro/10785__.js"));
     const withResult7 = match
-      .with(PremiumGiftStyles.SNOWGLOBE, () => require("../../../../../_runtime/metro/12398__.js"))
-      .with(PremiumGiftStyles.BOX, () => require("../../../../../_runtime/metro/12399__.js"))
-      .with(PremiumGiftStyles.CUP, () => require("../../../../../_runtime/metro/12400__.js"))
+      .with(PremiumGiftStyles.SNOWGLOBE, () => require("../../../../../_runtime/metro/12515__.js"))
+      .with(PremiumGiftStyles.BOX, () => require("../../../../../_runtime/metro/12516__.js"))
+      .with(PremiumGiftStyles.CUP, () => require("../../../../../_runtime/metro/12517__.js"))
       .with(PremiumGiftStyles.STANDARD_BOX, () => require("../../../../../_runtime/metro/10782__.js"))
       .with(PremiumGiftStyles.COFFEE, () => require("../../../../../_runtime/metro/10791__.js"))
       .with(PremiumGiftStyles.CHEST, () => require("../../../../../_runtime/metro/10788__.js"))
       .with(PremiumGiftStyles.CAKE, () => require("../../../../../_runtime/metro/10785__.js"))
       .with(PremiumGiftStyles.SEASONAL_STANDARD_BOX, () => require("../../../../../_runtime/metro/10794__.js"));
     const withResult8 = match
-      .with(PremiumGiftStyles.SNOWGLOBE, () => require("../../../../../_runtime/metro/12398__.js"))
-      .with(PremiumGiftStyles.BOX, () => require("../../../../../_runtime/metro/12399__.js"))
-      .with(PremiumGiftStyles.CUP, () => require("../../../../../_runtime/metro/12400__.js"))
+      .with(PremiumGiftStyles.SNOWGLOBE, () => require("../../../../../_runtime/metro/12515__.js"))
+      .with(PremiumGiftStyles.BOX, () => require("../../../../../_runtime/metro/12516__.js"))
+      .with(PremiumGiftStyles.CUP, () => require("../../../../../_runtime/metro/12517__.js"))
       .with(PremiumGiftStyles.STANDARD_BOX, () => require("../../../../../_runtime/metro/10782__.js"))
       .with(PremiumGiftStyles.COFFEE, () => require("../../../../../_runtime/metro/10791__.js"))
       .with(PremiumGiftStyles.CHEST, () => require("../../../../../_runtime/metro/10788__.js"))
@@ -77,9 +77,9 @@ export default function GiftBoxAnimation(giftStyle) {
       .with(PremiumGiftStyles.SEASONAL_STANDARD_BOX, () => require("../../../../../_runtime/metro/10794__.js"))
       .with(PremiumGiftStyles.SEASONAL_CAKE, () => require("../../../../../_runtime/metro/10797__.js"));
     const withResult9 = match
-      .with(PremiumGiftStyles.SNOWGLOBE, () => require("../../../../../_runtime/metro/12398__.js"))
-      .with(PremiumGiftStyles.BOX, () => require("../../../../../_runtime/metro/12399__.js"))
-      .with(PremiumGiftStyles.CUP, () => require("../../../../../_runtime/metro/12400__.js"))
+      .with(PremiumGiftStyles.SNOWGLOBE, () => require("../../../../../_runtime/metro/12515__.js"))
+      .with(PremiumGiftStyles.BOX, () => require("../../../../../_runtime/metro/12516__.js"))
+      .with(PremiumGiftStyles.CUP, () => require("../../../../../_runtime/metro/12517__.js"))
       .with(PremiumGiftStyles.STANDARD_BOX, () => require("../../../../../_runtime/metro/10782__.js"))
       .with(PremiumGiftStyles.COFFEE, () => require("../../../../../_runtime/metro/10791__.js"))
       .with(PremiumGiftStyles.CHEST, () => require("../../../../../_runtime/metro/10788__.js"))
@@ -88,9 +88,9 @@ export default function GiftBoxAnimation(giftStyle) {
       .with(PremiumGiftStyles.SEASONAL_CAKE, () => require("../../../../../_runtime/metro/10797__.js"))
       .with(PremiumGiftStyles.SEASONAL_CHEST, () => require("../../../../../_runtime/metro/10800__.js"));
     const withResult10 = match
-      .with(PremiumGiftStyles.SNOWGLOBE, () => require("../../../../../_runtime/metro/12398__.js"))
-      .with(PremiumGiftStyles.BOX, () => require("../../../../../_runtime/metro/12399__.js"))
-      .with(PremiumGiftStyles.CUP, () => require("../../../../../_runtime/metro/12400__.js"))
+      .with(PremiumGiftStyles.SNOWGLOBE, () => require("../../../../../_runtime/metro/12515__.js"))
+      .with(PremiumGiftStyles.BOX, () => require("../../../../../_runtime/metro/12516__.js"))
+      .with(PremiumGiftStyles.CUP, () => require("../../../../../_runtime/metro/12517__.js"))
       .with(PremiumGiftStyles.STANDARD_BOX, () => require("../../../../../_runtime/metro/10782__.js"))
       .with(PremiumGiftStyles.COFFEE, () => require("../../../../../_runtime/metro/10791__.js"))
       .with(PremiumGiftStyles.CHEST, () => require("../../../../../_runtime/metro/10788__.js"))
@@ -101,9 +101,9 @@ export default function GiftBoxAnimation(giftStyle) {
       .with(PremiumGiftStyles.SEASONAL_COFFEE, () => require("../../../../../_runtime/metro/10803__.js"));
     const obj = {
       source: match
-        .with(PremiumGiftStyles.SNOWGLOBE, () => require("../../../../../_runtime/metro/12398__.js"))
-        .with(PremiumGiftStyles.BOX, () => require("../../../../../_runtime/metro/12399__.js"))
-        .with(PremiumGiftStyles.CUP, () => require("../../../../../_runtime/metro/12400__.js"))
+        .with(PremiumGiftStyles.SNOWGLOBE, () => require("../../../../../_runtime/metro/12515__.js"))
+        .with(PremiumGiftStyles.BOX, () => require("../../../../../_runtime/metro/12516__.js"))
+        .with(PremiumGiftStyles.CUP, () => require("../../../../../_runtime/metro/12517__.js"))
         .with(PremiumGiftStyles.STANDARD_BOX, () => require("../../../../../_runtime/metro/10782__.js"))
         .with(PremiumGiftStyles.COFFEE, () => require("../../../../../_runtime/metro/10791__.js"))
         .with(PremiumGiftStyles.CHEST, () => require("../../../../../_runtime/metro/10788__.js"))
@@ -118,9 +118,9 @@ export default function GiftBoxAnimation(giftStyle) {
     };
     return jsx(LottieAnimationViewDefault, {
       source: match
-        .with(PremiumGiftStyles.SNOWGLOBE, () => require("../../../../../_runtime/metro/12398__.js"))
-        .with(PremiumGiftStyles.BOX, () => require("../../../../../_runtime/metro/12399__.js"))
-        .with(PremiumGiftStyles.CUP, () => require("../../../../../_runtime/metro/12400__.js"))
+        .with(PremiumGiftStyles.SNOWGLOBE, () => require("../../../../../_runtime/metro/12515__.js"))
+        .with(PremiumGiftStyles.BOX, () => require("../../../../../_runtime/metro/12516__.js"))
+        .with(PremiumGiftStyles.CUP, () => require("../../../../../_runtime/metro/12517__.js"))
         .with(PremiumGiftStyles.STANDARD_BOX, () => require("../../../../../_runtime/metro/10782__.js"))
         .with(PremiumGiftStyles.COFFEE, () => require("../../../../../_runtime/metro/10791__.js"))
         .with(PremiumGiftStyles.CHEST, () => require("../../../../../_runtime/metro/10788__.js"))

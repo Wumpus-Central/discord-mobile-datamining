@@ -20,7 +20,7 @@ export default function ConjureInviteButton(projectId) {
     obj.icon = jsx(projectId(6125).UserPlusIcon, { color: tmp(575).colors.CONTROL_ICON_ONLY_ICON_DEFAULT });
     obj.onPress = function onPress() {
       return ActionSheetActionCreatorsDefault.openLazy(
-        asyncRequireImpl(19606, dependencyMap.paths),
+        asyncRequireImpl(19625, dependencyMap.paths),
         "ConjureInviteSheet",
         { projectId, guildId },
       );

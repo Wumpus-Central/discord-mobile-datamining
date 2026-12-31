@@ -64,13 +64,13 @@ export default function getTagProperties(arg0) {
         tagText: stringResult,
         tagAccessibilityLabel: null,
         tagVerified: flag,
-        tagTextColor: "Boolean",
-        tagBackgroundColor: "JSON",
+        tagTextColor: "y",
+        tagBackgroundColor: "unicodeVersion",
         tagType: SYSTEM_DM_TAG_SYSTEM_TYPE,
         tagIconUrl: tmp5,
         opTagText: stringResult2,
-        opTagTextColor: "timeout",
-        opTagBackgroundColor: "timeout",
+        opTagTextColor: 10478842006.41504,
+        opTagBackgroundColor: 0.00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000189767961644482,
       };
       ({ opTagTextColor: obj3.opTagTextColor, opTagBackgroundColor: obj3.opTagBackgroundColor } = colors);
       return obj2;

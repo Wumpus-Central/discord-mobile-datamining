@@ -22,31 +22,30 @@ const createStyles = fn(5398);
 let closure_9 = createStyles.createStyles((arg0, backgroundColor, fontScale) => {
   const obj = {
     backgroundColor,
-    borderTopColor: "transparent",
+    borderTopColor: nativeDefault.colors.BORDER_SUBTLE,
     borderTopWidth: 1,
     paddingHorizontal: nativeDefault.space.PX_16,
-    paddingTop: nativeDefault.space.PX_16,
+    paddingTop: nativeDefault.space.PX_12,
     paddingBottom: null,
   };
   if (obj2.isIOS()) {
     const _Math = Math;
-    let bound = Math.max(arg0, nativeDefault.space.PX_4);
+    let bound = Math.max(arg0, nativeDefault.space.PX_12);
   } else {
-    bound = arg0 + nativeDefault.space.PX_4;
+    bound = arg0 + nativeDefault.space.PX_12;
   }
   const obj3 = { footer: obj, inline: null, creator: null, inlineCreator: null };
   obj.paddingBottom = bound;
   obj2 = PlatformUtils;
   obj3.inline = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_8 };
-  const obj5 = { minHeight: null };
+  const obj5 = { minHeight: null, justifyContent: "center" };
   const obj4 = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_8 };
-  const bound1 = Math.max(
-    nativeDefault.space.PX_24,
-    useScaledTextLineHeight.scaleTextLineHeight("body-sm/normal", fontScale),
+  obj5.minHeight = Math.max(
+    nativeDefault.space.PX_32,
+    2 * useScaledTextLineHeight.scaleTextLineHeight("body-xs/normal", fontScale),
   );
-  obj5.minHeight = bound1 + 2 * nativeDefault.space.PX_12;
   obj3.creator = obj5;
-  obj3.inlineCreator = { flex: 1 };
+  obj3.inlineCreator = { flex: 1, minWidth: 0 };
   return obj3;
 });
 const size = fn(2);
@@ -84,9 +83,16 @@ export default function ConjureBotProfileFooter(guildId) {
     ({ creator, editProject } = tmp10);
     remixProject = tmp10.remixProject;
     if (null != editProject) {
-      const obj3 = { variant: "secondary-overlay", grow: fontScale > 1.2, text: null, onPress: null };
-      const intl2 = tmp3(tmp2[18]).intl;
-      obj3.text = intl2.string(tmp3(tmp2[18]).t.bt75uw);
+      const obj3 = {
+        size: "sm",
+        variant: "secondary",
+        grow: fontScale > 1.2,
+        icon: closure_7(tmp3(tmp2[18]).MagicWandIcon, { size: "xs" }),
+        text: null,
+        onPress: null,
+      };
+      const intl2 = tmp3(tmp2[19]).intl;
+      obj3.text = intl2.string(tmp3(tmp2[19]).t.bt75uw);
       obj3.onPress = function onPress() {
         openConjureProjectInBuilderDefault(editProject);
       };
@@ -94,9 +100,9 @@ export default function ConjureBotProfileFooter(guildId) {
     } else {
       tmp11 = null;
       if (null != remixProject) {
-        const obj4 = { variant: "secondary-overlay", grow: fontScale > 1.2, text: null, onPress: null };
-        const intl = tmp3(tmp2[18]).intl;
-        obj4.text = intl.string(tmp(tmp2[20]).XWgAfc);
+        const obj4 = { size: "sm", variant: "primary", grow: fontScale > 1.2, text: null, onPress: null };
+        const intl = tmp3(tmp2[19]).intl;
+        obj4.text = intl.string(tmp(tmp2[21]).XWgAfc);
         obj4.onPress = function onPress() {
           const stack = ActionSheetStore.getStack();
           const atResult = stack.at(-2);
@@ -126,30 +132,21 @@ export default function ConjureBotProfileFooter(guildId) {
     const obj5 = { style: null, children: null };
     items[1] = inline;
     obj5.style = items;
-    const obj6 = { backgroundColor: tmp7 };
-    const items1 = [closure_7(tmp3(tmp2[22]).ConjureProfileGlow, obj6), ,];
-    const items2 = [tmp9.creator];
+    const items1 = [tmp9.creator];
     if (inlineCreator) {
       inlineCreator = tmp9.inlineCreator;
     }
-    const obj7 = { style: null, children: null };
-    items2[1] = inlineCreator;
-    obj7.style = items2;
+    const obj6 = { style: null, children: null };
+    items1[1] = inlineCreator;
+    obj6.style = items1;
     let tmp16Result = null != creator;
     if (tmp16Result) {
-      const obj8 = {
-        creator,
-        isCopy: null != tmp10.originalCreator,
-        guildId,
-        onClose: closeProfile,
-        showDivider: false,
-      };
-      tmp16Result = closure_7(tmp(tmp2[23]), obj8);
+      const obj7 = { creator, guildId, surface: "bot", onClose: closeProfile, showDivider: false };
+      tmp16Result = closure_7(tmp(tmp2[23]), obj7);
     }
-    obj7.children = tmp16Result;
-    items1[1] = closure_7(View, obj7);
-    items1[2] = tmp11;
-    obj5.children = items1;
+    obj6.children = tmp16Result;
+    const items2 = [closure_7(View, obj6), tmp11];
+    obj5.children = items2;
     return closure_8(View, obj5);
   }
   const tmp3Result = guildId(editProject[15]);

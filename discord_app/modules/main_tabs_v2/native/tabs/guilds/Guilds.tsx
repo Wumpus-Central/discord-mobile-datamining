@@ -20,11 +20,11 @@ const result = size.fileFinishedImporting("modules/main_tabs_v2/native/tabs/guil
 
 export default noop.memo(
   function GuildsOnly() {
-    const trackTabPerformance = enabled(18837).useTrackTabPerformance(YouBarNavigatorScreens.GUILDS);
-    let obj = enabled(18837);
+    const trackTabPerformance = enabled(18856).useTrackTabPerformance(YouBarNavigatorScreens.GUILDS);
+    let obj = enabled(18856);
     const tmp5 = isChatBesideChannelList(5539)();
     const isEligibleForQuests = enabled(9922).getIsEligibleForQuests();
-    const GuildsRenderExperiment = enabled(18838).GuildsRenderExperiment;
+    const GuildsRenderExperiment = enabled(18857).GuildsRenderExperiment;
     enabled = GuildsRenderExperiment.useConfig({ location: "GuildsOnly" }).enabled;
     isChatBesideChannelList = undefined;
     dependencyMap = undefined;
@@ -105,22 +105,22 @@ export default noop.memo(
     if (!enabled) {
       const obj3 = { gradient: tmp5, children: null };
       const items1 = [
-        closure_8(tmp4(18839), {}),
-        closure_8(tmp4(19254), {}),
-        closure_8(tmp4(19298), {}),
-        closure_8(tmp4(19306), { placement: "channel-list" }),
-        closure_8(tmp4(12169), { placement: "channel-list" }),
+        closure_8(tmp4(18858), {}),
+        closure_8(tmp4(19273), {}),
+        closure_8(tmp4(19317), {}),
+        closure_8(tmp4(19325), { placement: "channel-list" }),
+        closure_8(tmp4(12283), { placement: "channel-list" }),
         ,
       ];
       let tmp10Result = isEligibleForQuests;
       if (isEligibleForQuests) {
-        tmp10Result = closure_8(tmp4(17862), {});
+        tmp10Result = closure_8(tmp4(17883), {});
       }
       const obj4 = { children: null };
       items1[5] = tmp10Result;
-      items1[6] = closure_8(tmp(18821).BackgroundChatHost, {});
+      items1[6] = closure_8(tmp(18840).BackgroundChatHost, {});
       obj4.children = items1;
-      obj3.children = closure_9(tmp(12218).QuestDockExternalCoordinationContextProvider, obj4);
+      obj3.children = closure_9(tmp(12337).QuestDockExternalCoordinationContextProvider, obj4);
       let tmp10Result2 = closure_8(tmp(5431).ThemeContextProvider, obj3);
     } else {
       tmp10Result2 = null;

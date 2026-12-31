@@ -4,12 +4,12 @@ import noop from "../../../../../_runtime/metro/00019__.js";
 const NOOP = fn(1082).NOOP;
 const obj = {
   gap: 0,
-  gestureState: "y",
-  dragRegion: "unicodeVersion",
-  dragSource: "useAnimatedStyle",
-  dropTarget: "hasDiversityParent",
+  gestureState: "Array",
+  dragRegion: "backgroundColor",
+  dragSource: "TableRow",
+  dropTarget: "track",
   isScrolling: "t",
-  scrollPosition: "fill",
+  scrollPosition: "AnalyticEvents",
   handleGestureEndCleanup: NOOP,
   registerItem: NOOP,
   unregisterItem: NOOP,

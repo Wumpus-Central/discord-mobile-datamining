@@ -157,7 +157,7 @@ export function conjureAttachmentTooLargeText(contentType) {
 export function uploadConjureAttachment(arg0, size, name, contentType) {
   _require = contentType;
   if (obj.isConjureAttachmentWithinLimit(size.size, contentType)) {
-    let tmpResult = tmp(11206);
+    let tmpResult = tmp(11208);
     const result = tmpResult.uploadAttachmentBytes(arg0, size, name, contentType);
     let catchPromise = result.catch((error) => {
       if (error instanceof conjureAttachmentRequests.ConjureAttachmentTooLargeError) {
@@ -176,11 +176,11 @@ export function uploadConjureAttachment(arg0, size, name, contentType) {
     let obj2 = { errorText: null };
     let intl = tmp(1114).intl;
     const obj3 = { size: null };
-    const tmpResult3 = tmp(11167);
-    obj3.size = tmpResult3.formatConjureAttachmentLimit(tmp(11167).conjureAttachmentLimit(contentType));
+    const tmpResult3 = tmp(11169);
+    obj3.size = tmpResult3.formatConjureAttachmentLimit(tmp(11169).conjureAttachmentLimit(contentType));
     obj2.errorText = intl.formatToPlainString(_modDef4499.JZ59Bo, obj3);
     catchPromise = Promise.resolve(obj2);
-    const tmpResult4 = tmp(11167);
+    const tmpResult4 = tmp(11169);
   }
   return catchPromise;
 }

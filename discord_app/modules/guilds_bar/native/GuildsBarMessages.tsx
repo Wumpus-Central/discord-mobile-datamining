@@ -51,11 +51,11 @@ export default noop.memo(function GuildsBarMessages() {
     styles: guildsBarAnimatedWrapperStyles,
     cutouts,
     config,
-    overState: "y",
-    label: "phoneNumber",
-    externalChildren: "link",
-    expandedChildren: "address",
-    children: "calendarEvent",
+    overState: "Array",
+    label: "UsernameWithEffects",
+    externalChildren: 24,
+    expandedChildren: 24,
+    children: "white",
   };
   const tmp6 = useGuildsBarBottomRightBadgeDefault({ mentionCount: 0 });
   const tmp7 = stateFromStores ? colors.WHITE : colors.MOBILE_GUILDBAR_ICON_DEFAULT;
@@ -71,10 +71,10 @@ export default noop.memo(function GuildsBarMessages() {
     styles: guildsBarAnimatedWrapperStyles,
     cutouts,
     config,
-    overState: "y",
-    label: "phoneNumber",
-    externalChildren: "link",
-    expandedChildren: "address",
-    children: "calendarEvent",
+    overState: "Array",
+    label: "UsernameWithEffects",
+    externalChildren: 24,
+    expandedChildren: 24,
+    children: "white",
   });
 });

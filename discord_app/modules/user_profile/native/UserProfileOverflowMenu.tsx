@@ -30,7 +30,7 @@ const UserProfileThemeTypes = fn(7888).UserProfileThemeTypes;
 const Constants = fn(1071);
 ({ AVATAR_MAX_SIZE: closure_12, ChannelTypesSets: map1, RelationshipTypes: closure_14 } = Constants);
 const ParticipantTypes = fn(5593).ParticipantTypes;
-let closure_16 = fn(12032).GameOrganizationInviteSources;
+let closure_16 = fn(12149).GameOrganizationInviteSources;
 const jsxProd = fn(21);
 ({ jsx: closure_17, jsxs: closure_18 } = jsxProd);
 let closure_19 = [];
@@ -384,7 +384,7 @@ export default function UserProfileOverflowMenu(user) {
         label: stringResult,
         action() {
           trackUserProfileAction({ action: "PRESS_SET_FRIEND_NICKNAME", analyticsLocations });
-          ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(16372, dependencyMap.paths), {
+          ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(16395, dependencyMap.paths), {
             userId: id,
             showUserProfile: callback1,
           });

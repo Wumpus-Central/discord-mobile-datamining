@@ -170,7 +170,7 @@ export default function BaseChannelItem(mode) {
     items1[3] = channelInfo;
     obj.children = items1;
     if (flag) {
-      let AnimatedPressableHighlight = hideIcon(13890);
+      let AnimatedPressableHighlight = hideIcon(13979);
     } else {
       AnimatedPressableHighlight = mode(9363).AnimatedPressableHighlight;
     }
@@ -187,8 +187,8 @@ export default function BaseChannelItem(mode) {
       ALL_MESSAGES = UnreadSetting.ALL_MESSAGES;
     }
     obj3.resolvedUnreadSetting = ALL_MESSAGES;
-    closure_8(hideIcon(13889), obj3);
-    const tmp9 = hideIcon(13889);
+    closure_8(hideIcon(13978), obj3);
+    const tmp9 = hideIcon(13978);
   }
 }
 export const ChannelModes = obj2;

@@ -6,9 +6,9 @@ import ImageIcon from "../../../../../../design/components/Icon/native/redesign/
 import ForwardingIconDefault from "../../../../../forwarding/native/ForwardingIcon.tsx";
 import AttachmentIcon from "../../../../../../design/components/Icon/native/redesign/generated/AttachmentIcon.tsx";
 import UserIcon from "../../../../../../design/components/Icon/native/redesign/generated/UserIcon.tsx";
+import PollsIcon from "../../../../../../design/components/Icon/native/redesign/generated/PollsIcon.tsx";
 import VideoIcon from "../../../../../../design/components/Icon/native/redesign/generated/VideoIcon.tsx";
 import StickerIcon from "../../../../../../design/components/Icon/native/redesign/generated/StickerIcon.tsx";
-import PollsIcon from "../../../../../../design/components/Icon/native/redesign/generated/PollsIcon.tsx";
 import SearchUtils from "../../../../SearchUtils.tsx";
 import RobotIcon from "../../../../../../design/components/Icon/native/redesign/generated/RobotIcon.tsx";
 import SoundboardIcon from "../../../../../../design/components/Icon/native/redesign/generated/SoundboardIcon.tsx";

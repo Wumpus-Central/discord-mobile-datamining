@@ -285,7 +285,7 @@ class ChatPreviewBase extends PureComponent {
           jumpTargetId,
           jumpType: "String",
           shouldInitialScroll: "t",
-          animated: 2001,
+          animated: "UPLOAD_ATTACHMENT_REMOVE_FILES",
           scrollPosition: null,
           focusTargetId: null,
         };
@@ -322,11 +322,11 @@ class ChatPreviewBase extends PureComponent {
       if (null != jumpTargetId) {
         const resolved = Promise.resolve();
         resolved.then(() => {
-          const result = applyArgumentsResult(12580).setSelectedConversation(closure_1_0, roleStyle, {
+          const result = applyArgumentsResult(12696).setSelectedConversation(closure_1_0, roleStyle, {
             cacheType: "preview",
             shouldJump: false,
           });
-          const obj = applyArgumentsResult(12580);
+          const obj = applyArgumentsResult(12696);
           applyArgumentsResult(5966).transitionToMessage(closure_1_0, jumpTargetId, { navigationReplace: true });
         });
       }
@@ -350,7 +350,7 @@ class ChatPreviewBase extends PureComponent {
       }
       let obj2 = {
         allowWithinModal: true,
-        chatInputRef: "Array",
+        chatInputRef: "isArray",
         handleTransitionToThread(arg0, arg1, source) {
           const jumpToChatProps = props.props.jumpToChatProps;
           const onBeforeJumpToMessage = jumpToChatProps.onBeforeJumpToMessage;
@@ -365,9 +365,9 @@ class ChatPreviewBase extends PureComponent {
           }
         },
         message: applyArgumentsResult.getMessage(data.messageId),
-        messageChannel: "&Auml;",
-        selectedChannelId: "absolute",
-        tapLinkData: null,
+        messageChannel: null,
+        selectedChannelId: null,
+        tapLinkData: "M5 2H4v1h1V2ZM7 6H6v1h1V6ZM2 12H1v1h1v-1Z",
       };
       channel = applyArgumentsResult.props.channel;
       obj2.messageChannel = channel;

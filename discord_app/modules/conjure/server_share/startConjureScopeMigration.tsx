@@ -99,7 +99,7 @@ let closure_9 = async function _sendWithRetry(arg0) {
   }
 };
 function sendConjureScopeMigration(id, removed) {
-  obj = id(11057);
+  obj = id(11059);
   const publishStatus = ConjurePublishStatusStore.getPublishStatus(id.id);
   let publishState;
   if (publishStatus != null) {

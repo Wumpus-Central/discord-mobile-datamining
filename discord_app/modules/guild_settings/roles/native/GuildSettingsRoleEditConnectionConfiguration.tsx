@@ -187,7 +187,7 @@ function NumericalConfigRule(existingPendingConfiguration) {
   if (num == null) {
     num = -1;
   }
-  const realizedOperatorForResult = metadataField(21175).realizedOperatorFor(existingPendingConfiguration.operator);
+  const realizedOperatorForResult = metadataField(21182).realizedOperatorFor(existingPendingConfiguration.operator);
   c7 = realizedOperatorForResult;
   value = undefined;
   if (existingPendingConfiguration != null) {
@@ -195,9 +195,9 @@ function NumericalConfigRule(existingPendingConfiguration) {
       value = iter.value;
     }
   }
-  let obj = metadataField(21175);
-  const tmpResult = metadataField(21175);
-  str1 = metadataField(21175).displayedValueFor(value, realizedOperatorForResult).toString();
+  let obj = metadataField(21182);
+  const tmpResult = metadataField(21182);
+  str1 = metadataField(21182).displayedValueFor(value, realizedOperatorForResult).toString();
   let mapped = noop;
   [value] = noop.useState(str1);
   closure_10 = tmp9;
@@ -330,7 +330,7 @@ function NumericalConfigRule(existingPendingConfiguration) {
     };
     return onInputValueChange(metadataField(7880).TableSwitchRow, obj8, metadataField);
   }
-  const str = metadataField(21175).displayedValueFor(value, realizedOperatorForResult);
+  const str = metadataField(21182).displayedValueFor(value, realizedOperatorForResult);
 }
 function BlueskyMetadataRules(arg0) {
   ({ configMetadataMap, onConfigurationChange, locked } = arg0);
@@ -989,7 +989,7 @@ export default function GuildSettingsRoleEditConnectionConfiguration(configurati
       const obj2 = { hasIcons: true, children: null };
       const obj3 = {
         platform: null,
-        integration: "Array",
+        integration: "isArray",
         applicationId,
         onRemove() {
           return onConfigurationChange(null, configurationItems[0].index);

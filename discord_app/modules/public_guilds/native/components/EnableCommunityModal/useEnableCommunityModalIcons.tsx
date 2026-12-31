@@ -17,9 +17,9 @@ const prototype = EnableCommunityModalIcons.prototype;
 Object.defineProperty(prototype, "safetyCheck", {
   get: function safetyCheck() {
     if (obj.isThemeDark(this.theme)) {
-      let tmpResult = require("../../../../../../_runtime/metro/21252__.js");
+      let tmpResult = require("../../../../../../_runtime/metro/21259__.js");
     } else {
-      tmpResult = require("../../../../../../_runtime/metro/21253__.js");
+      tmpResult = require("../../../../../../_runtime/metro/21260__.js");
     }
     return tmpResult;
   },
@@ -34,9 +34,9 @@ Object.defineProperty(prototype, "channelSetup", {
 Object.defineProperty(prototype, "finishingTouches", {
   get: function finishingTouches() {
     if (obj.isThemeDark(this.theme)) {
-      let tmpResult = require("../../../../../../_runtime/metro/21258__.js");
+      let tmpResult = require("../../../../../../_runtime/metro/21265__.js");
     } else {
-      tmpResult = require("../../../../../../_runtime/metro/21259__.js");
+      tmpResult = require("../../../../../../_runtime/metro/21266__.js");
     }
     return tmpResult;
   },

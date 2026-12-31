@@ -245,15 +245,15 @@ let result = size.fileFinishedImporting("modules/conjure/remix/ConjureRemix.tsx"
 export function isValidCopyName(str) {
   return str.trim().length >= ConjureProjectTypes.MIN_PROJECT_NAME_LENGTH;
 }
-export function conjureCopyChangesType(install_scope, id) {
-  return ("guild" === install_scope.install_scope) !== (null != id);
+export function conjureCopyChangesType(install_scope, id1) {
+  return ("guild" === install_scope.install_scope) !== (null != id1);
 }
 export const CONJURE_REMIX_STARTING_MAX_MS = 30000;
 export function isConjureRemixCreating(c4) {
   return set.has(c4);
 }
-export function createConjureRemix(c0, arg1, shareTicket) {
-  closure_0 = c0;
+export function createConjureRemix(arg0, arg1, shareTicket) {
+  closure_0 = arg0;
   closure_1 = arg1;
   closure_2 = shareTicket;
   closure_5 = async function _confirm(arg0) {

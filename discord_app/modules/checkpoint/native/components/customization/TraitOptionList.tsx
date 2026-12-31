@@ -96,8 +96,8 @@ export default function TraitOptionList(size) {
   closure_6 = size(504).useStateFromStores(items, () => closure_7.useReducedMotion);
   let obj = size(504);
   let tmp2 = size;
-  closure_7 = options(13253)(options(13482));
-  const tmp4 = options(13253);
+  closure_7 = options(13356)(options(13585));
+  const tmp4 = options(13356);
   const isScreenReaderEnabled = size(5909).useIsScreenReaderEnabled();
   noop.useRef(null);
   const ref = noop.useRef(false);
@@ -109,7 +109,7 @@ export default function TraitOptionList(size) {
   const tmp8 = options(6885)(bound);
   let obj2 = size(5909);
   [tmp10, c13] = disabled(noop.useState(options(1503)().width), 2);
-  const width = size(13506).TRAIT_OPTION_SIZE_TO_DIMENSIONS[size].width;
+  const width = size(13609).TRAIT_OPTION_SIZE_TO_DIMENSIONS[size].width;
   const sum = width + closure_11;
   c15 = sum;
   const ref1 = noop.useRef(null);
@@ -278,7 +278,7 @@ export default function TraitOptionList(size) {
       disabled: null,
       onPress: null,
     };
-    const tmp2 = options(13506);
+    const tmp2 = options(13609);
     obj.accessibilityLabel = size(6707).getAssetAccessibilityLabel(traitOption, {
       skipRarity: skipDescription,
       skipDescription,

@@ -33,14 +33,14 @@ export default function EclairAnnouncementPromoSheet(markAsDismissed) {
     callback(ContentDismissActionType.USER_DISMISS);
   }, items1);
   const obj = markAsDismissed(5935);
-  const eclairAnnouncementCopy = markAsDismissed(20381).getEclairAnnouncementCopy(
-    markAsDismissed(20382).EclairAnnouncementVariant.SUBSCRIBER,
+  const eclairAnnouncementCopy = markAsDismissed(20392).getEclairAnnouncementCopy(
+    markAsDismissed(20393).EclairAnnouncementVariant.SUBSCRIBER,
   );
   ({ title, body } = eclairAnnouncementCopy);
   const obj3 = { illustration: null, title: null, description: null, onDismiss: null, actions: null };
   const obj4 = { style: tmp.illustration, children: null };
   const items2 = [
-    closure_5(markAsDismissed(20375).FileUploadSpotIllustration, { accessible: false, resizeMode: "contain" }),
+    closure_5(markAsDismissed(20386).FileUploadSpotIllustration, { accessible: false, resizeMode: "contain" }),
     closure_5(markAsDismissed(7039).Badge, { type: "beta", variant: "primary" }),
   ];
   obj4.children = items2;

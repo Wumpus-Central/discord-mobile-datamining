@@ -63,7 +63,7 @@ export default function UserProfileFrameEditButton(arg0) {
   if (profilePreviewValue != null) {
     skuId = profilePreviewValue.skuId;
   }
-  const fetchCollectiblesProduct = user(12388).useFetchCollectiblesProduct(skuId);
+  const fetchCollectiblesProduct = user(12505).useFetchCollectiblesProduct(skuId);
   const product = fetchCollectiblesProduct.product;
   let type;
   if (product != null) {
@@ -75,7 +75,7 @@ export default function UserProfileFrameEditButton(arg0) {
   if (type === user(2121).CollectiblesItemType.PROFILE_FRAME) {
     const first1 = product.items[0];
   }
-  const tmp2Result = user(12388);
+  const tmp2Result = user(12505);
   userProfileFrame = user(8907).useUserProfileFrame({ user, guildId });
   if (undefined !== pendingProfileFrame) {
     userProfileFrame = pendingProfileFrame;
@@ -83,7 +83,7 @@ export default function UserProfileFrameEditButton(arg0) {
   const items1 = [userProfileFrame, guildId, user, tmp4[1]];
   let name;
   const callback = noop.useCallback(() => {
-    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(17286, dependencyMap.paths), "Profile Frame", {
+    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(17307, dependencyMap.paths), "Profile Frame", {
       user,
       currentProfileFrame: userProfileFrame,
       guildId,
@@ -135,7 +135,7 @@ export default function UserProfileFrameEditButton(arg0) {
     const intl3 = user(1114).intl;
     obj6.label = intl3.string(user(1114).t.GWrZOd);
     const obj7 = { showNewBadge: tmp4[0] === user(5234).DismissibleContent.PROFILE_FRAME_USER_PROFILE_NEW_BADGE };
-    obj6.labelTrailing = jsx(user(17204).UserProfileEditFormLabelBadges, {
+    obj6.labelTrailing = jsx(user(17225).UserProfileEditFormLabelBadges, {
       showNewBadge: tmp4[0] === user(5234).DismissibleContent.PROFILE_FRAME_USER_PROFILE_NEW_BADGE,
     });
     obj6.buttonText = formatToPlainStringResult;
@@ -164,5 +164,5 @@ export default function UserProfileFrameEditButton(arg0) {
     }
     obj6.leading = tmp18Result;
   }
-  return jsx(user(17204).UserProfileEditFormButton, obj6);
+  return jsx(user(17225).UserProfileEditFormButton, obj6);
 }

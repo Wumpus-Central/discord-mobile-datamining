@@ -47,18 +47,18 @@ export function useForLaterCardMenuItems(savedMessage) {
   const callback = noop.useCallback(
     () =>
       ActionSheetActionCreatorsDefault.openLazy(
-        asyncRequireImpl(12070, dependencyMap.paths),
+        asyncRequireImpl(12187, dependencyMap.paths),
         "MessageReminderDurationActionSheet",
         {
           createReminder(dueAt) {
             const obj2 = {};
             const merged = Object.assign(closure_1_0.saveData);
             obj2.dueAt = dueAt;
-            obj2.source = savedMessage(12072).SavedMessageSources.FOR_LATER_LIST;
-            return savedMessage(12063).addOrUpdateSavedMessage(obj2);
+            obj2.source = savedMessage(12189).SavedMessageSources.FOR_LATER_LIST;
+            return savedMessage(12180).addOrUpdateSavedMessage(obj2);
           },
           removeReminder() {
-            return savedMessage(12063).removeSavedMessage({
+            return savedMessage(12180).removeSavedMessage({
               channelId: closure_1_0.saveData.channelId,
               messageId: closure_1_0.saveData.messageId,
               displayToast: true,
@@ -73,7 +73,7 @@ export function useForLaterCardMenuItems(savedMessage) {
   );
   const intl = savedMessage(1114).intl;
   obj.label = intl.string(savedMessage(1114).t["+TSRGD"]);
-  obj.IconComponent = savedMessage(12073).ChatArrowRightIcon;
+  obj.IconComponent = savedMessage(11489).ChatArrowRightIcon;
   obj.action = function action() {
     return jumpToMessage();
   };
@@ -103,7 +103,7 @@ export function useForLaterCardMenuItems(savedMessage) {
       action: null,
     };
     if (savedMessage.throttledNow > savedMessage.saveData.dueAt) {
-      tmp2Result = tmp2(12075);
+      tmp2Result = tmp2(12190);
       let PencilIcon = tmp2Result.BellZIcon;
     } else {
       PencilIcon = tmp2(10248).PencilIcon;

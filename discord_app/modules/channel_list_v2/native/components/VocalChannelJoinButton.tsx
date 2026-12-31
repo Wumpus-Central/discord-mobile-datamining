@@ -112,9 +112,9 @@ export default noop.memo(function VocalChannelJoinButton(channel) {
     tmp12 = tmp8;
   }
   const tmp3Result = channel(563);
-  const connectedUserLimit = channel(13835).useConnectedUserLimit({ channel, video: tmp12 });
-  const tmp3Result3 = channel(13835);
-  let connectedUserLimitFormatted = channel(13835).useConnectedUserLimitFormatted({
+  const connectedUserLimit = channel(13924).useConnectedUserLimit({ channel, video: tmp12 });
+  const tmp3Result3 = channel(13924);
+  let connectedUserLimitFormatted = channel(13924).useConnectedUserLimitFormatted({
     channel,
     video: tmp12,
     userCount: sum,
@@ -242,5 +242,5 @@ export default noop.memo(function VocalChannelJoinButton(channel) {
       formatted = str(toUpperCase.VJlc0S);
     }
   }
-  const tmp3Result4 = channel(13835);
+  const tmp3Result4 = channel(13924);
 });

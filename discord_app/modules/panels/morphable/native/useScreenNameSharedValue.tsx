@@ -1,14 +1,15 @@
 // discord_app/modules/panels/morphable/native/useScreenNameSharedValue.tsx
+import RootNavigationRef from "../../../main_tabs_v2/RootNavigationRef.native.tsx";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
-const require = fn;
+require = fn;
 const unknown = "unknown";
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/panels/morphable/native/useScreenNameSharedValue.tsx");
 
 export default function useScreenNameSharedValue() {
+  let obj = sharedValue(1662);
   let rootNavigationRef = sharedValue(5544).getRootNavigationRef();
-  let obj = sharedValue(5544);
   let isReadyResult;
   if (rootNavigationRef != null) {
     isReadyResult = rootNavigationRef.isReady();
@@ -26,7 +27,7 @@ export default function useScreenNameSharedValue() {
   } else {
     tmp2 = unknown;
   }
-  sharedValue = sharedValue(1662).useSharedValue(tmp2);
+  sharedValue = obj.useSharedValue(tmp2);
   items = [sharedValue];
   const effect = noop.useEffect(() => {
     function handleStateChange() {
@@ -54,4 +55,25 @@ export default function useScreenNameSharedValue() {
     const obj = sharedValue(dependencyMap[1]);
   }, items);
   return sharedValue;
+}
+export function getCurrentScreenName() {
+  const rootNavigationRef = RootNavigationRef.getRootNavigationRef();
+  let isReadyResult;
+  if (rootNavigationRef != null) {
+    isReadyResult = rootNavigationRef.isReady();
+  }
+  if (true === isReadyResult) {
+    const currentRoute = rootNavigationRef.getCurrentRoute();
+    let name;
+    if (currentRoute != null) {
+      name = currentRoute.name;
+    }
+    if (name == null) {
+      name = unknown;
+    }
+    let tmp2 = name;
+  } else {
+    tmp2 = unknown;
+  }
+  return tmp2;
 }

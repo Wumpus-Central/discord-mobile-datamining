@@ -124,7 +124,7 @@ export default function ConjureProjectHeaderTitle(onPress) {
     const obj8 = { style: tmp.subtitleRow, children: null };
     if (null == result) {
       const obj9 = { size: "xxs", color: nativeDefault.colors.ICON_MUTED, accessible: false };
-      let tmp18Result = closure_5(tmp5(11280).UserIcon, obj9);
+      let tmp18Result = closure_5(tmp5(11282).UserIcon, obj9);
     } else {
       tmp18Result = null;
       if (null != stateFromStores) {

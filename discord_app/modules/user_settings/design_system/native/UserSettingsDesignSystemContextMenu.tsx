@@ -7,11 +7,11 @@ import _modDef6145 from "../../../../../_runtime/metro/06145__.js";
 import Card from "../../../../design/components/Card/native/Card.native.tsx";
 import _modDef7630 from "../../../../../_runtime/metro/07630__.js";
 import _modDef8650 from "../../../../../_runtime/metro/08650__.js";
-import _modDef12557 from "../../../../../_runtime/metro/12557__.js";
-import _modDef12562 from "../../../../../_runtime/metro/12562__.js";
-import _modDef14358 from "../../../../../_runtime/metro/14358__.js";
-import _modDef18525 from "../../../../../_runtime/metro/18525__.js";
-import _modDef18526 from "../../../../../_runtime/metro/18526__.js";
+import _modDef12673 from "../../../../../_runtime/metro/12673__.js";
+import _modDef12678 from "../../../../../_runtime/metro/12678__.js";
+import _modDef14441 from "../../../../../_runtime/metro/14441__.js";
+import _modDef18544 from "../../../../../_runtime/metro/18544__.js";
+import _modDef18545 from "../../../../../_runtime/metro/18545__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 require = fn;
@@ -48,10 +48,11 @@ function DemoContextMenu(align) {
         return Array.from({ length }).map((item, index) => {
           const obj = {
             label: length[index % length.length],
-            IconComponent: "Array",
+            IconComponent: "isArray",
             iconSource: length2[index % length2.length],
             variant: true,
-            action: "getLastBreadcrumb",
+            action:
+              '(function dispatchCommandNative_Pnpm_dispatchCommandNativeTs1(animatedRef,commandName,args=[]){let[RuntimeKind,logger]=this.__closure;if(globalThis.__RUNTIME_KIND===RuntimeKind.ReactNative){return;}const shadowNodeWrapper=animatedRef.value;if(!shadowNodeWrapper){logger.warn("Tried to dispatch command \\""+commandName+"\\" with an uninitialized ref. Make sure to pass the animated ref to the component before using it.");return;}global._dispatchCommand(shadowNodeWrapper,commandName,args);})',
           };
           let str = "default";
           if (index === closure_0 - 1) {
@@ -72,10 +73,11 @@ function DemoContextMenu(align) {
       mapped = Array.from(obj4).map((item, index) => {
         const obj = {
           label: length[index % length.length],
-          IconComponent: "Array",
+          IconComponent: "isArray",
           iconSource: length2[index % length2.length],
           variant: true,
-          action: "getLastBreadcrumb",
+          action:
+            '(function dispatchCommandNative_Pnpm_dispatchCommandNativeTs1(animatedRef,commandName,args=[]){let[RuntimeKind,logger]=this.__closure;if(globalThis.__RUNTIME_KIND===RuntimeKind.ReactNative){return;}const shadowNodeWrapper=animatedRef.value;if(!shadowNodeWrapper){logger.warn("Tried to dispatch command \\""+commandName+"\\" with an uninitialized ref. Make sure to pass the animated ref to the component before using it.");return;}global._dispatchCommand(shadowNodeWrapper,commandName,args);})',
         };
         let str = "default";
         if (index === closure_0 - 1) {
@@ -110,14 +112,14 @@ get_ActivityIndicator = fn(17);
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
 let items = [
-  _modDef14358,
+  _modDef14441,
   _modDef7630,
   _modDef8650,
-  _modDef12562,
+  _modDef12678,
   _modDef6145,
-  _modDef18525,
-  _modDef18526,
-  _modDef12557,
+  _modDef18544,
+  _modDef18545,
+  _modDef12673,
 ];
 let closure_8 = [
   "Launch Probe!",

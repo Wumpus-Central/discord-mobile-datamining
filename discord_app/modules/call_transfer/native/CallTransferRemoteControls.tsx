@@ -13,7 +13,7 @@ import useStateFromSharedValueDefault from "../../reanimated/native/useStateFrom
 import _modDef9313 from "../../../../_runtime/metro/09313__.js";
 import CallsUtils from "../../voice_calls/native/CallsUtils.tsx";
 import SoundboardActionCreators from "../../soundboard/SoundboardActionCreators.tsx";
-import _modDef14061 from "../../../../_runtime/metro/14061__.js";
+import _modDef14150 from "../../../../_runtime/metro/14150__.js";
 import useIsVoiceChannelFullDefault from "../../voice_calls/useIsVoiceChannelFull.tsx";
 import CallTransferActionCreators from "../CallTransferActionCreators.tsx";
 import useSoundboardConfig from "../../voice_panel/native/hooks/useSoundboardConfig.tsx";
@@ -48,8 +48,8 @@ function ToggleKey(pressed) {
 }
 const View = fn(17).View;
 const ComponentActions = fn(1071).ComponentActions;
-const VoicePanelModes = fn(12136).VoicePanelModes;
-const VoicePanelDockConstants = fn(12160);
+const VoicePanelModes = fn(12251).VoicePanelModes;
+const VoicePanelDockConstants = fn(12274);
 ({ DOCK_TILE_SIZE, DOCK_GAP, DOCK_PADDING_TOP, DOCK_ROW_HEIGHT } = VoicePanelDockConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
@@ -149,7 +149,7 @@ export function CallTransferRemoteControls(channel) {
   name = transferDevice.name;
   let intl = tmp2(1114).intl;
   const formatToPlainStringResult = intl.formatToPlainString(_modDef3651.uWHJZf, { deviceName: name });
-  const context = noop.useContext(tmp6(12135));
+  const context = noop.useContext(tmp6(12250));
   ({ setMode: c9, safeArea, dockRowInset, isRemoteDrawerShown, dockSheetWidth } = context);
   let obj6 = noop;
   const tmp2Result = require("CallTransferDevices");
@@ -255,7 +255,7 @@ export function CallTransferRemoteControls(channel) {
   } else {
     if (!tmp9) {
       if (!flag5) {
-        MicrophoneSlashIcon = tmp2(13230).MicrophoneIcon;
+        MicrophoneSlashIcon = tmp2(13333).MicrophoneIcon;
       }
     }
     MicrophoneSlashIcon = tmp2(9521).MicrophoneSlashIcon;
@@ -304,7 +304,7 @@ export function CallTransferRemoteControls(channel) {
   } else if (flag) {
     HeadphonesIcon = tmp2(9517).HeadphonesSlashIcon;
   } else {
-    HeadphonesIcon = tmp2(14062).HeadphonesIcon;
+    HeadphonesIcon = tmp2(14151).HeadphonesIcon;
   }
   obj15.IconComponent = HeadphonesIcon;
   obj15.onPress = function toggleDeafen() {
@@ -337,7 +337,7 @@ export function CallTransferRemoteControls(channel) {
   const intl4 = tmp2(1114).intl;
   obj17.text = intl4.string(require("util").t.ABjMWI);
   obj17.collapseText = sharedValue;
-  obj17.icon = _modDef14061;
+  obj17.icon = _modDef14150;
   let tmp31 = !canChannelUseSoundboard;
   if (canChannelUseSoundboard) {
     tmp31 = tmp10;

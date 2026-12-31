@@ -228,7 +228,7 @@ export default function SafetyHubPage(visible) {
     if (visible) {
       if (null != safetyHubFetchError) {
         ActionSheetActionCreatorsDefault.openLazy(
-          asyncRequireImpl(17371, dependencyMap.paths),
+          asyncRequireImpl(17392, dependencyMap.paths),
           "SafetyHubErrorActionSheet",
           {},
         );

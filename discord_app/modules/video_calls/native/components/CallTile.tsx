@@ -9,10 +9,10 @@ import showUserProfileActionSheetDefault from "../../../user_profile/native/show
 import _modDef8115 from "../../../../../_runtime/metro/08115__.js";
 import RevealProvider from "RevealProvider.tsx";
 import TouchableStreamPreviewDefault from "../../../../components_native/TouchableStreamPreview.tsx";
-import _modDef15063 from "../../../../../_runtime/metro/15063__.js";
-import _modDef15064 from "../../../../../_runtime/metro/15064__.js";
-import _modDef15065 from "../../../../../_runtime/metro/15065__.js";
-import _modDef15066 from "../../../../../_runtime/metro/15066__.js";
+import _modDef15144 from "../../../../../_runtime/metro/15144__.js";
+import _modDef15145 from "../../../../../_runtime/metro/15145__.js";
+import _modDef15146 from "../../../../../_runtime/metro/15146__.js";
+import _modDef15147 from "../../../../../_runtime/metro/15147__.js";
 import ParticipantTitleDefault from "ParticipantTitle.tsx";
 import noop from "../../../../../_runtime/metro/00019__.js";
 import ApplicationStreamingStore from "../../../../stores/ApplicationStreamingStore.tsx";
@@ -43,17 +43,17 @@ class StreamPreviewTile {
 function ParticipantIcon(participant) {
   participant = participant.participant;
   if (participant.type === constants.STREAM) {
-    let tmp3 = _modDef15063;
+    let tmp3 = _modDef15144;
   } else if (participant.type === tmp2.USER) {
     const voicePlatform = participant.voicePlatform;
     if (constants2.MOBILE === voicePlatform) {
-      tmp3 = _modDef15064;
+      tmp3 = _modDef15145;
     } else if (constants2.XBOX === voicePlatform) {
       tmp3 = _modDef8115;
     } else if (constants2.PLAYSTATION === voicePlatform) {
-      tmp3 = _modDef15065;
+      tmp3 = _modDef15146;
     } else if (constants2.QUEST === voicePlatform) {
-      tmp3 = _modDef15066;
+      tmp3 = _modDef15147;
     }
   }
   let tmp14 = null;

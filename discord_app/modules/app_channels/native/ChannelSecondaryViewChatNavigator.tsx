@@ -7,9 +7,9 @@ import DeviceUtils from "../../../utils/native/DeviceUtils.tsx";
 import Text_Text from "../../../design/components/Text/native/Text.tsx";
 import ActionSheetHeaderBar from "../../../design/components/Sheet/native/ActionSheetHeaderBar.native.tsx";
 import IconButton from "../../../design/components/Button/native/IconButton.native.tsx";
+import ChevronSmallDownIcon from "../../../design/components/Icon/native/redesign/generated/ChevronSmallDownIcon.tsx";
 import ChannelContainer from "../../../components_native/ChannelContainer.tsx";
 import ChatViewDefault from "../../chat/native/ChatView.tsx";
-import ChevronSmallDownIcon from "../../../design/components/Icon/native/redesign/generated/ChevronSmallDownIcon.tsx";
 import PortalKeyboardRenderer from "../../keyboard/native/PortalKeyboardRenderer.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
 

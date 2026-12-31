@@ -6,8 +6,8 @@ import spring_spring from "../../../../design/animation/reanimated/spring/spring
 import springPresets from "../../../../design/animation/reanimated/spring/springPresets.tsx";
 import Pressables from "../../../../design/void/Pressables/native/Pressables.tsx";
 import LegacyBaseButton from "../../../../../_runtime/07190_LegacyBaseButton.js";
-import useSafeAreaInsetsSharedValueDefault from "../../../safe_area/useSafeAreaInsetsSharedValue.native.tsx";
 import useWindowDimensionsSharedValueDefault from "../../../screen/useWindowDimensionsSharedValue.native.tsx";
+import useSafeAreaInsetsSharedValueDefault from "../../../safe_area/useSafeAreaInsetsSharedValue.native.tsx";
 import StaffBadgeIcon from "../../../../design/components/Icon/native/redesign/generated/StaffBadgeIcon.tsx";
 import VEVOODefault from "../../../visual_effect_view/native/overrides/VEVOO.tsx";
 import noop from "../../../../../_runtime/metro/00019__.js";

@@ -26,8 +26,8 @@ function useStateFromStores(items, getCurrentUser, items1) {
       stores: items,
       areStatesEqual: tmp,
       getStateFromStores: getCurrentUser,
-      prevDeps: "Boolean",
-      state: "JSON",
+      prevDeps: "y",
+      state: "unicodeVersion",
     };
     tmp2.current = obj;
   }

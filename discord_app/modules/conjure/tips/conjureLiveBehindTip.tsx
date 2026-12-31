@@ -7,35 +7,24 @@ function resolveLiveBehindTip(draftHasText) {
   ({ turn, publish } = draftHasText);
   if (null != turn) {
     if (!draftHasText.draftHasText) {
-      state = undefined;
-      if (publish != null) {
-        state = publish.state;
-      }
-      if ("action_needed" === state) {
-        if (publish.isUpdate) {
+      if (null != publish) {
+        if (draftHasText.updatePending) {
           if (null == publish.disabledReason) {
-            const status = publish.status;
-            let safetyHold;
-            if (status != null) {
-              safetyHold = status.safetyHold;
-            }
-            if (true !== safetyHold) {
-              if (tmp >= c3) {
-                if (null == turn.publishCta) {
-                  conjureTipImpressions;
-                  let tmp10 = "hint";
-                } else {
-                  conjurePublishCard;
-                }
+            if (tmp >= c3) {
+              if (null == turn.publishCta) {
+                conjureTipImpressions;
+                let tmp8 = "hint";
+              } else {
+                conjurePublishCard;
               }
-              return tmp10;
             }
+            return tmp8;
           }
         }
       }
     }
   }
-  tmp10 = null;
+  tmp8 = null;
 }
 const live_behind = "live_behind";
 let c3 = 120000;

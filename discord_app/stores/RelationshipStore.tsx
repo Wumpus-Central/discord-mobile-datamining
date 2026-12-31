@@ -116,7 +116,12 @@ let closure_16 = 0;
 const dependencyMap = {};
 let closure_18 = 0;
 let size = 0;
-let closure_21 = { friends: "t", blocked: "Symbol", ignored: "y", blockedOrIgnored: "JSON" };
+let closure_21 = {
+  friends: "AnalyticEvents",
+  blocked: "unicodeVersion",
+  ignored: "accessibilityRole",
+  blockedOrIgnored: "unicodeVersion",
+};
 const set3 = new Set();
 const map1 = new Map();
 const Store = initializeDefault.Store;

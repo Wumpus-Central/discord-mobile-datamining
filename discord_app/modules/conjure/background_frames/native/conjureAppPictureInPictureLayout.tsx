@@ -25,8 +25,8 @@ const items1 = [
 let c0;
 let c1;
 [tmp3, tmp4, tmp5] = items1;
-function getPictureInPictureSize(windowWidth, stateFromStores) {
-  const rounded = Math.round(windowWidth * c0);
+function getPictureInPictureSize(c3, stateFromStores) {
+  const rounded = Math.round(c3 * c0);
   const size = { width: rounded, height: null };
   if (stateFromStores === _undefined2.LANDSCAPE) {
     let result = (9 * rounded) / 16;
@@ -73,8 +73,8 @@ const items5 = [
 ];
 let closure_130_0;
 [tmp8, tmp9] = items5;
-function clampToBounds(arg0, minX) {
-  const point = { x: _undefined(arg0.x, minX.minX, minX.maxX), y: _undefined(arg0.y, minX.minY, minX.maxY) };
+function clampToBounds(value, minX) {
+  const point = { x: _undefined(value.x, minX.minX, minX.maxX), y: _undefined(value.y, minX.minY, minX.maxY) };
   return point;
 }
 const items6 = [tmp9];
@@ -167,9 +167,9 @@ export const CLOSE_TARGET_HIT_RADIUS = 64;
 export { getPictureInPictureSize };
 export { getPictureInPictureBounds };
 export { clampToBounds };
-export function getStackOffsets(stateFromStoresArray) {
+export function getStackOffsets(mapped1) {
   closure_0 = 0;
-  return stateFromStoresArray.map((item) => {
+  return mapped1.map((item) => {
     closure_0 = closure_0 + (item + 8);
     return closure_0;
   });

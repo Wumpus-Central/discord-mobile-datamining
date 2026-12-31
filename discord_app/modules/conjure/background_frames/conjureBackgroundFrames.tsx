@@ -201,12 +201,12 @@ export function returnToConjureFrameSurface(frame) {
             }
             const obj = { viewId: instanceKey };
             conjureDMAppChannel.openDMAppChannel(channel.id, obj);
-            const tmp6Result2 = conjureDMAppChannel;
+            const tmp7Result2 = conjureDMAppChannel;
           }
           return conjureBackgroundFramePlatformDefault.openSurfaceChannel(frame.surface, channel);
         }
       }
-      const tmp6Result = conjurePinnedUseModeFrame;
+      const tmp7Result = conjurePinnedUseModeFrame;
     }
     obj6 = validateConjureAppFrame;
   }

@@ -1,7 +1,7 @@
 // discord_app/modules/conjure/bot_profile/useConjureBotProfileFooter.tsx
 import ConjureMobileExperiment from "../experiments/ConjureMobileExperiment.tsx";
-import useConjureAppCreatorDefault from "../app_hover_card/useConjureAppCreator.tsx";
 import useCanShowConjureContextualEntryPointDefault from "../contextual_entry_points/useCanShowConjureContextualEntryPoint.tsx";
+import useConjureAppCreatorDefault from "../app_hover_card/useConjureAppCreator.tsx";
 import size from "../../../../_runtime/metro/00002__.js";
 
 const ConjureBotProfileFooter = "ConjureBotProfileFooter";

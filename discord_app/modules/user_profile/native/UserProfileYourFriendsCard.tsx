@@ -87,7 +87,7 @@ export default function UserProfileYourFriendsCard(navigateToFriends) {
             items = [{ translateX: 4 * (first.length - 1 - index) }];
             obj2.transform = items;
             obj.style = obj2;
-            const obj4 = { user, guildId: "isArray", size: closure_0(1189).AvatarSizes.XSMALL, cutout: null };
+            const obj4 = { user, guildId: "DARK", size: closure_0(1189).AvatarSizes.XSMALL, cutout: null };
             let tmp3;
             if (index < first.length - 1) {
               tmp3 = closure_2_11;
@@ -95,7 +95,7 @@ export default function UserProfileYourFriendsCard(navigateToFriends) {
             obj4.cutout = tmp3;
             obj.children = jsx(closure_0(1189).CutoutableAvatarImage, {
               user,
-              guildId: "isArray",
+              guildId: "DARK",
               size: closure_0(1189).AvatarSizes.XSMALL,
               cutout: null,
             });
@@ -117,7 +117,7 @@ export default function UserProfileYourFriendsCard(navigateToFriends) {
             items = [{ translateX: 4 * (first.length - 1 - index) }];
             obj2.transform = items;
             obj.style = obj2;
-            const obj4 = { user, guildId: "isArray", size: closure_0(1189).AvatarSizes.XSMALL, cutout: null };
+            const obj4 = { user, guildId: "DARK", size: closure_0(1189).AvatarSizes.XSMALL, cutout: null };
             let tmp3;
             if (index < first.length - 1) {
               tmp3 = closure_2_11;
@@ -125,7 +125,7 @@ export default function UserProfileYourFriendsCard(navigateToFriends) {
             obj4.cutout = tmp3;
             obj.children = jsx(closure_0(1189).CutoutableAvatarImage, {
               user,
-              guildId: "isArray",
+              guildId: "DARK",
               size: closure_0(1189).AvatarSizes.XSMALL,
               cutout: null,
             });

@@ -54,7 +54,7 @@ export default function EditPollCreationImageAltTextModal(imageSize) {
   imageSize = imageSize.imageSize;
   value = undefined;
   const tmp = closure_10();
-  const tmp4 = value(13771)(channelId, answer.localCreationAnswerId, answer.image, imageSize, imageSize);
+  const tmp4 = value(13866)(channelId, answer.localCreationAnswerId, answer.image, imageSize, imageSize);
   const upload = tmp4.upload;
   let str;
   if (upload != null) {
@@ -75,7 +75,7 @@ export default function EditPollCreationImageAltTextModal(imageSize) {
   const obj2 = { top: true, style: tmp.container, children: null };
   const obj3 = { style: tmp.header, children: null };
   const obj4 = {
-    onPress: onSave(13773).closeEditPollCreationImageAltTextModal,
+    onPress: onSave(13868).closeEditPollCreationImageAltTextModal,
     activeOpacity: 0.5,
     accessibilityRole: "button",
     accessibilityLabel: null,
@@ -108,7 +108,7 @@ export default function EditPollCreationImageAltTextModal(imageSize) {
   const tmp2Result = value(6869);
   const intl4 = onSave(1114).intl;
   obj13.children = intl4.string(onSave(1114).t["/2Gnoa"]);
-  items4[1] = closure_8(value(13775), obj13);
+  items4[1] = closure_8(value(13870), obj13);
   const obj14 = {
     showTopContainer: false,
     showBorder: false,

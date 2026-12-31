@@ -587,7 +587,7 @@ export function useCommand(arg0, commandId) {
         }
       }
     }
-    return { command: "channelId", application: "guildId" };
+    return { command: "AnalyticEvents", application: "Symbol" };
   }, items);
 }
 export { useCommandsForApplication };

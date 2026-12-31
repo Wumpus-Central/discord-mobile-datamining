@@ -7,10 +7,10 @@ import useMountEffectDefault from "../../../../hooks/useMountEffect.tsx";
 import _modDef7589 from "../../../../../_runtime/metro/07589__.js";
 import useConjureEntryPointPlacementDefault from "../../title_bar/native/useConjureEntryPointPlacement.tsx";
 import ThemedGradientDefault from "../../../client_themes/native/ThemedGradient.tsx";
-import confirmConjureYouBarPinDefault from "../../title_bar/native/confirmConjureYouBarPin.tsx";
-import ConjureProjectListGradientDefault from "ConjureProjectListGradient.tsx";
 import useAnimatedKeyboardHeightDefault from "../../../keyboard/native/useAnimatedKeyboardHeight.tsx";
 import ConjureHomePromptComposerDefault from "../../home/native/ConjureHomePromptComposer.tsx";
+import confirmConjureYouBarPinDefault from "../../title_bar/native/confirmConjureYouBarPin.tsx";
+import ConjureProjectListGradientDefault from "ConjureProjectListGradient.tsx";
 import ConjureProjectGroupListDefault from "ConjureProjectGroupList.tsx";
 import _slicedToArray from "../../../../../_runtime/metro/00032__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
@@ -134,7 +134,7 @@ export default function ConjureProjectsSheet() {
   dependencyMap = tmp18;
   ref = ref1.useRef(null);
   const tmp3Result5 = expanded(1662);
-  const conjureHomeTarget = expanded(15136).useConjureHomeTarget(ConjureProjectsSheet);
+  const conjureHomeTarget = expanded(11389).useConjureHomeTarget(ConjureProjectsSheet);
   ({ target, setTarget, guilds } = conjureHomeTarget);
   const tmp21 = useConjureEntryPointPlacementDefault(ConjureProjectsSheet);
   let placement;
@@ -142,7 +142,7 @@ export default function ConjureProjectsSheet() {
     placement = tmp21.placement;
   }
   ref1 = ref1.useRef(null);
-  const tmp3Result6 = expanded(15136);
+  const tmp3Result6 = expanded(11389);
   [tmp25, tmp26] = ref(ref1.useState(false), 2);
   const tmp14Result = ref(ref1.useState(false), 2);
   [tmp28, View] = ref(ref1.useState(0), 2);
@@ -186,7 +186,7 @@ export default function ConjureProjectsSheet() {
     }
   }, items3);
   const callback3 = obj5.useCallback((arg0) => {
-    closure_1(11043)(arg0, { entryPoint: "create" });
+    closure_1(11045)(arg0, { entryPoint: "create" });
   }, []);
   useMountEffectDefault(() => {
     first(7989).listMyProjects();
@@ -241,7 +241,7 @@ export default function ConjureProjectsSheet() {
   const items6 = [closure_6(expanded(8273).IconButton, obj11)];
   let tmp36Result = null;
   if ("you_screen" === placement) {
-    const obj12 = { icon: tmp(11359), variant: "icon-only", size: "sm", accessibilityLabel: null, onPress: null };
+    const obj12 = { icon: tmp(11553), variant: "icon-only", size: "sm", accessibilityLabel: null, onPress: null };
     const intl3 = tmp3(1114).intl;
     obj12.accessibilityLabel = intl3.string(tmp(4499).qCBh6V);
     obj12.onPress = confirmPin;
@@ -269,7 +269,7 @@ export default function ConjureProjectsSheet() {
   const obj14 = {
     style: null,
     pointerEvents: "none",
-    children: closure_6(expanded(13812).ChatInputScrimGradient, { inline: true, scrimBase: gradientValue }),
+    children: closure_6(expanded(13901).ChatInputScrimGradient, { inline: true, scrimBase: gradientValue }),
   };
   const items10 = [tmp6.scrimLayer, { height: tmp28 }];
   obj14.style = items10;

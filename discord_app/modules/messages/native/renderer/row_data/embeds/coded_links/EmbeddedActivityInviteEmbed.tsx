@@ -20,7 +20,7 @@ import UserStore from "../../../../../../../stores/UserStore.tsx";
 require = fn;
 const Image = fn(17).Image;
 const FetchState = fn(7974).FetchState;
-const CodedLinkExtendedType = fn(13524).CodedLinkExtendedType;
+const CodedLinkExtendedType = fn(13625).CodedLinkExtendedType;
 let closure_15 = ["embedded_cover"];
 const size = fn(2);
 const result = size.fileFinishedImporting(

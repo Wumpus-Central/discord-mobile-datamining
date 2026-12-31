@@ -177,10 +177,7 @@ export default function useConjurePublishChannelNames(arg0, views, viewPlacement
                   return canResult;
                 });
                 mapped = found.map((id) => {
-                  const obj = {
-                    id: id.id,
-                    name: closure_1_0(closure_1_2[12]).computeChannelName(id, closure_1_8, closure_1_7),
-                  };
+                  const obj = { id: id.id, name: id(closure_1_2[12]).computeChannelName(id, closure_1_8, closure_1_7) };
                   return obj;
                 });
               }
@@ -378,10 +375,7 @@ export function readConjurePublishChannelRenames(arg0) {
                   return canResult;
                 });
                 mapped1 = found.map((id) => {
-                  const obj = {
-                    id: id.id,
-                    name: closure_1_0(closure_1_2[12]).computeChannelName(id, closure_1_8, closure_1_7),
-                  };
+                  const obj = { id: id.id, name: id(closure_1_2[12]).computeChannelName(id, closure_1_8, closure_1_7) };
                   return obj;
                 });
                 const tmp27Result = conjureAppInServer;
@@ -458,10 +452,7 @@ export function clearInvalidConjurePublishChannelEdits(arg0) {
                   return canResult;
                 });
                 mapped1 = found.map((id) => {
-                  const obj = {
-                    id: id.id,
-                    name: closure_1_0(closure_1_2[12]).computeChannelName(id, closure_1_8, closure_1_7),
-                  };
+                  const obj = { id: id.id, name: id(closure_1_2[12]).computeChannelName(id, closure_1_8, closure_1_7) };
                   return obj;
                 });
                 const tmp27Result = tmp27(8040);
@@ -509,8 +500,8 @@ export function clearInvalidConjurePublishChannelEdits(arg0) {
     }
   }
 }
-export function useConjurePublishChannelEditState(arg0) {
-  _require = arg0;
+export function useConjurePublishChannelEditState(id) {
+  _require = id;
   let tmp = closure_15((arg0) => {
     let tmp = arg0.editsByProjectId[closure_0];
     if (tmp == null) {
@@ -520,7 +511,7 @@ export function useConjurePublishChannelEditState(arg0) {
   });
   closure_1 = tmp;
   items = [ConjureProjectStore, GuildStore, GuildChannelStore, PermissionStore, UserStore, RelationshipStore];
-  const items1 = [arg0, tmp];
+  const items1 = [id, tmp];
   const stateFromStores = require("initialize").useStateFromStores(
     items,
     () => {
@@ -557,7 +548,7 @@ export function useConjurePublishChannelEditState(arg0) {
                   mapped = found.map((id) => {
                     const obj = {
                       id: id.id,
-                      name: closure_1_0(closure_1_2[12]).computeChannelName(id, closure_1_8, closure_1_7),
+                      name: id(closure_1_2[12]).computeChannelName(id, closure_1_8, closure_1_7),
                     };
                     return obj;
                   });
@@ -577,7 +568,7 @@ export function useConjurePublishChannelEditState(arg0) {
   );
   let obj = require("initialize");
   const items2 = [ConjurePublishStatusStore];
-  const items3 = [arg0];
+  const items3 = [id];
   const stateFromStores1 = require("initialize").useStateFromStores(
     items2,
     () => ConjurePublishStatusStore.getPublishStatus(closure_0),
@@ -585,7 +576,7 @@ export function useConjurePublishChannelEditState(arg0) {
   );
   const obj2 = require("initialize");
   const items4 = [ConjureProjectStore];
-  const items5 = [arg0];
+  const items5 = [id];
   const stateFromStores2 = require("initialize").useStateFromStores(
     items4,
     () => ConjureProjectStore.getProject(closure_0),
@@ -593,7 +584,7 @@ export function useConjurePublishChannelEditState(arg0) {
   );
   const obj3 = require("initialize");
   const items6 = [ConjurePendingViewPlacementStore];
-  const items7 = [arg0];
+  const items7 = [id];
   const stateFromStores3 = require("initialize").useStateFromStores(
     items6,
     () => ConjurePendingViewPlacementStore.getPending(closure_0),
@@ -602,13 +593,13 @@ export function useConjurePublishChannelEditState(arg0) {
   if (0 === Object.keys(tmp).length) {
     return { changed: false, blocked: false };
   } else {
-    let result = tmp2(19646).conjurePublishChangesPlacement(stateFromStores2, stateFromStores1, stateFromStores3);
-    const tmp2Result = tmp2(19646);
+    let result = tmp2(19665).conjurePublishChangesPlacement(stateFromStores2, stateFromStores1, stateFromStores3);
+    const tmp2Result = tmp2(19665);
     let views;
     if (stateFromStores1 != null) {
       views = stateFromStores1.views;
     }
-    const result1 = tmp2(11157).conjureViewPlacementForMissingViews(views);
+    const result1 = tmp2(11159).conjureViewPlacementForMissingViews(views);
     let mapped;
     if (result1 != null) {
       const appChannels = result1.dropped.appChannels;

@@ -8,9 +8,9 @@ import ForumIcon from "../../../../design/components/Icon/native/redesign/genera
 import GameControllerIcon from "../../../../design/components/Icon/native/redesign/generated/GameControllerIcon.tsx";
 import TvIcon from "../../../../design/components/Icon/native/redesign/generated/TvIcon.tsx";
 import MusicIcon from "../../../../design/components/Icon/native/redesign/generated/MusicIcon.tsx";
+import PencilSparkleIcon from "../../../../design/components/Icon/native/redesign/generated/PencilSparkleIcon.tsx";
 import FoodIcon from "../../../../design/components/Icon/native/redesign/generated/FoodIcon.tsx";
 import BicycleIcon from "../../../../design/components/Icon/native/redesign/generated/BicycleIcon.tsx";
-import PencilSparkleIcon from "../../../../design/components/Icon/native/redesign/generated/PencilSparkleIcon.tsx";
 import RobotIcon from "../../../../design/components/Icon/native/redesign/generated/RobotIcon.tsx";
 import MedalIcon from "../../../../design/components/Icon/native/redesign/generated/MedalIcon.tsx";
 import PiggyBankIcon from "../../../../design/components/Icon/native/redesign/generated/PiggyBankIcon.tsx";
@@ -83,7 +83,7 @@ function WordTopic(categoryid) {
 }
 get_ActivityIndicator = fn(17);
 ({ View: closure_6, ScrollView: metroImportDefault, StyleSheet } = get_ActivityIndicator);
-const GuildPrimaryCategory = fn(19471).GuildPrimaryCategory;
+const GuildPrimaryCategory = fn(19490).GuildPrimaryCategory;
 const jsxProd = fn(21);
 ({ jsx: closure_10, Fragment: closure_11, jsxs: closure_12 } = jsxProd);
 const createStyles = fn(5398);

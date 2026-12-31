@@ -15,7 +15,7 @@ import ConjurePinnedAppsStore from "../../rail/ConjurePinnedAppsStore.tsx";
 const require = globalThis.__r;
 
 const util = obj(1114);
-const _modDef4499 = UjN3eF(4499);
+const _modDef4499 = LF5BJo(4499);
 const UserUtils = obj(5599);
 require = fn;
 function MoreHeader(project) {
@@ -27,7 +27,7 @@ function MoreHeader(project) {
   ({ creator, originalCreator } = conjureProjectPeople);
   const result = conjureHomeProjectState.conjureProjectActivityTimeLabel(project, "full");
   const obj4 = { style: tmp.header, children: null };
-  let UjN3eF = importDefault;
+  let LF5BJo = importDefault;
   items = [metroImportDefault(ConjureProjectIconDefault, { project, size: "card" })];
   const obj5 = { style: tmp.titles, children: null };
   const items1 = [
@@ -69,12 +69,12 @@ function MoreHeader(project) {
       };
       if (null != originalCreator) {
         const intl3 = util.intl;
-        UjN3eF = _modDef4499.UjN3eF;
+        LF5BJo = _modDef4499.LF5BJo;
         const obj12 = { name: UserUtils.getName(creator), originalName: null };
         obj = UserUtils;
         name = obj.getName(originalCreator);
         obj12.originalName = name;
-        let formatToPlainStringResult = intl3.formatToPlainString(UjN3eF, obj12);
+        let formatToPlainStringResult = intl3.formatToPlainString(LF5BJo, obj12);
         const objResult = UserUtils;
       } else {
         const intl2 = util.intl;

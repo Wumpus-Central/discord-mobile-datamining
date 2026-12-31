@@ -8,13 +8,13 @@ import noop from "../../../../../../_runtime/metro/00019__.js";
 const require = globalThis.__r;
 
 require = fn;
-const RegistrationUIStore = fn(18763);
+const RegistrationUIStore = fn(18782);
 ({
   setRegistrationErrors: closure_6,
   updateRegistrationOptions: metroImportDefault,
   useRegistrationUIStore: closure_8,
 } = RegistrationUIStore);
-const RegistrationConstants = fn(18764);
+const RegistrationConstants = fn(18783);
 ({
   authStateToRegisterTransitionStep: closure_9,
   RegisterTransitionSteps: closure_10,
@@ -166,7 +166,7 @@ export function useIdentityRegistrationStep(REGISTER_IDENTITY, inputMode) {
             obj13.phone = closure_130_1;
             obj13.sourceState = sourceState;
             obj13.onPhoneTokenReceived = function onPhoneTokenReceived(phoneToken) {
-              const obj = { email: "isArray", phone, phoneToken };
+              const obj = { email: "DARK", phone, phoneToken };
               closure_7(obj);
               const obj2 = {
                 step: constants.PHONE_VERIFICATION,

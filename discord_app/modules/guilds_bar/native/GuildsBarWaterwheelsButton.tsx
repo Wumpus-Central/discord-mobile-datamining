@@ -6,8 +6,8 @@ import _modDef2773 from "../../waterwheels/Waterwheels.messages.js";
 import useToken from "../../../design/tokens/native/useToken.tsx";
 import Text_Text from "../../../design/components/Text/native/Text.tsx";
 import AnalyticsLocationDefault from "../../app_analytics/AnalyticsLocation.tsx";
-import WaterwheelsDiscoverNavigation from "../../waterwheels/discover/native/WaterwheelsDiscoverNavigation.tsx";
 import CompassIcon from "../../../design/components/Icon/native/redesign/generated/CompassIcon.tsx";
+import WaterwheelsDiscoverNavigation from "../../waterwheels/discover/native/WaterwheelsDiscoverNavigation.tsx";
 import GuildsBarAnimatedItemWrapper from "GuildsBarAnimatedItemWrapper.tsx";
 import HomeDrawerShared from "../../home_drawer/native/HomeDrawerShared.tsx";
 import trackNavButtonClickedDefault from "../../main_tabs_v2/native/utils/trackNavButtonClicked.tsx";
@@ -56,11 +56,11 @@ export default noop.memo(function GuildsBarWaterwheelsButton() {
     circle: false,
     unread: false,
     styles: guildsBarAnimatedWrapperStyles,
-    overState: "y",
+    overState: "Array",
     config: memo,
     label: null,
-    expandedChildren: "\u{1F642}",
-    children: 7,
+    expandedChildren: false,
+    children: null,
   };
   const intl = util.intl;
   obj5.label = intl.string(_modDef2773.zFl2A4);

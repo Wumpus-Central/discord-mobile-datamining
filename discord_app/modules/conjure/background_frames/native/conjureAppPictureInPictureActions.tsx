@@ -8,7 +8,7 @@ import EmbeddedAppShimExperiment from "../../../activities/experiments/EmbeddedA
 import FramesStore from "../../../frames/FramesStore.tsx";
 
 require = fn;
-function getConjureAppPictureInPictureActions(id, c7, c8) {
+function getConjureAppPictureInPictureActions(id, c8, c9) {
   _require = id;
   const obj = { label: null, IconComponent: null, onPress: null };
   const intl = require("util").intl;
@@ -18,7 +18,7 @@ function getConjureAppPictureInPictureActions(id, c7, c8) {
     return conjureBackgroundFrames.returnToConjureFrameSurface(closure_0);
   };
   items = [obj];
-  if (c8) {
+  if (c9) {
     items.push(getConjureAppSoundButtonDefault(id.id, id.data.userMuted));
   }
   const obj3 = { label: null, IconComponent: null, isDestructive: true, onPress: null };
@@ -40,7 +40,7 @@ let result = size.fileFinishedImporting(
 
 export const CONJURE_APP_PICTURE_IN_PICTURE_LOCATION = "ConjureAppPictureInPicture";
 export { getConjureAppPictureInPictureActions };
-export function showConjureAppPictureInPictureActions(c0, c7) {
+export function showConjureAppPictureInPictureActions(c0, c8) {
   const tmp = asLaunched(FramesStore.getFrame(c0));
   if (null != tmp) {
     const obj2 = { key: "ConjureAppPictureInPicture", header: null, options: null, hasIcons: true };

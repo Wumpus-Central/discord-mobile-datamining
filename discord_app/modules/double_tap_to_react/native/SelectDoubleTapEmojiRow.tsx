@@ -185,7 +185,7 @@ export default noop.memo(function SelectDoubleTapEmojiRow(selectedEmoji) {
     onPress() {
       const obj2 = {
         onPressEmoji,
-        channel: "isArray",
+        channel: "DARK",
         pickerIntention: constants.DEFAULT_REACT_EMOJI,
         reactionType: MessageReactionsTypes.ReactionTypes.NORMAL,
         startExpanded: null,

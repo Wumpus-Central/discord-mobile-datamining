@@ -321,7 +321,7 @@ class SystemTelecomManager {
       }
     };
     obj.handleSessionStart = function handleSessionStart() {
-      obj = obj(16959);
+      obj = obj(16980);
       obj.flushCallPushToken();
     };
     obj.handleConnectionOpen = function handleConnectionOpen(user) {
@@ -429,7 +429,7 @@ class SystemTelecomManager {
       const item = voiceStates.forEach((channelId) => {
         channelId = channelId.channelId;
         ({ guildId, userId, sessionId, selfVideo } = channelId);
-        obj = obj(16960);
+        obj = obj(16981);
         if (obj.isSystemTelecomEnabledForChannel(guildId, channelId)) {
           if (null != channelId) {
             if (userId === currentUserId.currentUserId) {
@@ -607,10 +607,10 @@ prototype["startCall"] = function startCall(arg0) {
                 const result = self.updateActiveCallStatus();
                 const obj9 = tmp5(1273);
                 const _HermesInternal = HermesInternal;
-                tmp29(11534).setRequestedBy("call:" + obj6.uuid);
-                const obj10 = tmp29(11534);
+                tmp29(11701).setRequestedBy("call:" + obj6.uuid);
+                const obj10 = tmp29(11701);
                 if (obj11.isSystemTelecomEnabled()) {
-                  const obj2 = tmp3(16958);
+                  const obj2 = tmp3(16979);
                   ({ uuid, handle } = obj6);
                   const tmp42Result = tmp5(6023);
                   const startOutgoingCallResult = obj2.startOutgoingCall(
@@ -619,14 +619,14 @@ prototype["startCall"] = function startCall(arg0) {
                     tmp5(6023).computeChannelName(obj6.channel, UserStore, RelationshipStore),
                     obj6.video,
                   );
-                  tmp3(16958).setCallMuted(obj6.uuid, obj6.muted);
+                  tmp3(16979).setCallMuted(obj6.uuid, obj6.muted);
                   dependencyMap = 1;
                   c4 = 2;
                   c5 = 1;
                   const obj7 = { value: startOutgoingCallResult, done: false };
                   return obj7;
                 }
-                obj11 = tmp5(16960);
+                obj11 = tmp5(16981);
               }
             }
           }

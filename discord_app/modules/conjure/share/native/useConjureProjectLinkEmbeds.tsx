@@ -1,7 +1,7 @@
 // discord_app/modules/conjure/share/native/useConjureProjectLinkEmbeds.tsx
+import conjureMessageAuthors from "../../chat/conjureMessageAuthors.tsx";
 import conjureProjectLinkCard2 from "conjureProjectLinkCard.tsx";
 import loadConjureSharedProjectDefault from "../loadConjureSharedProject.tsx";
-import conjureMessageAuthors from "../../chat/conjureMessageAuthors.tsx";
 import _slicedToArray from "../../../../../_runtime/metro/00032__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 import AccessibilityStore from "../../../a11y/AccessibilityStore.tsx";

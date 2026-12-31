@@ -14,12 +14,12 @@ let c0;
 let c1;
 let c2;
 [tmp2, tmp3, tmp4, tmp5] = items;
-function getPIPBottomOffsetForPIPMode(arg0) {
-  if ("panels" !== arg0) {
-    if ("channel" !== arg0) {
-      if ("notifications" !== arg0) {
-        if ("main_tab" !== arg0) {
-          if ("guilds" !== arg0) {
+function getPIPBottomOffsetForPIPMode(currentScreenName) {
+  if ("panels" !== currentScreenName) {
+    if ("channel" !== currentScreenName) {
+      if ("notifications" !== currentScreenName) {
+        if ("main_tab" !== currentScreenName) {
+          if ("guilds" !== currentScreenName) {
             return 0;
           }
         }

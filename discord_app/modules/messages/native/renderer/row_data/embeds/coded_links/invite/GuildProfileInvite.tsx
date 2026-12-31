@@ -13,7 +13,7 @@ import _slicedToArray from "../../../../../../../../../_runtime/metro/00032__.js
 import LocaleStore from "../../../../../../../user_settings/LocaleStore.tsx";
 
 require = fn;
-const CodedLinkExtendedType = fn(13524).CodedLinkExtendedType;
+const CodedLinkExtendedType = fn(13625).CodedLinkExtendedType;
 const GuildFeatures = fn(1071).GuildFeatures;
 const InviteTypes = fn(6038).InviteTypes;
 const size = fn(2);
@@ -126,24 +126,24 @@ export function createGuildProfileInvite(invite, theme) {
   }
   let guildProfileCTAType = null;
   if (null != guildProfileFromInvite) {
-    guildProfileCTAType = tmp4(12924).getGuildProfileCTAType(guildProfileFromInvite, invite.code);
-    const tmp4Result13 = tmp4(12924);
+    guildProfileCTAType = tmp4(13036).getGuildProfileCTAType(guildProfileFromInvite, invite.code);
+    const tmp4Result13 = tmp4(13036);
   }
-  if (id(12924).CTATypes.IS_MEMBER === guildProfileCTAType) {
+  if (id(13036).CTATypes.IS_MEMBER === guildProfileCTAType) {
     const intl7 = tmp4(1114).intl;
     let stringResult = intl7.string(tmp4(1114).t.IRoQXr);
-  } else if (tmp4(12924).CTATypes.HAS_APPLICATION === guildProfileCTAType) {
+  } else if (tmp4(13036).CTATypes.HAS_APPLICATION === guildProfileCTAType) {
     const intl6 = tmp4(1114).intl;
     stringResult = intl6.string(tmp4(1114).t["4yfIDk"]);
-  } else if (tmp4(12924).CTATypes.APPLY_TO_JOIN === guildProfileCTAType) {
+  } else if (tmp4(13036).CTATypes.APPLY_TO_JOIN === guildProfileCTAType) {
     const intl5 = tmp4(1114).intl;
     stringResult = intl5.string(tmp4(1114).t["7XdMW2"]);
-  } else if (tmp4(12924).CTATypes.ACCEPT_ROLES === guildProfileCTAType) {
+  } else if (tmp4(13036).CTATypes.ACCEPT_ROLES === guildProfileCTAType) {
     const intl4 = tmp4(1114).intl;
     stringResult = intl4.string(tmp4(1114).t.MMlhsr);
   } else {
-    if (tmp4(12924).CTATypes.LURK_DISCOVERABLE !== guildProfileCTAType) {
-      const JOIN_VIA_INVITE = tmp4(12924).CTATypes.JOIN_VIA_INVITE;
+    if (tmp4(13036).CTATypes.LURK_DISCOVERABLE !== guildProfileCTAType) {
+      const JOIN_VIA_INVITE = tmp4(13036).CTATypes.JOIN_VIA_INVITE;
     }
     const intl3 = tmp4(1114).intl;
     stringResult = intl3.string(tmp4(1114).t.XpeFYr);

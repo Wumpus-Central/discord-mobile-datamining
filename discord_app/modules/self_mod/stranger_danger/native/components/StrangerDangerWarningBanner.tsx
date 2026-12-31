@@ -94,17 +94,17 @@ class StrangerDangerWarningBanner {
         };
         obj2.onIgnore = function onIgnore() {
           closure_1_4();
-          const obj = channelId(12273);
+          const obj = channelId(12392);
           obj.trackCtaEvent({
             channelId,
             warningId,
             senderId,
             warningType: constants.STRANGER_DANGER,
-            cta: channelId(12273).CtaEventTypes.USER_BANNER_IGNORE_CONFIRM,
+            cta: channelId(12392).CtaEventTypes.USER_BANNER_IGNORE_CONFIRM,
           });
         };
         obj2.impressionName = discord_common_AnalyticsUtils.ImpressionNames.BLOCK_USER_CONFIRMATION;
-        obj.openLazy(asyncRequireImpl(12291, dependencyMap.paths), closure_9, obj2);
+        obj.openLazy(asyncRequireImpl(12410, dependencyMap.paths), closure_9, obj2);
       };
     }, items5);
     closure_6 = callback2;
@@ -142,7 +142,7 @@ class StrangerDangerWarningBanner {
       const obj = ModalActionCreatorsDefault;
       const intl = util.intl;
       obj2.description = intl.string(util.t.DJMZX6);
-      const tmp = asyncRequireImpl(12278, dependencyMap.paths);
+      const tmp = asyncRequireImpl(12397, dependencyMap.paths);
       obj2.safetyTips = metroImportDefault().map((children, index) =>
         closure_1_10(channelId(senderId[20]).Text, { variant: "body-sm/medium", children }, index),
       );
@@ -183,10 +183,10 @@ class StrangerDangerWarningBanner {
   }
 }
 const SafetyWarningTypes = fn(10881).SafetyWarningTypes;
-const Constants = fn(12260);
+const Constants = fn(12379);
 ({ STRANGER_DANGER_MORE_TIPS_MODAL_KEY: closure_6, getStrangerDangerSafetyTips: metroImportDefault } = Constants);
 const AnalyticEvents = fn(1071).AnalyticEvents;
-let closure_9 = fn(12290).BLOCK_CONFIRMATION_ACTION_SHEET_KEY;
+let closure_9 = fn(12409).BLOCK_CONFIRMATION_ACTION_SHEET_KEY;
 const jsx = fn(21).jsx;
 const createStyles = fn(5398);
 let obj2 = {

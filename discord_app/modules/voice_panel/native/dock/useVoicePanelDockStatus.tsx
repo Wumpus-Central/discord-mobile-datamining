@@ -13,7 +13,7 @@ import UserStore from "../../../../stores/UserStore.tsx";
 import VoiceStateStore from "../../../../stores/VoiceStateStore.tsx";
 
 const require = fn;
-const VoicePanelDockStatusStore = fn(19333);
+const VoicePanelDockStatusStore = fn(19352);
 ({
   releaseDockStatus: closure_12,
   initDockStatus: map1,

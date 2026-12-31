@@ -10,9 +10,9 @@ import useRefValueDefault from "../../../../hooks/useRefValue.tsx";
 import LegacyBaseButton from "../../../../../_runtime/07190_LegacyBaseButton.js";
 import useStateFromSharedValueDefault from "../../../reanimated/native/useStateFromSharedValue.tsx";
 import native2 from "../../../../design/components/experimental/native.tsx";
+import useWindowDimensionsSharedValueDefault from "../../../screen/useWindowDimensionsSharedValue.native.tsx";
 import VoicePanelStateContextDefault from "../VoicePanelStateContext.tsx";
 import calculateVoicePanelHeaderSpecsDefault from "../header/calculateVoicePanelHeaderSpecs.tsx";
-import useWindowDimensionsSharedValueDefault from "../../../screen/useWindowDimensionsSharedValue.native.tsx";
 import roundToNearestPixelDefault from "../utils/roundToNearestPixel.tsx";
 import VoicePanelControlsUtils from "../utils/VoicePanelControlsUtils.tsx";
 import trackVoicePanelTabOpened from "trackVoicePanelTabOpened.tsx";
@@ -40,7 +40,7 @@ const _modDef1662 = _mod1662;
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, StyleSheet } = get_ActivityIndicator);
-const VoicePanelConstants = fn(12136);
+const VoicePanelConstants = fn(12251);
 ({
   UI_SHOW_HIDE_PHYSICS: metroImportDefault,
   MODE_CHANGE_PHYSICS: closure_8,
@@ -48,9 +48,9 @@ const VoicePanelConstants = fn(12136);
   PANEL_CONTROLS_HEIGHT_PHYSICS: closure_10,
   VoicePanelModes: closure_11,
 } = VoicePanelConstants);
-const VoicePanelCardConstants = fn(12139);
+const VoicePanelCardConstants = fn(12254);
 ({ CALL_TILE_GUTTER: closure_12, EDGE_GUTTER: map1 } = VoicePanelCardConstants);
-const VoicePanelControlsConstants = fn(12134);
+const VoicePanelControlsConstants = fn(12249);
 ({ CONTROLS_DRAWER_HEADER_EXPANDED_SIZE: closure_14, VoicePanelControlsModes: closure_15 } =
   VoicePanelControlsConstants);
 const Constants = fn(1071);
@@ -432,7 +432,7 @@ export default noop.memo(function VoicePanelControls(gestureState) {
         source = source.source;
       }
       if (source == null) {
-        source = handleOpenChatTab(19316).VoicePanelTabAnalyticsSources.HEADER_BUTTON;
+        source = handleOpenChatTab(19335).VoicePanelTabAnalyticsSources.HEADER_BUTTON;
       }
       interFloatingTransitionHeight({ tab: "chat", source });
     }
@@ -442,7 +442,7 @@ export default noop.memo(function VoicePanelControls(gestureState) {
         source = source.source;
       }
       if (source == null) {
-        source = handleOpenChatTab(19316).VoicePanelTabAnalyticsSources.HEADER_BUTTON;
+        source = handleOpenChatTab(19335).VoicePanelTabAnalyticsSources.HEADER_BUTTON;
       }
       interFloatingTransitionHeight({ tab: "app_launcher", source });
     }
@@ -768,7 +768,7 @@ export default noop.memo(function VoicePanelControls(gestureState) {
   closure_129_2 = sharedValue1;
   closure_129_3 = callback;
   ({ hiddenProps, hiddenStyles } = useControlsHiddenPresentationDefault(mode, sharedValue1));
-  const context1 = obj2.useContext(tmp4(12135));
+  const context1 = obj2.useContext(tmp4(12250));
   const controlsSpecs2 = context1.controlsSpecs;
   closure_129_4 = controlsSpecs2;
   const windowDimensions = context1.windowDimensions;
@@ -1405,7 +1405,7 @@ export default noop.memo(function VoicePanelControls(gestureState) {
   const tmpResult25 = require("../../../../../_runtime/metro/01662__.js");
   const isScreenReaderEnabled1 = require("useIsScreenReaderEnabled").useIsScreenReaderEnabled();
   const tmpResult26 = require("useIsScreenReaderEnabled");
-  const context2 = obj2.useContext(tmp4(12135));
+  const context2 = obj2.useContext(tmp4(12250));
   ({
     controlsSpecs: controlsSpecs3,
     windowDimensions: windowDimensions2,

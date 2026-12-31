@@ -237,7 +237,7 @@ function YouBarAvatarLarge(transitionState) {
       status: null,
       statusSizeOverride: null,
       cutout: null,
-      statusStyle: "AUDIO_SET_LOCAL_VOLUME",
+      statusStyle: 1,
     };
     if (OFFLINE === StatusTypes.UNKNOWN) {
       OFFLINE = StatusTypes.OFFLINE;
@@ -424,7 +424,7 @@ function YouBarAvatar(transitionState) {
       needsOffscreenAlphaCompositing: null,
       avatarDecoration,
       status: true,
-      autoStatusCutout: "/assets/.cache/intl/bW9kdWxlcw==",
+      autoStatusCutout: "/assets/.cache/intl/ZGVzaWdu",
     };
     if (OFFLINE === StatusTypes.UNKNOWN) {
       OFFLINE = StatusTypes.OFFLINE;
@@ -437,7 +437,7 @@ function YouBarAvatar(transitionState) {
 }
 get_ActivityIndicator = fn(17);
 ({ View: closure_6, Pressable: metroImportDefault } = get_ActivityIndicator);
-const YouBarConstants = fn(12207);
+const YouBarConstants = fn(12327);
 ({
   YOU_BAR_AVATAR_LARGE_SIZE: closure_11,
   YOU_BAR_AVATAR_PLACEHOLDER_SIZE: closure_12,

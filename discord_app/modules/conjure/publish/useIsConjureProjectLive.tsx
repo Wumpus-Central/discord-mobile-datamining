@@ -49,7 +49,7 @@ export default function useIsConjureProjectLive(id) {
       stateFromStores = null;
     }
     if (null != stateFromStores) {
-      tmp2 = tmp2(11057);
+      tmp2 = tmp2(11059);
       isConjureLive = tmp2.isConjureLive;
       let isConjureLiveResult = isConjureLive(stateFromStores);
     } else {
@@ -66,13 +66,13 @@ export default function useIsConjureProjectLive(id) {
   }
   const obj = id(504);
 }
-export function isConjureProjectLive(id, publishState) {
-  if (null == id) {
+export function isConjureProjectLive(project, publishState) {
+  if (null == project) {
     return false;
   } else {
     let tmp4 = publishState;
     if (publishState == null) {
-      const publishStatus = ConjurePublishStatusStore.getPublishStatus(id.id);
+      const publishStatus = ConjurePublishStatusStore.getPublishStatus(project.id);
       publishState = undefined;
       if (publishStatus != null) {
         publishState = publishStatus.publishState;
@@ -85,7 +85,7 @@ export function isConjureProjectLive(id, publishState) {
     if (null != tmp4) {
       let isConjureLiveResult = ConjurePublishTypes.isConjureLive(tmp4);
     } else {
-      const supported_surfaces = id.supported_surfaces;
+      const supported_surfaces = project.supported_surfaces;
       let num;
       if (supported_surfaces != null) {
         num = supported_surfaces.length;

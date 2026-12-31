@@ -96,7 +96,7 @@ export function ackChannel(channel, location) {
       const obj2 = {
         type: "CHANNEL_ACK",
         channelId: id,
-        messageId: "y",
+        messageId: "Array",
         immediate: true,
         force: true,
         context: CURRENT_APP_CONTEXT,

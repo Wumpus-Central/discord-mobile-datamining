@@ -14,10 +14,8 @@ const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/remix/useConjureRemixDestination.tsx");
 
 export default function useConjureRemixDestination(install_scope, arg1, arg2) {
-  _require = arg1;
-  dependencyMap = arg2;
-  const tmp = first(noop.useState(null), 2);
-  first = tmp[0];
+  _require = arg2;
+  [first, obj2.setDestination] = noop.useState(null);
   items = [SortedGuildStore, GuildStore, PermissionStore, require("ApexExperiment").ApexExperimentStore];
   const items1 = [arg2];
   const stateFromStoresArray = require("initialize").useStateFromStoresArray(
@@ -31,7 +29,7 @@ export default function useConjureRemixDestination(install_scope, arg1, arg2) {
         let result = null != guild;
         if (result) {
           let obj = ConjureUtils;
-          result = obj.canStartConjureProject(tmp6, closure_1);
+          result = obj.canStartConjureProject(tmp6, closure_0);
         }
         if (result) {
           let arr = items.push(tmp6);
@@ -42,50 +40,64 @@ export default function useConjureRemixDestination(install_scope, arg1, arg2) {
     },
     items1,
   );
+  let tmp5 = null;
   if (null != first) {
-    let found = stateFromStoresArray.find((id) => id.id === first);
+    tmp5 = null;
+    if (first !== library) {
+      let found = stateFromStoresArray.find((id) => id.id === first);
+      if (found == null) {
+        found = null;
+      }
+      tmp5 = found;
+    }
   }
-  let tmp6 = null;
   if ("guild" === install_scope.install_scope) {
-    let found1 = stateFromStoresArray.find((id) => id.id === closure_0);
-    if (found1 == null) {
-      found1 = stateFromStoresArray[0];
+    let tmp9 = null;
+    if (0 === stateFromStoresArray.length) {
+      tmp9 = library;
     }
-    if (found1 == null) {
-      found1 = null;
-    }
-    tmp6 = found1;
+    let tmp8 = tmp9;
+  } else {
+    tmp8 = library;
   }
-  let tmp9 = null;
+  let tmp11 = library;
   if (first !== library) {
-    if (found == null) {
-      found = tmp6;
+    let id;
+    if (tmp5 != null) {
+      id = tmp5.id;
     }
-    tmp9 = found;
+    if (id == null) {
+      id = tmp8;
+    }
+    tmp11 = id;
   }
-  let id;
-  if (tmp9 != null) {
-    id = tmp9.id;
+  let tmp13 = null;
+  if (null != tmp11) {
+    tmp13 = null;
+    if (tmp11 !== library) {
+      tmp13 = tmp5;
+    }
   }
-  if (id == null) {
-    id = null;
+  let id1;
+  if (tmp13 != null) {
+    id1 = tmp13.id;
+  }
+  if (id1 == null) {
+    id1 = null;
   }
   const obj2 = {
     guilds: stateFromStoresArray,
-    destination: null,
-    destinationGuild: null,
+    destination: tmp11,
+    destinationGuild: tmp13,
     changesType: null,
     setDestination: null,
   };
-  let tmp11 = id;
-  if (id == null) {
-    tmp11 = library;
+  let result = null != tmp11;
+  if (result) {
+    result = require("ConjureRemix").conjureCopyChangesType(install_scope, id1);
+    const tmp3Result = require("ConjureRemix");
   }
-  obj2.destination = tmp11;
-  obj2.destinationGuild = tmp9;
-  let obj = require("initialize");
-  obj2.changesType = require("ConjureRemix").conjureCopyChangesType(install_scope, id);
-  obj2.setDestination = tmp[1];
+  obj2.changesType = result;
   return obj2;
 }
 export const CONJURE_REMIX_LIBRARY = "library";

@@ -275,8 +275,8 @@ export function PlayOnSpotifyButton(arg0) {
       obj.onPress = asyncGeneratorStep(async () => {
         require({ action: "PRESS_PLAY_ON_SPOTIFY_BUTTON" });
         await v3(tmp14[34]).openUrl(constants.TRACK, sync_id, () => {
-          v3(12818).attributeInstall();
-          const obj = v3(12818);
+          v3(12930).attributeInstall();
+          const obj = v3(12930);
           closure_1_1(6114).openURL(constants.APP_STORE);
         });
         await "JSON";

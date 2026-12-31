@@ -420,7 +420,7 @@ export default function MediaMessagePreview(channelId) {
           }
           let obj2 = {
             allowWithinModal: true,
-            chatInputRef: "Boolean",
+            chatInputRef: "y",
             handleTransitionToThread(arg0, arg1, source) {
               channel = channel.getChannel(arg1);
               if (null != channel) {

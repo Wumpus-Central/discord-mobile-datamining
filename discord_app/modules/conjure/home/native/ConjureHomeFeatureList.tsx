@@ -425,7 +425,7 @@ obj.speaking = {
 };
 const size12 = { width: 36, height: nativeDefault.space.PX_4 };
 obj.overlayName = size12;
-const rect2 = { top: "isArray", bottom: nativeDefault.space.PX_6, left: nativeDefault.space.PX_6 };
+const rect2 = { top: "DARK", bottom: nativeDefault.space.PX_6, left: nativeDefault.space.PX_6 };
 obj.overlayTimer = rect2;
 const size13 = {
   width: 20,

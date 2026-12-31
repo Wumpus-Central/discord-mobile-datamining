@@ -81,15 +81,15 @@ let closure_10 = async function _startConjurePublish() {
               result = { projectId, publishOptions, entryPoint: dependencyMap };
               closure_132_0 = result;
               if (
-                (function reviewBlocked(id, busy) {
+                (function reviewBlocked(projectId, busy) {
                   let approvalPendingResult = true === busy.busy;
                   if (!approvalPendingResult) {
-                    approvalPendingResult = projectId(11086).approvalPending(id);
-                    const obj = projectId(11086);
+                    approvalPendingResult = closure_1_0(11088).approvalPending(projectId);
+                    const obj = closure_1_0(11088);
                   }
                   if (!approvalPendingResult) {
-                    approvalPendingResult = projectId(11086).isConjureProjectPublishing(id);
-                    const obj2 = projectId(11086);
+                    approvalPendingResult = closure_1_0(11088).isConjureProjectPublishing(projectId);
+                    const obj2 = closure_1_0(11088);
                   }
                   return approvalPendingResult;
                 })(projectId, publishOptions)

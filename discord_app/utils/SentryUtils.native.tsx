@@ -219,11 +219,11 @@ export default {
                   formatted = str.toLowerCase();
                 }
                 const obj = {
-                  type: "y",
+                  type: "Array",
                   event_id: timestamp.event_id,
                   timestamp: result,
                   level: formatted,
-                  tags: "(function GuildFeedBannerTsx1(){let[opacity]=this.__closure;return{opacity:opacity.get()};})",
+                  tags: null,
                 };
                 const origin = timestamp.origin;
                 let tmp3 = typeof origin === "string";

@@ -302,7 +302,7 @@ let closure_24 = async function _runPrimaryAppCommandOrJoinEmbeddedActivity(arg0
                 application = application.getApplication(arg0);
                 const result = closure_1_0(2160).supportsEmbeddedSurface(application, closure_1_0(5581).EmbeddedSurfaceType.MAIN);
                 const obj = closure_1_0(2160);
-                const result1 = closure_1_0(11255).isActivityInTextSupportedForChannel(type);
+                const result1 = closure_1_0(11257).isActivityInTextSupportedForChannel(type);
                 if (tmp2) {
                   tmp2 = result;
                 }
@@ -621,7 +621,7 @@ let closure_26 = async function _maybeSendPrimaryAppCommand(arg0) {
                     };
                   }
                 };
-                nonce(11227)(obj);
+                nonce(11229)(obj);
               });
               c5 = 7;
               c6 = 1;

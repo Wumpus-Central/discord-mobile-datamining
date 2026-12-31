@@ -42,7 +42,7 @@ export default function UpcomingEventsLongPressActionSheet(guildId) {
   const items2 = [closure_7(guildId(7818).BottomSheetTitleHeader, obj3), ,];
   const obj6 = { leading: null, label: null, onPress: null };
   const tmp9 = stateFromStores1(6874);
-  obj6.leading = closure_7(guildId(1189).Icon, { source: stateFromStores1(13885) });
+  obj6.leading = closure_7(guildId(1189).Icon, { source: stateFromStores1(13974) });
   const obj8 = { text: null };
   const intl2 = guildId(1114).intl;
   obj8.text = intl2.string(guildId(1114).t.e6RscS);
@@ -53,8 +53,8 @@ export default function UpcomingEventsLongPressActionSheet(guildId) {
   };
   items2[1] = closure_7(guildId(8420).FormRow, obj6);
   const obj9 = { leading: null, label: null, onPress: null };
-  const obj7 = { source: stateFromStores1(13885) };
-  obj9.leading = closure_7(guildId(1189).Icon, { source: tmp8(stateFromStores1 ? 13886 : 13887) });
+  const obj7 = { source: stateFromStores1(13974) };
+  obj9.leading = closure_7(guildId(1189).Icon, { source: tmp8(stateFromStores1 ? 13975 : 13976) });
   const intl3 = tmp2(1114).intl;
   const string = intl3.string;
   const t = tmp2(1114).t;

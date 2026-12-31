@@ -6,7 +6,7 @@ import FastImageDefault from "../../../components_native/common/FastImage.tsx";
 import utils_ChannelUtils from "../../../utils/native/ChannelUtils.tsx";
 import BookCheckIcon2 from "../../../design/components/Icon/native/redesign/generated/BookCheckIcon.tsx";
 import BaseChannelItem from "BaseChannelItem.tsx";
-import _modDef18941 from "../../../../_runtime/metro/18941__.js";
+import _modDef18960 from "../../../../_runtime/metro/18960__.js";
 import _objectWithoutProperties from "../../../../_runtime/metro/00109__objectWithoutProperties.js";
 import noop from "../../../../_runtime/metro/00019__.js";
 import PresenceStore from "../../../stores/PresenceStore.tsx";
@@ -63,7 +63,7 @@ function ChannelIcon(arg0) {
       }
     }
     if (tmp2) {
-      let tmp12 = _modDef18941;
+      let tmp12 = _modDef18960;
       let BookCheckIcon = BookCheckIcon2.BookCheckIcon;
       let tmp9 = require;
     } else {
@@ -87,7 +87,7 @@ function ChannelIcon(arg0) {
       obj19 = {};
     }
     const merged = Object.assign(obj19);
-    return state(tmp9(13888).BaseChannelIcon, obj10);
+    return state(tmp9(13977).BaseChannelIcon, obj10);
   }
 }
 function DMChannelIcon(userId) {
@@ -112,13 +112,13 @@ function DMChannelIcon(userId) {
   ({ status, isMobileOnline, isVROnline } = stateFromStoresObject);
   const obj3 = {
     user: stateFromStores,
-    guildId: "Button",
+    guildId: "Boolean",
     size: userId(1189).AvatarSizes.XSMALL_20,
     style: tmp.dmAvatar,
     status,
     isMobileOnline,
     isVROnline,
-    statusStyle: null,
+    statusStyle: "ad61eda1bea496e5c4dfb770ef28c56b",
   };
   const items4 = [tmp.avatarStatus];
   if (avatarStatusSelected) {

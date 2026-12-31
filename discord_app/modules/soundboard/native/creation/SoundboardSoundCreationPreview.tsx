@@ -87,15 +87,15 @@ let obj3 = {
 };
 obj2.waveformCard = {
   flex: 1,
-  borderRadius: fn(21080).OUTER_RADIUS,
-  paddingVertical: fn(21080).TOP_BORDER_WIDTH,
-  paddingHorizontal: fn(21080).SIDE_BORDER_WIDTH,
+  borderRadius: fn(21087).OUTER_RADIUS,
+  paddingVertical: fn(21087).TOP_BORDER_WIDTH,
+  paddingHorizontal: fn(21087).SIDE_BORDER_WIDTH,
 };
 let obj4 = {
   flex: 1,
-  borderRadius: fn(21080).OUTER_RADIUS,
-  paddingVertical: fn(21080).TOP_BORDER_WIDTH,
-  paddingHorizontal: fn(21080).SIDE_BORDER_WIDTH,
+  borderRadius: fn(21087).OUTER_RADIUS,
+  paddingVertical: fn(21087).TOP_BORDER_WIDTH,
+  paddingHorizontal: fn(21087).SIDE_BORDER_WIDTH,
 };
 obj2.waveformCardBackground = { backgroundColor: nativeDefault.colors.INPUT_BACKGROUND_DEFAULT };
 obj2.waveformContainer = { height: PX_48, justifyContent: "center" };
@@ -231,7 +231,7 @@ export default function SoundboardSoundCreationPreview(source) {
   const effect = obj.useEffect(() => {
     closure_1 = async function _load() {
       closure_1 = tmp3;
-      await closure_2_0(21072).loadSoundboardAudioPreview(c4, closure_2_0(21072).WAVEFORM_BAR_COUNT);
+      await closure_2_0(21079).loadSoundboardAudioPreview(c4, closure_2_0(21079).WAVEFORM_BAR_COUNT);
       if (1 === tmp7) {
         c2 = 0;
         if (!closure_129_0) {

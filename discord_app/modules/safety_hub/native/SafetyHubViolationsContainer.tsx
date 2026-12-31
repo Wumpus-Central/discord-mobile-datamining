@@ -8,10 +8,10 @@ import ModalActionCreatorsDefault from "../../../actions/ModalActionCreators.tsx
 import SafetyHubUtils from "../SafetyHubUtils.tsx";
 import SafetyHubModels from "../SafetyHubModels.tsx";
 import WarningIcon from "../../../design/components/Icon/native/redesign/generated/WarningIcon.tsx";
-import TouchableHitBoxDefault from "../../../design/void/TouchableHitBox/native/TouchableHitBox.tsx";
-import useSafetyHubClassifications from "../hooks/useSafetyHubClassifications.tsx";
 import ChevronSmallDownIcon2 from "../../../design/components/Icon/native/redesign/generated/ChevronSmallDownIcon.tsx";
 import ChevronSmallUpIcon from "../../../design/components/Icon/native/redesign/generated/ChevronSmallUpIcon.tsx";
+import TouchableHitBoxDefault from "../../../design/void/TouchableHitBox/native/TouchableHitBox.tsx";
+import useSafetyHubClassifications from "../hooks/useSafetyHubClassifications.tsx";
 import _slicedToArray from "../../../../_runtime/metro/00032__.js";
 import noop from "../../../../_runtime/metro/00019__.js";
 import SafetyHubStore from "../SafetyHubStore.tsx";
@@ -173,7 +173,7 @@ function ClassificationDetail(classification) {
   let obj4 = {
     accessibilityRole: "button",
     onPress() {
-      ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(13137, dependencyMap.paths), {
+      ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(13240, dependencyMap.paths), {
         classificationId: id,
         source: React5.StandingTab,
       });

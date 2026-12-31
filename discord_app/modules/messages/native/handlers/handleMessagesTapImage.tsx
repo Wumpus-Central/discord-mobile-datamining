@@ -107,10 +107,10 @@ export function handleMessagesTapImage(tapImageData) {
         }
         if (true !== noCarousel) {
           if (tmp19Result8.getIsMediaViewerChannelMediaEnabled("handleMessagesTapImage")) {
-            const result1 = tmp19(12485).openChannelMediaModal(obj4, message, messageChannel);
-            const tmp19Result9 = tmp19(12485);
+            const result1 = tmp19(12601).openChannelMediaModal(obj4, message, messageChannel);
+            const tmp19Result9 = tmp19(12601);
           }
-          tmp19Result8 = tmp19(12484);
+          tmp19Result8 = tmp19(12600);
         }
         const tmp19Result7 = tmp19(9109);
         tmp19(9103).openMediaModal(obj4);
@@ -141,7 +141,7 @@ export function handleMessagesTapImage(tapImageData) {
       if (null == componentId) {
         return null;
       } else {
-        const renderedComponents = tmp6(12483).getRenderedComponents(contentMessage, embedId);
+        const renderedComponents = tmp6(12599).getRenderedComponents(contentMessage, embedId);
         if (null != renderedComponents) {
           if (0 !== renderedComponents.length) {
             const tmp6Result15 = tmp6(9109);
@@ -162,7 +162,7 @@ export function handleMessagesTapImage(tapImageData) {
             const tmp6Result16 = tmp6(6347);
           }
         }
-        const tmp6Result14 = tmp6(12483);
+        const tmp6Result14 = tmp6(12599);
       }
     } else {
       const result4 = tmp6(9109).extractMediaSourcesFromMessage(sourceMessage, contentMessage, messageChannel.guild_id);

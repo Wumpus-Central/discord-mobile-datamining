@@ -9,9 +9,9 @@ import AuthenticationStore from "../../../stores/AuthenticationStore.tsx";
 
 require = fn;
 const View = fn(17).View;
-const MultiAccountTokenStatus = fn(13932).MultiAccountTokenStatus;
-let closure_7 = fn(15814).SHARE_ACCOUNT_SWITCHER_KEY;
-let closure_8 = fn(13933).MultiAccountSwitchLocation;
+const MultiAccountTokenStatus = fn(14021).MultiAccountTokenStatus;
+let closure_7 = fn(15841).SHARE_ACCOUNT_SWITCHER_KEY;
+let closure_8 = fn(14022).MultiAccountSwitchLocation;
 const jsx = fn(21).jsx;
 const createStyles = fn(5398);
 let obj2 = { list: { paddingBottom: nativeDefault.space.PX_8 } };
@@ -21,8 +21,8 @@ const result = size.fileFinishedImporting("modules/share/native/ShareAccountSwit
 
 export default function ShareAccountSwitcher() {
   const tmp = closure_10();
-  const multiAccountUsers = stateFromStores(15960).useMultiAccountUsers().multiAccountUsers;
-  let obj = stateFromStores(15960);
+  const multiAccountUsers = stateFromStores(15987).useMultiAccountUsers().multiAccountUsers;
+  let obj = stateFromStores(15987);
   items = [AuthenticationStore];
   stateFromStores = stateFromStores(504).useStateFromStores(items, () => id.getId());
   const items1 = [stateFromStores];

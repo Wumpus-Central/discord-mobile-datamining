@@ -1,8 +1,8 @@
 // discord_app/modules/chat_input/native/accessories/ChatInputContentLength.tsx
 import TimestampUtils from "../../../markup/TimestampUtils.tsx";
 import MessageParserDefault from "../../../messages/MessageParser.tsx";
-import ChatInputCommandOptionParser from "../ChatInputCommandOptionParser.tsx";
 import ChatInputParser from "../ChatInputParser.tsx";
+import ChatInputCommandOptionParser from "../ChatInputCommandOptionParser.tsx";
 import CharacterLimit from "../../../messages/CharacterLimit.tsx";
 import size from "../../../../../_runtime/metro/00002__.js";
 

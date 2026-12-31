@@ -3,8 +3,8 @@ import nativeDefault from "../../../../../discord_common/js/packages/tokens/nati
 import _mod1662 from "../../../../../_runtime/metro/01662__.js";
 import spring_spring from "../../../../design/animation/reanimated/spring/spring.tsx";
 import timing_timing from "../../../../design/animation/reanimated/timing/timing.tsx";
-import XSmallBoldIcon from "../../../../design/components/Icon/native/redesign/generated/XSmallBoldIcon.tsx";
 import conjureAppPictureInPictureLayout from "conjureAppPictureInPictureLayout.tsx";
+import XSmallBoldIcon from "../../../../design/components/Icon/native/redesign/generated/XSmallBoldIcon.tsx";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 const _modDef1662 = _mod1662;
@@ -20,9 +20,9 @@ let size = {
   position: "absolute",
   top: 0,
   left: 0,
-  width: fn(20474).CLOSE_TARGET_SIZE,
-  height: fn(20474).CLOSE_TARGET_SIZE,
-  borderRadius: fn(20474).CLOSE_TARGET_SIZE / 2,
+  width: fn(12315).CLOSE_TARGET_SIZE,
+  height: fn(12315).CLOSE_TARGET_SIZE,
+  borderRadius: fn(12315).CLOSE_TARGET_SIZE / 2,
   alignItems: "center",
   justifyContent: "center",
   backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGHEST,
@@ -37,7 +37,7 @@ const rect = {
   left: 0,
   right: 0,
   bottom: 0,
-  borderRadius: fn(20474).CLOSE_TARGET_SIZE / 2,
+  borderRadius: fn(12315).CLOSE_TARGET_SIZE / 2,
   alignItems: "center",
   justifyContent: "center",
   backgroundColor: nativeDefault.colors.STATUS_DANGER,

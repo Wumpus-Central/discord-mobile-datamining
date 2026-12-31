@@ -2,12 +2,11 @@
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import util from "../../../../intl/index.native.tsx";
 import _modDef4499 from "../../intl/ConjureUntranslated.messages.js";
-import ActionSheetActionCreators from "../../../action_sheet/native/ActionSheetActionCreators.tsx";
 import RowButton from "../../../../design/components/TableRow/native/RowButton.native.tsx";
 import ConjureMobileExperiment from "../../experiments/ConjureMobileExperiment.tsx";
 import MagicWandIcon from "../../../../design/components/Icon/native/redesign/generated/MagicWandIcon.tsx";
+import openConjureContextualComposerDefault from "../../contextual_composer/native/openConjureContextualComposer.tsx";
 import ConjureCustomWidget from "../ConjureCustomWidget.tsx";
-import ConjureCustomWidgetSheet from "ConjureCustomWidgetSheet.tsx";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 require = fn;

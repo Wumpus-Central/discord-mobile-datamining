@@ -23,10 +23,12 @@ function subscribe(arg0) {
     set.delete(closure_0);
   };
 }
-function restoreHomeDraft(snapshot) {
+function restoreHomeDraft(draftPrompt) {
   if ("" === str.trim()) {
-    ConjureChatActionCreators.setComposerDraft(ConjureHomeTypes.CONJURE_HOME_DRAFT_KEY, snapshot.snapshot.prompt);
-    const obj = { prompt: snapshot.snapshot.prompt, files: snapshot.files, onlyIfEmpty: true };
+    ConjureChatActionCreators.setComposerDraft(ConjureHomeTypes.CONJURE_HOME_DRAFT_KEY, draftPrompt.draftPrompt);
+    const obj = { prompt: null, files: null, onlyIfEmpty: null };
+    ({ draftPrompt: obj2.prompt, files: obj2.files } = draftPrompt);
+    obj.onlyIfEmpty = true;
     c13 = obj;
     const tmpResult = ConjureChatActionCreators;
   }
@@ -259,13 +261,18 @@ export function isPendingNativeCreateId(projectId) {
 export function isResolvedPendingNativeCreate(first3, projectId) {
   return map1.get(first3) === projectId;
 }
-export function startPendingNativeCreate(prompt) {
+export function startPendingNativeCreate(arg0) {
+  ({ prompt: _prompt, draftPrompt } = arg0);
   let obj2;
-  ({ guildId, modelSettings, files } = prompt);
+  ({ guildId, modelSettings, files } = arg0);
   const nonce = obj2(11024).createNonce();
   const combined = "" + c9 + nonce;
   const timestamp = Date.now();
-  const trimmed = prompt.prompt.trim();
+  const trimmed = _prompt.trim();
+  let trimmed1 = trimmed;
+  if (null != draftPrompt) {
+    trimmed1 = draftPrompt.trim();
+  }
   c13 = null;
   obj2 = {
     snapshot: {
@@ -288,6 +295,7 @@ export function startPendingNativeCreate(prompt) {
         }
       },
     },
+    draftPrompt: trimmed1,
     modelSettings,
     files,
     nonce,
@@ -368,17 +376,19 @@ export function abandonPendingNativeCreate(c1) {
   if (tmp2) {
     if ("failed" === value.snapshot.status) {
       {
-        ConjureChatActionCreators.setComposerDraft(ConjureHomeTypes.CONJURE_HOME_DRAFT_KEY, value.snapshot.prompt);
-        const obj3 = { prompt: value.snapshot.prompt, files: value.files, onlyIfEmpty: false };
-        c13 = obj3;
+        ConjureChatActionCreators.setComposerDraft(ConjureHomeTypes.CONJURE_HOME_DRAFT_KEY, value.draftPrompt);
+        const obj5 = { prompt: null, files: null, onlyIfEmpty: null };
+        ({ draftPrompt: obj3.prompt, files: obj3.files } = value);
+        obj5.onlyIfEmpty = false;
+        c13 = obj5;
       }
       if (null != value.cleanupTimer) {
         const _clearTimeout = clearTimeout;
         clearTimeout(value.cleanupTimer);
       }
       map.delete(importDefault);
-      const obj5 = { type: "CONJURE_PROJECT_DELETE_SUCCESS", projectId: importDefault };
-      Dispatcher.dispatch(obj5);
+      const obj7 = { type: "CONJURE_PROJECT_DELETE_SUCCESS", projectId: importDefault };
+      Dispatcher.dispatch(obj7);
       notify();
     } else if ("creating" === value.snapshot.status) {
       value.abandoned = true;
