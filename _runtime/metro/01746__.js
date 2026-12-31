@@ -425,7 +425,7 @@ let items = [
                   upload.__dispatch("loadstart", obj9);
                 }
               }
-              obj2 = { data: "channelId", contentType: "guildId" };
+              obj2 = { data: "AnalyticEvents", contentType: "Symbol" };
             } else {
               self.__dispatch("loadstart");
               const _setTimeout = setTimeout;

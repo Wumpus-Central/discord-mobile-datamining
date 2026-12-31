@@ -324,7 +324,7 @@ export function useRecyclerViewController(recyclerViewManager, arg1, arg2, arg3)
                     if (horizontal) {
                       num5 = 300;
                     }
-                    closure_2_7(/* F150377 */ function() { ... }, num5);
+                    closure_2_7(/* F150505 */ function() { ... }, num5);
                   } else {
                     throw new TypeError("Trying to call a non-function");
                   }
@@ -334,7 +334,7 @@ export function useRecyclerViewController(recyclerViewManager, arg1, arg2, arg3)
                   } else {
                     sum = bound + arg0 / 4 * (maxScrollOffset - bound);
                   }
-                  closure_2_11(sum, /* F150376 */ function() { ... });
+                  closure_2_11(sum, /* F150504 */ function() { ... });
                 }
               }
               function finishScrollToIndex() {

@@ -1,24 +1,34 @@
 // === Module 16886: ? ===
 
 // Module 16886
-import _mod16869 from "module_16869" /* 16869 */;
+import _mod16867 from "module_16867" /* 16867 */;
+import _mod16871 from "module_16871" /* 16871 */;
 import _mod16887 from "module_16887" /* 16887 */;
 
-
-export default (arg0, arg1, arg2) => {
-  const arr = _mod16887(arg1);
-  for (let num = 0; num < arr.length; num = num + 1) {
-    let tmp3 = arr[num];
-    let tmp6 = _mod16869(arg0, tmp3);
-    if (!tmp6) {
-      let tmp8 = arg2;
-      if (arg2) {
-        tmp8 = _mod16869(arg2, tmp3);
+let prop = Object.getOwnPropertySymbols;
+if (prop) {
+  prop = !_mod16871(() => {
+    const SymbolResult = Symbol("symbol detection");
+    const StringResult = _mod16867.String(SymbolResult);
+    let tmp5 = !StringResult;
+    if (StringResult) {
+      const _Object = Object;
+      const _Symbol = Symbol;
+      tmp5 = !(Object(SymbolResult) instanceof Symbol);
+    }
+    if (!tmp5) {
+      const _Symbol2 = Symbol;
+      let tmp2Result = !sham;
+      if (!sham) {
+        tmp2Result = _mod16887;
       }
-      tmp6 = tmp8;
+      if (tmp2Result) {
+        tmp2Result = _mod16887 < 41;
+      }
+      tmp5 = tmp2Result;
     }
-    if (!tmp6) {
-      let tmpResult = tmp(arg0, tmp3, tmp2(arg1, tmp3));
-    }
-  }
-};
+    return tmp5;
+  });
+}
+
+export default prop;

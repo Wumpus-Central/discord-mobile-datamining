@@ -1,7 +1,7 @@
 // === Module 16896: ? ===
 
 // Module 16896
+import _mod16874 from "module_16874" /* 16874 */;
 
-export default Math.trunc || (function trunc(arg0) {
-  return 0 < +arg0 ? floor : ceil(+arg0);
-});
+
+export default _mod16874({}.isPrototypeOf);

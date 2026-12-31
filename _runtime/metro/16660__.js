@@ -1,10 +1,10 @@
 // === Module 16660: ? ===
 
 // Module 16660
-import _mod16649 from "module_16649" /* 16649 */;
+import _mod16658 from "module_16658" /* 16658 */;
 
 
-export default (arg0, arg1, arg2) => {
-  const obj = new _mod16649(arg0, arg2);
-  return obj.intersects(new _mod16649(arg1, arg2), arg2);
+export default (arr, arg1) => {
+  closure_0 = arg1;
+  return arr.sort((arg0, arg1) => _mod16658(arg1, arg0, closure_0));
 };

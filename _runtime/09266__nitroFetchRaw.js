@@ -143,7 +143,7 @@ let closure_3 = async function _nitroFetchRaw(arg0) {
               const entry = { key, value };
               return closure_1_6.push(entry);
             });
-            const response = { url: closure_138_4, status: closure_138_3.status, statusText: closure_138_3.statusText, ok: closure_138_3.ok, redirected: null, headers: null, bodyBytes: null, bodyString: "Boolean" };
+            const response = { url: closure_138_4, status: closure_138_3.status, statusText: closure_138_3.statusText, ok: closure_138_3.ok, redirected: null, headers: null, bodyBytes: null, bodyString: "y" };
             let redirected = closure_138_3.redirected;
             if (redirected == null) {
               redirected = false;

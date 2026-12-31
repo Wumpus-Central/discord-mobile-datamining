@@ -1,39 +1,40 @@
 // === Module 16880: ? ===
 
 // Module 16880
-import _mod16871 from "module_16871" /* 16871 */;
-import _mod16872 from "module_16872" /* 16872 */;
-import _mod16879 from "module_16879" /* 16879 */;
+import withoutSetter from "withoutSetter" /* 16881 */;
+import _mod16892 from "module_16892" /* 16892 */;
+import _mod16894 from "module_16894" /* 16894 */;
+import _mod16897 from "module_16897" /* 16897 */;
+import _mod16900 from "module_16900" /* 16900 */;
+import _mod16901 from "module_16901" /* 16901 */;
 
+let closure_3 = withoutSetter("toPrimitive");
 
 export default (arg0, arg1) => {
-  if ("string" === arg1) {
-    const toString = arg0.toString;
-    if (_mod16872(toString)) {
-      const tmp4 = _mod16879(toString, arg0);
-      if (!tmpResult(tmp4)) {
-        return tmp4;
+  if (_mod16892(arg0)) {
+    if (!_mod16894(arg0)) {
+      let str = arg1;
+      const tmp4 = _mod16897(arg0, closure_3);
+      if (tmp4) {
+        if (undefined === str) {
+          str = "default";
+        }
+        const tmp5 = _mod16900(tmp4, arg0, str);
+        if (_mod16892(tmp5)) {
+          if (!_mod16894(tmp5)) {
+            const tmp9 = new TypeError("Can't convert object to primitive value");
+            throw tmp9;
+          }
+        }
+        return tmp5;
+      } else {
+        let str2 = str;
+        if (undefined === str) {
+          str2 = "number";
+        }
+        return _mod16901(arg0, str2);
       }
-      tmpResult = _mod16871;
     }
   }
-  const valueOf = arg0.valueOf;
-  if (_mod16872(valueOf)) {
-    const tmp8 = _mod16879(valueOf, arg0);
-    if (!tmp5Result(tmp8)) {
-      return tmp8;
-    }
-    tmp5Result = _mod16871;
-  }
-  if ("string" !== arg1) {
-    const toString2 = arg0.toString;
-    if (_mod16872(toString2)) {
-      const tmp10 = _mod16879(toString2, arg0);
-      if (!tmp5Result2(tmp10)) {
-        return tmp10;
-      }
-      tmp5Result2 = _mod16871;
-    }
-  }
-  throw new TypeError("Can't convert object to primitive value");
+  return arg0;
 };

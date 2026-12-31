@@ -1,6 +1,14 @@
 // === Module 16915: ? ===
 
 // Module 16915
-import _mod17 from "module_17" /* 17 */;
+import _mod16916 from "module_16916" /* 16916 */;
 
-const parsed = parseInt(_mod17.Platform.Version, 10);
+
+export default (arg0) => {
+  const tmp = _mod16916(arg0);
+  let num = 0;
+  if (tmp > 0) {
+    num = min(tmp, 9007199254740991);
+  }
+  return num;
+};

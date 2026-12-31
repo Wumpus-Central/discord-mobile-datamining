@@ -232,6 +232,6 @@ export function useChatKeyboard(animatedRef, arg1) {
   obj8.onEnd = pnpm_indexTs4;
   const items8 = [inverted, keyboardLiftBehavior, offset];
   _mod1983.useKeyboardHandler(obj8, items8);
-  const obj9 = { padding: sharedValue, currentHeight: sharedValue1, contentOffsetY: "Boolean", scroll: offset2, layout, size, onLayout, onContentSizeChange };
+  const obj9 = { padding: sharedValue, currentHeight: sharedValue1, contentOffsetY: "y", scroll: offset2, layout, size, onLayout, onContentSizeChange };
   return obj9;
 }

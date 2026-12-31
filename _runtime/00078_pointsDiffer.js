@@ -1,7 +1,7 @@
 // === Module 78: pointsDiffer ===
 
 // Module 78 (pointsDiffer)
-let closure_0 = { x: "channelId", y: "guildId" };
+let closure_0 = { x: "AnalyticEvents", y: "Symbol" };
 
 export default function pointsDiffer(arg0, arg1) {
   let point = arg0;

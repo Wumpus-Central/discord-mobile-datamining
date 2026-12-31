@@ -1,21 +1,8 @@
 // === Module 16872: ? ===
 
 // Module 16872
-let all = typeof document === "object";
-if (typeof document === "object") {
-  const _document = document;
-  all = document.all;
-}
-if (undefined === all) {
-  if (undefined !== all) {
-    let fn = (fn) => {
-      let tmp = typeof fn === "function";
-      if (typeof fn !== "function") {
-        tmp = fn === all;
-      }
-      return tmp;
-    };
-  }
-  module.exports = fn;
-}
-fn = (fn) => typeof fn === "function";
+import _mod16873 from "module_16873" /* 16873 */;
+import _mod16877 from "module_16877" /* 16877 */;
+
+
+export default (arg0) => _mod16873(_mod16877(arg0));

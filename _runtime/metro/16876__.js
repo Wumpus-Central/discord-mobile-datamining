@@ -1,14 +1,9 @@
 // === Module 16876: ? ===
 
 // Module 16876
-import _mod16857 from "module_16857" /* 16857 */;
-import _mod16877 from "module_16877" /* 16877 */;
+import _mod16874 from "module_16874" /* 16874 */;
 
+let closure_0 = _mod16874({}.toString);
+let closure_1 = _mod16874("".slice);
 
-export default (arg0, arg1) => {
-  let tmp4;
-  if (!_mod16857(arg0[arg1])) {
-    tmp4 = _mod16877(tmp);
-  }
-  return tmp4;
-};
+export default (arg0) => closure_1(closure_0(arg0), 8, -1);
