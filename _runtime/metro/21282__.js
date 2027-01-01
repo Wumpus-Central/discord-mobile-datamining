@@ -1,7 +1,8 @@
 // === Module 21282: ? ===
 
 // Module 21282
-import _mod21283 from "module_21283" /* 21283 */;
+const re0 = /[a-z][A-Z]|[A-Z]{2}[a-z]|[0-9][a-zA-Z]|[a-zA-Z][0-9]|[^a-zA-Z0-9 ]/;
 
-
-export default _mod21283("toUpperCase");
+export default function hasUnicodeWord(arg0) {
+  return re0.test(arg0);
+};

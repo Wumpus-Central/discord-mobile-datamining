@@ -1,10 +1,15 @@
 // === Module 16932: ? ===
 
 // Module 16932
-import _mod16910 from "module_16910" /* 16910 */;
-import _mod16911 from "module_16911" /* 16911 */;
+import _mod16930 from "module_16930" /* 16930 */;
 
 
-export default Object.keys || (function keys(arg0) {
-  return _mod16911(arg0, _mod16910);
-});
+export default (arg0, arg1) => {
+  const tmp = _mod16930(arg0);
+  if (tmp < 0) {
+    let tmp3 = max(tmp + arg1, 0);
+  } else {
+    tmp3 = min(tmp, arg1);
+  }
+  return tmp3;
+};

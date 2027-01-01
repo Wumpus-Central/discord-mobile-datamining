@@ -4,4 +4,4 @@
 import registerAsset from "module_1120" /* 1120 */;
 
 
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/../discord_common/js/shared/animations/app/gifts/seasonal/cake", scales: [1], hash: "7869977b057153a3de2238e428ab47e0", name: "cake-action", type: "lottiejson" });
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/../discord_common/js/shared/animations/app/gifts/seasonal/cake", scales: [1], hash: "66e0f05ad26e6d5a90bc966011b32e8a", name: "cake-idle", type: "lottiejson" });

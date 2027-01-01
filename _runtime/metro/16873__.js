@@ -1,21 +1,25 @@
 // === Module 16873: ? ===
 
 // Module 16873
-import _mod16871 from "module_16871" /* 16871 */;
-import _mod16874 from "module_16874" /* 16874 */;
-import _mod16876 from "module_16876" /* 16876 */;
+const require = globalThis.__r;
 
-let fn = Object;
-let closure_3 = _mod16874("".split);
-if (_mod16871(() => !Object("z").propertyIsEnumerable(0))) {
-  fn = (arg0) => {
-    if ("String" === _mod16876(arg0)) {
-      let tmp2 = closure_3(arg0, "");
-    } else {
-      tmp2 = Object(arg0);
+const require = arg1;
+const dependencyMap = arg6;
+
+export function getSupportedUnits(locale) {
+  _require = locale;
+  const units = require("module_16874").units;
+  return units.filter((item) => (function isSupported(unit, arg1) {
+    let str = arg1;
+    if (undefined === arg1) {
+      str = "en";
     }
-    return tmp2;
-  };
+    try {
+      const obj = { style: "unit", unit };
+      const memoizedNumberFormat = locale(closure_1_1[0]).createMemoizedNumberFormat(str, obj);
+      return memoizedNumberFormat.resolvedOptions().unit === unit;
+    } catch (err) {
+      return false;
+    }
+  })(item, closure_0));
 }
-
-export default fn;

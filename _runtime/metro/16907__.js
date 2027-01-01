@@ -1,24 +1,21 @@
 // === Module 16907: ? ===
 
 // Module 16907
-import _mod16890 from "module_16890" /* 16890 */;
-import _mod16908 from "module_16908" /* 16908 */;
-
-
-export default (arg0, arg1, arg2) => {
-  const arr = _mod16908(arg1);
-  for (let num = 0; num < arr.length; num = num + 1) {
-    let tmp3 = arr[num];
-    let tmp6 = _mod16890(arg0, tmp3);
-    if (!tmp6) {
-      let tmp8 = arg2;
-      if (arg2) {
-        tmp8 = _mod16890(arg2, tmp3);
+let all = typeof document === "object";
+if (typeof document === "object") {
+  const _document = document;
+  all = document.all;
+}
+if (undefined === all) {
+  if (undefined !== all) {
+    let fn = (fn) => {
+      let tmp = typeof fn === "function";
+      if (typeof fn !== "function") {
+        tmp = fn === all;
       }
-      tmp6 = tmp8;
-    }
-    if (!tmp6) {
-      let tmpResult = tmp(arg0, tmp3, tmp2(arg1, tmp3));
-    }
+      return tmp;
+    };
   }
-};
+  module.exports = fn;
+}
+fn = (fn) => typeof fn === "function";

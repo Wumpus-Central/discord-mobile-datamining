@@ -1,40 +1,80 @@
 // === Module 16880: ? ===
 
 // Module 16880
-import withoutSetter from "withoutSetter" /* 16881 */;
-import _mod16892 from "module_16892" /* 16892 */;
-import _mod16894 from "module_16894" /* 16894 */;
-import _mod16897 from "module_16897" /* 16897 */;
-import _mod16900 from "module_16900" /* 16900 */;
-import _mod16901 from "module_16901" /* 16901 */;
+import _mod16881 from "module_16881" /* 16881 */;
+import _mod16882 from "module_16882" /* 16882 */;
+import _mod16883 from "module_16883" /* 16883 */;
+import _mod16920 from "module_16920" /* 16920 */;
+import _mod16921 from "module_16921" /* 16921 */;
+import _mod16937 from "module_16937" /* 16937 */;
+import _mod16938 from "module_16938" /* 16938 */;
 
-let closure_3 = withoutSetter("toPrimitive");
 
-export default (arg0, arg1) => {
-  if (_mod16892(arg0)) {
-    if (!_mod16894(arg0)) {
-      let str = arg1;
-      const tmp4 = _mod16897(arg0, closure_3);
+export default (dontCallGetSet, obj) => {
+  ({ target, global: _global, stat } = dontCallGetSet);
+  const tmp3 = _mod16881;
+  if (_global) {
+    let prototype = tmp3;
+  } else {
+    let tmp4 = tmp3[target];
+    if (stat) {
+      if (!tmp4) {
+        tmp4 = _mod16882(target, {});
+      }
+      prototype = tmp4;
+    } else {
+      prototype = tmp4;
       if (tmp4) {
-        if (undefined === str) {
-          str = "default";
-        }
-        const tmp5 = _mod16900(tmp4, arg0, str);
-        if (_mod16892(tmp5)) {
-          if (!_mod16894(tmp5)) {
-            const tmp9 = new TypeError("Can't convert object to primitive value");
-            throw tmp9;
-          }
-        }
-        return tmp5;
-      } else {
-        let str2 = str;
-        if (undefined === str) {
-          str2 = "number";
-        }
-        return _mod16901(arg0, str2);
+        prototype = _mod16881[target].prototype;
       }
     }
   }
-  return arg0;
+  if (prototype) {
+    for (const key10024 in arg1) {
+      let tmp21 = arg1[key10024];
+      if (arg0.dontCallGetSet) {
+        obj = _mod16883;
+        let iter = obj.f(prototype, key10024);
+        value = iter;
+        if (iter) {
+          value = iter.value;
+        }
+        let tmp7 = value;
+      } else {
+        tmp7 = prototype[key10024];
+      }
+      let sum = key10024;
+      let tmp12 = _mod16920;
+      if (!_global) {
+        let str4 = "#";
+        if (stat) {
+          str4 = ".";
+        }
+        sum = target + str4 + key10024;
+      }
+      if (!tmp12(sum, arg0.forced)) {
+        if (undefined !== tmp7) {
+          if (typeof tmp21 === typeof tmp7) {
+            continue;
+          } else {
+            let tmp22 = _mod16921(tmp21, tmp7);
+          }
+        }
+        continue;
+      }
+      let sham = arg0.sham;
+      if (!sham) {
+        let sham2 = tmp7;
+        if (tmp7) {
+          sham2 = tmp7.sham;
+        }
+        sham = sham2;
+      }
+      if (sham) {
+        let tmp14 = _mod16937(tmp21, "sham", true);
+      }
+      let tmp19 = _mod16938(prototype, key10024, tmp21, arg0);
+      continue;
+    }
+  }
 };

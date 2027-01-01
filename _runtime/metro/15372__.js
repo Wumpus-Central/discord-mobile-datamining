@@ -1,14 +1,7 @@
 // === Module 15372: ? ===
 
 // Module 15372
+import registerAsset from "module_1120" /* 1120 */;
 
-export default function basePropertyOf(arg0) {
-  closure_0 = arg0;
-  return (arg0) => {
-    let tmp2;
-    if (null != closure_0) {
-      tmp2 = tmp[arg0];
-    }
-    return tmp2;
-  };
-};
+
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images", width: 24, height: 24, scales: [2, 3], hash: "b7967e1c069a1d25ab22d1157c869621", name: "MoreVerticalIcon", type: "png" });

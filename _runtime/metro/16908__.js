@@ -1,20 +1,18 @@
 // === Module 16908: ? ===
 
 // Module 16908
-import _mod16874 from "module_16874" /* 16874 */;
-import _mod16895 from "module_16895" /* 16895 */;
-import f2 from "f" /* 16909 */;
-import _mod16919 from "module_16919" /* 16919 */;
-import _mod16920 from "module_16920" /* 16920 */;
+import _mod16899 from "module_16899" /* 16899 */;
+import _mod16907 from "module_16907" /* 16907 */;
+import _mod16909 from "module_16909" /* 16909 */;
+import _mod16910 from "module_16910" /* 16910 */;
 
-let closure_2 = _mod16874([].concat);
 
-export default _mod16895("Reflect", "ownKeys") || (function ownKeys(arg0) {
-  const fResult = f2.f(_mod16919(arg0));
-  const f = _mod16920.f;
-  let tmp2 = fResult;
-  if (f) {
-    tmp2 = closure_2(fResult, f(arg0));
+export default _mod16899 ? ((arg0) => typeof arg0 === "symbol") : ((arg0) => {
+  const tmp3 = _mod16909("Symbol");
+  let tmpResultResult = _mod16907(tmp3);
+  if (tmpResultResult) {
+    tmpResultResult = _mod16910(tmp3.prototype, Object(arg0));
+    const tmpResult = _mod16910;
   }
-  return tmp2;
+  return tmpResultResult;
 });

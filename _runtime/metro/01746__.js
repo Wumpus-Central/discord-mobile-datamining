@@ -425,7 +425,7 @@ let items = [
                   upload.__dispatch("loadstart", obj9);
                 }
               }
-              obj2 = { data: "AnalyticEvents", contentType: "Symbol" };
+              obj2 = { data: "fileFinishedImporting", contentType: "AnalyticEvents" };
             } else {
               self.__dispatch("loadstart");
               const _setTimeout = setTimeout;

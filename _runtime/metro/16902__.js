@@ -1,17 +1,13 @@
 // === Module 16902: ? ===
 
 // Module 16902
-import _mod16871 from "module_16871" /* 16871 */;
-import element from "element" /* 16903 */;
-import getOwnPropertyDescriptor from "module_16870" /* 16870 */;
+import _mod16881 from "module_16881" /* 16881 */;
 
-let tmp2 = !getOwnPropertyDescriptor;
-if (!getOwnPropertyDescriptor) {
-  tmp2 = !_mod16871(() => 7 !== Object.defineProperty(element("div"), "a", {
-    get() {
-      return 7;
-    }
-  }).a);
+const tmp = _mod16881.navigator && _mod16881.navigator.userAgent;
+let str = "";
+if (tmp) {
+  const _String = String;
+  str = String(tmp);
 }
 
-export default tmp2;
+export default str;

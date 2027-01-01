@@ -212,7 +212,7 @@ export (enabled) => {
     }
   }, items13);
   const obj10 = { value: tmp11, children: null };
-  const obj11 = { ref: tmp3, enabled: first, navigationBarTranslucent: null, statusBarTranslucent: null, preserveEdgeToEdge: null, style: null, onKeyboardMoveReanimated: null, onKeyboardMoveStart: "y", onKeyboardMove: "header", onKeyboardMoveInteractive: true, onKeyboardMoveEnd: null, onFocusedInputLayoutChangedReanimated: null, children: "nl-BQ" };
+  const obj11 = { ref: tmp3, enabled: first, navigationBarTranslucent: null, statusBarTranslucent: null, preserveEdgeToEdge: null, style: null, onKeyboardMoveReanimated: null, onKeyboardMoveStart: "y", onKeyboardMove: false, onKeyboardMoveInteractive: false, onKeyboardMoveEnd: "never", onFocusedInputLayoutChangedReanimated: "never", children: false };
   let tmp34 = closure_12;
   let tmp35 = closure_12;
   if (!closure_12) {
