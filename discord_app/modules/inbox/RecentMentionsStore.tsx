@@ -1,6 +1,6 @@
-// === Module 9287: RecentMentionsStore ===
+// === Module 9289: RecentMentionsStore ===
 
-// Module 9287 (RecentMentionsStore)
+// Module 9289 (RecentMentionsStore)
 import applyDefault from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
@@ -9,7 +9,7 @@ import AgeGateUtils from "AgeGateUtils" /* 6069 */;
 import MessageRecordUtils from "MessageRecordUtils" /* 6336 */;
 import isMessageMentioned from "isMessageMentioned" /* 6717 */;
 import isSystemMessageDefault from "isSystemMessage" /* 6793 */;
-import shouldRemoveSelfMentionDefault from "shouldRemoveSelfMention" /* 9288 */;
+import shouldRemoveSelfMentionDefault from "shouldRemoveSelfMention" /* 9290 */;
 import MessageRecord from "MessageRecord" /* 5341 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
@@ -546,8 +546,8 @@ const recentMentionsStore = new RecentMentionsStore(DispatcherDefault, {
     message = message.message;
     const currentUser = UserStore.getCurrentUser();
     if (null != currentUser) {
-      const obj3 = { rawMessage: message, userId: currentUser.id, suppressRoles: false, suppressEveryone: false };
-      if (obj2.isRawMessageMentioned(obj3)) {
+      const obj2 = { rawMessage: message, userId: currentUser.id, suppressRoles: false, suppressEveryone: false };
+      if (obj.isRawMessageMentioned(obj2)) {
         const tmp3 = parseMessage(message, message.channelId);
         if (null == tmp3) {
           return false;
@@ -555,10 +555,10 @@ const recentMentionsStore = new RecentMentionsStore(DispatcherDefault, {
           substr = substr.slice();
           substr.unshift(tmp3);
           closure_20[tmp3.id] = true;
-          const obj = { addedMessages: null };
+          const obj3 = { addedMessages: null };
           items = [tmp3];
-          obj.addedMessages = items;
-          ({ addedMessages, deletedMessages } = obj);
+          obj3.addedMessages = items;
+          ({ addedMessages, deletedMessages } = obj3);
           if (null != addedMessages) {
             const item = addedMessages.forEach((getChannelId) => {
               if (null == dependencyMap[getChannelId.getChannelId(getChannelId)]) {
@@ -579,7 +579,7 @@ const recentMentionsStore = new RecentMentionsStore(DispatcherDefault, {
           }
         }
       }
-      obj2 = isMessageMentioned;
+      obj = isMessageMentioned;
     }
     return false;
   },

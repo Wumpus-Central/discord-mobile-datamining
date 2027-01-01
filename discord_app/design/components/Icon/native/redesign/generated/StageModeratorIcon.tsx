@@ -1,9 +1,9 @@
-// === Module 20599: StageModeratorIcon ===
+// === Module 20605: StageModeratorIcon ===
 
-// Module 20599 (StageModeratorIcon)
+// Module 20605 (StageModeratorIcon)
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage from "BaseIconImage" /* 6121 */;
-import _mod20600 from "module_20600" /* 20600 */;
+import _mod20606 from "module_20606" /* 20606 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function StageModeratorIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod20600, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod20606, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

@@ -1,6 +1,6 @@
-// === Module 16510: AvailableWidgetFooter ===
+// === Module 16524: AvailableWidgetFooter ===
 
-// Module 16510 (AvailableWidgetFooter)
+// Module 16524 (AvailableWidgetFooter)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
@@ -9,8 +9,8 @@ import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835
 import Text_Text from "Text/Text" /* 5926 */;
 import components_Button_Button from "components/Button/Button" /* 5940 */;
 import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5978 */;
-import transitionToGuild from "transitionToGuild" /* 9204 */;
-import PlusSmallIcon from "PlusSmallIcon" /* 9766 */;
+import transitionToGuild from "transitionToGuild" /* 9205 */;
+import PlusSmallIcon from "PlusSmallIcon" /* 9768 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
@@ -92,12 +92,12 @@ function CreatorLine(creator) {
   if (member != null) {
     colorStrings = member.colorStrings;
   }
-  const processColorStringsArray = creator(8645).useProcessColorStringsArray(colorStrings);
-  let tmpResult = creator(8645);
-  const isRoleStyleAndRoleColorsEligibleForERC = creator(8645).useIsRoleStyleAndRoleColorsEligibleForERC(guildId, creator.id, stateFromStores, processColorStringsArray);
-  const tmpResult4 = creator(8645);
-  const tmp11 = guildId(11356)(null, "AvailableWidgetFooter");
-  dependencyMap = creator(9925).useIsConjureMobileEnabled(tmp11, "AvailableWidgetFooter");
+  const processColorStringsArray = creator(8646).useProcessColorStringsArray(colorStrings);
+  let tmpResult = creator(8646);
+  const isRoleStyleAndRoleColorsEligibleForERC = creator(8646).useIsRoleStyleAndRoleColorsEligibleForERC(guildId, creator.id, stateFromStores, processColorStringsArray);
+  const tmpResult4 = creator(8646);
+  const tmp11 = guildId(11360)(null, "AvailableWidgetFooter");
+  dependencyMap = creator(9927).useIsConjureMobileEnabled(tmp11, "AvailableWidgetFooter");
   const intl = tmp(1114).intl;
   let obj2 = {
     conjureHook(children, arg1) {

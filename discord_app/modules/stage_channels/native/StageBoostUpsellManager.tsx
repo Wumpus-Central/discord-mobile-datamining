@@ -1,11 +1,11 @@
-// === Module 20924: StageBoostUpsellManager ===
+// === Module 20930: StageBoostUpsellManager ===
 
-// Module 20924 (StageBoostUpsellManager)
+// Module 20930 (StageBoostUpsellManager)
 import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
 import StageChannelPermissions from "StageChannelPermissions" /* 5257 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
 import StageMediaHooks from "StageMediaHooks" /* 6245 */;
-import useChannelVideoLimit from "useChannelVideoLimit" /* 9503 */;
+import useChannelVideoLimit from "useChannelVideoLimit" /* 9505 */;
 import ActionSheetStore from "ActionSheetStore" /* 5836 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import PermissionStore from "PermissionStore" /* 5330 */;

@@ -17,7 +17,7 @@ import IdleStore from "IdleStore" /* 6239 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5768 */;
 import ConjureChatStore from "ConjureChatStore" /* 7981 */;
-import ConjurePagesStore from "ConjurePagesStore" /* 7988 */;
+import ConjurePagesStore from "ConjurePagesStore" /* 7989 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
 
 require = fn;
@@ -303,7 +303,7 @@ function updateActivity(withGracePeriod) {
                       let merged = Object.assign(closure_1_16);
                       details = closure_1_16.details;
                       let prop = closure_1_0(closure_1_1[11]).CONJURE_PRESENCE_ACTIVITY_LINES;
-                      let found = prop.filter(/* F96141 */ function() { ... });
+                      let found = prop.filter(/* F96205 */ function() { ... });
                       let _Math = Math;
                       let _Math2 = Math;
                       obj.details = found[Math.floor(Math, Math.random(Math) * found.length)];
@@ -314,7 +314,7 @@ function updateActivity(withGracePeriod) {
                         timeout = null;
                       }
                       let _setTimeout = setTimeout;
-                      timeout = setTimeout(/* F96142 */ function() { ... }, closure_1_14);
+                      timeout = setTimeout(/* F96206 */ function() { ... }, closure_1_14);
                       closure_1_24.emitChange();
                     }
                   }, closure_1_14);

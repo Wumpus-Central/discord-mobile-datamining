@@ -1,6 +1,6 @@
-// === Module 19541: MainTabsChannelScreenStack ===
+// === Module 19555: MainTabsChannelScreenStack ===
 
-// Module 19541 (MainTabsChannelScreenStack)
+// Module 19555 (MainTabsChannelScreenStack)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import _mod1662 from "module_1662" /* 1662 */;
 import _mod1715 from "module_1715" /* 1715 */;
@@ -9,15 +9,15 @@ import useColorThemeBackgroundDefault from "useColorThemeBackground" /* 5539 */;
 import useChatLayout from "useChatLayout" /* 5547 */;
 import useBaseAppContainerDimensionsDefault from "useBaseAppContainerDimensions" /* 5549 */;
 import useThemeDefault from "useTheme" /* 6215 */;
-import MainTabsNavigatorPanelContextDefault from "MainTabsNavigatorPanelContext" /* 12282 */;
-import AppChannelTransition from "AppChannelTransition" /* 12314 */;
-import ChatViewWidthContextDefault from "ChatViewWidthContext" /* 12564 */;
-import useChannelScreensFromNavigation from "useChannelScreensFromNavigation" /* 18838 */;
-import MainTabsBackgroundChat from "MainTabsBackgroundChat" /* 18840 */;
-import useMainTabsPanelsGestureDefault from "useMainTabsPanelsGesture" /* 18841 */;
-import HideCoveredChannelsExperimentDefault from "HideCoveredChannelsExperiment" /* 19545 */;
-import ChannelScreenFrameContainerDefault from "ChannelScreenFrameContainer" /* 19547 */;
-import StandaloneChannelScreenDefault from "StandaloneChannelScreen" /* 19548 */;
+import MainTabsNavigatorPanelContextDefault from "MainTabsNavigatorPanelContext" /* 12293 */;
+import AppChannelTransition from "AppChannelTransition" /* 12325 */;
+import ChatViewWidthContextDefault from "ChatViewWidthContext" /* 12575 */;
+import useChannelScreensFromNavigation from "useChannelScreensFromNavigation" /* 18852 */;
+import MainTabsBackgroundChat from "MainTabsBackgroundChat" /* 18854 */;
+import useMainTabsPanelsGestureDefault from "useMainTabsPanelsGesture" /* 18855 */;
+import HideCoveredChannelsExperimentDefault from "HideCoveredChannelsExperiment" /* 19559 */;
+import ChannelScreenFrameContainerDefault from "ChannelScreenFrameContainer" /* 19561 */;
+import StandaloneChannelScreenDefault from "StandaloneChannelScreen" /* 19562 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -25,7 +25,7 @@ const require = globalThis.__r;
 const _modDef1662 = _mod1662;
 const useChatLayoutDefault = useChatLayout;
 
-const useBackgroundConjureAppChannelIdsDefault = tmp(20140);
+const useBackgroundConjureAppChannelIdsDefault = tmp(20146);
 require = fn;
 function EnabledChannelScreenNavigationTTIVisibility(children) {
   ({ translateX, maxWidth, highestFullyRenderedScreenIndex, index, isStackVisible, alwaysVisible } = children);
@@ -224,8 +224,8 @@ function getKey(index) {
 }
 get_ActivityIndicator = fn(17);
 ({ NativeModules: hasOwnProperty, StyleSheet: closure_6, View: metroImportDefault } = get_ActivityIndicator);
-const setVisibleChannelScreen = fn(19542).setVisibleChannelScreen;
-const ONYX_BORDER_WIDTH = fn(9284).ONYX_BORDER_WIDTH;
+const setVisibleChannelScreen = fn(19556).setVisibleChannelScreen;
+const ONYX_BORDER_WIDTH = fn(9286).ONYX_BORDER_WIDTH;
 const Constants = fn(1071);
 ({ AnalyticsObjectTypes: closure_9, AnalyticsObjects: closure_10, AnalyticsSections: closure_11 } = Constants);
 const StaticChannelRoute = fn(5256).StaticChannelRoute;
@@ -387,12 +387,12 @@ let closure_31 = noop.memo(function ChannelScreen(transitionState) {
   const obj2 = { canDrag: transitionState !== require("native").TransitionStates.YEETED && !tmp6, onVisibilityChange: callback, onDragStart: require("ChatInputUtils").dismissKeyboard, startShown: false, openAnimationConfig: null, closeAnimationConfig: null };
   let prop;
   if (tmp6) {
-    prop = tmp5(12314).APP_CHANNEL_ZOOM_OPEN_CONFIG;
+    prop = tmp5(12325).APP_CHANNEL_ZOOM_OPEN_CONFIG;
   }
   obj2.openAnimationConfig = prop;
   let prop1;
   if (tmp6) {
-    prop1 = tmp5(12314).APP_CHANNEL_ZOOM_CLOSE_CONFIG;
+    prop1 = tmp5(12325).APP_CHANNEL_ZOOM_CLOSE_CONFIG;
   }
   obj2.closeAnimationConfig = prop1;
   const tmp10 = transitionState !== require("native").TransitionStates.YEETED && !tmp6;
@@ -546,7 +546,7 @@ let closure_31 = noop.memo(function ChannelScreen(transitionState) {
   const items9 = [ref3(require("Suspender").Freeze, obj9), ];
   let tmp29Result = null;
   if (!tmp6) {
-    tmp29Result = tmp29(tmp5(19547).ChannelScreenFrameTopBorder, {});
+    tmp29Result = tmp29(tmp5(19561).ChannelScreenFrameTopBorder, {});
   }
   items9[1] = tmp29Result;
   obj8.children = items9;
@@ -717,7 +717,7 @@ export default noop.memo(function MainTabsChannelScreenStack(screens) {
           type1 = value.type;
         }
         channelId = null;
-        if (type1 === tmp6(18838).ChannelScreenType.BACKGROUND_SAVED) {
+        if (type1 === tmp6(18852).ChannelScreenType.BACKGROUND_SAVED) {
           channelId = value.channelId;
         }
       }
@@ -801,7 +801,7 @@ export default noop.memo(function MainTabsChannelScreenStack(screens) {
   if (shouldFreeze) {
     let tmp40 = null == value;
     if (!tmp40) {
-      tmp40 = value.type !== tmp6(18838).ChannelScreenType.DEFAULT;
+      tmp40 = value.type !== tmp6(18852).ChannelScreenType.DEFAULT;
     }
     shouldFreeze = tmp40;
   }

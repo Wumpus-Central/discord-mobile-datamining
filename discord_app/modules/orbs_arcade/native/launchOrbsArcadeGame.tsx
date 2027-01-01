@@ -1,16 +1,16 @@
-// === Module 17794: launchOrbsArcadeGame ===
+// === Module 17808: launchOrbsArcadeGame ===
 
-// Module 17794 (launchOrbsArcadeGame)
+// Module 17808 (launchOrbsArcadeGame)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import util from "util" /* 1114 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 6117 */;
 import ApplicationActionCreatorsDefault from "ApplicationActionCreators" /* 7836 */;
-import OrbsArcadeActionCreators from "OrbsArcadeActionCreators" /* 17773 */;
+import OrbsArcadeActionCreators from "OrbsArcadeActionCreators" /* 17787 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
 import FramesStore from "FramesStore" /* 5579 */;
-import OrbsArcadeStore from "OrbsArcadeStore" /* 17767 */;
+import OrbsArcadeStore from "OrbsArcadeStore" /* 17781 */;
 
 require = fn;
 function showLaunchError() {

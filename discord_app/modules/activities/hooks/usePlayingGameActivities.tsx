@@ -1,7 +1,7 @@
-// === Module 9571: usePlayingGameActivities ===
+// === Module 9573: usePlayingGameActivities ===
 
-// Module 9571 (usePlayingGameActivities)
-import isPlayingGameActivityDefault from "isPlayingGameActivity" /* 9572 */;
+// Module 9573 (usePlayingGameActivities)
+import isPlayingGameActivityDefault from "isPlayingGameActivity" /* 9574 */;
 import noop from "module_19" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import PresenceStore from "PresenceStore" /* 5787 */;

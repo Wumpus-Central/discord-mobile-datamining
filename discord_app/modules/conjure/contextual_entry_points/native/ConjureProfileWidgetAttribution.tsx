@@ -1,9 +1,9 @@
-// === Module 15641: ConjureProfileWidgetAttribution ===
+// === Module 15655: ConjureProfileWidgetAttribution ===
 
-// Module 15641 (ConjureProfileWidgetAttribution)
+// Module 15655 (ConjureProfileWidgetAttribution)
 import nativeDefault from "native" /* 575 */;
-import openConjureProjectInBuilderDefault from "openConjureProjectInBuilder" /* 11348 */;
-import openConjureSharedProjectRemixSheetDefault from "openConjureSharedProjectRemixSheet" /* 13081 */;
+import openConjureProjectInBuilderDefault from "openConjureProjectInBuilder" /* 11351 */;
+import openConjureSharedProjectRemixSheetDefault from "openConjureSharedProjectRemixSheet" /* 13092 */;
 import noop from "module_19" /* 19 */;
 import ActionSheetStore from "ActionSheetStore" /* 5836 */;
 

@@ -1,13 +1,13 @@
-// === Module 14937: useEmbeddedAppShell ===
+// === Module 14950: useEmbeddedAppShell ===
 
-// Module 14937 (useEmbeddedAppShell)
-import getEmbeddedAppShellUrl from "getEmbeddedAppShellUrl" /* 14938 */;
-import createShellHtml from "createShellHtml" /* 14941 */;
+// Module 14950 (useEmbeddedAppShell)
+import getEmbeddedAppShellUrl from "getEmbeddedAppShellUrl" /* 14951 */;
+import createShellHtml from "createShellHtml" /* 14954 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
-let closure_4 = fn(8070).EMBEDDED_APP_FRAME_ELEMENT_ID;
+let closure_4 = fn(8071).EMBEDDED_APP_FRAME_ELEMENT_ID;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/embedded_apps/native/shell/useEmbeddedAppShell.tsx");
 

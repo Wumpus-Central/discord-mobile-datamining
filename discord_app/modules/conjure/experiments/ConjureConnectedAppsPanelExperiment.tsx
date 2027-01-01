@@ -1,6 +1,6 @@
-// === Module 12313: ConjureConnectedAppsPanelExperiment ===
+// === Module 12324: ConjureConnectedAppsPanelExperiment ===
 
-// Module 12313 (ConjureConnectedAppsPanelExperiment)
+// Module 12324 (ConjureConnectedAppsPanelExperiment)
 import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 

@@ -1,6 +1,6 @@
-// === Module 12091: ForumTagContextMenu ===
+// === Module 12102: ForumTagContextMenu ===
 
-// Module 12091 (ForumTagContextMenu)
+// Module 12102 (ForumTagContextMenu)
 import jsxProd from "jsxProd" /* 21 */;
 import ToastUtils from "ToastUtils" /* 6116 */;
 import ClipboardUtils from "ClipboardUtils" /* 7869 */;
@@ -16,11 +16,11 @@ export default function ForumTagContextMenu(children) {
   const enabled = DeveloperMode.useSetting();
   const intl = tagId(1114).intl;
   obj.label = intl.string(tagId(1114).t["8VG6IY"]);
-  obj.IconComponent = tagId(12092).IdIcon;
+  obj.IconComponent = tagId(12103).IdIcon;
   obj.action = function action() {
     ClipboardUtils.copy(tagId);
     ToastUtils.presentIdCopied();
   };
   items = [obj];
-  return jsx(tagId(10249).ContextMenu, { triggerOnLongPress: true, items, enabled, children: children.children });
+  return jsx(tagId(10251).ContextMenu, { triggerOnLongPress: true, items, enabled, children: children.children });
 };

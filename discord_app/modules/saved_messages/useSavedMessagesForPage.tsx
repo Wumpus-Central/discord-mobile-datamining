@@ -1,13 +1,13 @@
-// === Module 12175: useSavedMessagesForPage ===
+// === Module 12186: useSavedMessagesForPage ===
 
-// Module 12175 (useSavedMessagesForPage)
+// Module 12186 (useSavedMessagesForPage)
 import GlobalUtils from "GlobalUtils" /* 1258 */;
-import SavedMessagesTypes from "SavedMessagesTypes" /* 12170 */;
-import useRefreshSavedMessagesDefault from "useRefreshSavedMessages" /* 12176 */;
-import useBookmarksPaginationDefault from "useBookmarksPagination" /* 12178 */;
+import SavedMessagesTypes from "SavedMessagesTypes" /* 12181 */;
+import useRefreshSavedMessagesDefault from "useRefreshSavedMessages" /* 12187 */;
+import useBookmarksPaginationDefault from "useBookmarksPagination" /* 12189 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import SavedMessagesStore from "SavedMessagesStore" /* 12174 */;
+import SavedMessagesStore from "SavedMessagesStore" /* 12185 */;
 
 require = fn;
 function getSavedMessagesForType(arg0) {
@@ -25,7 +25,7 @@ const result = size.fileFinishedImporting("modules/saved_messages/useSavedMessag
 export default function useSavedMessagesForPage() {
   let ALL = arg0;
   if (arg0 === undefined) {
-    ALL = ALL(12170).SavedMessageSortTypes.ALL;
+    ALL = ALL(12181).SavedMessageSortTypes.ALL;
   }
   importDefault = undefined;
   dependencyMap = undefined;
@@ -102,7 +102,7 @@ export default function useSavedMessagesForPage() {
     return messageBookmarks.map((saveData) => saveData.saveData);
   }), 2);
   const obj = { savedMessages: null };
-  const tmp6Result = useBookmarksPaginationDefault(ALL !== ALL(12170).SavedMessageSortTypes.REMINDER);
+  const tmp6Result = useBookmarksPaginationDefault(ALL !== ALL(12181).SavedMessageSortTypes.REMINDER);
   const items1 = [SavedMessagesStore];
   obj.savedMessages = ALL(504).useStateFromStoresArray(items1, () => {
     const mapped = _undefined.map((channelId) => savedMessage.getSavedMessage(channelId.channelId, channelId.messageId));

@@ -1,7 +1,7 @@
-// === Module 14061: ChatInputGuardMessageRequest ===
+// === Module 14074: ChatInputGuardMessageRequest ===
 
-// Module 14061 (ChatInputGuardMessageRequest)
-import ChatInputGuardDefault from "ChatInputGuard" /* 14069 */;
+// Module 14074 (ChatInputGuardMessageRequest)
+import ChatInputGuardDefault from "ChatInputGuard" /* 14082 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1392 */;
@@ -115,12 +115,12 @@ export default noop.memo(function ChatInputGuardMessageRequest(channel) {
   };
   importDefault = channel(1509).useNavigation();
   let obj = channel(1509);
-  const isMessageRequestRestrictedViewer = channel(14062).useIsMessageRequestRestrictedViewer();
-  let obj2 = channel(14062);
+  const isMessageRequestRestrictedViewer = channel(14075).useIsMessageRequestRestrictedViewer();
+  let obj2 = channel(14075);
   items = [closure_4];
   const stateFromStores = channel(504).useStateFromStores(items, () => UserStore.getUser(channel.getRecipientId()));
   let obj3 = channel(504);
-  const messageRequestActions = channel(14063).useMessageRequestActions({
+  const messageRequestActions = channel(14076).useMessageRequestActions({
     user: stateFromStores,
     onError: function handleRequestError() {
       const obj2 = { text: null, variant: "critical" };
@@ -147,7 +147,7 @@ export default noop.memo(function ChatInputGuardMessageRequest(channel) {
     tmp6 = isOptimisticRejected;
   }
   const obj6 = { type: "button-action", message: null, subtext: null, buttonPrimaryText: null, buttonPrimaryOnPress: null, buttonPrimaryDisabled: null, buttonPrimaryLoading: null, buttonSecondaryText: null, buttonSecondaryOnPress: null, buttonSecondaryDisabled: null, buttonSecondaryLoading: null };
-  let obj4 = channel(14063);
+  let obj4 = channel(14076);
   let obj5 = {
     user: stateFromStores,
     onError: function handleRequestError() {

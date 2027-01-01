@@ -1,18 +1,18 @@
-// === Module 12701: ConversationNavigator ===
+// === Module 12712: ConversationNavigator ===
 
-// Module 12701 (ConversationNavigator)
+// Module 12712 (ConversationNavigator)
 import Link from "Link" /* 1510 */;
 import RootNavigationRef from "RootNavigationRef" /* 5544 */;
-import ConversationsActionCreators from "ConversationsActionCreators" /* 12696 */;
+import ConversationsActionCreators from "ConversationsActionCreators" /* 12707 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ChannelConversationsStore from "ChannelConversationsStore" /* 12697 */;
-import SelectedConversationStore from "SelectedConversationStore" /* 12560 */;
+import ChannelConversationsStore from "ChannelConversationsStore" /* 12708 */;
+import SelectedConversationStore from "SelectedConversationStore" /* 12571 */;
 
 require = fn;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const NativeStackNavigator = fn(10891);
+const NativeStackNavigator = fn(10893);
 const Navigator = NativeStackNavigator.createNativeStackNavigator();
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/conversations/components/native/ConversationNavigator.tsx");

@@ -1,11 +1,11 @@
-// === Module 16752: RefreshEmptyState ===
+// === Module 16766: RefreshEmptyState ===
 
-// Module 16752 (RefreshEmptyState)
+// Module 16766 (RefreshEmptyState)
 import nativeDefault from "native" /* 575 */;
 import shared from "shared" /* 5405 */;
 import components_Button_Button from "components/Button/Button" /* 5940 */;
 import FastImageDefault from "FastImage" /* 6122 */;
-import LegacyText_LegacyTextDefault from "LegacyText/LegacyText" /* 8437 */;
+import LegacyText_LegacyTextDefault from "LegacyText/LegacyText" /* 8438 */;
 import noop from "module_19" /* 19 */;
 import TextStyles_mod from "TextStyles" /* 6011 */;
 

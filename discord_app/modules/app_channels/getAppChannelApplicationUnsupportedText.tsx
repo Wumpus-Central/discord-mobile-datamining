@@ -1,10 +1,10 @@
-// === Module 9413: getAppChannelApplicationUnsupportedText ===
+// === Module 9415: getAppChannelApplicationUnsupportedText ===
 
-// Module 9413 (getAppChannelApplicationUnsupportedText)
+// Module 9415 (getAppChannelApplicationUnsupportedText)
 import util from "util" /* 1114 */;
 import _modDef4597 from "module_4597" /* 4597 */;
 import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5581 */;
-import GuildEmbeddedApplicationUnsupportedReason from "GuildEmbeddedApplicationUnsupportedReason" /* 9414 */;
+import GuildEmbeddedApplicationUnsupportedReason from "GuildEmbeddedApplicationUnsupportedReason" /* 9416 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/app_channels/getAppChannelApplicationUnsupportedText.tsx");

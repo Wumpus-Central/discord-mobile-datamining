@@ -1,6 +1,6 @@
-// === Module 20744: AgeVerificationManager ===
+// === Module 20750: AgeVerificationManager ===
 
-// Module 20744 (AgeVerificationManager)
+// Module 20750 (AgeVerificationManager)
 import LoggerDefault from "Logger" /* 3 */;
 import MessageEmbedTypes from "MessageEmbedTypes" /* 1093 */;
 import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 5231 */;
@@ -8,11 +8,11 @@ import AgeVerificationUtils from "AgeVerificationUtils" /* 6053 */;
 import RegionalFeatureConfigUtils from "RegionalFeatureConfigUtils" /* 6066 */;
 import MessageActionCreatorsDefault from "MessageActionCreators" /* 6229 */;
 import ChannelMessagesDefault from "ChannelMessages" /* 6723 */;
-import ManualReviewActionCreators from "ManualReviewActionCreators" /* 8415 */;
-import SettingsDefaultFeature from "SettingsDefaultFeature" /* 8510 */;
-import AgeVerificationSystemNotificationUtils from "AgeVerificationSystemNotificationUtils" /* 13269 */;
+import ManualReviewActionCreators from "ManualReviewActionCreators" /* 8416 */;
+import SettingsDefaultFeature from "SettingsDefaultFeature" /* 8511 */;
+import AgeVerificationSystemNotificationUtils from "AgeVerificationSystemNotificationUtils" /* 13280 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ChannelSectionStore from "ChannelSectionStore" /* 8478 */;
+import ChannelSectionStore from "ChannelSectionStore" /* 8479 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import MessageStore from "MessageStore" /* 6334 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;
@@ -141,8 +141,8 @@ const prototype = function AgeVerificationManager() {
               tmp4 = type1 !== tmp3.GUILD_MEDIA;
             }
             if (!tmp4) {
-              closure_1_0(12161).preloadForumThreads(channel);
-              const obj = closure_1_0(12161);
+              closure_1_0(12172).preloadForumThreads(channel);
+              const obj = closure_1_0(12172);
             }
           })(tmp22);
           const currentSidebarChannelId = ChannelSectionStore.getCurrentSidebarChannelId(tmp22);

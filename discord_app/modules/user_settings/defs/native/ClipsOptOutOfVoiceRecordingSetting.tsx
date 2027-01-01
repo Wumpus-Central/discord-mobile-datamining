@@ -1,6 +1,6 @@
-// === Module 17635: ClipsOptOutOfVoiceRecordingSetting ===
+// === Module 17649: ClipsOptOutOfVoiceRecordingSetting ===
 
-// Module 17635 (ClipsOptOutOfVoiceRecordingSetting)
+// Module 17649 (ClipsOptOutOfVoiceRecordingSetting)
 import util from "util" /* 1114 */;
 import UserSettings from "UserSettings" /* 5226 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
@@ -56,7 +56,7 @@ let closure_4 = async function _updateClipsAllowVoiceRecording(arg0) {
     }
   }
 };
-const SettingBuilders = fn(12528);
+const SettingBuilders = fn(12539);
 const toggle = SettingBuilders.createToggle({
   useTitle() {
     const intl = util.intl;
@@ -66,7 +66,7 @@ const toggle = SettingBuilders.createToggle({
     const intl = util.intl;
     return intl.string(util.t["wW9/zQ"]);
   },
-  parent: fn(8658).MobileUserSettings.CLIPS,
+  parent: fn(8659).MobileUserSettings.CLIPS,
   useValue: fn(5226).ClipsAllowVoiceRecording.useSetting,
   onValueChange: function updateClipsAllowVoiceRecording() {
     const self = this;

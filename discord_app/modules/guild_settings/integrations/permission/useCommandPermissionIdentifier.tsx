@@ -1,6 +1,6 @@
-// === Module 21120: useCommandPermissionIdentifier ===
+// === Module 21126: useCommandPermissionIdentifier ===
 
-// Module 21120 (useCommandPermissionIdentifier)
+// Module 21126 (useCommandPermissionIdentifier)
 import useChannelName from "useChannelName" /* 6023 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;

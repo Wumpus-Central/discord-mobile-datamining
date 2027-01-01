@@ -1,6 +1,6 @@
-// === Module 17743: ? ===
+// === Module 17757: ? ===
 
-// Module 17743
+// Module 17757
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/images/native/empties/empty_quest_home-3x.png.js");

@@ -1,6 +1,6 @@
-// === Module 9636: ObscuredSurfaceContext ===
+// === Module 9638: ObscuredSurfaceContext ===
 
-// Module 9636 (ObscuredSurfaceContext)
+// Module 9638 (ObscuredSurfaceContext)
 import noop from "module_19" /* 19 */;
 
 const context = noop.createContext({ obscured: false });

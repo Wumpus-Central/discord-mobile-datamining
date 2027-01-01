@@ -1,10 +1,10 @@
-// === Module 13837: AppLauncherRoleListActionSheet ===
+// === Module 13848: AppLauncherRoleListActionSheet ===
 
-// Module 13837 (AppLauncherRoleListActionSheet)
+// Module 13848 (AppLauncherRoleListActionSheet)
 import GuildRoleMemberActionCreatorsAll from "GuildRoleMemberActionCreators" /* 7798 */;
 import getIconColorOnRoleColor from "getIconColorOnRoleColor" /* 7884 */;
-import ShieldUserIcon from "ShieldUserIcon" /* 9430 */;
-import AppLauncherOptionIconDefault from "AppLauncherOptionIcon" /* 13835 */;
+import ShieldUserIcon from "ShieldUserIcon" /* 9432 */;
+import AppLauncherOptionIconDefault from "AppLauncherOptionIcon" /* 13846 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import GuildRoleMemberCountStore from "GuildRoleMemberCountStore" /* 7797 */;

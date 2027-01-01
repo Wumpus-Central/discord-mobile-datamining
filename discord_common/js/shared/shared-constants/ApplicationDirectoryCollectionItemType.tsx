@@ -1,6 +1,6 @@
-// === Module 11241: ApplicationDirectoryCollectionItemType ===
+// === Module 11243: ApplicationDirectoryCollectionItemType ===
 
-// Module 11241 (ApplicationDirectoryCollectionItemType)
+// Module 11243 (ApplicationDirectoryCollectionItemType)
 import size from "module_2" /* 2 */;
 
 const obj = { ALL: new Set([1, 2, 3]) };

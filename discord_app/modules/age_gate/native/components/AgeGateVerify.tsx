@@ -1,6 +1,6 @@
-// === Module 20739: AgeGateVerify ===
+// === Module 20745: AgeGateVerify ===
 
-// Module 20739 (AgeGateVerify)
+// Module 20745 (AgeGateVerify)
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import components_Button_Button from "components/Button/Button" /* 5940 */;
@@ -8,7 +8,7 @@ import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 606
 import AgeGateUtils from "AgeGateUtils" /* 6069 */;
 import ButtonGroup from "ButtonGroup" /* 6258 */;
 import common_SafeAreaView from "common/SafeAreaView" /* 7791 */;
-import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8207 */;
+import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8208 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -17,7 +17,7 @@ const jsxProd = fn(21);
 const createStyles = fn(5398);
 let obj2 = { container: { padding: nativeDefault.space.PX_16, flex: 1, alignItems: "center", justifyContent: "center", gap: nativeDefault.space.PX_16 }, header: { textAlign: "center" }, body: { textAlign: "center" }, buttonWrapper: null };
 let obj3 = { padding: nativeDefault.space.PX_16, flex: 1, alignItems: "center", justifyContent: "center", gap: nativeDefault.space.PX_16 };
-obj2.buttonWrapper = { width: "100%", maxWidth: fn(12247).BUTTON_GROUP_MAX_WIDTH };
+obj2.buttonWrapper = { width: "100%", maxWidth: fn(12258).BUTTON_GROUP_MAX_WIDTH };
 let closure_5 = createStyles.createStyles(obj2);
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/age_gate/native/components/AgeGateVerify.tsx");

@@ -1,8 +1,8 @@
-// === Module 8036: releaseConjurePreviewFrame ===
+// === Module 8037: releaseConjurePreviewFrame ===
 
-// Module 8036 (releaseConjurePreviewFrame)
-import conjurePreviewSurface from "conjurePreviewSurface" /* 8009 */;
-import leaveFrame from "leaveFrame" /* 8039 */;
+// Module 8037 (releaseConjurePreviewFrame)
+import conjurePreviewSurface from "conjurePreviewSurface" /* 8010 */;
+import leaveFrame from "leaveFrame" /* 8040 */;
 import size from "module_2" /* 2 */;
 
 function cancelConjurePreviewFrameRelease(prop) {
@@ -31,36 +31,36 @@ let result = size.fileFinishedImporting("modules/conjure/preview/releaseConjureP
 export default releaseConjurePreviewFrame;
 export const CONJURE_PREVIEW_IDLE_RELEASE_MS = 30000;
 export { cancelConjurePreviewFrameRelease };
-export function acquireConjurePreviewFrameHold(label, current) {
-  value = map1.get(label);
+export function acquireConjurePreviewFrameHold(previewAppId, current) {
+  value = map1.get(previewAppId);
   if (null == value) {
     const _Set = Set;
     set = new Set();
-    const result = map1.set(label, set);
+    const result = map1.set(previewAppId, set);
     value = set;
   }
   value.add(current);
-  set.delete(label);
-  const value2 = map.get(label);
+  set.delete(previewAppId);
+  const value2 = map.get(previewAppId);
   if (null != value2) {
     const _clearTimeout = clearTimeout;
     clearTimeout(value2);
-    map.delete(label);
+    map.delete(previewAppId);
   }
 }
-export function releaseConjurePreviewFrameHold(label, c4, current) {
+export function releaseConjurePreviewFrameHold(previewAppId, c4, current) {
   let num = arg3;
   if (arg3 === undefined) {
     num = 30000;
   }
-  value = map1.get(label);
+  value = map1.get(previewAppId);
   if (null != value) {
     value.delete(current);
     if (0 === value.size) {
-      obj.delete(label);
+      obj.delete(previewAppId);
     }
   }
-  const value4 = obj.get(label);
+  const value4 = obj.get(previewAppId);
   let num3;
   if (value4 != null) {
     num3 = value4.size;
@@ -69,19 +69,19 @@ export function releaseConjurePreviewFrameHold(label, c4, current) {
     num3 = 0;
   }
   if (0 === num3) {
-    closure_0 = label;
+    closure_0 = previewAppId;
     closure_1 = c4;
     if (num === undefined) {
       num = 30000;
     }
     map1 = undefined;
-    const value5 = num.get(label);
+    const value5 = num.get(previewAppId);
     if (null != value5) {
       const _clearTimeout = clearTimeout;
       clearTimeout(value5);
-      obj3.delete(label);
+      obj3.delete(previewAppId);
     }
-    const value6 = obj.get(label);
+    const value6 = obj.get(previewAppId);
     let num4;
     if (value6 != null) {
       num4 = value6.size;
@@ -93,7 +93,7 @@ export function releaseConjurePreviewFrameHold(label, c4, current) {
       const _Date = Date;
       map1 = Date.now() + num;
       const _setTimeout = setTimeout;
-      const result = obj3.set(label, setTimeout(() => {
+      const result = obj3.set(previewAppId, setTimeout(() => {
         closure_2_2.delete(closure_1_0);
         let value = closure_2_3.get(closure_1_0);
         let num;
@@ -261,7 +261,7 @@ export function releaseConjurePreviewFrameHold(label, c4, current) {
                                               let _Date3 = Date;
                                               closure_3 = Date.now() + num3;
                                               let _setTimeout2 = setTimeout;
-                                              let result = closure_2_2.set(closure_1_0, setTimeout(/* F96325 */ function() { ... }, num3));
+                                              let result = closure_2_2.set(closure_1_0, setTimeout(/* F96389 */ function() { ... }, num3));
                                             }
                                           }
                                         }
@@ -291,7 +291,7 @@ export function releaseConjurePreviewFrameHold(label, c4, current) {
                                             let _Date2 = Date;
                                             closure_3 = Date.now() + num5;
                                             let _setTimeout = setTimeout;
-                                            let result1 = closure_2_2.set(closure_1_0, setTimeout(/* F96325 */ function() { ... }, num5));
+                                            let result1 = closure_2_2.set(closure_1_0, setTimeout(/* F96389 */ function() { ... }, num5));
                                           }
                                         } else {
                                           closure_2_6(closure_1_0);
@@ -370,7 +370,7 @@ export function releaseConjurePreviewFrameHold(label, c4, current) {
                                             let _Date3 = Date;
                                             closure_3 = Date.now() + num3;
                                             let _setTimeout2 = setTimeout;
-                                            let result = closure_2_2.set(closure_1_0, setTimeout(/* F96325 */ function() { ... }, num3));
+                                            let result = closure_2_2.set(closure_1_0, setTimeout(/* F96389 */ function() { ... }, num3));
                                           }
                                         }
                                       }
@@ -400,7 +400,7 @@ export function releaseConjurePreviewFrameHold(label, c4, current) {
                                           let _Date2 = Date;
                                           closure_3 = Date.now() + num5;
                                           let _setTimeout = setTimeout;
-                                          let result1 = closure_2_2.set(closure_1_0, setTimeout(/* F96325 */ function() { ... }, num5));
+                                          let result1 = closure_2_2.set(closure_1_0, setTimeout(/* F96389 */ function() { ... }, num5));
                                         }
                                       } else {
                                         closure_2_6(closure_1_0);
@@ -528,7 +528,7 @@ export function releaseConjurePreviewFrameHold(label, c4, current) {
                                             let _Date3 = Date;
                                             closure_3 = Date.now() + num3;
                                             let _setTimeout2 = setTimeout;
-                                            let result = closure_2_2.set(closure_1_0, setTimeout(/* F96325 */ function() { ... }, num3));
+                                            let result = closure_2_2.set(closure_1_0, setTimeout(/* F96389 */ function() { ... }, num3));
                                           }
                                         }
                                       }
@@ -558,7 +558,7 @@ export function releaseConjurePreviewFrameHold(label, c4, current) {
                                           let _Date2 = Date;
                                           closure_3 = Date.now() + num5;
                                           let _setTimeout = setTimeout;
-                                          let result1 = closure_2_2.set(closure_1_0, setTimeout(/* F96325 */ function() { ... }, num5));
+                                          let result1 = closure_2_2.set(closure_1_0, setTimeout(/* F96389 */ function() { ... }, num5));
                                         }
                                       } else {
                                         closure_2_6(closure_1_0);
@@ -637,7 +637,7 @@ export function releaseConjurePreviewFrameHold(label, c4, current) {
                                           let _Date3 = Date;
                                           closure_3 = Date.now() + num3;
                                           let _setTimeout2 = setTimeout;
-                                          let result = closure_2_2.set(closure_1_0, setTimeout(/* F96325 */ function() { ... }, num3));
+                                          let result = closure_2_2.set(closure_1_0, setTimeout(/* F96389 */ function() { ... }, num3));
                                         }
                                       }
                                     }
@@ -667,7 +667,7 @@ export function releaseConjurePreviewFrameHold(label, c4, current) {
                                         let _Date2 = Date;
                                         closure_3 = Date.now() + num5;
                                         let _setTimeout = setTimeout;
-                                        let result1 = closure_2_2.set(closure_1_0, setTimeout(/* F96325 */ function() { ... }, num5));
+                                        let result1 = closure_2_2.set(closure_1_0, setTimeout(/* F96389 */ function() { ... }, num5));
                                       }
                                     } else {
                                       closure_2_6(closure_1_0);
@@ -844,7 +844,7 @@ export function releaseConjurePreviewFrameHold(label, c4, current) {
                                             let _Date3 = Date;
                                             closure_3 = Date.now() + num3;
                                             let _setTimeout2 = setTimeout;
-                                            let result = closure_2_2.set(closure_1_0, setTimeout(/* F96325 */ function() { ... }, num3));
+                                            let result = closure_2_2.set(closure_1_0, setTimeout(/* F96389 */ function() { ... }, num3));
                                           }
                                         }
                                       }
@@ -874,7 +874,7 @@ export function releaseConjurePreviewFrameHold(label, c4, current) {
                                           let _Date2 = Date;
                                           closure_3 = Date.now() + num5;
                                           let _setTimeout = setTimeout;
-                                          let result1 = closure_2_2.set(closure_1_0, setTimeout(/* F96325 */ function() { ... }, num5));
+                                          let result1 = closure_2_2.set(closure_1_0, setTimeout(/* F96389 */ function() { ... }, num5));
                                         }
                                       } else {
                                         closure_2_6(closure_1_0);
@@ -953,7 +953,7 @@ export function releaseConjurePreviewFrameHold(label, c4, current) {
                                           let _Date3 = Date;
                                           closure_3 = Date.now() + num3;
                                           let _setTimeout2 = setTimeout;
-                                          let result = closure_2_2.set(closure_1_0, setTimeout(/* F96325 */ function() { ... }, num3));
+                                          let result = closure_2_2.set(closure_1_0, setTimeout(/* F96389 */ function() { ... }, num3));
                                         }
                                       }
                                     }
@@ -983,7 +983,7 @@ export function releaseConjurePreviewFrameHold(label, c4, current) {
                                         let _Date2 = Date;
                                         closure_3 = Date.now() + num5;
                                         let _setTimeout = setTimeout;
-                                        let result1 = closure_2_2.set(closure_1_0, setTimeout(/* F96325 */ function() { ... }, num5));
+                                        let result1 = closure_2_2.set(closure_1_0, setTimeout(/* F96389 */ function() { ... }, num5));
                                       }
                                     } else {
                                       closure_2_6(closure_1_0);
@@ -1111,7 +1111,7 @@ export function releaseConjurePreviewFrameHold(label, c4, current) {
                                           let _Date3 = Date;
                                           closure_3 = Date.now() + num3;
                                           let _setTimeout2 = setTimeout;
-                                          let result = closure_2_2.set(closure_1_0, setTimeout(/* F96325 */ function() { ... }, num3));
+                                          let result = closure_2_2.set(closure_1_0, setTimeout(/* F96389 */ function() { ... }, num3));
                                         }
                                       }
                                     }
@@ -1141,7 +1141,7 @@ export function releaseConjurePreviewFrameHold(label, c4, current) {
                                         let _Date2 = Date;
                                         closure_3 = Date.now() + num5;
                                         let _setTimeout = setTimeout;
-                                        let result1 = closure_2_2.set(closure_1_0, setTimeout(/* F96325 */ function() { ... }, num5));
+                                        let result1 = closure_2_2.set(closure_1_0, setTimeout(/* F96389 */ function() { ... }, num5));
                                       }
                                     } else {
                                       closure_2_6(closure_1_0);
@@ -1220,7 +1220,7 @@ export function releaseConjurePreviewFrameHold(label, c4, current) {
                                         let _Date3 = Date;
                                         closure_3 = Date.now() + num3;
                                         let _setTimeout2 = setTimeout;
-                                        let result = closure_2_2.set(closure_1_0, setTimeout(/* F96325 */ function() { ... }, num3));
+                                        let result = closure_2_2.set(closure_1_0, setTimeout(/* F96389 */ function() { ... }, num3));
                                       }
                                     }
                                   }
@@ -1250,7 +1250,7 @@ export function releaseConjurePreviewFrameHold(label, c4, current) {
                                       let _Date2 = Date;
                                       closure_3 = Date.now() + num5;
                                       let _setTimeout = setTimeout;
-                                      let result1 = closure_2_2.set(closure_1_0, setTimeout(/* F96325 */ function() { ... }, num5));
+                                      let result1 = closure_2_2.set(closure_1_0, setTimeout(/* F96389 */ function() { ... }, num5));
                                     }
                                   } else {
                                     closure_2_6(closure_1_0);
@@ -1476,7 +1476,7 @@ export function scheduleConjurePreviewFrameRelease(arg0, arg1) {
                                             let _Date3 = Date;
                                             closure_3 = Date.now() + num3;
                                             let _setTimeout2 = setTimeout;
-                                            let result = closure_2_2.set(closure_1_0, setTimeout(/* F96325 */ function() { ... }, num3));
+                                            let result = closure_2_2.set(closure_1_0, setTimeout(/* F96389 */ function() { ... }, num3));
                                           }
                                         }
                                       }
@@ -1506,7 +1506,7 @@ export function scheduleConjurePreviewFrameRelease(arg0, arg1) {
                                           let _Date2 = Date;
                                           closure_3 = Date.now() + num5;
                                           let _setTimeout = setTimeout;
-                                          let result1 = closure_2_2.set(closure_1_0, setTimeout(/* F96325 */ function() { ... }, num5));
+                                          let result1 = closure_2_2.set(closure_1_0, setTimeout(/* F96389 */ function() { ... }, num5));
                                         }
                                       } else {
                                         closure_2_6(closure_1_0);
@@ -1585,7 +1585,7 @@ export function scheduleConjurePreviewFrameRelease(arg0, arg1) {
                                           let _Date3 = Date;
                                           closure_3 = Date.now() + num3;
                                           let _setTimeout2 = setTimeout;
-                                          let result = closure_2_2.set(closure_1_0, setTimeout(/* F96325 */ function() { ... }, num3));
+                                          let result = closure_2_2.set(closure_1_0, setTimeout(/* F96389 */ function() { ... }, num3));
                                         }
                                       }
                                     }
@@ -1615,7 +1615,7 @@ export function scheduleConjurePreviewFrameRelease(arg0, arg1) {
                                         let _Date2 = Date;
                                         closure_3 = Date.now() + num5;
                                         let _setTimeout = setTimeout;
-                                        let result1 = closure_2_2.set(closure_1_0, setTimeout(/* F96325 */ function() { ... }, num5));
+                                        let result1 = closure_2_2.set(closure_1_0, setTimeout(/* F96389 */ function() { ... }, num5));
                                       }
                                     } else {
                                       closure_2_6(closure_1_0);
@@ -1743,7 +1743,7 @@ export function scheduleConjurePreviewFrameRelease(arg0, arg1) {
                                           let _Date3 = Date;
                                           closure_3 = Date.now() + num3;
                                           let _setTimeout2 = setTimeout;
-                                          let result = closure_2_2.set(closure_1_0, setTimeout(/* F96325 */ function() { ... }, num3));
+                                          let result = closure_2_2.set(closure_1_0, setTimeout(/* F96389 */ function() { ... }, num3));
                                         }
                                       }
                                     }
@@ -1773,7 +1773,7 @@ export function scheduleConjurePreviewFrameRelease(arg0, arg1) {
                                         let _Date2 = Date;
                                         closure_3 = Date.now() + num5;
                                         let _setTimeout = setTimeout;
-                                        let result1 = closure_2_2.set(closure_1_0, setTimeout(/* F96325 */ function() { ... }, num5));
+                                        let result1 = closure_2_2.set(closure_1_0, setTimeout(/* F96389 */ function() { ... }, num5));
                                       }
                                     } else {
                                       closure_2_6(closure_1_0);
@@ -1852,7 +1852,7 @@ export function scheduleConjurePreviewFrameRelease(arg0, arg1) {
                                         let _Date3 = Date;
                                         closure_3 = Date.now() + num3;
                                         let _setTimeout2 = setTimeout;
-                                        let result = closure_2_2.set(closure_1_0, setTimeout(/* F96325 */ function() { ... }, num3));
+                                        let result = closure_2_2.set(closure_1_0, setTimeout(/* F96389 */ function() { ... }, num3));
                                       }
                                     }
                                   }
@@ -1882,7 +1882,7 @@ export function scheduleConjurePreviewFrameRelease(arg0, arg1) {
                                       let _Date2 = Date;
                                       closure_3 = Date.now() + num5;
                                       let _setTimeout = setTimeout;
-                                      let result1 = closure_2_2.set(closure_1_0, setTimeout(/* F96325 */ function() { ... }, num5));
+                                      let result1 = closure_2_2.set(closure_1_0, setTimeout(/* F96389 */ function() { ... }, num5));
                                     }
                                   } else {
                                     closure_2_6(closure_1_0);
@@ -2059,7 +2059,7 @@ export function scheduleConjurePreviewFrameRelease(arg0, arg1) {
                                           let _Date3 = Date;
                                           closure_3 = Date.now() + num3;
                                           let _setTimeout2 = setTimeout;
-                                          let result = closure_2_2.set(closure_1_0, setTimeout(/* F96325 */ function() { ... }, num3));
+                                          let result = closure_2_2.set(closure_1_0, setTimeout(/* F96389 */ function() { ... }, num3));
                                         }
                                       }
                                     }
@@ -2089,7 +2089,7 @@ export function scheduleConjurePreviewFrameRelease(arg0, arg1) {
                                         let _Date2 = Date;
                                         closure_3 = Date.now() + num5;
                                         let _setTimeout = setTimeout;
-                                        let result1 = closure_2_2.set(closure_1_0, setTimeout(/* F96325 */ function() { ... }, num5));
+                                        let result1 = closure_2_2.set(closure_1_0, setTimeout(/* F96389 */ function() { ... }, num5));
                                       }
                                     } else {
                                       closure_2_6(closure_1_0);
@@ -2168,7 +2168,7 @@ export function scheduleConjurePreviewFrameRelease(arg0, arg1) {
                                         let _Date3 = Date;
                                         closure_3 = Date.now() + num3;
                                         let _setTimeout2 = setTimeout;
-                                        let result = closure_2_2.set(closure_1_0, setTimeout(/* F96325 */ function() { ... }, num3));
+                                        let result = closure_2_2.set(closure_1_0, setTimeout(/* F96389 */ function() { ... }, num3));
                                       }
                                     }
                                   }
@@ -2198,7 +2198,7 @@ export function scheduleConjurePreviewFrameRelease(arg0, arg1) {
                                       let _Date2 = Date;
                                       closure_3 = Date.now() + num5;
                                       let _setTimeout = setTimeout;
-                                      let result1 = closure_2_2.set(closure_1_0, setTimeout(/* F96325 */ function() { ... }, num5));
+                                      let result1 = closure_2_2.set(closure_1_0, setTimeout(/* F96389 */ function() { ... }, num5));
                                     }
                                   } else {
                                     closure_2_6(closure_1_0);
@@ -2326,7 +2326,7 @@ export function scheduleConjurePreviewFrameRelease(arg0, arg1) {
                                         let _Date3 = Date;
                                         closure_3 = Date.now() + num3;
                                         let _setTimeout2 = setTimeout;
-                                        let result = closure_2_2.set(closure_1_0, setTimeout(/* F96325 */ function() { ... }, num3));
+                                        let result = closure_2_2.set(closure_1_0, setTimeout(/* F96389 */ function() { ... }, num3));
                                       }
                                     }
                                   }
@@ -2356,7 +2356,7 @@ export function scheduleConjurePreviewFrameRelease(arg0, arg1) {
                                       let _Date2 = Date;
                                       closure_3 = Date.now() + num5;
                                       let _setTimeout = setTimeout;
-                                      let result1 = closure_2_2.set(closure_1_0, setTimeout(/* F96325 */ function() { ... }, num5));
+                                      let result1 = closure_2_2.set(closure_1_0, setTimeout(/* F96389 */ function() { ... }, num5));
                                     }
                                   } else {
                                     closure_2_6(closure_1_0);
@@ -2435,7 +2435,7 @@ export function scheduleConjurePreviewFrameRelease(arg0, arg1) {
                                       let _Date3 = Date;
                                       closure_3 = Date.now() + num3;
                                       let _setTimeout2 = setTimeout;
-                                      let result = closure_2_2.set(closure_1_0, setTimeout(/* F96325 */ function() { ... }, num3));
+                                      let result = closure_2_2.set(closure_1_0, setTimeout(/* F96389 */ function() { ... }, num3));
                                     }
                                   }
                                 }
@@ -2465,7 +2465,7 @@ export function scheduleConjurePreviewFrameRelease(arg0, arg1) {
                                     let _Date2 = Date;
                                     closure_3 = Date.now() + num5;
                                     let _setTimeout = setTimeout;
-                                    let result1 = closure_2_2.set(closure_1_0, setTimeout(/* F96325 */ function() { ... }, num5));
+                                    let result1 = closure_2_2.set(closure_1_0, setTimeout(/* F96389 */ function() { ... }, num5));
                                   }
                                 } else {
                                   closure_2_6(closure_1_0);

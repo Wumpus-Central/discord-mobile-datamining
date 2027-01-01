@@ -1,6 +1,6 @@
-// === Module 8488: ThreadNotificationSettingsToast ===
+// === Module 8489: ThreadNotificationSettingsToast ===
 
-// Module 8488 (ThreadNotificationSettingsToast)
+// Module 8489 (ThreadNotificationSettingsToast)
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 6117 */;
 import size from "module_2" /* 2 */;
 

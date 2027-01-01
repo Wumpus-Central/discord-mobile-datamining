@@ -1,6 +1,6 @@
-// === Module 9607: distributorStoreUrls ===
+// === Module 9609: distributorStoreUrls ===
 
-// Module 9607 (distributorStoreUrls)
+// Module 9609 (distributorStoreUrls)
 import size from "module_2" /* 2 */;
 
 const discord7937464 = "discord7937464";

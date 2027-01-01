@@ -1,6 +1,6 @@
-// === Module 12659: CustomizeCommunity ===
+// === Module 12670: CustomizeCommunity ===
 
-// Module 12659 (CustomizeCommunity)
+// Module 12670 (CustomizeCommunity)
 import nativeDefault from "native" /* 575 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;
 import _modDef1662 from "module_1662" /* 1662 */;
@@ -15,7 +15,7 @@ import EmojiDefault from "Emoji" /* 7799 */;
 import _modDef7831 from "module_7831" /* 7831 */;
 import ConnectionCardDefault from "ConnectionCard" /* 7833 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7862 */;
-import useBatchUpdateSelectOptionDefault from "useBatchUpdateSelectOption" /* 12663 */;
+import useBatchUpdateSelectOptionDefault from "useBatchUpdateSelectOption" /* 12674 */;
 import noop from "module_19" /* 19 */;
 import EmojiStore from "EmojiStore" /* 6284 */;
 import GuildStore from "GuildStore" /* 5262 */;
@@ -37,7 +37,7 @@ function EmptyCustomizeCommunity(setTab) {
   const obj3 = { style: tmp.emptyContainer, children: null };
   const obj4 = { style: tmp.emptyContainerImage, source: null };
   const obj2 = setTab(504);
-  obj4.source = tmp4(isThemeDarkResult ? 12660 : 12661);
+  obj4.source = tmp4(isThemeDarkResult ? 12671 : 12672);
   const items1 = [closure_15(FastImageDefault, obj4), , ];
   const obj5 = { style: tmp.emptyContainerHeader, children: null };
   const intl = tmp2(1114).intl;
@@ -278,7 +278,7 @@ function DropdownPrompt(guildId) {
   CustomizeCommunityTsx1.__workletHash = 9001393483162;
   CustomizeCommunityTsx1.__initData = tmp6;
   const animatedStyle = require("module_1662").useAnimatedStyle(CustomizeCommunityTsx1);
-  handleSelectOption = tmp4(12663)(guildId).handleSelectOption;
+  handleSelectOption = tmp4(12674)(guildId).handleSelectOption;
   const items3 = [guildId, _prompt, handleSelectOption, stateFromStoresArray.length];
   const callback = handleSelectOption.useCallback(() => {
     ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(7804, dependencyMap.paths), "DropdownOptions", {
@@ -500,7 +500,7 @@ export default function CustomizeCommunity(guildId) {
     }
     return prop;
   });
-  const tmp7 = stateFromStores(12662)(guildId);
+  const tmp7 = stateFromStores(12673)(guildId);
   ({ newOnboardingPrompts, onboardingPromptsWithNewAnswers, onboardingPrompts } = tmp7);
   const items2 = [guildId, stateFromStores, stateFromStores1];
   ({ onboardingPromptsRaw, newAnswersCount } = tmp7);

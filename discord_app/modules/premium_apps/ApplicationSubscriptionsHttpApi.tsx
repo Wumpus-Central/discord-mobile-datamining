@@ -1,6 +1,6 @@
-// === Module 11247: ApplicationSubscriptionsHttpApi ===
+// === Module 11249: ApplicationSubscriptionsHttpApi ===
 
-// Module 11247 (ApplicationSubscriptionsHttpApi)
+// Module 11249 (ApplicationSubscriptionsHttpApi)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import APIErrorDefault from "APIError" /* 6080 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;

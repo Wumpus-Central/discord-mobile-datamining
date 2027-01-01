@@ -1,6 +1,6 @@
-// === Module 15466: CollectiblesEditUserProfileListItems ===
+// === Module 15480: CollectiblesEditUserProfileListItems ===
 
-// Module 15466 (CollectiblesEditUserProfileListItems)
+// Module 15480 (CollectiblesEditUserProfileListItems)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
@@ -11,11 +11,11 @@ import HapticUtils from "HapticUtils" /* 5837 */;
 import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5838 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import Pressables from "Pressables" /* 7032 */;
-import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8521 */;
-import CollectiblesUtils from "CollectiblesUtils" /* 8534 */;
-import _modDef8917 from "module_8917" /* 8917 */;
-import useCollectiblesDataDefault from "useCollectiblesData" /* 8919 */;
-import CollectiblesBadges from "CollectiblesBadges" /* 8953 */;
+import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8522 */;
+import CollectiblesUtils from "CollectiblesUtils" /* 8535 */;
+import _modDef8918 from "module_8918" /* 8918 */;
+import useCollectiblesDataDefault from "useCollectiblesData" /* 8920 */;
+import CollectiblesBadges from "CollectiblesBadges" /* 8954 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1392 */;
 
@@ -79,7 +79,7 @@ export function EditCollectiblesListItemNone(asDefault) {
   const tmp = closure_9();
   const obj = { style: tmp.optionCell };
   const merged = Object.assign(asDefault);
-  items = [metroImportDefault(native.Icon, { source: _modDef8917, size: native.IconSizes.LARGE }), ];
+  items = [metroImportDefault(native.Icon, { source: _modDef8918, size: native.IconSizes.LARGE }), ];
   const obj3 = { variant: "body-sm/medium", color: "mobile-text-heading-primary", style: tmp.optionCellText, children: null };
   const intl = util.intl;
   const string = intl.string;
@@ -111,12 +111,12 @@ export function EditCollectiblesListItemShop(analyticsSource) {
     }, items)
   };
   const merged1 = Object.assign(merged);
-  const items1 = [closure_7(analyticsSource(1189).Icon, { source: analyticsLocations(15467), size: analyticsSource(1189).IconSizes.LARGE }), , ];
+  const items1 = [closure_7(analyticsSource(1189).Icon, { source: analyticsLocations(15481), size: analyticsSource(1189).IconSizes.LARGE }), , ];
   const obj3 = { variant: "body-sm/medium", color: "mobile-text-heading-primary", style: tmp2.optionCellText, children: null };
   const intl = analyticsSource(1114).intl;
   obj3.children = intl.string(analyticsSource(1114).t.pWG4ze);
   items1[1] = closure_7(analyticsSource(5926).Text, obj3);
-  items1[2] = closure_7(analyticsSource(8953).NewBadge, { style: tmp2.newIcon });
+  items1[2] = closure_7(analyticsSource(8954).NewBadge, { style: tmp2.newIcon });
   obj.children = items1;
   return closure_8(EditCollectibleListItem, obj);
 }

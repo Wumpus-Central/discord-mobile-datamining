@@ -1,6 +1,6 @@
-// === Module 19413: useVoicePanelDockMicLive ===
+// === Module 19427: useVoicePanelDockMicLive ===
 
-// Module 19413 (useVoicePanelDockMicLive)
+// Module 19427 (useVoicePanelDockMicLive)
 import timing_timing from "timing/timing" /* 5952 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;

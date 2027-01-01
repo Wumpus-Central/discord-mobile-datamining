@@ -1,12 +1,12 @@
-// === Module 19048: NewMemberActionsProgress ===
+// === Module 19062: NewMemberActionsProgress ===
 
-// Module 19048 (NewMemberActionsProgress)
+// Module 19062 (NewMemberActionsProgress)
 import nativeDefault from "native" /* 575 */;
 import LinearGradientDefault from "LinearGradient" /* 5953 */;
 import noop from "module_19" /* 19 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
 import GuildOnboardingHomeSettingsStore from "GuildOnboardingHomeSettingsStore" /* 7939 */;
-import GuildOnboardingMemberActionStore from "GuildOnboardingMemberActionStore" /* 8468 */;
+import GuildOnboardingMemberActionStore from "GuildOnboardingMemberActionStore" /* 8469 */;
 
 const require = fn;
 function ProgressBar(percent) {

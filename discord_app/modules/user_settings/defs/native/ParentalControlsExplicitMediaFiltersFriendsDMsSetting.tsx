@@ -1,20 +1,20 @@
-// === Module 18727: ParentalControlsExplicitMediaFiltersFriendsDMsSetting ===
+// === Module 18741: ParentalControlsExplicitMediaFiltersFriendsDMsSetting ===
 
-// Module 18727 (ParentalControlsExplicitMediaFiltersFriendsDMsSetting)
+// Module 18741 (ParentalControlsExplicitMediaFiltersFriendsDMsSetting)
 import util from "util" /* 1114 */;
-import ExplicitMediaRedactionUtils from "ExplicitMediaRedactionUtils" /* 8851 */;
-import useParentalControlSettings from "useParentalControlSettings" /* 17473 */;
-import FamilyCenterControlledSettingsUtils from "FamilyCenterControlledSettingsUtils" /* 17477 */;
-import FamilyCenterStore from "FamilyCenterStore" /* 8516 */;
+import ExplicitMediaRedactionUtils from "ExplicitMediaRedactionUtils" /* 8852 */;
+import useParentalControlSettings from "useParentalControlSettings" /* 17487 */;
+import FamilyCenterControlledSettingsUtils from "FamilyCenterControlledSettingsUtils" /* 17491 */;
+import FamilyCenterStore from "FamilyCenterStore" /* 8517 */;
 
 require = fn;
-const SettingBuilders = fn(12528);
+const SettingBuilders = fn(12539);
 const pressable = SettingBuilders.createPressable({
   useTitle: function getTitle() {
     const intl = util.intl;
     return intl.string(util.t["+uI23H"]);
   },
-  parent: fn(8658).MobileUserSettings.PARENTAL_CONTROLS_SENSITIVE_CONTENT_FILTERS,
+  parent: fn(8659).MobileUserSettings.PARENTAL_CONTROLS_SENSITIVE_CONTENT_FILTERS,
   useTrailing: function useObscuredContentFriendsDmSettingValue() {
     const parentalControlledExplicitContentSettings = useParentalControlSettings.useParentalControlledExplicitContentSettings();
     let prop;
@@ -32,7 +32,7 @@ const pressable = SettingBuilders.createPressable({
     const selectedTeenId = FamilyCenterStore.getSelectedTeenId();
     if (null != selectedTeenId) {
       const intl = selectedTeenId(1114).intl;
-      const obj = selectedTeenId(17477);
+      const obj = selectedTeenId(17491);
       const stringResult = intl.string(selectedTeenId(1114).t.GYpoAq);
       const obj3 = { title: stringResult, subtitle: null, handlePress: null, currentValue: null, excluded: null };
       const intl2 = selectedTeenId(1114).intl;
@@ -43,8 +43,8 @@ const pressable = SettingBuilders.createPressable({
       obj3.currentValue = obj.getExplicitContentSettingOrDefault(selectedTeenId).explicitContentFriendDm;
       items = [selectedTeenId(1198).ExplicitContentRedaction.SHOW];
       obj3.excluded = items;
-      const result = selectedTeenId(17483).handleSensitiveMediaFilterPress(obj3);
-      const obj2 = selectedTeenId(17483);
+      const result = selectedTeenId(17497).handleSensitiveMediaFilterPress(obj3);
+      const obj2 = selectedTeenId(17497);
     }
   },
   unsearchable: true

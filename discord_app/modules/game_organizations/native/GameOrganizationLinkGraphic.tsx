@@ -1,6 +1,6 @@
-// === Module 13035: GameOrganizationLinkGraphic ===
+// === Module 13046: GameOrganizationLinkGraphic ===
 
-// Module 13035 (GameOrganizationLinkGraphic)
+// Module 13046 (GameOrganizationLinkGraphic)
 import nativeDefault from "native" /* 575 */;
 import Stack_Stack from "Stack/Stack" /* 5925 */;
 import noop from "module_19" /* 19 */;

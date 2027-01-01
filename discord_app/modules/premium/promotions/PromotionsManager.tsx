@@ -1,11 +1,11 @@
-// === Module 20903: PromotionsManager ===
+// === Module 20909: PromotionsManager ===
 
-// Module 20903 (PromotionsManager)
+// Module 20909 (PromotionsManager)
 import EntitlementTypes from "EntitlementTypes" /* 2182 */;
-import PromotionsActionCreators from "PromotionsActionCreators" /* 9893 */;
+import PromotionsActionCreators from "PromotionsActionCreators" /* 9895 */;
 import LocaleStore from "LocaleStore" /* 2199 */;
 import SubscriptionStore from "SubscriptionStore" /* 2188 */;
-import PromotionsStore from "PromotionsStore" /* 9829 */;
+import PromotionsStore from "PromotionsStore" /* 9831 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7786 */;
 
 require = fn;

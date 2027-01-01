@@ -1,6 +1,6 @@
-// === Module 9054: FramePreviewOverrideFrame ===
+// === Module 9055: FramePreviewOverrideFrame ===
 
-// Module 9054 (FramePreviewOverrideFrame)
+// Module 9055 (FramePreviewOverrideFrame)
 import FastImageDefault from "FastImage" /* 6122 */;
 import noop from "module_19" /* 19 */;
 
@@ -107,7 +107,7 @@ function OverrideProfileFrameLayer(layer) {
 }
 get_ActivityIndicator = fn(17);
 ({ View: c3, StyleSheet } = get_ActivityIndicator);
-const ProfileFrameConstants = fn(9052);
+const ProfileFrameConstants = fn(9053);
 ({ PROFILE_FRAME_RESPONSIVE_RAIL_MIN_ASPECT_RATIO: closure_4, PROFILE_FRAME_Z_INDEX: hasOwnProperty } = ProfileFrameConstants);
 const UserProfileThemeTypes = fn(7888).UserProfileThemeTypes;
 let jsx = fn(21).jsx;

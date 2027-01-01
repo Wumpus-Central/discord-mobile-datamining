@@ -1,7 +1,7 @@
-// === Module 20822: ForumManager ===
+// === Module 20828: ForumManager ===
 
-// Module 20822 (ForumManager)
-import ForumPostDataLoader from "ForumPostDataLoader" /* 12161 */;
+// Module 20828 (ForumManager)
+import ForumPostDataLoader from "ForumPostDataLoader" /* 12172 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7786 */;
 

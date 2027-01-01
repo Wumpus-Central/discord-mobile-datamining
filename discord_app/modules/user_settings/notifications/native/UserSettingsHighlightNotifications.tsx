@@ -1,6 +1,6 @@
-// === Module 18245: UserSettingsHighlightNotifications ===
+// === Module 18259: UserSettingsHighlightNotifications ===
 
-// Module 18245 (UserSettingsHighlightNotifications)
+// Module 18259 (UserSettingsHighlightNotifications)
 import GuildIconDefault from "GuildIcon" /* 6874 */;
 import NotificationSettingsUtils from "NotificationSettingsUtils" /* 7782 */;
 import NotificationSettingsModalActionCreatorsDefault from "NotificationSettingsModalActionCreators" /* 7787 */;
@@ -52,7 +52,7 @@ export default function UserSettingsHighlightNotifications() {
   let tmp4 = null;
   if (0 !== stateFromStoresArray.length) {
     const obj2 = { children: tmp3 };
-    tmp4 = jsx(stateFromStoresArray(8420).Form, { children: tmp3 });
+    tmp4 = jsx(stateFromStoresArray(8421).Form, { children: tmp3 });
   }
   return tmp4;
 };

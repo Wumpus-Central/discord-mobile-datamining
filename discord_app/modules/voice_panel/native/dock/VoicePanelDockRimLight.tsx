@@ -1,8 +1,8 @@
-// === Module 14046: VoicePanelDockRimLight ===
+// === Module 14059: VoicePanelDockRimLight ===
 
-// Module 14046 (VoicePanelDockRimLight)
-import useVoicePanelDockLevelProps from "useVoicePanelDockLevelProps" /* 14047 */;
-import LiveVoiceLevelViewDefault from "LiveVoiceLevelView" /* 14051 */;
+// Module 14059 (VoicePanelDockRimLight)
+import useVoicePanelDockLevelProps from "useVoicePanelDockLevelProps" /* 14060 */;
+import LiveVoiceLevelViewDefault from "LiveVoiceLevelView" /* 14064 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

@@ -1,6 +1,6 @@
-// === Module 14038: FormatMenuNuxCoachmark ===
+// === Module 14051: FormatMenuNuxCoachmark ===
 
-// Module 14038 (FormatMenuNuxCoachmark)
+// Module 14051 (FormatMenuNuxCoachmark)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import useKeyboardIsOpenDefault from "useKeyboardIsOpen" /* 7160 */;
@@ -9,7 +9,7 @@ import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
 
-const useChatInputKeyboardOffsetDefault = tmp5(14039);
+const useChatInputKeyboardOffsetDefault = tmp5(14052);
 require = fn;
 const View = fn(17).View;
 const ContentDismissActionType = fn(5245).ContentDismissActionType;
@@ -61,7 +61,7 @@ export default function FormatMenuNuxCoachmark() {
       return obj;
     }, items1);
     const ref = coachmark.useRef(null);
-    coachmark = tmp2(12119).useCoachmark(ref, memo);
+    coachmark = tmp2(12130).useCoachmark(ref, memo);
     const items2 = [coachmark];
     const obj2 = {
       style: tmp.anchor,

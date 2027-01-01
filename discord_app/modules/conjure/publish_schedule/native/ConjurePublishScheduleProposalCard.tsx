@@ -1,13 +1,13 @@
-// === Module 19895: ConjurePublishScheduleProposalCard ===
+// === Module 19904: ConjurePublishScheduleProposalCard ===
 
-// Module 19895 (ConjurePublishScheduleProposalCard)
+// Module 19904 (ConjurePublishScheduleProposalCard)
 import util from "util" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import Stack_Stack from "Stack/Stack" /* 5925 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import components_Button_Button from "components/Button/Button" /* 5940 */;
-import ConjureNativeCardSurfaceDefault from "ConjureNativeCardSurface" /* 11186 */;
-import useConjurePublishScheduleProposalDefault from "useConjurePublishScheduleProposal" /* 19896 */;
+import ConjureNativeCardSurfaceDefault from "ConjureNativeCardSurface" /* 11188 */;
+import useConjurePublishScheduleProposalDefault from "useConjurePublishScheduleProposal" /* 19905 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

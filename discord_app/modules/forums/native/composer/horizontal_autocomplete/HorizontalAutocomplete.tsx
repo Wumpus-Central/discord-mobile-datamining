@@ -1,6 +1,6 @@
-// === Module 12087: HorizontalAutocomplete ===
+// === Module 12098: HorizontalAutocomplete ===
 
-// Module 12087 (HorizontalAutocomplete)
+// Module 12098 (HorizontalAutocomplete)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
@@ -12,7 +12,7 @@ import timing_timing from "timing/timing" /* 5952 */;
 import FastImageDefault from "FastImage" /* 6122 */;
 import RoleIconUtils from "RoleIconUtils" /* 7868 */;
 import RoleIconDefault from "RoleIcon" /* 7886 */;
-import _modDef8874 from "module_8874" /* 8874 */;
+import _modDef8875 from "module_8875" /* 8875 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 import GuildRoleStore from "GuildRoleStore" /* 5305 */;
@@ -136,7 +136,7 @@ export default {
     channel(504);
     [][0] = channel;
     if (channel.type === constants.GUILD_CATEGORY) {
-      let channelIconWithGuild = _modDef8874;
+      let channelIconWithGuild = _modDef8875;
     } else {
       channelIconWithGuild = tmp2(6921).getChannelIconWithGuild(channel, tmp5);
       const tmp2Result = tmp2(6921);

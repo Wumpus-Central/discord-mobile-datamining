@@ -1,9 +1,9 @@
-// === Module 18486: DevToolsPerformanceTestingScreen ===
+// === Module 18500: DevToolsPerformanceTestingScreen ===
 
-// Module 18486 (DevToolsPerformanceTestingScreen)
+// Module 18500 (DevToolsPerformanceTestingScreen)
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
-import DevToolsNavigator from "DevToolsNavigator" /* 17144 */;
+import DevToolsNavigator from "DevToolsNavigator" /* 17158 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;

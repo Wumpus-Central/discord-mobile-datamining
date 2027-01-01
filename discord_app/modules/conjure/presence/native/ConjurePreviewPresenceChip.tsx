@@ -1,6 +1,6 @@
-// === Module 19704: ConjurePreviewPresenceChip ===
+// === Module 19664: ConjurePreviewPresenceChip ===
 
-// Module 19704 (ConjurePreviewPresenceChip)
+// Module 19664 (ConjurePreviewPresenceChip)
 import nativeDefault from "native" /* 575 */;
 import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5978 */;
 import noop from "module_19" /* 19 */;
@@ -10,7 +10,7 @@ const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
 const createStyles = fn(5398);
-let obj2 = { row: { alignItems: "center", paddingHorizontal: nativeDefault.space.PX_16, paddingVertical: nativeDefault.space.PX_4 }, chip: null, chipInline: null, avatarWrap: null, dot: null, label: null };
+const obj2 = { row: { alignItems: "center", paddingHorizontal: nativeDefault.space.PX_16, paddingVertical: nativeDefault.space.PX_4 }, rowInSheet: { alignItems: "flex-start" }, chip: null, chipInline: null, avatarWrap: null, dot: null, label: null };
 let obj3 = { alignItems: "center", paddingHorizontal: nativeDefault.space.PX_16, paddingVertical: nativeDefault.space.PX_4 };
 obj2.chip = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_6, maxWidth: "100%", minHeight: nativeDefault.space.PX_32, paddingStart: nativeDefault.space.PX_6, paddingEnd: nativeDefault.space.PX_12, paddingVertical: nativeDefault.space.PX_4, borderRadius: nativeDefault.radii.round, backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGHEST, borderWidth: 1, borderColor: nativeDefault.colors.BORDER_SUBTLE };
 let obj4 = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_6, maxWidth: "100%", minHeight: nativeDefault.space.PX_32, paddingStart: nativeDefault.space.PX_6, paddingEnd: nativeDefault.space.PX_12, paddingVertical: nativeDefault.space.PX_4, borderRadius: nativeDefault.radii.round, backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGHEST, borderWidth: 1, borderColor: nativeDefault.colors.BORDER_SUBTLE };
@@ -31,12 +31,17 @@ export default function ConjurePreviewPresenceChip(project) {
   if (flag === undefined) {
     flag = false;
   }
+  let flag2 = project.inSheet;
+  if (flag2 === undefined) {
+    flag2 = false;
+  }
+  const onBeforeOpen = project.onBeforeOpen;
   currentUser = undefined;
   localActivity = undefined;
-  const tmp = closure_7();
+  let obj = closure_7();
   const conjurePreviewPresences = project(previewFrameId[5]).useConjurePreviewPresences(project.id, previewApplicationId);
   ({ currentUser, localActivity, collaborators } = conjurePreviewPresences);
-  closure_3 = tmp5;
+  closure_4 = tmp4;
   if (!(null != localActivity && null != currentUser)) {
     const first = collaborators[0];
     let user;
@@ -56,12 +61,12 @@ export default function ConjurePreviewPresenceChip(project) {
     }
     localActivity = activity;
   }
-  items = [null != localActivity && null != currentUser, previewApplicationId, previewFrameId, project.id, localActivity, currentUser];
+  items = [null != localActivity && null != currentUser, onBeforeOpen, previewApplicationId, previewFrameId, project.id, localActivity, currentUser];
   if (null != currentUser) {
     if (null != localActivity) {
-      const text = previewApplicationId(tmp3[8])(localActivity).text;
-      tmp2(tmp3[5]);
-      if (tmp5) {
+      const text = previewApplicationId(tmp2[8])(localActivity).text;
+      tmp(tmp2[5]);
+      if (tmp4) {
         let str2 = "";
         if (null != text) {
           str2 = "";
@@ -71,43 +76,49 @@ export default function ConjurePreviewPresenceChip(project) {
           }
         }
         const _HermesInternal2 = HermesInternal;
-        let combined = "" + str2 + tmp23;
+        let combined = "" + str2 + tmp24;
       } else {
-        const intl = tmp2(tmp3[9]).intl;
-        const obj2 = { name: tmp2(tmp3[11]).getName(currentUser) };
-        combined = intl.formatToPlainString(tmp21(tmp3[10])["N+hGq1"], obj2);
-        const tmp2Result2 = tmp2(tmp3[11]);
+        const intl = tmp(tmp2[9]).intl;
+        const obj3 = { name: tmp(tmp2[11]).getName(currentUser) };
+        combined = intl.formatToPlainString(tmp22(tmp2[10])["N+hGq1"], obj3);
+        const tmpResult2 = tmp(tmp2[11]);
       }
-      const intl2 = tmp2(tmp3[9]).intl;
-      const obj3 = { summary: combined };
-      const items1 = [tmp.chip, ];
+      const intl2 = tmp(tmp2[9]).intl;
+      const obj4 = { summary: combined };
+      const items1 = [obj.chip, ];
       let chipInline = flag;
-      const formatToPlainStringResult = intl2.formatToPlainString(previewApplicationId(tmp3[10]).kVsMwh, obj3);
+      const formatToPlainStringResult = intl2.formatToPlainString(previewApplicationId(tmp2[10]).kVsMwh, obj4);
       if (flag) {
-        chipInline = tmp.chipInline;
+        chipInline = obj.chipInline;
       }
-      const obj4 = { style: null, onPress: null, accessibilityRole: "button", accessibilityLabel: null, children: null };
+      const obj5 = { style: null, onPress: null, accessibilityRole: "button", accessibilityLabel: null, children: null };
       items1[1] = chipInline;
-      obj4.style = items1;
-      obj4.onPress = tmp10;
-      obj4.accessibilityLabel = formatToPlainStringResult;
-      const obj5 = { style: tmp.avatarWrap, children: null };
-      const obj6 = { size: tmp2(tmp3[13]).AvatarSizes.XXSMALL, user: currentUser, guildId: project.guild_id, animate: false };
-      const items2 = [localActivity(tmp2(tmp3[13]).Avatar, obj6), ];
-      const obj7 = { style: tmp.dot };
-      items2[1] = localActivity(currentUser, obj7);
-      obj5.children = items2;
-      const items3 = [closure_6(currentUser, obj5), ];
-      const obj8 = { variant: "body-xs/semibold", color: "text-default", lineClamp: 1, maxFontSizeMultiplier: 2, style: tmp.label, children: combined };
-      items3[1] = localActivity(tmp2(tmp3[14]).Text, obj8);
-      obj4.children = items3;
-      const tmp15Result = closure_6(previewApplicationId(tmp3[12]), obj4);
-      let tmp18Result = tmp15Result;
-      if (!flag) {
-        const obj9 = { style: tmp.row, children: tmp15Result };
-        tmp18Result = localActivity(currentUser, obj9);
+      obj5.style = items1;
+      obj5.onPress = tmp9;
+      obj5.accessibilityLabel = formatToPlainStringResult;
+      const obj6 = { style: obj.avatarWrap, children: null };
+      const obj7 = { size: tmp(tmp2[13]).AvatarSizes.XXSMALL, user: currentUser, guildId: project.guild_id, animate: false };
+      const items2 = [currentUser(tmp(tmp2[13]).Avatar, obj7), ];
+      const obj8 = { style: obj.dot };
+      items2[1] = currentUser(closure_4, obj8);
+      obj6.children = items2;
+      const items3 = [localActivity(closure_4, obj6), ];
+      const obj9 = { variant: "body-xs/semibold", color: "text-default", lineClamp: 1, maxFontSizeMultiplier: 2, style: obj.label, children: combined };
+      items3[1] = currentUser(tmp(tmp2[14]).Text, obj9);
+      obj5.children = items3;
+      const tmp14Result = localActivity(previewApplicationId(tmp2[12]), obj5);
+      if (flag) {
+        return tmp14Result;
+      } else {
+        obj = { style: null, children: null };
+        obj.style = flag2 ? obj.rowInSheet : obj.row;
+        obj.children = tmp14Result;
+        tmp17(tmp16, obj);
+        const tmp20 = flag2 ? obj.rowInSheet : obj.row;
       }
-      return tmp18Result;
+      tmp16 = closure_4;
+      tmp17 = currentUser;
+      const tmp22Result = previewApplicationId(tmp2[12]);
     }
   }
   return null;

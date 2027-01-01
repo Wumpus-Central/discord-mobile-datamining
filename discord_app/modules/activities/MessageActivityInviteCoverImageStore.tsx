@@ -1,6 +1,6 @@
-// === Module 15542: MessageActivityInviteCoverImageStore ===
+// === Module 15556: MessageActivityInviteCoverImageStore ===
 
-// Module 15542 (MessageActivityInviteCoverImageStore)
+// Module 15556 (MessageActivityInviteCoverImageStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import privDefault from "priv" /* 1460 */;

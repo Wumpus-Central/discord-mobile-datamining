@@ -1,11 +1,11 @@
-// === Module 8011: conjurePreviewTargets ===
+// === Module 8012: conjurePreviewTargets ===
 
-// Module 8011 (conjurePreviewTargets)
+// Module 8012 (conjurePreviewTargets)
 import util from "util" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5581 */;
-import ConjurePreviewMode from "ConjurePreviewMode" /* 8012 */;
-import slugConjureChannelNameDefault from "slugConjureChannelName" /* 8013 */;
+import ConjurePreviewMode from "ConjurePreviewMode" /* 8013 */;
+import slugConjureChannelNameDefault from "slugConjureChannelName" /* 8014 */;
 import _slicedToArray from "module_32" /* 32 */;
 
 require = fn;

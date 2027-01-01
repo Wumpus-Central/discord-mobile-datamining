@@ -1,6 +1,6 @@
-// === Module 14502: SocialLayerStorefrontPoductPurchaseSuccessModal ===
+// === Module 14515: SocialLayerStorefrontPoductPurchaseSuccessModal ===
 
-// Module 14502 (SocialLayerStorefrontPoductPurchaseSuccessModal)
+// Module 14515 (SocialLayerStorefrontPoductPurchaseSuccessModal)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
@@ -13,7 +13,7 @@ import timing_timing from "timing/timing" /* 5952 */;
 import XSmallIcon from "XSmallIcon" /* 7107 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7862 */;
 import SlayerStorefrontUtils from "SlayerStorefrontUtils" /* 7922 */;
-import SocialLayerStorefrontNativeActionCreators from "SocialLayerStorefrontNativeActionCreators" /* 10752 */;
+import SocialLayerStorefrontNativeActionCreators from "SocialLayerStorefrontNativeActionCreators" /* 10754 */;
 import _slicedToArray from "module_32" /* 32 */;
 import _toArray from "_toArray" /* 717 */;
 import noop from "module_19" /* 19 */;

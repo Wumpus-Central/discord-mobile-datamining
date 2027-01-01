@@ -1,9 +1,9 @@
-// === Module 11708: ChatRestrictions ===
+// === Module 11719: ChatRestrictions ===
 
-// Module 11708 (ChatRestrictions)
+// Module 11719 (ChatRestrictions)
 import Constants from "Constants" /* 1071 */;
 import util from "util" /* 1114 */;
-import MentionGuardUtilsDefault from "MentionGuardUtils" /* 11709 */;
+import MentionGuardUtilsDefault from "MentionGuardUtils" /* 11720 */;
 import size from "module_2" /* 2 */;
 
 const TOKEN_REGEX = Constants.TOKEN_REGEX;
@@ -51,7 +51,7 @@ const items = [
       }
     },
     analyticsType: "@Everyone Warning",
-    animation: "color"
+    animation: "round"
   },
   {
     check(arg0) {

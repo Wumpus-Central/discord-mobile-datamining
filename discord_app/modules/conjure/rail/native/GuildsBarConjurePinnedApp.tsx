@@ -1,6 +1,6 @@
-// === Module 19221: GuildsBarConjurePinnedApp ===
+// === Module 19235: GuildsBarConjurePinnedApp ===
 
-// Module 19221 (GuildsBarConjurePinnedApp)
+// Module 19235 (GuildsBarConjurePinnedApp)
 import nativeDefault from "native" /* 575 */;
 import noop from "module_19" /* 19 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;
@@ -51,7 +51,7 @@ function GuildsBarConjurePinnedAppItem(project) {
   if (tmp13) {
     tmp13 = stateFromStores === dmChannelId;
   }
-  const obj6 = { circle: false, selected: tmp13, unread: hasUnread, styles: guildsBarAnimatedWrapperStyles, label: name, overState: "Array", config: memo, cutouts, externalChildren: badge, children: null };
+  const obj6 = { circle: false, selected: tmp13, unread: hasUnread, styles: guildsBarAnimatedWrapperStyles, label: name, overState: "Array", config: memo, cutouts, externalChildren: badge, children: "underline line-through" };
   if (null != url) {
     const obj8 = { style: tmp.icon, source: null };
     const tmp4Result2 = tmp4(tmp3[16]);
@@ -65,7 +65,7 @@ function GuildsBarConjurePinnedAppItem(project) {
     tmp11Result = jsx(tmp4(tmp3[18]), { applicationId: null, name: null, size: null });
   }
   obj6.children = tmp11Result;
-  return jsx(hasUnread(mentionCount[7]), { circle: false, selected: tmp13, unread: hasUnread, styles: guildsBarAnimatedWrapperStyles, label: name, overState: "Array", config: memo, cutouts, externalChildren: badge, children: null });
+  return jsx(hasUnread(mentionCount[7]), { circle: false, selected: tmp13, unread: hasUnread, styles: guildsBarAnimatedWrapperStyles, label: name, overState: "Array", config: memo, cutouts, externalChildren: badge, children: "underline line-through" });
 }
 const jsx = fn(21).jsx;
 const createStyles = fn(5398);

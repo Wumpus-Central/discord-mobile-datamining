@@ -1,9 +1,9 @@
-// === Module 7997: conjureUnread ===
+// === Module 7998: conjureUnread ===
 
-// Module 7997 (conjureUnread)
+// Module 7998 (conjureUnread)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import conjureProjectMute from "conjureProjectMute" /* 7998 */;
+import conjureProjectMute from "conjureProjectMute" /* 7999 */;
 import noop from "module_19" /* 19 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
 import ReadStateStore from "ReadStateStore" /* 5577 */;

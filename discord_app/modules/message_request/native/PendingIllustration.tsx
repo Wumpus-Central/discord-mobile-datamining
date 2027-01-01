@@ -1,13 +1,13 @@
-// === Module 20304: PendingIllustration ===
+// === Module 20310: PendingIllustration ===
 
-// Module 20304 (PendingIllustration)
+// Module 20310 (PendingIllustration)
 import noop from "module_19" /* 19 */;
-import "module_20305";
-import "module_20306";
-import "module_20307";
-import "module_20308";
-import "module_20309";
-import metadata from "module_20310" /* 20310 */;
+import "module_20311";
+import "module_20312";
+import "module_20313";
+import "module_20314";
+import "module_20315";
+import metadata from "module_20316" /* 20316 */;
 
 const jsx = fn(21).jsx;
 let obj = { dark: null, darker: null, light: null };
@@ -34,7 +34,7 @@ export function PendingIllustration(arg0) {
   const obj2 = {};
   const merged = Object.assign(arg0);
   const tmp = metadata(6122);
-  obj2.source = metadata(9439).getIllustrationSource(obj.useThemeContext().theme, obj);
+  obj2.source = metadata(9441).getIllustrationSource(obj.useThemeContext().theme, obj);
   obj2.width = 414.5;
   obj2.height = 200;
   return <tmp />;

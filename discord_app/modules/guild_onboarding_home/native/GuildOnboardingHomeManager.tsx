@@ -1,6 +1,6 @@
-// === Module 20827: GuildOnboardingHomeManager ===
+// === Module 20833: GuildOnboardingHomeManager ===
 
-// Module 20827 (GuildOnboardingHomeManager)
+// Module 20833 (GuildOnboardingHomeManager)
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import FlagUtils from "FlagUtils" /* 1410 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
@@ -15,7 +15,7 @@ import GuildMemberStore from "GuildMemberStore" /* 5311 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5768 */;
 import GuildOnboardingHomeSettingsStore from "GuildOnboardingHomeSettingsStore" /* 7939 */;
-import GuildOnboardingMemberActionStore from "GuildOnboardingMemberActionStore" /* 8468 */;
+import GuildOnboardingMemberActionStore from "GuildOnboardingMemberActionStore" /* 8469 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7786 */;
 
 require = fn;
@@ -91,7 +91,7 @@ const prototype = function GuildOnboardingHomeManager() {
           }
           if (0 !== num) {
             const obj2 = ModalActionCreatorsDefault;
-            const tmp9 = asyncRequireImpl(20828, dependencyMap.paths);
+            const tmp9 = asyncRequireImpl(20834, dependencyMap.paths);
             const obj3 = { initialPercent: (num - 1) / num, numActions: num };
             const obj4 = { animation: ConstantsIOS.ModalAnimation.FADE };
             obj2.pushLazy(tmp9, obj3, GuildOnboardingHomeTypes.NEW_MEMBER_ACTION_COMPLETE_MODAL_KEY, obj4);
@@ -188,8 +188,8 @@ const prototype = function GuildOnboardingHomeManager() {
               tmp13 = closure_129_5.actionType === applyArgumentsResult(7940).NewMemberActionTypes.VIEW;
             }
             if (tmp13) {
-              const result = applyArgumentsResult(13915).completeNewMemberAction(closure_129_0, closure_129_1);
-              const obj = applyArgumentsResult(13915);
+              const result = applyArgumentsResult(13926).completeNewMemberAction(closure_129_0, closure_129_1);
+              const obj = applyArgumentsResult(13926);
             }
             arr = memberActions;
           }

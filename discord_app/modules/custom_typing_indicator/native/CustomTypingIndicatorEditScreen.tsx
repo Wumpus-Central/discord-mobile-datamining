@@ -1,6 +1,6 @@
-// === Module 18094: CustomTypingIndicatorEditScreen ===
+// === Module 18108: CustomTypingIndicatorEditScreen ===
 
-// Module 18094 (CustomTypingIndicatorEditScreen)
+// Module 18108 (CustomTypingIndicatorEditScreen)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import user from "user" /* 1405 */;
@@ -11,8 +11,8 @@ import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /*
 import dismissible_content from "dismissible_content" /* 5234 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
 import useAnalyticsLocations from "useAnalyticsLocations" /* 7835 */;
-import openPremiumModalDefault from "openPremiumModal" /* 10450 */;
-import CustomTypingIndicatorUtils from "CustomTypingIndicatorUtils" /* 13651 */;
+import openPremiumModalDefault from "openPremiumModal" /* 10452 */;
+import CustomTypingIndicatorUtils from "CustomTypingIndicatorUtils" /* 13662 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -108,7 +108,7 @@ function CustomTypingIndicatorEditScreenContent(mode) {
   const callback2 = noop.useCallback(() => {
     const obj2 = { initialValue: first2, presets: null, onChange: null, highlightedPresets: null, onDismiss: null };
     const obj = ActionSheetActionCreatorsDefault;
-    const tmp3 = asyncRequireImpl(18095, dependencyMap.paths);
+    const tmp3 = asyncRequireImpl(18109, dependencyMap.paths);
     obj2.presets = CustomTypingIndicatorUtils.getCustomTypingIndicatorSuggestionPresets(enabled);
     obj2.onChange = onChange;
     let prop;
@@ -124,7 +124,7 @@ function CustomTypingIndicatorEditScreenContent(mode) {
     obj.openLazy(tmp3, "CustomTypingIndicatorTypingSuggestionPickerSheet", obj2);
   }, items5);
   const callback3 = noop.useCallback(() => {
-    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(18096, dependencyMap.paths), "CustomTypingIndicatorAnimationPickerSheet", { emojis: memo, initialAnimation: first3, onChange: onChange2 });
+    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(18110, dependencyMap.paths), "CustomTypingIndicatorAnimationPickerSheet", { emojis: memo, initialAnimation: first3, onChange: onChange2 });
   }, items6);
   noop.useRef(null);
   const items7 = [analyticsLocations, enabled];

@@ -1,21 +1,21 @@
-// === Module 17473: useParentalControlSettings ===
+// === Module 17487: useParentalControlSettings ===
 
-// Module 17473 (useParentalControlSettings)
+// Module 17487 (useParentalControlSettings)
 import preloaded_user_settings from "preloaded_user_settings" /* 1198 */;
 import UserSettingsUtils from "UserSettingsUtils" /* 7531 */;
-import SensitiveMediaGoreRedactionSettingsUtils from "SensitiveMediaGoreRedactionSettingsUtils" /* 8513 */;
-import useUserLinks from "useUserLinks" /* 8515 */;
-import useSelectedTeen from "useSelectedTeen" /* 8582 */;
-import ParentalControlledUserSettings from "ParentalControlledUserSettings" /* 17474 */;
-import FamilyCenterControlledSettingsUtils from "FamilyCenterControlledSettingsUtils" /* 17477 */;
+import SensitiveMediaGoreRedactionSettingsUtils from "SensitiveMediaGoreRedactionSettingsUtils" /* 8514 */;
+import useUserLinks from "useUserLinks" /* 8516 */;
+import useSelectedTeen from "useSelectedTeen" /* 8583 */;
+import ParentalControlledUserSettings from "ParentalControlledUserSettings" /* 17488 */;
+import FamilyCenterControlledSettingsUtils from "FamilyCenterControlledSettingsUtils" /* 17491 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import FamilyCenterControlledSettingsStore from "FamilyCenterControlledSettingsStore" /* 8520 */;
+import FamilyCenterControlledSettingsStore from "FamilyCenterControlledSettingsStore" /* 8521 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const SafetyToastType = fn(8184).SafetyToastType;
+const SafetyToastType = fn(8185).SafetyToastType;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/parent_tools/hooks/useParentalControlSettings.tsx");
 
@@ -110,8 +110,8 @@ export function useDefaultGuildsRestricted() {
   return controlledSetting1;
 }
 export function useAllowFriendsFromMutualGuildsOnlyForTeen() {
-  const selectedTeen = controlledSetting(8582).useSelectedTeen();
-  const ParentalControlledFriendSourceFlags = controlledSetting(17474).ParentalControlledFriendSourceFlags;
+  const selectedTeen = controlledSetting(8583).useSelectedTeen();
+  const ParentalControlledFriendSourceFlags = controlledSetting(17488).ParentalControlledFriendSourceFlags;
   let id;
   if (selectedTeen != null) {
     id = selectedTeen.id;
@@ -171,16 +171,16 @@ export function useParentalControlledConsent(PERSONALIZATION) {
               items2 = [closure_0];
             }
             c4 = 1;
-            tmp3(8519).updateTeenConsents(tmp28, items1, items2);
+            tmp3(8520).updateTeenConsents(tmp28, items1, items2);
             c2 = 2;
             c5 = 1;
-            const obj3 = tmp3(8519);
+            const obj3 = tmp3(8520);
           }
         } else {
           if (1 === tmp7) {
             c4 = 0;
-            tmp3(8189).showFailedToast(constants.GENERIC_ERROR);
-            const obj2 = tmp3(8189);
+            tmp3(8190).showFailedToast(constants.GENERIC_ERROR);
+            const obj2 = tmp3(8190);
           } else if (arg0 === 1) {
             c5 = 3;
             throw value;

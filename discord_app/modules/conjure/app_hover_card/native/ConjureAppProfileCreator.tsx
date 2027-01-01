@@ -1,12 +1,12 @@
-// === Module 11355: ConjureAppProfileCreator ===
+// === Module 11359: ConjureAppProfileCreator ===
 
-// Module 11355 (ConjureAppProfileCreator)
+// Module 11359 (ConjureAppProfileCreator)
 import nativeDefault from "native" /* 575 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5978 */;
 import useDisplayNameStylesDefault from "useDisplayNameStyles" /* 6713 */;
-import openConjureContextualComposerDefault from "openConjureContextualComposer" /* 11357 */;
-import conjureContextualComposerSurface from "conjureContextualComposerSurface" /* 11548 */;
+import openConjureContextualComposerDefault from "openConjureContextualComposer" /* 11361 */;
+import conjureContextualComposerSurface from "conjureContextualComposerSurface" /* 11559 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
@@ -211,8 +211,8 @@ export default function ConjureAppProfileCreator(surface) {
   if (tmp6) {
     tmp6 = flag2;
   }
-  surface(11356)(introGuildId, ConjureAppProfileCreator, tmp6);
-  introGuildId(9925);
+  surface(11360)(introGuildId, ConjureAppProfileCreator, tmp6);
+  introGuildId(9927);
   if (null == creator) {
     if (flag2) {
       const intl = tmp8(1114).intl;
@@ -271,7 +271,7 @@ export default function ConjureAppProfileCreator(surface) {
     return closure_8(closure_5, obj);
   }
   tmp2 = surface;
-  const tmp4 = surface(11356);
+  const tmp4 = surface(11360);
 };
 export { useStyledCreatorName };
 export function ConjureAppOriginalCreator(originalCreator) {

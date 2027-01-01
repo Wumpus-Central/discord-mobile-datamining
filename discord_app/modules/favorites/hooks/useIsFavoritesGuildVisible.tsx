@@ -1,6 +1,6 @@
-// === Module 18057: useIsFavoritesGuildVisible ===
+// === Module 18071: useIsFavoritesGuildVisible ===
 
-// Module 18057 (useIsFavoritesGuildVisible)
+// Module 18071 (useIsFavoritesGuildVisible)
 import FavoritesUtils from "FavoritesUtils" /* 5602 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5768 */;
 import FavoriteStore from "FavoriteStore" /* 5597 */;

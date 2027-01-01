@@ -1,6 +1,6 @@
-// === Module 11168: ConjureAppIdentity ===
+// === Module 11170: ConjureAppIdentity ===
 
-// Module 11168 (ConjureAppIdentity)
+// Module 11170 (ConjureAppIdentity)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
@@ -14,9 +14,9 @@ import ImageIcon from "ImageIcon" /* 6978 */;
 import Card from "Card" /* 7025 */;
 import TextInput from "TextInput" /* 7136 */;
 import TextArea from "TextArea" /* 7621 */;
-import UploadIcon from "UploadIcon" /* 10338 */;
-import MagicWandIcon from "MagicWandIcon" /* 11170 */;
-import ImagePlusIcon from "ImagePlusIcon" /* 11173 */;
+import UploadIcon from "UploadIcon" /* 10340 */;
+import MagicWandIcon from "MagicWandIcon" /* 11172 */;
+import ImagePlusIcon from "ImagePlusIcon" /* 11175 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;

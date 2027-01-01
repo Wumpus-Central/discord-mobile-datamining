@@ -1,16 +1,17 @@
-// === Module 11544: conjureRailActivity ===
+// === Module 11555: conjureRailActivity ===
 
-// Module 11544 (conjureRailActivity)
-import conjureUnread from "conjureUnread" /* 7997 */;
-import conjureProjectMute from "conjureProjectMute" /* 7998 */;
-import conjureHomeProjectOrder from "conjureHomeProjectOrder" /* 11541 */;
+// Module 11555 (conjureRailActivity)
+import conjureUnread from "conjureUnread" /* 7998 */;
+import conjureProjectMute from "conjureProjectMute" /* 7999 */;
+import conjureHomeProjectOrder from "conjureHomeProjectOrder" /* 11552 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
 import ReadStateStore from "ReadStateStore" /* 5577 */;
 import ConjureChatStore from "ConjureChatStore" /* 7981 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 8005 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 8006 */;
+import ConjureRemixStore from "ConjureRemixStore" /* 8066 */;
 
 const require = globalThis.__r;
 
@@ -26,11 +27,14 @@ function readConjureRailActivity(id, arg1) {
     if (!obj2.isConjureProjectMuted(UserSettingsProtoStore.settings, id)) {
       let flag3 = true;
       if (!ConjureChatStore.isThinking(id)) {
-        flag3 = false;
-        if (ConjureProjectStore.isProjectRunning(id)) {
-          const project = ConjureProjectStore.getProject(id);
-          flag3 = null != project && ConjureProjectStore.isRailProject(project);
-          const tmp6 = null != project && ConjureProjectStore.isRailProject(project);
+        flag3 = true;
+        if (!ConjureRemixStore.isCopying(id)) {
+          flag3 = false;
+          if (ConjureProjectStore.isProjectRunning(id)) {
+            const project = ConjureProjectStore.getProject(id);
+            flag3 = null != project && ConjureProjectStore.isRailProject(project);
+            const tmp7 = null != project && ConjureProjectStore.isRailProject(project);
+          }
         }
       }
       let str2 = "working";
@@ -63,20 +67,23 @@ function readConjureRailActivity(id, arg1) {
   }
   return tmp;
 }
-let items = [ConjureProjectStore, ConjureChatStore, ConjurePublishStatusStore, ReadStateStore, UserSettingsProtoStore];
+let items = [ConjureProjectStore, ConjureChatStore, ConjurePublishStatusStore, ConjureRemixStore, ReadStateStore, UserSettingsProtoStore];
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/rail/conjureRailActivity.tsx");
 
 export const CONJURE_RAIL_ACTIVITY_STORES = items;
 export function isConjureProjectWorking(id) {
-  if (ConjureChatStore.isThinking(id)) {
-    return true;
-  } else if (ConjureProjectStore.isProjectRunning(id)) {
-    const project = ConjureProjectStore.getProject(id);
-    return null != project && ConjureProjectStore.isRailProject(project);
-  } else {
-    return false;
+  if (!ConjureChatStore.isThinking(id)) {
+    if (!ConjureRemixStore.isCopying(id)) {
+      if (ConjureProjectStore.isProjectRunning(id)) {
+        const project = ConjureProjectStore.getProject(id);
+        return null != project && ConjureProjectStore.isRailProject(project);
+      } else {
+        return false;
+      }
+    }
   }
+  return true;
 }
 export function readConjureProjectPriority(id) {
   if (!ConjureProjectStore.isProjectDeleting(id)) {
@@ -93,11 +100,14 @@ export function readConjureProjectPriority(id) {
       } else {
         let flag2 = true;
         if (!ConjureChatStore.isThinking(id)) {
-          flag2 = false;
-          if (ConjureProjectStore.isProjectRunning(id)) {
-            const project = ConjureProjectStore.getProject(id);
-            flag2 = null != project && ConjureProjectStore.isRailProject(project);
-            const tmp6 = null != project && ConjureProjectStore.isRailProject(project);
+          flag2 = true;
+          if (!ConjureRemixStore.isCopying(id)) {
+            flag2 = false;
+            if (ConjureProjectStore.isProjectRunning(id)) {
+              const project = ConjureProjectStore.getProject(id);
+              flag2 = null != project && ConjureProjectStore.isRailProject(project);
+              const tmp7 = null != project && ConjureProjectStore.isRailProject(project);
+            }
           }
         }
         if (!flag2) {

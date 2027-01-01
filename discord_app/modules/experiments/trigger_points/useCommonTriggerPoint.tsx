@@ -1,6 +1,6 @@
-// === Module 14665: useCommonTriggerPoint ===
+// === Module 14678: useCommonTriggerPoint ===
 
-// Module 14665 (useCommonTriggerPoint)
+// Module 14678 (useCommonTriggerPoint)
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ExperimentStore from "ExperimentStore" /* 5824 */;

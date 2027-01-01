@@ -1,9 +1,9 @@
-// === Module 15653: InAppReportsVoiceCallRemediations ===
+// === Module 15667: InAppReportsVoiceCallRemediations ===
 
-// Module 15653 (InAppReportsVoiceCallRemediations)
-import InAppReportsRemediationsElementDefault from "InAppReportsRemediationsElement" /* 15654 */;
-import InAppReportsLeaveVoiceCallElementDefault from "InAppReportsLeaveVoiceCallElement" /* 15655 */;
-import InAppReportsLeaveGuildElementDefault from "InAppReportsLeaveGuildElement" /* 15656 */;
+// Module 15667 (InAppReportsVoiceCallRemediations)
+import InAppReportsRemediationsElementDefault from "InAppReportsRemediationsElement" /* 15668 */;
+import InAppReportsLeaveVoiceCallElementDefault from "InAppReportsLeaveVoiceCallElement" /* 15669 */;
+import InAppReportsLeaveGuildElementDefault from "InAppReportsLeaveGuildElement" /* 15670 */;
 import noop from "module_19" /* 19 */;
 import GuildStore from "GuildStore" /* 5262 */;
 

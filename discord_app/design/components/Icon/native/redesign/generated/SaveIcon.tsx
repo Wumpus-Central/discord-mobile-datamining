@@ -1,9 +1,9 @@
-// === Module 19976: SaveIcon ===
+// === Module 19982: SaveIcon ===
 
-// Module 19976 (SaveIcon)
+// Module 19982 (SaveIcon)
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage from "BaseIconImage" /* 6121 */;
-import _mod19977 from "module_19977" /* 19977 */;
+import _mod19983 from "module_19983" /* 19983 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function SaveIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod19977, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod19983, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

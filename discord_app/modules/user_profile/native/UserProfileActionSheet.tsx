@@ -1,6 +1,6 @@
-// === Module 16358: UserProfileActionSheet ===
+// === Module 16372: UserProfileActionSheet ===
 
-// Module 16358 (UserProfileActionSheet)
+// Module 16372 (UserProfileActionSheet)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
 import _mod1662 from "module_1662" /* 1662 */;
@@ -8,21 +8,21 @@ import isChangelogUserDefault from "isChangelogUser" /* 5300 */;
 import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5978 */;
 import BottomSheetModal from "BottomSheetModal" /* 7162 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7862 */;
-import UserActionCreators from "UserActionCreators" /* 8051 */;
-import openUserSettings from "openUserSettings" /* 8441 */;
-import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8995 */;
-import scaleProfileFrameDefault from "scaleProfileFrame" /* 9041 */;
-import ProfileFrameDefault from "ProfileFrame" /* 9042 */;
-import ProfileFrameLayerOrder from "ProfileFrameLayerOrder" /* 9047 */;
-import useConjureBotApplicationDefault from "useConjureBotApplication" /* 16359 */;
-import ConjureBotProfileFooterDefault from "ConjureBotProfileFooter" /* 16360 */;
-import ApplicationPresenceUtils from "ApplicationPresenceUtils" /* 16365 */;
+import UserActionCreators from "UserActionCreators" /* 8052 */;
+import openUserSettings from "openUserSettings" /* 8442 */;
+import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8996 */;
+import scaleProfileFrameDefault from "scaleProfileFrame" /* 9042 */;
+import ProfileFrameDefault from "ProfileFrame" /* 9043 */;
+import ProfileFrameLayerOrder from "ProfileFrameLayerOrder" /* 9048 */;
+import useConjureBotApplicationDefault from "useConjureBotApplication" /* 16373 */;
+import ConjureBotProfileFooterDefault from "ConjureBotProfileFooter" /* 16374 */;
+import ApplicationPresenceUtils from "ApplicationPresenceUtils" /* 16379 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
 import UserStore from "UserStore" /* 1392 */;
-import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8899 */;
+import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8900 */;
 
 const require = globalThis.__r;
 const _modDef1662 = _mod1662;

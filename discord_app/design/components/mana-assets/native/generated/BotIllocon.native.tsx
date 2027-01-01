@@ -1,11 +1,11 @@
-// === Module 19843: BotIllocon ===
+// === Module 19852: BotIllocon ===
 
-// Module 19843 (BotIllocon)
+// Module 19852 (BotIllocon)
 import FastImageDefault from "FastImage" /* 6122 */;
 import assetHelpers from "assetHelpers" /* 7123 */;
-import _modDef19844 from "module_19844" /* 19844 */;
-import _modDef19845 from "module_19845" /* 19845 */;
-import _modDef19846 from "module_19846" /* 19846 */;
+import _modDef19853 from "module_19853" /* 19853 */;
+import _modDef19854 from "module_19854" /* 19854 */;
+import _modDef19855 from "module_19855" /* 19855 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -35,11 +35,11 @@ class BotIllocon {
   }
 }
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef19844 }, 3: null };
-const obj2 = { uri: _modDef19844 };
-obj[2] = { uri: _modDef19845 };
-const obj3 = { uri: _modDef19845 };
-obj[3] = { uri: _modDef19846 };
+let obj = { 1: null, 2: { uri: _modDef19853 }, 3: null };
+const obj2 = { uri: _modDef19853 };
+obj[2] = { uri: _modDef19854 };
+const obj3 = { uri: _modDef19854 };
+obj[3] = { uri: _modDef19855 };
 BotIllocon.asset = { kind: "illocon", width: 64, height: 64 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/BotIllocon.native.tsx");

@@ -1,6 +1,6 @@
-// === Module 9226: Autocompleter ===
+// === Module 9227: Autocompleter ===
 
-// Module 9226 (Autocompleter)
+// Module 9227 (Autocompleter)
 import applyDefault from "apply" /* 12 */;
 import URLUtilsDefault from "URLUtils" /* 1384 */;
 import _modDef2077 from "module_2077" /* 2077 */;
@@ -11,9 +11,9 @@ import CodedLink from "CodedLink" /* 6028 */;
 import AutocompleteUtils from "AutocompleteUtils" /* 6270 */;
 import autocompleter_sortByMatchScoreDefault from "autocompleter/sortByMatchScore" /* 6799 */;
 import GuildUtilsDefault from "GuildUtils" /* 6800 */;
-import UserSearchManagerDefault from "UserSearchManager" /* 9228 */;
+import UserSearchManagerDefault from "UserSearchManager" /* 9229 */;
 import ThreadMemberListStore from "ThreadMemberListStore" /* 7950 */;
-import LinkRecord from "LinkRecord" /* 9227 */;
+import LinkRecord from "LinkRecord" /* 9228 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
 import UserStore from "UserStore" /* 1392 */;
 

@@ -1,13 +1,13 @@
-// === Module 18655: CollectiblesShopSearchResultTile ===
+// === Module 18669: CollectiblesShopSearchResultTile ===
 
-// Module 18655 (CollectiblesShopSearchResultTile)
+// Module 18669 (CollectiblesShopSearchResultTile)
 import nativeDefault from "native" /* 575 */;
 import v1 from "v1" /* 1273 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
 import useInitialValueDefault from "useInitialValue" /* 6885 */;
-import openProductDetailsActionSheet from "openProductDetailsActionSheet" /* 8922 */;
-import CollectiblesAnalyticsContext from "CollectiblesAnalyticsContext" /* 8940 */;
-import CollectiblesShopCardV2 from "CollectiblesShopCardV2" /* 9730 */;
+import openProductDetailsActionSheet from "openProductDetailsActionSheet" /* 8923 */;
+import CollectiblesAnalyticsContext from "CollectiblesAnalyticsContext" /* 8941 */;
+import CollectiblesShopCardV2 from "CollectiblesShopCardV2" /* 9732 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

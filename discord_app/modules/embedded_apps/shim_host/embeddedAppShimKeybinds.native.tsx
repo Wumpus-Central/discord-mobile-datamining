@@ -1,6 +1,6 @@
-// === Module 20795: embeddedAppShimKeybinds ===
+// === Module 20801: embeddedAppShimKeybinds ===
 
-// Module 20795 (embeddedAppShimKeybinds)
+// Module 20801 (embeddedAppShimKeybinds)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/embedded_apps/shim_host/embeddedAppShimKeybinds.native.tsx");

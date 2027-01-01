@@ -1,8 +1,8 @@
-// === Module 16431: isOnMetaHorizon ===
+// === Module 16445: isOnMetaHorizon ===
 
-// Module 16431 (isOnMetaHorizon)
+// Module 16445 (isOnMetaHorizon)
 import Constants from "Constants" /* 2153 */;
-import ActivityGamePlatforms from "ActivityGamePlatforms" /* 8110 */;
+import ActivityGamePlatforms from "ActivityGamePlatforms" /* 8111 */;
 import size from "module_2" /* 2 */;
 
 let closure_2 = Constants.META_PRESENCE_APPLICATION_ID;

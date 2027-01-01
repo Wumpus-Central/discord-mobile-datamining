@@ -1,6 +1,6 @@
-// === Module 18820: usePromoEmailOptInLabel ===
+// === Module 18834: usePromoEmailOptInLabel ===
 
-// Module 18820 (usePromoEmailOptInLabel)
+// Module 18834 (usePromoEmailOptInLabel)
 import util from "util" /* 1114 */;
 import size from "module_2" /* 2 */;
 

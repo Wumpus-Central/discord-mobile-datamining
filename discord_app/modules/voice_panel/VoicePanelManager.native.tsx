@@ -1,16 +1,16 @@
-// === Module 21435: VoicePanelManager ===
+// === Module 21441: VoicePanelManager ===
 
-// Module 21435 (VoicePanelManager)
-import StageChannelUnifiedCallExperiment from "StageChannelUnifiedCallExperiment" /* 12210 */;
-import MobileRTCV2Experiment from "MobileRTCV2Experiment" /* 12279 */;
-import CallStore from "CallStore" /* 8202 */;
+// Module 21441 (VoicePanelManager)
+import StageChannelUnifiedCallExperiment from "StageChannelUnifiedCallExperiment" /* 12221 */;
+import MobileRTCV2Experiment from "MobileRTCV2Experiment" /* 12290 */;
+import CallStore from "CallStore" /* 8203 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import RTCConnectionStore from "RTCConnectionStore" /* 5595 */;
-import VoicePanelStore from "VoicePanelStore" /* 8179 */;
+import VoicePanelStore from "VoicePanelStore" /* 8180 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7786 */;
 
 require = fn;
-const queueSelfJoinMoment = fn(19352).queueSelfJoinMoment;
+const queueSelfJoinMoment = fn(19366).queueSelfJoinMoment;
 const prototype = function VoicePanelManager() {
   const applyArgumentsResult = HermesBuiltin.applyArguments(new.target, new.target);
   applyArgumentsResult.actions = {

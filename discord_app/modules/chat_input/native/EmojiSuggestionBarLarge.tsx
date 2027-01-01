@@ -1,13 +1,13 @@
-// === Module 14033: EmojiSuggestionBarLarge ===
+// === Module 14046: EmojiSuggestionBarLarge ===
 
-// Module 14033 (EmojiSuggestionBarLarge)
+// Module 14046 (EmojiSuggestionBarLarge)
 import nativeDefault from "native" /* 575 */;
 import _modDef1662 from "module_1662" /* 1662 */;
 import native from "native" /* 5431 */;
-import useMeasuredLayoutDefault from "useMeasuredLayout" /* 9066 */;
-import EmojiPickerListRow from "EmojiPickerListRow" /* 11759 */;
-import openEmojiActionSheet2 from "openEmojiActionSheet" /* 11779 */;
-import EmojiSuggestionBarUtils from "EmojiSuggestionBarUtils" /* 14034 */;
+import useMeasuredLayoutDefault from "useMeasuredLayout" /* 9067 */;
+import EmojiPickerListRow from "EmojiPickerListRow" /* 11770 */;
+import openEmojiActionSheet2 from "openEmojiActionSheet" /* 11790 */;
+import EmojiSuggestionBarUtils from "EmojiSuggestionBarUtils" /* 14047 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -84,7 +84,7 @@ function renderEmojiSuggestionBarLargeItem(key, arg1, transitionState, cleanUp) 
   return <EmojiSuggestionBarLargeAnimated key={key} />;
 }
 const View = fn(17).View;
-const IMAGE_SIZE = fn(11741).IMAGE_SIZE;
+const IMAGE_SIZE = fn(11752).IMAGE_SIZE;
 const jsx = fn(21).jsx;
 const createStyles = fn(5398);
 let closure_7 = createStyles.createStyles((arg0) => {

@@ -1,6 +1,6 @@
-// === Module 9327: NUFChannelsManager ===
+// === Module 9329: NUFChannelsManager ===
 
-// Module 9327 (NUFChannelsManager)
+// Module 9329 (NUFChannelsManager)
 import Storage3 from "Storage" /* 510 */;
 import FlagUtils from "FlagUtils" /* 1410 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
@@ -86,7 +86,7 @@ class NUFChannelsManager extends tmp2 {
               const tmpResult4 = UserUtils;
             }
             if (isNewUserResult) {
-              ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(9328, dependencyMap.paths), "NUFChannelsActionSheet");
+              ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(9330, dependencyMap.paths), "NUFChannelsActionSheet");
               const Storage2 = Storage3.Storage;
               const result = Storage2.set(c10, true);
             }

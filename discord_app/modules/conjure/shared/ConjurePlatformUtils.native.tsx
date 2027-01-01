@@ -1,21 +1,21 @@
-// === Module 8069: ConjurePlatformUtils ===
+// === Module 8070: ConjurePlatformUtils ===
 
-// Module 8069 (ConjurePlatformUtils)
+// Module 8070 (ConjurePlatformUtils)
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
 import toastUtils from "toastUtils" /* 6118 */;
-import conjurePreviewSurface from "conjurePreviewSurface" /* 8009 */;
-import conjurePreviewControlLease2 from "conjurePreviewControlLease" /* 8038 */;
-import ApplicationIntegrationType from "ApplicationIntegrationType" /* 8071 */;
-import NotificationTextUtils from "NotificationTextUtils" /* 11582 */;
-import InAppNotificationUtils from "InAppNotificationUtils" /* 11594 */;
-import InAppNotificationActionCreatorsDefault from "InAppNotificationActionCreators" /* 11596 */;
-import SoundUtils from "SoundUtils" /* 11602 */;
-import ApplicationUtils from "ApplicationUtils" /* 13090 */;
-import restartFrames from "restartFrames" /* 15288 */;
-import conjurePreviewControlRequests from "conjurePreviewControlRequests" /* 15711 */;
-import conjurePreviewNativeSurfaces from "conjurePreviewNativeSurfaces" /* 15712 */;
+import conjurePreviewSurface from "conjurePreviewSurface" /* 8010 */;
+import conjurePreviewControlLease2 from "conjurePreviewControlLease" /* 8039 */;
+import ApplicationIntegrationType from "ApplicationIntegrationType" /* 8072 */;
+import NotificationTextUtils from "NotificationTextUtils" /* 11593 */;
+import InAppNotificationUtils from "InAppNotificationUtils" /* 11605 */;
+import InAppNotificationActionCreatorsDefault from "InAppNotificationActionCreators" /* 11607 */;
+import SoundUtils from "SoundUtils" /* 11613 */;
+import ApplicationUtils from "ApplicationUtils" /* 13101 */;
+import restartFrames from "restartFrames" /* 15302 */;
+import conjurePreviewControlRequests from "conjurePreviewControlRequests" /* 15725 */;
+import conjurePreviewNativeSurfaces from "conjurePreviewNativeSurfaces" /* 15726 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ActionSheetStore from "ActionSheetStore" /* 5836 */;
 import AppStateStore from "AppStateStore" /* 2127 */;
@@ -219,7 +219,7 @@ function callNativePreviewFrame(iframeId, control, result, arg3) {
         if (_true != null) {
           const removed = _true.removeEventListener("abort", onStop);
         }
-        const previewFrameCallStopped = new closure_3_0(15709).PreviewFrameCallStopped(c0);
+        const previewFrameCallStopped = new closure_3_0(15723).PreviewFrameCallStopped(c0);
         closure_1(previewFrameCallStopped);
       }
     }
@@ -263,7 +263,7 @@ function callNativePreviewFrame(iframeId, control, result, arg3) {
                 c2 = 1;
                 c1 = 2;
                 c0 = 1;
-                const obj4 = { value: Promise.all(cleanup.map((item) => closure_1_7.injectJavaScript(c1(14911)(item, c0(14911).ANY_ORIGIN)))), done: false };
+                const obj4 = { value: Promise.all(cleanup.map((item) => closure_1_7.injectJavaScript(c1(14924)(item, c0(14924).ANY_ORIGIN)))), done: false };
                 return obj4;
               }
             } else if (1 === tmp6) {
@@ -379,14 +379,14 @@ function callNativePreviewFrame(iframeId, control, result, arg3) {
       if (_true != null) {
         const removed = _true.removeEventListener("abort", onStop);
       }
-      const previewFrameCallTimeout = new closure_3_0(15709).PreviewFrameCallTimeout(c0, _true.timeoutMs);
+      const previewFrameCallTimeout = new closure_3_0(15723).PreviewFrameCallTimeout(c0, _true.timeoutMs);
       closure_1(previewFrameCallTimeout);
     }, interval.timeoutMs);
     closure_5 = onStop.addOnMessageListener((data) => {
       try {
         const _JSON = JSON;
         const parsed = JSON.parse(data.data);
-        obj = closure_3_0(15709);
+        obj = closure_3_0(15723);
         if (obj.isResultEnvelope(parsed, c5.acks, obj.id)) {
           if (!c3) {
             if (c4 != null) {
@@ -404,7 +404,7 @@ function callNativePreviewFrame(iframeId, control, result, arg3) {
             cleanup();
             closure_0(parsed);
           }
-          tmp5Result = closure_3_0(15709);
+          tmp5Result = closure_3_0(15723);
         }
         tmp9 = obj;
       } catch (err) {
@@ -508,7 +508,7 @@ let closure_18 = async function _relayPreviewCapture(arg0) {
               const obj9 = { value: { status: "unavailable" }, done: true };
               return obj9;
             } else if (null == onAccepted) {
-              let obj10 = { uploadToken: "DARK" };
+              let obj10 = { uploadToken: "diversity" };
             } else {
               c7 = 2;
               c8 = 1;
@@ -716,15 +716,20 @@ let closure_25 = async function _focusPreview() {
             throw value;
           } else if (arg0 === 2) {
             c2 = 3;
-            const obj4 = { value, done: true };
-            return obj4;
+            const obj3 = { value, done: true };
+            return obj3;
           } else {
-            obj5 = { projectId, iframeId };
+            obj4 = { projectId, iframeId };
             const embeddedWebViewFocus = require("embeddedWebViewFocus").requestEmbeddedWebViewFocus(iframeId);
+            const obj7 = require("embeddedWebViewFocus");
+            if (obj8.isAndroid()) {
+              const result = require("KeyboardManagerUtils").dismissGlobalKeyboard();
+              const tmp14Result = require("KeyboardManagerUtils");
+            }
             c3 = 1;
             c2 = 1;
-            const obj6 = { value: moveFrameFocus(iframeId, "focus"), done: false };
-            return obj6;
+            const obj5 = { value: moveFrameFocus(iframeId, "focus"), done: false };
+            return obj5;
           }
         } else if (arg0 === 1) {
           c2 = 3;
@@ -737,9 +742,9 @@ let closure_25 = async function _focusPreview() {
           c2 = 3;
           return { value: "JSON", done: null };
         }
-      } catch (tmp11) {
+      } catch (tmp7) {
         c2 = tmp;
-        throw tmp11;
+        throw tmp7;
       }
     }
   })();
@@ -875,7 +880,7 @@ let closure_28 = async function _relayPreviewControl(arg0) {
         c9 = 1;
         closure_134_16 = closure_8;
         if (closure_134_16 instanceof closure_135_0(closure_135_3[20]).PreviewFrameCallStopped) {
-          const STOPPED_CONTROL_ACK = closure_135_0(closure_135_3[26]).STOPPED_CONTROL_ACK;
+          const STOPPED_CONTROL_ACK = closure_135_0(closure_135_3[28]).STOPPED_CONTROL_ACK;
         }
         c9 = 0;
         closure_134_8();
@@ -899,7 +904,7 @@ let closure_28 = async function _relayPreviewControl(arg0) {
             closure_134_8();
             closure_134_5();
             c11 = 3;
-            const obj12 = { value: closure_135_0(closure_135_3[26]).STOPPED_CONTROL_ACK, done: true };
+            const obj12 = { value: closure_135_0(closure_135_3[28]).STOPPED_CONTROL_ACK, done: true };
             return obj12;
           } else if (null == closure_134_9) {
             c9 = 0;
@@ -943,11 +948,11 @@ let closure_28 = async function _relayPreviewControl(arg0) {
             closure_134_8();
             closure_134_5();
             c11 = 3;
-            const obj17 = { value: closure_135_0(closure_135_3[26]).STOPPED_CONTROL_ACK, done: true };
+            const obj17 = { value: closure_135_0(closure_135_3[28]).STOPPED_CONTROL_ACK, done: true };
             return obj17;
           } else {
             let listener = closure_134_6.addEventListener("abort", () => {
-              let obj = { id: null, timeoutMs: closure_0(15709).CONTROL_END_TIMEOUT_MS };
+              let obj = { id: null, timeoutMs: closure_0(15723).CONTROL_END_TIMEOUT_MS };
               sum = sum + 1;
               obj.id = "control-abort-" + sum + "-" + Date.now();
               c0 = "control-abort";
@@ -955,7 +960,7 @@ let closure_28 = async function _relayPreviewControl(arg0) {
               c3 = undefined;
               c4 = undefined;
               ({ signal: c3, onStage: c4 } = obj);
-              const previewCallTypesResult = closure_0(15709).previewCallTypes("control-abort");
+              const previewCallTypesResult = closure_0(15723).previewCallTypes("control-abort");
               c5 = previewCallTypesResult;
               const requests = previewCallTypesResult.requests;
               closure_6 = requests.map((type) => {
@@ -963,10 +968,10 @@ let closure_28 = async function _relayPreviewControl(arg0) {
                 const merged = Object.assign(closure_1);
                 return obj;
               });
-              let obj2 = closure_0(15709);
-              const webViewProxy = closure_0(8223).getWebViewProxy(closure_1_9);
+              let obj2 = closure_0(15723);
+              const webViewProxy = closure_0(8224).getWebViewProxy(closure_1_9);
               const timestamp = Date.now();
-              let obj3 = closure_0(8223);
+              let obj3 = closure_0(8224);
               new Promise((arg0, arg1) => {
                 closure_0 = arg0;
                 closure_1 = arg1;
@@ -993,7 +998,7 @@ let closure_28 = async function _relayPreviewControl(arg0) {
                     if (_true != null) {
                       const removed = _true.removeEventListener("abort", onStop);
                     }
-                    const previewFrameCallStopped = new closure_3_0(15709).PreviewFrameCallStopped(c0);
+                    const previewFrameCallStopped = new closure_3_0(15723).PreviewFrameCallStopped(c0);
                     closure_1(previewFrameCallStopped);
                   }
                 }
@@ -1037,7 +1042,7 @@ let closure_28 = async function _relayPreviewControl(arg0) {
                             c2 = 1;
                             c1 = 2;
                             c0 = 1;
-                            const obj4 = { value: Promise.all(cleanup.map(/* F150544 */ function() { ... })), done: false };
+                            const obj4 = { value: Promise.all(cleanup.map(/* F150645 */ function() { ... })), done: false };
                             return obj4;
                           }
                         } else if (1 === tmp6) {
@@ -1153,14 +1158,14 @@ let closure_28 = async function _relayPreviewControl(arg0) {
                   if (_true != null) {
                     const removed = _true.removeEventListener("abort", onStop);
                   }
-                  const previewFrameCallTimeout = new closure_3_0(15709).PreviewFrameCallTimeout(c0, _true.timeoutMs);
+                  const previewFrameCallTimeout = new closure_3_0(15723).PreviewFrameCallTimeout(c0, _true.timeoutMs);
                   closure_1(previewFrameCallTimeout);
                 }, interval.timeoutMs);
                 closure_5 = onStop.addOnMessageListener((data) => {
                   try {
                     const _JSON = JSON;
                     const parsed = JSON.parse(data.data);
-                    obj = closure_3_0(15709);
+                    obj = closure_3_0(15723);
                     if (obj.isResultEnvelope(parsed, c5.acks, obj.id)) {
                       if (!c3) {
                         if (c4 != null) {
@@ -1178,7 +1183,7 @@ let closure_28 = async function _relayPreviewControl(arg0) {
                         cleanup();
                         closure_0(parsed);
                       }
-                      tmp5Result = closure_3_0(15709);
+                      tmp5Result = closure_3_0(15723);
                     }
                     tmp9 = obj;
                   } catch (err) {
@@ -1206,10 +1211,10 @@ let closure_28 = async function _relayPreviewControl(arg0) {
 
               });
             }, { once: true });
-            closure_134_10 = closure_135_0(closure_135_3[27]).beginNativeSurfaceSessionForFrame(closure_134_9);
+            closure_134_10 = closure_135_0(closure_135_3[29]).beginNativeSurfaceSessionForFrame(closure_134_9);
             c9 = 3;
-            const obj6 = closure_135_0(closure_135_3[27]);
-            closure_134_11 = closure_135_0(closure_135_3[28]).readPreviewFocusRequest(closure_134_2);
+            const obj6 = closure_135_0(closure_135_3[29]);
+            closure_134_11 = closure_135_0(closure_135_3[30]).readPreviewFocusRequest(closure_134_2);
             focused = closure_134_11.focused;
             request = closure_134_11.request;
             if (true === focused) {
@@ -1230,7 +1235,7 @@ let closure_28 = async function _relayPreviewControl(arg0) {
               };
               return obj18;
             }
-            const obj7 = closure_135_0(closure_135_3[28]);
+            const obj7 = closure_135_0(closure_135_3[30]);
           }
         } else if (5 === tmp10) {
           c9 = 2;
@@ -1319,7 +1324,7 @@ let closure_28 = async function _relayPreviewControl(arg0) {
             closure_134_8();
             closure_134_5();
             c11 = 3;
-            const obj23 = { value: closure_135_0(closure_135_3[26]).STOPPED_CONTROL_ACK, done: true };
+            const obj23 = { value: closure_135_0(closure_135_3[28]).STOPPED_CONTROL_ACK, done: true };
             return obj23;
           } else {
             const obj26 = { id: closure_134_1, timeoutMs: closure_135_0(closure_135_3[20]).controlAnswerTimeoutMs(request), retryMs: closure_135_0(closure_135_3[20]).CONTROL_RETRY_MS, signal: closure_134_6, onStage: closure_134_4 };
@@ -1352,7 +1357,7 @@ let closure_28 = async function _relayPreviewControl(arg0) {
   }
 };
 const InAppNotificationTypes = fn(1071).InAppNotificationTypes;
-let closure_9 = fn(8070).EMBEDDED_APP_FRAME_ELEMENT_ID;
+let closure_9 = fn(8071).EMBEDDED_APP_FRAME_ELEMENT_ID;
 const isLaunched = fn(5580).isLaunched;
 let items = [fn(6043).OAuth2Scopes.BOT, fn(6043).OAuth2Scopes.APPLICATIONS_COMMANDS];
 const ConjureAppInstallSheet = "ConjureAppInstallSheet";
@@ -1361,7 +1366,7 @@ let c19 = 0;
 let c20 = 0;
 let c22 = null;
 let c29 = 0;
-const conjurePreviewControlLease = fn(8038);
+const conjurePreviewControlLease = fn(8039);
 let result = conjurePreviewControlLease.subscribeConjureControlReleased((arg0) => {
   const project = ConjureProjectStore.getProject(arg0);
   let prop;
@@ -1430,7 +1435,7 @@ let result = conjurePreviewControlLease.subscribeConjureControlReleased((arg0) =
           if (_true != null) {
             const removed = _true.removeEventListener("abort", onStop);
           }
-          const previewFrameCallStopped = new closure_3_0(15709).PreviewFrameCallStopped(c0);
+          const previewFrameCallStopped = new closure_3_0(15723).PreviewFrameCallStopped(c0);
           closure_1(previewFrameCallStopped);
         }
       }
@@ -1474,7 +1479,7 @@ let result = conjurePreviewControlLease.subscribeConjureControlReleased((arg0) =
                   c2 = 1;
                   c1 = 2;
                   c0 = 1;
-                  const obj4 = { value: Promise.all(cleanup.map((item) => closure_1_7.injectJavaScript(c1(14911)(item, c0(14911).ANY_ORIGIN)))), done: false };
+                  const obj4 = { value: Promise.all(cleanup.map((item) => closure_1_7.injectJavaScript(c1(14924)(item, c0(14924).ANY_ORIGIN)))), done: false };
                   return obj4;
                 }
               } else if (1 === tmp6) {
@@ -1590,14 +1595,14 @@ let result = conjurePreviewControlLease.subscribeConjureControlReleased((arg0) =
         if (_true != null) {
           const removed = _true.removeEventListener("abort", onStop);
         }
-        const previewFrameCallTimeout = new closure_3_0(15709).PreviewFrameCallTimeout(c0, _true.timeoutMs);
+        const previewFrameCallTimeout = new closure_3_0(15723).PreviewFrameCallTimeout(c0, _true.timeoutMs);
         closure_1(previewFrameCallTimeout);
       }, interval.timeoutMs);
       closure_5 = onStop.addOnMessageListener((data) => {
         try {
           const _JSON = JSON;
           const parsed = JSON.parse(data.data);
-          obj = closure_3_0(15709);
+          obj = closure_3_0(15723);
           if (obj.isResultEnvelope(parsed, c5.acks, obj.id)) {
             if (!c3) {
               if (c4 != null) {
@@ -1615,7 +1620,7 @@ let result = conjurePreviewControlLease.subscribeConjureControlReleased((arg0) =
               cleanup();
               closure_0(parsed);
             }
-            tmp5Result = closure_3_0(15709);
+            tmp5Result = closure_3_0(15723);
           }
           tmp9 = obj;
         } catch (err) {
@@ -1646,7 +1651,7 @@ let result = conjurePreviewControlLease.subscribeConjureControlReleased((arg0) =
     const obj4 = require("WebView");
   }
 });
-const conjurePreviewOperationSurfaces = fn(15716);
+const conjurePreviewOperationSurfaces = fn(15730);
 let closure_30 = conjurePreviewOperationSurfaces.createPreviewOperationSurfaces((arg0) => {
   const project = ConjureProjectStore.getProject(arg0);
   let prop;
@@ -1655,14 +1660,14 @@ let closure_30 = conjurePreviewOperationSurfaces.createPreviewOperationSurfaces(
   }
   let tmp3 = null;
   if (null != prop) {
-    const conjureBuilderPreviewFrame = iframeId(8009).getConjureBuilderPreviewFrame(prop);
+    const conjureBuilderPreviewFrame = iframeId(8010).getConjureBuilderPreviewFrame(prop);
     let tmp7 = null;
     if (null != conjureBuilderPreviewFrame) {
       const obj3 = { applicationId: prop, launched: isLaunched(conjureBuilderPreviewFrame) };
       tmp7 = obj3;
     }
     tmp3 = tmp7;
-    const obj2 = iframeId(8009);
+    const obj2 = iframeId(8010);
   }
   let launched;
   if (tmp3 != null) {
@@ -1683,13 +1688,13 @@ let closure_30 = conjurePreviewOperationSurfaces.createPreviewOperationSurfaces(
     }
     let tmp12 = null;
     if (null != prop1) {
-      const conjureBuilderPreviewFrame1 = iframeId(8009).getConjureBuilderPreviewFrame(prop1);
+      const conjureBuilderPreviewFrame1 = iframeId(8010).getConjureBuilderPreviewFrame(prop1);
       iframeId = null;
       if (isLaunched(conjureBuilderPreviewFrame1)) {
         iframeId = conjureBuilderPreviewFrame1.data.iframeId;
       }
       tmp12 = iframeId;
-      const obj5 = iframeId(8009);
+      const obj5 = iframeId(8010);
     }
     iframeId = tmp12;
     const obj6 = {
@@ -1769,7 +1774,7 @@ export default {
     };
     if (ActionSheetStore.isOpen()) {
       const obj3 = ActionSheetActionCreatorsDefault;
-      const tmp16 = asyncRequireImpl(8072, dependencyMap.paths);
+      const tmp16 = asyncRequireImpl(8073, dependencyMap.paths);
       const obj2 = {};
       const merged = Object.assign(obj);
       obj2.sheetKey = ConjureAppInstallSheet;
@@ -1940,7 +1945,7 @@ export function setConjurePreviewFrameVisibility(iframeId, visible) {
         if (_true != null) {
           const removed = _true.removeEventListener("abort", onStop);
         }
-        const previewFrameCallStopped = new closure_3_0(15709).PreviewFrameCallStopped(c0);
+        const previewFrameCallStopped = new closure_3_0(15723).PreviewFrameCallStopped(c0);
         closure_1(previewFrameCallStopped);
       }
     }
@@ -1984,7 +1989,7 @@ export function setConjurePreviewFrameVisibility(iframeId, visible) {
                 c2 = 1;
                 c1 = 2;
                 c0 = 1;
-                const obj4 = { value: Promise.all(cleanup.map((item) => closure_1_7.injectJavaScript(c1(14911)(item, c0(14911).ANY_ORIGIN)))), done: false };
+                const obj4 = { value: Promise.all(cleanup.map((item) => closure_1_7.injectJavaScript(c1(14924)(item, c0(14924).ANY_ORIGIN)))), done: false };
                 return obj4;
               }
             } else if (1 === tmp6) {
@@ -2100,14 +2105,14 @@ export function setConjurePreviewFrameVisibility(iframeId, visible) {
       if (_true != null) {
         const removed = _true.removeEventListener("abort", onStop);
       }
-      const previewFrameCallTimeout = new closure_3_0(15709).PreviewFrameCallTimeout(c0, _true.timeoutMs);
+      const previewFrameCallTimeout = new closure_3_0(15723).PreviewFrameCallTimeout(c0, _true.timeoutMs);
       closure_1(previewFrameCallTimeout);
     }, interval.timeoutMs);
     closure_5 = onStop.addOnMessageListener((data) => {
       try {
         const _JSON = JSON;
         const parsed = JSON.parse(data.data);
-        obj = closure_3_0(15709);
+        obj = closure_3_0(15723);
         if (obj.isResultEnvelope(parsed, c5.acks, obj.id)) {
           if (!c3) {
             if (c4 != null) {
@@ -2125,7 +2130,7 @@ export function setConjurePreviewFrameVisibility(iframeId, visible) {
             cleanup();
             closure_0(parsed);
           }
-          tmp5Result = closure_3_0(15709);
+          tmp5Result = closure_3_0(15723);
         }
         tmp9 = obj;
       } catch (err) {

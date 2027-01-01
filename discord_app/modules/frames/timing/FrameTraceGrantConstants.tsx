@@ -1,6 +1,6 @@
-// === Module 8023: FrameTraceGrantConstants ===
+// === Module 8024: FrameTraceGrantConstants ===
 
-// Module 8023 (FrameTraceGrantConstants)
+// Module 8024 (FrameTraceGrantConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/frames/timing/FrameTraceGrantConstants.tsx");

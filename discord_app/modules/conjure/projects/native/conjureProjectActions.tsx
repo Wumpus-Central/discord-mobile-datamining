@@ -1,16 +1,16 @@
-// === Module 19649: conjureProjectActions ===
+// === Module 19657: conjureProjectActions ===
 
-// Module 19649 (conjureProjectActions)
+// Module 19657 (conjureProjectActions)
 import util from "util" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 6117 */;
 import CopyIcon from "CopyIcon" /* 6135 */;
 import ClipboardUtils from "ClipboardUtils" /* 7869 */;
-import ConjureActionCreators from "ConjureActionCreators" /* 7989 */;
-import conjureRemoveApp from "conjureRemoveApp" /* 11184 */;
-import openConjureRemoveAppAlertDefault from "openConjureRemoveAppAlert" /* 19652 */;
+import ConjureActionCreators from "ConjureActionCreators" /* 7990 */;
+import conjureRemoveApp from "conjureRemoveApp" /* 11186 */;
+import openConjureRemoveAppAlertDefault from "openConjureRemoveAppAlert" /* 19658 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 8005 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 8006 */;
 
 const require = globalThis.__r;
 
@@ -57,8 +57,8 @@ let closure_8 = async function _importIntoProject(arg0) {
         throw value;
       } else if (arg0 === 2) {
         c5 = 3;
-        const obj7 = { value, done: true };
-        return obj7;
+        const obj6 = { value, done: true };
+        return obj6;
       } else {
         closure_130_2 = value;
         if (null == closure_130_2) {
@@ -69,14 +69,15 @@ let closure_8 = async function _importIntoProject(arg0) {
             closure_131_0(closure_131_2[5]).presentError(closure_130_4);
             const obj = closure_131_0(closure_131_2[5]);
           }
-          const obj10 = closure_131_0(closure_131_2[4]);
+          const obj11 = closure_131_0(closure_131_2[4]);
         }
-        const obj8 = { key: "ConjureImportOverwrite", title: null, content: null, confirmText: null, onConfirm: null };
+        const obj8 = { key: "ConjureImportOverwrite", title: null, content: null, confirmText: null, variant: "destructive", onConfirm: null };
         const intl = closure_131_0(closure_131_2[7]).intl;
         const obj9 = { name: closure_130_0.name };
         obj8.title = intl.formatToPlainString(closure_131_1(closure_131_2[8])["Gm+u1+"], obj9);
         const intl2 = closure_131_0(closure_131_2[7]).intl;
-        obj8.content = intl2.string(closure_131_1(closure_131_2[8]).M7H3sJ);
+        const obj10 = { fileName: closure_130_2.name };
+        obj8.content = intl2.formatToPlainString(closure_131_1(closure_131_2[8]).M7H3sJ, obj10);
         const intl3 = closure_131_0(closure_131_2[7]).intl;
         obj8.confirmText = intl3.string(closure_131_1(closure_131_2[8]).gFHykw);
         closure_130_3 = closure_131_3(async () => {
@@ -113,13 +114,13 @@ let closure_8 = async function _importIntoProject(arg0) {
         closure_131_0(closure_131_2[6]).showConfirmModal(obj8);
         const obj2 = closure_131_0(closure_131_2[6]);
       }
-    } catch (tmp33) {
+    } catch (tmp34) {
       c5 = tmp;
-      throw tmp33;
+      throw tmp34;
     }
   }
 };
-const ConjureConnectionStore = fn(8052);
+const ConjureConnectionStore = fn(8053);
 ({ ensureConnection: closure_4, sendUserMessage: hasOwnProperty } = ConjureConnectionStore);
 const isProjectOwner = fn(5552).isProjectOwner;
 const size = fn(2);

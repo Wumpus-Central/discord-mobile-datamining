@@ -1,7 +1,7 @@
-// === Module 16353: splitAgeRestrictedActivities ===
+// === Module 16367: splitAgeRestrictedActivities ===
 
-// Module 16353 (splitAgeRestrictedActivities)
-import ContentClassificationReference from "ContentClassificationReference" /* 10133 */;
+// Module 16367 (splitAgeRestrictedActivities)
+import ContentClassificationReference from "ContentClassificationReference" /* 10135 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/presence/splitAgeRestrictedActivities.tsx");

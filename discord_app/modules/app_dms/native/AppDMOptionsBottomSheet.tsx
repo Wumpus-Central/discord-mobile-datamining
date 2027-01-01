@@ -1,10 +1,10 @@
-// === Module 15325: AppDMOptionsBottomSheet ===
+// === Module 15339: AppDMOptionsBottomSheet ===
 
-// Module 15325 (AppDMOptionsBottomSheet)
+// Module 15339 (AppDMOptionsBottomSheet)
 import nativeDefault from "native" /* 575 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
 import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5978 */;
-import openUserSettings from "openUserSettings" /* 8441 */;
+import openUserSettings from "openUserSettings" /* 8442 */;
 import noop from "module_19" /* 19 */;
 import AuthorizedAppsStore from "AuthorizedAppsStore" /* 7775 */;
 

@@ -1,12 +1,12 @@
-// === Module 11046: conjurePinnedAppUnread ===
+// === Module 11048: conjurePinnedAppUnread ===
 
-// Module 11046 (conjurePinnedAppUnread)
-import conjureAppInServer from "conjureAppInServer" /* 8040 */;
+// Module 11048 (conjurePinnedAppUnread)
+import conjureAppInServer from "conjureAppInServer" /* 8041 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import ReadStateStore from "ReadStateStore" /* 5577 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
-import ConjurePinnedAppsStore from "ConjurePinnedAppsStore" /* 7994 */;
+import ConjurePinnedAppsStore from "ConjurePinnedAppsStore" /* 7995 */;
 
 const require = globalThis.__r;
 

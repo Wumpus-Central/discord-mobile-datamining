@@ -1,9 +1,9 @@
-// === Module 17482: useExplicitContentSettingsOrDefault ===
+// === Module 17496: useExplicitContentSettingsOrDefault ===
 
-// Module 17482 (useExplicitContentSettingsOrDefault)
+// Module 17496 (useExplicitContentSettingsOrDefault)
 import useStateFromStores from "useStateFromStores" /* 563 */;
-import SensitiveMediaExplicitRedactionSettingsUtils from "SensitiveMediaExplicitRedactionSettingsUtils" /* 8509 */;
-import SensitiveMediaGoreRedactionSettingsUtils from "SensitiveMediaGoreRedactionSettingsUtils" /* 8513 */;
+import SensitiveMediaExplicitRedactionSettingsUtils from "SensitiveMediaExplicitRedactionSettingsUtils" /* 8510 */;
+import SensitiveMediaGoreRedactionSettingsUtils from "SensitiveMediaGoreRedactionSettingsUtils" /* 8514 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
 
 require = fn;

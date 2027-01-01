@@ -1,6 +1,6 @@
-// === Module 19106: GuildRoleSubscriptionTierTemplateUpsellActionSheet ===
+// === Module 19120: GuildRoleSubscriptionTierTemplateUpsellActionSheet ===
 
-// Module 19106 (GuildRoleSubscriptionTierTemplateUpsellActionSheet)
+// Module 19120 (GuildRoleSubscriptionTierTemplateUpsellActionSheet)
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
@@ -8,8 +8,8 @@ import Stack_Stack from "Stack/Stack" /* 5925 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import components_Button_Button from "components/Button/Button" /* 5940 */;
 import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7819 */;
-import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9446 */;
-import useIsScreenLandscape from "useIsScreenLandscape" /* 10161 */;
+import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9448 */;
+import useIsScreenLandscape from "useIsScreenLandscape" /* 10163 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
@@ -67,7 +67,7 @@ export default function GuildRoleSubscriptionTierTemplateUpsellActionSheet(arg0)
   const intl = util.intl;
   obj5.accessibilityLabel = intl.string(util.t.gCgirr);
   const size = { style: tmp.videoContainer, src, width: tmp3, height: tmp3 / 1.7289156626506024, muted: true, paused: stateFromStores, ariaHidden: true };
-  obj5.children = closure_10(markAsDismissed(9142), size);
+  obj5.children = closure_10(markAsDismissed(9143), size);
   const items2 = [closure_10(View, obj5), , ];
   const obj6 = { style: tmp.info, children: null };
   const obj7 = { variant: "heading-lg/semibold", style: tmp.title, color: "mobile-text-heading-primary", children: null };

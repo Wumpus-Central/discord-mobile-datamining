@@ -1,11 +1,11 @@
-// === Module 19365: CallTransferDevices ===
+// === Module 19379: CallTransferDevices ===
 
-// Module 19365 (CallTransferDevices)
+// Module 19379 (CallTransferDevices)
 import _modDef3651 from "module_3651" /* 3651 */;
-import DeviceType from "DeviceType" /* 19366 */;
+import DeviceType from "DeviceType" /* 19380 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import SessionsStore from "SessionsStore" /* 5590 */;
-import CallTransferStore from "CallTransferStore" /* 12277 */;
+import CallTransferStore from "CallTransferStore" /* 12288 */;
 
 const require = globalThis.__r;
 

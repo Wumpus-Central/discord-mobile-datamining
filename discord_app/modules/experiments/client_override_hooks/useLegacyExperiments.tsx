@@ -1,6 +1,6 @@
-// === Module 12555: useLegacyExperiments ===
+// === Module 12566: useLegacyExperiments ===
 
-// Module 12555 (useLegacyExperiments)
+// Module 12566 (useLegacyExperiments)
 import ExperimentManager from "ExperimentManager" /* 5828 */;
 import _slicedToArray from "module_32" /* 32 */;
 import ExperimentStore from "ExperimentStore" /* 5824 */;

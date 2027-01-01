@@ -1,6 +1,6 @@
-// === Module 12685: LegacyUserProfileConnections ===
+// === Module 12696: LegacyUserProfileConnections ===
 
-// Module 12685 (LegacyUserProfileConnections)
+// Module 12696 (LegacyUserProfileConnections)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
@@ -9,12 +9,12 @@ import Text_Text from "Text/Text" /* 5926 */;
 import ToastUtils from "ToastUtils" /* 6116 */;
 import PlatformsDefault from "Platforms" /* 7644 */;
 import ClipboardUtils from "ClipboardUtils" /* 7869 */;
-import MaskedLinkUtils from "MaskedLinkUtils" /* 8154 */;
+import MaskedLinkUtils from "MaskedLinkUtils" /* 8155 */;
 import noop from "module_19" /* 19 */;
 import LocaleStore from "LocaleStore" /* 2199 */;
 import UserRecord from "UserRecord" /* 1411 */;
 import StreamerModeStore from "StreamerModeStore" /* 5600 */;
-import UserProfileStore from "UserProfileStore" /* 8041 */;
+import UserProfileStore from "UserProfileStore" /* 8042 */;
 
 const require = globalThis.__r;
 
@@ -362,7 +362,7 @@ class ConnectedApplicationUserRoleAccount {
             const obj = { style: closure_1.connectedAccountPoweredByText, children: null };
             let tmp5 = null;
             if (null != applicationRoleConnection.application.bot) {
-              const obj2 = { style: tmp3.connectedAccountPoweredByAvatar, user: null, size: null, guildId: "t" };
+              const obj2 = { style: tmp3.connectedAccountPoweredByAvatar, user: null, size: null, guildId: "isArray" };
               const tmp12 = new UserRecord(applicationRoleConnection.application.bot);
               obj2.user = tmp12;
               obj2.size = native.AvatarSizes.SIZE_16;
@@ -476,7 +476,7 @@ export default function LegacyUserProfileConnections(user) {
   const items5 = [LocaleStore];
   closure_130_3 = user(504).useStateFromStores(items5, () => LocaleStore.locale);
   const tmpResult7 = user(504);
-  closure_130_4 = user(9982).usePlatformAllowed({ forUserProfile: true });
+  closure_130_4 = user(9984).usePlatformAllowed({ forUserProfile: true });
   const found = memo1.filter((type) => {
     value = PlatformsDefault.get(type.type);
     let tmp2 = null != value;
@@ -498,8 +498,8 @@ export default function LegacyUserProfileConnections(user) {
         const intl = tmp(1114).intl;
         obj4.title = intl.string(tmp(1114).t.PHjkRE);
         obj4.children = mapped;
-        tmp10 = closure_14(stateFromStores(12693), obj4);
-        const tmp13 = stateFromStores(12693);
+        tmp10 = closure_14(stateFromStores(12704), obj4);
+        const tmp13 = stateFromStores(12704);
       }
       const obj5 = { children: null };
       const items6 = [tmp10, ];
@@ -507,10 +507,10 @@ export default function LegacyUserProfileConnections(user) {
       const intl2 = tmp(1114).intl;
       obj6.title = intl2.string(tmp(1114).t["3fe7U5"]);
       obj6.children = tmp8;
-      items6[1] = closure_14(stateFromStores(12693), obj6);
+      items6[1] = closure_14(stateFromStores(12704), obj6);
       obj5.children = items6;
       tmp17Result = closure_15(closure_16, obj5);
-      const tmp16 = stateFromStores(12693);
+      const tmp16 = stateFromStores(12704);
     }
   }
   return tmp17Result;

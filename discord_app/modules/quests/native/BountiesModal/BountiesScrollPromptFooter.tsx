@@ -1,14 +1,14 @@
-// === Module 17685: BountiesScrollPromptFooter ===
+// === Module 17699: BountiesScrollPromptFooter ===
 
-// Module 17685 (BountiesScrollPromptFooter)
+// Module 17699 (BountiesScrollPromptFooter)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
 import _modDef1662 from "module_1662" /* 1662 */;
 import timingPresets from "timingPresets" /* 6862 */;
-import AnimatedEnterExitItemDefault from "AnimatedEnterExitItem" /* 8951 */;
-import BountiesModalTransitionsRefactorExperiment from "BountiesModalTransitionsRefactorExperiment" /* 17686 */;
-import useVisibilityTransition from "useVisibilityTransition" /* 17687 */;
+import AnimatedEnterExitItemDefault from "AnimatedEnterExitItem" /* 8952 */;
+import BountiesModalTransitionsRefactorExperiment from "BountiesModalTransitionsRefactorExperiment" /* 17700 */;
+import useVisibilityTransition from "useVisibilityTransition" /* 17701 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 

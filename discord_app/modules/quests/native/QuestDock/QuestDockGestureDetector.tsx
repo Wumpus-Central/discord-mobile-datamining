@@ -1,13 +1,13 @@
-// === Module 17885: QuestDockGestureDetector ===
+// === Module 17899: QuestDockGestureDetector ===
 
-// Module 17885 (QuestDockGestureDetector)
+// Module 17899 (QuestDockGestureDetector)
 import nativeDefault from "native" /* 575 */;
 import _mod1715 from "module_1715" /* 1715 */;
 import HapticUtils from "HapticUtils" /* 5837 */;
 import LegacyBaseButton from "LegacyBaseButton" /* 7190 */;
-import QuestDockUtils from "QuestDockUtils" /* 12285 */;
-import useSafeAreaInsetsSharedValueDefault from "useSafeAreaInsetsSharedValue" /* 12339 */;
-import QuestDockVisibilityContextDefault from "QuestDockVisibilityContext" /* 17882 */;
+import QuestDockUtils from "QuestDockUtils" /* 12296 */;
+import useSafeAreaInsetsSharedValueDefault from "useSafeAreaInsetsSharedValue" /* 12350 */;
+import QuestDockVisibilityContextDefault from "QuestDockVisibilityContext" /* 17896 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -592,7 +592,7 @@ function useQuestDockSwipeGesture() {
   return memo;
 }
 const QuestDockMode = fn(6272).QuestDockMode;
-const QuestDockConstants = fn(12286);
+const QuestDockConstants = fn(12297);
 ({ QUEST_DOCK_COLLAPSED_HEIGHT: hasOwnProperty, QUEST_DOCK_CLOSED_HEIGHT: closure_6, QUEST_DOCK_VERTICAL_EDGE_GUTTER_EXPANDED: metroImportDefault, QUEST_DOCK_GESTURE_VERTICAL_DELTA_MINIMUM: closure_8, QUEST_DOCK_GESTURE_CLOSED_VERTICAL_DELTA_MINIMUM: closure_9, QUEST_DOCK_GESTURE_MODE_TRANSITION_HEIGHT: closure_10, QUEST_DOCK_GESTURE_MODE_CLOSED_TRANSITION_HEIGHT: closure_11, QUEST_DOCK_GESTURE_MODE_TRANSITION_VELOCITY: closure_12, QUEST_DOCK_GESTURE_TOUCH_MOVE_COUNT_THRESHOLD: map1, QUEST_DOCK_GESTURE_COLLAPSED_Y_OFFSET_FACTOR: closure_14, QUEST_DOCK_GESTURE_CLOSED_Y_OFFSET_FACTOR: closure_15, QUEST_DOCK_GESTURE_EXPANDED_EXCESS_HEIGHT_FACTOR: closure_16, QUEST_DOCK_EXTERNAL_SCROLL_DELTA_THRESHOLD: closure_17 } = QuestDockConstants);
 const jsx = fn(21).jsx;
 const IMPACT_MEDIUM = fn(5837).HapticFeedbackTypes.IMPACT_MEDIUM;

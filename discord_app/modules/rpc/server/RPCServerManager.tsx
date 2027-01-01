@@ -1,6 +1,6 @@
-// === Module 16998: RPCServerManager ===
+// === Module 17012: RPCServerManager ===
 
-// Module 16998 (RPCServerManager)
+// Module 17012 (RPCServerManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
@@ -8,15 +8,15 @@ import PlatformUtils from "PlatformUtils" /* 1383 */;
 import frameDeepLinks from "frameDeepLinks" /* 6185 */;
 import getSocketFrameDefault from "getSocketFrame" /* 7958 */;
 import transformUserDefault from "transformUser" /* 7963 */;
-import QuestTaskUtils from "QuestTaskUtils" /* 9944 */;
-import RPCHelpers from "RPCHelpers" /* 12294 */;
-import transformMessage from "transformMessage" /* 12295 */;
-import getRemoteIconURLDefault from "getRemoteIconURL" /* 12296 */;
-import ConjureVoiceSessionCoordinatorDefault from "ConjureVoiceSessionCoordinator" /* 16999 */;
-import useThermalState from "useThermalState" /* 17003 */;
-import activityInstanceConnectedParticipants from "activityInstanceConnectedParticipants" /* 17005 */;
+import QuestTaskUtils from "QuestTaskUtils" /* 9946 */;
+import RPCHelpers from "RPCHelpers" /* 12305 */;
+import transformMessage from "transformMessage" /* 12306 */;
+import getRemoteIconURLDefault from "getRemoteIconURL" /* 12307 */;
+import ConjureVoiceSessionCoordinatorDefault from "ConjureVoiceSessionCoordinator" /* 17013 */;
+import useThermalState from "useThermalState" /* 17017 */;
+import activityInstanceConnectedParticipants from "activityInstanceConnectedParticipants" /* 17019 */;
 import _slicedToArray from "module_32" /* 32 */;
-import QuestStore from "QuestStore" /* 9897 */;
+import QuestStore from "QuestStore" /* 9899 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
 import GuildStore from "GuildStore" /* 5262 */;
@@ -33,7 +33,7 @@ const TransportTypes = fn(6084).TransportTypes;
 const Constants = fn(1071);
 ({ ActivityActionTypes: closure_16, RelationshipTypes: closure_17, AnalyticEvents: closure_18, RPCCommands: closure_19, RPCEvents: closure_20, RPCCloseCodes: closure_21, ChannelTypes: closure_22 } = Constants);
 const FrameLayoutModes = fn(5580).FrameLayoutModes;
-const ActivityLayoutMode = fn(11219).ActivityLayoutMode;
+const ActivityLayoutMode = fn(11221).ActivityLayoutMode;
 const MediaEngineContextTypes = fn(5603).MediaEngineContextTypes;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/rpc/server/RPCServerManager.tsx");
@@ -121,7 +121,7 @@ class RPCServerManager {
       if (0 !== obj.rpcServer.subscriptions.length) {
         const rpcServer = obj.rpcServer;
         const result = rpcServer.dispatchToSubscriptions(constants3.VOICE_CHANNEL_SELECT, {}, (socket) => {
-          obj = obj(17002);
+          obj = obj(17016);
           if (obj.isGuildVoiceSocket(socket.socket)) {
             channel = channel.getChannel(channelId);
             let type;
@@ -142,11 +142,11 @@ class RPCServerManager {
       if (0 !== obj.rpcServer.subscriptions.length) {
         const rpcServer = obj.rpcServer;
         obj = { channel_id: tmp, message: transformMessage.transformServerMessage(tmp2), icon_url: null, title: null, body: null };
-        let tmp6 = null;
+        let tmp8 = null;
         if (null != icon) {
-          tmp6 = getRemoteIconURLDefault(icon);
+          tmp8 = getRemoteIconURLDefault(icon);
         }
-        obj.icon_url = tmp6;
+        obj.icon_url = tmp8;
         obj.title = tmp3;
         obj.body = tmp4;
         const result = rpcServer.dispatchToSubscriptions(constants3.NOTIFICATION_CREATE, {}, obj);
@@ -389,7 +389,7 @@ class RPCServerManager {
           closure_0 = obj.transformBaseRelationship(tmp2, user);
           const rpcServer = tmp3.rpcServer;
           const result = rpcServer.dispatchToSubscriptions(constants3.RELATIONSHIP_UPDATE, {}, (socket) => {
-            obj = obj(12294);
+            obj = obj(12305);
             return obj.transformApplicationRelationship(closure_0, socket.socket.application.id);
           });
         }
@@ -404,7 +404,7 @@ class RPCServerManager {
           closure_0 = obj.transformBaseRelationship(tmp2, user);
           const rpcServer = tmp3.rpcServer;
           const result = rpcServer.dispatchToSubscriptions(constants3.RELATIONSHIP_UPDATE, {}, (socket) => {
-            obj = obj(12294);
+            obj = obj(12305);
             return obj.transformApplicationRelationship(closure_0, socket.socket.application.id);
           });
         }
@@ -419,7 +419,7 @@ class RPCServerManager {
           closure_0 = obj.transformBaseRelationship(constants2.NONE, user);
           const rpcServer = tmp2.rpcServer;
           const result = rpcServer.dispatchToSubscriptions(constants3.RELATIONSHIP_UPDATE, {}, (socket) => {
-            obj = obj(12294);
+            obj = obj(12305);
             return obj.transformApplicationRelationship(closure_0, socket.socket.application.id);
           });
         }
@@ -441,7 +441,7 @@ class RPCServerManager {
             if (null == user) {
               return 0;
             } else {
-              obj = obj(12294);
+              obj = obj(12305);
               rpcServer = obj.transformBaseRelationship(relationshipType, user);
               rpcServer = rpcServer.rpcServer;
               const result = rpcServer.dispatchToSubscriptions(constants2.RELATIONSHIP_UPDATE, {}, (socket) => closure_0(dependencyMap[31]).transformApplicationRelationship(closure_0, socket.socket.application.id));
@@ -466,7 +466,7 @@ class RPCServerManager {
             if (null == user) {
               return 0;
             } else {
-              obj = obj(12294);
+              obj = obj(12305);
               rpcServer = obj.transformBaseRelationship(tmp, user);
               rpcServer = rpcServer.rpcServer;
               const result = rpcServer.dispatchToSubscriptions(constants2.RELATIONSHIP_UPDATE, {}, (socket) => closure_0(dependencyMap[31]).transformApplicationRelationship(closure_0, socket.socket.application.id));
@@ -496,7 +496,7 @@ class RPCServerManager {
             closure_0 = obj.transformBaseRelationship(relationshipType, user);
             const rpcServer = tmp.rpcServer;
             const result = rpcServer.dispatchToSubscriptions(constants3.RELATIONSHIP_UPDATE, {}, (socket) => {
-              obj = obj(12294);
+              obj = obj(12305);
               return obj.transformApplicationRelationship(closure_0, socket.socket.application.id);
             });
           }

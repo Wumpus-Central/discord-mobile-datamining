@@ -1,8 +1,8 @@
-// === Module 8921: EditCollectiblesActionCreators ===
+// === Module 8922: EditCollectiblesActionCreators ===
 
-// Module 8921 (EditCollectiblesActionCreators)
+// Module 8922 (EditCollectiblesActionCreators)
 import Constants from "Constants" /* 1071 */;
-import openUserSettings from "openUserSettings" /* 8441 */;
+import openUserSettings from "openUserSettings" /* 8442 */;
 import size from "module_2" /* 2 */;
 
 const UserSettingsSections = Constants.UserSettingsSections;

@@ -1,12 +1,12 @@
-// === Module 11189: useConjureSettingPickerOptions ===
+// === Module 11191: useConjureSettingPickerOptions ===
 
-// Module 11189 (useConjureSettingPickerOptions)
+// Module 11191 (useConjureSettingPickerOptions)
 import util from "util" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import PermissionUtilsAll from "PermissionUtils" /* 5335 */;
 import GuildActionCreatorsDefault from "GuildActionCreators" /* 6801 */;
 import ConjureUtils from "ConjureUtils" /* 7906 */;
-import useIsConjureProjectLive from "useIsConjureProjectLive" /* 11073 */;
+import useIsConjureProjectLive from "useIsConjureProjectLive" /* 11075 */;
 import noop from "module_19" /* 19 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
@@ -19,7 +19,7 @@ import RelationshipStore from "RelationshipStore" /* 5340 */;
 import StreamerModeStore from "StreamerModeStore" /* 5600 */;
 import UserStore from "UserStore" /* 1392 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 8005 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 8006 */;
 import BigFlagUtils from "BigFlagUtils" /* 1083 */;
 
 const require = globalThis.__r;

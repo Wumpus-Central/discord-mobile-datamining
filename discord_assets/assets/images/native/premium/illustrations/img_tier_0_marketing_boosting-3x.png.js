@@ -1,6 +1,6 @@
-// === Module 14707: ? ===
+// === Module 14720: ? ===
 
-// Module 14707
+// Module 14720
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/images/native/premium/illustrations/img_tier_0_marketing_boosting-3x.png.js");

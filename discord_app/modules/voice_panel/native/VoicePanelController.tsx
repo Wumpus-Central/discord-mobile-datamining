@@ -1,6 +1,6 @@
-// === Module 20522: VoicePanelController ===
+// === Module 20528: VoicePanelController ===
 
-// Module 20522 (VoicePanelController)
+// Module 20528 (VoicePanelController)
 import DurationsDefault from "Durations" /* 1088 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1109 */;
 import util from "util" /* 1114 */;
@@ -14,32 +14,32 @@ import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5786 */;
 import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5970 */;
 import ChatInputUtils from "ChatInputUtils" /* 5992 */;
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 6117 */;
-import DeviceOrientation from "DeviceOrientation" /* 9172 */;
-import MicrophoneSlashIcon from "MicrophoneSlashIcon" /* 9521 */;
-import ChannelRTCParticipants from "ChannelRTCParticipants" /* 10130 */;
-import cheapWorkletShallowEqual from "cheapWorkletShallowEqual" /* 10149 */;
-import EmbeddedActivitiesActionCreators from "EmbeddedActivitiesActionCreators" /* 10165 */;
-import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 11502 */;
-import StageChannelUnifiedCallExperiment from "StageChannelUnifiedCallExperiment" /* 12210 */;
-import VoicePanelCardLayoutManagerDefault from "VoicePanelCardLayoutManager" /* 12253 */;
-import VoicePanelPIPStateContext from "VoicePanelPIPStateContext" /* 12260 */;
-import CallTransferDockedCall from "CallTransferDockedCall" /* 12276 */;
-import VideoSlashIcon from "VideoSlashIcon" /* 16461 */;
-import applyActivityOrientationLockDefault from "applyActivityOrientationLock" /* 20488 */;
-import trackActivityThermalStateNoticeShown from "trackActivityThermalStateNoticeShown" /* 20525 */;
-import VoicePanelFloatingCTAUtils from "VoicePanelFloatingCTAUtils" /* 20526 */;
-import useVoicePanelDockMorphStateDefault from "useVoicePanelDockMorphState" /* 20531 */;
-import useIsVoicePanelParticipantFocusable from "useIsVoicePanelParticipantFocusable" /* 20532 */;
-import useVoicePanelParticipantsDefault from "useVoicePanelParticipants" /* 20534 */;
+import DeviceOrientation from "DeviceOrientation" /* 9173 */;
+import MicrophoneSlashIcon from "MicrophoneSlashIcon" /* 9523 */;
+import ChannelRTCParticipants from "ChannelRTCParticipants" /* 10132 */;
+import cheapWorkletShallowEqual from "cheapWorkletShallowEqual" /* 10151 */;
+import EmbeddedActivitiesActionCreators from "EmbeddedActivitiesActionCreators" /* 10167 */;
+import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 11513 */;
+import StageChannelUnifiedCallExperiment from "StageChannelUnifiedCallExperiment" /* 12221 */;
+import VoicePanelCardLayoutManagerDefault from "VoicePanelCardLayoutManager" /* 12264 */;
+import VoicePanelPIPStateContext from "VoicePanelPIPStateContext" /* 12271 */;
+import CallTransferDockedCall from "CallTransferDockedCall" /* 12287 */;
+import VideoSlashIcon from "VideoSlashIcon" /* 16475 */;
+import applyActivityOrientationLockDefault from "applyActivityOrientationLock" /* 20494 */;
+import trackActivityThermalStateNoticeShown from "trackActivityThermalStateNoticeShown" /* 20531 */;
+import VoicePanelFloatingCTAUtils from "VoicePanelFloatingCTAUtils" /* 20532 */;
+import useVoicePanelDockMorphStateDefault from "useVoicePanelDockMorphState" /* 20537 */;
+import useIsVoicePanelParticipantFocusable from "useIsVoicePanelParticipantFocusable" /* 20538 */;
+import useVoicePanelParticipantsDefault from "useVoicePanelParticipants" /* 20540 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5249 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5578 */;
 import ImpersonateStore from "ImpersonateStore" /* 5304 */;
-import AppFreezeStore from "AppFreezeStore" /* 9133 */;
-import SafeAreaDisabledStore from "SafeAreaDisabledStore" /* 14954 */;
-import ChannelCallLifecycleStore from "ChannelCallLifecycleStore" /* 10140 */;
+import AppFreezeStore from "AppFreezeStore" /* 9134 */;
+import SafeAreaDisabledStore from "SafeAreaDisabledStore" /* 14967 */;
+import ChannelCallLifecycleStore from "ChannelCallLifecycleStore" /* 10142 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import MediaEngineStore from "MediaEngineStore" /* 2140 */;
@@ -47,21 +47,21 @@ import PermissionStore from "PermissionStore" /* 5330 */;
 import RTCConnectionStore from "RTCConnectionStore" /* 5595 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;
 import VoiceStateStore from "VoiceStateStore" /* 5591 */;
-import VoicePanelStore from "VoicePanelStore" /* 8179 */;
+import VoicePanelStore from "VoicePanelStore" /* 8180 */;
 
 const require = globalThis.__r;
 
 require = fn;
 const AppState = fn(17).AppState;
-const VoicePanelConstants = fn(12251);
+const VoicePanelConstants = fn(12262);
 ({ VoicePanelModes: closure_21, getAnalyticsNameForVoicePanelMode: closure_22 } = VoicePanelConstants);
-const VoicePanelControlsConstants = fn(12249);
+const VoicePanelControlsConstants = fn(12260);
 ({ CONTROLS_HEIGHT: closure_23, CONTROLS_HEIGHT_PTT: closure_24, CONTROLS_HIDE_TIMEOUT: closure_25, VoicePanelControlsModes: closure_26 } = VoicePanelControlsConstants);
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_27, ComponentActions: closure_28, InputModes: closure_29 } = Constants);
 const ActivityPanelModes = fn(5582).ActivityPanelModes;
 const isActivityParticipant = fn(5593).isActivityParticipant;
-const MorphablePanelModes = fn(12252).MorphablePanelModes;
+const MorphablePanelModes = fn(12263).MorphablePanelModes;
 const jsxProd = fn(21);
 ({ jsx: items, jsxs: closure_34 } = jsxProd);
 let closure_35 = { code: "(function VoicePanelControllerTsx1(){let[focused,mode,connected]=this.__closure;var _focused$get;return[(_focused$get=focused.get())===null||_focused$get===void 0?void 0:_focused$get.id,mode.get(),connected.get()];})" };
@@ -246,17 +246,17 @@ export default function VoicePanelController(channelId) {
   sharedValue3 = tmp(1662).useSharedValue({});
   let obj4 = {};
   const tmpResult47 = tmp(1662);
-  const maxPanelWidth = tmp(20530).getMaxPanelWidth({ windowWidth: size.width, connected: isConnected, safeAreaLeft: rect.left, safeAreaRight: rect.right });
+  const maxPanelWidth = tmp(20536).getMaxPanelWidth({ windowWidth: size.width, connected: isConnected, safeAreaLeft: rect.left, safeAreaRight: rect.right });
   let obj5 = { windowWidth: size.width, connected: isConnected, safeAreaLeft: rect.left, safeAreaRight: rect.right };
-  const tmpResult48 = tmp(20530);
+  const tmpResult48 = tmp(20536);
   if (first3) {
     let obj6 = { drawerHeight: null, drawerWidth: null, drawerX: 0, drawerY: 0, pipX: -1, pipY: -1, animated: false, mode: null };
     ({ height: obj18.drawerHeight, width: obj18.drawerWidth } = size);
     obj6.mode = tmp19.PIP;
     let obj7 = obj6;
   } else {
-    obj7 = { drawerHeight: size.height, drawerWidth: maxPanelWidth, drawerX: tmp(20530).getPanelX(size.width, maxPanelWidth), drawerY: size.height, pipX: -1, pipY: -1, animated: true, mode: tmp19.PANEL };
-    const tmpResult50 = tmp(20530);
+    obj7 = { drawerHeight: size.height, drawerWidth: maxPanelWidth, drawerX: tmp(20536).getPanelX(size.width, maxPanelWidth), drawerY: size.height, pipX: -1, pipY: -1, animated: true, mode: tmp19.PANEL };
+    const tmpResult50 = tmp(20536);
   }
   sharedValue4 = tmp(1662).useSharedValue(obj7);
   const tmpResult49 = tmp(1662);
@@ -301,9 +301,9 @@ export default function VoicePanelController(channelId) {
   const tmpResult56 = tmp(1662);
   sharedValue11 = tmp(1662).useSharedValue({ gestureActive: false, x: 0, y: 0 });
   const tmpResult57 = tmp(1662);
-  let isHeldElsewhere = tmp(12276).useIsHeldElsewhere(channelId);
+  let isHeldElsewhere = tmp(12287).useIsHeldElsewhere(channelId);
   closure_130_8 = isHeldElsewhere;
-  const tmpResult58 = tmp(12276);
+  const tmpResult58 = tmp(12287);
   const sharedValue12 = tmp(1662).useSharedValue(isHeldElsewhere);
   closure_130_9 = sharedValue12;
   const items9 = [sharedValue12, isHeldElsewhere];
@@ -311,9 +311,9 @@ export default function VoicePanelController(channelId) {
     const result = sharedValue7.set(sharedValue6);
   }, items9);
   const tmpResult59 = tmp(1662);
-  const tmp41 = null != tmp(12276).useRemoteControlsSessionId(channelId);
+  const tmp41 = null != tmp(12287).useRemoteControlsSessionId(channelId);
   closure_130_10 = tmp41;
-  const tmpResult60 = tmp(12276);
+  const tmpResult60 = tmp(12287);
   const sharedValue13 = tmp(1662).useSharedValue(tmp41);
   closure_130_11 = sharedValue13;
   const items10 = [sharedValue13, tmp41];
@@ -596,7 +596,7 @@ export default function VoicePanelController(channelId) {
     VoicePanelControllerTsx10.__closure = items28;
     VoicePanelControllerTsx10.__workletHash = 739056177037;
     VoicePanelControllerTsx10.__initData = tmp95;
-    const items29 = [closure_46, tmp8(11502), tmp57Result, stateFromStores, closure_24, ];
+    const items29 = [closure_46, tmp8(11513), tmp57Result, stateFromStores, closure_24, ];
     let tmp99 = first4;
     items29[5] = first4;
     _require = undefined;
@@ -862,7 +862,7 @@ export default function VoicePanelController(channelId) {
       obj2 = cheapWorkletShallowEqual;
       tmp6 = tmp2;
     }, items43);
-    const tmp135 = tmp8(20532)(guildId, channelId, stateFromStores1);
+    const tmp135 = tmp8(20538)(guildId, channelId, stateFromStores1);
     closure_134_7 = tmp135;
     const items44 = [stateFromStores1, tmp135, callback8];
     const effect4 = obj2.useEffect(() => {
@@ -931,7 +931,7 @@ export default function VoicePanelController(channelId) {
     closure_135_7 = first8;
     closure_135_8 = tmp146;
     const tmpResult71 = tmp(1637);
-    const managerSubscription = tmp(12253).useManagerSubscription(first5);
+    const managerSubscription = tmp(12264).useManagerSubscription(first5);
     closure_135_9 = managerSubscription;
     const obj9 = { timeout: -1, layoutKey: managerSubscription, connected: isConnected, windowState: first7, safeAreaState: first8, contentDimensions: { width: 0, height: 0 } };
     const ref = obj2.useRef(obj9);
@@ -997,7 +997,7 @@ export default function VoicePanelController(channelId) {
           ref.current.safeAreaState = obj2;
           first5();
         }
-        obj = c0(10149);
+        obj = c0(10151);
       });
       const safeAreaInsets = channelId(_undefined2[42]).getSafeAreaInsets();
       let obj = channelId(_undefined2[42]);
@@ -1019,7 +1019,7 @@ export default function VoicePanelController(channelId) {
           ref.current.windowState = size;
           first5();
         }
-        obj3 = c0(10149);
+        obj3 = c0(10151);
       }
       closure_1 = _undefined(_undefined2[54])(updateWindowDimensions);
       obj2 = channelId(_undefined2[27]);
@@ -1189,7 +1189,7 @@ export default function VoicePanelController(channelId) {
       }
       tmp = first6 === constants.PANEL && stateFromStores2;
     }, items52);
-    const tmpResult72 = tmp(12253);
+    const tmpResult72 = tmp(12264);
     const items53 = [closure_50, sharedValue1, tmp57Result];
     _require = undefined;
     importDefault = undefined;
@@ -1206,7 +1206,7 @@ export default function VoicePanelController(channelId) {
     VoicePanelControllerTsx15.__closure = items54;
     VoicePanelControllerTsx15.__workletHash = 14860349997978;
     VoicePanelControllerTsx15.__initData = tmp162;
-    const items55 = [closure_51, tmp(10149).cheapWorkletArrayShallowEqual, tmp58.DRAWER, tmp19.PANEL, tmp(1715).scheduleOnRN, tmp(5992).dismissKeyboard];
+    const items55 = [closure_51, tmp(10151).cheapWorkletArrayShallowEqual, tmp58.DRAWER, tmp19.PANEL, tmp(1715).scheduleOnRN, tmp(5992).dismissKeyboard];
     closure_137_0 = undefined;
     closure_137_1 = undefined;
     closure_137_2 = undefined;
@@ -1294,7 +1294,7 @@ export default function VoicePanelController(channelId) {
     VoicePanelControllerTsx13.__closure = items60;
     VoicePanelControllerTsx13.__workletHash = 15466493412616;
     VoicePanelControllerTsx13.__initData = tmp179;
-    const items61 = [closure_49, tmp(10149).cheapWorkletArrayShallowEqual, tmp(5431).TransitionStates.YEETED, DISMISSED, tmp(1715).scheduleOnRN, callback7, PANEL4, PIP3, first2];
+    const items61 = [closure_49, tmp(10151).cheapWorkletArrayShallowEqual, tmp(5431).TransitionStates.YEETED, DISMISSED, tmp(1715).scheduleOnRN, callback7, PANEL4, PIP3, first2];
     closure_139_0 = undefined;
     closure_139_1 = undefined;
     closure_139_2 = undefined;
@@ -1395,11 +1395,11 @@ export default function VoicePanelController(channelId) {
     VoicePanelControllerTsx19.__initData = tmp197;
     const derivedValue1 = tmp(1662).useDerivedValue(VoicePanelControllerTsx19);
     const obj11 = { mode: sharedValue1, controlsSpecs: tmp57Result, safeArea: sharedValue3, windowDimensions: sharedValue2, dockHeight: derivedValue1 };
-    const tmp201 = tmp8(20535)(obj11);
+    const tmp201 = tmp8(20541)(obj11);
     pipAvoidanceSpecs = tmp201;
     const tmpResult76 = tmp(1662);
     const obj12 = { channelId, connected: isConnected, focusedId: stateFromStores1, layoutManager: first5, mode: first6, windowDimensions: sharedValue2, pipAvoidanceSpecs: tmp201, safeArea: sharedValue3 };
-    const controllerPIPState = tmp(20536).useControllerPIPState(obj12);
+    const controllerPIPState = tmp(20542).useControllerPIPState(obj12);
     closure_140_0 = channelId;
     closure_140_1 = first6;
     closure_140_2 = obj2.useRef(null);
@@ -1494,7 +1494,7 @@ export default function VoicePanelController(channelId) {
       batchedStoreListener.attach("thermal-state-reactions-" + batchedStoreListener);
       return () => batchedStoreListener.detach();
     }, items67);
-    const tmpResult77 = tmp(20536);
+    const tmpResult77 = tmp(20542);
     const items68 = [callback13, sharedValue7, controllerPIPState.id];
     _require = undefined;
     importDefault = undefined;
@@ -1516,7 +1516,7 @@ export default function VoicePanelController(channelId) {
     VoicePanelControllerTsx3.__closure = items69;
     VoicePanelControllerTsx3.__workletHash = 9944650826374;
     VoicePanelControllerTsx3.__initData = tmp210;
-    const items70 = [dismissToPIPGestureRef, tmp(10149).cheapWorkletArrayShallowEqual, tmp(1715).scheduleOnRN, callback10];
+    const items70 = [dismissToPIPGestureRef, tmp(10151).cheapWorkletArrayShallowEqual, tmp(1715).scheduleOnRN, callback10];
     closure_142_0 = undefined;
     closure_142_1 = undefined;
     closure_142_2 = undefined;
@@ -1584,7 +1584,7 @@ export default function VoicePanelController(channelId) {
     VoicePanelControllerTsx1.__closure = items74;
     VoicePanelControllerTsx1.__workletHash = 7885006587204;
     VoicePanelControllerTsx1.__initData = tmp223;
-    const items75 = [pipAvoidanceSpecs, tmp(10149).cheapWorkletArrayShallowEqual, tmp(1715).scheduleOnRN, callback11];
+    const items75 = [pipAvoidanceSpecs, tmp(10151).cheapWorkletArrayShallowEqual, tmp(1715).scheduleOnRN, callback11];
     closure_144_0 = undefined;
     closure_144_1 = undefined;
     closure_144_2 = undefined;
@@ -1617,7 +1617,7 @@ export default function VoicePanelController(channelId) {
       channelId({ mode: constants2.FLOATING_DEFAULT });
     }, items77);
     const obj13 = { onTransition: callback12 };
-    tmp8(20523)(obj13);
+    tmp8(20529)(obj13);
     closure_146_0 = callback5;
     closure_146_1 = obj2.useRef(false);
     closure_146_2 = obj2.useRef(0);
@@ -1683,9 +1683,9 @@ export default function VoicePanelController(channelId) {
         }
       }
     }, items83);
-    tmp8(20541)(channelId, sharedValue1, callback7, sharedValue);
-    tmp8(20542)(first2, sharedValue1, callback7);
-    tmp8(20490)();
+    tmp8(20547)(channelId, sharedValue1, callback7, sharedValue);
+    tmp8(20548)(first2, sharedValue1, callback7);
+    tmp8(20496)();
     closure_147_0 = isConnected;
     closure_147_1 = first6;
     closure_147_2 = stateFromStores1;
@@ -1760,12 +1760,12 @@ export default function VoicePanelController(channelId) {
       }
       let tmp2 = true === isGuildStageVoiceResult;
       if (tmp2) {
-        tmp2 = !channelId(12210).isStageUnifiedCall(channel, "VoicePanelController");
-        const obj2 = channelId(12210);
+        tmp2 = !channelId(12221).isStageUnifiedCall(channel, "VoicePanelController");
+        const obj2 = channelId(12221);
       }
       if (!tmp2) {
-        const result = channelId(9172).restoreDefaultOrientation();
-        const obj3 = channelId(9172);
+        const result = channelId(9173).restoreDefaultOrientation();
+        const obj3 = channelId(9173);
       }
     }, []);
     closure_148_0 = channelId;
@@ -1817,11 +1817,11 @@ export default function VoicePanelController(channelId) {
     }
     const obj16 = { value: tmp262, children: null };
     const obj17 = { channelId };
-    const items88 = [dismissPanel(tmp(19356).CallTransferAnnouncer, obj17), channelId.children];
+    const items88 = [dismissPanel(tmp(19370).CallTransferAnnouncer, obj17), channelId.children];
     obj16.children = items88;
-    obj15.children = callback8(tmp8(14449).Provider, obj16);
-    obj14.children = dismissPanel(tmp(12260).VoicePanelPIPStateContext.Provider, obj15);
-    return dismissPanel(tmp8(12250).Provider, obj14);
+    obj15.children = callback8(tmp8(14462).Provider, obj16);
+    obj14.children = dismissPanel(tmp(12271).VoicePanelPIPStateContext.Provider, obj15);
+    return dismissPanel(tmp8(12261).Provider, obj14);
   }
   tmp59 = first4;
   const tmpResult64 = tmp(1662);

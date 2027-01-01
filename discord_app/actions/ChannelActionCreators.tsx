@@ -1,6 +1,6 @@
-// === Module 8191: ChannelActionCreators ===
+// === Module 8192: ChannelActionCreators ===
 
-// Module 8191 (ChannelActionCreators)
+// Module 8192 (ChannelActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import util from "util" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
@@ -12,10 +12,10 @@ import SurveyActionTypes from "SurveyActionTypes" /* 5778 */;
 import transitionToChannel from "transitionToChannel" /* 5966 */;
 import preloadChannelDefault from "preloadChannel" /* 5969 */;
 import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6240 */;
-import isChangelogChannelDefault from "isChangelogChannel" /* 8158 */;
+import isChangelogChannelDefault from "isChangelogChannel" /* 8159 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ChangelogStore from "ChangelogStore" /* 8192 */;
+import ChangelogStore from "ChangelogStore" /* 8193 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import ReadStateStore from "ReadStateStore" /* 5577 */;
 
@@ -559,8 +559,8 @@ export default {
         obj = channel2;
       }
       if (!tmp10) {
-        const result = name(8203).checkGuildTemplateDirty(closure_128_2);
-        name(8203);
+        const result = name(8204).checkGuildTemplateDirty(closure_128_2);
+        name(8204);
       }
       return closure_128_1;
     })();

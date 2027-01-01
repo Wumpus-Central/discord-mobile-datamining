@@ -1,6 +1,6 @@
-// === Module 10755: carouselMediaItems ===
+// === Module 10757: carouselMediaItems ===
 
-// Module 10755 (carouselMediaItems)
+// Module 10757 (carouselMediaItems)
 import StoreUtils from "StoreUtils" /* 6156 */;
 import SlayerStorefrontUtils from "SlayerStorefrontUtils" /* 7922 */;
 import size from "module_2" /* 2 */;

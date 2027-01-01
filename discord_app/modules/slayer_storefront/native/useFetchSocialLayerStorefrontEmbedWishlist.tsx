@@ -1,19 +1,19 @@
-// === Module 12571: useFetchSocialLayerStorefrontEmbedWishlist ===
+// === Module 12582: useFetchSocialLayerStorefrontEmbedWishlist ===
 
-// Module 12571 (useFetchSocialLayerStorefrontEmbedWishlist)
-import WishlistFetchSource from "WishlistFetchSource" /* 8992 */;
-import WishlistActionCreatorsDefault from "WishlistActionCreators" /* 8993 */;
-import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8995 */;
+// Module 12582 (useFetchSocialLayerStorefrontEmbedWishlist)
+import WishlistFetchSource from "WishlistFetchSource" /* 8993 */;
+import WishlistActionCreatorsDefault from "WishlistActionCreators" /* 8994 */;
+import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8996 */;
 import noop from "module_19" /* 19 */;
-import UserProfileStore from "UserProfileStore" /* 8041 */;
-import WishlistStore from "WishlistStore" /* 8986 */;
+import UserProfileStore from "UserProfileStore" /* 8042 */;
+import WishlistStore from "WishlistStore" /* 8987 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import UserStore from "UserStore" /* 1392 */;
 
 const require = globalThis.__r;
 
 require = fn;
-let closure_8 = { user: "isArray", profile: "formatToPlainString", wishlistId: "data", wishlist: "2026-11-mobile-voice-message-playback-speed", updatedAt: "user", storedUpdatedAt: null, fetching: null, error: "Daily limit" };
+let closure_8 = { user: "isArray", profile: "formatToPlainString", wishlistId: "data", wishlist: "2026-11-mobile-voice-message-playback-speed", updatedAt: "user", storedUpdatedAt: null, fetching: null, error: "primary" };
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/slayer_storefront/native/useFetchSocialLayerStorefrontEmbedWishlist.tsx");
 

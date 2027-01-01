@@ -1,19 +1,19 @@
-// === Module 18805: useUsernameRegistrationStep ===
+// === Module 18819: useUsernameRegistrationStep ===
 
-// Module 18805 (useUsernameRegistrationStep)
+// Module 18819 (useUsernameRegistrationStep)
 import util from "util" /* 1114 */;
 import Link from "Link" /* 1510 */;
-import UniqueUsernamesTypes from "UniqueUsernamesTypes" /* 17352 */;
-import RegistrationStepsUtils from "RegistrationStepsUtils" /* 18781 */;
+import UniqueUsernamesTypes from "UniqueUsernamesTypes" /* 17366 */;
+import RegistrationStepsUtils from "RegistrationStepsUtils" /* 18795 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import UniqueUsernamesStore from "UniqueUsernamesStore" /* 17355 */;
+import UniqueUsernamesStore from "UniqueUsernamesStore" /* 17369 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const useRegistrationUIStore = fn(18782).useRegistrationUIStore;
-const RegistrationConstants = fn(18783);
+const useRegistrationUIStore = fn(18796).useRegistrationUIStore;
+const RegistrationConstants = fn(18797);
 ({ authStateToRegisterTransitionStep: metroImportDefault, RegistrationTransitionActionTypes: closure_8 } = RegistrationConstants);
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/auth/native/components/utils/useUsernameRegistrationStep.tsx");

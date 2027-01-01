@@ -1,9 +1,9 @@
-// === Module 11418: DeviceMedia ===
+// === Module 11439: DeviceMedia ===
 
-// Module 11418 (DeviceMedia)
+// Module 11439 (DeviceMedia)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import getDeviceMediaPhotosDefault from "getDeviceMediaPhotos" /* 11419 */;
+import getDeviceMediaPhotosDefault from "getDeviceMediaPhotos" /* 11440 */;
 import module_560 from "module_560" /* 560 */;
 import size from "module_2" /* 2 */;
 
@@ -92,7 +92,7 @@ export default {
                     lastAssetIndex(page[2]).track(constants.MEDIA_PICKER_INFINITE_SCROLL_PAGED, { page, has_reached_end: tmp12 });
                   }
           };
-          lastAssetIndex(11419)(obj2);
+          lastAssetIndex(11440)(obj2);
         }
         obj = assets(1383);
       }

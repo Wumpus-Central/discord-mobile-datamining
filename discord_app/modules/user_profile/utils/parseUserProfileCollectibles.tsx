@@ -1,6 +1,6 @@
-// === Module 8048: parseUserProfileCollectibles ===
+// === Module 8049: parseUserProfileCollectibles ===
 
-// Module 8048 (parseUserProfileCollectibles)
+// Module 8049 (parseUserProfileCollectibles)
 import CollectiblesItemType from "CollectiblesItemType" /* 2121 */;
 import size from "module_2" /* 2 */;
 

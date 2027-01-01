@@ -1,22 +1,22 @@
-// === Module 19470: ICYMICustomScoresGuildScreen ===
+// === Module 19484: ICYMICustomScoresGuildScreen ===
 
-// Module 19470 (ICYMICustomScoresGuildScreen)
+// Module 19484 (ICYMICustomScoresGuildScreen)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
 import Text_Text from "Text/Text" /* 5926 */;
-import ICYMIUtils from "ICYMIUtils" /* 9186 */;
-import ChannelListState from "ChannelListState" /* 9992 */;
-import ChevronSmallDownIcon from "ChevronSmallDownIcon" /* 11372 */;
-import ICYMIContentSettingControl from "ICYMIContentSettingControl" /* 19472 */;
+import ICYMIUtils from "ICYMIUtils" /* 9187 */;
+import ChannelListState from "ChannelListState" /* 9994 */;
+import ChevronSmallDownIcon from "ChevronSmallDownIcon" /* 11376 */;
+import ICYMIContentSettingControl from "ICYMIContentSettingControl" /* 19486 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ChannelListStore from "ChannelListStore" /* 9990 */;
+import ChannelListStore from "ChannelListStore" /* 9992 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6266 */;
-import ICYMIStore from "ICYMIStore" /* 9175 */;
+import ICYMIStore from "ICYMIStore" /* 9176 */;
 
 require = fn;
 function ICYMICustomScoreChannelRow(channelId) {
@@ -151,9 +151,9 @@ export default function ICYMICustomScoresGuildScreen(navigation) {
   const items2 = [ICYMIStore];
   const stateFromStores1 = navigation(504).useStateFromStores(items2, () => ICYMIStore.getCustomGuildScore(guildId));
   const tmp2Result = navigation(504);
-  const numberToCustomScoreResult = navigation(9186).numberToCustomScore(stateFromStores1);
+  const numberToCustomScoreResult = navigation(9187).numberToCustomScore(stateFromStores1);
   noop = numberToCustomScoreResult;
-  const tmp2Result3 = navigation(9186);
+  const tmp2Result3 = navigation(9187);
   const items3 = [ChannelListStore];
   guildChannels = navigation(504).useStateFromStoresObject(items3, () => ChannelListStore.getGuild(guildId)).guildChannels;
   const items4 = [numberToCustomScoreResult, guildChannels];

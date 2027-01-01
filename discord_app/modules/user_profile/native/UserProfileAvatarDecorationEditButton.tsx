@@ -1,8 +1,8 @@
-// === Module 17304: UserProfileAvatarDecorationEditButton ===
+// === Module 17318: UserProfileAvatarDecorationEditButton ===
 
-// Module 17304 (UserProfileAvatarDecorationEditButton)
+// Module 17318 (UserProfileAvatarDecorationEditButton)
 import nativeDefault from "native" /* 575 */;
-import avatar_decorations_AvatarDecorationUtils from "avatar_decorations/AvatarDecorationUtils" /* 8892 */;
+import avatar_decorations_AvatarDecorationUtils from "avatar_decorations/AvatarDecorationUtils" /* 8893 */;
 import noop from "module_19" /* 19 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
 

@@ -1,13 +1,13 @@
-// === Module 20040: ChannelContent ===
+// === Module 20046: ChannelContent ===
 
-// Module 20040 (ChannelContent)
+// Module 20046 (ChannelContent)
 import Text_Text from "Text/Text" /* 5926 */;
 import isRoleRequiredDefault from "isRoleRequired" /* 6953 */;
 import LockIcon from "LockIcon" /* 6986 */;
-import WarningIcon from "WarningIcon" /* 8271 */;
-import ChannelListLayout from "ChannelListLayout" /* 11619 */;
-import GuildRoleSubscriptionGatedChannelIconDefault from "GuildRoleSubscriptionGatedChannelIcon" /* 18961 */;
-import guild_channels_ChannelTitleDefault from "guild_channels/ChannelTitle" /* 20041 */;
+import WarningIcon from "WarningIcon" /* 8272 */;
+import ChannelListLayout from "ChannelListLayout" /* 11630 */;
+import GuildRoleSubscriptionGatedChannelIconDefault from "GuildRoleSubscriptionGatedChannelIcon" /* 18975 */;
+import guild_channels_ChannelTitleDefault from "guild_channels/ChannelTitle" /* 20047 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

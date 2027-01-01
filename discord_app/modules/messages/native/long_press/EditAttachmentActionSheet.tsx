@@ -1,6 +1,6 @@
-// === Module 12790: EditAttachmentActionSheet ===
+// === Module 12801: EditAttachmentActionSheet ===
 
-// Module 12790 (EditAttachmentActionSheet)
+// Module 12801 (EditAttachmentActionSheet)
 import util from "util" /* 1114 */;
 import FlagUtils from "FlagUtils" /* 1410 */;
 import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5407 */;
@@ -11,7 +11,7 @@ import TableCheckboxRow from "TableCheckboxRow" /* 7022 */;
 import TextArea from "TextArea" /* 7621 */;
 import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7818 */;
 import ActionSheet from "ActionSheet" /* 7877 */;
-import useBottomSheetRef from "useBottomSheetRef" /* 8909 */;
+import useBottomSheetRef from "useBottomSheetRef" /* 8910 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -20,7 +20,7 @@ import MessageStore from "MessageStore" /* 6334 */;
 require = fn;
 let closure_7 = fn(5403).LEGACY_SPOILER_ATTACHMENT_PREFIX;
 const MessageAttachmentFlags = fn(1071).MessageAttachmentFlags;
-let maxLength = fn(11459).MAX_ATTACHMENT_DESCRIPTION_LENGTH;
+let maxLength = fn(11468).MAX_ATTACHMENT_DESCRIPTION_LENGTH;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
 const size = fn(2);
@@ -147,7 +147,7 @@ export default function EditAttachmentActionSheet(arg0) {
   const tmp7Result3 = first1(first2.useState(false), 2);
   first2 = tmp7Result3[0];
   closure_6 = tmp7Result3[1];
-  const tmp5 = attachment(9110)(attachment);
+  const tmp5 = attachment(9111)(attachment);
   [tmp17, c7] = first1(first2.useState(), 2);
   let intl = util.intl;
   let stringResult = intl.string(util.t.Y8ujqr);

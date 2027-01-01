@@ -1,6 +1,6 @@
-// === Module 17854: QuestServerBlock ===
+// === Module 17868: QuestServerBlock ===
 
-// Module 17854 (QuestServerBlock)
+// Module 17868 (QuestServerBlock)
 import nativeDefault from "native" /* 575 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;
 import GuildRecordUtils from "GuildRecordUtils" /* 5271 */;
@@ -8,11 +8,11 @@ import useToken from "useToken" /* 5917 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import LinearGradientDefault from "LinearGradient" /* 5953 */;
 import useThemeDefault from "useTheme" /* 6215 */;
-import inlineStyles from "inlineStyles" /* 8276 */;
-import tinycolorDefault from "tinycolor" /* 8532 */;
-import useAvatarColorDefault from "useAvatarColor" /* 8881 */;
-import GuildProfileView from "GuildProfileView" /* 9582 */;
-import guild_profile_GuildProfileUtils from "guild_profile/GuildProfileUtils" /* 9584 */;
+import inlineStyles from "inlineStyles" /* 8277 */;
+import tinycolorDefault from "tinycolor" /* 8533 */;
+import useAvatarColorDefault from "useAvatarColor" /* 8882 */;
+import GuildProfileView from "GuildProfileView" /* 9584 */;
+import guild_profile_GuildProfileUtils from "guild_profile/GuildProfileUtils" /* 9586 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1392 */;
@@ -124,7 +124,7 @@ export default function QuestServerBlock(profile) {
   dependencyMap = undefined;
   items = [profile];
   const memo = noop.useMemo(() => GuildRecordUtils.fromGuildProfile(profile), items);
-  const QuestJoinServerBannerExperiment = profile(17855).QuestJoinServerBannerExperiment;
+  const QuestJoinServerBannerExperiment = profile(17869).QuestJoinServerBannerExperiment;
   const showBanner = QuestJoinServerBannerExperiment.useConfig({ location: "quest_join_server_mobile_sheet" }).showBanner;
   let guildDiscoverySplashURL = null;
   if (showBanner) {
@@ -185,14 +185,14 @@ export default function QuestServerBlock(profile) {
       const obj12 = { children: null };
       const obj13 = { id, cx: "50%", cy: "0%", rx: "75%", ry: "55%", children: null };
       const obj15 = { offset: "0", stopColor: token, stopOpacity: 0.5 };
-      const items3 = [closure_10(tmp2(8276).Stop, obj15), , ];
+      const items3 = [closure_10(tmp2(8277).Stop, obj15), , ];
       const obj16 = { offset: "0.6", stopColor: token, stopOpacity: 0.2 };
-      items3[1] = closure_10(tmp2(8276).Stop, obj16);
+      items3[1] = closure_10(tmp2(8277).Stop, obj16);
       const obj17 = { offset: "1", stopColor: token, stopOpacity: 0 };
-      items3[2] = closure_10(tmp2(8276).Stop, obj17);
+      items3[2] = closure_10(tmp2(8277).Stop, obj17);
       obj13.children = items3;
-      obj12.children = closure_11(tmp2(8276).RadialGradient, obj13);
-      const items4 = [closure_10(tmp2(8276).Defs, obj12), , ];
+      obj12.children = closure_11(tmp2(8277).RadialGradient, obj13);
+      const items4 = [closure_10(tmp2(8277).Defs, obj12), , ];
       const size2 = { x: 0.5, y: 0.5, width: null, height: null, rx: null, stroke: null, strokeWidth: 1, fill: "none" };
       const _Math = Math;
       size2.width = Math.max(0, size.width - 1);
@@ -200,7 +200,7 @@ export default function QuestServerBlock(profile) {
       size2.height = Math.max(0, size.height - 1);
       size2.rx = tmp8(575).space.PX_20 - 0.5;
       size2.stroke = token1;
-      items4[1] = closure_10(tmp2(8276).Rect, size2);
+      items4[1] = closure_10(tmp2(8277).Rect, size2);
       const size3 = { x: 0.5, y: 0.5, width: null, height: null, rx: null, stroke: null, strokeWidth: 1, fill: "none" };
       const _Math3 = Math;
       size3.width = Math.max(0, size.width - 1);
@@ -209,9 +209,9 @@ export default function QuestServerBlock(profile) {
       size3.rx = tmp8(575).space.PX_20 - 0.5;
       const _HermesInternal = HermesInternal;
       size3.stroke = "url(#" + id + ")";
-      items4[2] = closure_10(tmp2(8276).Rect, size3);
+      items4[2] = closure_10(tmp2(8277).Rect, size3);
       size1.children = items4;
-      tmp16Result = closure_11(tmp2(8276).Svg, size1);
+      tmp16Result = closure_11(tmp2(8277).Svg, size1);
     }
     items2[1] = tmp16Result;
     const obj18 = { style: tmp7.body, children: null };
@@ -223,7 +223,7 @@ export default function QuestServerBlock(profile) {
     const obj22 = { variant: "heading-lg/semibold", color: "text-strong", lineClamp: 2, style: tmp7.name, children: profile.name };
     const items6 = [closure_10(tmp2(5926).Text, obj22), ];
     const obj23 = { guild: memo, style: tmp7.badge };
-    items6[1] = closure_10(tmp8(9589), obj23);
+    items6[1] = closure_10(tmp8(9591), obj23);
     obj21.children = items6;
     items5[1] = closure_11(closure_6, obj21);
     let tmp29Result = "" !== profile.description;
@@ -241,20 +241,20 @@ export default function QuestServerBlock(profile) {
       const obj26 = { children: null };
       const obj27 = { id: id1, x1: "0", y1: "0", x2: "1", y2: "0", children: null };
       const obj28 = { offset: "0", stopColor: token1, stopOpacity: 0 };
-      const items7 = [closure_10(tmp2(8276).Stop, obj28), , ];
+      const items7 = [closure_10(tmp2(8277).Stop, obj28), , ];
       const obj29 = { offset: "0.5", stopColor: token1, stopOpacity: 0.6 };
-      items7[1] = closure_10(tmp2(8276).Stop, obj29);
+      items7[1] = closure_10(tmp2(8277).Stop, obj29);
       const obj30 = { offset: "1", stopColor: token1, stopOpacity: 0 };
-      items7[2] = closure_10(tmp2(8276).Stop, obj30);
+      items7[2] = closure_10(tmp2(8277).Stop, obj30);
       obj27.children = items7;
-      obj26.children = closure_11(tmp2(8276).LinearGradient, obj27);
-      const items8 = [closure_10(tmp2(8276).Defs, obj26), ];
+      obj26.children = closure_11(tmp2(8277).LinearGradient, obj27);
+      const items8 = [closure_10(tmp2(8277).Defs, obj26), ];
       const size5 = { width: "100%", height: 0.3, fill: null };
       const _HermesInternal2 = HermesInternal;
       size5.fill = "url(#" + id1 + ")";
-      items8[1] = closure_10(tmp2(8276).Rect, size5);
+      items8[1] = closure_10(tmp2(8277).Rect, size5);
       size4.children = items8;
-      tmp16Result2 = closure_11(tmp2(8276).Svg, size4);
+      tmp16Result2 = closure_11(tmp2(8277).Svg, size4);
     }
     const items9 = [tmp16Result2, ];
     const obj31 = { style: null, children: null };

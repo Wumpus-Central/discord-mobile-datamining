@@ -1,6 +1,6 @@
-// === Module 13568: ? ===
+// === Module 13579: ? ===
 
-// Module 13568
+// Module 13579
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/voice_bg_400w.png.js");

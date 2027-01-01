@@ -1,6 +1,6 @@
-// === Module 20135: ChannelNameHeader ===
+// === Module 20141: ChannelNameHeader ===
 
-// Module 20135 (ChannelNameHeader)
+// Module 20141 (ChannelNameHeader)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
 import _modDef4435 from "module_4435" /* 4435 */;
@@ -9,7 +9,7 @@ import transitionToChannel from "transitionToChannel" /* 5966 */;
 import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5978 */;
 import ChannelUtils from "ChannelUtils" /* 6014 */;
 import utils_ChannelUtils from "utils/ChannelUtils" /* 6921 */;
-import GroupDMAvatarDefault from "GroupDMAvatar" /* 10255 */;
+import GroupDMAvatarDefault from "GroupDMAvatar" /* 10257 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildStore from "GuildStore" /* 5262 */;
@@ -47,7 +47,7 @@ function DirectMessageIcon(channel) {
   }, items2);
   let tmp9Result = null;
   if (null != stateFromStores) {
-    const obj2 = { avatarDecoration: stateFromStores.avatarDecoration, user: stateFromStores, guildId: "y", size: tmp2(1189).AvatarSizes.NORMAL, status: null, isMobileOnline: null, isVROnline: null, statusStyle: null };
+    const obj2 = { avatarDecoration: stateFromStores.avatarDecoration, user: stateFromStores, guildId: "y", size: tmp2(1189).AvatarSizes.NORMAL, status: "done", isMobileOnline: true, isVROnline: null, statusStyle: "body-sm/medium" };
     let isSystemUserResult;
     if (stateFromStores != null) {
       isSystemUserResult = stateFromStores.isSystemUser();

@@ -1,6 +1,6 @@
-// === Module 21070: GuildSettingsStickerCreate ===
+// === Module 21076: GuildSettingsStickerCreate ===
 
-// Module 21070 (GuildSettingsStickerCreate)
+// Module 21076 (GuildSettingsStickerCreate)
 import nativeDefault from "native" /* 575 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2198 */;
@@ -8,9 +8,9 @@ import UnicodeEmojisDefault from "UnicodeEmojis" /* 5344 */;
 import useInitialValueDefault from "useInitialValue" /* 6885 */;
 import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7519 */;
 import EmojiDefault from "Emoji" /* 7799 */;
-import useSafeAreaAvoidingInputsDefault from "useSafeAreaAvoidingInputs" /* 11460 */;
-import StickerDefault from "Sticker" /* 11654 */;
-import openEmojiPickerActionSheet from "openEmojiPickerActionSheet" /* 12113 */;
+import useSafeAreaAvoidingInputsDefault from "useSafeAreaAvoidingInputs" /* 11469 */;
+import StickerDefault from "Sticker" /* 11665 */;
+import openEmojiPickerActionSheet from "openEmojiPickerActionSheet" /* 12124 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -212,17 +212,17 @@ export default function GuildSettingsStickerCreate(stickerId) {
                   c4 = 0;
                   closure_1_18.current = false;
                   closure_1_19(false);
-                  const result = closure_2_0(21071).showGuildSettingsStickerError();
+                  const result = closure_2_0(21077).showGuildSettingsStickerError();
                   c5 = 3;
-                  closure_2_0(21071);
+                  closure_2_0(21077);
                 } else if (arg0 === 1) {
                   c5 = 3;
                   throw value;
                 } else if (arg0 !== 2) {
                   v2();
-                  const result1 = closure_2_0(21071).showGuildSettingsStickerSuccess();
+                  const result1 = closure_2_0(21077).showGuildSettingsStickerSuccess();
                   c4 = 0;
-                  closure_2_0(21071);
+                  closure_2_0(21077);
                 }
                 return value;
               });
@@ -258,7 +258,7 @@ export default function GuildSettingsStickerCreate(stickerId) {
                       const obj4 = {
                         value: commitSave(() => {
                                             const obj2 = { name, tags: null, description: null };
-                                            const obj = stickerId(11845);
+                                            const obj = stickerId(11856);
                                             obj2.tags = stickerId(6721).getStickerTagForEmoji(closure_2);
                                             let str = closure_2_8;
                                             if (closure_2_8 == null) {
@@ -281,7 +281,7 @@ export default function GuildSettingsStickerCreate(stickerId) {
                         const obj5 = {
                           value: commitSave(() => {
                                                 const obj2 = { guildId, name, tags: null, description: null, uri: null, mimeType: "image/png", platform: "mobile", originalMd5: null };
-                                                const obj = stickerId(11845);
+                                                const obj = stickerId(11856);
                                                 obj2.tags = stickerId(6721).getStickerTagForEmoji(closure_2);
                                                 let str = closure_2_8;
                                                 if (closure_2_8 == null) {
@@ -485,7 +485,7 @@ export default function GuildSettingsStickerCreate(stickerId) {
     obj18.style = tmp.stickerPreviewImage;
     tmp35Result = tmp35(first, obj18);
   } else {
-    tmp35Result = tmp35(tmp34(21072).StickerPlusIcon, { size: "lg" });
+    tmp35Result = tmp35(tmp34(21078).StickerPlusIcon, { size: "lg" });
   }
   obj16.children = tmp35Result;
   items4[1] = onPressEmoji(stickerId(7032).PressableHighlight, obj16);
@@ -514,7 +514,7 @@ export default function GuildSettingsStickerCreate(stickerId) {
     let tmp35Result2 = tmp35(EmojiDefault, obj22);
     const tmp15Result5 = EmojiDefault;
   } else {
-    tmp35Result2 = tmp35(tmp34(9723).ReactionIcon, { size: "md", color: "text-subtle" });
+    tmp35Result2 = tmp35(tmp34(9725).ReactionIcon, { size: "md", color: "text-subtle" });
   }
   const items5 = [tmp35Result2, ];
   if (null != first2) {

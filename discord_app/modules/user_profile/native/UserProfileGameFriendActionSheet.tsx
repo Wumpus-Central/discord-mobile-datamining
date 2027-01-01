@@ -1,9 +1,9 @@
-// === Module 16476: UserProfileGameFriendActionSheet ===
+// === Module 16490: UserProfileGameFriendActionSheet ===
 
-// Module 16476 (UserProfileGameFriendActionSheet)
+// Module 16490 (UserProfileGameFriendActionSheet)
 import nativeDefault from "native" /* 575 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
-import UserProfileAlertUtils from "UserProfileAlertUtils" /* 14244 */;
+import UserProfileAlertUtils from "UserProfileAlertUtils" /* 14257 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;

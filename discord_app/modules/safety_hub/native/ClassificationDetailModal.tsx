@@ -1,9 +1,9 @@
-// === Module 13240: ClassificationDetailModal ===
+// === Module 13251: ClassificationDetailModal ===
 
-// Module 13240 (ClassificationDetailModal)
+// Module 13251 (ClassificationDetailModal)
 import nativeDefault from "native" /* 575 */;
 import NavigatorHeader from "NavigatorHeader" /* 7051 */;
-import SafetyHubActionCreatorsAll from "SafetyHubActionCreators" /* 13244 */;
+import SafetyHubActionCreatorsAll from "SafetyHubActionCreators" /* 13255 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -24,14 +24,14 @@ export default function ClassificationDetailModal(classificationId) {
   }
   const tmp = closure_7();
   dependencyMap = tmp;
-  const safetyHubInitialized = classificationId(13266).useSafetyHubInitialized();
+  const safetyHubInitialized = classificationId(13277).useSafetyHubInitialized();
   items = [safetyHubInitialized];
   const effect = safetyHubInitialized.useEffect(() => {
     if (!safetyHubInitialized) {
       const safetyHubData = SafetyHubActionCreatorsAll.getSafetyHubData();
     }
   }, items);
-  let obj = classificationId(13266);
+  let obj = classificationId(13277);
   const isFocused = classificationId(1510).useIsFocused();
   const items1 = [classificationId, flag, tmp, source];
   const memo = safetyHubInitialized.useMemo(() => {
@@ -46,21 +46,21 @@ export default function ClassificationDetailModal(classificationId) {
         return closure_1(5974).pop();
       }),
       render() {
-        return jsx(source(13241), {
+        return jsx(source(13252), {
           classificationId,
           source,
           onClose() {
             closure_1(5974).pop();
             if (closure_1_1) {
-              closure_0(13265).openAccountStanding();
-              const obj = closure_0(13265);
+              closure_0(13276).openAccountStanding();
+              const obj = closure_0(13276);
             }
             const arr = closure_1(5974);
           },
           onError() {
             closure_1_1(5974).pop();
             const arr = closure_1_1(5974);
-            classificationId(13265).openAccountStanding();
+            classificationId(13276).openAccountStanding();
           }
         });
       }

@@ -1,8 +1,8 @@
-// === Module 9042: ProfileFrame ===
+// === Module 9043: ProfileFrame ===
 
-// Module 9042 (ProfileFrame)
+// Module 9043 (ProfileFrame)
 import FastImageDefault from "FastImage" /* 6122 */;
-import FramePreviewOverrideFrameDefault from "FramePreviewOverrideFrame" /* 9054 */;
+import FramePreviewOverrideFrameDefault from "FramePreviewOverrideFrame" /* 9055 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;
@@ -130,7 +130,7 @@ function LiveProfileFrame(frame) {
   }, items);
   if (0 !== memo.length) {
     if (0 !== containerWidth) {
-      ({ overflowTop: c6, overflowBottom: c7, overflowHorizontal: c8 } = containerWidth(9041)(frame, containerWidth));
+      ({ overflowTop: c6, overflowBottom: c7, overflowHorizontal: c8 } = containerWidth(9042)(frame, containerWidth));
       let obj = { style: tmp.container, children: memo.map((layer) => <ProfileFrameLayer key={layer.id} skuId={frame.skuId} layer={layer} overflowTop={overflowTop} overflowBottom={overflowBottom} overflowHorizontal={overflowHorizontal} containerWidth={containerWidth} containerHeight={containerHeight} />) };
       return <frameOrder style={tmp.container}>{memo.map((layer) => <ProfileFrameLayer key={layer.id} skuId={frame.skuId} layer={layer} overflowTop={overflowTop} overflowBottom={overflowBottom} overflowHorizontal={overflowHorizontal} containerWidth={containerWidth} containerHeight={containerHeight} />)}</frameOrder>;
     }
@@ -139,8 +139,8 @@ function LiveProfileFrame(frame) {
 }
 get_ActivityIndicator = fn(17);
 ({ View: closure_4, StyleSheet } = get_ActivityIndicator);
-let closure_5 = fn(9043).useFramePreviewOverrideStore;
-const ProfileFrameConstants = fn(9052);
+let closure_5 = fn(9044).useFramePreviewOverrideStore;
+const ProfileFrameConstants = fn(9053);
 ({ PROFILE_FRAME_RESPONSIVE_RAIL_MIN_ASPECT_RATIO: closure_6, PROFILE_FRAME_Z_INDEX: metroImportDefault } = ProfileFrameConstants);
 let jsx = fn(21).jsx;
 const createStyles = fn(5398);

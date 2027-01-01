@@ -1,14 +1,14 @@
-// === Module 17188: BackIconWithBadge ===
+// === Module 17202: BackIconWithBadge ===
 
-// Module 17188 (BackIconWithBadge)
+// Module 17202 (BackIconWithBadge)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
 import ArrowLargeLeftIcon from "ArrowLargeLeftIcon" /* 7055 */;
 import XSmallIcon from "XSmallIcon" /* 7107 */;
-import ClipView from "ClipView" /* 9031 */;
-import XLargeIcon from "XLargeIcon" /* 10850 */;
+import ClipView from "ClipView" /* 9032 */;
+import XLargeIcon from "XLargeIcon" /* 10852 */;
 import noop from "module_19" /* 19 */;
-import GuildReadStateStore from "GuildReadStateStore" /* 9286 */;
+import GuildReadStateStore from "GuildReadStateStore" /* 9288 */;
 
 require = fn;
 function IconWithBadge(includeNotificationsCount) {

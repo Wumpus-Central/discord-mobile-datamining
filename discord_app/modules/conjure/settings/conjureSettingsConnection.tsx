@@ -1,12 +1,12 @@
-// === Module 11194: conjureSettingsConnection ===
+// === Module 11196: conjureSettingsConnection ===
 
-// Module 11194 (conjureSettingsConnection)
+// Module 11196 (conjureSettingsConnection)
 import BackoffDefault from "Backoff" /* 559 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import conjureWorkerFetch from "conjureWorkerFetch" /* 8034 */;
-import ConjurePreviewActionCreators from "ConjurePreviewActionCreators" /* 11047 */;
+import conjureWorkerFetch from "conjureWorkerFetch" /* 8035 */;
+import ConjurePreviewActionCreators from "ConjurePreviewActionCreators" /* 11049 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ConjureSettingsStore from "ConjureSettingsStore" /* 8066 */;
+import ConjureSettingsStore from "ConjureSettingsStore" /* 8067 */;
 
 require = fn;
 function noteSettingsWrite(arg0) {
@@ -441,8 +441,8 @@ const map1 = new Map();
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/settings/conjureSettingsConnection.tsx");
 
-export const ConjureSettingsSaveError = fn(11195).ConjureSettingsSaveError;
-export const conjureSettingsSaveErrorMessage = fn(11195).conjureSettingsSaveErrorMessage;
+export const ConjureSettingsSaveError = fn(11197).ConjureSettingsSaveError;
+export const conjureSettingsSaveErrorMessage = fn(11197).conjureSettingsSaveErrorMessage;
 export const settingsFrameHandlers = {
   settings(schema, projectId) {
     projectId = projectId.projectId;

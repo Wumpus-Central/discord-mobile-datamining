@@ -1,12 +1,12 @@
-// === Module 13188: GuildAntiRaidActionCreators ===
+// === Module 13199: GuildAntiRaidActionCreators ===
 
-// Module 13188 (GuildAntiRaidActionCreators)
+// Module 13199 (GuildAntiRaidActionCreators)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;
 import _modDef2178 from "module_2178" /* 2178 */;
 import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5786 */;
-import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9446 */;
-import getGuildSafetyAlertsChannelIdDefault from "getGuildSafetyAlertsChannelId" /* 11599 */;
+import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9448 */;
+import getGuildSafetyAlertsChannelIdDefault from "getGuildSafetyAlertsChannelId" /* 11610 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import GuildStore from "GuildStore" /* 5262 */;
 
@@ -186,7 +186,7 @@ let closure_12 = async function _handleReportRaid(arg0) {
     }
   }
 };
-const DEFAULT_LOCKDOWN_DURATION = fn(8712).DEFAULT_LOCKDOWN_DURATION;
+const DEFAULT_LOCKDOWN_DURATION = fn(8713).DEFAULT_LOCKDOWN_DURATION;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_6, Endpoints: metroImportDefault, GuildFeatures: closure_8 } = Constants);
 const size = fn(2);

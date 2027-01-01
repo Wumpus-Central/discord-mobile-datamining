@@ -1,8 +1,8 @@
-// === Module 16099: MenuPopout ===
+// === Module 16113: MenuPopout ===
 
-// Module 16099 (MenuPopout)
-import NativeMenuActionCreatorsDefault from "NativeMenuActionCreators" /* 11425 */;
-import Menu from "Menu" /* 16092 */;
+// Module 16113 (MenuPopout)
+import NativeMenuActionCreatorsDefault from "NativeMenuActionCreators" /* 11446 */;
+import Menu from "Menu" /* 16106 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -58,8 +58,8 @@ export function MenuPopout(onRequestOpen) {
     children: menuItems.map((item, index) => {
       const obj = { children: null };
       const merged = Object.assign(item);
-      obj.children = offset(menuItems(16098).MenuItem, { showIconFirst: true });
-      return offset(menuItems(16097).MenuGroup, obj, "chat-context-menu-group-" + index);
+      obj.children = offset(menuItems(16112).MenuItem, { showIconFirst: true });
+      return offset(menuItems(16111).MenuGroup, obj, "chat-context-menu-group-" + index);
     })
   }), items1);
   const items2 = [memo, key, onRequestOpen];

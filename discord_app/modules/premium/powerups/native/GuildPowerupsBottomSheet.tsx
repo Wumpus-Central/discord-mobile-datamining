@@ -1,6 +1,6 @@
-// === Module 14137: GuildPowerupsBottomSheet ===
+// === Module 14150: GuildPowerupsBottomSheet ===
 
-// Module 14137 (GuildPowerupsBottomSheet)
+// Module 14150 (GuildPowerupsBottomSheet)
 import _mod17 from "module_17" /* 17 */;
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
@@ -12,27 +12,27 @@ import components_Button_Button from "components/Button/Button" /* 5940 */;
 import CircleInformationIcon from "CircleInformationIcon" /* 6139 */;
 import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7819 */;
 import useAnalyticsLocations from "useAnalyticsLocations" /* 7835 */;
-import Powerups from "Powerups" /* 8617 */;
-import GameServerConstants from "GameServerConstants" /* 8699 */;
-import GuildSettingsServerTagUtils from "GuildSettingsServerTagUtils" /* 9449 */;
-import useHasAllocateBoostPermissionDefault from "useHasAllocateBoostPermission" /* 14132 */;
-import usePowerupActiveStatusDefault from "usePowerupActiveStatus" /* 14138 */;
-import useGuildPowerupRollbackEnabledDefault from "useGuildPowerupRollbackEnabled" /* 14139 */;
-import useCalculatePowerupCardStatus from "useCalculatePowerupCardStatus" /* 14140 */;
-import useGetGuildPowerupBannerImageDefault from "useGetGuildPowerupBannerImage" /* 14141 */;
-import GuildPowerupsBoostGemDefault from "GuildPowerupsBoostGem" /* 14142 */;
-import GuildPowerupsImageDefault from "GuildPowerupsImage" /* 14144 */;
-import GuildPowerupsCardFooter from "GuildPowerupsCardFooter" /* 14145 */;
-import useGuildPowerupLevelPerksDefault from "useGuildPowerupLevelPerks" /* 14147 */;
-import GuildBoostingMarketingUtils from "GuildBoostingMarketingUtils" /* 14148 */;
-import useGuildPowerupCardFooterConfigDefault from "useGuildPowerupCardFooterConfig" /* 14154 */;
-import useCanGuildPowerupBeToggledDefault from "useCanGuildPowerupBeToggled" /* 14155 */;
-import useGuildPowerupOnActivateDefault from "useGuildPowerupOnActivate" /* 14156 */;
-import useGuildPowerupOnShowDeactivateDefault from "useGuildPowerupOnShowDeactivate" /* 14161 */;
-import GuildPowerupAnalytics from "GuildPowerupAnalytics" /* 14165 */;
-import GuildPowerupsDisabledWarningDefault from "GuildPowerupsDisabledWarning" /* 14167 */;
+import Powerups from "Powerups" /* 8618 */;
+import GameServerConstants from "GameServerConstants" /* 8700 */;
+import GuildSettingsServerTagUtils from "GuildSettingsServerTagUtils" /* 9451 */;
+import useHasAllocateBoostPermissionDefault from "useHasAllocateBoostPermission" /* 14145 */;
+import usePowerupActiveStatusDefault from "usePowerupActiveStatus" /* 14151 */;
+import useGuildPowerupRollbackEnabledDefault from "useGuildPowerupRollbackEnabled" /* 14152 */;
+import useCalculatePowerupCardStatus from "useCalculatePowerupCardStatus" /* 14153 */;
+import useGetGuildPowerupBannerImageDefault from "useGetGuildPowerupBannerImage" /* 14154 */;
+import GuildPowerupsBoostGemDefault from "GuildPowerupsBoostGem" /* 14155 */;
+import GuildPowerupsImageDefault from "GuildPowerupsImage" /* 14157 */;
+import GuildPowerupsCardFooter from "GuildPowerupsCardFooter" /* 14158 */;
+import useGuildPowerupLevelPerksDefault from "useGuildPowerupLevelPerks" /* 14160 */;
+import GuildBoostingMarketingUtils from "GuildBoostingMarketingUtils" /* 14161 */;
+import useGuildPowerupCardFooterConfigDefault from "useGuildPowerupCardFooterConfig" /* 14167 */;
+import useCanGuildPowerupBeToggledDefault from "useCanGuildPowerupBeToggled" /* 14168 */;
+import useGuildPowerupOnActivateDefault from "useGuildPowerupOnActivate" /* 14169 */;
+import useGuildPowerupOnShowDeactivateDefault from "useGuildPowerupOnShowDeactivate" /* 14174 */;
+import GuildPowerupAnalytics from "GuildPowerupAnalytics" /* 14178 */;
+import GuildPowerupsDisabledWarningDefault from "GuildPowerupsDisabledWarning" /* 14180 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
-import GuildPowerupsConstants from "GuildPowerupsConstants" /* 8698 */;
+import GuildPowerupsConstants from "GuildPowerupsConstants" /* 8699 */;
 import jsxProd from "jsxProd" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;

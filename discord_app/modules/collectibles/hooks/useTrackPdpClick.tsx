@@ -1,8 +1,8 @@
-// === Module 8939: useTrackPdpClick ===
+// === Module 8940: useTrackPdpClick ===
 
-// Module 8939 (useTrackPdpClick)
+// Module 8940 (useTrackPdpClick)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import CollectiblesUtils from "CollectiblesUtils" /* 8534 */;
+import CollectiblesUtils from "CollectiblesUtils" /* 8535 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

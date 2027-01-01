@@ -1,9 +1,9 @@
-// === Module 15609: UserProfileGameWidgetEmptyStatePrompt ===
+// === Module 15623: UserProfileGameWidgetEmptyStatePrompt ===
 
-// Module 15609 (UserProfileGameWidgetEmptyStatePrompt)
+// Module 15623 (UserProfileGameWidgetEmptyStatePrompt)
 import util from "util" /* 1114 */;
 import Text_Text from "Text/Text" /* 5926 */;
-import WidgetUtils from "WidgetUtils" /* 11033 */;
+import WidgetUtils from "WidgetUtils" /* 11035 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

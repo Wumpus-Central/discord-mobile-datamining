@@ -1,6 +1,6 @@
-// === Module 17724: AdvertiserCtaHelpers ===
+// === Module 17738: AdvertiserCtaHelpers ===
 
-// Module 17724 (AdvertiserCtaHelpers)
+// Module 17738 (AdvertiserCtaHelpers)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/quests/utils/AdvertiserCtaHelpers.tsx");

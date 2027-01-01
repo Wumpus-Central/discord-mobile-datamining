@@ -441,14 +441,14 @@ export function useIconTintStyles(variant, sharedValue) {
 export function useGradientPillStyles(variant) {
   return { borderColor: styleProperties(variant).borderInactive };
 }
-export function useButtonPillStyles(secondary, pressed) {
-  _require = secondary;
+export function useButtonPillStyles(variant, pressed) {
+  _require = variant;
   const themeContext = require("native").useThemeContext();
   const primaryColor = themeContext.primaryColor;
   c1 = primaryColor;
   const theme = themeContext.theme;
   dependencyMap = theme;
-  items = [theme, primaryColor, secondary];
+  items = [theme, primaryColor, variant];
   const memo = noop.useMemo(() => {
     if (null == c1) {
       return null;
@@ -520,8 +520,8 @@ export function useButtonPillStyles(secondary, pressed) {
   if (memo != null) {
     borderColor = memo.borderColor;
   }
-  ({ backgroundInactive, backgroundPressed, borderInactive, borderPressed } = styleProperties(secondary));
-  const tmp5 = styleProperties(secondary);
+  ({ backgroundInactive, backgroundPressed, borderInactive, borderPressed } = styleProperties(variant));
+  const tmp5 = styleProperties(variant);
   let items1 = [closure_10, backgroundColor, backgroundInactive, backgroundPressed, borderColor, borderInactive, borderPressed, require("module_1662").interpolateColor, pressed];
   _require = undefined;
   c1 = undefined;

@@ -1,13 +1,13 @@
-// === Module 19665: conjurePublishChanges ===
+// === Module 19702: conjurePublishChanges ===
 
-// Module 19665 (conjurePublishChanges)
+// Module 19702 (conjurePublishChanges)
 import util from "util" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import ConjureProjectTypes from "ConjureProjectTypes" /* 5553 */;
-import conjureAppInServer from "conjureAppInServer" /* 8040 */;
-import ConjurePublishTypes from "ConjurePublishTypes" /* 11059 */;
-import conjurePendingViewPlacement from "conjurePendingViewPlacement" /* 11158 */;
-import conjureViewPlacement from "conjureViewPlacement" /* 11159 */;
+import conjureAppInServer from "conjureAppInServer" /* 8041 */;
+import ConjurePublishTypes from "ConjurePublishTypes" /* 11061 */;
+import conjurePendingViewPlacement from "conjurePendingViewPlacement" /* 11160 */;
+import conjureViewPlacement from "conjureViewPlacement" /* 11161 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
@@ -18,8 +18,8 @@ import PermissionStore from "PermissionStore" /* 5330 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
 import UserStore from "UserStore" /* 1392 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
-import ConjurePendingViewPlacementStore from "ConjurePendingViewPlacementStore" /* 11157 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 8005 */;
+import ConjurePendingViewPlacementStore from "ConjurePendingViewPlacementStore" /* 11159 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 8006 */;
 
 const require = globalThis.__r;
 
@@ -873,7 +873,7 @@ export function useConjurePublishChanges(projectId) {
   const stateFromStoresObject = require("initialize").useStateFromStoresObject(items, () => {
     let obj = readConjurePublishChangesInput(closure_0);
     if (obj == null) {
-      obj = { project: null, status: null, liveApplication: null, previewApplication: null, pendingBotPermissions: null, liveCoverImage: "t", previewCoverImage: "AnalyticEvents", removedBotPermissions: null };
+      obj = { project: null, status: null, liveApplication: null, previewApplication: null, pendingBotPermissions: null, liveCoverImage: "t", previewCoverImage: "unicodeVersion", removedBotPermissions: true };
     }
     return obj;
   }, items1);

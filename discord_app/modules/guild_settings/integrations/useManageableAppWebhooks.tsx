@@ -1,9 +1,9 @@
-// === Module 21040: useManageableAppWebhooks ===
+// === Module 21046: useManageableAppWebhooks ===
 
-// Module 21040 (useManageableAppWebhooks)
+// Module 21046 (useManageableAppWebhooks)
 import ChannelStore from "ChannelStore" /* 5250 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
-import WebhooksStore from "WebhooksStore" /* 20254 */;
+import WebhooksStore from "WebhooksStore" /* 20260 */;
 
 const require = globalThis.__r;
 

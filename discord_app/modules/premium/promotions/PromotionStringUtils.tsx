@@ -1,6 +1,6 @@
-// === Module 14606: PromotionStringUtils ===
+// === Module 14619: PromotionStringUtils ===
 
-// Module 14606 (PromotionStringUtils)
+// Module 14619 (PromotionStringUtils)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1114 */;
 import PremiumUtilsDefault from "PremiumUtils" /* 2183 */;

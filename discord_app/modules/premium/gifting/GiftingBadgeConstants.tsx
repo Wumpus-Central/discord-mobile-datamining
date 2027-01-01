@@ -1,7 +1,7 @@
-// === Module 14525: GiftingBadgeConstants ===
+// === Module 14538: GiftingBadgeConstants ===
 
-// Module 14525 (GiftingBadgeConstants)
-import BadgeDirectoryStore from "BadgeDirectoryStore" /* 9095 */;
+// Module 14538 (GiftingBadgeConstants)
+import BadgeDirectoryStore from "BadgeDirectoryStore" /* 9096 */;
 import size from "module_2" /* 2 */;
 
 let closure_0 = BadgeDirectoryStore.getSingleRequirementThreshold;

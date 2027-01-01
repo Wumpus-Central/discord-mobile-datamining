@@ -1,12 +1,12 @@
-// === Module 17103: FramesManager ===
+// === Module 17117: FramesManager ===
 
-// Module 17103 (FramesManager)
+// Module 17117 (FramesManager)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import ChannelRecord from "ChannelRecord" /* 5253 */;
-import leaveFrame from "leaveFrame" /* 8039 */;
-import isShareSurfaceDefault from "isShareSurface" /* 12293 */;
-import closeFramePopoutDefault from "closeFramePopout" /* 12305 */;
-import isPostMessageDisconnectDefault from "isPostMessageDisconnect" /* 17104 */;
+import leaveFrame from "leaveFrame" /* 8040 */;
+import isShareSurfaceDefault from "isShareSurface" /* 12304 */;
+import closeFramePopoutDefault from "closeFramePopout" /* 12316 */;
+import isPostMessageDisconnectDefault from "isPostMessageDisconnect" /* 17118 */;
 import FramesStore from "FramesStore" /* 5579 */;
 import Constants from "Constants" /* 1071 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7786 */;
@@ -24,22 +24,22 @@ const prototype = function FramesManager() {
     FRAME_LAUNCH(arg0) {
       ({ applicationId, analyticsContext, surface } = arg0);
       if (!isShareSurfaceDefault(surface)) {
-        const result = applyArgumentsResult(17016).trackFrameSessionStart(applicationId, analyticsContext);
-        const obj = applyArgumentsResult(17016);
+        const result = applyArgumentsResult(17030).trackFrameSessionStart(applicationId, analyticsContext);
+        const obj = applyArgumentsResult(17030);
       }
     },
     FRAME_LAUNCH_FAIL(arg0) {
       ({ applicationId, error, analyticsContext, surface } = arg0);
       if (!isShareSurfaceDefault(surface)) {
-        const result = applyArgumentsResult(17016).trackFrameSessionStartFailed(applicationId, error, analyticsContext);
-        const obj = applyArgumentsResult(17016);
+        const result = applyArgumentsResult(17030).trackFrameSessionStartFailed(applicationId, error, analyticsContext);
+        const obj = applyArgumentsResult(17030);
       }
     },
     FRAME_STOP(arg0) {
       ({ applicationId, surface } = arg0);
       if (!isShareSurfaceDefault(surface)) {
-        applyArgumentsResult(17016).trackFrameSessionEnd(applicationId);
-        const obj = applyArgumentsResult(17016);
+        applyArgumentsResult(17030).trackFrameSessionEnd(applicationId);
+        const obj = applyArgumentsResult(17030);
       }
     },
     VOICE_CHANNEL_SELECT(arg0) {
@@ -48,7 +48,7 @@ const prototype = function FramesManager() {
     CHANNEL_DELETE(channel) {
       const framesForChannel = FramesStore.getFramesForChannel(channel.channel.id);
       for (const item10010 of framesForChannel) {
-        let obj = applyArgumentsResult(8039);
+        let obj = applyArgumentsResult(8040);
         let leaveFrameResult = obj.leaveFrame(item10010.id);
         continue;
       }
@@ -66,7 +66,7 @@ const prototype = function FramesManager() {
             tmp8 = item10014.surface.guildId === guild.id;
           }
           if (tmp8) {
-            let tmp6Result = applyArgumentsResult(8039);
+            let tmp6Result = applyArgumentsResult(8040);
             let leaveFrameResult = tmp6Result.leaveFrame(item10014.id);
           }
           continue;
@@ -83,7 +83,7 @@ const prototype = function FramesManager() {
               tmp12 = item10022.applicationId !== item10008.application_id;
             }
             if (tmp12) {
-              let tmp10Result = applyArgumentsResult(8039);
+              let tmp10Result = applyArgumentsResult(8040);
               let leaveFrameResult = tmp10Result.leaveFrame(item10022.id);
             }
             continue;
@@ -100,7 +100,7 @@ const prototype = function FramesManager() {
         const obj2 = { type: applyArgumentsResult(5581).EmbeddedSurfaceType.VOICE_CHANNEL, channelId: currentVoiceChannelId };
         const framesForSurface = FramesStore.getFramesForSurface(obj2);
         for (const item10005 of framesForSurface) {
-          let obj = applyArgumentsResult(8039);
+          let obj = applyArgumentsResult(8040);
           let leaveFrameResult = obj.leaveFrame(item10005.id);
           continue;
         }

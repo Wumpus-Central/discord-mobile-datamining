@@ -1,11 +1,11 @@
-// === Module 19433: getNotificationCenterItemBody ===
+// === Module 19447: getNotificationCenterItemBody ===
 
-// Module 19433 (getNotificationCenterItemBody)
+// Module 19447 (getNotificationCenterItemBody)
 import _modDef38 from "module_38" /* 38 */;
 import util from "util" /* 1114 */;
 import StringUtils from "StringUtils" /* 2162 */;
 import UserUtilsDefault from "UserUtils" /* 5599 */;
-import NotificationCenterItemsTypes from "NotificationCenterItemsTypes" /* 9290 */;
+import NotificationCenterItemsTypes from "NotificationCenterItemsTypes" /* 9292 */;
 import GuildScheduledEventStore from "GuildScheduledEventStore" /* 6037 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;

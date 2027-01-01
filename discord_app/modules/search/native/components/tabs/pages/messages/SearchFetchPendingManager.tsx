@@ -1,8 +1,8 @@
-// === Module 20101: SearchFetchPendingManager ===
+// === Module 20107: SearchFetchPendingManager ===
 
-// Module 20101 (SearchFetchPendingManager)
+// Module 20107 (SearchFetchPendingManager)
 import useInitialValueDefault from "useInitialValue" /* 6885 */;
-import SearchPlatformUtilsDefault from "SearchPlatformUtils" /* 12603 */;
+import SearchPlatformUtilsDefault from "SearchPlatformUtils" /* 12614 */;
 import noop from "module_19" /* 19 */;
 
 let closure_3 = function SearchFetchPendingManager() {

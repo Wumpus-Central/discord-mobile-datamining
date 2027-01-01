@@ -1,6 +1,6 @@
-// === Module 8847: SensitiveContentSelfHarmExperiment ===
+// === Module 8848: SensitiveContentSelfHarmExperiment ===
 
-// Module 8847 (SensitiveContentSelfHarmExperiment)
+// Module 8848 (SensitiveContentSelfHarmExperiment)
 import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 

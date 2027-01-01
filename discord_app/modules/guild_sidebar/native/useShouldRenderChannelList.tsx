@@ -1,11 +1,11 @@
-// === Module 19117: useShouldRenderChannelList ===
+// === Module 19131: useShouldRenderChannelList ===
 
-// Module 19117 (useShouldRenderChannelList)
+// Module 19131 (useShouldRenderChannelList)
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1109 */;
 import RootNavigationRef from "RootNavigationRef" /* 5544 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import CacheStore from "CacheStore" /* 9955 */;
+import CacheStore from "CacheStore" /* 9957 */;
 import GatewayConnectionStore from "GatewayConnectionStore" /* 5981 */;
 
 require = fn;

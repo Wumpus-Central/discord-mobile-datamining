@@ -1,16 +1,16 @@
-// === Module 19308: YouBarICYMIButton ===
+// === Module 19322: YouBarICYMIButton ===
 
-// Module 19308 (YouBarICYMIButton)
+// Module 19322 (YouBarICYMIButton)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import RootNavigationRef from "RootNavigationRef" /* 5544 */;
-import FlashIcon from "FlashIcon" /* 16424 */;
-import YouBarButtonDefault from "YouBarButton" /* 19307 */;
-import useICYMITabBadgeDefault from "useICYMITabBadge" /* 19309 */;
+import FlashIcon from "FlashIcon" /* 16438 */;
+import YouBarButtonDefault from "YouBarButton" /* 19321 */;
+import useICYMITabBadgeDefault from "useICYMITabBadge" /* 19323 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
-const YOU_BAR_BUTTON_ICON_SIZE = fn(12327).YOU_BAR_BUTTON_ICON_SIZE;
+const YOU_BAR_BUTTON_ICON_SIZE = fn(12338).YOU_BAR_BUTTON_ICON_SIZE;
 const jsx = fn(21).jsx;
 const createStyles = fn(5398);
 let obj = { icon: { width: YOU_BAR_BUTTON_ICON_SIZE, height: YOU_BAR_BUTTON_ICON_SIZE }, badge: { backgroundColor: nativeDefault.colors.BACKGROUND_BRAND } };

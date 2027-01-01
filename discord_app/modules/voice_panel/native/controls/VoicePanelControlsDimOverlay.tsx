@@ -1,16 +1,16 @@
-// === Module 20676: VoicePanelControlsDimOverlay ===
+// === Module 20682: VoicePanelControlsDimOverlay ===
 
-// Module 20676 (VoicePanelControlsDimOverlay)
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 12250 */;
+// Module 20682 (VoicePanelControlsDimOverlay)
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 12261 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
 
 const require = fn;
-let closure_4 = fn(16091).BACKDROP_OPAQUE_MAX_OPACITY;
-const VoicePanelConstants = fn(12251);
+let closure_4 = fn(16105).BACKDROP_OPAQUE_MAX_OPACITY;
+const VoicePanelConstants = fn(12262);
 ({ PANEL_CONTROLS_HEIGHT_PHYSICS: hasOwnProperty, VoicePanelModes: closure_6 } = VoicePanelConstants);
-let VoicePanelControlsModes = fn(12249).VoicePanelControlsModes;
+let VoicePanelControlsModes = fn(12260).VoicePanelControlsModes;
 let jsx = fn(21).jsx;
 let closure_9 = { code: "(function VoicePanelControlsDimOverlayTsx1(){let[windowDimensions,getDrawerSpec,safeArea,controlsSpecs,workletVoicePanelControlsModesDrawer,mode,workletVoicePanelModesPanel,interpolate,wrapperSpecs,BACKDROP_OPAQUE_MAX_OPACITY]=this.__closure;const{height:height}=windowDimensions.get();const{minHeight:minHeight,maxHeight:maxHeight}=getDrawerSpec(height,safeArea.get().top);if(controlsSpecs.get().mode!==workletVoicePanelControlsModesDrawer||mode.get()!==workletVoicePanelModesPanel){return 0;}return interpolate(wrapperSpecs.get().height,[minHeight,maxHeight],[0,BACKDROP_OPAQUE_MAX_OPACITY],'clamp');})" };
 let closure_10 = { code: "(function VoicePanelControlsDimOverlayTsx2(){let[overlayOpacity]=this.__closure;return overlayOpacity.get()>=0.35;})" };

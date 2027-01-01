@@ -1,20 +1,20 @@
-// === Module 8453: TrackingUtils ===
+// === Module 8454: TrackingUtils ===
 
-// Module 8453 (TrackingUtils)
+// Module 8454 (TrackingUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import ThreadSortOrder from "ThreadSortOrder" /* 5258 */;
-import ForumSessionAnalyticsManagerDefault from "ForumSessionAnalyticsManager" /* 8457 */;
-import ForumChannelAnalyticsManagerDefault from "ForumChannelAnalyticsManager" /* 8458 */;
-import ForumPostAnalyticsManagerDefault from "ForumPostAnalyticsManager" /* 8461 */;
+import ForumSessionAnalyticsManagerDefault from "ForumSessionAnalyticsManager" /* 8458 */;
+import ForumChannelAnalyticsManagerDefault from "ForumChannelAnalyticsManager" /* 8459 */;
+import ForumPostAnalyticsManagerDefault from "ForumPostAnalyticsManager" /* 8462 */;
 import ActiveThreadsStore from "ActiveThreadsStore" /* 6331 */;
 import JoinedThreadsStore from "JoinedThreadsStore" /* 5332 */;
-import ThreadMembersStore from "ThreadMembersStore" /* 8454 */;
-import ThreadMessageStore from "ThreadMessageStore" /* 8455 */;
+import ThreadMembersStore from "ThreadMembersStore" /* 8455 */;
+import ThreadMessageStore from "ThreadMessageStore" /* 8456 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
-import DraftStore from "DraftStore" /* 8449 */;
+import DraftStore from "DraftStore" /* 8450 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
-import UploadAttachmentStore from "UploadAttachmentStore" /* 8456 */;
-import ForumPostMessagesStore from "ForumPostMessagesStore" /* 8451 */;
+import UploadAttachmentStore from "UploadAttachmentStore" /* 8457 */;
+import ForumPostMessagesStore from "ForumPostMessagesStore" /* 8452 */;
 
 require = fn;
 function collectForumAnalyticsMetadata(sessionId) {
@@ -71,7 +71,7 @@ function collectForumAnalyticsMetadata(sessionId) {
   }
   return tmp;
 }
-const DraftType = fn(8449).DraftType;
+const DraftType = fn(8450).DraftType;
 const Permissions = fn(1071).Permissions;
 const ChannelFlags = fn(5256).ChannelFlags;
 const constants = fn(1113).ThreadSortOrderReadableForAnalytics;

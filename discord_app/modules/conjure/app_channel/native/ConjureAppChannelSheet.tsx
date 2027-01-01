@@ -1,6 +1,6 @@
-// === Module 15317: ConjureAppChannelSheet ===
+// === Module 15331: ConjureAppChannelSheet ===
 
-// Module 15317 (ConjureAppChannelSheet)
+// Module 15331 (ConjureAppChannelSheet)
 import nativeDefault from "native" /* 575 */;
 import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5835 */;
 import Stack_Stack from "Stack/Stack" /* 5925 */;
@@ -9,23 +9,23 @@ import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 59
 import useChannelNameDefault from "useChannelName" /* 6023 */;
 import TableRowGroup from "TableRowGroup" /* 7114 */;
 import conjureDMAppChannel from "conjureDMAppChannel" /* 7908 */;
-import ChannelSettingsActionCreatorsDefault from "ChannelSettingsActionCreators" /* 8444 */;
-import openChannelSecondaryViewChatDefault from "openChannelSecondaryViewChat" /* 9308 */;
-import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10925 */;
-import ConjureRemixSheet from "ConjureRemixSheet" /* 11020 */;
-import pinConjureApp from "pinConjureApp" /* 11042 */;
-import openConjureHomeScreenDefault from "openConjureHomeScreen" /* 11045 */;
-import ConjureSettingsSheet from "ConjureSettingsSheet" /* 11072 */;
-import openConjureContextualComposerDefault from "openConjureContextualComposer" /* 11357 */;
-import AppChannelIconDefault from "AppChannelIcon" /* 12466 */;
-import openConjureAppChannelSheet from "openConjureAppChannelSheet" /* 15315 */;
-import AnimatedPressableOpacityDefault from "AnimatedPressableOpacity" /* 15318 */;
-import ConjureSurfaceOrderSheet from "ConjureSurfaceOrderSheet" /* 15320 */;
+import ChannelSettingsActionCreatorsDefault from "ChannelSettingsActionCreators" /* 8445 */;
+import openChannelSecondaryViewChatDefault from "openChannelSecondaryViewChat" /* 9310 */;
+import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10927 */;
+import ConjureRemixSheet from "ConjureRemixSheet" /* 11022 */;
+import pinConjureApp from "pinConjureApp" /* 11044 */;
+import openConjureHomeScreenDefault from "openConjureHomeScreen" /* 11047 */;
+import ConjureSettingsSheet from "ConjureSettingsSheet" /* 11074 */;
+import openConjureContextualComposerDefault from "openConjureContextualComposer" /* 11361 */;
+import AppChannelIconDefault from "AppChannelIcon" /* 12477 */;
+import openConjureAppChannelSheet from "openConjureAppChannelSheet" /* 15329 */;
+import AnimatedPressableOpacityDefault from "AnimatedPressableOpacity" /* 15332 */;
+import ConjureSurfaceOrderSheet from "ConjureSurfaceOrderSheet" /* 15334 */;
 import noop from "module_19" /* 19 */;
-import ChannelMemberCountStore from "ChannelMemberCountStore" /* 15314 */;
+import ChannelMemberCountStore from "ChannelMemberCountStore" /* 15328 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
-import ConjurePinnedAppsStore from "ConjurePinnedAppsStore" /* 7994 */;
+import ConjurePinnedAppsStore from "ConjurePinnedAppsStore" /* 7995 */;
 
 const ConjureRemixSheetDefault = ConjureRemixSheet;
 

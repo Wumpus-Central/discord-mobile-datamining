@@ -1,14 +1,14 @@
-// === Module 17950: GuildRoleSubscriptionListingEditStateUtils ===
+// === Module 17964: GuildRoleSubscriptionListingEditStateUtils ===
 
-// Module 17950 (GuildRoleSubscriptionListingEditStateUtils)
+// Module 17964 (GuildRoleSubscriptionListingEditStateUtils)
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
 import v1 from "v1" /* 1273 */;
 import RolePermissionUtils from "RolePermissionUtils" /* 5322 */;
 import StoreUtils from "StoreUtils" /* 6156 */;
-import GuildRoleSubscriptionsHooks from "GuildRoleSubscriptionsHooks" /* 17936 */;
-import useSubscriptionRoleDefault from "useSubscriptionRole" /* 17952 */;
-import Contants from "Contants" /* 17953 */;
-import useTrialIntervalOptionsDefault from "useTrialIntervalOptions" /* 17955 */;
+import GuildRoleSubscriptionsHooks from "GuildRoleSubscriptionsHooks" /* 17950 */;
+import useSubscriptionRoleDefault from "useSubscriptionRole" /* 17966 */;
+import Contants from "Contants" /* 17967 */;
+import useTrialIntervalOptionsDefault from "useTrialIntervalOptions" /* 17969 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -180,7 +180,7 @@ let closure_20 = async function _updateListingPeripheralsFromEditState(arg0) {
                   items = [];
                   items[HermesBuiltin.arraySpread(customEmojiById.roles, 0)] = dependencyMap;
                   obj2.roles = items;
-                  return guildId(11788).updateEmoji(obj2);
+                  return guildId(11799).updateEmoji(obj2);
                 }
               });
               closure_129_16 = closure_129_14.map((item) => {
@@ -190,11 +190,11 @@ let closure_20 = async function _updateListingPeripheralsFromEditState(arg0) {
                   const found = roles.filter((item) => item !== dependencyMap);
                   if (found.length > 0) {
                     const obj3 = { guildId, emojiId: customEmojiById.id, roles: found };
-                    let updateEmojiResult = guildId(11788).updateEmoji(obj3);
-                    const obj2 = guildId(11788);
+                    let updateEmojiResult = guildId(11799).updateEmoji(obj3);
+                    const obj2 = guildId(11799);
                   } else {
-                    updateEmojiResult = guildId(11788).deleteEmoji(guildId, customEmojiById.id);
-                    const obj = guildId(11788);
+                    updateEmojiResult = guildId(11799).deleteEmoji(guildId, customEmojiById.id);
+                    const obj = guildId(11799);
                   }
                   return updateEmojiResult;
                 }
@@ -380,9 +380,9 @@ let closure_21 = async function _createListingFromEditState(arg0) {
     }
   }
 };
-const GuildRoleSubscriptionEditStore = fn(17951);
+const GuildRoleSubscriptionEditStore = fn(17965);
 ({ AllChannelAccessOptions: closure_9, useEditStateStore: closure_10 } = GuildRoleSubscriptionEditStore);
-let closure_11 = fn(17929).GuildRoleSubscriptionBenefitTypes;
+let closure_11 = fn(17943).GuildRoleSubscriptionBenefitTypes;
 const Constants = fn(1071);
 ({ CurrencyCodes: closure_12, DEFAULT_ROLE_COLOR: map1 } = Constants);
 const SubscriptionIntervalTypes = fn(1394).SubscriptionIntervalTypes;
@@ -669,7 +669,7 @@ export function useImage(editStateId, arg1) {
 }
 export function useApplicationId(listingId) {
   _require = listingId;
-  const f117804 = (application_id) => {
+  const f117923 = (application_id) => {
     application_id = undefined;
     if (application_id != null) {
       application_id = application_id.application_id;
@@ -678,7 +678,7 @@ export function useApplicationId(listingId) {
   };
   items = [GuildRoleSubscriptionsStore];
   const stateFromStores = require("initialize").useStateFromStores(items, () => GuildRoleSubscriptionsStore.getSubscriptionListing(closure_0));
-  const tmp2 = f117804(6885)(() => first);
+  const tmp2 = f117923(6885)(() => first);
   dependencyMap = tmp2;
   const items1 = [stateFromStores, tmp2];
   return noop.useMemo(() => closure_3(c2), items1);
@@ -784,7 +784,7 @@ export function useRole(listingId, guildId) {
   }, items);
 }
 export function useRoleColor(editStateId, guildId) {
-  const tmp = roleColor(17952)(guildId, editStateId);
+  const tmp = roleColor(17966)(guildId, editStateId);
   editStateId = tmp;
   items = [tmp];
   let memo = noop.useMemo(() => {
@@ -834,7 +834,7 @@ export function useRoleColor(editStateId, guildId) {
   return items2;
 }
 export function useChannelAccessFormat(editStateId, guildId) {
-  const tmp = channelAccessFormat(17952)(guildId, editStateId);
+  const tmp = channelAccessFormat(17966)(guildId, editStateId);
   items = [tmp];
   let memo = noop.useMemo(() => {
     if (null == closure_0) {
@@ -989,7 +989,7 @@ export function useIntangibleBenefits(listingId) {
 }
 export function useTierEmojiIds(listingId, guildId) {
   _require = guildId;
-  const tmp = tierEmojiIds(17952)(guildId, listingId);
+  const tmp = tierEmojiIds(17966)(guildId, listingId);
   items = [EmojiStore];
   const items1 = [guildId];
   const stateFromStoresArray = require("initialize").useStateFromStoresArray(items, () => EmojiStore.getGuildEmoji(closure_0), items1);
@@ -1361,8 +1361,8 @@ export function useCreateOrUpdateListingFromEditState() {
                             if (null != channelBenefits) {
                               const benefits = subscriptionListing.role_benefits.benefits;
                               const benefits1 = subscriptionListing.role_benefits.benefits;
-                              const found = benefits.filter(closure_1_0(17954).isChannelBenefit);
-                              const found1 = benefits1.filter(closure_1_0(17954).isIntangibleBenefit);
+                              const found = benefits.filter(closure_1_0(17968).isChannelBenefit);
+                              const found1 = benefits1.filter(closure_1_0(17968).isIntangibleBenefit);
                               if (channelBenefits == null) {
                                 channelBenefits = found;
                               }

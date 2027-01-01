@@ -1,7 +1,7 @@
-// === Module 11308: ConjureMarkdownBlocks ===
+// === Module 11310: ConjureMarkdownBlocks ===
 
-// Module 11308 (ConjureMarkdownBlocks)
-import conjureMarkdownTables from "conjureMarkdownTables" /* 11309 */;
+// Module 11310 (ConjureMarkdownBlocks)
+import conjureMarkdownTables from "conjureMarkdownTables" /* 11311 */;
 import size from "module_2" /* 2 */;
 
 const re2 = /^( *)([-*]|\d+\.) +(.*)$/;

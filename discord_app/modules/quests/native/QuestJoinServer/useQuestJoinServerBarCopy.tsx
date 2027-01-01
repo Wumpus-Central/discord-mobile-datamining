@@ -1,9 +1,9 @@
-// === Module 17857: useQuestJoinServerBarCopy ===
+// === Module 17871: useQuestJoinServerBarCopy ===
 
-// Module 17857 (useQuestJoinServerBarCopy)
+// Module 17871 (useQuestJoinServerBarCopy)
 import util from "util" /* 1114 */;
-import QuestTaskUtils from "QuestTaskUtils" /* 9944 */;
-import QuestCopyHooks from "QuestCopyHooks" /* 15175 */;
+import QuestTaskUtils from "QuestTaskUtils" /* 9946 */;
+import QuestCopyHooks from "QuestCopyHooks" /* 15188 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/quests/native/QuestJoinServer/useQuestJoinServerBarCopy.tsx");

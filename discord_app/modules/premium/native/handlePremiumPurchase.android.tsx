@@ -1,6 +1,6 @@
-// === Module 10684: handlePremiumPurchase ===
+// === Module 10686: handlePremiumPurchase ===
 
-// Module 10684 (handlePremiumPurchase)
+// Module 10686 (handlePremiumPurchase)
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
@@ -116,7 +116,7 @@ let closure_15 = async function _validatePurchase(arg0) {
   }
 };
 let closure_3 = ["succeededOnlyFields"];
-const setGPlayAnalytics = fn(10331).setGPlayAnalytics;
+const setGPlayAnalytics = fn(10333).setGPlayAnalytics;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_11, Endpoints: closure_12 } = Constants);
 const PaymentGateways = fn(1082).PaymentGateways;
@@ -224,14 +224,14 @@ export function useHandlePremiumPurchase() {
           }
           if (null != offerIds) {
             if (null != price1) {
-              const trialPaymentGatewayOfferNames = premiumSubscription(8801).getTrialPaymentGatewayOfferNames(price1);
+              const trialPaymentGatewayOfferNames = premiumSubscription(8802).getTrialPaymentGatewayOfferNames(price1);
               let tmp14;
               if (trialPaymentGatewayOfferNames != null) {
                 tmp14 = trialPaymentGatewayOfferNames[arg0];
               }
               return tmp14;
             } else if (null != premiumDiscountOfferCandidates) {
-              const discountPaymentGatewayOfferNames = premiumSubscription(8801).getDiscountPaymentGatewayOfferNames(premiumDiscountOfferCandidates);
+              const discountPaymentGatewayOfferNames = premiumSubscription(8802).getDiscountPaymentGatewayOfferNames(premiumDiscountOfferCandidates);
               let tmp10;
               if (discountPaymentGatewayOfferNames != null) {
                 tmp10 = discountPaymentGatewayOfferNames[arg0];
@@ -242,8 +242,8 @@ export function useHandlePremiumPurchase() {
           let BOGO_OFFER_ID = null;
           if (c3) {
             BOGO_OFFER_ID = null;
-            if (arg0 === premiumSubscription(8793).ProductIds.PREMIUM_TIER_2_MONTHLY) {
-              BOGO_OFFER_ID = premiumSubscription(8793).BOGO_OFFER_ID;
+            if (arg0 === premiumSubscription(8794).ProductIds.PREMIUM_TIER_2_MONTHLY) {
+              BOGO_OFFER_ID = premiumSubscription(8794).BOGO_OFFER_ID;
             }
           }
           return BOGO_OFFER_ID;
@@ -343,8 +343,8 @@ export function useHandlePremiumPurchase() {
           billingError = new premiumSubscription(6079).BillingError(message);
         }
         if (tmpResult.isSpendingLimitError(billingError)) {
-          const result = premiumSubscription(10499).showSpendingLimitReachedAlert();
-          const tmpResult2 = premiumSubscription(10499);
+          const result = premiumSubscription(10501).showSpendingLimitReachedAlert();
+          const tmpResult2 = premiumSubscription(10501);
         } else {
           const intl = premiumSubscription(1114).intl;
           let tmp8 = billingError.code !== premiumSubscription(6081).ErrorCodes.UNKNOWN;
@@ -366,7 +366,7 @@ export function useHandlePremiumPurchase() {
           price1(5833).show(obj);
           const obj2 = price1(5833);
         }
-        tmpResult = premiumSubscription(10499);
+        tmpResult = premiumSubscription(10501);
       })(closure_132_26);
       if (closure_132_26 instanceof premiumTrialOffer(premiumDiscountOffer[10])) {
         throw closure_132_26;

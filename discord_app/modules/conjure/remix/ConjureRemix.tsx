@@ -1,10 +1,10 @@
-// === Module 11022: ConjureRemix ===
+// === Module 11024: ConjureRemix ===
 
-// Module 11022 (ConjureRemix)
+// Module 11024 (ConjureRemix)
 import ConjureProjectTypes from "ConjureProjectTypes" /* 5553 */;
-import ConjureActionCreators from "ConjureActionCreators" /* 7989 */;
-import ConjureCreateErrors from "ConjureCreateErrors" /* 7999 */;
-import ConjureWorkerTickets from "ConjureWorkerTickets" /* 8002 */;
+import ConjureActionCreators from "ConjureActionCreators" /* 7990 */;
+import ConjureCreateErrors from "ConjureCreateErrors" /* 8000 */;
+import ConjureWorkerTickets from "ConjureWorkerTickets" /* 8003 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import Dispatcher from "Dispatcher" /* 572 */;
@@ -39,15 +39,15 @@ function startRemix(id, guildId, arg2, onReserved) {
           return {
             value: (function acceptOnOlderServer(id) {
                     if (closure_8 == null) {
-                      const obj2 = c0(11023);
+                      const obj2 = c0(11025);
                       let tmp;
                       if (null != closure_1_3) {
                         const obj = { share_ticket: tmp7 };
                         tmp = obj;
                       }
-                      const obj3 = c0(8002);
-                      closure_8 = obj2.acceptRemix(c0(8002).mintRemixTicket(v0.id, tmp), id, closure_1_1).catch(() => "rejected");
-                      const acceptRemixResult = obj2.acceptRemix(c0(8002).mintRemixTicket(v0.id, tmp), id, closure_1_1);
+                      const obj3 = c0(8003);
+                      closure_8 = obj2.acceptRemix(c0(8003).mintRemixTicket(v0.id, tmp), id, closure_1_1).catch(() => "rejected");
+                      const acceptRemixResult = obj2.acceptRemix(c0(8003).mintRemixTicket(v0.id, tmp), id, closure_1_1);
                     }
                     return closure_8;
                   })(closure_128_0.id),
@@ -219,7 +219,7 @@ function startRemix(id, guildId, arg2, onReserved) {
     }
   };
 }
-const ConjureConnectionStore = fn(8052);
+const ConjureConnectionStore = fn(8053);
 ({ closeConnection: hasOwnProperty, ensureConnection: closure_6 } = ConjureConnectionStore);
 let map = new Map();
 const set = new Set();

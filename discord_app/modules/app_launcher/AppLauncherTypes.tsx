@@ -1,6 +1,6 @@
-// === Module 11227: AppLauncherTypes ===
+// === Module 11229: AppLauncherTypes ===
 
-// Module 11227 (AppLauncherTypes)
+// Module 11229 (AppLauncherTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/app_launcher/AppLauncherTypes.tsx");

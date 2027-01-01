@@ -1,8 +1,8 @@
-// === Module 18796: useInitialRegistrationStep ===
+// === Module 18810: useInitialRegistrationStep ===
 
-// Module 18796 (useInitialRegistrationStep)
+// Module 18810 (useInitialRegistrationStep)
 import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 6075 */;
-import RegistrationStepsUtils from "RegistrationStepsUtils" /* 18781 */;
+import RegistrationStepsUtils from "RegistrationStepsUtils" /* 18795 */;
 import noop from "module_19" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ConsentStore from "ConsentStore" /* 6077 */;
@@ -10,7 +10,7 @@ import ConsentStore from "ConsentStore" /* 6077 */;
 const require = globalThis.__r;
 
 require = fn;
-const resetRegistration = fn(18782).resetRegistration;
+const resetRegistration = fn(18796).resetRegistration;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/auth/native/useInitialRegistrationStep.tsx");
 

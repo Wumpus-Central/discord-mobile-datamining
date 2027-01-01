@@ -1,9 +1,9 @@
-// === Module 13138: ForumPostPinIcon ===
+// === Module 13149: ForumPostPinIcon ===
 
-// Module 13138 (ForumPostPinIcon)
+// Module 13149 (ForumPostPinIcon)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
-import _modDef13139 from "module_13139" /* 13139 */;
+import _modDef13150 from "module_13150" /* 13150 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -21,8 +21,8 @@ const result = size.fileFinishedImporting("modules/forums/native/posts/ForumPost
 
 export default function ForumPostPinIcon(containerStyle) {
   const tmp = closure_5();
-  const obj = { style: null, children: jsx(native.Icon, { source: _modDef13139, style: tmp.pinIcon }) };
+  const obj = { style: null, children: jsx(native.Icon, { source: _modDef13150, style: tmp.pinIcon }) };
   items = [tmp.pin, containerStyle.containerStyle];
   obj.style = items;
-  return <View style={null}>{jsx(native.Icon, { source: _modDef13139, style: tmp.pinIcon })}</View>;
+  return <View style={null}>{jsx(native.Icon, { source: _modDef13150, style: tmp.pinIcon })}</View>;
 };

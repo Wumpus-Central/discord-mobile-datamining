@@ -1,6 +1,6 @@
-// === Module 9228: UserSearchManager ===
+// === Module 9229: UserSearchManager ===
 
-// Module 9228 (UserSearchManager)
+// Module 9229 (UserSearchManager)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import applyDefault from "apply" /* 12 */;
 import Constants from "Constants" /* 1071 */;
@@ -9,7 +9,7 @@ import GlobalUtils from "GlobalUtils" /* 1258 */;
 import FlagUtilsAll from "FlagUtils" /* 1410 */;
 import ChannelRecord from "ChannelRecord" /* 5253 */;
 import UserUtilsDefault from "UserUtils" /* 5599 */;
-import UserSearchWorkerManager from "UserSearchWorkerManager" /* 9229 */;
+import UserSearchWorkerManager from "UserSearchWorkerManager" /* 9230 */;
 import UserRecord from "UserRecord" /* 1411 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;

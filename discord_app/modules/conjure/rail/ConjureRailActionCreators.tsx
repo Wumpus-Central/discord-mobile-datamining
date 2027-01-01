@@ -1,13 +1,13 @@
-// === Module 8000: ConjureRailActionCreators ===
+// === Module 8001: ConjureRailActionCreators ===
 
-// Module 8000 (ConjureRailActionCreators)
+// Module 8001 (ConjureRailActionCreators)
 import router_utils from "router_utils" /* 1100 */;
 import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 5231 */;
 import conjurePageRoutes from "conjurePageRoutes" /* 5556 */;
-import conjureLegacyPinnedApps from "conjureLegacyPinnedApps" /* 7995 */;
+import conjureLegacyPinnedApps from "conjureLegacyPinnedApps" /* 7996 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ConjurePinnedAppsStore from "ConjurePinnedAppsStore" /* 7994 */;
+import ConjurePinnedAppsStore from "ConjurePinnedAppsStore" /* 7995 */;
 
 require = fn;
 let c1 = importDefault;
@@ -67,7 +67,7 @@ export function pinConjureAppToRail(id) {
       let str = "already_pinned";
       if (!pinnedProjectIds.includes(id)) {
         let str2 = "limit_reached";
-        if (pinnedProjectIds.length < tmp(7995).MAX_PINNED_CONJURE_APPS) {
+        if (pinnedProjectIds.length < tmp(7996).MAX_PINNED_CONJURE_APPS) {
           const PreloadedUserSettingsActionCreators = tmp(5231).PreloadedUserSettingsActionCreators;
           PreloadedUserSettingsActionCreators.updateAsync("conjure", async (pinnedProjectIds) => {
             pinnedProjectIds = pinnedProjectIds.pinnedProjectIds;

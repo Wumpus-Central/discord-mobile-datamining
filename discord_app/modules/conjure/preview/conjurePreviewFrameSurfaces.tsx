@@ -1,6 +1,6 @@
-// === Module 8010: conjurePreviewFrameSurfaces ===
+// === Module 8011: conjurePreviewFrameSurfaces ===
 
-// Module 8010 (conjurePreviewFrameSurfaces)
+// Module 8011 (conjurePreviewFrameSurfaces)
 import ConjureProjectTypes from "ConjureProjectTypes" /* 5553 */;
 import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5581 */;
 import size from "module_2" /* 2 */;

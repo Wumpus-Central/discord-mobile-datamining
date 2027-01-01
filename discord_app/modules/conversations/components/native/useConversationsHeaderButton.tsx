@@ -1,12 +1,12 @@
-// === Module 15279: useConversationsHeaderButton ===
+// === Module 15293: useConversationsHeaderButton ===
 
-// Module 15279 (useConversationsHeaderButton)
+// Module 15293 (useConversationsHeaderButton)
 import util from "util" /* 1114 */;
-import ConversationsActionCreators from "ConversationsActionCreators" /* 12696 */;
-import PaperIcon from "PaperIcon" /* 15280 */;
+import ConversationsActionCreators from "ConversationsActionCreators" /* 12707 */;
+import PaperIcon from "PaperIcon" /* 15294 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import ChannelConversationsStore from "ChannelConversationsStore" /* 12697 */;
+import ChannelConversationsStore from "ChannelConversationsStore" /* 12708 */;
 
 const require = globalThis.__r;
 

@@ -1,13 +1,13 @@
-// === Module 11639: InAppNotificationSettingsModal ===
+// === Module 11650: InAppNotificationSettingsModal ===
 
-// Module 11639 (InAppNotificationSettingsModal)
+// Module 11650 (InAppNotificationSettingsModal)
 import util from "util" /* 1114 */;
 import useChannelName from "useChannelName" /* 6023 */;
 import NavigatorHeader from "NavigatorHeader" /* 7051 */;
 import NotificationSettingsUtils from "NotificationSettingsUtils" /* 7782 */;
 import NotificationSettingsModalActionCreatorsDefault from "NotificationSettingsModalActionCreators" /* 7787 */;
-import Form from "Form" /* 8420 */;
-import ChannelSettingsNotificationsDefault from "ChannelSettingsNotifications" /* 11640 */;
+import Form from "Form" /* 8421 */;
+import ChannelSettingsNotificationsDefault from "ChannelSettingsNotifications" /* 11651 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;

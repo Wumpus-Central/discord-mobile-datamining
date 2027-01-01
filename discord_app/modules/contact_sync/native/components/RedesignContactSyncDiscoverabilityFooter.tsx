@@ -1,6 +1,6 @@
-// === Module 14307: RedesignContactSyncDiscoverabilityFooter ===
+// === Module 14320: RedesignContactSyncDiscoverabilityFooter ===
 
-// Module 14307 (RedesignContactSyncDiscoverabilityFooter)
+// Module 14320 (RedesignContactSyncDiscoverabilityFooter)
 import jsxProd from "jsxProd" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import util from "util" /* 1114 */;

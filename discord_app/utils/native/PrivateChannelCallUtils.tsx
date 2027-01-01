@@ -1,6 +1,6 @@
-// === Module 9324: PrivateChannelCallUtils ===
+// === Module 9326: PrivateChannelCallUtils ===
 
-// Module 9324 (PrivateChannelCallUtils)
+// Module 9326 (PrivateChannelCallUtils)
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1109 */;
 import util from "util" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
@@ -13,11 +13,11 @@ import AgeGateUtils from "AgeGateUtils" /* 6069 */;
 import AgeGateModalActionCreators from "AgeGateModalActionCreators" /* 6074 */;
 import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6240 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7862 */;
-import StageChannelActionCreatorExtras from "StageChannelActionCreatorExtras" /* 8178 */;
+import StageChannelActionCreatorExtras from "StageChannelActionCreatorExtras" /* 8179 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import ActionSheetStore from "ActionSheetStore" /* 5836 */;
-import VoicePanelStore from "VoicePanelStore" /* 8179 */;
+import VoicePanelStore from "VoicePanelStore" /* 8180 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;
@@ -170,7 +170,7 @@ export function maybeShowAgeGateModal(c0) {
 }
 export function openVoiceChannelActionSheet(channel) {
   const obj = ActionSheetActionCreatorsDefault;
-  obj.openLazy(asyncRequireImpl(9325, dependencyMap.paths), "" + c18 + "-" + channel.id, { channel });
+  obj.openLazy(asyncRequireImpl(9327, dependencyMap.paths), "" + c18 + "-" + channel.id, { channel });
 }
 export function hideVoiceChannelActionSheet(id) {
   ActionSheetActionCreatorsDefault.hideActionSheet("" + c18 + "-" + id.id);
@@ -343,7 +343,7 @@ export function handleStartCall(channel) {
           recipientId = closure_129_0.getRecipientId();
         }
         closure_128_1 = recipientId;
-        const tmp32 = tmp2(8193);
+        const tmp32 = tmp2(8194);
         const call = tmp32.call;
         const id = closure_129_0.id;
         let tmp35 = closure_128_0;
@@ -440,7 +440,7 @@ export function handleRedesignGroupDMCall(id) {
           return { value: "JSON", done: null };
         }
         tmp4(5992).dismissKeyboard();
-        const tmp11 = v1(8193);
+        const tmp11 = v1(8194);
         const call = tmp11.call;
         id = closure_128_0.id;
         if (typeof call === "unknown") {

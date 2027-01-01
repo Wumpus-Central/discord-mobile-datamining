@@ -1,9 +1,9 @@
-// === Module 20767: ChannelSafetyWarningsManager ===
+// === Module 20773: ChannelSafetyWarningsManager ===
 
-// Module 20767 (ChannelSafetyWarningsManager)
-import SelfModInappropriateConversationExperiment from "SelfModInappropriateConversationExperiment" /* 12386 */;
-import InappropriateConversationUtils from "InappropriateConversationUtils" /* 12427 */;
-import showTakeoverModal from "showTakeoverModal" /* 20768 */;
+// Module 20773 (ChannelSafetyWarningsManager)
+import SelfModInappropriateConversationExperiment from "SelfModInappropriateConversationExperiment" /* 12397 */;
+import InappropriateConversationUtils from "InappropriateConversationUtils" /* 12438 */;
+import showTakeoverModal from "showTakeoverModal" /* 20774 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7786 */;

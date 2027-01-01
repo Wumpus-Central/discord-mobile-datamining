@@ -1,11 +1,11 @@
-// === Module 12314: AppChannelTransition ===
+// === Module 12325: AppChannelTransition ===
 
-// Module 12314 (AppChannelTransition)
+// Module 12325 (AppChannelTransition)
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1503 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
 import useChannelRoleSubscriptionStatusDefault from "useChannelRoleSubscriptionStatus" /* 6904 */;
-import conjureAppPictureInPictureLayout from "conjureAppPictureInPictureLayout" /* 12315 */;
-import pip_usePIPAvoidanceSpecsDefault from "pip/usePIPAvoidanceSpecs" /* 12316 */;
+import conjureAppPictureInPictureLayout from "conjureAppPictureInPictureLayout" /* 12326 */;
+import pip_usePIPAvoidanceSpecsDefault from "pip/usePIPAvoidanceSpecs" /* 12327 */;
 import noop from "module_19" /* 19 */;
 import FramesStore from "FramesStore" /* 5579 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
@@ -156,7 +156,7 @@ let items1 = [tmp7, tmp8, tmp9, tmp10, tmp11];
 computeAppChannelZoomStart.__closure = items1;
 computeAppChannelZoomStart.__workletHash = 10626406515032;
 computeAppChannelZoomStart.__initData = tmp6;
-let items2 = [{ code: "(function resolveCardZoomFrame_AppChannelTransitionTsx2({progress:progress,origin:origin,pipMeta:pipMeta,pipSpecs:pipSpecs,cardSize:cardSize,windowWidth:windowWidth,windowHeight:windowHeight,safeArea:safeArea,radiusXl:radiusXl,radiusLg:radiusLg}){let[getPictureInPictureBounds,getStackedPosition,computeAppChannelZoomStart,interpolate,Extrapolation,TOP_RADIUS_IN_FLIGHT]=this.__closure;let activeOrigin=origin;if(pipMeta!=null){const size={width:pipMeta.width,height:pipMeta.height};const bounds=getPictureInPictureBounds({windowWidth:windowWidth,windowHeight:windowHeight,safeArea:safeArea,size:size,topAvoidance:pipSpecs.top,bottomAvoidance:pipSpecs.bottom});const pos=getStackedPosition(pipMeta.stackOffset,bounds);activeOrigin={rect:{x:pos.x,y:pos.y,width:size.width,height:size.height},source:'pip'};}const start=computeAppChannelZoomStart(activeOrigin,cardSize,windowHeight);const pipCornerRadius=Math.min(64,radiusLg/Math.max(0.2,start.scale));const topRadius=start.isPip?interpolate(progress,[0,0.8,1],[pipCornerRadius,radiusXl,0],Extrapolation.CLAMP):interpolate(progress,[0,0.78,1],[TOP_RADIUS_IN_FLIGHT,radiusXl,0],Extrapolation.CLAMP);const bottomRadius=start.isPip?interpolate(progress,[0,0.8,1],[pipCornerRadius,radiusXl,radiusXl],Extrapolation.CLAMP):radiusXl;return{start:start,topRadius:topRadius,bottomRadius:bottomRadius};})" }, fn(12315).getPictureInPictureBounds, fn(12315).getStackedPosition, computeAppChannelZoomStart, fn(1662).interpolate, fn(1662).Extrapolation, 44];
+let items2 = [{ code: "(function resolveCardZoomFrame_AppChannelTransitionTsx2({progress:progress,origin:origin,pipMeta:pipMeta,pipSpecs:pipSpecs,cardSize:cardSize,windowWidth:windowWidth,windowHeight:windowHeight,safeArea:safeArea,radiusXl:radiusXl,radiusLg:radiusLg}){let[getPictureInPictureBounds,getStackedPosition,computeAppChannelZoomStart,interpolate,Extrapolation,TOP_RADIUS_IN_FLIGHT]=this.__closure;let activeOrigin=origin;if(pipMeta!=null){const size={width:pipMeta.width,height:pipMeta.height};const bounds=getPictureInPictureBounds({windowWidth:windowWidth,windowHeight:windowHeight,safeArea:safeArea,size:size,topAvoidance:pipSpecs.top,bottomAvoidance:pipSpecs.bottom});const pos=getStackedPosition(pipMeta.stackOffset,bounds);activeOrigin={rect:{x:pos.x,y:pos.y,width:size.width,height:size.height},source:'pip'};}const start=computeAppChannelZoomStart(activeOrigin,cardSize,windowHeight);const pipCornerRadius=Math.min(64,radiusLg/Math.max(0.2,start.scale));const topRadius=start.isPip?interpolate(progress,[0,0.8,1],[pipCornerRadius,radiusXl,0],Extrapolation.CLAMP):interpolate(progress,[0,0.78,1],[TOP_RADIUS_IN_FLIGHT,radiusXl,0],Extrapolation.CLAMP);const bottomRadius=start.isPip?interpolate(progress,[0,0.8,1],[pipCornerRadius,radiusXl,radiusXl],Extrapolation.CLAMP):radiusXl;return{start:start,topRadius:topRadius,bottomRadius:bottomRadius};})" }, fn(12326).getPictureInPictureBounds, fn(12326).getStackedPosition, computeAppChannelZoomStart, fn(1662).interpolate, fn(1662).Extrapolation, 44];
 let closure_130_0;
 let closure_130_1;
 let closure_130_2;

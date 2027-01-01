@@ -1,8 +1,8 @@
-// === Module 13245: useSafetyHubAccountStanding ===
+// === Module 13256: useSafetyHubAccountStanding ===
 
-// Module 13245 (useSafetyHubAccountStanding)
+// Module 13256 (useSafetyHubAccountStanding)
 import initialize from "initialize" /* 504 */;
-import SafetyHubStore from "SafetyHubStore" /* 8239 */;
+import SafetyHubStore from "SafetyHubStore" /* 8240 */;
 
 require = fn;
 const size = fn(2);

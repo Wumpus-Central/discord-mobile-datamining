@@ -1,6 +1,6 @@
-// === Module 14991: shouldShowEndStageModal ===
+// === Module 15004: shouldShowEndStageModal ===
 
-// Module 14991 (shouldShowEndStageModal)
+// Module 15004 (shouldShowEndStageModal)
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import StageChannelParticipantStore from "StageChannelParticipantStore" /* 6246 */;
 import StageChannelRoleStore from "StageChannelRoleStore" /* 6248 */;

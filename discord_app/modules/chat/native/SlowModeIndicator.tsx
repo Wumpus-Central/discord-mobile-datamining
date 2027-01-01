@@ -1,11 +1,11 @@
-// === Module 13668: SlowModeIndicator ===
+// === Module 13679: SlowModeIndicator ===
 
-// Module 13668 (SlowModeIndicator)
+// Module 13679 (SlowModeIndicator)
 import nativeDefault from "native" /* 575 */;
-import SlowmodeUtils from "SlowmodeUtils" /* 9242 */;
+import SlowmodeUtils from "SlowmodeUtils" /* 9244 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import SlowmodeStore from "SlowmodeStore" /* 10181 */;
+import SlowmodeStore from "SlowmodeStore" /* 10183 */;
 
 require = fn;
 const jsxProd = fn(21);

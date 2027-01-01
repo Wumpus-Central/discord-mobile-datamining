@@ -1,6 +1,6 @@
-// === Module 21053: showEmojiOverflowActionSheet ===
+// === Module 21059: showEmojiOverflowActionSheet ===
 
-// Module 21053 (showEmojiOverflowActionSheet)
+// Module 21059 (showEmojiOverflowActionSheet)
 import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
 import size from "module_2" /* 2 */;
@@ -15,5 +15,5 @@ export default function showEmojiOverflowActionSheet(arg0) {
     }
   };
   const merged = Object.assign(arg0);
-  obj.openLazy(asyncRequireImpl(21054, dependencyMap.paths), "EmojiOverflowActionSheet", obj2);
+  obj.openLazy(asyncRequireImpl(21060, dependencyMap.paths), "EmojiOverflowActionSheet", obj2);
 };

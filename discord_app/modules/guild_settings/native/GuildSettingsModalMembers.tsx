@@ -1,14 +1,14 @@
-// === Module 19593: GuildSettingsModalMembers ===
+// === Module 19607: GuildSettingsModalMembers ===
 
-// Module 19593 (GuildSettingsModalMembers)
+// Module 19607 (GuildSettingsModalMembers)
 import apply from "apply" /* 12 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5407 */;
 import GuildActionCreatorsDefault from "GuildActionCreators" /* 6801 */;
 import MemberSafetyPermissionsUtils from "MemberSafetyPermissionsUtils" /* 7943 */;
-import sortByMatchScore from "sortByMatchScore" /* 9225 */;
-import RolePillDefault from "RolePill" /* 10993 */;
+import sortByMatchScore from "sortByMatchScore" /* 9226 */;
+import RolePillDefault from "RolePill" /* 10995 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
@@ -18,7 +18,7 @@ import GuildRoleStore from "GuildRoleStore" /* 5305 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
 import UserStore from "UserStore" /* 1392 */;
-import GuildSettingsStore from "GuildSettingsStore" /* 9447 */;
+import GuildSettingsStore from "GuildSettingsStore" /* 9449 */;
 
 const sortByMatchScoreDefault = sortByMatchScore;
 
@@ -27,7 +27,7 @@ const View = fn(17).View;
 const GuildSettingsSections = fn(1071).GuildSettingsSections;
 const jsxProd = fn(21);
 ({ jsx: closure_15, jsxs: closure_16, Fragment: closure_17 } = jsxProd);
-let items = [fn(9225).AutocompleterResultTypes.USER];
+let items = [fn(9226).AutocompleterResultTypes.USER];
 const createStyles = fn(5398);
 let obj = { containerInner: { paddingHorizontal: nativeDefault.space.PX_12, flex: 1 }, searchFieldContainer: null, roleList: null };
 let obj3 = { paddingHorizontal: nativeDefault.space.PX_12, flex: 1 };
@@ -92,7 +92,7 @@ let closure_20 = noop.memo(function GuildSettingsModalMember(guild) {
     };
     obj4.start = start;
     obj4.end = end;
-    return closure_15(guildMember(10920), obj4);
+    return closure_15(guildMember(10922), obj4);
   }
   const obj = guild(1509);
 });
@@ -264,12 +264,12 @@ export default noop.memo(function GuildSettingsModalMembers(guildId) {
           items: membersManagementActions,
           children(ref) {
             const merged = Object.assign(ref, Object.assign({ ref: 0 }));
-            const obj = { source: closure_1_1(9489), accessibilityLabel: null, ref: null };
+            const obj = { source: closure_1_1(9491), accessibilityLabel: null, ref: null };
             const intl = closure_1_0(1114).intl;
             obj.accessibilityLabel = intl.string(closure_1_0(1114).t.ogxXGq);
             obj.ref = ref.ref;
             const merged1 = Object.assign(merged);
-            return closure_1_15(closure_1_0(8093).HeaderActionButton, obj);
+            return closure_1_15(closure_1_0(8094).HeaderActionButton, obj);
           }
         });
       }

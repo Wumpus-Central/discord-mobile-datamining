@@ -1,51 +1,54 @@
-// === Module 19650: ConjureArchivePicker ===
+// === Module 11405: ConjureArchivePicker ===
 
-// Module 19650 (ConjureArchivePicker)
-import util from "util" /* 1114 */;
-import _modDef4499 from "module_4499" /* 4499 */;
-import ConjureAttachmentTypes from "ConjureAttachmentTypes" /* 11169 */;
-import FilePickerUtils from "FilePickerUtils" /* 11439 */;
+// Module 11405 (ConjureArchivePicker)
+import FilePickerUtils from "FilePickerUtils" /* 11406 */;
+import conjureArchiveLimits from "conjureArchiveLimits" /* 11418 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
-let closure_5 = async function _pickConjureArchive() {
-  await FilePickerUtils.handleDocumentSelection({ pickMultiple: false, extensions });
-  closure_130_0 = value;
-  if (closure_130_0 != null) {
-    const first = closure_130_0[0];
+let closure_3 = async function _pickConjureArchive() {
+  closure_3 = tmp2;
+  const obj4 = { pickMultiple: false, extensions: null };
+  closure_0 = 0;
+  items = [];
+  closure_0 = HermesBuiltin.arraySpread(conjureArchiveLimits.CONJURE_IMPORT_ARCHIVE_EXTENSIONS, closure_0);
+  obj4.extensions = items;
+  await FilePickerUtils.handleDocumentSelection(obj4);
+  closure_131_0 = value;
+  if (closure_131_0 != null) {
+    const first = closure_131_0[0];
   }
-  closure_130_1 = first;
-  if (null == closure_130_1) {
+  closure_131_1 = first;
+  if (null == closure_131_1) {
     return null;
   }
   let str3 = "application/octet-stream";
-  if (null != closure_130_1.type) {
+  if (null != closure_131_1.type) {
     str3 = "application/octet-stream";
-    if ("" !== closure_130_1.type) {
-      str3 = closure_130_1.type;
+    if ("" !== closure_131_1.type) {
+      str3 = closure_131_1.type;
     }
   }
-  closure_130_2 = str3;
+  closure_131_2 = str3;
   value = {};
   const _fetch = fetch;
-  await fetch(closure_130_1.uri);
+  await fetch(closure_131_1.uri);
   await value.blob();
   value.bytes = value;
-  let name = closure_130_1.name;
+  let name = closure_131_1.name;
   if (name == null) {
     name = "archive.zip";
   }
   value.name = name;
-  value.contentType = closure_130_2;
+  value.contentType = closure_131_2;
   return value;
 };
-let closure_4 = ["zip", "tar", "gz", "tgz", "bz2", "xz"];
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/archive/native/ConjureArchivePicker.tsx");
 
 export function pickConjureArchive() {
   const self = this;
-  const apply = closure_5.apply;
+  const apply = closure_3.apply;
   if (typeof apply === "unknown") {
     let applyArgumentsResult = HermesBuiltin.applyArguments(self);
   } else {
@@ -54,14 +57,5 @@ export function pickConjureArchive() {
   return applyArgumentsResult;
 }
 export function describeConjureArchiveRejection(bytes) {
-  let formatToPlainStringResult = null;
-  if (!obj.isConjureAttachmentWithinLimit(bytes.bytes.size, bytes.contentType)) {
-    const intl = util.intl;
-    const obj2 = { size: null };
-    const tmpResult = ConjureAttachmentTypes;
-    obj2.size = tmpResult.formatConjureAttachmentLimit(ConjureAttachmentTypes.conjureAttachmentLimit(bytes.contentType));
-    formatToPlainStringResult = intl.formatToPlainString(_modDef4499.ThxcOX, obj2);
-    const tmpResult2 = ConjureAttachmentTypes;
-  }
-  return formatToPlainStringResult;
+  return conjureArchiveLimits.describeConjureArchiveSizeRejection(bytes.bytes.size);
 }

@@ -1,22 +1,22 @@
-// === Module 17395: SafetyHubViolationsContainer ===
+// === Module 17409: SafetyHubViolationsContainer ===
 
-// Module 17395 (SafetyHubViolationsContainer)
+// Module 17409 (SafetyHubViolationsContainer)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5974 */;
-import SafetyHubUtils from "SafetyHubUtils" /* 8212 */;
-import SafetyHubModels from "SafetyHubModels" /* 8214 */;
-import WarningIcon from "WarningIcon" /* 8271 */;
-import ChevronSmallDownIcon2 from "ChevronSmallDownIcon" /* 11372 */;
-import ChevronSmallUpIcon from "ChevronSmallUpIcon" /* 11513 */;
-import TouchableHitBoxDefault from "TouchableHitBox" /* 13242 */;
-import useSafetyHubClassifications from "useSafetyHubClassifications" /* 13243 */;
+import SafetyHubUtils from "SafetyHubUtils" /* 8213 */;
+import SafetyHubModels from "SafetyHubModels" /* 8215 */;
+import WarningIcon from "WarningIcon" /* 8272 */;
+import ChevronSmallDownIcon2 from "ChevronSmallDownIcon" /* 11376 */;
+import ChevronSmallUpIcon from "ChevronSmallUpIcon" /* 11524 */;
+import TouchableHitBoxDefault from "TouchableHitBox" /* 13253 */;
+import useSafetyHubClassifications from "useSafetyHubClassifications" /* 13254 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import SafetyHubStore from "SafetyHubStore" /* 8239 */;
+import SafetyHubStore from "SafetyHubStore" /* 8240 */;
 
 require = fn;
 function SafetyHubViolationsHeader(arg0) {
@@ -161,7 +161,7 @@ function ClassificationDetail(classification) {
   let obj4 = {
     accessibilityRole: "button",
     onPress() {
-      ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(13240, dependencyMap.paths), { classificationId: id, source: React5.StandingTab });
+      ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(13251, dependencyMap.paths), { classificationId: id, source: React5.StandingTab });
     },
     children: null
   };
@@ -311,7 +311,7 @@ class SafetyHubViolationsContainer {
 }
 get_ActivityIndicator = fn(17);
 ({ Pressable: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
-const SafetyHubConstants = fn(8213);
+const SafetyHubConstants = fn(8214);
 ({ SafetyHubAnalyticsActionSource: closure_8, SafetyHubAnalyticsActions: closure_9 } = SafetyHubConstants);
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const jsxProd = fn(21);

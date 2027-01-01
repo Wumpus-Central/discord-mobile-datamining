@@ -1,6 +1,6 @@
-// === Module 11533: AIShimmerTypes ===
+// === Module 11544: AIShimmerTypes ===
 
-// Module 11533 (AIShimmerTypes)
+// Module 11544 (AIShimmerTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("design/visual-identities/ai/AIShimmer/AIShimmerTypes.tsx");

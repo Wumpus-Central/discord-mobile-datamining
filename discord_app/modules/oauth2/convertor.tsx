@@ -1,6 +1,6 @@
-// === Module 8082: convertor ===
+// === Module 8083: convertor ===
 
-// Module 8082 (convertor)
+// Module 8083 (convertor)
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
 import size from "module_2" /* 2 */;
 

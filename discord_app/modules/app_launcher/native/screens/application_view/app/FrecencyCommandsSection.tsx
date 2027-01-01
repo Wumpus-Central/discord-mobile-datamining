@@ -1,11 +1,11 @@
-// === Module 13799: FrecencyCommandsSection ===
+// === Module 13810: FrecencyCommandsSection ===
 
-// Module 13799 (FrecencyCommandsSection)
+// Module 13810 (FrecencyCommandsSection)
 import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5786 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8485 */;
-import AppLauncherTypes from "AppLauncherTypes" /* 11227 */;
-import AppDetailContent from "AppDetailContent" /* 13778 */;
-import useFilterAndSortToOnlyFrecentCommandsDefault from "useFilterAndSortToOnlyFrecentCommands" /* 13800 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8486 */;
+import AppLauncherTypes from "AppLauncherTypes" /* 11229 */;
+import AppDetailContent from "AppDetailContent" /* 13789 */;
+import useFilterAndSortToOnlyFrecentCommandsDefault from "useFilterAndSortToOnlyFrecentCommands" /* 13811 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -14,7 +14,7 @@ const AnalyticEvents = fn(1071).AnalyticEvents;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
 const createStyles = fn(5398);
-let obj2 = { container: { marginBottom: fn(13778).BETWEEN_SECTIONS_MARGIN }, header: { flexDirection: "row", alignItems: "center", gap: 4, marginBottom: 8 } };
+let obj2 = { container: { marginBottom: fn(13789).BETWEEN_SECTIONS_MARGIN }, header: { flexDirection: "row", alignItems: "center", gap: 4, marginBottom: 8 } };
 let closure_8 = createStyles.createStyles(obj2);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/app_launcher/native/screens/application_view/app/FrecencyCommandsSection.tsx");

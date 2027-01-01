@@ -1,6 +1,6 @@
-// === Module 17587: FamilyCenterAvatarPair ===
+// === Module 17601: FamilyCenterAvatarPair ===
 
-// Module 17587 (FamilyCenterAvatarPair)
+// Module 17601 (FamilyCenterAvatarPair)
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;

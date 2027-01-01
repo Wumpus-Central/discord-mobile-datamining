@@ -1,8 +1,8 @@
-// === Module 12591: ChannelLatestMessageLoadingStatsManager ===
+// === Module 12602: ChannelLatestMessageLoadingStatsManager ===
 
-// Module 12591 (ChannelLatestMessageLoadingStatsManager)
+// Module 12602 (ChannelLatestMessageLoadingStatsManager)
 import Constants from "Constants" /* 1071 */;
-import Clickstream from "Clickstream" /* 8470 */;
+import Clickstream from "Clickstream" /* 8471 */;
 import size from "module_2" /* 2 */;
 
 const AnalyticEvents = Constants.AnalyticEvents;

@@ -1,6 +1,6 @@
-// === Module 11260: resolveAppChannel ===
+// === Module 11262: resolveAppChannel ===
 
-// Module 11260 (resolveAppChannel)
+// Module 11262 (resolveAppChannel)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import PermissionStore from "PermissionStore" /* 5330 */;

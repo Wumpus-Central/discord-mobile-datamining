@@ -1,6 +1,6 @@
-// === Module 19881: clarification/ConjureImageOptions ===
+// === Module 19890: clarification/ConjureImageOptions ===
 
-// Module 19881 (clarification/ConjureImageOptions)
+// Module 19890 (clarification/ConjureImageOptions)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
@@ -12,11 +12,11 @@ import ImageWarningIcon from "ImageWarningIcon" /* 6972 */;
 import Card from "Card" /* 7025 */;
 import FormCheckbox from "FormCheckbox" /* 7042 */;
 import FormRadio from "FormRadio" /* 7116 */;
-import IconButton from "IconButton" /* 8273 */;
-import openMediaModal from "openMediaModal" /* 9103 */;
-import useConjureAttachmentImage from "useConjureAttachmentImage" /* 11212 */;
-import MaximizeIcon2 from "MaximizeIcon" /* 11311 */;
-import ConjureImageOptions from "ConjureImageOptions" /* 19879 */;
+import IconButton from "IconButton" /* 8274 */;
+import openMediaModal from "openMediaModal" /* 9104 */;
+import useConjureAttachmentImage from "useConjureAttachmentImage" /* 11214 */;
+import MaximizeIcon2 from "MaximizeIcon" /* 11313 */;
+import ConjureImageOptions from "ConjureImageOptions" /* 19888 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -420,7 +420,7 @@ export default function ConjureImageOptions(projectId) {
             closure_128_1 = undefined;
             dependencyMap = 1;
             c3 = 1;
-            const obj5 = { value: tmp2(11395).pickConjurePhotos("photo", 1), done: false };
+            const obj5 = { value: tmp2(11399).pickConjurePhotos("photo", 1), done: false };
             return obj5;
           }
         } else if (arg0 === 1) {
@@ -434,8 +434,8 @@ export default function ConjureImageOptions(projectId) {
           closure_128_0 = value;
           closure_128_1 = own(closure_128_0, 1)[0];
           if (null != closure_128_1) {
-            closure_129_4.onUpload(tmp2(11395).uploadConjurePickedFile(closure_129_0, closure_128_1));
-            const obj = tmp2(11395);
+            closure_129_4.onUpload(tmp2(11399).uploadConjurePickedFile(closure_129_0, closure_128_1));
+            const obj = tmp2(11399);
           }
           c3 = 3;
           return { value: "JSON", done: null };

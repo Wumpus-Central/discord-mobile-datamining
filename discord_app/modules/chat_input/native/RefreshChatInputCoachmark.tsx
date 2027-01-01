@@ -1,10 +1,10 @@
-// === Module 13670: RefreshChatInputCoachmark ===
+// === Module 13681: RefreshChatInputCoachmark ===
 
-// Module 13670 (RefreshChatInputCoachmark)
+// Module 13681 (RefreshChatInputCoachmark)
 import util from "util" /* 1114 */;
 import OmnibuttonCoachmarkRive from "OmnibuttonCoachmarkRive" /* 5523 */;
-import useCoachmark from "useCoachmark" /* 12119 */;
-import _modDef13671 from "module_13671" /* 13671 */;
+import useCoachmark from "useCoachmark" /* 12130 */;
+import _modDef13682 from "module_13682" /* 13682 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -48,7 +48,7 @@ export function useRefreshChatInputCoachmark(disabled) {
         closure_1_0(constants.USER_DISMISS);
       };
       if (reducedMotion.enabled) {
-        const obj2 = { type: "image", src: _modDef13671, aspectRatio: "16/9" };
+        const obj2 = { type: "image", src: _modDef13682, aspectRatio: "16/9" };
         let obj3 = obj2;
       } else {
         obj3 = { type: "rive", rive: OmnibuttonCoachmarkRive.OmnibuttonCoachmarkRive, aspectRatio: "16/9" };

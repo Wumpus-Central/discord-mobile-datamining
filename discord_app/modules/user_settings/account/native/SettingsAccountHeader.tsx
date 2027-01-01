@@ -1,6 +1,6 @@
-// === Module 17331: SettingsAccountHeader ===
+// === Module 17345: SettingsAccountHeader ===
 
-// Module 17331 (SettingsAccountHeader)
+// Module 17345 (SettingsAccountHeader)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
@@ -8,8 +8,8 @@ import components_Button_Button from "components/Button/Button" /* 5940 */;
 import TableRow from "TableRow" /* 7023 */;
 import EmailVerificationModalActionCreatorsDefault from "EmailVerificationModalActionCreators" /* 7048 */;
 import UserSettingsAccountUnverifiedHeader from "UserSettingsAccountUnverifiedHeader" /* 7533 */;
-import openUserSettings from "openUserSettings" /* 8441 */;
-import SafetySettingsNoticeDefault from "SafetySettingsNotice" /* 17332 */;
+import openUserSettings from "openUserSettings" /* 8442 */;
+import SafetySettingsNoticeDefault from "SafetySettingsNotice" /* 17346 */;
 import noop from "module_19" /* 19 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
 import UserStore from "UserStore" /* 1392 */;
@@ -27,7 +27,7 @@ function RestrictedAccountRedirect() {
 }
 const View = fn(17).View;
 const AnalyticsSections = fn(1071).AnalyticsSections;
-const SafetySettingsNoticeType = fn(8184).SafetySettingsNoticeType;
+const SafetySettingsNoticeType = fn(8185).SafetySettingsNoticeType;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
 const createStyles = fn(5398);

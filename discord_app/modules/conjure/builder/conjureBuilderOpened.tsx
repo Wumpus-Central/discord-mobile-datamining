@@ -1,9 +1,9 @@
-// === Module 19613: conjureBuilderOpened ===
+// === Module 19626: conjureBuilderOpened ===
 
-// Module 19613 (conjureBuilderOpened)
+// Module 19626 (conjureBuilderOpened)
 import v1 from "v1" /* 1273 */;
-import ConjureAnalytics from "ConjureAnalytics" /* 11067 */;
-import conjureBuilderPresence2 from "conjureBuilderPresence" /* 19614 */;
+import ConjureAnalytics from "ConjureAnalytics" /* 11069 */;
+import conjureBuilderPresence2 from "conjureBuilderPresence" /* 19627 */;
 import noop from "module_19" /* 19 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
 
@@ -114,7 +114,7 @@ export function useTrackConjureBuilderOpened(projectId1) {
   const effect = stateFromStores.useEffect(() => closure_6(), items2);
   const items3 = [tmp3, callback];
   const effect1 = stateFromStores.useEffect(() => {
-    projectId1 = projectId1(19614).subscribeConjureBuilderPresence(closure_6);
+    projectId1 = projectId1(19627).subscribeConjureBuilderPresence(closure_6);
     return () => {
       closure_0();
       callback("unmount");

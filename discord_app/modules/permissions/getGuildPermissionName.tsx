@@ -1,7 +1,7 @@
-// === Module 19862: getGuildPermissionName ===
+// === Module 19871: getGuildPermissionName ===
 
-// Module 19862 (getGuildPermissionName)
-import permissions from "permissions" /* 7993 */;
+// Module 19871 (getGuildPermissionName)
+import permissions from "permissions" /* 7994 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/permissions/getGuildPermissionName.tsx");

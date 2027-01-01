@@ -1,9 +1,9 @@
-// === Module 16585: UserClockIcon ===
+// === Module 16599: UserClockIcon ===
 
-// Module 16585 (UserClockIcon)
+// Module 16599 (UserClockIcon)
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage from "BaseIconImage" /* 6121 */;
-import _mod16586 from "module_16586" /* 16586 */;
+import _mod16600 from "module_16600" /* 16600 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function UserClockIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod16586, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod16600, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

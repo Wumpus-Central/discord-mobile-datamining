@@ -1,6 +1,6 @@
-// === Module 19512: ICYMICardInteractionRow ===
+// === Module 19526: ICYMICardInteractionRow ===
 
-// Module 19512 (ICYMICardInteractionRow)
+// Module 19526 (ICYMICardInteractionRow)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
@@ -9,21 +9,21 @@ import ReactionUtils from "ReactionUtils" /* 5342 */;
 import ColorUtils from "ColorUtils" /* 5395 */;
 import MessageActionCreatorsDefault from "MessageActionCreators" /* 6229 */;
 import Pressables from "Pressables" /* 7032 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8191 */;
-import ReactionActionCreators from "ReactionActionCreators" /* 8629 */;
-import MessageReactionsTypes from "MessageReactionsTypes" /* 8630 */;
-import canAddNewReactionsDefault from "canAddNewReactions" /* 8655 */;
-import ICYMIActionCreatorsDefault from "ICYMIActionCreators" /* 9187 */;
-import ForwardModalUtils from "ForwardModalUtils" /* 9217 */;
-import ForwardingIconDefault from "ForwardingIcon" /* 9279 */;
-import ArrowAngleLeftUpIcon from "ArrowAngleLeftUpIcon" /* 11379 */;
-import messages_MessagesUtils from "messages/MessagesUtils" /* 12100 */;
-import openEmojiPickerActionSheet from "openEmojiPickerActionSheet" /* 12113 */;
-import PendingReplyActionCreators from "PendingReplyActionCreators" /* 12777 */;
-import ICYMIShared from "ICYMIShared" /* 19504 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8192 */;
+import ReactionActionCreators from "ReactionActionCreators" /* 8630 */;
+import MessageReactionsTypes from "MessageReactionsTypes" /* 8631 */;
+import canAddNewReactionsDefault from "canAddNewReactions" /* 8656 */;
+import ICYMIActionCreatorsDefault from "ICYMIActionCreators" /* 9188 */;
+import ForwardModalUtils from "ForwardModalUtils" /* 9218 */;
+import ForwardingIconDefault from "ForwardingIcon" /* 9281 */;
+import ArrowAngleLeftUpIcon from "ArrowAngleLeftUpIcon" /* 11383 */;
+import messages_MessagesUtils from "messages/MessagesUtils" /* 12111 */;
+import openEmojiPickerActionSheet from "openEmojiPickerActionSheet" /* 12124 */;
+import PendingReplyActionCreators from "PendingReplyActionCreators" /* 12788 */;
+import ICYMIShared from "ICYMIShared" /* 19518 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ThreadMessageStore from "ThreadMessageStore" /* 8455 */;
+import ThreadMessageStore from "ThreadMessageStore" /* 8456 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildVerificationStore from "GuildVerificationStore" /* 6242 */;
 import PermissionStore from "PermissionStore" /* 5330 */;

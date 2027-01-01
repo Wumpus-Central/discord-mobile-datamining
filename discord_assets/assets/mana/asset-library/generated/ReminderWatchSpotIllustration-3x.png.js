@@ -1,6 +1,6 @@
-// === Module 12197: ? ===
+// === Module 12208: ? ===
 
-// Module 12197
+// Module 12208
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/ReminderWatchSpotIllustration-3x.png.js");

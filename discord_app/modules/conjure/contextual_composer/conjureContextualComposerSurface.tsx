@@ -1,6 +1,6 @@
-// === Module 11548: conjureContextualComposerSurface ===
+// === Module 11559: conjureContextualComposerSurface ===
 
-// Module 11548 (conjureContextualComposerSurface)
+// Module 11559 (conjureContextualComposerSurface)
 import ConjureProjectTypes from "ConjureProjectTypes" /* 5553 */;
 import size from "module_2" /* 2 */;
 

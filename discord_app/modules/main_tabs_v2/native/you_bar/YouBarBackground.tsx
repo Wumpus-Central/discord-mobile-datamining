@@ -1,6 +1,6 @@
-// === Module 19299: YouBarBackground ===
+// === Module 19313: YouBarBackground ===
 
-// Module 19299 (YouBarBackground)
+// Module 19313 (YouBarBackground)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import _mod1662 from "module_1662" /* 1662 */;
@@ -8,7 +8,7 @@ import useToken from "useToken" /* 5917 */;
 import spring_spring from "spring/spring" /* 5937 */;
 import LinearGradientDefault from "LinearGradient" /* 5953 */;
 import _modDef7091 from "module_7091" /* 7091 */;
-import useQuestDockAnimatedBorderRadiusDefault from "useQuestDockAnimatedBorderRadius" /* 17884 */;
+import useQuestDockAnimatedBorderRadiusDefault from "useQuestDockAnimatedBorderRadius" /* 17898 */;
 import noop from "module_19" /* 19 */;
 
 const _modDef1662 = _mod1662;
@@ -96,7 +96,7 @@ function YouBarAnimatedBackground(arg0) {
   return timestampProducer(_modDef1662.View, obj3);
 }
 const View = fn(17).View;
-const YouBarConstants = fn(12327);
+const YouBarConstants = fn(12338);
 const YOU_BAR_HEIGHT = YouBarConstants.YOU_BAR_HEIGHT;
 const YOU_BAR_SPRING_CONFIG = YouBarConstants.YOU_BAR_SPRING_CONFIG;
 const jsxProd = fn(21);

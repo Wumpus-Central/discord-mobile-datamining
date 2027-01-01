@@ -1,8 +1,8 @@
-// === Module 11159: conjureViewPlacement ===
+// === Module 11161: conjureViewPlacement ===
 
-// Module 11159 (conjureViewPlacement)
-import ConjureViewsTypes from "ConjureViewsTypes" /* 8007 */;
-import conjureAppChannelNameDefault from "conjureAppChannelName" /* 11160 */;
+// Module 11161 (conjureViewPlacement)
+import ConjureViewsTypes from "ConjureViewsTypes" /* 8008 */;
+import conjureAppChannelNameDefault from "conjureAppChannelName" /* 11162 */;
 import _slicedToArray from "module_32" /* 32 */;
 
 require = fn;
@@ -20,7 +20,7 @@ function addConjureViewAppChannelForView(appChannels, views1, id) {
       let found1 = items1.find((item) => {
         let tmp2 = "" !== conjureAppChannelNameDefault(item);
         if (tmp2) {
-          tmp2 = item.length <= id(8007).CONJURE_MAX_VIEW_APP_CHANNEL_NAME_LENGTH;
+          tmp2 = item.length <= id(8008).CONJURE_MAX_VIEW_APP_CHANNEL_NAME_LENGTH;
         }
         return tmp2;
       });
@@ -287,7 +287,7 @@ export function initialConjureViewPlacement(views, buildAppChannels) {
               items1 = [obj];
             }
             return items1;
-          }).slice(0, id2(8007).CONJURE_MAX_VIEW_APP_CHANNELS);
+          }).slice(0, id2(8008).CONJURE_MAX_VIEW_APP_CHANNELS);
           const flatMapResult = obj2.flatMap((name) => {
             items = [name.name.trim(), name.id];
             const found = items.find((item) => {
@@ -398,7 +398,7 @@ export function initialConjureViewPlacement(views, buildAppChannels) {
               let merged = Object.assign(obj);
               let items1 = [];
               HermesBuiltin.arraySpread(flatMapResult1, HermesBuiltin.arraySpread(obj.appChannels, 0));
-              obj6.appChannels = items1.slice(0, id2(8007).CONJURE_MAX_VIEW_APP_CHANNELS);
+              obj6.appChannels = items1.slice(0, id2(8008).CONJURE_MAX_VIEW_APP_CHANNELS);
               tmp13 = obj6;
             }
             tmp9 = tmp13;
@@ -455,7 +455,7 @@ export function initialConjureViewPlacement(views, buildAppChannels) {
   closure_129_0 = channelName;
   const obj8 = { activity: mounts.activity, voiceChannel: mounts.voiceChannel, appChannels: null };
   const appChannels1 = mounts.appChannels;
-  const substr = appChannels1.slice(0, id2(8007).CONJURE_MAX_VIEW_APP_CHANNELS);
+  const substr = appChannels1.slice(0, id2(8008).CONJURE_MAX_VIEW_APP_CHANNELS);
   obj8.appChannels = substr.map((view) => {
     ({ id, name } = view);
     let tmp = id2(id);
@@ -493,7 +493,7 @@ export function withConjureNewViewChannels(result1, views) {
       obj.key = "channel-" + sum;
       return obj;
     }), HermesBuiltin.arraySpread(result1.appChannels, 0));
-    obj.appChannels = items.slice(0, set(8007).CONJURE_MAX_VIEW_APP_CHANNELS);
+    obj.appChannels = items.slice(0, set(8008).CONJURE_MAX_VIEW_APP_CHANNELS);
     tmp2 = obj;
     const arraySpreadResult = HermesBuiltin.arraySpread(result1.appChannels, 0);
   }

@@ -1,8 +1,8 @@
-// === Module 11050: conjurePinnableProject ===
+// === Module 11052: conjurePinnableProject ===
 
-// Module 11050 (conjurePinnableProject)
+// Module 11052 (conjurePinnableProject)
 import ConjureProjectTypes from "ConjureProjectTypes" /* 5553 */;
-import conjurePreviewTargets from "conjurePreviewTargets" /* 8011 */;
+import conjurePreviewTargets from "conjurePreviewTargets" /* 8012 */;
 import size from "module_2" /* 2 */;
 
 const items = [ConjureProjectTypes.ConjureSupportedSurface.APP_CHANNEL, ConjureProjectTypes.ConjureSupportedSurface.VOICE_CHANNEL, ConjureProjectTypes.ConjureSupportedSurface.ACTIVITY];

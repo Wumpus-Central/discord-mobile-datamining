@@ -1,17 +1,17 @@
-// === Module 8657: DoubleTapNitroAlert ===
+// === Module 8658: DoubleTapNitroAlert ===
 
-// Module 8657 (DoubleTapNitroAlert)
+// Module 8658 (DoubleTapNitroAlert)
 import util from "util" /* 1114 */;
 import AlertModal from "AlertModal" /* 5852 */;
 import CircleErrorIcon from "CircleErrorIcon" /* 7140 */;
-import openUserSettings from "openUserSettings" /* 8441 */;
+import openUserSettings from "openUserSettings" /* 8442 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
-const NITRO_UPSELL_ALERT_KEY = fn(8653).NITRO_UPSELL_ALERT_KEY;
+const NITRO_UPSELL_ALERT_KEY = fn(8654).NITRO_UPSELL_ALERT_KEY;
 const UserSettingsSections = fn(1071).UserSettingsSections;
-const MobileUserSettings = fn(8658).MobileUserSettings;
+const MobileUserSettings = fn(8659).MobileUserSettings;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, Fragment: closure_8, jsxs: closure_9 } = jsxProd);
 const createStyles = fn(5398);

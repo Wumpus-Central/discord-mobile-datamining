@@ -1,6 +1,6 @@
-// === Module 15974: GuildRoleSubscriptionsExperimentUtils ===
+// === Module 15988: GuildRoleSubscriptionsExperimentUtils ===
 
-// Module 15974 (GuildRoleSubscriptionsExperimentUtils)
+// Module 15988 (GuildRoleSubscriptionsExperimentUtils)
 import GuildStore from "GuildStore" /* 5262 */;
 
 const require = globalThis.__r;

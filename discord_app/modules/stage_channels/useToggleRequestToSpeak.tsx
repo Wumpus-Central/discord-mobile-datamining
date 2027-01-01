@@ -1,11 +1,11 @@
-// === Module 15011: useToggleRequestToSpeak ===
+// === Module 15024: useToggleRequestToSpeak ===
 
-// Module 15011 (useToggleRequestToSpeak)
+// Module 15024 (useToggleRequestToSpeak)
 import useAudienceRequestToSpeakState from "useAudienceRequestToSpeakState" /* 6016 */;
 import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 6063 */;
 import useStageSpeakingForCurrentUser from "useStageSpeakingForCurrentUser" /* 6249 */;
-import StageChannelActionCreators from "StageChannelActionCreators" /* 8183 */;
-import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8207 */;
+import StageChannelActionCreators from "StageChannelActionCreators" /* 8184 */;
+import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8208 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;

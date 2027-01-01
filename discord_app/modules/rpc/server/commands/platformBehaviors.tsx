@@ -1,8 +1,8 @@
-// === Module 17063: platformBehaviors ===
+// === Module 17077: platformBehaviors ===
 
-// Module 17063 (platformBehaviors)
+// Module 17077 (platformBehaviors)
 import Constants from "Constants" /* 1082 */;
-import CONTEXT_MENU_ICON_NAMES from "CONTEXT_MENU_ICON_NAMES" /* 17006 */;
+import CONTEXT_MENU_ICON_NAMES from "CONTEXT_MENU_ICON_NAMES" /* 17020 */;
 import size from "module_2" /* 2 */;
 
 const RPCCommands = Constants.RPCCommands;

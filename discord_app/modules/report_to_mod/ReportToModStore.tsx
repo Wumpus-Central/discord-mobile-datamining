@@ -1,6 +1,6 @@
-// === Module 12769: ReportToModStore ===
+// === Module 12780: ReportToModStore ===
 
-// Module 12769 (ReportToModStore)
+// Module 12780 (ReportToModStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5768 */;

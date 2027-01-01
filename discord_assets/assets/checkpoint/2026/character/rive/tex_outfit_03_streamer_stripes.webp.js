@@ -1,6 +1,6 @@
-// === Module 13441: ? ===
+// === Module 13452: ? ===
 
-// Module 13441
+// Module 13452
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/rive/tex_outfit_03_streamer_stripes.webp.js");

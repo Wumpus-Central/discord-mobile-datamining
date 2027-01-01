@@ -1,16 +1,16 @@
-// === Module 21467: AVErrorManager ===
+// === Module 21473: AVErrorManager ===
 
-// Module 21467 (AVErrorManager)
+// Module 21473 (AVErrorManager)
 import LoggerDefault from "Logger" /* 3 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import AVError from "AVError" /* 5812 */;
-import ErrorDefinitions from "ErrorDefinitions" /* 21468 */;
-import AVErrorAnalytics from "AVErrorAnalytics" /* 21488 */;
+import ErrorDefinitions from "ErrorDefinitions" /* 21474 */;
+import AVErrorAnalytics from "AVErrorAnalytics" /* 21494 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5987 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;
 import VoiceStateStore from "VoiceStateStore" /* 5591 */;
-import AVErrorStore from "AVErrorStore" /* 14848 */;
+import AVErrorStore from "AVErrorStore" /* 14861 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7786 */;
 
 require = fn;

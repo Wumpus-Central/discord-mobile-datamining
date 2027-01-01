@@ -1,12 +1,12 @@
-// === Module 11882: AutocompleteOptions ===
+// === Module 11893: AutocompleteOptions ===
 
-// Module 11882 (AutocompleteOptions)
+// Module 11893 (AutocompleteOptions)
 import util from "util" /* 1114 */;
 import AutocompleteUtilsDefault from "AutocompleteUtils" /* 6270 */;
-import executeCommandDefault from "executeCommand" /* 11229 */;
-import StickersActionCreators from "StickersActionCreators" /* 11845 */;
-import ApplicationCommandAutocompleteStore from "ApplicationCommandAutocompleteStore" /* 8476 */;
-import ApplicationCommandStore from "ApplicationCommandStore" /* 8477 */;
+import executeCommandDefault from "executeCommand" /* 11231 */;
+import StickersActionCreators from "StickersActionCreators" /* 11856 */;
+import ApplicationCommandAutocompleteStore from "ApplicationCommandAutocompleteStore" /* 8477 */;
+import ApplicationCommandStore from "ApplicationCommandStore" /* 8478 */;
 import GameAutocompleteStore from "GameAutocompleteStore" /* 6999 */;
 import StickersStore from "StickersStore" /* 6325 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
@@ -19,7 +19,7 @@ const Constants = fn(1071);
 ({ AutoCompleteResultTypes: closure_10, MAX_AUTOCOMPLETE_RESULTS: closure_11 } = Constants);
 const ChannelAutocompleteConstants = fn(6897);
 ({ MENTION_SENTINEL: closure_12, EMOJI_SENTINEL: map1, CHANNEL_SENTINEL: closure_14, COMMAND_SENTINEL: closure_15 } = ChannelAutocompleteConstants);
-const AutocompleteTypes = fn(11883).AutocompleteTypes;
+const AutocompleteTypes = fn(11894).AutocompleteTypes;
 const EmojiConstants = fn(1395);
 ({ EmojiIntention: closure_17, EMOJI_MAX_LENGTH: closure_18, EMOJI_URL_BASE_SIZE: closure_19 } = EmojiConstants);
 let c20 = false;
@@ -282,7 +282,7 @@ export function getAutocompleteOptions(channel, arg1) {
                 const stickerPacks = StickersActionCreators.fetchStickerPacks();
               }
               const items2 = [query];
-              const items3 = [channel, (arg0, arg1) => arg1 === channel(11846).StickerSendability.SENDABLE];
+              const items3 = [channel, (arg0, arg1) => arg1 === channel(11857).StickerSendability.SENDABLE];
               items1 = AutocompleteUtilsDefault.queryStickers(items2, true, items3);
               const tmp2Result = AutocompleteUtilsDefault;
             }

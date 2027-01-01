@@ -1,8 +1,8 @@
-// === Module 12394: SafetyWarningBanner ===
+// === Module 12405: SafetyWarningBanner ===
 
-// Module 12394 (SafetyWarningBanner)
+// Module 12405 (SafetyWarningBanner)
 import nativeDefault from "native" /* 575 */;
-import SafetyWarningUtils from "SafetyWarningUtils" /* 12392 */;
+import SafetyWarningUtils from "SafetyWarningUtils" /* 12403 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

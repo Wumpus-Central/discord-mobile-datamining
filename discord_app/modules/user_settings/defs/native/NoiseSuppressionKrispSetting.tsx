@@ -1,20 +1,20 @@
-// === Module 17981: NoiseSuppressionKrispSetting ===
+// === Module 17995: NoiseSuppressionKrispSetting ===
 
-// Module 17981 (NoiseSuppressionKrispSetting)
+// Module 17995 (NoiseSuppressionKrispSetting)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1114 */;
-import UserSettingsVoiceUtils from "UserSettingsVoiceUtils" /* 15057 */;
-import NoiseCancellationUtils from "NoiseCancellationUtils" /* 15058 */;
+import UserSettingsVoiceUtils from "UserSettingsVoiceUtils" /* 15070 */;
+import NoiseCancellationUtils from "NoiseCancellationUtils" /* 15071 */;
 import MediaEngineStore from "MediaEngineStore" /* 2140 */;
 
 require = fn;
-const SettingBuilders = fn(12528);
+const SettingBuilders = fn(12539);
 const radio = SettingBuilders.createRadio({
   useTitle() {
     const intl = util.intl;
     return intl.string(util.t.t8Qhib);
   },
-  parent: fn(8658).MobileUserSettings.VOICE,
+  parent: fn(8659).MobileUserSettings.VOICE,
   useValue() {
     return UserSettingsVoiceUtils.useSelectedNoiseSuppressionOption();
   },

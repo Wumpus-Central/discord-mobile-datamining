@@ -1,6 +1,6 @@
-// === Module 12924: SummaryActionSheet ===
+// === Module 12935: SummaryActionSheet ===
 
-// Module 12924 (SummaryActionSheet)
+// Module 12935 (SummaryActionSheet)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import nativeDefault from "native" /* 575 */;
 import router_utils from "router_utils" /* 1100 */;
@@ -10,13 +10,13 @@ import NavigationRouteUtils from "NavigationRouteUtils" /* 5543 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
 import ChannelUtils from "ChannelUtils" /* 6014 */;
 import ToastUtils from "ToastUtils" /* 6116 */;
-import ThreadActionCreatorsDefault from "ThreadActionCreators" /* 8446 */;
-import DraftActionCreatorsDefault from "DraftActionCreators" /* 8474 */;
-import showShareActionSheet from "showShareActionSheet" /* 9209 */;
+import ThreadActionCreatorsDefault from "ThreadActionCreators" /* 8447 */;
+import DraftActionCreatorsDefault from "DraftActionCreators" /* 8475 */;
+import showShareActionSheet from "showShareActionSheet" /* 9210 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import MessageStore from "MessageStore" /* 6334 */;
-import SummaryStore from "SummaryStore" /* 12265 */;
+import SummaryStore from "SummaryStore" /* 12276 */;
 
 require = fn;
 const View = fn(17).View;
@@ -72,8 +72,8 @@ export default function SummaryActionSheet(summary) {
         guild_id1 = channel.guild_id;
       }
       const obj2 = { guildId: guild_id1 };
-      tmpResult.openLazy(asyncRequireImpl(12741, dependencyMap.paths), "GuildHighlightsNotifications", obj2);
-      const tmp7 = asyncRequireImpl(12741, dependencyMap.paths);
+      tmpResult.openLazy(asyncRequireImpl(12752, dependencyMap.paths), "GuildHighlightsNotifications", obj2);
+      const tmp7 = asyncRequireImpl(12752, dependencyMap.paths);
     }
   }, items);
   const items2 = [summary, channel, message];
@@ -182,7 +182,7 @@ export function openSummaryDividerActionSheet(channelId, summaryId) {
     const _HermesInternal = HermesInternal;
     const obj = ActionSheetActionCreatorsDefault;
     const obj2 = { summary: findSummaryResult };
-    obj.openLazy(asyncRequireImpl(12924, dependencyMap.paths), "SummaryDivider" + summaryId, obj2);
-    const tmp5 = asyncRequireImpl(12924, dependencyMap.paths);
+    obj.openLazy(asyncRequireImpl(12935, dependencyMap.paths), "SummaryDivider" + summaryId, obj2);
+    const tmp5 = asyncRequireImpl(12935, dependencyMap.paths);
   }
 }

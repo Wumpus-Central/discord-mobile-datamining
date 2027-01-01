@@ -1,6 +1,6 @@
-// === Module 7995: conjureLegacyPinnedApps ===
+// === Module 7996: conjureLegacyPinnedApps ===
 
-// Module 7995 (conjureLegacyPinnedApps)
+// Module 7996 (conjureLegacyPinnedApps)
 import initializeDefault from "initialize" /* 504 */;
 import Storage3 from "Storage" /* 510 */;
 import _slicedToArray from "module_32" /* 32 */;

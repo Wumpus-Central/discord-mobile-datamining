@@ -1,11 +1,11 @@
-// === Module 12663: useBatchUpdateSelectOption ===
+// === Module 12674: useBatchUpdateSelectOption ===
 
-// Module 12663 (useBatchUpdateSelectOption)
+// Module 12674 (useBatchUpdateSelectOption)
 import applyDefault from "apply" /* 12 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
 import GuildOnboardingActionCreatorsDefault from "GuildOnboardingActionCreators" /* 7640 */;
-import OptInOnboardingUtils from "OptInOnboardingUtils" /* 12664 */;
+import OptInOnboardingUtils from "OptInOnboardingUtils" /* 12675 */;
 import noop from "module_19" /* 19 */;
 import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6266 */;
 import GuildOnboardingPromptsStore from "GuildOnboardingPromptsStore" /* 7635 */;

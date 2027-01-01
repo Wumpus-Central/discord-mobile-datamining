@@ -1,12 +1,12 @@
-// === Module 19736: useConjureCopyBarState ===
+// === Module 19740: useConjureCopyBarState ===
 
-// Module 19736 (useConjureCopyBarState)
+// Module 19740 (useConjureCopyBarState)
 import util from "util" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
-import conjureManagedCopyConnection from "conjureManagedCopyConnection" /* 11176 */;
+import conjureManagedCopyConnection from "conjureManagedCopyConnection" /* 11178 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ConjureManagedCopyStore from "ConjureManagedCopyStore" /* 8061 */;
+import ConjureManagedCopyStore from "ConjureManagedCopyStore" /* 8062 */;
 
 const require = globalThis.__r;
 

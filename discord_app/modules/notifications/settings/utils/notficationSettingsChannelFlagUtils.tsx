@@ -1,9 +1,9 @@
-// === Module 12444: notficationSettingsChannelFlagUtils ===
+// === Module 12455: notficationSettingsChannelFlagUtils ===
 
-// Module 12444 (notficationSettingsChannelFlagUtils)
+// Module 12455 (notficationSettingsChannelFlagUtils)
 import NotificationSettingsUtils from "NotificationSettingsUtils" /* 7782 */;
 import NotificationSettingsModalActionCreatorsDefault from "NotificationSettingsModalActionCreators" /* 7787 */;
-import notificationSettingsFlagUtils from "notificationSettingsFlagUtils" /* 11641 */;
+import notificationSettingsFlagUtils from "notificationSettingsFlagUtils" /* 11652 */;
 import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6266 */;
 
 require = fn;

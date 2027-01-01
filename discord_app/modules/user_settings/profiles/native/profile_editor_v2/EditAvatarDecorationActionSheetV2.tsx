@@ -1,16 +1,16 @@
-// === Module 8893: EditAvatarDecorationActionSheetV2 ===
+// === Module 8894: EditAvatarDecorationActionSheetV2 ===
 
-// Module 8893 (EditAvatarDecorationActionSheetV2)
+// Module 8894 (EditAvatarDecorationActionSheetV2)
 import CollectiblesItemType from "CollectiblesItemType" /* 2121 */;
-import useShopProductItems from "useShopProductItems" /* 8906 */;
-import ProfileCustomizationUtils from "ProfileCustomizationUtils" /* 8907 */;
-import CutoutableAvatarDecorationDefault from "CutoutableAvatarDecoration" /* 9030 */;
-import CollectiblesProductOptionTile from "CollectiblesProductOptionTile" /* 15460 */;
+import useShopProductItems from "useShopProductItems" /* 8907 */;
+import ProfileCustomizationUtils from "ProfileCustomizationUtils" /* 8908 */;
+import CutoutableAvatarDecorationDefault from "CutoutableAvatarDecoration" /* 9031 */;
+import CollectiblesProductOptionTile from "CollectiblesProductOptionTile" /* 15474 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 let jsx = fn(21).jsx;
-const AvatarDecorationUtils = fn(8892);
+const AvatarDecorationUtils = fn(8893);
 const decorationSizeForAvatarSize = AvatarDecorationUtils.getDecorationSizeForAvatarSize(fn(1189).AvatarSizes.XXLARGE);
 const OptionComponent = noop.memo(function AvatarDecorationOption(item) {
   item = item.item;

@@ -1,16 +1,16 @@
-// === Module 15617: UserProfileApplicationWidgetCard ===
+// === Module 15631: UserProfileApplicationWidgetCard ===
 
-// Module 15617 (UserProfileApplicationWidgetCard)
+// Module 15631 (UserProfileApplicationWidgetCard)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import ContextMenu from "ContextMenu" /* 10249 */;
-import resolvedValuesFromUserApplicationIdentityProfile from "resolvedValuesFromUserApplicationIdentityProfile" /* 11102 */;
-import ApplicationWidgetLayoutName from "ApplicationWidgetLayoutName" /* 11108 */;
-import MagicWandIcon from "MagicWandIcon" /* 11170 */;
-import FlagIcon from "FlagIcon" /* 11811 */;
-import UserProfileApplicationWidgetTopHeroLayoutDefault from "UserProfileApplicationWidgetTopHeroLayout" /* 15618 */;
-import UserProfileApplicationWidgetTopContainedLayoutDefault from "UserProfileApplicationWidgetTopContainedLayout" /* 15624 */;
-import UserProfileApplicationWidgetTopConjureHeroLayoutDefault from "UserProfileApplicationWidgetTopConjureHeroLayout" /* 15625 */;
+import ContextMenu from "ContextMenu" /* 10251 */;
+import resolvedValuesFromUserApplicationIdentityProfile from "resolvedValuesFromUserApplicationIdentityProfile" /* 11104 */;
+import ApplicationWidgetLayoutName from "ApplicationWidgetLayoutName" /* 11110 */;
+import MagicWandIcon from "MagicWandIcon" /* 11172 */;
+import FlagIcon from "FlagIcon" /* 11822 */;
+import UserProfileApplicationWidgetTopHeroLayoutDefault from "UserProfileApplicationWidgetTopHeroLayout" /* 15632 */;
+import UserProfileApplicationWidgetTopContainedLayoutDefault from "UserProfileApplicationWidgetTopContainedLayout" /* 15638 */;
+import UserProfileApplicationWidgetTopConjureHeroLayoutDefault from "UserProfileApplicationWidgetTopConjureHeroLayout" /* 15639 */;
 import noop from "module_19" /* 19 */;
 import LocaleStore from "LocaleStore" /* 2199 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
@@ -187,7 +187,7 @@ export default function UserProfileApplicationWidgetCard(userId) {
                     obj.accessibilityRole = "button";
                     const intl = userId(1114).intl;
                     obj.accessibilityLabel = intl.string(userId(1114).t.xpSHSk);
-                    obj.children = analyticsLocations(userId(8087).MoreHorizontalIcon, { size: "sm", color: widget(575).colors.TEXT_MUTED });
+                    obj.children = analyticsLocations(userId(8088).MoreHorizontalIcon, { size: "sm", color: widget(575).colors.TEXT_MUTED });
                     return analyticsLocations(stateFromStores1, obj);
                   }
           };

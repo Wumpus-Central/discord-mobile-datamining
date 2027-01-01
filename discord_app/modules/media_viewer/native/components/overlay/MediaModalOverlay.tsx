@@ -1,25 +1,25 @@
-// === Module 15348: MediaModalOverlay ===
+// === Module 15362: MediaModalOverlay ===
 
-// Module 15348 (MediaModalOverlay)
+// Module 15362 (MediaModalOverlay)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import _modDef1662 from "module_1662" /* 1662 */;
 import VisualEffectViewDefault from "VisualEffectView" /* 5912 */;
 import common_SafeAreaView from "common/SafeAreaView" /* 7791 */;
-import useMediaViewerSources from "useMediaViewerSources" /* 9104 */;
-import useVideoControls from "useVideoControls" /* 9106 */;
-import MediaPlayerMuteManager from "MediaPlayerMuteManager" /* 9107 */;
-import MediaSourceUtil from "MediaSourceUtil" /* 9109 */;
-import useMediaViewerSyncer from "useMediaViewerSyncer" /* 9134 */;
-import useMediaModalFooterAction from "useMediaModalFooterAction" /* 10091 */;
-import TouchableHitBoxDefault from "TouchableHitBox" /* 13242 */;
-import useOverlayLayoutDriver from "useOverlayLayoutDriver" /* 15352 */;
-import MediaViewerThumbnailsDefault from "MediaViewerThumbnails" /* 15353 */;
-import MediaModalOverlayHeader from "MediaModalOverlayHeader" /* 15355 */;
-import MediaModalOverlayAltTextDefault from "MediaModalOverlayAltText" /* 15359 */;
-import MediaModalOverlayFooterAction from "MediaModalOverlayFooterAction" /* 15360 */;
-import MediaModalOverlayFooter from "MediaModalOverlayFooter" /* 15361 */;
+import useMediaViewerSources from "useMediaViewerSources" /* 9105 */;
+import useVideoControls from "useVideoControls" /* 9107 */;
+import MediaPlayerMuteManager from "MediaPlayerMuteManager" /* 9108 */;
+import MediaSourceUtil from "MediaSourceUtil" /* 9110 */;
+import useMediaViewerSyncer from "useMediaViewerSyncer" /* 9135 */;
+import useMediaModalFooterAction from "useMediaModalFooterAction" /* 10093 */;
+import TouchableHitBoxDefault from "TouchableHitBox" /* 13253 */;
+import useOverlayLayoutDriver from "useOverlayLayoutDriver" /* 15366 */;
+import MediaViewerThumbnailsDefault from "MediaViewerThumbnails" /* 15367 */;
+import MediaModalOverlayHeader from "MediaModalOverlayHeader" /* 15369 */;
+import MediaModalOverlayAltTextDefault from "MediaModalOverlayAltText" /* 15373 */;
+import MediaModalOverlayFooterAction from "MediaModalOverlayFooterAction" /* 15374 */;
+import MediaModalOverlayFooter from "MediaModalOverlayFooter" /* 15375 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -36,7 +36,7 @@ function OverlayMuteButton(isMuted) {
     stringResult = string(t.w4m945);
   }
   const tmp5 = TouchableHitBoxDefault;
-  const rect = { left: true, right: true, children: metroImportDefault(tmp5, { accessibilityRole: "button", accessibilityLabel: stringResult, source: importDefault(isMuted ? 15349 : 15093), color: nativeDefault.unsafe_rawColors.WHITE, onPress: isMuted.onToggleMute, style: tmp.overlayButton, iconStyle: tmp.overlayButtonIcon }) };
+  const rect = { left: true, right: true, children: metroImportDefault(tmp5, { accessibilityRole: "button", accessibilityLabel: stringResult, source: importDefault(isMuted ? 15363 : 15106), color: nativeDefault.unsafe_rawColors.WHITE, onPress: isMuted.onToggleMute, style: tmp.overlayButton, iconStyle: tmp.overlayButtonIcon }) };
   return metroImportDefault(common_SafeAreaView.SafeAreaPaddingView, rect);
 }
 function OverlayObscureToggleButton(arg0) {
@@ -46,7 +46,7 @@ function OverlayObscureToggleButton(arg0) {
   const intl = util.intl;
   obj.accessibilityLabel = intl.string(util.t.UIsxUw);
   const rect = { left: true, right: true, children: null };
-  obj.source = importDefault(spoilerActive ? 15350 : 15351);
+  obj.source = importDefault(spoilerActive ? 15364 : 15365);
   obj.color = nativeDefault.unsafe_rawColors.WHITE;
   obj.onPress = onToggleObscure;
   ({ overlayButton: obj.style, overlayButtonIcon: obj.iconStyle } = tmp);
@@ -56,7 +56,7 @@ function OverlayObscureToggleButton(arg0) {
 function MediaModalOverlay(getVideoControls) {
   ({ source, index } = getVideoControls);
   const videoControls = getVideoControls.getVideoControls(index, source);
-  const tmp2 = videoControls(9106)(index, source, videoControls);
+  const tmp2 = videoControls(9107)(index, source, videoControls);
   items = [index];
   const items1 = [videoControls];
   const callback = noop.useCallback(() => useMediaViewerSources.toggleSpoiler(index), items);
@@ -72,7 +72,7 @@ function MediaModalOverlay(getVideoControls) {
     flag = false;
   }
   obj2.obscure = flag;
-  obj2.spoilerActive = _slicedToArray(index(15354).useMediaItemSpoilerState(index), 1)[0];
+  obj2.spoilerActive = _slicedToArray(index(15368).useMediaItemSpoilerState(index), 1)[0];
   obj2.toggleObscure = callback;
   return closure_7(closure_13, obj2);
 }

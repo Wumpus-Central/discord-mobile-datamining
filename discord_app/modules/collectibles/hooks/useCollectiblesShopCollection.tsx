@@ -1,11 +1,11 @@
-// === Module 18670: useCollectiblesShopCollection ===
+// === Module 18684: useCollectiblesShopCollection ===
 
-// Module 18670 (useCollectiblesShopCollection)
-import CollectiblesShopManager2 from "CollectiblesShopManager" /* 9777 */;
-import StorefrontCollectionActionCreators from "StorefrontCollectionActionCreators" /* 9780 */;
+// Module 18684 (useCollectiblesShopCollection)
+import CollectiblesShopManager2 from "CollectiblesShopManager" /* 9779 */;
+import StorefrontCollectionActionCreators from "StorefrontCollectionActionCreators" /* 9782 */;
 import noop from "module_19" /* 19 */;
-import StorefrontCollectionStore from "StorefrontCollectionStore" /* 8968 */;
-import CollectiblesCategoryRecord from "CollectiblesCategoryRecord" /* 8523 */;
+import StorefrontCollectionStore from "StorefrontCollectionStore" /* 8969 */;
+import CollectiblesCategoryRecord from "CollectiblesCategoryRecord" /* 8524 */;
 
 require = fn;
 const size = fn(2);

@@ -1,9 +1,9 @@
-// === Module 15094: DisconnectRemoteButton ===
+// === Module 15107: DisconnectRemoteButton ===
 
-// Module 15094 (DisconnectRemoteButton)
-import CallsUtils from "CallsUtils" /* 9500 */;
-import CallBarActionAll from "CallBarAction" /* 10151 */;
-import GameConsoleActionCreators from "GameConsoleActionCreators" /* 15077 */;
+// Module 15107 (DisconnectRemoteButton)
+import CallsUtils from "CallsUtils" /* 9502 */;
+import CallBarActionAll from "CallBarAction" /* 10153 */;
+import GameConsoleActionCreators from "GameConsoleActionCreators" /* 15090 */;
 import noop from "module_19" /* 19 */;
 import GameConsoleStore from "GameConsoleStore" /* 5589 */;
 
@@ -17,7 +17,7 @@ export function DisconnectRemoteButton(channel) {
   items = [GameConsoleStore];
   const stateFromStoresObject = channel(504).useStateFromStoresObject(items, () => ({ awaitingRemote: null != GameConsoleStore.getAwaitingRemoteSessionInfo(), remoteSessionId: GameConsoleStore.getRemoteSessionId() }));
   const remoteSessionId = stateFromStoresObject.remoteSessionId;
-  let obj2 = { source: remoteSessionId(stateFromStoresObject.awaitingRemote ? 8094 : 15026), accessibilityLabel: null, isSmallSize: null, onPress: null };
+  let obj2 = { source: remoteSessionId(stateFromStoresObject.awaitingRemote ? 8095 : 15039), accessibilityLabel: null, isSmallSize: null, onPress: null };
   const intl = tmp(1114).intl;
   obj2.accessibilityLabel = intl.string(channel(1114).t["6vrfgt"]);
   obj2.isSmallSize = channel.isSmallSize;
@@ -29,5 +29,5 @@ export function DisconnectRemoteButton(channel) {
       GameConsoleActionCreators.disconnectRemote();
     }
   };
-  return jsx(CallBarActionAll.PrimaryActionButton, { source: remoteSessionId(stateFromStoresObject.awaitingRemote ? 8094 : 15026), accessibilityLabel: null, isSmallSize: null, onPress: null });
+  return jsx(CallBarActionAll.PrimaryActionButton, { source: remoteSessionId(stateFromStoresObject.awaitingRemote ? 8095 : 15039), accessibilityLabel: null, isSmallSize: null, onPress: null });
 }

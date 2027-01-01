@@ -1,14 +1,14 @@
-// === Module 19247: GuildsBarDirectMessage ===
+// === Module 19261: GuildsBarDirectMessage ===
 
-// Module 19247 (GuildsBarDirectMessage)
+// Module 19261 (GuildsBarDirectMessage)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import getChannelA11yLabelDefault from "getChannelA11yLabel" /* 9457 */;
+import getChannelA11yLabelDefault from "getChannelA11yLabel" /* 9459 */;
 import noop from "module_19" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import CallStore from "CallStore" /* 8202 */;
+import CallStore from "CallStore" /* 8203 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
-import GuildReadStateStore from "GuildReadStateStore" /* 9286 */;
+import GuildReadStateStore from "GuildReadStateStore" /* 9288 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
 import UserStore from "UserStore" /* 1392 */;
 
@@ -101,7 +101,7 @@ export default noop.memo(function GuildsBarDirectMessage(channelId) {
   if (channel != null) {
     isMultiUserDMResult = channel.isMultiUserDM();
   }
-  const obj4 = { selected: false, circle: !isMultiUserDMResult, unread: true, styles: guildsBarAnimatedWrapperStyles, label: stateFromStoresObject.label, overState: "y", config: memo1, cutouts, externalChildren: badge, expandedChildren: null, children: null };
+  const obj4 = { selected: false, circle: !isMultiUserDMResult, unread: true, styles: guildsBarAnimatedWrapperStyles, label: stateFromStoresObject.label, overState: "y", config: memo1, cutouts, externalChildren: badge, expandedChildren: null, children: "body-sm/medium" };
   let tmp11Result = null;
   if (null != channel) {
     const obj5 = { channel };
@@ -124,5 +124,5 @@ export default noop.memo(function GuildsBarDirectMessage(channelId) {
     }
   }
   obj4.children = tmp11Result2;
-  return jsx(stateFromStores(channel[11]), { selected: false, circle: !isMultiUserDMResult, unread: true, styles: guildsBarAnimatedWrapperStyles, label: stateFromStoresObject.label, overState: "y", config: memo1, cutouts, externalChildren: badge, expandedChildren: null, children: null });
+  return jsx(stateFromStores(channel[11]), { selected: false, circle: !isMultiUserDMResult, unread: true, styles: guildsBarAnimatedWrapperStyles, label: stateFromStoresObject.label, overState: "y", config: memo1, cutouts, externalChildren: badge, expandedChildren: null, children: "body-sm/medium" });
 });

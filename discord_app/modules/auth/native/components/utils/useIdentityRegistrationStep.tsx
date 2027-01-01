@@ -1,6 +1,6 @@
-// === Module 18791: useIdentityRegistrationStep ===
+// === Module 18805: useIdentityRegistrationStep ===
 
-// Module 18791 (useIdentityRegistrationStep)
+// Module 18805 (useIdentityRegistrationStep)
 import util from "util" /* 1114 */;
 import PhoneOrEmailUtils from "PhoneOrEmailUtils" /* 7510 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
@@ -10,9 +10,9 @@ import noop from "module_19" /* 19 */;
 const require = globalThis.__r;
 
 require = fn;
-const RegistrationUIStore = fn(18782);
+const RegistrationUIStore = fn(18796);
 ({ setRegistrationErrors: closure_6, updateRegistrationOptions: metroImportDefault, useRegistrationUIStore: closure_8 } = RegistrationUIStore);
-const RegistrationConstants = fn(18783);
+const RegistrationConstants = fn(18797);
 ({ authStateToRegisterTransitionStep: closure_9, RegisterTransitionSteps: closure_10, RegistrationTransitionActionTypes: closure_11 } = RegistrationConstants);
 const AbortCodes = fn(1071).AbortCodes;
 const size = fn(2);

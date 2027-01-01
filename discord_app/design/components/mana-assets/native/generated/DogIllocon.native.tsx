@@ -1,11 +1,11 @@
-// === Module 19831: DogIllocon ===
+// === Module 19840: DogIllocon ===
 
-// Module 19831 (DogIllocon)
+// Module 19840 (DogIllocon)
 import FastImageDefault from "FastImage" /* 6122 */;
 import assetHelpers from "assetHelpers" /* 7123 */;
-import _modDef19832 from "module_19832" /* 19832 */;
-import _modDef19833 from "module_19833" /* 19833 */;
-import _modDef19834 from "module_19834" /* 19834 */;
+import _modDef19841 from "module_19841" /* 19841 */;
+import _modDef19842 from "module_19842" /* 19842 */;
+import _modDef19843 from "module_19843" /* 19843 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -35,11 +35,11 @@ class DogIllocon {
   }
 }
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef19832 }, 3: null };
-const obj2 = { uri: _modDef19832 };
-obj[2] = { uri: _modDef19833 };
-const obj3 = { uri: _modDef19833 };
-obj[3] = { uri: _modDef19834 };
+let obj = { 1: null, 2: { uri: _modDef19841 }, 3: null };
+const obj2 = { uri: _modDef19841 };
+obj[2] = { uri: _modDef19842 };
+const obj3 = { uri: _modDef19842 };
+obj[3] = { uri: _modDef19843 };
 DogIllocon.asset = { kind: "illocon", width: 64, height: 64 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/DogIllocon.native.tsx");

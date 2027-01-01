@@ -1,8 +1,8 @@
-// === Module 19762: ConjureBotPermissionsTip ===
+// === Module 19764: ConjureBotPermissionsTip ===
 
-// Module 19762 (ConjureBotPermissionsTip)
-import conjureBotPermissionsTip from "conjureBotPermissionsTip" /* 19753 */;
-import askConjureToRemoveBotPermissionsDefault from "askConjureToRemoveBotPermissions" /* 19764 */;
+// Module 19764 (ConjureBotPermissionsTip)
+import conjureBotPermissionsTip from "conjureBotPermissionsTip" /* 19755 */;
+import askConjureToRemoveBotPermissionsDefault from "askConjureToRemoveBotPermissions" /* 19766 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 
@@ -149,7 +149,7 @@ function BotPermissionsHint(allowableBotPermissions) {
 }
 const jsx = fn(21).jsx;
 let obj = {};
-const merged = Object.assign(fn(19753).CONJURE_BOT_PERMISSIONS_TIP_BASE);
+const merged = Object.assign(fn(19755).CONJURE_BOT_PERMISSIONS_TIP_BASE);
 obj.render = function render(arg0, context) {
   context = context.context;
   const obj = { projectId: context.projectId, pendingBotPermissions: context.pendingBotPermissions, allowableBotPermissions: conjureBotPermissionsTip.allowableTipBotPermissions(context), copy: null };

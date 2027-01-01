@@ -1,9 +1,9 @@
-// === Module 18462: DevToolsGuildTagBadgesScreen ===
+// === Module 18476: DevToolsGuildTagBadgesScreen ===
 
-// Module 18462 (DevToolsGuildTagBadgesScreen)
+// Module 18476 (DevToolsGuildTagBadgesScreen)
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5926 */;
-import badges_GuildBadge from "badges/GuildBadge" /* 16008 */;
+import badges_GuildBadge from "badges/GuildBadge" /* 16022 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -12,7 +12,7 @@ const require = globalThis.__r;
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ ScrollView: closure_4, View: hasOwnProperty } = get_ActivityIndicator);
-const GuildTagConstants = fn(8616);
+const GuildTagConstants = fn(8617);
 ({ GUILD_TAG_BADGE_NUM_CUSTOMIZABLE_COLORS: closure_6, GUILD_TAG_BADGE_PALETTE_PRESETS, GuildTagBadgeKind } = GuildTagConstants);
 const jsxProd = fn(21);
 ({ jsxs: metroImportDefault, jsx: closure_8 } = jsxProd);

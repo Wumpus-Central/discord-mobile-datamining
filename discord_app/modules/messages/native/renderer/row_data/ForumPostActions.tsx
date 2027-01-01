@@ -1,11 +1,11 @@
-// === Module 8622: ForumPostActions ===
+// === Module 8623: ForumPostActions ===
 
-// Module 8622 (ForumPostActions)
+// Module 8623 (ForumPostActions)
 import Constants from "Constants" /* 1071 */;
 import ReactionUtils from "ReactionUtils" /* 5342 */;
 import _modDef7047 from "module_7047" /* 7047 */;
-import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8620 */;
-import _modDef8623 from "module_8623" /* 8623 */;
+import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8621 */;
+import _modDef8624 from "module_8624" /* 8624 */;
 import size from "module_2" /* 2 */;
 
 const HelpdeskArticles = Constants.HelpdeskArticles;
@@ -26,7 +26,7 @@ export function createDefaultReaction(arg0) {
         if (str2 == null) {
           str2 = "";
         }
-        const obj4 = { id: emojiId, name: "isArray", animated: customGuildEmoji.animated, src: true, displayName: "(function dispatchCommandNative_Pnpm_dispatchCommandNativeTs1(animatedRef,commandName,args=[]){let[RuntimeKind,logger]=this.__closure;if(globalThis.__RUNTIME_KIND===RuntimeKind.ReactNative){return;}const shadowNodeWrapper=animatedRef.value;if(!shadowNodeWrapper){logger.warn(\"Tried to dispatch command \\\"\"+commandName+\"\\\" with an uninitialized ref. Make sure to pass the animated ref to the component before using it.\");return;}global._dispatchCommand(shadowNodeWrapper,commandName,args);})" };
+        const obj4 = { id: emojiId, name: "isArray", animated: customGuildEmoji.animated, src: true, displayName: "getLastBreadcrumb" };
         const obj5 = { id: emojiId, animated: customGuildEmoji.animated, size: 48 };
         obj4.src = emojiId(str2[10]).getEmojiURL(obj5);
         const obj6 = emojiId(str2[10]);
@@ -46,7 +46,7 @@ export function createDefaultReaction(arg0) {
       if (emojiName == null) {
         str = "";
       }
-      const obj = { id: "t", name: emojiName, animated: null, src: emojiId(str2[13]).getURL(emojiName), displayName: "t" };
+      const obj = { id: "t", name: emojiName, animated: null, src: emojiId(str2[13]).getURL(emojiName), displayName: true };
       let obj2 = emojiId(str2[13]);
       const obj9 = {
         expensive() {
@@ -76,13 +76,13 @@ export function createForumPostActions(arg0) {
     let tmp6 = importDefault;
     let tmp8 = require;
   } else {
-    assetUriForEmbed = getAssetUriForEmbed(_modDef8623);
+    assetUriForEmbed = getAssetUriForEmbed(_modDef8624);
     tmp6 = importDefault;
     tmp8 = require;
   }
   if (null != assetUriForEmbed) {
     let stringResult;
-    const assetUriForEmbed1 = tmp8(8620).getAssetUriForEmbed(tmp6(6132));
+    const assetUriForEmbed1 = tmp8(8621).getAssetUriForEmbed(tmp6(6132));
     if (!hasReactions) {
       let emoji;
       if (defaultReaction != null) {
@@ -106,11 +106,11 @@ export function createForumPostActions(arg0) {
       const intl4 = tmp8(1114).intl;
       obj.cta = intl4.string(tmp8(1114).t.C5UQC9);
       const tmp6Result = tmp6(2198);
-      obj.icon = tmp8(8620).getAssetUriForEmbed(tmp6(8624));
-      const tmp8Result3 = tmp8(8620);
-      obj.closeIcon = tmp8(8620).getAssetUriForEmbed(tmp6(7625));
+      obj.icon = tmp8(8621).getAssetUriForEmbed(tmp6(8625));
+      const tmp8Result3 = tmp8(8621);
+      obj.closeIcon = tmp8(8621).getAssetUriForEmbed(tmp6(7625));
       tmp14 = obj;
-      const tmp8Result4 = tmp8(8620);
+      const tmp8Result4 = tmp8(8621);
     }
     const obj4 = { numDisplayedReactions: 3, isFollowing, followIcon: assetUriForEmbed, followLabel: null, shareIcon: null, shareLabel: null, defaultReaction: null, addReactLabel: null, sharePrompt: null };
     const intl5 = tmp8(1114).intl;
@@ -131,7 +131,7 @@ export function createForumPostActions(arg0) {
     return obj4;
   } else {
     const _HermesInternal = HermesInternal;
-    tmp6(1245).captureMessage("Forum follow is null. isFollowing: " + isFollowing + " icon: " + tmp6(isFollowing ? 7047 : 8623));
+    tmp6(1245).captureMessage("Forum follow is null. isFollowing: " + isFollowing + " icon: " + tmp6(isFollowing ? 7047 : 8624));
     const tmp6Result2 = tmp6(1245);
   }
 }

@@ -1,6 +1,6 @@
-// === Module 12283: ConjureConnectedAppsDock ===
+// === Module 12294: ConjureConnectedAppsDock ===
 
-// Module 12283 (ConjureConnectedAppsDock)
+// Module 12294 (ConjureConnectedAppsDock)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
@@ -10,19 +10,19 @@ import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5581 */;
 import getChannelIdForEmbeddedSurfaceDefault from "getChannelIdForEmbeddedSurface" /* 5588 */;
 import useToken from "useToken" /* 5917 */;
 import useKeyboardIsOpenDefault from "useKeyboardIsOpen" /* 7160 */;
-import VoicePanelDockLayout from "VoicePanelDockLayout" /* 12273 */;
-import MainTabsNavigatorPanelContextDefault from "MainTabsNavigatorPanelContext" /* 12282 */;
-import conjureConnectedAppFrames from "conjureConnectedAppFrames" /* 12287 */;
-import closeFrameDefault from "closeFrame" /* 12304 */;
-import useIsDockCoveredByActivityDefault from "useIsDockCoveredByActivity" /* 12311 */;
-import AppChannelTransition from "AppChannelTransition" /* 12314 */;
-import useDrawerWidth from "useDrawerWidth" /* 12324 */;
-import useYouBarTotalHeight from "useYouBarTotalHeight" /* 12326 */;
-import useYouBarMargins from "useYouBarMargins" /* 12328 */;
-import QuestHooks from "QuestHooks" /* 12332 */;
+import VoicePanelDockLayout from "VoicePanelDockLayout" /* 12284 */;
+import MainTabsNavigatorPanelContextDefault from "MainTabsNavigatorPanelContext" /* 12293 */;
+import conjureConnectedAppFrames from "conjureConnectedAppFrames" /* 12298 */;
+import closeFrameDefault from "closeFrame" /* 12315 */;
+import useIsDockCoveredByActivityDefault from "useIsDockCoveredByActivity" /* 12322 */;
+import AppChannelTransition from "AppChannelTransition" /* 12325 */;
+import useDrawerWidth from "useDrawerWidth" /* 12335 */;
+import useYouBarTotalHeight from "useYouBarTotalHeight" /* 12337 */;
+import useYouBarMargins from "useYouBarMargins" /* 12339 */;
+import QuestHooks from "QuestHooks" /* 12343 */;
 import noop from "module_19" /* 19 */;
 import FramesStore from "FramesStore" /* 5579 */;
-import QuestDockStore from "QuestDockStore" /* 12284 */;
+import QuestDockStore from "QuestDockStore" /* 12295 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;
 
 require = fn;
@@ -30,8 +30,8 @@ function useConnectedConjureAppsChatInset(id) {
   let tmp = id;
   const context = noop.useContext(MainTabsNavigatorPanelContextDefault);
   ({ isInMainTabs, isNavigatorPanelsBesideChannelList } = context);
-  const connectedConjureAppFrameIds = stateFromStores(12287).useConnectedConjureAppFrameIds();
-  const obj = stateFromStores(12287);
+  const connectedConjureAppFrameIds = stateFromStores(12298).useConnectedConjureAppFrameIds();
+  const obj = stateFromStores(12298);
   items = [SelectedChannelStore];
   stateFromStores = stateFromStores(504).useStateFromStores(items, () => channelId.getChannelId());
   const obj2 = stateFromStores(504);
@@ -302,7 +302,7 @@ get_ActivityIndicator = fn(17);
 ({ Pressable: closure_4, StyleSheet: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
 const StaticChannelRoute = fn(5256).StaticChannelRoute;
 const asLaunched = fn(5580).asLaunched;
-let closure_12 = fn(12286).QUEST_DOCK_COLLAPSED_HEIGHT;
+let closure_12 = fn(12297).QUEST_DOCK_COLLAPSED_HEIGHT;
 const jsxProd = fn(21);
 ({ jsx: map1, jsxs: closure_14 } = jsxProd);
 let c15 = 20;
@@ -319,7 +319,7 @@ let obj5 = { borderTopWidth: 1, borderTopColor: nativeDefault.colors.BORDER_SUBT
 obj.appButton = { flex: 1, minWidth: 0, height: 40, flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_8 };
 obj.appButtonPressed = { opacity: 0.7 };
 let size = { width: 20, height: 20, borderRadius: null, overflow: "hidden", flexShrink: 0 };
-const useConjureProjectIcon = fn(11324);
+const useConjureProjectIcon = fn(11326);
 size.borderRadius = useConjureProjectIcon.conjureProjectIconMetrics(20).radius;
 obj.iconFrame = size;
 obj.iconImage = { width: 20, height: 20 };
@@ -335,8 +335,8 @@ export default noop.memo(function ConjureConnectedAppsDock(activeChannelId) {
   if (isChannelOpen === undefined) {
     isChannelOpen = false;
   }
-  const connectedConjureAppFrameIds = activeChannelId(12287).useConnectedConjureAppFrameIds();
-  const obj = activeChannelId(12287);
+  const connectedConjureAppFrameIds = activeChannelId(12298).useConnectedConjureAppFrameIds();
+  const obj = activeChannelId(12298);
   const tmp3 = useKeyboardIsOpenDefault({ includeCustomKeyboard: true });
   const tmp4 = useIsDockCoveredByActivityDefault();
   items = [QuestDockStore];

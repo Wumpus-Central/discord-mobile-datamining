@@ -1,9 +1,9 @@
-// === Module 20451: ChannelSubtitle ===
+// === Module 20457: ChannelSubtitle ===
 
-// Module 20451 (ChannelSubtitle)
+// Module 20457 (ChannelSubtitle)
 import Text_Text from "Text/Text" /* 5926 */;
-import MessagePreviewMarkup from "MessagePreviewMarkup" /* 11624 */;
-import getLayoutStylesDefault from "getLayoutStyles" /* 20043 */;
+import MessagePreviewMarkup from "MessagePreviewMarkup" /* 11635 */;
+import getLayoutStylesDefault from "getLayoutStyles" /* 20049 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

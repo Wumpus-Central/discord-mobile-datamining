@@ -1,6 +1,6 @@
-// === Module 12319: getAdjustedBottomOffsets ===
+// === Module 12330: getAdjustedBottomOffsets ===
 
-// Module 12319 (getAdjustedBottomOffsets)
+// Module 12330 (getAdjustedBottomOffsets)
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import size from "module_2" /* 2 */;
 

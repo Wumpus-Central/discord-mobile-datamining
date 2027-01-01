@@ -1,6 +1,6 @@
-// === Module 18460: DevToolsGuildPowerupsConstants ===
+// === Module 18474: DevToolsGuildPowerupsConstants ===
 
-// Module 18460 (DevToolsGuildPowerupsConstants)
+// Module 18474 (DevToolsGuildPowerupsConstants)
 import dismissible_content from "dismissible_content" /* 5234 */;
 import size from "module_2" /* 2 */;
 

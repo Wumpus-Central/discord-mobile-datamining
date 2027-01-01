@@ -1,6 +1,6 @@
-// === Module 9245: MessageManager ===
+// === Module 9247: MessageManager ===
 
-// Module 9245 (MessageManager)
+// Module 9247 (MessageManager)
 import LoggerDefault from "Logger" /* 3 */;
 import Storage3 from "Storage" /* 510 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
@@ -12,16 +12,16 @@ import AlertActionCreatorsDefault from "AlertActionCreators" /* 5833 */;
 import MessageActionCreatorsDefault from "MessageActionCreators" /* 6229 */;
 import ChannelMessagesDefault from "ChannelMessages" /* 6723 */;
 import Client from "Client" /* 6725 */;
-import isChangelogChannelDefault from "isChangelogChannel" /* 8158 */;
-import SidebarActionTypes from "SidebarActionTypes" /* 8480 */;
-import AttachmentUrlUtilsAll from "AttachmentUrlUtils" /* 9207 */;
-import getNitroMessagePrefetchKey from "getNitroMessagePrefetchKey" /* 9246 */;
-import RestoreFirstUnreadRecoveryExperiment from "RestoreFirstUnreadRecoveryExperiment" /* 9276 */;
-import getAdaptiveMessageLimit from "getAdaptiveMessageLimit" /* 9277 */;
+import isChangelogChannelDefault from "isChangelogChannel" /* 8159 */;
+import SidebarActionTypes from "SidebarActionTypes" /* 8481 */;
+import AttachmentUrlUtilsAll from "AttachmentUrlUtils" /* 9208 */;
+import getNitroMessagePrefetchKey from "getNitroMessagePrefetchKey" /* 9248 */;
+import RestoreFirstUnreadRecoveryExperiment from "RestoreFirstUnreadRecoveryExperiment" /* 9278 */;
+import getAdaptiveMessageLimit from "getAdaptiveMessageLimit" /* 9279 */;
 import _slicedToArray from "module_32" /* 32 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5578 */;
 import GatewayConnectionStore from "GatewayConnectionStore" /* 5981 */;
-import ChannelSectionStore from "ChannelSectionStore" /* 8478 */;
+import ChannelSectionStore from "ChannelSectionStore" /* 8479 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import ReadStateStore from "ReadStateStore" /* 5577 */;
@@ -275,7 +275,7 @@ function handleConnectionOpen() {
       const guildId = channel1.getGuildId();
       const currentSidebarChannelId = ChannelSectionStore.getCurrentSidebarChannelId(id);
       if (null != currentSidebarChannelId) {
-        const obj4 = { guildId, channelId: currentSidebarChannelId, messageId: ChannelSectionStore.getCurrentSidebarMessageId(id), skipFirstUnreadRecovery: "t" };
+        const obj4 = { guildId, channelId: currentSidebarChannelId, messageId: ChannelSectionStore.getCurrentSidebarMessageId(id), skipFirstUnreadRecovery: "isArray" };
         fetchMessages(obj4);
       }
     }
@@ -313,7 +313,7 @@ function loadSelectedChannelIfNecessary() {
         const guildId = channel.getGuildId();
         const currentSidebarChannelId = ChannelSectionStore.getCurrentSidebarChannelId(id3);
         if (null != currentSidebarChannelId) {
-          const obj9 = { guildId, channelId: currentSidebarChannelId, messageId: ChannelSectionStore.getCurrentSidebarMessageId(id3), skipFirstUnreadRecovery: "t" };
+          const obj9 = { guildId, channelId: currentSidebarChannelId, messageId: ChannelSectionStore.getCurrentSidebarMessageId(id3), skipFirstUnreadRecovery: "isArray" };
           fetchMessages(obj9);
         }
       } else {
@@ -321,7 +321,7 @@ function loadSelectedChannelIfNecessary() {
         const guildId1 = channel.getGuildId();
         const currentSidebarChannelId1 = ChannelSectionStore.getCurrentSidebarChannelId(id);
         if (null != currentSidebarChannelId1) {
-          const obj10 = { guildId: guildId1, channelId: currentSidebarChannelId1, messageId: ChannelSectionStore.getCurrentSidebarMessageId(id), skipFirstUnreadRecovery: "t" };
+          const obj10 = { guildId: guildId1, channelId: currentSidebarChannelId1, messageId: ChannelSectionStore.getCurrentSidebarMessageId(id), skipFirstUnreadRecovery: "isArray" };
           fetchMessages(obj10);
         }
       }
@@ -337,7 +337,7 @@ function handleChannelSelect(skipMessageFetch) {
     fetchMessages(obj);
     const currentSidebarChannelId = ChannelSectionStore.getCurrentSidebarChannelId(channelId);
     if (null != currentSidebarChannelId) {
-      const obj3 = { guildId, channelId: currentSidebarChannelId, messageId: ChannelSectionStore.getCurrentSidebarMessageId(channelId), skipFirstUnreadRecovery: "t" };
+      const obj3 = { guildId, channelId: currentSidebarChannelId, messageId: ChannelSectionStore.getCurrentSidebarMessageId(channelId), skipFirstUnreadRecovery: "isArray" };
       fetchMessages(obj3);
     }
   }
@@ -361,7 +361,7 @@ function handleChannelSectionStoreChange() {
       if (!tmp6) {
         const currentSidebarChannelId = ChannelSectionStore.getCurrentSidebarChannelId(channelId);
         if (null != currentSidebarChannelId) {
-          const obj = { guildId, channelId: currentSidebarChannelId, messageId: ChannelSectionStore.getCurrentSidebarMessageId(channelId), skipFirstUnreadRecovery: "t" };
+          const obj = { guildId, channelId: currentSidebarChannelId, messageId: ChannelSectionStore.getCurrentSidebarMessageId(channelId), skipFirstUnreadRecovery: "isArray" };
           fetchMessages(obj);
         }
       }

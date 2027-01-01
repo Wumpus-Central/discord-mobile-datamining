@@ -1,6 +1,6 @@
-// === Module 12171: MessageRemindersSeenStorage ===
+// === Module 12182: MessageRemindersSeenStorage ===
 
-// Module 12171 (MessageRemindersSeenStorage)
+// Module 12182 (MessageRemindersSeenStorage)
 import Storage2 from "Storage" /* 510 */;
 import size from "module_2" /* 2 */;
 

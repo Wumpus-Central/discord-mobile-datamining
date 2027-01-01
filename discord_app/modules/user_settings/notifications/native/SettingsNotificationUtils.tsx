@@ -1,6 +1,6 @@
-// === Module 18220: SettingsNotificationUtils ===
+// === Module 18234: SettingsNotificationUtils ===
 
-// Module 18220 (SettingsNotificationUtils)
+// Module 18234 (SettingsNotificationUtils)
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import DeviceUtils from "DeviceUtils" /* 5355 */;
 import size from "module_2" /* 2 */;

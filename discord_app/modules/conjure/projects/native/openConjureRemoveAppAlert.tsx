@@ -1,15 +1,15 @@
-// === Module 19652: openConjureRemoveAppAlert ===
+// === Module 19658: openConjureRemoveAppAlert ===
 
-// Module 19652 (openConjureRemoveAppAlert)
+// Module 19658 (openConjureRemoveAppAlert)
 import util from "util" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import useAlertStore from "useAlertStore" /* 5848 */;
 import AlertModal from "AlertModal" /* 5852 */;
 import Stack_Stack from "Stack/Stack" /* 5925 */;
 import Text_Text from "Text/Text" /* 5926 */;
-import conjureRemoveApp from "conjureRemoveApp" /* 11184 */;
-import ConjureRemovedItems from "ConjureRemovedItems" /* 13210 */;
-import useConjureRemoveFromServer from "useConjureRemoveFromServer" /* 13212 */;
+import conjureRemoveApp from "conjureRemoveApp" /* 11186 */;
+import ConjureRemovedItems from "ConjureRemovedItems" /* 13221 */;
+import useConjureRemoveFromServer from "useConjureRemoveFromServer" /* 13223 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
@@ -90,7 +90,7 @@ function ConjureRemoveFromServerAlert(target) {
   let tmp5Result = null;
   if (optionalItems.length > 0) {
     let obj5 = { items: [], optionalItems };
-    tmp5Result = closure_6(tmp(13210), obj5);
+    tmp5Result = closure_6(tmp(13221), obj5);
   }
   items = [tmp5Result, notes.map((children) => closure_1_6(_undefined(dependencyMap[12]).Text, { variant: "body-sm/normal", color: "text-muted", children }, children)), ];
   let tmp5Result2 = null;
@@ -259,10 +259,10 @@ function ConjureDeleteProjectInServerAlert(arg0) {
             closure_128_0 = undefined;
             closure_128_1 = undefined;
             importDefault(null);
-            const obj5 = tmp3(7989);
+            const obj5 = tmp3(7990);
             dependencyMap = 1;
             c3 = 1;
-            const obj4 = { value: tmp3(7989).deleteProject(id.id).catch(() => null), done: false };
+            const obj4 = { value: tmp3(7990).deleteProject(id.id).catch(() => null), done: false };
             return obj4;
           }
         } else if (arg0 === 1) {
@@ -368,7 +368,7 @@ export function ConjureRemoveBotAlert(app) {
   app = app.app;
   let conjureServerApp;
   ({ applicationId, onPlainConfirm } = app);
-  conjureServerApp = conjureServerApp(13208).useConjureServerApp(app.guildId, applicationId);
+  conjureServerApp = conjureServerApp(13219).useConjureServerApp(app.guildId, applicationId);
   if (conjureServerApp == null) {
     conjureServerApp = app;
   }

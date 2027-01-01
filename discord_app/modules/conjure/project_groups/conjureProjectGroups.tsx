@@ -1,8 +1,8 @@
-// === Module 11545: conjureProjectGroups ===
+// === Module 11556: conjureProjectGroups ===
 
-// Module 11545 (conjureProjectGroups)
+// Module 11556 (conjureProjectGroups)
 import conjureServerProject from "conjureServerProject" /* 5554 */;
-import conjureHomeProjectOrder from "conjureHomeProjectOrder" /* 11541 */;
+import conjureHomeProjectOrder from "conjureHomeProjectOrder" /* 11552 */;
 import _slicedToArray from "module_32" /* 32 */;
 
 require = fn;

@@ -1,10 +1,10 @@
-// === Module 11180: Tag ===
+// === Module 11182: Tag ===
 
-// Module 11180 (Tag)
+// Module 11182 (Tag)
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5926 */;
-import TagGroupTypes from "TagGroupTypes" /* 11178 */;
-import TagGraphic from "TagGraphic" /* 11181 */;
+import TagGroupTypes from "TagGroupTypes" /* 11180 */;
+import TagGraphic from "TagGraphic" /* 11183 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

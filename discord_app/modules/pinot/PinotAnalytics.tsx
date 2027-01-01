@@ -1,9 +1,9 @@
-// === Module 12461: PinotAnalytics ===
+// === Module 12472: PinotAnalytics ===
 
-// Module 12461 (PinotAnalytics)
+// Module 12472 (PinotAnalytics)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import PinotDraft from "PinotDraft" /* 12462 */;
+import PinotDraft from "PinotDraft" /* 12473 */;
 import size from "module_2" /* 2 */;
 
 const AnalyticEvents = Constants.AnalyticEvents;

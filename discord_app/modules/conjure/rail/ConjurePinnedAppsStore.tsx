@@ -1,9 +1,9 @@
-// === Module 7994: ConjurePinnedAppsStore ===
+// === Module 7995: ConjurePinnedAppsStore ===
 
-// Module 7994 (ConjurePinnedAppsStore)
+// Module 7995 (ConjurePinnedAppsStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import conjureLegacyPinnedApps from "conjureLegacyPinnedApps" /* 7995 */;
+import conjureLegacyPinnedApps from "conjureLegacyPinnedApps" /* 7996 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 
@@ -155,4 +155,4 @@ const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/rail/ConjurePinnedAppsStore.tsx");
 
 export default conjurePinnedAppsStore;
-export const MAX_PINNED_CONJURE_APPS = fn(7995).MAX_PINNED_CONJURE_APPS;
+export const MAX_PINNED_CONJURE_APPS = fn(7996).MAX_PINNED_CONJURE_APPS;

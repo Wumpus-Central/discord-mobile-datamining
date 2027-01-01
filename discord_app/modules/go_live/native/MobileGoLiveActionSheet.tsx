@@ -1,6 +1,6 @@
-// === Module 12949: MobileGoLiveActionSheet ===
+// === Module 12960: MobileGoLiveActionSheet ===
 
-// Module 12949 (MobileGoLiveActionSheet)
+// Module 12960 (MobileGoLiveActionSheet)
 import nativeDefault from "native" /* 575 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import util from "util" /* 1114 */;
@@ -14,12 +14,12 @@ import BaseIconImage from "BaseIconImage" /* 6121 */;
 import NativeViewDefault from "NativeView" /* 6877 */;
 import TableRadioRow from "TableRadioRow" /* 7115 */;
 import MobilePhoneIcon from "MobilePhoneIcon" /* 7507 */;
-import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 10192 */;
-import _modDef10275 from "module_10275" /* 10275 */;
-import StreamActionCreators from "StreamActionCreators" /* 12729 */;
-import getStreamSettingsForPreset from "getStreamSettingsForPreset" /* 12950 */;
-import SpeedometerIcon from "SpeedometerIcon" /* 12955 */;
-import ImageSparkleIcon from "ImageSparkleIcon" /* 12957 */;
+import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 10194 */;
+import _modDef10277 from "module_10277" /* 10277 */;
+import StreamActionCreators from "StreamActionCreators" /* 12740 */;
+import getStreamSettingsForPreset from "getStreamSettingsForPreset" /* 12961 */;
+import SpeedometerIcon from "SpeedometerIcon" /* 12966 */;
+import ImageSparkleIcon from "ImageSparkleIcon" /* 12968 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ApplicationStreamingSettingsStore from "ApplicationStreamingSettingsStore" /* 5805 */;
@@ -211,7 +211,7 @@ export default noop.memo(function MobileGoLiveActionSheet() {
           obj10.children = intl5.string(_modDef2705.nMcXo1);
           items = [gesture(Text_Text.Text, obj10), ];
           const tmp8Result = NativeViewDefault;
-          items[1] = gesture(BaseIconImage.BaseIconImage, { source: _modDef10275, size: "xs" });
+          items[1] = gesture(BaseIconImage.BaseIconImage, { source: _modDef10277, size: "xs" });
           obj9.children = items;
           obj8.label = colors(tmp8Result, obj9);
           if (null != maxSettingsForPreset2) {
@@ -312,5 +312,5 @@ export function showMobileGoLiveActionSheet(location_stack) {
   const obj = ActionSheetActionCreatorsDefault;
   obj2.impressionName = discord_common_AnalyticsUtils.ImpressionNames.MOBILE_GO_LIVE_ACTION_SHEET;
   obj2.impressionProperties = { location_stack };
-  obj.openLazy(asyncRequireImpl(12949, dependencyMap.paths), MobileGoLiveActionSheet, obj2);
+  obj.openLazy(asyncRequireImpl(12960, dependencyMap.paths), MobileGoLiveActionSheet, obj2);
 }

@@ -1,6 +1,6 @@
-// === Module 10510: UserTrialActionCreators ===
+// === Module 10512: UserTrialActionCreators ===
 
-// Module 10510 (UserTrialActionCreators)
+// Module 10512 (UserTrialActionCreators)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import UserTrialOfferRecord from "UserTrialOfferRecord" /* 6226 */;
 

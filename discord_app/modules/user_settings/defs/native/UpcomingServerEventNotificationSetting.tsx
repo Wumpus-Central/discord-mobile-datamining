@@ -1,12 +1,12 @@
-// === Module 18262: UpcomingServerEventNotificationSetting ===
+// === Module 18276: UpcomingServerEventNotificationSetting ===
 
-// Module 18262 (UpcomingServerEventNotificationSetting)
+// Module 18276 (UpcomingServerEventNotificationSetting)
 import util from "util" /* 1114 */;
 import UserSettings from "UserSettings" /* 5226 */;
-import SettingsConstants from "SettingsConstants" /* 8658 */;
-import UpcomingServerEventExperiment from "UpcomingServerEventExperiment" /* 18263 */;
-import UpcomingServerEventNotificationUtils from "UpcomingServerEventNotificationUtils" /* 18264 */;
-import SettingBuilders from "SettingBuilders" /* 12528 */;
+import SettingsConstants from "SettingsConstants" /* 8659 */;
+import UpcomingServerEventExperiment from "UpcomingServerEventExperiment" /* 18277 */;
+import UpcomingServerEventNotificationUtils from "UpcomingServerEventNotificationUtils" /* 18278 */;
+import SettingBuilders from "SettingBuilders" /* 12539 */;
 import size from "module_2" /* 2 */;
 
 const toggle = SettingBuilders.createToggle({

@@ -1,6 +1,6 @@
-// === Module 9632: useGameProfileNavigation ===
+// === Module 9634: useGameProfileNavigation ===
 
-// Module 9632 (useGameProfileNavigation)
+// Module 9634 (useGameProfileNavigation)
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -8,9 +8,9 @@ const require = globalThis.__r;
 
 const require = fn;
 let obj = {};
-obj[fn(9633).GameProfileNavTab.OVERVIEW] = fn(9608).GameProfileTrackActionActions.Overview;
-obj[fn(9633).GameProfileNavTab.COMMUNITIES] = fn(9608).GameProfileTrackActionActions.Communities;
-obj[fn(9633).GameProfileNavTab.COMMERCE] = fn(9608).GameProfileTrackActionActions.GameShop;
+obj[fn(9635).GameProfileNavTab.OVERVIEW] = fn(9610).GameProfileTrackActionActions.Overview;
+obj[fn(9635).GameProfileNavTab.COMMUNITIES] = fn(9610).GameProfileTrackActionActions.Communities;
+obj[fn(9635).GameProfileNavTab.COMMERCE] = fn(9610).GameProfileTrackActionActions.GameShop;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/game_profile/hooks/useGameProfileNavigation.tsx");
 

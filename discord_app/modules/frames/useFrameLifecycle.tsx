@@ -1,6 +1,6 @@
-// === Module 19988: useFrameLifecycle ===
+// === Module 19994: useFrameLifecycle ===
 
-// Module 19988 (useFrameLifecycle)
+// Module 19994 (useFrameLifecycle)
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;

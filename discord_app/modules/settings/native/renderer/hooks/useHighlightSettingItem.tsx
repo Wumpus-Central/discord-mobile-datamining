@@ -1,7 +1,7 @@
-// === Module 17340: useHighlightSettingItem ===
+// === Module 17354: useHighlightSettingItem ===
 
-// Module 17340 (useHighlightSettingItem)
-import UserSettingSearchStore from "UserSettingSearchStore" /* 17336 */;
+// Module 17354 (useHighlightSettingItem)
+import UserSettingSearchStore from "UserSettingSearchStore" /* 17350 */;
 
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/settings/native/renderer/hooks/useHighlightSettingItem.tsx");

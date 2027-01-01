@@ -1,6 +1,6 @@
-// === Module 20351: Alerts ===
+// === Module 20357: Alerts ===
 
-// Module 20351 (Alerts)
+// Module 20357 (Alerts)
 import discord_common_shallowEqualDefault from "discord_common/shallowEqual" /* 558 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef1662 from "module_1662" /* 1662 */;
@@ -9,12 +9,12 @@ import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 
 import OverlayViewDefault from "OverlayView" /* 5853 */;
 import useBackPressHandlerDefault from "useBackPressHandler" /* 5920 */;
 import KeyboardAwareViewDefault from "KeyboardAwareView" /* 6869 */;
-import ModalRegistryDefault from "ModalRegistry" /* 20352 */;
+import ModalRegistryDefault from "ModalRegistry" /* 20358 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
-import PermissionSpeakStore from "PermissionSpeakStore" /* 16342 */;
-import PermissionVADStore from "PermissionVADStore" /* 16967 */;
-import AlertStore from "AlertStore" /* 12597 */;
+import PermissionSpeakStore from "PermissionSpeakStore" /* 16356 */;
+import PermissionVADStore from "PermissionVADStore" /* 16981 */;
+import AlertStore from "AlertStore" /* 12608 */;
 
 const require = globalThis.__r;
 

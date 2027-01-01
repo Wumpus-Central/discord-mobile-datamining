@@ -1,6 +1,6 @@
-// === Module 18642: useCollectiblesShopHeader ===
+// === Module 18656: useCollectiblesShopHeader ===
 
-// Module 18642 (useCollectiblesShopHeader)
+// Module 18656 (useCollectiblesShopHeader)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
@@ -9,8 +9,8 @@ import ModalActionCreatorsDefault from "ModalActionCreators" /* 5974 */;
 import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5978 */;
 import CheckmarkSmallIcon3 from "CheckmarkSmallIcon" /* 7802 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7862 */;
-import ShopIcon from "ShopIcon" /* 13788 */;
-import CollectiblesShopSearchActionCreatorsDefault from "CollectiblesShopSearchActionCreators" /* 18644 */;
+import ShopIcon from "ShopIcon" /* 13799 */;
+import CollectiblesShopSearchActionCreatorsDefault from "CollectiblesShopSearchActionCreators" /* 18658 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1392 */;
 
@@ -62,7 +62,7 @@ function CollectiblesShopHeaderRight(currentScreen) {
       obj2.analyticsLocations = items;
       obj2.analyticsSource = sessionId(7862).COLLECTIBLES_SHOP_MOBILE_FEATURED_PAGE_MENU_ITEM;
       obj2.screen = constants.FEATURED_PAGE;
-      const result = currentScreen(8521).openCollectiblesShopMobile(obj2);
+      const result = currentScreen(8522).openCollectiblesShopMobile(obj2);
     };
     let CheckmarkSmallIcon;
     if (currentScreen === constants.FEATURED_PAGE) {
@@ -79,7 +79,7 @@ function CollectiblesShopHeaderRight(currentScreen) {
       obj2.analyticsLocations = items;
       obj2.analyticsSource = sessionId(7862).COLLECTIBLES_SHOP_MOBILE_SHOP_ALL_MENU_ITEM;
       obj2.screen = constants.SHOP_ALL;
-      const result = currentScreen(8521).openCollectiblesShopMobile(obj2);
+      const result = currentScreen(8522).openCollectiblesShopMobile(obj2);
     };
     let CheckmarkSmallIcon1;
     if (currentScreen === constants.SHOP_ALL) {
@@ -96,7 +96,7 @@ function CollectiblesShopHeaderRight(currentScreen) {
       obj2.analyticsLocations = items;
       obj2.analyticsSource = sessionId(7862).COLLECTIBLES_SHOP_MOBILE_ORBS_MENU_ITEM;
       obj2.screen = constants.ORBS;
-      const result = currentScreen(8521).openCollectiblesShopMobile(obj2);
+      const result = currentScreen(8522).openCollectiblesShopMobile(obj2);
     };
     let CheckmarkSmallIcon2;
     if (currentScreen === constants.ORBS) {
@@ -220,7 +220,7 @@ const CollectiblesShopConstants = fn(1073);
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_9, AnalyticsPages: closure_10 } = Constants);
 const RewardFilterTypes = fn(6272).RewardFilterTypes;
-const UserProfileSections = fn(8979).UserProfileSections;
+const UserProfileSections = fn(8980).UserProfileSections;
 const jsxProd = fn(21);
 ({ jsx: map1, jsxs: closure_14 } = jsxProd);
 const createStyles = fn(5398);

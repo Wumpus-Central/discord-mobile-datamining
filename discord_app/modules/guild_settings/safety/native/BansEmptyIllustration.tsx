@@ -1,13 +1,13 @@
-// === Module 21237: BansEmptyIllustration ===
+// === Module 21243: BansEmptyIllustration ===
 
-// Module 21237 (BansEmptyIllustration)
+// Module 21243 (BansEmptyIllustration)
 import noop from "module_19" /* 19 */;
-import "module_21238";
-import "module_21239";
-import "module_21240";
-import "module_21241";
-import "module_21242";
-import metadata from "module_21243" /* 21243 */;
+import "module_21244";
+import "module_21245";
+import "module_21246";
+import "module_21247";
+import "module_21248";
+import metadata from "module_21249" /* 21249 */;
 
 const ThemeTypes = fn(1071).ThemeTypes;
 const jsx = fn(21).jsx;
@@ -36,7 +36,7 @@ export function BansEmptyIllustration(arg0) {
   const obj2 = {};
   const merged = Object.assign(arg0);
   const tmp5 = metadata(6122);
-  obj2.source = metadata(9439).getIllustrationSource(theme, obj);
+  obj2.source = metadata(9441).getIllustrationSource(theme, obj);
   let num = 250;
   if (theme === ThemeTypes.DARK || theme === ThemeTypes.ONYX) {
     num = 256;

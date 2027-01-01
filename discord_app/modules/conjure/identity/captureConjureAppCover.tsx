@@ -1,7 +1,7 @@
-// === Module 11151: captureConjureAppCover ===
+// === Module 11153: captureConjureAppCover ===
 
-// Module 11151 (captureConjureAppCover)
-import conjurePreviewConnection from "conjurePreviewConnection" /* 11152 */;
+// Module 11153 (captureConjureAppCover)
+import conjurePreviewConnection from "conjurePreviewConnection" /* 11154 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
 

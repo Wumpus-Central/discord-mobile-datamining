@@ -1,6 +1,6 @@
-// === Module 8626: useIsAccessibilityServiceEnabled ===
+// === Module 8627: useIsAccessibilityServiceEnabled ===
 
-// Module 8626 (useIsAccessibilityServiceEnabled)
+// Module 8627 (useIsAccessibilityServiceEnabled)
 import NativeDeviceAccessibilityModuleDefault from "NativeDeviceAccessibilityModule" /* 5850 */;
 import useIsScreenReaderEnabled from "useIsScreenReaderEnabled" /* 5909 */;
 import module_560 from "module_560" /* 560 */;

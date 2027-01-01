@@ -1,9 +1,9 @@
-// === Module 13307: CheckpointSessionAnalyticsManager ===
+// === Module 13318: CheckpointSessionAnalyticsManager ===
 
-// Module 13307 (CheckpointSessionAnalyticsManager)
+// Module 13318 (CheckpointSessionAnalyticsManager)
 import v1 from "v1" /* 1273 */;
 import CheckpointNavigation from "CheckpointNavigation" /* 6709 */;
-import CheckpointStore from "CheckpointStore" /* 13308 */;
+import CheckpointStore from "CheckpointStore" /* 13319 */;
 
 require = fn;
 class CheckpointSessionAnalyticsManager {

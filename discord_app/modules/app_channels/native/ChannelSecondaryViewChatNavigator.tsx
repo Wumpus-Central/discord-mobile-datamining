@@ -1,6 +1,6 @@
-// === Module 20280: ChannelSecondaryViewChatNavigator ===
+// === Module 20286: ChannelSecondaryViewChatNavigator ===
 
-// Module 20280 (ChannelSecondaryViewChatNavigator)
+// Module 20286 (ChannelSecondaryViewChatNavigator)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
@@ -8,11 +8,11 @@ import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
 import DeviceUtils from "DeviceUtils" /* 5355 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import ActionSheetHeaderBar from "ActionSheetHeaderBar" /* 7824 */;
-import IconButton from "IconButton" /* 8273 */;
-import ChevronSmallDownIcon from "ChevronSmallDownIcon" /* 11372 */;
-import ChannelContainer from "ChannelContainer" /* 11574 */;
-import ChatViewDefault from "ChatView" /* 12239 */;
-import PortalKeyboardRenderer from "PortalKeyboardRenderer" /* 19695 */;
+import IconButton from "IconButton" /* 8274 */;
+import ChevronSmallDownIcon from "ChevronSmallDownIcon" /* 11376 */;
+import ChannelContainer from "ChannelContainer" /* 11585 */;
+import ChatViewDefault from "ChatView" /* 12250 */;
+import PortalKeyboardRenderer from "PortalKeyboardRenderer" /* 19680 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -63,7 +63,7 @@ function ChannelSecondaryViewChatScreen(arg0) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const NativeStackNavigator = fn(10891);
+const NativeStackNavigator = fn(10893);
 let closure_7 = NativeStackNavigator.createNativeStackNavigator();
 const createStyles = fn(5398);
 let obj3 = { headerContainer: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER, borderBottomWidth: 1, borderBottomColor: nativeDefault.colors.BORDER_MUTED }, grabberOverlay: { position: "absolute", top: 0, left: 0, right: 0 }, header: null, title: null };

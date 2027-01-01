@@ -1,9 +1,9 @@
-// === Module 8954: DiceIcon ===
+// === Module 8955: DiceIcon ===
 
-// Module 8954 (DiceIcon)
+// Module 8955 (DiceIcon)
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage from "BaseIconImage" /* 6121 */;
-import _mod8955 from "module_8955" /* 8955 */;
+import _mod8956 from "module_8956" /* 8956 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function DiceIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod8955, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod8956, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

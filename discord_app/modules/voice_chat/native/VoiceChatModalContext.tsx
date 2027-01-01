@@ -1,6 +1,6 @@
-// === Module 11573: VoiceChatModalContext ===
+// === Module 11584: VoiceChatModalContext ===
 
-// Module 11573 (VoiceChatModalContext)
+// Module 11584 (VoiceChatModalContext)
 import noop from "module_19" /* 19 */;
 
 const context = noop.createContext(null);

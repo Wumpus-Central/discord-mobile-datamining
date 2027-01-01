@@ -1,6 +1,6 @@
-// === Module 21104: IntegrationExpireBehaviorTypes ===
+// === Module 21110: IntegrationExpireBehaviorTypes ===
 
-// Module 21104 (IntegrationExpireBehaviorTypes)
+// Module 21110 (IntegrationExpireBehaviorTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/IntegrationExpireBehaviorTypes.tsx");

@@ -1,10 +1,10 @@
-// === Module 8898: usePendingAvatarDecoration ===
+// === Module 8899: usePendingAvatarDecoration ===
 
-// Module 8898 (usePendingAvatarDecoration)
-import UserProfileSettingsActionCreators from "UserProfileSettingsActionCreators" /* 8902 */;
+// Module 8899 (usePendingAvatarDecoration)
+import UserProfileSettingsActionCreators from "UserProfileSettingsActionCreators" /* 8903 */;
 import noop from "module_19" /* 19 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
-import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8899 */;
+import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8900 */;
 import size from "module_2" /* 2 */;
 
 ({ useCallback: c2, useRef: c3 } = noop);

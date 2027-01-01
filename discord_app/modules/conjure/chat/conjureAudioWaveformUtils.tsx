@@ -1,8 +1,8 @@
-// === Module 19783: conjureAudioWaveformUtils ===
+// === Module 19792: conjureAudioWaveformUtils ===
 
-// Module 19783 (conjureAudioWaveformUtils)
+// Module 19792 (conjureAudioWaveformUtils)
 import byteLengthDefault from "byteLength" /* 206 */;
-import VoiceMessageConstants from "VoiceMessageConstants" /* 13648 */;
+import VoiceMessageConstants from "VoiceMessageConstants" /* 13659 */;
 import size from "module_2" /* 2 */;
 
 const WAVEFORM_WAVE_MAX_VALUE = VoiceMessageConstants.WAVEFORM_WAVE_MAX_VALUE;

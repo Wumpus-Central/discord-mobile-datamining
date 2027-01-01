@@ -1,6 +1,6 @@
-// === Module 17060: userProfile ===
+// === Module 17074: userProfile ===
 
-// Module 17060 (userProfile)
+// Module 17074 (userProfile)
 import showUserProfileActionSheet from "showUserProfileActionSheet" /* 5978 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ActionSheetStore from "ActionSheetStore" /* 5836 */;
@@ -45,7 +45,7 @@ export function openUserProfile(arg0) {
             if (null == authStore.getUser(require)) {
               v2 = 3;
               c3 = 1;
-              const obj4 = { value: tmp3(8051).getUser(require), done: false };
+              const obj4 = { value: tmp3(8052).getUser(require), done: false };
               return obj4;
             }
           }

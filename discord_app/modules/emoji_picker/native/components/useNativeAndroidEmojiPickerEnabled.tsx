@@ -1,6 +1,6 @@
-// === Module 11743: useNativeAndroidEmojiPickerEnabled ===
+// === Module 11754: useNativeAndroidEmojiPickerEnabled ===
 
-// Module 11743 (useNativeAndroidEmojiPickerEnabled)
+// Module 11754 (useNativeAndroidEmojiPickerEnabled)
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import DatabaseManagerDefault from "DatabaseManager" /* 5294 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;

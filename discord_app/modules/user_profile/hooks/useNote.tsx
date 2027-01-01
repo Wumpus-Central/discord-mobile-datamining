@@ -1,10 +1,10 @@
-// === Module 16468: useNote ===
+// === Module 16482: useNote ===
 
-// Module 16468 (useNote)
+// Module 16482 (useNote)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import NoteStore from "NoteStore" /* 16325 */;
+import NoteStore from "NoteStore" /* 16339 */;
 
 const require = globalThis.__r;
 

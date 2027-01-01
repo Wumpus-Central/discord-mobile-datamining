@@ -1,9 +1,9 @@
-// === Module 20593: ActivityShelfItemBackground ===
+// === Module 20599: ActivityShelfItemBackground ===
 
-// Module 20593 (ActivityShelfItemBackground)
+// Module 20599 (ActivityShelfItemBackground)
 import FastImageDefault from "FastImage" /* 6122 */;
 import NativeViewDefault from "NativeView" /* 6877 */;
-import BrokenImageDefault from "BrokenImage" /* 13733 */;
+import BrokenImageDefault from "BrokenImage" /* 13744 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

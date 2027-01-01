@@ -1,10 +1,10 @@
-// === Module 19721: useConjureRemixNotice ===
+// === Module 19725: useConjureRemixNotice ===
 
-// Module 19721 (useConjureRemixNotice)
+// Module 19725 (useConjureRemixNotice)
 import _modDef4499 from "module_4499" /* 4499 */;
-import conjureRemixConnection from "conjureRemixConnection" /* 11023 */;
+import conjureRemixConnection from "conjureRemixConnection" /* 11025 */;
 import noop from "module_19" /* 19 */;
-import ConjureRemixStore from "ConjureRemixStore" /* 8065 */;
+import ConjureRemixStore from "ConjureRemixStore" /* 8066 */;
 
 const require = globalThis.__r;
 

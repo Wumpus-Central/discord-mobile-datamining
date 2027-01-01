@@ -11,9 +11,9 @@ import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5773 */;
 import AlertActionCreatorsDefault from "AlertActionCreators" /* 5833 */;
 import AgeGateUtils from "AgeGateUtils" /* 6069 */;
 import SpoilerChannelUtils from "SpoilerChannelUtils" /* 6097 */;
-import GuildTemplateTooltipActionCreatorsDefault from "GuildTemplateTooltipActionCreators" /* 8203 */;
-import LurkerActionCreators from "LurkerActionCreators" /* 15668 */;
-import getPreviousSafeRouteForNsfwReturnDefault from "getPreviousSafeRouteForNsfwReturn" /* 15739 */;
+import GuildTemplateTooltipActionCreatorsDefault from "GuildTemplateTooltipActionCreators" /* 8204 */;
+import LurkerActionCreators from "LurkerActionCreators" /* 15682 */;
+import getPreviousSafeRouteForNsfwReturnDefault from "getPreviousSafeRouteForNsfwReturn" /* 15753 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import BulkBanStore from "BulkBanStore" /* 6802 */;
@@ -723,7 +723,7 @@ export default {
               obj6(572).dispatch(obj10);
               const obj = obj6(572);
             }
-            const result = obj6(8203).checkGuildTemplateDirty(closure_132_0);
+            const result = obj6(8204).checkGuildTemplateDirty(closure_132_0);
             c6 = 0;
             c8 = 3;
             const obj11 = { value: body, done: true };
@@ -762,7 +762,7 @@ export default {
       request.rejectWithError = tmp5(1289).rejectWithMigratedError();
       await HTTP.patch(request);
       closure_128_0 = value;
-      const result = tmp2(8203).checkGuildTemplateDirty(closure_129_0);
+      const result = tmp2(8204).checkGuildTemplateDirty(closure_129_0);
       return closure_128_0;
     })();
   },
@@ -788,7 +788,7 @@ export default {
       const request = { url: closure_1_16.GUILD_CHANNELS(tmp5), body, oldFormErrors: true, rejectWithError: tmp5(1289).rejectWithMigratedError() };
       await HTTP.patch(request);
       closure_128_0 = value;
-      const result = body(8203).checkGuildTemplateDirty(closure_129_0);
+      const result = body(8204).checkGuildTemplateDirty(closure_129_0);
       return closure_128_0;
     })();
   },
@@ -801,7 +801,7 @@ export default {
       const request = { url: closure_1_16.GUILD_ROLES(tmp5), body, oldFormErrors: true, rejectWithError: tmp5(1289).rejectWithMigratedError() };
       await HTTP.patch(request);
       closure_128_0 = value;
-      const result = body(8203).checkGuildTemplateDirty(closure_129_0);
+      const result = body(8204).checkGuildTemplateDirty(closure_129_0);
       return closure_128_0;
     })();
   },

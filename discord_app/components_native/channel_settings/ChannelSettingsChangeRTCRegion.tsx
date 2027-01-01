@@ -1,17 +1,17 @@
-// === Module 20270: ChannelSettingsChangeRTCRegion ===
+// === Module 20276: ChannelSettingsChangeRTCRegion ===
 
-// Module 20270 (ChannelSettingsChangeRTCRegion)
+// Module 20276 (ChannelSettingsChangeRTCRegion)
 import _modDef38 from "module_38" /* 38 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import TableRadioGroup from "TableRadioGroup" /* 7112 */;
 import TableRadioRow from "TableRadioRow" /* 7115 */;
-import Form from "Form" /* 8420 */;
-import ChannelSettingsActionCreatorsDefault from "ChannelSettingsActionCreators" /* 8444 */;
+import Form from "Form" /* 8421 */;
+import ChannelSettingsActionCreatorsDefault from "ChannelSettingsActionCreators" /* 8445 */;
 import _toArray from "_toArray" /* 717 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
-import RegionStore from "RegionStore" /* 20218 */;
+import RegionStore from "RegionStore" /* 20224 */;
 
 require = fn;
 const jsx = fn(21).jsx;
@@ -79,7 +79,7 @@ prototype["handleSetRegion"] = function handleSetRegion(arg0) {
     c0 = null;
     tmp = null;
   }
-  self(8444).updateChannel({ rtcRegion: tmp });
+  self(8445).updateChannel({ rtcRegion: tmp });
   self.setState({ submitting: true }, () => {
     ChannelSettingsActionCreatorsDefault.saveChannel(self.props.channel.id, { rtcRegion });
   });

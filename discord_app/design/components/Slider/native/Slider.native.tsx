@@ -1,10 +1,10 @@
-// === Module 15041: Slider ===
+// === Module 15054: Slider ===
 
-// Module 15041 (Slider)
+// Module 15054 (Slider)
 import nativeDefault from "native" /* 575 */;
 import HapticUtils from "HapticUtils" /* 5837 */;
 import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5838 */;
-import _modDef9121 from "module_9121" /* 9121 */;
+import _modDef9122 from "module_9122" /* 9122 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -131,11 +131,11 @@ export function Slider(maxValue) {
       tmp2(arg0);
     }
   };
-  const tmp21 = _modDef9121;
+  const tmp21 = _modDef9122;
   if (tmp2Result.isThemeDark(obj.useThemeContext().theme)) {
-    let tmp2Result3 = tmp2(15042);
+    let tmp2Result3 = tmp2(15055);
   } else {
-    tmp2Result3 = tmp2(15043);
+    tmp2Result3 = tmp2(15056);
   }
   obj5.thumbImage = tmp2Result3;
   obj5.thumbSize = 1.625 * num2;

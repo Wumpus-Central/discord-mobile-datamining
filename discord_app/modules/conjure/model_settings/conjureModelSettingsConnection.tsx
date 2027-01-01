@@ -1,8 +1,8 @@
-// === Module 11333: conjureModelSettingsConnection ===
+// === Module 11335: conjureModelSettingsConnection ===
 
-// Module 11333 (conjureModelSettingsConnection)
+// Module 11335 (conjureModelSettingsConnection)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import conjureProjectSockets from "conjureProjectSockets" /* 8001 */;
+import conjureProjectSockets from "conjureProjectSockets" /* 8002 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/model_settings/conjureModelSettingsConnection.tsx");

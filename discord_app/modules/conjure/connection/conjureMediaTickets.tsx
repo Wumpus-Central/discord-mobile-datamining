@@ -1,7 +1,7 @@
-// === Module 8035: conjureMediaTickets ===
+// === Module 8036: conjureMediaTickets ===
 
-// Module 8035 (conjureMediaTickets)
-import ConjureWorkerTickets from "ConjureWorkerTickets" /* 8002 */;
+// Module 8036 (conjureMediaTickets)
+import ConjureWorkerTickets from "ConjureWorkerTickets" /* 8003 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

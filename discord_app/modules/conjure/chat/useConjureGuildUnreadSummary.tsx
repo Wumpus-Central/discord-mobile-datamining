@@ -1,7 +1,7 @@
-// === Module 19055: useConjureGuildUnreadSummary ===
+// === Module 19069: useConjureGuildUnreadSummary ===
 
-// Module 19055 (useConjureGuildUnreadSummary)
-import ConjureActionCreators from "ConjureActionCreators" /* 7989 */;
+// Module 19069 (useConjureGuildUnreadSummary)
+import ConjureActionCreators from "ConjureActionCreators" /* 7990 */;
 import noop from "module_19" /* 19 */;
 import ReadStateStore from "ReadStateStore" /* 5577 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
@@ -32,5 +32,5 @@ export default function useConjureGuildUnreadSummary(arg0) {
     }
   }, items1);
   let obj = stateFromStoresArray(504);
-  return stateFromStoresArray(7997).useConjureUnreadSummary(arg0);
+  return stateFromStoresArray(7998).useConjureUnreadSummary(arg0);
 };

@@ -1,6 +1,6 @@
-// === Module 8054: ConjurePerfTraceBatches ===
+// === Module 8055: ConjurePerfTraceBatches ===
 
-// Module 8054 (ConjurePerfTraceBatches)
+// Module 8055 (ConjurePerfTraceBatches)
 import size from "module_2" /* 2 */;
 
 function foldRecord(map, nextResult) {

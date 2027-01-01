@@ -1,26 +1,26 @@
-// === Module 18726: ParentalControlsFriendRequestsMutualGuildsSetting ===
+// === Module 18740: ParentalControlsFriendRequestsMutualGuildsSetting ===
 
-// Module 18726 (ParentalControlsFriendRequestsMutualGuildsSetting)
+// Module 18740 (ParentalControlsFriendRequestsMutualGuildsSetting)
 import util from "util" /* 1114 */;
 import FlagUtilsAll from "FlagUtils" /* 1410 */;
 import UserSettingsUtils from "UserSettingsUtils" /* 7531 */;
-import ParentalControlledUserSettings from "ParentalControlledUserSettings" /* 17474 */;
-import FamilyCenterSaveErrorUtils from "FamilyCenterSaveErrorUtils" /* 17478 */;
+import ParentalControlledUserSettings from "ParentalControlledUserSettings" /* 17488 */;
+import FamilyCenterSaveErrorUtils from "FamilyCenterSaveErrorUtils" /* 17492 */;
 import noop from "module_19" /* 19 */;
-import FamilyCenterStore from "FamilyCenterStore" /* 8516 */;
+import FamilyCenterStore from "FamilyCenterStore" /* 8517 */;
 
 require = fn;
 const FriendSourceFlags = fn(1071).FriendSourceFlags;
-const SettingBuilders = fn(12528);
+const SettingBuilders = fn(12539);
 const toggle = SettingBuilders.createToggle({
   useTitle() {
     const intl = util.intl;
     return intl.string(util.t.mozb8f);
   },
-  parent: fn(8658).MobileUserSettings.FAMILY_CENTER_PARENTAL_CONTROLS_SETTINGS,
+  parent: fn(8659).MobileUserSettings.FAMILY_CENTER_PARENTAL_CONTROLS_SETTINGS,
   useValue: function useFriendRequestsMutualGuildsSettingValue() {
-    const selectedTeenId = controlledSetting(8582).useSelectedTeenId();
-    const ParentalControlledFriendSourceFlags = controlledSetting(17474).ParentalControlledFriendSourceFlags;
+    const selectedTeenId = controlledSetting(8583).useSelectedTeenId();
+    const ParentalControlledFriendSourceFlags = controlledSetting(17488).ParentalControlledFriendSourceFlags;
     controlledSetting = ParentalControlledFriendSourceFlags.useControlledSetting(selectedTeenId);
     items = [controlledSetting];
     return noop.useMemo(() => UserSettingsUtils.computeFlags(controlledSetting), items).mutualGuilds;

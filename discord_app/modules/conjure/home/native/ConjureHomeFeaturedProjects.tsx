@@ -1,6 +1,6 @@
-// === Module 19944: ConjureHomeFeaturedProjects ===
+// === Module 19950: ConjureHomeFeaturedProjects ===
 
-// Module 19944 (ConjureHomeFeaturedProjects)
+// Module 19950 (ConjureHomeFeaturedProjects)
 import applyDefault from "apply" /* 12 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
@@ -8,11 +8,11 @@ import _modDef4499 from "module_4499" /* 4499 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import Card from "Card" /* 7025 */;
 import _modDef7091 from "module_7091" /* 7091 */;
-import LocalSvgDefault from "LocalSvg" /* 15906 */;
-import conjureHomeCategoryIconsDefault from "conjureHomeCategoryIcons" /* 19919 */;
-import conjureHomeInspirationArt from "conjureHomeInspirationArt" /* 19923 */;
+import LocalSvgDefault from "LocalSvg" /* 15920 */;
+import conjureHomeCategoryIconsDefault from "conjureHomeCategoryIcons" /* 19927 */;
+import conjureHomeInspirationArt from "conjureHomeInspirationArt" /* 19931 */;
 import noop from "module_19" /* 19 */;
-import inlineStyles from "inlineStyles" /* 8276 */;
+import inlineStyles from "inlineStyles" /* 8277 */;
 
 const conjureHomeInspirationArtDefault = conjureHomeInspirationArt;
 
@@ -30,12 +30,12 @@ const sum = PX_40 + 2 * PX_4;
 let size = { width: "100%", height: "100%", children: null };
 let obj = { children: null };
 let size1 = { id: "cover", x: "0", y: "0", width: "100%", height: "100%", children: null };
-let items = [jsx(fn(8276).Rect, { width: "100%", height: "100%", fill: "white" }), ];
+let items = [jsx(fn(8277).Rect, { width: "100%", height: "100%", fill: "white" }), ];
 const size2 = { x: PX_12 - PX_4, y: "100%", translateY: -sum / 2, width: sum, height: sum, rx: nativeDefault.radii.sm + PX_4, fill: "black" };
-items[1] = jsx(fn(8276).Rect, { x: PX_12 - PX_4, y: "100%", translateY: -sum / 2, width: sum, height: sum, rx: nativeDefault.radii.sm + PX_4, fill: "black" });
+items[1] = jsx(fn(8277).Rect, { x: PX_12 - PX_4, y: "100%", translateY: -sum / 2, width: sum, height: sum, rx: nativeDefault.radii.sm + PX_4, fill: "black" });
 size1.children = items;
-obj.children = jsxs(fn(8276).Mask, { id: "cover", x: "0", y: "0", width: "100%", height: "100%", children: null });
-let items1 = [jsx(fn(8276).Defs, { children: null }), jsx(fn(8276).Rect, { width: "100%", height: "100%", mask: "url(#cover)" })];
+obj.children = jsxs(fn(8277).Mask, { id: "cover", x: "0", y: "0", width: "100%", height: "100%", children: null });
+let items1 = [jsx(fn(8277).Defs, { children: null }), jsx(fn(8277).Rect, { width: "100%", height: "100%", mask: "url(#cover)" })];
 size.children = items1;
 const maskElement = <inlineStyles width="100%" height="100%">{null}</inlineStyles>;
 const createStyles = fn(5398);

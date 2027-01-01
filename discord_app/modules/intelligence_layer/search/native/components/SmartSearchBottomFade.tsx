@@ -1,6 +1,6 @@
-// === Module 20082: SmartSearchBottomFade ===
+// === Module 20088: SmartSearchBottomFade ===
 
-// Module 20082 (SmartSearchBottomFade)
+// Module 20088 (SmartSearchBottomFade)
 import _modDef671 from "module_671" /* 671 */;
 import LinearGradientDefault from "LinearGradient" /* 5953 */;
 import noop from "module_19" /* 19 */;
@@ -22,7 +22,7 @@ const result = size.fileFinishedImporting("modules/intelligence_layer/search/nat
 export default noop.memo(function SmartSearchBottomFade(height) {
   let searchHostSurfaceColor;
   const tmp = closure_7(height.height);
-  searchHostSurfaceColor = searchHostSurfaceColor(20083).useSearchHostSurfaceColor();
+  searchHostSurfaceColor = searchHostSurfaceColor(20089).useSearchHostSurfaceColor();
   items = [searchHostSurfaceColor];
   const memo = noop.useMemo(() => {
     const obj = _modDef671(searchHostSurfaceColor);

@@ -1,6 +1,6 @@
-// === Module 16534: UserProfileRecentActivityCard ===
+// === Module 16548: UserProfileRecentActivityCard ===
 
-// Module 16534 (UserProfileRecentActivityCard)
+// Module 16548 (UserProfileRecentActivityCard)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import AvatarUtils from "AvatarUtils" /* 1419 */;
@@ -12,17 +12,17 @@ import FastImageDefault from "FastImage" /* 6122 */;
 import Pressables from "Pressables" /* 7032 */;
 import useAnalyticsLocations from "useAnalyticsLocations" /* 7835 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7862 */;
-import UnknownGameIcon from "UnknownGameIcon" /* 8390 */;
-import utils from "utils" /* 8884 */;
-import ContentInventoryListenedMediaType from "ContentInventoryListenedMediaType" /* 8887 */;
-import ContentInventoryTypes from "ContentInventoryTypes" /* 9003 */;
-import useOpenGameProfileModalDefault from "useOpenGameProfileModal" /* 9599 */;
-import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9608 */;
-import ContentInventoryActivityImageUtils from "ContentInventoryActivityImageUtils" /* 16410 */;
-import BadgesAll from "Badges" /* 16421 */;
-import TrendingType from "TrendingType" /* 16426 */;
-import useTrackUserProfileActivityActionDefault from "useTrackUserProfileActivityAction" /* 16433 */;
-import useTrackUserProfileActivityViewDefault from "useTrackUserProfileActivityView" /* 16434 */;
+import UnknownGameIcon from "UnknownGameIcon" /* 8391 */;
+import utils from "utils" /* 8885 */;
+import ContentInventoryListenedMediaType from "ContentInventoryListenedMediaType" /* 8888 */;
+import ContentInventoryTypes from "ContentInventoryTypes" /* 9004 */;
+import useOpenGameProfileModalDefault from "useOpenGameProfileModal" /* 9601 */;
+import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9610 */;
+import ContentInventoryActivityImageUtils from "ContentInventoryActivityImageUtils" /* 16424 */;
+import BadgesAll from "Badges" /* 16435 */;
+import TrendingType from "TrendingType" /* 16440 */;
+import useTrackUserProfileActivityActionDefault from "useTrackUserProfileActivityAction" /* 16447 */;
+import useTrackUserProfileActivityViewDefault from "useTrackUserProfileActivityView" /* 16448 */;
 import noop from "module_19" /* 19 */;
 
 const useAnalyticsLocationsDefault = useAnalyticsLocations;
@@ -70,8 +70,8 @@ let obj = {
     return true;
   }
 };
-items[1] = { Badge: BadgesAll.NewGameBadge, predicate: fn(8884).isEntryNew };
-let obj2 = { Badge: BadgesAll.NewGameBadge, predicate: fn(8884).isEntryNew };
+items[1] = { Badge: BadgesAll.NewGameBadge, predicate: fn(8885).isEntryNew };
+let obj2 = { Badge: BadgesAll.NewGameBadge, predicate: fn(8885).isEntryNew };
 items[2] = {
   Badge: BadgesAll.StreakBadge,
   predicate(entry) {
@@ -321,7 +321,7 @@ export default function UserProfileRecentActivityCard(style) {
           const obj7 = { title: entry.extra.activity_name };
           obj8 = obj7;
         } else {
-          obj8 = { title: "DARK" };
+          obj8 = { title: "diversity" };
         }
         tmpResult6 = ContentInventoryTypes;
       }

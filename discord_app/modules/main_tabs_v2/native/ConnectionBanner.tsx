@@ -1,6 +1,6 @@
-// === Module 19312: ConnectionBanner ===
+// === Module 19326: ConnectionBanner ===
 
-// Module 19312 (ConnectionBanner)
+// Module 19326 (ConnectionBanner)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import util from "util" /* 1114 */;
@@ -12,11 +12,11 @@ import Text_Text from "Text/Text" /* 5926 */;
 import spring_spring from "spring/spring" /* 5937 */;
 import LinearGradientDefault from "LinearGradient" /* 5953 */;
 import _modDef7091 from "module_7091" /* 7091 */;
-import ConnectionUnknownIcon from "ConnectionUnknownIcon" /* 19313 */;
-import ConnectionFineIcon from "ConnectionFineIcon" /* 19315 */;
+import ConnectionUnknownIcon from "ConnectionUnknownIcon" /* 19327 */;
+import ConnectionFineIcon from "ConnectionFineIcon" /* 19329 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ConnectivityIndicatorStateStore from "ConnectivityIndicatorStateStore" /* 12330 */;
+import ConnectivityIndicatorStateStore from "ConnectivityIndicatorStateStore" /* 12341 */;
 
 require = fn;
 function ConnectionBannerIcon(state) {
@@ -225,8 +225,8 @@ function ConnectionBannerInner() {
 }
 get_ActivityIndicator = fn(17);
 ({ ActivityIndicator: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
-const constants = fn(12330).ConnectivityIndicatorState;
-const YouBarConstants = fn(12327);
+const constants = fn(12341).ConnectivityIndicatorState;
+const YouBarConstants = fn(12338);
 const CONNECTION_BANNER_HEIGHT = YouBarConstants.CONNECTION_BANNER_HEIGHT;
 const YOU_BAR_SPRING_CONFIG = YouBarConstants.YOU_BAR_SPRING_CONFIG;
 const AnalyticEvents = fn(1071).AnalyticEvents;
@@ -255,10 +255,10 @@ const size = fn(2);
 let result = size.fileFinishedImporting("modules/main_tabs_v2/native/ConnectionBanner.tsx");
 
 export default function ConnectionBanner() {
-  const config = stateFromStores(12331).useConfig({ location: "ConnectionBanner" });
+  const config = stateFromStores(12342).useConfig({ location: "ConnectionBanner" });
   const hidden = config.hidden;
   stateFromStores = undefined;
-  let obj = stateFromStores(12331);
+  let obj = stateFromStores(12342);
   items = [ConnectivityIndicatorStateStore];
   stateFromStores = hidden(504).useStateFromStores(items, () => state.getState());
   dependencyMap = noop.useRef(null);

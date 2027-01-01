@@ -1,6 +1,6 @@
-// === Module 11399: createConjureProject ===
+// === Module 11403: createConjureProject ===
 
-// Module 11399 (createConjureProject)
+// Module 11403 (createConjureProject)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 const require = fn;
@@ -84,7 +84,7 @@ let closure_5 = async function _createConjureProject(arg0) {
     }
   }
 };
-const ConjureConnectionStore = fn(8052);
+const ConjureConnectionStore = fn(8053);
 ({ ensureConnection: c3, stageModelSettings: closure_4 } = ConjureConnectionStore);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/create/createConjureProject.tsx");

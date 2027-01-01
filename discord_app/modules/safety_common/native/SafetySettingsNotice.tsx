@@ -1,14 +1,14 @@
-// === Module 17332: SafetySettingsNotice ===
+// === Module 17346: SafetySettingsNotice ===
 
-// Module 17332 (SafetySettingsNotice)
+// Module 17346 (SafetySettingsNotice)
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5926 */;
-import SafetySettingsUtils from "SafetySettingsUtils" /* 17333 */;
+import SafetySettingsUtils from "SafetySettingsUtils" /* 17347 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
-let closure_4 = fn(8184).SafetySettingsNoticeAction;
+let closure_4 = fn(8185).SafetySettingsNoticeAction;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
 const createStyles = fn(5398);

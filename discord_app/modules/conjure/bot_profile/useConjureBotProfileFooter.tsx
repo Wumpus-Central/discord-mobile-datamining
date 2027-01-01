@@ -1,9 +1,9 @@
-// === Module 16361: useConjureBotProfileFooter ===
+// === Module 16375: useConjureBotProfileFooter ===
 
-// Module 16361 (useConjureBotProfileFooter)
-import ConjureMobileExperiment from "ConjureMobileExperiment" /* 9925 */;
-import useCanShowConjureContextualEntryPointDefault from "useCanShowConjureContextualEntryPoint" /* 11356 */;
-import useConjureAppCreatorDefault from "useConjureAppCreator" /* 14486 */;
+// Module 16375 (useConjureBotProfileFooter)
+import ConjureMobileExperiment from "ConjureMobileExperiment" /* 9927 */;
+import useCanShowConjureContextualEntryPointDefault from "useCanShowConjureContextualEntryPoint" /* 11360 */;
+import useConjureAppCreatorDefault from "useConjureAppCreator" /* 14499 */;
 import size from "module_2" /* 2 */;
 
 const ConjureBotProfileFooter = "ConjureBotProfileFooter";

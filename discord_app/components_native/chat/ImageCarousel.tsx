@@ -1,6 +1,6 @@
-// === Module 11402: ImageCarousel ===
+// === Module 11423: ImageCarousel ===
 
-// Module 11402 (ImageCarousel)
+// Module 11423 (ImageCarousel)
 import _modDef38 from "module_38" /* 38 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
@@ -15,16 +15,16 @@ import UploadPlatform from "UploadPlatform" /* 6736 */;
 import Pressables from "Pressables" /* 7032 */;
 import EyeIcon from "EyeIcon" /* 7152 */;
 import _modDef7487 from "module_7487" /* 7487 */;
-import PlayIcon from "PlayIcon" /* 8140 */;
-import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 10183 */;
-import VisualEffectViewThemedDefault from "VisualEffectViewThemed" /* 10974 */;
-import showUploadPreviewActionSheetDefault from "showUploadPreviewActionSheet" /* 11403 */;
-import trackMediaDraftActionsOpened from "trackMediaDraftActionsOpened" /* 11408 */;
-import MediaKeyboardUtils from "MediaKeyboardUtils" /* 11409 */;
-import _modDef11462 from "module_11462" /* 11462 */;
-import AttachmentPreviewDefault from "AttachmentPreview" /* 11463 */;
+import PlayIcon from "PlayIcon" /* 8141 */;
+import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 10185 */;
+import VisualEffectViewThemedDefault from "VisualEffectViewThemed" /* 10976 */;
+import showUploadPreviewActionSheetDefault from "showUploadPreviewActionSheet" /* 11424 */;
+import trackMediaDraftActionsOpened from "trackMediaDraftActionsOpened" /* 11429 */;
+import MediaKeyboardUtils from "MediaKeyboardUtils" /* 11430 */;
+import _modDef11471 from "module_11471" /* 11471 */;
+import AttachmentPreviewDefault from "AttachmentPreview" /* 11472 */;
 import noop from "module_19" /* 19 */;
-import UploadAttachmentStore from "UploadAttachmentStore" /* 8456 */;
+import UploadAttachmentStore from "UploadAttachmentStore" /* 8457 */;
 
 require = fn;
 function useTileEntranceAnimatedStyle(itemKey) {
@@ -408,8 +408,8 @@ class ImageCarouselRow {
 }
 get_ActivityIndicator = fn(17);
 ({ View: closure_4, StyleSheet, ScrollView: hasOwnProperty } = get_ActivityIndicator);
-const DraftType = fn(8449).DraftType;
-const ImageCarouselConstants = fn(11401);
+const DraftType = fn(8450).DraftType;
+const ImageCarouselConstants = fn(11422);
 const IMAGE_CAROUSEL_EXPERIMENT_TILE_MARGIN = ImageCarouselConstants.IMAGE_CAROUSEL_EXPERIMENT_TILE_MARGIN;
 const IMAGE_CAROUSEL_TILE_CLOSE_BUTTON_PADDING = ImageCarouselConstants.IMAGE_CAROUSEL_TILE_CLOSE_BUTTON_PADDING;
 let closure_10 = ImageCarouselConstants.IMAGE_CAROUSEL_TILE_HEIGHT;

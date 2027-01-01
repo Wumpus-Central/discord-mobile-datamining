@@ -1,6 +1,6 @@
-// === Module 11726: PortalKeyboardFooterIOS ===
+// === Module 11737: PortalKeyboardFooterIOS ===
 
-// Module 11726 (PortalKeyboardFooterIOS)
+// Module 11737 (PortalKeyboardFooterIOS)
 import nativeDefault from "native" /* 575 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1503 */;

@@ -1,14 +1,14 @@
-// === Module 11343: conjureCopyPlan ===
+// === Module 11346: conjureCopyPlan ===
 
-// Module 11343 (conjureCopyPlan)
+// Module 11346 (conjureCopyPlan)
 import util from "util" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
-import ConjureConnectionStore from "ConjureConnectionStore" /* 8052 */;
-import ConjureRemix from "ConjureRemix" /* 11022 */;
-import useIsConjureProjectLive from "useIsConjureProjectLive" /* 11073 */;
-import conjureMoveSettling from "conjureMoveSettling" /* 11342 */;
-import conjureUserMessageLimit from "conjureUserMessageLimit" /* 11344 */;
-import startConjureScopeMigration from "startConjureScopeMigration" /* 11345 */;
+import ConjureConnectionStore from "ConjureConnectionStore" /* 8053 */;
+import ConjureRemix from "ConjureRemix" /* 11024 */;
+import useIsConjureProjectLive from "useIsConjureProjectLive" /* 11075 */;
+import conjureMoveSettling from "conjureMoveSettling" /* 11344 */;
+import conjureUserMessageLimit from "conjureUserMessageLimit" /* 11347 */;
+import startConjureScopeMigration from "startConjureScopeMigration" /* 11348 */;
 import size from "module_2" /* 2 */;
 
 const sendUserMessage = ConjureConnectionStore.sendUserMessage;

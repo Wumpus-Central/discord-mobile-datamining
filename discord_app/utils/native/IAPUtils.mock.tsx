@@ -1,7 +1,7 @@
-// === Module 10484: iapProducts ===
+// === Module 10486: iapProducts ===
 
-// Module 10484 (iapProducts)
-import billing_iapProducts from "billing/iapProducts" /* 10485 */;
+// Module 10486 (iapProducts)
+import billing_iapProducts from "billing/iapProducts" /* 10487 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("utils/native/IAPUtils.mock.tsx");

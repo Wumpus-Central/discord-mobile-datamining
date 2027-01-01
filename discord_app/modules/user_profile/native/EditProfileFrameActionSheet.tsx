@@ -1,16 +1,16 @@
-// === Module 17307: EditProfileFrameActionSheet ===
+// === Module 17321: EditProfileFrameActionSheet ===
 
-// Module 17307 (EditProfileFrameActionSheet)
+// Module 17321 (EditProfileFrameActionSheet)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7862 */;
-import UserProfileSettingsActionCreators from "UserProfileSettingsActionCreators" /* 8902 */;
-import useShopProductItems from "useShopProductItems" /* 8906 */;
-import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8995 */;
-import EditProfileFrameSection from "EditProfileFrameSection" /* 17309 */;
+import UserProfileSettingsActionCreators from "UserProfileSettingsActionCreators" /* 8903 */;
+import useShopProductItems from "useShopProductItems" /* 8907 */;
+import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8996 */;
+import EditProfileFrameSection from "EditProfileFrameSection" /* 17323 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 8538 */;
+import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 8539 */;
 
 const require = globalThis.__r;
 
@@ -106,7 +106,7 @@ function ProfileFrameSectionPreview(arg0) {
   let purchase;
   ({ previewSkuId, user, guildId } = arg0);
   const tmp = closure_12();
-  const tmp2 = purchase(8919)(previewSkuId);
+  const tmp2 = purchase(8920)(previewSkuId);
   const product = tmp2.product;
   c0 = product;
   purchase = tmp2.purchase;
@@ -130,7 +130,7 @@ function ProfileFrameSectionPreview(arg0) {
     }
     return tmp3;
   }, items);
-  const items1 = [closure_9(purchase(10665), { user, guildId, profileFrame: memo, maxWidth: 280 }), ];
+  const items1 = [closure_9(purchase(10667), { user, guildId, profileFrame: memo, maxWidth: 280 }), ];
   const obj2 = { style: tmp.previewGradient, start: { x: 0, y: 0.6 }, end: { x: 0, y: 1 }, colors: null };
   const items2 = ["" + tmp.previewGradient.color + "00", tmp.previewGradient.color];
   obj2.colors = items2;
@@ -140,7 +140,7 @@ function ProfileFrameSectionPreview(arg0) {
 }
 get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, StyleSheet } = get_ActivityIndicator);
-const isProfileFrameRecord = fn(8529).isProfileFrameRecord;
+const isProfileFrameRecord = fn(8530).isProfileFrameRecord;
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10, Fragment: closure_11 } = jsxProd);

@@ -1,6 +1,6 @@
-// === Module 10052: QuestRewardExpirationMode ===
+// === Module 10054: QuestRewardExpirationMode ===
 
-// Module 10052 (QuestRewardExpirationMode)
+// Module 10054 (QuestRewardExpirationMode)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/QuestRewardExpirationMode.tsx");

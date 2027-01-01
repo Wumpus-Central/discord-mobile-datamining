@@ -1,13 +1,13 @@
-// === Module 11156: useConjureAppLauncherSetting ===
+// === Module 11158: useConjureAppLauncherSetting ===
 
-// Module 11156 (useConjureAppLauncherSetting)
-import conjureViewPlacement from "conjureViewPlacement" /* 11159 */;
-import ConjureViewsActionCreators from "ConjureViewsActionCreators" /* 11161 */;
+// Module 11158 (useConjureAppLauncherSetting)
+import conjureViewPlacement from "conjureViewPlacement" /* 11161 */;
+import ConjureViewsActionCreators from "ConjureViewsActionCreators" /* 11163 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 8005 */;
-import ConjurePendingViewPlacementStore from "ConjurePendingViewPlacementStore" /* 11157 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 8006 */;
+import ConjurePendingViewPlacementStore from "ConjurePendingViewPlacementStore" /* 11159 */;
 
 const require = globalThis.__r;
 

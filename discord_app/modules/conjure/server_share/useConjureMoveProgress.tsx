@@ -1,9 +1,9 @@
-// === Module 19656: useConjureMoveProgress ===
+// === Module 19662: useConjureMoveProgress ===
 
-// Module 19656 (useConjureMoveProgress)
+// Module 19662 (useConjureMoveProgress)
 import util from "util" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
-import ConjureProgressSteps from "ConjureProgressSteps" /* 11349 */;
+import ConjureProgressSteps from "ConjureProgressSteps" /* 11352 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;

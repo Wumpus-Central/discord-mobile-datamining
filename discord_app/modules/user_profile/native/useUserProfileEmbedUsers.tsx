@@ -1,14 +1,14 @@
-// === Module 12536: useUserProfileEmbedUsers ===
+// === Module 12547: useUserProfileEmbedUsers ===
 
-// Module 12536 (useUserProfileEmbedUsers)
-import NativeChatCapabilities from "NativeChatCapabilities" /* 8858 */;
-import UserProfileEmbedUsers from "UserProfileEmbedUsers" /* 12537 */;
-import UserProfileEmbedFrameFetchesDefault from "UserProfileEmbedFrameFetches" /* 12546 */;
+// Module 12547 (useUserProfileEmbedUsers)
+import NativeChatCapabilities from "NativeChatCapabilities" /* 8859 */;
+import UserProfileEmbedUsers from "UserProfileEmbedUsers" /* 12548 */;
+import UserProfileEmbedFrameFetchesDefault from "UserProfileEmbedFrameFetches" /* 12557 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
-import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8522 */;
-import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 8538 */;
-import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8816 */;
+import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8523 */;
+import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 8539 */;
+import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8817 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
@@ -16,7 +16,7 @@ import RelationshipStore from "RelationshipStore" /* 5340 */;
 import SortedGuildStore from "SortedGuildStore" /* 6263 */;
 import StreamerModeStore from "StreamerModeStore" /* 5600 */;
 import UserStore from "UserStore" /* 1392 */;
-import UserProfileStore from "UserProfileStore" /* 8041 */;
+import UserProfileStore from "UserProfileStore" /* 8042 */;
 
 const require = globalThis.__r;
 

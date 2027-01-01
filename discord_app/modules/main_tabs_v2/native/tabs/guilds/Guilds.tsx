@@ -1,18 +1,18 @@
-// === Module 18855: guilds/Guilds ===
+// === Module 18869: guilds/Guilds ===
 
-// Module 18855 (guilds/Guilds)
+// Module 18869 (guilds/Guilds)
 import TTITrackerDefault from "TTITracker" /* 9 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1109 */;
 import NavigationRouteUtils from "NavigationRouteUtils" /* 5543 */;
 import RootNavigationRef from "RootNavigationRef" /* 5544 */;
-import HomeDrawerExperiment from "HomeDrawerExperiment" /* 16605 */;
+import HomeDrawerExperiment from "HomeDrawerExperiment" /* 16619 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import GatewayConnectionStore from "GatewayConnectionStore" /* 5981 */;
 
 require = fn;
-const YouBarNavigatorScreens = fn(10635).YouBarNavigatorScreens;
+const YouBarNavigatorScreens = fn(10637).YouBarNavigatorScreens;
 const ComponentActions = fn(1071).ComponentActions;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
@@ -21,11 +21,11 @@ const size = fn(2);
 const result = size.fileFinishedImporting("modules/main_tabs_v2/native/tabs/guilds/Guilds.tsx");
 
 export default noop.memo(function GuildsOnly() {
-  const trackTabPerformance = enabled(18856).useTrackTabPerformance(YouBarNavigatorScreens.GUILDS);
-  let obj = enabled(18856);
+  const trackTabPerformance = enabled(18870).useTrackTabPerformance(YouBarNavigatorScreens.GUILDS);
+  let obj = enabled(18870);
   const tmp5 = isChatBesideChannelList(5539)();
-  const isEligibleForQuests = enabled(9922).getIsEligibleForQuests();
-  const GuildsRenderExperiment = enabled(18857).GuildsRenderExperiment;
+  const isEligibleForQuests = enabled(9924).getIsEligibleForQuests();
+  const GuildsRenderExperiment = enabled(18871).GuildsRenderExperiment;
   enabled = GuildsRenderExperiment.useConfig({ location: "GuildsOnly" }).enabled;
   isChatBesideChannelList = undefined;
   dependencyMap = undefined;
@@ -105,16 +105,16 @@ export default noop.memo(function GuildsOnly() {
   }
   if (!enabled) {
     const obj3 = { gradient: tmp5, children: null };
-    const items1 = [closure_8(tmp4(18858), {}), closure_8(tmp4(19273), {}), closure_8(tmp4(19317), {}), closure_8(tmp4(19325), { placement: "channel-list" }), closure_8(tmp4(12283), { placement: "channel-list" }), , ];
+    const items1 = [closure_8(tmp4(18872), {}), closure_8(tmp4(19287), {}), closure_8(tmp4(19331), {}), closure_8(tmp4(19339), { placement: "channel-list" }), closure_8(tmp4(12294), { placement: "channel-list" }), , ];
     let tmp10Result = isEligibleForQuests;
     if (isEligibleForQuests) {
-      tmp10Result = closure_8(tmp4(17883), {});
+      tmp10Result = closure_8(tmp4(17897), {});
     }
     const obj4 = { children: null };
     items1[5] = tmp10Result;
-    items1[6] = closure_8(tmp(18840).BackgroundChatHost, {});
+    items1[6] = closure_8(tmp(18854).BackgroundChatHost, {});
     obj4.children = items1;
-    obj3.children = closure_9(tmp(12337).QuestDockExternalCoordinationContextProvider, obj4);
+    obj3.children = closure_9(tmp(12348).QuestDockExternalCoordinationContextProvider, obj4);
     let tmp10Result2 = closure_8(tmp(5431).ThemeContextProvider, obj3);
   } else {
     tmp10Result2 = null;

@@ -1,9 +1,9 @@
-// === Module 11181: TagGraphic ===
+// === Module 11183: TagGraphic ===
 
-// Module 11181 (TagGraphic)
+// Module 11183 (TagGraphic)
 import nativeDefault from "native" /* 575 */;
 import FastImageDefault from "FastImage" /* 6122 */;
-import TagGroupTypes from "TagGroupTypes" /* 11178 */;
+import TagGroupTypes from "TagGroupTypes" /* 11180 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

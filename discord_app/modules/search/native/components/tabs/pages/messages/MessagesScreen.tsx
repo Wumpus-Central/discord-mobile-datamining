@@ -1,15 +1,15 @@
-// === Module 20114: MessagesScreen ===
+// === Module 20120: MessagesScreen ===
 
-// Module 20114 (MessagesScreen)
-import SearchSessionAnalyticsManagerDefault from "SearchSessionAnalyticsManager" /* 12626 */;
-import SmartSearchAnalyticsManagerDefault from "SmartSearchAnalyticsManager" /* 12633 */;
-import MessageSearchResultParserDefault from "MessageSearchResultParser" /* 20073 */;
-import BaseMessagesScreen from "BaseMessagesScreen" /* 20099 */;
+// Module 20120 (MessagesScreen)
+import SearchSessionAnalyticsManagerDefault from "SearchSessionAnalyticsManager" /* 12637 */;
+import SmartSearchAnalyticsManagerDefault from "SmartSearchAnalyticsManager" /* 12644 */;
+import MessageSearchResultParserDefault from "MessageSearchResultParser" /* 20079 */;
+import BaseMessagesScreen from "BaseMessagesScreen" /* 20105 */;
 import noop from "module_19" /* 19 */;
-import SearchQueryStore from "SearchQueryStore" /* 12618 */;
+import SearchQueryStore from "SearchQueryStore" /* 12629 */;
 
 require = fn;
-const SearchConstants = fn(9305);
+const SearchConstants = fn(9307);
 ({ SearchTabs: hasOwnProperty, SEARCH_FILTERS_BY_TAB: closure_6, SearchFilter: metroImportDefault, SEARCH_PINNED_MESSAGES_LINE_CLAMP: closure_8, SEARCH_MESSAGES_DEFAULT_LINE_CLAMP: closure_9, MESSAGE_PLACEHOLDER_ITEM_SIZE: closure_10, SearchListItemTypes: closure_11 } = SearchConstants);
 const jsx = fn(21).jsx;
 const size = fn(2);
@@ -29,7 +29,7 @@ export default noop.memo(function MessagesScreen(searchContext) {
   const effect = searchMessages.useEffect(() => {
     if (tab === constants.MESSAGES) {
       SmartSearchAnalyticsManagerDefault.setIsTabActive(isFocused, SearchSessionAnalyticsManagerDefault);
-      return () => tab(12633).setIsTabActive(false, tab(12626));
+      return () => tab(12644).setIsTabActive(false, tab(12637));
     }
   }, items);
   searchMessages = searchContext(isFocused[6]).useSearchMessages(searchContext, tab);

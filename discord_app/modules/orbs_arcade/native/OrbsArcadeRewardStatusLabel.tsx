@@ -1,11 +1,11 @@
-// === Module 17785: OrbsArcadeRewardStatusLabel ===
+// === Module 17799: OrbsArcadeRewardStatusLabel ===
 
-// Module 17785 (OrbsArcadeRewardStatusLabel)
+// Module 17799 (OrbsArcadeRewardStatusLabel)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import LockIcon from "LockIcon" /* 6986 */;
-import OrbsArcadeTypes from "OrbsArcadeTypes" /* 17769 */;
+import OrbsArcadeTypes from "OrbsArcadeTypes" /* 17783 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

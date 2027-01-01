@@ -1,7 +1,7 @@
-// === Module 12426: useShouldShowInitialSafetyToolsButtonTooltip ===
+// === Module 12437: useShouldShowInitialSafetyToolsButtonTooltip ===
 
-// Module 12426 (useShouldShowInitialSafetyToolsButtonTooltip)
-import ChannelSafetyWarningsStore from "ChannelSafetyWarningsStore" /* 10881 */;
+// Module 12437 (useShouldShowInitialSafetyToolsButtonTooltip)
+import ChannelSafetyWarningsStore from "ChannelSafetyWarningsStore" /* 10883 */;
 
 const require = globalThis.__r;
 

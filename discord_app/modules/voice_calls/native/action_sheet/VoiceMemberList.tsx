@@ -1,16 +1,16 @@
-// === Module 15262: VoiceMemberList ===
+// === Module 15276: VoiceMemberList ===
 
-// Module 15262 (VoiceMemberList)
+// Module 15276 (VoiceMemberList)
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5978 */;
 import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7835 */;
-import Form from "Form" /* 8420 */;
-import GuildEventVoiceBannerDefault from "GuildEventVoiceBanner" /* 9337 */;
-import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10925 */;
-import _modDef11551 from "module_11551" /* 11551 */;
-import openGroupDMAddMembersDefault from "openGroupDMAddMembers" /* 12852 */;
-import VoiceMemberUser from "VoiceMemberUser" /* 15264 */;
+import Form from "Form" /* 8421 */;
+import GuildEventVoiceBannerDefault from "GuildEventVoiceBanner" /* 9339 */;
+import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10927 */;
+import _modDef11562 from "module_11562" /* 11562 */;
+import openGroupDMAddMembersDefault from "openGroupDMAddMembers" /* 12863 */;
+import VoiceMemberUser from "VoiceMemberUser" /* 15278 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
@@ -58,7 +58,7 @@ function extractKey(id) {
 function VoiceSectionRow(arg0) {
   ({ item, isActionSheet } = arg0);
   ({ channelId, onPressUser } = arg0);
-  importDefault = isActionSheet(11778).useAnalyticsContext();
+  importDefault = isActionSheet(11789).useAnalyticsContext();
   const analyticsLocations = useAnalyticsLocationsDefault().analyticsLocations;
   if (tmp3) {
     dependencyMap = async function _onItemPress(arg0) {
@@ -141,15 +141,15 @@ function VoiceSectionRow(arg0) {
         },
       isActionSheet
     };
-    return closure_21(tmp2(15263), obj2);
+    return closure_21(tmp2(15277), obj2);
   } else {
     let obj3 = {};
     const merged = Object.assign(item);
     obj3.onPress = onPressUser;
     obj3.isActionSheet = isActionSheet;
-    return closure_21(tmp2(15264), obj3);
+    return closure_21(tmp2(15278), obj3);
   }
-  let obj = isActionSheet(11778);
+  let obj = isActionSheet(11789);
   tmp3 = undefined !== item.url && undefined !== item.applicationId;
 }
 get_ActivityIndicator = fn(17);
@@ -180,9 +180,9 @@ let closure_26 = noop.memo(function Footer(channel) {
       const obj3 = { accessibilityLabel: null, accessibilityHidden: true, source: null, size: null };
       const intl = tmp4(1114).intl;
       obj3.accessibilityLabel = intl.string(tmp4(1114).t["6Qgrev"]);
-      obj3.source = _modDef11551;
-      obj3.size = tmp4(14685).CircularIconButton.Sizes.MEDIUM_32;
-      obj2.leading = closure_21(tmp4(14685).CircularIconButton, obj3);
+      obj3.source = _modDef11562;
+      obj3.size = tmp4(14698).CircularIconButton.Sizes.MEDIUM_32;
+      obj2.leading = closure_21(tmp4(14698).CircularIconButton, obj3);
       const intl2 = tmp4(1114).intl;
       obj2.label = intl2.string(tmp4(1114).t["6Qgrev"]);
       obj2.onPress = function onPress() {
@@ -193,7 +193,7 @@ let closure_26 = noop.memo(function Footer(channel) {
           const result = instant_invite_InstantInviteUtils.showInstantInviteActionSheet(channel, obj2);
         }
       };
-      items[1] = closure_21(tmp4(8420).FormRow, obj2);
+      items[1] = closure_21(tmp4(8421).FormRow, obj2);
       obj.children = items;
       tmp7 = closure_22(noop.Fragment, obj);
     }
@@ -364,7 +364,7 @@ export default function VoiceMemberList(channel) {
               return sum;
             } else {
               if (tmp) {
-                tmp4 = tmp4(15263);
+                tmp4 = tmp4(15277);
                 calculateActivityRowHeight = tmp4.calculateActivityRowHeight;
                 let result = calculateActivityRowHeight(closure_4);
               } else {

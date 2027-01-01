@@ -1,7 +1,7 @@
-// === Module 20458: LaunchPadNotificationCenter ===
+// === Module 20464: LaunchPadNotificationCenter ===
 
-// Module 20458 (LaunchPadNotificationCenter)
-import notifications_NotificationsDefault from "notifications/Notifications" /* 19414 */;
+// Module 20464 (LaunchPadNotificationCenter)
+import notifications_NotificationsDefault from "notifications/Notifications" /* 19428 */;
 import noop from "module_19" /* 19 */;
 
 const jsx = fn(21).jsx;

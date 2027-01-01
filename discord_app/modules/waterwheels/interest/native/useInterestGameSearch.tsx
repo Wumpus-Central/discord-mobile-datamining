@@ -1,6 +1,6 @@
-// === Module 15930: useInterestGameSearch ===
+// === Module 15944: useInterestGameSearch ===
 
-// Module 15930 (useInterestGameSearch)
+// Module 15944 (useInterestGameSearch)
 import GameAutocompleteUtils from "GameAutocompleteUtils" /* 7000 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
@@ -9,7 +9,7 @@ import GameAutocompleteStore from "GameAutocompleteStore" /* 6999 */;
 
 require = fn;
 let closure_6 = [];
-const DEFAULT = fn(9234).GameSearchFilterGroup.DEFAULT;
+const DEFAULT = fn(9235).GameSearchFilterGroup.DEFAULT;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/waterwheels/interest/native/useInterestGameSearch.tsx");
 

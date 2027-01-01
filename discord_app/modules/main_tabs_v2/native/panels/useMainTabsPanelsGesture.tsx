@@ -1,6 +1,6 @@
-// === Module 18841: useMainTabsPanelsGesture ===
+// === Module 18855: useMainTabsPanelsGesture ===
 
-// Module 18841 (useMainTabsPanelsGesture)
+// Module 18855 (useMainTabsPanelsGesture)
 import PlatformUtils2 from "PlatformUtils" /* 1383 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1503 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
@@ -8,17 +8,17 @@ import _mod1715 from "module_1715" /* 1715 */;
 import timing_timing from "timing/timing" /* 5952 */;
 import timingPresets from "timingPresets" /* 6862 */;
 import LegacyBaseButton from "LegacyBaseButton" /* 7190 */;
-import useLaunchPadTypeDefault from "useLaunchPadType" /* 12525 */;
+import useLaunchPadTypeDefault from "useLaunchPadType" /* 12536 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
 
-const LaunchPadGestureRefContextDefault = tmp(18843);
+const LaunchPadGestureRefContextDefault = tmp(18857);
 require = fn;
-const LaunchPadTypes = fn(12524).LaunchPadTypes;
+const LaunchPadTypes = fn(12535).LaunchPadTypes;
 let PlatformUtils = fn(1383);
 PlatformUtils = PlatformUtils.isAndroid();
-const PanelsConfig = fn(18842);
+const PanelsConfig = fn(18856);
 let closure_6 = PlatformUtils ? PanelsConfig.ANDROID_PANELS_ANIMATION_CONFIG : PanelsConfig.DEFAULT_PANELS_ANIMATION_CONFIG;
 let closure_7 = { code: "(function useMainTabsPanelsGestureTsx1(width){let[isDragging,translateX,IS_ANDROID,withTiming,timingInstant,isFoldChange,timingStandard]=this.__closure;if(isDragging.get())return;if(translateX.get()===0)return;if(IS_ANDROID){translateX.set(withTiming(width,timingInstant,'animate-always'));}else{translateX.set(isFoldChange?withTiming(width,timingStandard,'respect-motion-settings'):width);}})" };
 let closure_8 = { code: "(function handleAnimationFinish_useMainTabsPanelsGestureTsx2(finished){let[onVisibilityChange,scheduleOnRN,show]=this.__closure;if(!finished)return;if(onVisibilityChange!=null){scheduleOnRN(onVisibilityChange,show);}})" };

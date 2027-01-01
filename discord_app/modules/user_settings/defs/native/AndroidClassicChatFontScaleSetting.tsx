@@ -1,12 +1,12 @@
-// === Module 18047: AndroidClassicChatFontScaleSetting ===
+// === Module 18061: AndroidClassicChatFontScaleSetting ===
 
-// Module 18047 (AndroidClassicChatFontScaleSetting)
+// Module 18061 (AndroidClassicChatFontScaleSetting)
 import util from "util" /* 1114 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import _mod5314 from "module_5314" /* 5314 */;
-import SettingsConstants from "SettingsConstants" /* 8658 */;
-import FontScaleStore from "FontScaleStore" /* 17991 */;
-import SettingBuilders from "SettingBuilders" /* 12528 */;
+import SettingsConstants from "SettingsConstants" /* 8659 */;
+import FontScaleStore from "FontScaleStore" /* 18005 */;
+import SettingBuilders from "SettingBuilders" /* 12539 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

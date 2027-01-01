@@ -1,9 +1,9 @@
-// === Module 19978: CloudDownloadIcon ===
+// === Module 19984: CloudDownloadIcon ===
 
-// Module 19978 (CloudDownloadIcon)
+// Module 19984 (CloudDownloadIcon)
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage from "BaseIconImage" /* 6121 */;
-import _mod19979 from "module_19979" /* 19979 */;
+import _mod19985 from "module_19985" /* 19985 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function CloudDownloadIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod19979, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod19985, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

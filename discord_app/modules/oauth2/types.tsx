@@ -1,6 +1,6 @@
-// === Module 8083: types ===
+// === Module 8084: types ===
 
-// Module 8083 (types)
+// Module 8084 (types)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/oauth2/types.tsx");

@@ -1,6 +1,6 @@
-// === Module 9840: theme_aware_asset ===
+// === Module 9842: theme_aware_asset ===
 
-// Module 9840 (theme_aware_asset)
+// Module 9842 (theme_aware_asset)
 import _mod1199 from "module_1199" /* 1199 */;
 import _slicedToArray from "module_32" /* 32 */;
 

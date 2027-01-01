@@ -1,11 +1,11 @@
-// === Module 11098: conjurePublishAction ===
+// === Module 11100: conjurePublishAction ===
 
-// Module 11098 (conjurePublishAction)
+// Module 11100 (conjurePublishAction)
 import util from "util" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
-import conjureBotPermissions from "conjureBotPermissions" /* 7992 */;
-import ConjurePublishTypes from "ConjurePublishTypes" /* 11059 */;
-import conjurePreviewModes from "conjurePreviewModes" /* 11099 */;
+import conjureBotPermissions from "conjureBotPermissions" /* 7993 */;
+import ConjurePublishTypes from "ConjurePublishTypes" /* 11061 */;
+import conjurePreviewModes from "conjurePreviewModes" /* 11101 */;
 import size from "module_2" /* 2 */;
 
 function resolveConjurePublishAction(input) {

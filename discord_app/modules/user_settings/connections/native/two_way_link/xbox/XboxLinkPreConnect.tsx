@@ -1,11 +1,11 @@
-// === Module 8104: XboxLinkPreConnect ===
+// === Module 8105: XboxLinkPreConnect ===
 
-// Module 8104 (XboxLinkPreConnect)
-import _modDef8105 from "module_8105" /* 8105 */;
+// Module 8105 (XboxLinkPreConnect)
+import _modDef8106 from "module_8106" /* 8106 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;
-const XboxLinkModalScenes = fn(8092).XboxLinkModalScenes;
+const XboxLinkModalScenes = fn(8093).XboxLinkModalScenes;
 const PlatformTypes = fn(1071).PlatformTypes;
 const jsx = fn(21).jsx;
 const createStyles = fn(5398);
@@ -25,12 +25,12 @@ export default function XboxLinkPreConnect(autoStart) {
   const callback1 = noop.useCallback(() => {
     navigation.push(XboxLinkModalScenes.ERROR);
   }, items1);
-  const memo = noop.useMemo(() => ({ uri: _modDef8105 }), []);
+  const memo = noop.useMemo(() => ({ uri: _modDef8106 }), []);
   const obj2 = { platformType: PlatformTypes.XBOX, onError: callback1, onNext: callback, img: memo, imgStyle: tmp.image, title: null, body: null, autoStart: null };
   const intl = navigation(1114).intl;
   obj2.title = intl.string(navigation(1114).t["e/z3na"]);
   const intl2 = navigation(1114).intl;
   obj2.body = intl2.string(navigation(1114).t["7tXu0i"]);
   obj2.autoStart = autoStart.autoStart;
-  return jsx(navigation(8106).TwoWayLinkPreConnect, { platformType: PlatformTypes.XBOX, onError: callback1, onNext: callback, img: memo, imgStyle: tmp.image, title: null, body: null, autoStart: null });
+  return jsx(navigation(8107).TwoWayLinkPreConnect, { platformType: PlatformTypes.XBOX, onError: callback1, onNext: callback, img: memo, imgStyle: tmp.image, title: null, body: null, autoStart: null });
 };

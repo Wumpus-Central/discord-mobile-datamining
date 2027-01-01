@@ -1,12 +1,12 @@
-// === Module 12993: useGameOrganizationCharacterModeName ===
+// === Module 13004: useGameOrganizationCharacterModeName ===
 
-// Module 12993 (useGameOrganizationCharacterModeName)
-import GameOrganizationApplicationConfigStore from "GameOrganizationApplicationConfigStore" /* 12152 */;
+// Module 13004 (useGameOrganizationCharacterModeName)
+import GameOrganizationApplicationConfigStore from "GameOrganizationApplicationConfigStore" /* 12163 */;
 
 const require = globalThis.__r;
 
 const require = fn;
-let closure_3 = fn(12149).GameOrganizationCharacterMode;
+let closure_3 = fn(12160).GameOrganizationCharacterMode;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/game_organizations/useGameOrganizationCharacterModeName.tsx");
 

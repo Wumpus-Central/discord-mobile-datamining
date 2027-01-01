@@ -1,6 +1,6 @@
-// === Module 15049: isKnownNitroPremiumSound ===
+// === Module 15062: isKnownNitroPremiumSound ===
 
-// Module 15049 (isKnownNitroPremiumSound)
+// Module 15062 (isKnownNitroPremiumSound)
 import NitroPremiumSoundUtils from "NitroPremiumSoundUtils" /* 6914 */;
 import SoundboardStore from "SoundboardStore" /* 5594 */;
 

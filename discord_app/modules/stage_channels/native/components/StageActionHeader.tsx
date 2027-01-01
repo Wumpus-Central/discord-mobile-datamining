@@ -1,6 +1,6 @@
-// === Module 15109: StageActionHeader ===
+// === Module 15122: StageActionHeader ===
 
-// Module 15109 (StageActionHeader)
+// Module 15122 (StageActionHeader)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
@@ -16,26 +16,26 @@ import useChannelNameDefault from "useChannelName" /* 6023 */;
 import StageChannelParticipants from "StageChannelParticipants" /* 6250 */;
 import StageChannelParticipantStoreHooks from "StageChannelParticipantStoreHooks" /* 6256 */;
 import NavigatorConstants from "NavigatorConstants" /* 7109 */;
-import StageChannelActionCreatorExtras from "StageChannelActionCreatorExtras" /* 8178 */;
-import _modDef8417 from "module_8417" /* 8417 */;
-import _modDef8439 from "module_8439" /* 8439 */;
-import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 9324 */;
-import StatusBarDefault from "StatusBar" /* 10135 */;
-import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10925 */;
-import StageMusicActionCreators from "StageMusicActionCreators" /* 14987 */;
-import ChannelCallNavigatorIconDefault from "ChannelCallNavigatorIcon" /* 15005 */;
-import _modDef15110 from "module_15110" /* 15110 */;
-import _modDef15111 from "module_15111" /* 15111 */;
-import _modDef15112 from "module_15112" /* 15112 */;
-import useMyCurrentStageChannelRoleDefault from "useMyCurrentStageChannelRole" /* 15113 */;
-import ChannelCallHeaderButtons from "ChannelCallHeaderButtons" /* 15114 */;
+import StageChannelActionCreatorExtras from "StageChannelActionCreatorExtras" /* 8179 */;
+import _modDef8418 from "module_8418" /* 8418 */;
+import _modDef8440 from "module_8440" /* 8440 */;
+import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 9326 */;
+import StatusBarDefault from "StatusBar" /* 10137 */;
+import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10927 */;
+import StageMusicActionCreators from "StageMusicActionCreators" /* 15000 */;
+import ChannelCallNavigatorIconDefault from "ChannelCallNavigatorIcon" /* 15018 */;
+import _modDef15123 from "module_15123" /* 15123 */;
+import _modDef15124 from "module_15124" /* 15124 */;
+import _modDef15125 from "module_15125" /* 15125 */;
+import useMyCurrentStageChannelRoleDefault from "useMyCurrentStageChannelRole" /* 15126 */;
+import ChannelCallHeaderButtons from "ChannelCallHeaderButtons" /* 15127 */;
 import noop from "module_19" /* 19 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5578 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
-import GuildReadStateStore from "GuildReadStateStore" /* 9286 */;
+import GuildReadStateStore from "GuildReadStateStore" /* 9288 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import StageInstanceStore from "StageInstanceStore" /* 5254 */;
-import StageMusicStore from "StageMusicStore" /* 14980 */;
+import StageMusicStore from "StageMusicStore" /* 14993 */;
 
 require = fn;
 function HideStageChannelCallIcon(channel) {
@@ -45,7 +45,7 @@ function HideStageChannelCallIcon(channel) {
   const stateFromStores = channel(504).useStateFromStores(items, () => totalMentionCount.getTotalMentionCount());
   let obj2 = { source: null, accessibilityLabel: null, onPress: null, containerStyle: null, disableBackground: true, children: null };
   let obj = channel(504);
-  obj2.source = _modDef15110;
+  obj2.source = _modDef15123;
   const intl = channel(1114).intl;
   obj2.accessibilityLabel = intl.string(channel(1114).t.cpT0Cq);
   obj2.onPress = function handleClose() {
@@ -69,9 +69,9 @@ function StageParticipantCounts(channelId) {
   const stageParticipantsCount = StageChannelParticipantStoreHooks.useStageParticipantsCount(channelId, StageChannelParticipants.StageChannelParticipantNamedIndex.AUDIENCE);
   const intl = util.intl;
   const obj3 = { style: tmp.counts, pointerEvents: "none", accessible: true, accessibilityLabel: intl.formatToPlainString(_modDef4629.TdMGe4, { speakerCount: actualStageSpeakerCount, audienceCount: stageParticipantsCount }), children: null };
-  items = [state(native.Icon, { source: _modDef8417, size: native.Icon.Sizes.SMALL, style: tmp.icon }), state(Text_Text.Text, { variant: "body-xs/normal", children: actualStageSpeakerCount }), , ];
-  const obj4 = { source: _modDef8417, size: native.Icon.Sizes.SMALL, style: tmp.icon };
-  items[2] = state(native.Icon, { source: _modDef15111, size: native.Icon.Sizes.SMALL, style: tmp.icon });
+  items = [state(native.Icon, { source: _modDef8418, size: native.Icon.Sizes.SMALL, style: tmp.icon }), state(Text_Text.Text, { variant: "body-xs/normal", children: actualStageSpeakerCount }), , ];
+  const obj4 = { source: _modDef8418, size: native.Icon.Sizes.SMALL, style: tmp.icon };
+  items[2] = state(native.Icon, { source: _modDef15124, size: native.Icon.Sizes.SMALL, style: tmp.icon });
   items[3] = state(Text_Text.Text, { variant: "body-xs/normal", children: stageParticipantsCount });
   obj3.children = items;
   return gesture(React4, obj3);

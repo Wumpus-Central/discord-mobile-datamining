@@ -1,6 +1,6 @@
-// === Module 15435: ? ===
+// === Module 15449: ? ===
 
-// Module 15435
+// Module 15449
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/DiscountsMegaphoneSpotIllustration-3x.png.js");

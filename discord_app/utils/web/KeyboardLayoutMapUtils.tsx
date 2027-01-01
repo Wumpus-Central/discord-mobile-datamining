@@ -1,9 +1,9 @@
-// === Module 16691: KeyboardLayoutMapUtils ===
+// === Module 16705: KeyboardLayoutMapUtils ===
 
-// Module 16691 (KeyboardLayoutMapUtils)
+// Module 16705 (KeyboardLayoutMapUtils)
 import LoggerDefault from "Logger" /* 3 */;
 import Storage2 from "Storage" /* 510 */;
-import keyCodeDefault from "keyCode" /* 16690 */;
+import keyCodeDefault from "keyCode" /* 16704 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import DeveloperOptionsStore from "DeveloperOptionsStore" /* 1365 */;
@@ -346,7 +346,7 @@ function getExactKeyboardEventMatchFromAny(key) {
   }
   return tmp4;
 }
-const KeyboardConstants = fn(9983);
+const KeyboardConstants = fn(9985);
 ({ LinuxKeyToCode, MacosKeyToCode, WindowsKeyToCode } = KeyboardConstants);
 const logger = new LoggerDefault("KeyboardLayoutMapUtils");
 const PlatformUtils = fn(1383);

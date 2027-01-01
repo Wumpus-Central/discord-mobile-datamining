@@ -1,6 +1,6 @@
-// === Module 12368: isActivitySupportedOnClientPlatform ===
+// === Module 12379: isActivitySupportedOnClientPlatform ===
 
-// Module 12368 (isActivitySupportedOnClientPlatform)
+// Module 12379 (isActivitySupportedOnClientPlatform)
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import EmbeddedActivitySupportedPlatforms2 from "EmbeddedActivitySupportedPlatforms" /* 2155 */;
 import size from "module_2" /* 2 */;

@@ -1,6 +1,6 @@
-// === Module 8674: GuildRoleSubscriptionSystemMessageConstants ===
+// === Module 8675: GuildRoleSubscriptionSystemMessageConstants ===
 
-// Module 8674 (GuildRoleSubscriptionSystemMessageConstants)
+// Module 8675 (GuildRoleSubscriptionSystemMessageConstants)
 import util from "util" /* 1114 */;
 import StickersTypes from "StickersTypes" /* 6327 */;
 import size from "module_2" /* 2 */;

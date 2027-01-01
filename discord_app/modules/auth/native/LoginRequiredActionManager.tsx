@@ -1,6 +1,6 @@
-// === Module 20862: LoginRequiredActionManager ===
+// === Module 20868: LoginRequiredActionManager ===
 
-// Module 20862 (LoginRequiredActionManager)
+// Module 20868 (LoginRequiredActionManager)
 import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 6075 */;
 import UserStore from "UserStore" /* 1392 */;
 import LoginRequiredActionStore from "LoginRequiredActionStore" /* 5243 */;
@@ -34,8 +34,8 @@ LoginRequiredActionManager.prototype["handleConnectionOpen"] = function handleCo
                   }
                 }
         };
-        currentUser(8441).openUserSettings(obj3);
-        const obj2 = currentUser(8441);
+        currentUser(8442).openUserSettings(obj3);
+        const obj2 = currentUser(8442);
       }
     }
     if (result1) {

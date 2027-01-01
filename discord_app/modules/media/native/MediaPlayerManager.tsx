@@ -1,6 +1,6 @@
-// === Module 17105: MediaPlayerManager ===
+// === Module 17119: MediaPlayerManager ===
 
-// Module 17105 (MediaPlayerManager)
+// Module 17119 (MediaPlayerManager)
 import LoggerDefault from "Logger" /* 3 */;
 import discord_common_shallowEqualDefault from "discord_common/shallowEqual" /* 558 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
@@ -13,12 +13,12 @@ import ActivityPanelConstants from "ActivityPanelConstants" /* 5582 */;
 import MessageActionCreatorsDefault from "MessageActionCreators" /* 6229 */;
 import get_ActivityIndicator from "module_17" /* 17 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5249 */;
-import VoicePanelStore from "VoicePanelStore" /* 8179 */;
+import VoicePanelStore from "VoicePanelStore" /* 8180 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import MessageStore from "MessageStore" /* 6334 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
 import AppStateStore from "AppStateStore" /* 2127 */;
-import MediaPlaybackPanelConstants from "MediaPlaybackPanelConstants" /* 17106 */;
+import MediaPlaybackPanelConstants from "MediaPlaybackPanelConstants" /* 17120 */;
 import module_560 from "module_560" /* 560 */;
 import LifecycleManager from "LifecycleManager" /* 2130 */;
 import size from "module_2" /* 2 */;

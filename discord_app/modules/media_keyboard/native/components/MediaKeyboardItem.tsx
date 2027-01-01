@@ -1,6 +1,6 @@
-// === Module 11422: MediaKeyboardItem ===
+// === Module 11443: MediaKeyboardItem ===
 
-// Module 11422 (MediaKeyboardItem)
+// Module 11443 (MediaKeyboardItem)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
@@ -9,11 +9,11 @@ import _mod1662 from "module_1662" /* 1662 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import timing_timing from "timing/timing" /* 5952 */;
 import ImageIcon from "ImageIcon" /* 6978 */;
-import AttachmentIcon from "AttachmentIcon" /* 10261 */;
-import _modDef11424 from "module_11424" /* 11424 */;
-import CameraIcon from "CameraIcon" /* 11428 */;
+import AttachmentIcon from "AttachmentIcon" /* 10263 */;
+import _modDef11445 from "module_11445" /* 11445 */;
+import CameraIcon from "CameraIcon" /* 11449 */;
 import noop from "module_19" /* 19 */;
-import UploadAttachmentStore from "UploadAttachmentStore" /* 8456 */;
+import UploadAttachmentStore from "UploadAttachmentStore" /* 8457 */;
 
 const module_1662 = _mod1662;
 
@@ -24,7 +24,7 @@ function NewCaption(arg0) {
   const obj = { style: null, children: null };
   items = [tmp.labelContainer, style];
   obj.style = items;
-  const items1 = [React6(native.Icon, { source: _modDef11424, style: tmp.icon }), React6(Text_Text.Text, { style: textStyle, color: "text-overlay-light", variant: "body-xs/semibold", children: label })];
+  const items1 = [React6(native.Icon, { source: _modDef11445, style: tmp.icon }), React6(Text_Text.Text, { style: textStyle, color: "text-overlay-light", variant: "body-xs/semibold", children: label })];
   obj.children = items1;
   return refs(React4, obj);
 }
@@ -333,7 +333,7 @@ function MediaKeyboardSpecialButton(arg0) {
 }
 get_ActivityIndicator = fn(17);
 ({ View: closure_4, Pressable } = get_ActivityIndicator);
-const DeviceConstants = fn(11423);
+const DeviceConstants = fn(11444);
 ({ ALAssetsType: metroImportDefault, DeviceMediaType: closure_8 } = DeviceConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);

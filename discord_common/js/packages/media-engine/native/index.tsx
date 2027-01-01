@@ -385,6 +385,8 @@ prototype["supports"] = function supports(arg0) {
           return inject.supportsFeature(constants5.UNIFIED_CAPTURE_BROKER);
         } else if (constants3.CONJURE_SNAPSHOT === arg0) {
           return inject.supportsFeature(constants5.CONJURE_SNAPSHOT);
+        } else if (constants3.MICROPHONE_STREAM === arg0) {
+          return inject.supportsFeature(constants5.MICROPHONE_STREAM);
         } else if (constants3.WINDOW_PREVIEWS === arg0) {
           return inject.supportsFeature(constants5.WINDOW_PREVIEWS);
         } else if (constants3.AUDIO_DEBUG_STATE === arg0) {
@@ -493,10 +495,10 @@ prototype["supports"] = function supports(arg0) {
         }
       }
     }
-    const tmp103 = formatDefault;
+    const tmp106 = formatDefault;
     let family;
-    if (tmp103 != null) {
-      const os = tmp103.os;
+    if (tmp106 != null) {
+      const os = tmp106.os;
       if (os != null) {
         family = os.family;
       }
@@ -504,7 +506,7 @@ prototype["supports"] = function supports(arg0) {
     let isMatch = null != family;
     if (isMatch) {
       isMatch = /^win/i.test(formatDefault.os.family);
-      const obj36 = /^win/i;
+      const obj37 = /^win/i;
     }
     return isMatch;
   }
@@ -1995,6 +1997,28 @@ prototype["stopLocalAudioRecording"] = function stopLocalAudioRecording(arg0) {
     voiceEngine1.setEmitVADLevel2(true);
     const tmpResult2 = inject;
   }
+};
+prototype["startMicrophoneStream"] = function startMicrophoneStream(arg0) {
+  const voiceEngine = inject.getVoiceEngine();
+  if (voiceEngine.setMicrophoneStreamCallback != null) {
+    const result = setMicrophoneStreamCallback(arg0);
+  }
+  const voiceEngine1 = inject.getVoiceEngine();
+  const startMicrophoneStream = voiceEngine1.startMicrophoneStream;
+  if (startMicrophoneStream != null) {
+    const result1 = startMicrophoneStream();
+  }
+  const tmpResult = inject;
+};
+prototype["stopMicrophoneStream"] = function stopMicrophoneStream() {
+  return new Promise((fn) => {
+    const stopMicrophoneStream = require("inject").getVoiceEngine().stopMicrophoneStream;
+    if (null != stopMicrophoneStream) {
+      stopMicrophoneStream(fn);
+    } else {
+      fn();
+    }
+  });
 };
 prototype["setHasFullbandPerformance"] = function setHasFullbandPerformance(arg0) {
   const voiceEngine = inject.getVoiceEngine();

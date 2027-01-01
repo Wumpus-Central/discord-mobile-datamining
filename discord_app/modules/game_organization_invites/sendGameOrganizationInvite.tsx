@@ -1,9 +1,9 @@
-// === Module 12897: sendGameOrganizationInvite ===
+// === Module 12908: sendGameOrganizationInvite ===
 
-// Module 12897 (sendGameOrganizationInvite)
+// Module 12908 (sendGameOrganizationInvite)
 import util from "util" /* 1114 */;
 import shared from "shared" /* 5405 */;
-import GameOrganizationInviteSendActionCreatorsDefault from "GameOrganizationInviteSendActionCreators" /* 12898 */;
+import GameOrganizationInviteSendActionCreatorsDefault from "GameOrganizationInviteSendActionCreators" /* 12909 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
@@ -150,7 +150,7 @@ let closure_8 = async function _sendGameOrganizationInvite(arg0, arg1, arg2, arg
     }
   })();
 };
-const setSendState = fn(10989).setSendState;
+const setSendState = fn(10991).setSendState;
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const InviteSendStates = fn(6038).InviteSendStates;
 const map = new Map();

@@ -1,17 +1,17 @@
-// === Module 18762: RedesignSettingsCategoryFriendsActivityScreen ===
+// === Module 18776: RedesignSettingsCategoryFriendsActivityScreen ===
 
-// Module 18762 (RedesignSettingsCategoryFriendsActivityScreen)
+// Module 18776 (RedesignSettingsCategoryFriendsActivityScreen)
 import util from "util" /* 1114 */;
 import _modDef3395 from "module_3395" /* 3395 */;
 import useMountEffectDefault from "useMountEffect" /* 5935 */;
-import SettingBuilders from "SettingBuilders" /* 12528 */;
-import FamilyCenterAgeGroupPrefetch from "FamilyCenterAgeGroupPrefetch" /* 18222 */;
-import MobileNotifSettingsRouteBuilders from "MobileNotifSettingsRouteBuilders" /* 18752 */;
-import SystemNotifPermissionLayoutDefault from "SystemNotifPermissionLayout" /* 18753 */;
+import SettingBuilders from "SettingBuilders" /* 12539 */;
+import FamilyCenterAgeGroupPrefetch from "FamilyCenterAgeGroupPrefetch" /* 18236 */;
+import MobileNotifSettingsRouteBuilders from "MobileNotifSettingsRouteBuilders" /* 18766 */;
+import SystemNotifPermissionLayoutDefault from "SystemNotifPermissionLayout" /* 18767 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
-const MobileUserSettings = fn(8658).MobileUserSettings;
+const MobileUserSettings = fn(8659).MobileUserSettings;
 const jsx = fn(21).jsx;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/notifications/settings/native/routes/RedesignSettingsCategoryFriendsActivityScreen.tsx");

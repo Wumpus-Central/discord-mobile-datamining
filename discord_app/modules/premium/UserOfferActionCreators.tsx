@@ -1,11 +1,11 @@
-// === Module 8808: UserOfferActionCreators ===
+// === Module 8809: UserOfferActionCreators ===
 
-// Module 8808 (UserOfferActionCreators)
+// Module 8809 (UserOfferActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import UserDiscountOfferRecord from "UserDiscountOfferRecord" /* 8809 */;
+import UserDiscountOfferRecord from "UserDiscountOfferRecord" /* 8810 */;
 import UserTrialOfferRecord from "UserTrialOfferRecord" /* 6226 */;
 import UserOfferStore from "UserOfferStore" /* 6222 */;
 
@@ -63,7 +63,7 @@ let closure_12 = async function _fetchUserOffer(arg0) {
           closure_137_1 = flag;
           let obj7 = closure_2;
           if (closure_2 === undefined) {
-            obj7 = { offerId: "DARK" };
+            obj7 = { offerId: "diversity" };
           }
           closure_137_2 = obj7;
           closure_137_3 = closure_3;

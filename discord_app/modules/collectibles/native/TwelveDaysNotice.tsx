@@ -1,6 +1,6 @@
-// === Module 18664: TwelveDaysNotice ===
+// === Module 18678: TwelveDaysNotice ===
 
-// Module 18664 (TwelveDaysNotice)
+// Module 18678 (TwelveDaysNotice)
 import nativeDefault from "native" /* 575 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1267 */;

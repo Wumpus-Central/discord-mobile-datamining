@@ -1,8 +1,8 @@
-// === Module 19878: useConjureClarificationLinks ===
+// === Module 19887: useConjureClarificationLinks ===
 
-// Module 19878 (useConjureClarificationLinks)
+// Module 19887 (useConjureClarificationLinks)
 import ConjureProjectTypes from "ConjureProjectTypes" /* 5553 */;
-import conjureLinkedAppData from "conjureLinkedAppData" /* 11322 */;
+import conjureLinkedAppData from "conjureLinkedAppData" /* 11324 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;

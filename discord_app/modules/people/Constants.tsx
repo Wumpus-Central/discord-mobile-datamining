@@ -1,6 +1,6 @@
-// === Module 10826: Constants ===
+// === Module 10828: Constants ===
 
-// Module 10826 (Constants)
+// Module 10828 (Constants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/people/Constants.tsx");

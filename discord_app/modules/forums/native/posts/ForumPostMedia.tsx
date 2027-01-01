@@ -1,14 +1,14 @@
-// === Module 13144: ForumPostMedia ===
+// === Module 13155: ForumPostMedia ===
 
-// Module 13144 (ForumPostMedia)
+// Module 13155 (ForumPostMedia)
 import nativeDefault from "native" /* 575 */;
 import MediaAnimationUtils from "MediaAnimationUtils" /* 1499 */;
 import utils_ImageUtils from "utils/ImageUtils" /* 1502 */;
 import UserSettings from "UserSettings" /* 5226 */;
 import VisualEffectViewDefault from "VisualEffectView" /* 5912 */;
 import FastImageDefault from "FastImage" /* 6122 */;
-import SpoilerIconDefault from "SpoilerIcon" /* 13145 */;
-import MessageAttachmentUtils from "MessageAttachmentUtils" /* 13147 */;
+import SpoilerIconDefault from "SpoilerIcon" /* 13156 */;
+import MessageAttachmentUtils from "MessageAttachmentUtils" /* 13158 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ThemeStore from "ThemeStore" /* 1194 */;
@@ -80,9 +80,9 @@ function ForumPostMedia(obscureReason) {
   if (obscureReason.isMediaPost) {
     const obj2 = {};
     const merged = Object.assign(obscureReason);
-    let tmp6Result = closure_9(ref(13146), obj2);
+    let tmp6Result = closure_9(ref(13157), obj2);
     let tmp12 = closure_9;
-    const tmp19 = ref(13146);
+    const tmp19 = ref(13157);
   } else {
     if (tmp3Result.isAndroid()) {
       const obj3 = {};
@@ -98,7 +98,7 @@ function ForumPostMedia(obscureReason) {
     tmp3Result = tmp3(1383);
   }
   if (null != obscureReason.obscureReason) {
-    const AGE_VERIFICATION_OBSCURABLE_REASONS = tmp3(8849).AGE_VERIFICATION_OBSCURABLE_REASONS;
+    const AGE_VERIFICATION_OBSCURABLE_REASONS = tmp3(8850).AGE_VERIFICATION_OBSCURABLE_REASONS;
     if (AGE_VERIFICATION_OBSCURABLE_REASONS.has(obscureReason.obscureReason)) {
       if (shouldAgeVerifyForReason) {
         const obj5 = { style: null, ref: null, children: null };
@@ -109,7 +109,7 @@ function ForumPostMedia(obscureReason) {
           androidRippleConfig: ANDROID_FOREGROUND_RIPPLE,
           activeOpacity: 0,
           onPress() {
-                  const obj = ref(8207);
+                  const obj = ref(8208);
                   const result = obj.showAgeVerificationGetStartedModal({ entryPoint: obscureReason(6063).AgeVerificationModalEntryPoint.FORUM_POST_MEDIA_PREVIEW });
                 },
           children: tmp6Result

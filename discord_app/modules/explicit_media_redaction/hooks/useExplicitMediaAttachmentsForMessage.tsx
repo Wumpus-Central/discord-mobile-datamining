@@ -1,8 +1,8 @@
-// === Module 12786: useExplicitMediaAttachmentsForMessage ===
+// === Module 12797: useExplicitMediaAttachmentsForMessage ===
 
-// Module 12786 (useExplicitMediaAttachmentsForMessage)
-import ObscuredMediaUtils from "ObscuredMediaUtils" /* 8845 */;
-import ExplicitMediaRedactionModels from "ExplicitMediaRedactionModels" /* 8850 */;
+// Module 12797 (useExplicitMediaAttachmentsForMessage)
+import ObscuredMediaUtils from "ObscuredMediaUtils" /* 8846 */;
+import ExplicitMediaRedactionModels from "ExplicitMediaRedactionModels" /* 8851 */;
 import MessageStore from "MessageStore" /* 6334 */;
 
 const require = globalThis.__r;
@@ -71,7 +71,7 @@ export function useRedactableComponentMediaForMessage(arg0, arg1, arg2) {
       const obj = ObscuredMediaUtils;
       return obj.isMediaObscuredForHarmTypes({ type: ExplicitMediaRedactionModels.ObscuredMediaTypes.GenericMedia, media }, closure_3);
     });
-    const result = tmp(8845).findMessageComponentMedia(stateFromStores.getContentMessage());
+    const result = tmp(8846).findMessageComponentMedia(stateFromStores.getContentMessage());
     return result.filter((attachmentId) => {
       let tmp = null != attachmentId.attachmentId;
       if (tmp) {
@@ -136,7 +136,7 @@ export function useHasReportableMediaForMessage(arg0, arg1) {
       const obj = ObscuredMediaUtils;
       return obj.isMediaObscuredForHarmTypes({ type: ExplicitMediaRedactionModels.ObscuredMediaTypes.GenericMedia, media }, closure_3);
     };
-    const result = tmp(8845).findMessageComponentMedia(stateFromStores2.getContentMessage());
+    const result = tmp(8846).findMessageComponentMedia(stateFromStores2.getContentMessage());
     items5 = result.filter((attachmentId) => {
       let tmp = null != attachmentId.attachmentId;
       if (tmp) {
@@ -144,7 +144,7 @@ export function useHasReportableMediaForMessage(arg0, arg1) {
       }
       return tmp;
     });
-    const tmpResult8 = tmp(8845);
+    const tmpResult8 = tmp(8846);
   }
   return items1.length > 0 || items3.length > 0 || items5.length > 0;
 }

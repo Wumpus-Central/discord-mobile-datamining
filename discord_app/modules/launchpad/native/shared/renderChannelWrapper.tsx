@@ -1,8 +1,8 @@
-// === Module 20044: renderChannelWrapper ===
+// === Module 20050: renderChannelWrapper ===
 
-// Module 20044 (renderChannelWrapper)
-import getLayoutStylesDefault from "getLayoutStyles" /* 20043 */;
-import getScaledChannelRowHeightDefault from "getScaledChannelRowHeight" /* 20045 */;
+// Module 20050 (renderChannelWrapper)
+import getLayoutStylesDefault from "getLayoutStyles" /* 20049 */;
+import getScaledChannelRowHeightDefault from "getScaledChannelRowHeight" /* 20051 */;
 import noop from "module_19" /* 19 */;
 
 const View = fn(17).View;

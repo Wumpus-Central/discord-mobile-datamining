@@ -1,7 +1,7 @@
-// === Module 9023: ProfileEffectUtils ===
+// === Module 9024: ProfileEffectUtils ===
 
-// Module 9023 (ProfileEffectUtils)
-import getAssetWHRatio from "getAssetWHRatio" /* 9024 */;
+// Module 9024 (ProfileEffectUtils)
+import getAssetWHRatio from "getAssetWHRatio" /* 9025 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/collectibles/profile_effects/native/ProfileEffectUtils.tsx");

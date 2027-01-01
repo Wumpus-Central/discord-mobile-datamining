@@ -1,6 +1,6 @@
-// === Module 10250: ContextMenuConstants ===
+// === Module 10252: ContextMenuConstants ===
 
-// Module 10250 (ContextMenuConstants)
+// Module 10252 (ContextMenuConstants)
 import HapticUtils from "HapticUtils" /* 5837 */;
 import PlatformUtils_mod from "PlatformUtils" /* 1383 */;
 import size from "module_2" /* 2 */;

@@ -1,10 +1,10 @@
-// === Module 20734: FriendInviteUtils ===
+// === Module 20740: FriendInviteUtils ===
 
-// Module 20734 (FriendInviteUtils)
+// Module 20740 (FriendInviteUtils)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import util from "util" /* 1114 */;
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 6117 */;
-import InstantInviteActionCreatorsDefault from "InstantInviteActionCreators" /* 8162 */;
+import InstantInviteActionCreatorsDefault from "InstantInviteActionCreators" /* 8163 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
 

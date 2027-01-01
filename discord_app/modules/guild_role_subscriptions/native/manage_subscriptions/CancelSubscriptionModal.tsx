@@ -1,6 +1,6 @@
-// === Module 19570: CancelSubscriptionModal ===
+// === Module 19584: CancelSubscriptionModal ===
 
-// Module 19570 (CancelSubscriptionModal)
+// Module 19584 (CancelSubscriptionModal)
 import NavigatorHeader from "NavigatorHeader" /* 7051 */;
 import noop from "module_19" /* 19 */;
 

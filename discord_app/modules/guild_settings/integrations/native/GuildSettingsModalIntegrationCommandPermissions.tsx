@@ -1,12 +1,12 @@
-// === Module 21111: GuildSettingsModalIntegrationCommandPermissions ===
+// === Module 21117: GuildSettingsModalIntegrationCommandPermissions ===
 
-// Module 21111 (GuildSettingsModalIntegrationCommandPermissions)
+// Module 21117 (GuildSettingsModalIntegrationCommandPermissions)
 import NavigatorHeader from "NavigatorHeader" /* 7051 */;
-import IntegrationPermissionActionCreatorsAll from "IntegrationPermissionActionCreators" /* 21115 */;
+import IntegrationPermissionActionCreatorsAll from "IntegrationPermissionActionCreators" /* 21121 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import IntegrationPermissionStore from "IntegrationPermissionStore" /* 21112 */;
+import IntegrationPermissionStore from "IntegrationPermissionStore" /* 21118 */;
 
 require = fn;
 const GuildSettingsSections = fn(1071).GuildSettingsSections;
@@ -87,7 +87,7 @@ export default function GuildSettingsModalIntegrationCommandPermissions(guildId)
               const _Object = Object;
               c4 = 2;
               c5 = 1;
-              const obj5 = { value: tmp34(21115).saveApplicationPermissions(id, guildId, Object.values(editedApplication)), done: false };
+              const obj5 = { value: tmp34(21121).saveApplicationPermissions(id, guildId, Object.values(editedApplication)), done: false };
               return obj5;
             }
           }
@@ -106,9 +106,9 @@ export default function GuildSettingsModalIntegrationCommandPermissions(guildId)
             const obj6 = { value, done: true };
             return obj6;
           } else {
-            tmp34(21115).resetPermissions();
+            tmp34(21121).resetPermissions();
             dependencyMap = 0;
-            const obj = tmp34(21115);
+            const obj = tmp34(21121);
           }
           getEditedApplication = closure_129_5(false);
         }

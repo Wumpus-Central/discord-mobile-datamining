@@ -1,12 +1,12 @@
-// === Module 13176: ColorPickerActionComponent ===
+// === Module 13187: ColorPickerActionComponent ===
 
-// Module 13176 (ColorPickerActionComponent)
+// Module 13187 (ColorPickerActionComponent)
 import _modDef38 from "module_38" /* 38 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef1662 from "module_1662" /* 1662 */;
 import KeyboardManagerUtils from "KeyboardManagerUtils" /* 2027 */;
 import timing_timing from "timing/timing" /* 5952 */;
-import showCustomColorPickerActionSheetDefault from "showCustomColorPickerActionSheet" /* 13177 */;
+import showCustomColorPickerActionSheetDefault from "showCustomColorPickerActionSheet" /* 13188 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -190,7 +190,7 @@ export default noop.memo(function ColorPickerActionComponent(type) {
       obj10.onPress = function onPress() {
         return importDefault({ type, value: null });
       };
-      closure_5(tmp(8273).IconButton, obj10);
+      closure_5(tmp(8274).IconButton, obj10);
     }
   }
   items5[1] = tmp27;

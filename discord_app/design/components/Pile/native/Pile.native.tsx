@@ -1,10 +1,10 @@
-// === Module 11526: Pile ===
+// === Module 11537: Pile ===
 
-// Module 11526 (Pile)
+// Module 11537 (Pile)
 import apply from "apply" /* 12 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
-import ClipView from "ClipView" /* 9031 */;
-import PileOverflow from "PileOverflow" /* 11527 */;
+import ClipView from "ClipView" /* 9032 */;
+import PileOverflow from "PileOverflow" /* 11538 */;
 import noop from "module_19" /* 19 */;
 
 const ClipViewDefault = ClipView;

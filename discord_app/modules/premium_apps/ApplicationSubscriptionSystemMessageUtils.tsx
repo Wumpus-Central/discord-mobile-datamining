@@ -1,6 +1,6 @@
-// === Module 8676: ApplicationSubscriptionSystemMessageUtils ===
+// === Module 8677: ApplicationSubscriptionSystemMessageUtils ===
 
-// Module 8676 (ApplicationSubscriptionSystemMessageUtils)
+// Module 8677 (ApplicationSubscriptionSystemMessageUtils)
 import util from "util" /* 1114 */;
 import size from "module_2" /* 2 */;
 

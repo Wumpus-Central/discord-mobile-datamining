@@ -1,9 +1,9 @@
-// === Module 15021: StageActionBar ===
+// === Module 15034: StageActionBar ===
 
-// Module 15021 (StageActionBar)
-import StageActionBarButtons from "StageActionBarButtons" /* 14979 */;
-import ChannelCallActionBar from "ChannelCallActionBar" /* 15022 */;
-import ChannelCallMicButton from "ChannelCallMicButton" /* 15070 */;
+// Module 15034 (StageActionBar)
+import StageActionBarButtons from "StageActionBarButtons" /* 14992 */;
+import ChannelCallActionBar from "ChannelCallActionBar" /* 15035 */;
+import ChannelCallMicButton from "ChannelCallMicButton" /* 15083 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

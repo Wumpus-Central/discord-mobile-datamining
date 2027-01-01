@@ -1,18 +1,18 @@
-// === Module 11874: useStickerPickerListData ===
+// === Module 11885: useStickerPickerListData ===
 
-// Module 11874 (useStickerPickerListData)
+// Module 11885 (useStickerPickerListData)
 import applyDefault from "apply" /* 12 */;
 import StickersTypes from "StickersTypes" /* 6327 */;
-import age_gate_AgeGateUtils from "age_gate/AgeGateUtils" /* 11745 */;
+import age_gate_AgeGateUtils from "age_gate/AgeGateUtils" /* 11756 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
-let useStickerPickerStore = fn(11848).useStickerPickerStore;
-const StickerPickerConstants = fn(11724);
+let useStickerPickerStore = fn(11859).useStickerPickerStore;
+const StickerPickerConstants = fn(11735);
 ({ MIN_MARGIN: hasOwnProperty, ROW_HEIGHT: closure_6, STICKER_SIZE: metroImportDefault, LABEL_HEIGHT } = StickerPickerConstants);
 const StickerPickerSectionType = { STICKERS: 0, [0]: "STICKERS", NSFW: 1, [1]: "NSFW" };
 let closure_9 = LABEL_HEIGHT + 2 * fn(1230).PADDING_VERTICAL;
-let closure_10 = fn(11755).PREMIUM_UPSELL_SECTION_DIVIDER_HEIGHT + fn(11755).PREMIUM_UPSELL_SECTION_DIVIDER_MARGIN;
+let closure_10 = fn(11766).PREMIUM_UPSELL_SECTION_DIVIDER_HEIGHT + fn(11766).PREMIUM_UPSELL_SECTION_DIVIDER_MARGIN;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/stickers/native/useStickerPickerListData.tsx");
 

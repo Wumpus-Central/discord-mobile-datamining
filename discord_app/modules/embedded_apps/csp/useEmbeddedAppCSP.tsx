@@ -1,11 +1,11 @@
-// === Module 14931: useEmbeddedAppCSP ===
+// === Module 14944: useEmbeddedAppCSP ===
 
-// Module 14931 (useEmbeddedAppCSP)
+// Module 14944 (useEmbeddedAppCSP)
 import getURLForApplication from "getURLForApplication" /* 5584 */;
-import EmbeddedAppFramePolicyExperiment from "EmbeddedAppFramePolicyExperiment" /* 8020 */;
-import EmbeddedAppCSPActionCreators from "EmbeddedAppCSPActionCreators" /* 8021 */;
+import EmbeddedAppFramePolicyExperiment from "EmbeddedAppFramePolicyExperiment" /* 8021 */;
+import EmbeddedAppCSPActionCreators from "EmbeddedAppCSPActionCreators" /* 8022 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import EmbeddedAppCSPStore from "EmbeddedAppCSPStore" /* 8019 */;
+import EmbeddedAppCSPStore from "EmbeddedAppCSPStore" /* 8020 */;
 
 require = fn;
 const initialize = fn(504);

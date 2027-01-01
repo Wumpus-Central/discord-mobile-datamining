@@ -4,8 +4,8 @@
 import FlagUtils from "FlagUtils" /* 1410 */;
 import ReactionUtils from "ReactionUtils" /* 5342 */;
 import isForwardMessageDefault from "isForwardMessage" /* 6794 */;
-import ApplicationIntegrationType from "ApplicationIntegrationType" /* 8071 */;
-import MessageReactionsTypes from "MessageReactionsTypes" /* 8630 */;
+import ApplicationIntegrationType from "ApplicationIntegrationType" /* 8072 */;
+import MessageReactionsTypes from "MessageReactionsTypes" /* 8631 */;
 import Record from "Record" /* 1412 */;
 
 require = fn;

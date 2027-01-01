@@ -1,8 +1,8 @@
-// === Module 11177: TagGroup ===
+// === Module 11179: TagGroup ===
 
-// Module 11177 (TagGroup)
+// Module 11179 (TagGroup)
 import nativeDefault from "native" /* 575 */;
-import Tag from "Tag" /* 11180 */;
+import Tag from "Tag" /* 11182 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

@@ -1,43 +1,41 @@
-// === Module 19710: ConjureEditorIconButton ===
+// === Module 19698: ConjureEditorIconButton ===
 
-// Module 19710 (ConjureEditorIconButton)
+// Module 19698 (ConjureEditorIconButton)
 import nativeDefault from "native" /* 575 */;
-import BaseIconButton from "BaseIconButton" /* 7028 */;
+import _mod1662 from "module_1662" /* 1662 */;
+import ButtonHooks from "ButtonHooks" /* 5946 */;
+import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import noop from "module_19" /* 19 */;
 
+const module_1662 = _mod1662;
+
 require = fn;
+let closure_3 = ["style"];
 const jsx = fn(21).jsx;
 let obj = { lg: nativeDefault.space.PX_48 - nativeDefault.space.PX_4 };
+let closure_6 = module_1662.createAnimatedComponent(fn(17).Pressable);
 const createStyles = fn(5398);
-let obj3 = { pill: null };
-let size = { borderRadius: nativeDefault.radii.round, width: obj.lg, height: obj.lg };
-obj3.pill = size;
-let closure_4 = createStyles.createStyles(obj3);
+let obj2 = { button: null };
+let size = { width: obj.lg, height: obj.lg, borderRadius: nativeDefault.radii.lg, borderWidth: fn(5945).BUTTON_BORDER_WIDTH, borderColor: nativeDefault.colors.BORDER_MUTED, backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH, alignItems: "center", justifyContent: "center" };
+let merged = Object.assign(nativeDefault.shadows.SHADOW_LEDGE);
+obj2.button = size;
+let closure_7 = createStyles.createStyles(obj2);
 size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/builder/native/ConjureEditorIconButton.tsx");
 
 export default function ConjureEditorIconButton(arg0) {
-  ({ active, disabled } = arg0);
   ({ IconComponent, onPress, accessibilityLabel } = arg0);
-  if (disabled === undefined) {
-    disabled = false;
-  }
-  let str = "secondary";
-  if (true === active) {
-    str = "primary";
-  }
-  const obj = { variant: str, size: "sm", pillStyle: closure_4().pill, icon: null, onPress: null, disabled: null, accessibilityLabel: null, accessibilityState: null };
-  colors = nativeDefault.colors;
-  obj.icon = <IconComponent size="refresh_sm" color={true === active ? colors.ICON_OVERLAY_LIGHT : colors.ICON_STRONG} />;
-  obj.onPress = onPress;
-  obj.disabled = disabled;
-  obj.accessibilityLabel = accessibilityLabel;
-  let tmp5;
-  if (null != active) {
-    const obj3 = { selected: tmp2, disabled };
-    tmp5 = obj3;
-  }
-  obj.accessibilityState = tmp5;
-  return jsx(BaseIconButton.BaseIconButton, { variant: str, size: "sm", pillStyle: closure_4().pill, icon: null, onPress: null, disabled: null, accessibilityLabel: null, accessibilityState: null });
+  const tmp = closure_7();
+  const sharedValue = _mod1662.useSharedValue(0);
+  const buttonPressAnimationProps = ButtonHooks.useButtonPressAnimationProps(sharedValue);
+  const obj3 = {};
+  const merged = Object.assign(_objectWithoutProperties(buttonPressAnimationProps, closure_3));
+  items = [tmp.button, buttonPressAnimationProps.style];
+  obj3.style = items;
+  obj3.onPress = onPress;
+  obj3.accessibilityRole = "button";
+  obj3.accessibilityLabel = accessibilityLabel;
+  obj3.children = <IconComponent size="refresh_sm" color={nativeDefault.colors.ICON_STRONG} />;
+  return <closure_6 />;
 };
 export const CONJURE_EDITOR_BUTTON_SIZES = obj;

@@ -1,19 +1,19 @@
-// === Module 10165: EmbeddedActivitiesActionCreators ===
+// === Module 10167: EmbeddedActivitiesActionCreators ===
 
-// Module 10165 (EmbeddedActivitiesActionCreators)
+// Module 10167 (EmbeddedActivitiesActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;
 import dismissible_content from "dismissible_content" /* 5234 */;
 import DismissibleContentUtils from "DismissibleContentUtils" /* 5235 */;
 import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 5320 */;
 import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5970 */;
-import createProxyTicket from "createProxyTicket" /* 8028 */;
-import ChannelRTCParticipants from "ChannelRTCParticipants" /* 10130 */;
+import createProxyTicket from "createProxyTicket" /* 8029 */;
+import ChannelRTCParticipants from "ChannelRTCParticipants" /* 10132 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5578 */;
-import PopoutWindowStore from "PopoutWindowStore" /* 12730 */;
+import PopoutWindowStore from "PopoutWindowStore" /* 12741 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildStore from "GuildStore" /* 5262 */;
@@ -304,7 +304,7 @@ let closure_24 = async function _runPrimaryAppCommandOrJoinEmbeddedActivity(arg0
                 application = application.getApplication(arg0);
                 const result = closure_1_0(2160).supportsEmbeddedSurface(application, closure_1_0(5581).EmbeddedSurfaceType.MAIN);
                 const obj = closure_1_0(2160);
-                const result1 = closure_1_0(11257).isActivityInTextSupportedForChannel(type);
+                const result1 = closure_1_0(11259).isActivityInTextSupportedForChannel(type);
                 if (tmp2) {
                   tmp2 = result;
                 }
@@ -623,7 +623,7 @@ let closure_26 = async function _maybeSendPrimaryAppCommand(arg0) {
                     };
                   }
                 };
-                nonce(11229)(obj);
+                nonce(11231)(obj);
               });
               c5 = 7;
               c6 = 1;
@@ -1320,7 +1320,7 @@ let closure_34 = async function _refreshProxyTicket() {
     }
   })();
 };
-let closure_5 = fn(10166).getOrFetchApplicationCommandIndexForTarget;
+let closure_5 = fn(10168).getOrFetchApplicationCommandIndexForTarget;
 let closure_16 = fn(2153).SUPPORTED_ACTIVITY_IN_TEXT_CHANNEL_TYPES;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_17, AnalyticsGameOpenTypes: closure_18, ChannelTypes: closure_19, Endpoints: closure_20, PopoutWindowKeys: closure_21 } = Constants);

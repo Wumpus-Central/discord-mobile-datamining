@@ -1,6 +1,6 @@
-// === Module 16611: isActivityParticipantCurrentUserCurrentSession ===
+// === Module 16625: isActivityParticipantCurrentUserCurrentSession ===
 
-// Module 16611 (isActivityParticipantCurrentUserCurrentSession)
+// Module 16625 (isActivityParticipantCurrentUserCurrentSession)
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 
 const size = fn(2);

@@ -1,10 +1,10 @@
-// === Module 19615: useConjureExternalAppCopy ===
+// === Module 19628: useConjureExternalAppCopy ===
 
-// Module 19615 (useConjureExternalAppCopy)
+// Module 19628 (useConjureExternalAppCopy)
 import util from "util" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import noop from "module_19" /* 19 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 8005 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 8006 */;
 
 const require = globalThis.__r;
 

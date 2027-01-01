@@ -1,6 +1,6 @@
-// === Module 19837: ? ===
+// === Module 19846: ? ===
 
-// Module 19837
+// Module 19846
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/SpiderIllocon-2x.png.js");

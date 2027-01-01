@@ -1,10 +1,10 @@
-// === Module 18453: OrbOnboardingPill ===
+// === Module 18467: OrbOnboardingPill ===
 
-// Module 18453 (OrbOnboardingPill)
+// Module 18467 (OrbOnboardingPill)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import Text_Text from "Text/Text" /* 5926 */;
-import OrbsIcon from "OrbsIcon" /* 8957 */;
+import OrbsIcon from "OrbsIcon" /* 8958 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

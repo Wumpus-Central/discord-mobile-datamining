@@ -1,6 +1,6 @@
-// === Module 17914: ? ===
+// === Module 17928: ? ===
 
-// Module 17914
+// Module 17928
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/quests/bounties/BG_Smoke_Full_FigmaMatched_Frame0.png.js");

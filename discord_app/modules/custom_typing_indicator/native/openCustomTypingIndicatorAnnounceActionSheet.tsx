@@ -1,6 +1,6 @@
-// === Module 13654: openCustomTypingIndicatorAnnounceActionSheet ===
+// === Module 13665: openCustomTypingIndicatorAnnounceActionSheet ===
 
-// Module 13654 (openCustomTypingIndicatorAnnounceActionSheet)
+// Module 13665 (openCustomTypingIndicatorAnnounceActionSheet)
 import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
 import size from "module_2" /* 2 */;
@@ -9,7 +9,7 @@ const CustomTypingIndicatorAnnounceActionSheet = "CustomTypingIndicatorAnnounceA
 const result = size.fileFinishedImporting("modules/custom_typing_indicator/native/openCustomTypingIndicatorAnnounceActionSheet.tsx");
 
 export function openCustomTypingIndicatorAnnounceActionSheet(analyticsLocations) {
-  ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(13655, dependencyMap.paths), CustomTypingIndicatorAnnounceActionSheet, {
+  ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(13666, dependencyMap.paths), CustomTypingIndicatorAnnounceActionSheet, {
     analyticsLocations,
     markAsDismissed() {
       return ActionSheetActionCreatorsDefault.hideActionSheet(CustomTypingIndicatorAnnounceActionSheet);

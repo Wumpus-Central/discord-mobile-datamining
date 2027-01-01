@@ -1,17 +1,17 @@
-// === Module 11516: useConjureOtherActiveUsers ===
+// === Module 11527: useConjureOtherActiveUsers ===
 
-// Module 11516 (useConjureOtherActiveUsers)
+// Module 11527 (useConjureOtherActiveUsers)
 import util from "util" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
-import conjureProjectMute from "conjureProjectMute" /* 7998 */;
-import conjureMessageAuthors from "conjureMessageAuthors" /* 11026 */;
-import ListUtils from "ListUtils" /* 11517 */;
+import conjureProjectMute from "conjureProjectMute" /* 7999 */;
+import conjureMessageAuthors from "conjureMessageAuthors" /* 11028 */;
+import ListUtils from "ListUtils" /* 11528 */;
 import noop from "module_19" /* 19 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
 import UserStore from "UserStore" /* 1392 */;
 import ConjureChatStore from "ConjureChatStore" /* 7981 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
-import ConjureActiveUsersStore from "ConjureActiveUsersStore" /* 8057 */;
+import ConjureActiveUsersStore from "ConjureActiveUsersStore" /* 8058 */;
 
 const require = globalThis.__r;
 

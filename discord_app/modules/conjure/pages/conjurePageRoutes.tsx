@@ -18,11 +18,11 @@ const result = size.fileFinishedImporting("modules/conjure/pages/conjurePageRout
 
 export const CONJURE_PAGE_PATHS = items;
 export const CONJURE_APP_PATH = CONJURE_APPResult;
-export function conjurePageRoute(arg0) {
-  if (null == arg0) {
+export function conjurePageRoute(projectId) {
+  if (null == projectId) {
     let CONJURE = Routes.CONJURE;
   } else {
-    CONJURE = Routes.CONJURE_PROJECT(arg0);
+    CONJURE = Routes.CONJURE_PROJECT(projectId);
   }
   return CONJURE;
 }
@@ -33,8 +33,8 @@ export function isConjurePagePath(pathname) {
   return null != matchPathCompat.matchPath(pathname, { path: items, exact: true });
 }
 export const CONJURE_SERVER_PROJECT_PATH = CHANNELResult;
-export function conjureServerProjectRoute(result, arg1) {
-  return Routes.CHANNEL(result, StaticChannelRoute.CONJURE_PROJECT, arg1);
+export function conjureServerProjectRoute(result, projectId) {
+  return Routes.CHANNEL(result, StaticChannelRoute.CONJURE_PROJECT, projectId);
 }
 export function conjureServerHomeRoute(arg0) {
   return Routes.CHANNEL(arg0, StaticChannelRoute.CONJURE);

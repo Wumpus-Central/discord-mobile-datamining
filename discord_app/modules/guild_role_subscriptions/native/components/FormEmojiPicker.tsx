@@ -1,7 +1,7 @@
-// === Module 21394: FormEmojiPicker ===
+// === Module 21400: FormEmojiPicker ===
 
-// Module 21394 (FormEmojiPicker)
-import openEmojiPickerActionSheet from "openEmojiPickerActionSheet" /* 12113 */;
+// Module 21400 (FormEmojiPicker)
+import openEmojiPickerActionSheet from "openEmojiPickerActionSheet" /* 12124 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -21,22 +21,22 @@ export default function FormEmojiPicker(emoji) {
     emojiId = onChange(5344).convertSurrogateToName(emojiName, false);
     let obj = onChange(5344);
   }
-  const emojiByIdOrName = guildId(17966).useEmojiByIdOrName(guildId, emojiId);
+  const emojiByIdOrName = guildId(17980).useEmojiByIdOrName(guildId, emojiId);
   let allEmojiNamesString = null;
   if (null != emojiByIdOrName) {
     allEmojiNamesString = tmp3(5348).getAllEmojiNamesString(emojiByIdOrName);
     const tmp3Result = tmp3(5348);
   }
   const intl = tmp3(1114).intl;
-  let obj2 = guildId(17966);
+  let obj2 = guildId(17980);
   if (null != emojiId) {
     const obj3 = { guildId, id: emojiId };
-    let tmp9 = jsx(onChange(17965), { guildId, id: emojiId });
+    let tmp9 = jsx(onChange(17979), { guildId, id: emojiId });
     let tmp8 = jsx;
   } else {
     tmp8 = jsx;
-    const obj4 = { IconComponent: tmp3(9723).ReactionIcon };
-    tmp9 = jsx(tmp3(7023).TableRow.Icon, { IconComponent: tmp3(9723).ReactionIcon });
+    const obj4 = { IconComponent: tmp3(9725).ReactionIcon };
+    tmp9 = jsx(tmp3(7023).TableRow.Icon, { IconComponent: tmp3(9725).ReactionIcon });
   }
   const obj5 = { icon: tmp9, label: null, arrow: true, onPress: null };
   if (allEmojiNamesString == null) {

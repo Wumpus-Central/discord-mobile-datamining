@@ -1,6 +1,6 @@
-// === Module 18779: Auth ===
+// === Module 18793: Auth ===
 
-// Module 18779 (Auth)
+// Module 18793 (Auth)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import utils_PlatformUtils from "utils/PlatformUtils" /* 1363 */;
@@ -10,16 +10,16 @@ import useWideAuthViewDefault from "useWideAuthView" /* 7491 */;
 import WideAuthScrollContext from "WideAuthScrollContext" /* 7514 */;
 import Navigator from "Navigator" /* 7535 */;
 import StackNavigator from "StackNavigator" /* 7538 */;
-import RegistrationHandoff from "RegistrationHandoff" /* 18780 */;
-import useShouldShowChooseAccountDefault from "useShouldShowChooseAccount" /* 18786 */;
-import RegistrationUtils from "RegistrationUtils" /* 18789 */;
-import useIsHCaptchaModalOpenTracking from "useIsHCaptchaModalOpenTracking" /* 18831 */;
-import _mod18832 from "module_18832" /* 18832 */;
-import AuthManagerDefault from "AuthManager" /* 18833 */;
-import useOrientationLockDefault from "useOrientationLock" /* 18835 */;
+import RegistrationHandoff from "RegistrationHandoff" /* 18794 */;
+import useShouldShowChooseAccountDefault from "useShouldShowChooseAccount" /* 18800 */;
+import RegistrationUtils from "RegistrationUtils" /* 18803 */;
+import useIsHCaptchaModalOpenTracking from "useIsHCaptchaModalOpenTracking" /* 18845 */;
+import _mod18846 from "module_18846" /* 18846 */;
+import AuthManagerDefault from "AuthManager" /* 18847 */;
+import useOrientationLockDefault from "useOrientationLock" /* 18849 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import MultiAccountStore from "MultiAccountStore" /* 14021 */;
+import MultiAccountStore from "MultiAccountStore" /* 14032 */;
 
 require = fn;
 function getInitialAuthRouteStack() {
@@ -64,7 +64,7 @@ function NavigatorWithCaptchaHook() {
     closure_1(false);
   }, []);
   const obj3 = { backgroundImageSource: null, backgroundImageCover: true };
-  obj3.backgroundImageSource = _mod18832;
+  obj3.backgroundImageSource = _mod18846;
   const children = [closure_9(BackgroundImageDefault, obj3), , ];
   let tmp18Result = null;
   if (tmp5) {
@@ -145,7 +145,7 @@ get_ActivityIndicator = fn(17);
 const AuthStates = fn(1071).AuthStates;
 const jsxProd = fn(21);
 ({ jsx: closure_9, Fragment: closure_10, jsxs: closure_11 } = jsxProd);
-let RegistrationStepsUtils = fn(18781);
+let RegistrationStepsUtils = fn(18795);
 RegistrationStepsUtils = RegistrationStepsUtils.getAllAuthScreens();
 RegistrationStepsUtils = Object.entries(RegistrationStepsUtils);
 const screens = Object.fromEntries(RegistrationStepsUtils.map((item) => {
@@ -224,7 +224,7 @@ export default noop.memo(function Auth() {
     AuthManagerDefault.initialize();
     return () => closure_1_1(dependencyMap[25]).terminate();
   }, []);
-  const layoutEffect = noop.useLayoutEffect(() => closure_0(9954).trackAppUIViewed(), []);
+  const layoutEffect = noop.useLayoutEffect(() => closure_0(9956).trackAppUIViewed(), []);
   useOrientationLockDefault();
   closure_0 = noop.useRef(undefined);
   return closure_9(context.Provider, { value: noop.useMemo(() => RegistrationUtils.getTrackRegTransition(closure_0), []), children: closure_9(NavigatorWithCaptchaHook, {}) });

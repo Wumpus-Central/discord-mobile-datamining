@@ -1,6 +1,6 @@
-// === Module 11409: MediaKeyboardUtils ===
+// === Module 11430: MediaKeyboardUtils ===
 
-// Module 11409 (MediaKeyboardUtils)
+// Module 11430 (MediaKeyboardUtils)
 import applyDefault from "apply" /* 12 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
@@ -11,14 +11,14 @@ import UploadPlatform from "UploadPlatform" /* 6736 */;
 import uploader_UploadUtils from "uploader/UploadUtils" /* 6745 */;
 import utils_UploadUtils from "utils/UploadUtils" /* 6747 */;
 import NativePermissionUtilsDefault from "NativePermissionUtils" /* 6755 */;
-import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 10183 */;
-import showMediaKeyboardActionSheet from "showMediaKeyboardActionSheet" /* 11410 */;
-import navigateToThreadCreation from "navigateToThreadCreation" /* 11438 */;
+import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 10185 */;
+import showMediaKeyboardActionSheet from "showMediaKeyboardActionSheet" /* 11431 */;
+import navigateToThreadCreation from "navigateToThreadCreation" /* 11459 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1196 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;
-import UploadAttachmentStore from "UploadAttachmentStore" /* 8456 */;
+import UploadAttachmentStore from "UploadAttachmentStore" /* 8457 */;
 
 const require = globalThis.__r;
 
@@ -229,7 +229,7 @@ function handleSelectKeyboardItem(channelId, node, isIncluded, createdUsingInApp
     UploadAttachmentActionCreatorsDefault.addFile(obj2);
   }
 }
-const DraftType = fn(8449).DraftType;
+const DraftType = fn(8450).DraftType;
 const MediaKeyboardConstants = fn(1633);
 ({ MediaKeyboardTarget: closure_9, InAppCameraUsedViews: closure_10 } = MediaKeyboardConstants);
 const Constants = fn(1071);
@@ -404,8 +404,8 @@ function handleViewAllDialog(arg0) {
                         tmp2 = someResult;
                       }
                       if (!tmp2) {
-                        c1(10183).remove(found.id, origin.id, ChannelMessage.ChannelMessage);
-                        const obj = c1(10183);
+                        c1(10185).remove(found.id, origin.id, ChannelMessage.ChannelMessage);
+                        const obj = c1(10185);
                       }
                     });
                   }
@@ -760,13 +760,13 @@ function showSimpleMediaKeyboard(channel) {
                             const assets = didCancel.assets;
                             let someResult;
                             if (assets != null) {
-                              someResult = assets.some(/* F149715 */ function() { ... });
+                              someResult = assets.some(/* F149816 */ function() { ... });
                             }
                             tmp2 = someResult;
                           }
                           if (!tmp2) {
-                            c1(10183).remove(found.id, origin.id, ChannelMessage.ChannelMessage);
-                            const obj = c1(10183);
+                            c1(10185).remove(found.id, origin.id, ChannelMessage.ChannelMessage);
+                            const obj = c1(10185);
                           }
                         });
                       }
@@ -1134,13 +1134,13 @@ function showSimpleMediaKeyboard(channel) {
                             const assets = didCancel.assets;
                             let someResult;
                             if (assets != null) {
-                              someResult = assets.some(/* F149715 */ function() { ... });
+                              someResult = assets.some(/* F149816 */ function() { ... });
                             }
                             tmp2 = someResult;
                           }
                           if (!tmp2) {
-                            c1(10183).remove(found.id, origin.id, ChannelMessage.ChannelMessage);
-                            const obj = c1(10183);
+                            c1(10185).remove(found.id, origin.id, ChannelMessage.ChannelMessage);
+                            const obj = c1(10185);
                           }
                         });
                       }

@@ -1,12 +1,12 @@
-// === Module 8040: conjureAppInServer ===
+// === Module 8041: conjureAppInServer ===
 
-// Module 8040 (conjureAppInServer)
+// Module 8041 (conjureAppInServer)
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
 import ConjureUtils from "ConjureUtils" /* 7906 */;
-import conjureBotPermissions from "conjureBotPermissions" /* 7992 */;
+import conjureBotPermissions from "conjureBotPermissions" /* 7993 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
-import UserProfileStore from "UserProfileStore" /* 8041 */;
+import UserProfileStore from "UserProfileStore" /* 8042 */;
 import GuildChannelStore from "GuildChannelStore" /* 5329 */;
 import GuildRoleStore from "GuildRoleStore" /* 5305 */;
 import GuildStore from "GuildStore" /* 5262 */;

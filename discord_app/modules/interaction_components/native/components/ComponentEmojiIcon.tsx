@@ -1,6 +1,6 @@
-// === Module 13105: ComponentEmojiIcon ===
+// === Module 13116: ComponentEmojiIcon ===
 
-// Module 13105 (ComponentEmojiIcon)
+// Module 13116 (ComponentEmojiIcon)
 import nativeDefault from "native" /* 575 */;
 import EmojiDefault from "Emoji" /* 7799 */;
 import noop from "module_19" /* 19 */;

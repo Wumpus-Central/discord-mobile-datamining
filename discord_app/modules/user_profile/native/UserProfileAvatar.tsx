@@ -1,9 +1,9 @@
-// === Module 9090: UserProfileAvatar ===
+// === Module 9091: UserProfileAvatar ===
 
-// Module 9090 (UserProfileAvatar)
-import UserProfileSharedStylesDefault from "UserProfileSharedStyles" /* 9074 */;
-import HeaderAvatarDefault from "HeaderAvatar" /* 9091 */;
-import openUserProfileAvatarMediaViewerDefault from "openUserProfileAvatarMediaViewer" /* 9102 */;
+// Module 9091 (UserProfileAvatar)
+import UserProfileSharedStylesDefault from "UserProfileSharedStyles" /* 9075 */;
+import HeaderAvatarDefault from "HeaderAvatar" /* 9092 */;
+import openUserProfileAvatarMediaViewerDefault from "openUserProfileAvatarMediaViewer" /* 9103 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;
@@ -35,7 +35,7 @@ class UserProfileAvatar {
   }
 }
 const View = fn(17).View;
-const TrackUserProfileActions = fn(8979).TrackUserProfileActions;
+const TrackUserProfileActions = fn(8980).TrackUserProfileActions;
 const AVATAR_SIZE_VARIANT = fn(7888).AVATAR_SIZE_VARIANT;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, Fragment: closure_8, jsxs: closure_9 } = jsxProd);

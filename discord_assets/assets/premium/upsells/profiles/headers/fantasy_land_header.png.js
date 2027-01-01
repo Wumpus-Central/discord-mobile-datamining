@@ -1,6 +1,6 @@
-// === Module 17252: ? ===
+// === Module 17266: ? ===
 
-// Module 17252
+// Module 17266
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/premium/upsells/profiles/headers/fantasy_land_header.png.js");

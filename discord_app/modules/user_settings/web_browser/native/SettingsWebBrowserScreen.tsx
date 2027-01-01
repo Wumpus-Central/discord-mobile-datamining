@@ -1,12 +1,12 @@
-// === Module 18214: SettingsWebBrowserScreen ===
+// === Module 18228: SettingsWebBrowserScreen ===
 
-// Module 18214 (SettingsWebBrowserScreen)
-import SettingBuilders from "SettingBuilders" /* 12528 */;
-import SettingLayoutDefault from "SettingLayout" /* 17334 */;
+// Module 18228 (SettingsWebBrowserScreen)
+import SettingBuilders from "SettingBuilders" /* 12539 */;
+import SettingLayoutDefault from "SettingLayout" /* 17348 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
-const MobileUserSettings = fn(8658).MobileUserSettings;
+const MobileUserSettings = fn(8659).MobileUserSettings;
 const jsx = fn(21).jsx;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_settings/web_browser/native/SettingsWebBrowserScreen.tsx");

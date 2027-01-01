@@ -1,12 +1,12 @@
-// === Module 8907: ProfileCustomizationUtils ===
+// === Module 8908: ProfileCustomizationUtils ===
 
-// Module 8907 (ProfileCustomizationUtils)
+// Module 8908 (ProfileCustomizationUtils)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1114 */;
 import shared from "shared" /* 5405 */;
 import noop from "module_19" /* 19 */;
-import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8899 */;
-import UserProfileStore from "UserProfileStore" /* 8041 */;
+import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8900 */;
+import UserProfileStore from "UserProfileStore" /* 8042 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
 
 const require = globalThis.__r;

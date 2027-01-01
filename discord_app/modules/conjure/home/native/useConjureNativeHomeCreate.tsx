@@ -1,9 +1,9 @@
-// === Module 11390: useConjureNativeHomeCreate ===
+// === Module 11394: useConjureNativeHomeCreate ===
 
-// Module 11390 (useConjureNativeHomeCreate)
-import conjurePendingNativeCreate from "conjurePendingNativeCreate" /* 11391 */;
-import ConjureHomeTypes from "ConjureHomeTypes" /* 11393 */;
-import ConjureChatActionCreators from "ConjureChatActionCreators" /* 11394 */;
+// Module 11394 (useConjureNativeHomeCreate)
+import conjurePendingNativeCreate from "conjurePendingNativeCreate" /* 11395 */;
+import ConjureHomeTypes from "ConjureHomeTypes" /* 11397 */;
+import ConjureChatActionCreators from "ConjureChatActionCreators" /* 11398 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

@@ -1,10 +1,10 @@
-// === Module 9308: openChannelSecondaryViewChat ===
+// === Module 9310: openChannelSecondaryViewChat ===
 
-// Module 9308 (openChannelSecondaryViewChat)
+// Module 9310 (openChannelSecondaryViewChat)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import NavigationRouteUtils from "NavigationRouteUtils" /* 5543 */;
 import RootNavigationRef from "RootNavigationRef" /* 5544 */;
-import MessageManagerDefault from "MessageManager" /* 9245 */;
+import MessageManagerDefault from "MessageManager" /* 9247 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 
@@ -45,7 +45,7 @@ function dismissChannelSecondaryViewChat(id) {
   }
   const obj3 = require("RootNavigationRef");
 }
-const AppChannelInlineChatStore = fn(9309);
+const AppChannelInlineChatStore = fn(9311);
 ({ closeAppChannelInlineChat: hasOwnProperty, openAppChannelInlineChat: closure_6 } = AppChannelInlineChatStore);
 const Constants = fn(1071);
 ({ ChannelTypes: metroImportDefault, ME: closure_8 } = Constants);

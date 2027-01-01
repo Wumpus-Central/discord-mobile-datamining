@@ -1,8 +1,8 @@
-// === Module 19582: HomeWelcomeMessage ===
+// === Module 19596: HomeWelcomeMessage ===
 
-// Module 19582 (HomeWelcomeMessage)
+// Module 19596 (HomeWelcomeMessage)
 import nativeDefault from "native" /* 575 */;
-import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8995 */;
+import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8996 */;
 import noop from "module_19" /* 19 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import UserStore from "UserStore" /* 1392 */;

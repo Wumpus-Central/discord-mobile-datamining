@@ -1,6 +1,6 @@
-// === Module 12982: getGameOrganizationInviteAnalyticsProperties ===
+// === Module 12993: getGameOrganizationInviteAnalyticsProperties ===
 
-// Module 12982 (getGameOrganizationInviteAnalyticsProperties)
+// Module 12993 (getGameOrganizationInviteAnalyticsProperties)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/game_organization_invites/getGameOrganizationInviteAnalyticsProperties.tsx");

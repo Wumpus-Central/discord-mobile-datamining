@@ -1,9 +1,9 @@
-// === Module 8806: usePremiumDiscountOfferCandidates ===
+// === Module 8807: usePremiumDiscountOfferCandidates ===
 
-// Module 8806 (usePremiumDiscountOfferCandidates)
+// Module 8807 (usePremiumDiscountOfferCandidates)
 import useStateFromStores from "useStateFromStores" /* 563 */;
-import useDiscountOfferDefault from "useDiscountOffer" /* 8805 */;
-import GenericUserOffersExperimentDefault from "GenericUserOffersExperiment" /* 8807 */;
+import useDiscountOfferDefault from "useDiscountOffer" /* 8806 */;
+import GenericUserOffersExperimentDefault from "GenericUserOffersExperiment" /* 8808 */;
 import UserOfferStore from "UserOfferStore" /* 6222 */;
 
 require = fn;

@@ -1,6 +1,6 @@
-// === Module 18870: MessagesHeader ===
+// === Module 18884: MessagesHeader ===
 
-// Module 18870 (MessagesHeader)
+// Module 18884 (MessagesHeader)
 import nativeDefault from "native" /* 575 */;
 import _modDef1662 from "module_1662" /* 1662 */;
 import ButtonConstants from "ButtonConstants" /* 5945 */;
@@ -8,8 +8,8 @@ import useScaledTextLineHeight from "useScaledTextLineHeight" /* 5964 */;
 import _modDef6126 from "module_6126" /* 6126 */;
 import HeaderDebugOverlayDefault from "HeaderDebugOverlay" /* 7052 */;
 import _modDef7589 from "module_7589" /* 7589 */;
-import MobileVisualRefreshExperiment from "MobileVisualRefreshExperiment" /* 13843 */;
-import MessageRequestsButtonDefault from "MessageRequestsButton" /* 18871 */;
+import MobileVisualRefreshExperiment from "MobileVisualRefreshExperiment" /* 13854 */;
+import MessageRequestsButtonDefault from "MessageRequestsButton" /* 18885 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;

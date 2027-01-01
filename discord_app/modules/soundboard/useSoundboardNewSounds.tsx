@@ -1,6 +1,6 @@
-// === Module 19382: useSoundboardNewSounds ===
+// === Module 19396: useSoundboardNewSounds ===
 
-// Module 19382 (useSoundboardNewSounds)
+// Module 19396 (useSoundboardNewSounds)
 import dismissible_content from "dismissible_content" /* 5234 */;
 import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 7934 */;
 import _slicedToArray from "module_32" /* 32 */;

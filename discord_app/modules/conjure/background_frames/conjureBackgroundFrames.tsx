@@ -1,16 +1,16 @@
-// === Module 12310: conjureBackgroundFrames ===
+// === Module 12321: conjureBackgroundFrames ===
 
-// Module 12310 (conjureBackgroundFrames)
+// Module 12321 (conjureBackgroundFrames)
 import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5581 */;
 import getChannelIdForEmbeddedSurfaceDefault from "getChannelIdForEmbeddedSurface" /* 5588 */;
 import conjureDMAppChannel from "conjureDMAppChannel" /* 7908 */;
-import leaveFrame from "leaveFrame" /* 8039 */;
-import FramesActionCreatorsDefault from "FramesActionCreators" /* 10108 */;
-import conjurePinnedUseModeFrame from "conjurePinnedUseModeFrame" /* 12290 */;
-import validateConjureAppFrame from "validateConjureAppFrame" /* 12291 */;
-import conjureBackgroundFrameRules from "conjureBackgroundFrameRules" /* 12298 */;
-import frameRunsInBackgroundDefault from "frameRunsInBackground" /* 12299 */;
-import conjureBackgroundFramePlatformDefault from "conjureBackgroundFramePlatform" /* 12301 */;
+import leaveFrame from "leaveFrame" /* 8040 */;
+import FramesActionCreatorsDefault from "FramesActionCreators" /* 10110 */;
+import conjurePinnedUseModeFrame from "conjurePinnedUseModeFrame" /* 12301 */;
+import validateConjureAppFrame from "validateConjureAppFrame" /* 12302 */;
+import conjureBackgroundFrameRules from "conjureBackgroundFrameRules" /* 12309 */;
+import frameRunsInBackgroundDefault from "frameRunsInBackground" /* 12310 */;
+import conjureBackgroundFramePlatformDefault from "conjureBackgroundFramePlatform" /* 12312 */;
 import noop from "module_19" /* 19 */;
 import FramesStore from "FramesStore" /* 5579 */;
 import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1196 */;
@@ -203,12 +203,12 @@ export function returnToConjureFrameSurface(frame) {
             }
             const obj = { viewId: instanceKey };
             conjureDMAppChannel.openDMAppChannel(channel.id, obj);
-            const tmp7Result2 = conjureDMAppChannel;
+            const tmp6Result2 = conjureDMAppChannel;
           }
           return conjureBackgroundFramePlatformDefault.openSurfaceChannel(frame.surface, channel);
         }
       }
-      const tmp7Result = conjurePinnedUseModeFrame;
+      const tmp6Result = conjurePinnedUseModeFrame;
     }
     obj6 = validateConjureAppFrame;
   }

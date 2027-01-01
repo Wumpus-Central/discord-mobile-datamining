@@ -1,6 +1,6 @@
-// === Module 19726: ConjureTodoState ===
+// === Module 19730: ConjureTodoState ===
 
-// Module 19726 (ConjureTodoState)
+// Module 19730 (ConjureTodoState)
 import conjureChatTurns from "conjureChatTurns" /* 7982 */;
 import ConjureTimelineTree from "ConjureTimelineTree" /* 7985 */;
 import size from "module_2" /* 2 */;
@@ -26,11 +26,11 @@ export function todoLabel(activeForm, todoMarkResult) {
   }
   text = activeForm.text;
 }
-export function checklistLive(memo) {
-  const turnSettledResult = conjureChatTurns.turnSettled(memo);
+export function checklistLive(message) {
+  const turnSettledResult = conjureChatTurns.turnSettled(message);
   let tmp2 = !turnSettledResult;
   if (!turnSettledResult) {
-    tmp2 = true !== memo.stopRequested;
+    tmp2 = true !== message.stopRequested;
   }
   return tmp2;
 }

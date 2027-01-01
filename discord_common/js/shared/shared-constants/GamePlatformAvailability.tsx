@@ -1,6 +1,6 @@
-// === Module 13988: GamePlatformAvailability ===
+// === Module 13999: GamePlatformAvailability ===
 
-// Module 13988 (GamePlatformAvailability)
+// Module 13999 (GamePlatformAvailability)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/GamePlatformAvailability.tsx");

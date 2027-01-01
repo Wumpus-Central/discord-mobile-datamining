@@ -1,16 +1,16 @@
-// === Module 12902: Chat ===
+// === Module 12913: Chat ===
 
-// Module 12902 (Chat)
+// Module 12913 (Chat)
 import initialize from "initialize" /* 504 */;
-import ChatNativeComponentDefault from "ChatNativeComponent" /* 12144 */;
-import ChatListNativeComponentDefault from "ChatListNativeComponent" /* 12909 */;
+import ChatNativeComponentDefault from "ChatNativeComponent" /* 12155 */;
+import ChatListNativeComponentDefault from "ChatListNativeComponent" /* 12920 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 
 require = fn;
 function DCDChatList() {
   const tmp = closure_7();
-  navigationTTIContentPainted = navigationTTIContentPainted(12903).useNavigationTTIContentPainted();
+  navigationTTIContentPainted = navigationTTIContentPainted(12914).useNavigationTTIContentPainted();
   items = [navigationTTIContentPainted];
   const memo = noop.useMemo(() => {
     const Gesture = navigationTTIContentPainted(dependencyMap[5]).Gesture;
@@ -20,8 +20,8 @@ function DCDChatList() {
   const callback = noop.useCallback((nativeEvent) => navigationTTIContentPainted(nativeEvent.nativeEvent), items);
   const obj2 = { gesture: memo, children: null };
   const obj3 = { style: tmp.chatList, floatingChatInputEnabled: true, onContentPaintStateChange: callback, children: null };
-  const obj = navigationTTIContentPainted(12903);
-  obj3.children = closure_5(navigationTTIContentPainted(12910).TTIFirstContentfulPaint, { label: "chat_list_android" });
+  const obj = navigationTTIContentPainted(12914);
+  obj3.children = closure_5(navigationTTIContentPainted(12921).TTIFirstContentfulPaint, { label: "chat_list_android" });
   obj2.children = closure_5(ChatListNativeComponentDefault, obj3);
   return closure_5(navigationTTIContentPainted(7190).GestureDetector, obj2);
 }

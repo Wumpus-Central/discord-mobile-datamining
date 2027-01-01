@@ -1,6 +1,6 @@
-// === Module 17283: UserProfileEditConstants ===
+// === Module 17297: UserProfileEditConstants ===
 
-// Module 17283 (UserProfileEditConstants)
+// Module 17297 (UserProfileEditConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/user_settings/profiles/native/UserProfileEditConstants.tsx");

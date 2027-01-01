@@ -1,6 +1,6 @@
-// === Module 15278: ProvisionalAccountNoCallAllowed ===
+// === Module 15292: ProvisionalAccountNoCallAllowed ===
 
-// Module 15278 (ProvisionalAccountNoCallAllowed)
+// Module 15292 (ProvisionalAccountNoCallAllowed)
 import util from "util" /* 1114 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2198 */;
 import AlertModal from "AlertModal" /* 5852 */;

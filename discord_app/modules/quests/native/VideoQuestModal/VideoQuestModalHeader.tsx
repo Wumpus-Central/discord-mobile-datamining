@@ -1,13 +1,13 @@
-// === Module 17846: VideoQuestModalHeader ===
+// === Module 17860: VideoQuestModalHeader ===
 
-// Module 17846 (VideoQuestModalHeader)
+// Module 17860 (VideoQuestModalHeader)
 import nativeDefault from "native" /* 575 */;
-import QuestTaskUtils from "QuestTaskUtils" /* 9944 */;
+import QuestTaskUtils from "QuestTaskUtils" /* 9946 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
-const useVideoQuestUIStore = fn(9899).useVideoQuestUIStore;
+const useVideoQuestUIStore = fn(9901).useVideoQuestUIStore;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
 const createStyles = fn(5398);
@@ -28,9 +28,9 @@ export default function VideoQuestModalHeader(showCurrentVideoTime) {
   const withTextShadow = showCurrentVideoTime.withTextShadow;
   let textShadow = undefined !== withTextShadow && withTextShadow;
   const tmp2 = closure_7();
-  quest = quest(17821).useVideoQuestModalContext().quest;
-  let obj = quest(17821);
-  const questTaskDetails = quest(9930).useQuestTaskDetails(quest);
+  quest = quest(17835).useVideoQuestModalContext().quest;
+  let obj = quest(17835);
+  const questTaskDetails = quest(9932).useQuestTaskDetails(quest);
   const tmp6 = useVideoQuestUIStore((arg0) => {
     let tmp = arg0.videoProgress[quest.id];
     if (tmp == null) {
@@ -47,8 +47,8 @@ export default function VideoQuestModalHeader(showCurrentVideoTime) {
     completedAt = userStatus.completedAt;
   }
   if (null == completedAt) {
-    const videoQuestProgressRemainingAccessibilityLabel = tmp3(10101).getVideoQuestProgressRemainingAccessibilityLabel(questTaskDetails, tmp8);
-    const tmp3Result = tmp3(10101);
+    const videoQuestProgressRemainingAccessibilityLabel = tmp3(10103).getVideoQuestProgressRemainingAccessibilityLabel(questTaskDetails, tmp8);
+    const tmp3Result = tmp3(10103);
   }
   const obj3 = { style: null, children: null };
   items = [tmp2.videoContentHeaderWrapper, style];
@@ -77,7 +77,7 @@ export default function VideoQuestModalHeader(showCurrentVideoTime) {
   obj7.children = gamePublisher;
   items1[1] = closure_5(quest(5926).Text, obj7);
   obj4.children = items1;
-  const items2 = [closure_6(View, obj4), closure_5(questTaskDetails(17842), { iconColor: closeButtonIconColor, onClose })];
+  const items2 = [closure_6(View, obj4), closure_5(questTaskDetails(17856), { iconColor: closeButtonIconColor, onClose })];
   obj3.children = items2;
   return closure_6(View, obj3);
 };

@@ -1,6 +1,6 @@
-// === Module 11716: MediaPostMultipleThumbnailActionSheet ===
+// === Module 11727: MediaPostMultipleThumbnailActionSheet ===
 
-// Module 11716 (MediaPostMultipleThumbnailActionSheet)
+// Module 11727 (MediaPostMultipleThumbnailActionSheet)
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
 import noop from "module_19" /* 19 */;

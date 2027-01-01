@@ -1,7 +1,7 @@
-// === Module 20494: MorphablePanelUtils ===
+// === Module 20500: MorphablePanelUtils ===
 
-// Module 20494 (MorphablePanelUtils)
-import MorphablePanelConstants from "MorphablePanelConstants" /* 12252 */;
+// Module 20500 (MorphablePanelUtils)
+import MorphablePanelConstants from "MorphablePanelConstants" /* 12263 */;
 import size from "module_2" /* 2 */;
 
 let items = [{ code: "(function clamp_MorphablePanelUtilsTsx1(value,min,max){return Math.min(Math.max(value,min),max);})" }];

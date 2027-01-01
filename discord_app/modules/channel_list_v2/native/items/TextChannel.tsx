@@ -1,15 +1,15 @@
-// === Module 19074: TextChannel ===
+// === Module 19088: TextChannel ===
 
-// Module 19074 (TextChannel)
+// Module 19088 (TextChannel)
 import nativeDefault from "native" /* 575 */;
 import RoutingSourcesDefault from "RoutingSources" /* 1112 */;
 import transitionToChannel from "transitionToChannel" /* 5966 */;
 import useChannelRoleSubscriptionStatus from "useChannelRoleSubscriptionStatus" /* 6904 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8191 */;
-import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10879 */;
-import AppChannelTransition from "AppChannelTransition" /* 12314 */;
-import closeAndExitAppChannelDefault from "closeAndExitAppChannel" /* 14452 */;
-import preloadChannelAppFrame from "preloadChannelAppFrame" /* 19075 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8192 */;
+import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10881 */;
+import AppChannelTransition from "AppChannelTransition" /* 12325 */;
+import closeAndExitAppChannelDefault from "closeAndExitAppChannel" /* 14465 */;
+import preloadChannelAppFrame from "preloadChannelAppFrame" /* 19089 */;
 import noop from "module_19" /* 19 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5249 */;
 import GatedChannelStore from "GatedChannelStore" /* 5303 */;

@@ -1,6 +1,6 @@
-// === Module 19758: conjureTipTurn ===
+// === Module 19760: conjureTipTurn ===
 
-// Module 19758 (conjureTipTurn)
+// Module 19760 (conjureTipTurn)
 import conjureChatTurns from "conjureChatTurns" /* 7982 */;
 import size from "module_2" /* 2 */;
 

@@ -1,15 +1,15 @@
-// === Module 14969: GlobalStageChannelStatus ===
+// === Module 14982: GlobalStageChannelStatus ===
 
-// Module 14969 (GlobalStageChannelStatus)
+// Module 14982 (GlobalStageChannelStatus)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import useMountEffectDefault from "useMountEffect" /* 5935 */;
 import useChannelNameDefault from "useChannelName" /* 6023 */;
-import StageChannelActionCreators from "StageChannelActionCreators" /* 8183 */;
-import StatusBarDefault from "StatusBar" /* 10135 */;
-import useCanSpeakInChannelDefault from "useCanSpeakInChannel" /* 10160 */;
-import useIsInvitedToSpeakDefault from "useIsInvitedToSpeak" /* 12208 */;
-import PushNotificationDefault from "PushNotification" /* 14014 */;
+import StageChannelActionCreators from "StageChannelActionCreators" /* 8184 */;
+import StatusBarDefault from "StatusBar" /* 10137 */;
+import useCanSpeakInChannelDefault from "useCanSpeakInChannel" /* 10162 */;
+import useIsInvitedToSpeakDefault from "useIsInvitedToSpeak" /* 12219 */;
+import PushNotificationDefault from "PushNotification" /* 14025 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -51,14 +51,14 @@ class StageChannelRaiseHandAck {
               if (null != id) {
                 if (obj9.shouldAgeVerifyToSpeakForCurrentUser(id.id)) {
                   const obj5 = { entryPoint: tmp3(6063).AgeVerificationModalEntryPoint.STAGE_CHANNEL_RAISE_HAND };
-                  const result = v2(8207).showAgeVerificationGetStartedModal(obj5);
-                  const obj4 = v2(8207);
+                  const result = v2(8208).showAgeVerificationGetStartedModal(obj5);
+                  const obj4 = v2(8208);
                 } else {
                   dependencyMap(true);
                   dependencyMap = 1;
                   v2 = 2;
                   c4 = 1;
-                  const obj6 = { value: tmp3(8183).audienceAckRequestToSpeak(id, false), done: false };
+                  const obj6 = { value: tmp3(8184).audienceAckRequestToSpeak(id, false), done: false };
                   return obj6;
                 }
                 obj9 = tmp3(6249);
@@ -76,8 +76,8 @@ class StageChannelRaiseHandAck {
             dependencyMap = 0;
             closure_128_3(false);
             if (null == key.getKey()) {
-              tmp29(8178).openStageChannel(closure_128_0);
-              const obj8 = tmp29(8178);
+              tmp29(8179).openStageChannel(closure_128_0);
+              const obj8 = tmp29(8179);
             }
           }
           dependencyMap = 0;

@@ -1,15 +1,15 @@
-// === Module 20824: GameConsoleManager ===
+// === Module 20830: GameConsoleManager ===
 
-// Module 20824 (GameConsoleManager)
+// Module 20830 (GameConsoleManager)
 import LoggerDefault from "Logger" /* 3 */;
 import _modDef38 from "module_38" /* 38 */;
 import util from "util" /* 1114 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
 import Timers from "Timers" /* 5246 */;
 import AudioActionCreatorsDefault from "AudioActionCreators" /* 5753 */;
-import GameConsoleActionCreators from "GameConsoleActionCreators" /* 15077 */;
-import GameConsoleAlertUtilsDefault from "GameConsoleAlertUtils" /* 15081 */;
-import _modDef20825 from "module_20825" /* 20825 */;
+import GameConsoleActionCreators from "GameConsoleActionCreators" /* 15090 */;
+import GameConsoleAlertUtilsDefault from "GameConsoleAlertUtils" /* 15094 */;
+import _modDef20831 from "module_20831" /* 20831 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import MediaEngineStore from "MediaEngineStore" /* 2140 */;
@@ -92,7 +92,7 @@ let closure_15 = async function _syncLocalState(arg0) {
     }
   })();
 };
-const GameConsoleConstants = fn(8109);
+const GameConsoleConstants = fn(8110);
 ({ GAME_CONSOLE_SESSIONS: closure_10, USER_ACTION_REQUIRED_ERROR_CODES: closure_11 } = GameConsoleConstants);
 const MediaEngineContextTypes = fn(5603).MediaEngineContextTypes;
 let closure_13 = new LoggerDefault("GameConsoleManager");
@@ -225,8 +225,8 @@ const prototype = function GameConsoleManager() {
   applyArgumentsResult.handleWaitForRemoteSession = function handleWaitForRemoteSession() {
     const awaitRemoteTimeout = applyArgumentsResult.awaitRemoteTimeout;
     awaitRemoteTimeout.start(60000, () => {
-      closure_1_0(15077).disconnectRemote();
-      const obj = closure_1_0(15077);
+      closure_1_0(15090).disconnectRemote();
+      const obj = closure_1_0(15090);
       const obj3 = { title: null, body: null };
       const intl = closure_1_0(1114).intl;
       obj3.title = intl.string(closure_1_0(1114).t.wGMxr3);
@@ -259,7 +259,7 @@ const prototype = function GameConsoleManager() {
             obj.name = intl2.string(util.t["UQMV/E"]);
             device = obj;
           }
-          const tmp8Result = _modDef20825(device, result, error);
+          const tmp8Result = _modDef20831(device, result, error);
           if (null != tmp8Result) {
             const obj2 = { title: null, body: null, errorCodeMessage: null, reconnectPlatformType: null };
             ({ title: obj3.title, body: obj3.body, errorCodeMessage: obj3.errorCodeMessage } = tmp8Result);

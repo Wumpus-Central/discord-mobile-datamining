@@ -1,6 +1,6 @@
-// === Module 9400: ChannelPermissionsUtils ===
+// === Module 9402: ChannelPermissionsUtils ===
 
-// Module 9400 (ChannelPermissionsUtils)
+// Module 9402 (ChannelPermissionsUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
 import util from "util" /* 1114 */;
@@ -11,8 +11,8 @@ import GuildRoleUtils from "GuildRoleUtils" /* 5309 */;
 import PermissionUtilsAll from "PermissionUtils" /* 5335 */;
 import UserUtilsDefault from "UserUtils" /* 5599 */;
 import ChannelUtils from "ChannelUtils" /* 6014 */;
-import ChannelPermissionsConstants from "ChannelPermissionsConstants" /* 8186 */;
-import ChannelSettingsPermissionsActionCreators from "ChannelSettingsPermissionsActionCreators" /* 9401 */;
+import ChannelPermissionsConstants from "ChannelPermissionsConstants" /* 8187 */;
+import ChannelSettingsPermissionsActionCreators from "ChannelSettingsPermissionsActionCreators" /* 9403 */;
 import GuildRoleRecord from "GuildRoleRecord" /* 5306 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
 import UserStore from "UserStore" /* 1392 */;

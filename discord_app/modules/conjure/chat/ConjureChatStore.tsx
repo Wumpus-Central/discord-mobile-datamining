@@ -10,6 +10,7 @@ import conjureStepTimeline from "conjureStepTimeline" /* 7983 */;
 import conjureChatHistory from "conjureChatHistory" /* 7984 */;
 import conjureAgentReaction from "conjureAgentReaction" /* 7986 */;
 import conjureAgentHiddenMessages from "conjureAgentHiddenMessages" /* 7987 */;
+import conjurePendingCreateId from "conjurePendingCreateId" /* 7988 */;
 import _slicedToArray from "module_32" /* 32 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
@@ -1685,6 +1686,7 @@ const conjureChatStore = new ConjureChatStore(DispatcherDefault, {
   CONJURE_CHAT_TURN_FINISHED: function handleChatTurnFinished(discardSetupRequest) {
     ({ projectId, summary: require, turnId } = discardSetupRequest);
     discardSetupRequest = discardSetupRequest.discardSetupRequest;
+    ({ awaitsRelease, interrupted } = discardSetupRequest);
     value = map.get(projectId);
     let tmp = null != value;
     if (tmp) {
@@ -1748,10 +1750,10 @@ const conjureChatStore = new ConjureChatStore(DispatcherDefault, {
     if (obj2.hasOpenTurn(map.get(projectId))) {
       let tmp12 = null != turnId;
       if (tmp12) {
-        const value4 = map6.get(projectId);
+        const value5 = map6.get(projectId);
         let turnId1;
-        if (value4 != null) {
-          turnId1 = value4.turnId;
+        if (value5 != null) {
+          turnId1 = value5.turnId;
         }
         tmp12 = turnId1 === turnId;
       }
@@ -1765,20 +1767,20 @@ const conjureChatStore = new ConjureChatStore(DispatcherDefault, {
     }
     set1.delete(projectId);
     if (tmp19) {
-      const value5 = map.get(projectId);
-      if (null != value5) {
-        const value6 = map7.get(projectId);
+      const value6 = map.get(projectId);
+      if (null != value6) {
+        const value7 = map7.get(projectId);
         let turnId2;
-        if (value6 != null) {
-          turnId2 = value6.turnId;
+        if (value7 != null) {
+          turnId2 = value7.turnId;
         }
         if (turnId2 !== turnId) {
           if (map8.get(projectId) !== turnId) {
-            const findTurnSegmentResult = require("conjureChatTurns").findTurnSegment(value5, turnId);
+            const findTurnSegmentResult = require("conjureChatTurns").findTurnSegment(value6, turnId);
             let tmp24 = -1 === findTurnSegmentResult;
             if (!tmp24) {
-              tmp24 = !require("conjureChatTurns").turnSettled(value5[findTurnSegmentResult]);
-              const tmp4Result2 = require("conjureChatTurns");
+              tmp24 = !require("conjureChatTurns").turnSettled(value6[findTurnSegmentResult]);
+              const tmp4Result3 = require("conjureChatTurns");
             }
             if (!tmp24) {
               let obj3 = { turnId, replayed: false };
@@ -1789,9 +1791,23 @@ const conjureChatStore = new ConjureChatStore(DispatcherDefault, {
         }
       }
     }
+    if (true === interrupted) {
+      const value8 = map.get(projectId);
+      if (null != value8) {
+        const newMessageResult = require("conjureChatHistory").newMessage("assistant", "");
+        newMessageResult.finished = true;
+        const _Date = Date;
+        newMessageResult.finished_at = Date.now();
+        newMessageResult.interrupted = true;
+        items = [];
+        items[HermesBuiltin.arraySpread(value8, 0)] = newMessageResult;
+        const result2 = map.set(projectId, items);
+        const tmp4Result4 = require("conjureChatHistory");
+      }
+    }
     recordThinkingTransition(projectId);
     obj2 = require("conjureChatTurns");
-    tmp19 = true === discardSetupRequest.awaitsRelease && null != turnId;
+    tmp19 = true === awaitsRelease && null != turnId;
   },
   CONJURE_CHAT_TURN_FINISHING: function handleChatTurnFinishing(arg0) {
     ({ projectId, turnId, replayed } = arg0);
@@ -1884,29 +1900,26 @@ const conjureChatStore = new ConjureChatStore(DispatcherDefault, {
             }
           });
         }
-        if (flag) {
-          mapped.push(conjureChatHistory.newMessage("assistant", ""));
-        }
-        if (tmp16) {
-          let tmp17 = mapped;
-          if (mapped === value2) {
+        if (tmp14) {
+          let tmp15 = mapped;
+          if (flag) {
             items = [];
-            HermesBuiltin.arraySpread(mapped, 0);
-            tmp17 = items;
+            const arraySpreadResult = HermesBuiltin.arraySpread(mapped, 0);
+            items[arraySpreadResult] = conjureChatHistory.newMessage("assistant", "");
+            tmp15 = items;
           }
-          const result1 = map.set(projectId, tmp17);
+          const result1 = map.set(projectId, tmp15);
           recordThinkingTransition(projectId);
         }
-        tmp16 = mapped !== value2 || flag;
+        tmp14 = mapped !== value2 || flag;
       }
     }
   },
   CONJURE_CHAT_INTERRUPTED: function handleChatInterrupted(projectId) {
     projectId = projectId.projectId;
     value = map.get(projectId);
-    if (null == value) {
-      return false;
-    } else {
+    let flag = false;
+    if (null != value) {
       const newMessageResult = conjureChatHistory.newMessage("assistant", "");
       newMessageResult.finished = true;
       const _Date = Date;
@@ -1915,7 +1928,9 @@ const conjureChatStore = new ConjureChatStore(DispatcherDefault, {
       items = [];
       items[HermesBuiltin.arraySpread(value, 0)] = newMessageResult;
       const result = map.set(projectId, items);
+      flag = true;
     }
+    return flag ? undefined : false;
   },
   CONJURE_CHAT_RUNNING_TURN_SET: function handleChatRunningTurnSet(arg0) {
     ({ projectId, turnId } = arg0);
@@ -2280,12 +2295,15 @@ const conjureChatStore = new ConjureChatStore(DispatcherDefault, {
     const nextResult = iter.next();
     while (iter !== undefined) {
       let tmp3 = nextResult;
-      let tmp5 = null == ConjureProjectStore.getProject(nextResult);
-      if (tmp5) {
-        tmp5 = purgeProject(tmp3);
-      }
-      if (tmp5) {
-        flag = true;
+      let obj = conjurePendingCreateId;
+      if (!obj.isPendingNativeCreateId(nextResult)) {
+        let tmp8 = null == ConjureProjectStore.getProject(tmp3);
+        if (tmp8) {
+          tmp8 = purgeProject(tmp3);
+        }
+        if (tmp8) {
+          flag = true;
+        }
       }
       continue;
     }

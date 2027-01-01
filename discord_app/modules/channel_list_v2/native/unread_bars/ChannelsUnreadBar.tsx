@@ -1,9 +1,9 @@
-// === Module 19020: ChannelsUnreadBar ===
+// === Module 19034: ChannelsUnreadBar ===
 
-// Module 19020 (ChannelsUnreadBar)
+// Module 19034 (ChannelsUnreadBar)
 import nativeDefault from "native" /* 575 */;
 import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5786 */;
-import useIsUsingClientThemeDefault from "useIsUsingClientTheme" /* 9300 */;
+import useIsUsingClientThemeDefault from "useIsUsingClientTheme" /* 9302 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import module_1662 from "module_1662" /* 1662 */;
@@ -269,9 +269,9 @@ export default noop.memo(function ChannelsUnreadBar(position) {
   if (first) {
     let ArrowSmallUpIcon = tmp7(6981).AtIcon;
   } else if ("bottom" === position) {
-    ArrowSmallUpIcon = tmp7(15323).ArrowSmallDownIcon;
+    ArrowSmallUpIcon = tmp7(15337).ArrowSmallDownIcon;
   } else {
-    ArrowSmallUpIcon = tmp7(15321).ArrowSmallUpIcon;
+    ArrowSmallUpIcon = tmp7(15335).ArrowSmallUpIcon;
   }
   const tmp4Result = nativeDefault;
   if (first) {

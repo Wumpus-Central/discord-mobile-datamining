@@ -1,6 +1,6 @@
-// === Module 11108: ApplicationWidgetLayoutName ===
+// === Module 11110: ApplicationWidgetLayoutName ===
 
-// Module 11108 (ApplicationWidgetLayoutName)
+// Module 11110 (ApplicationWidgetLayoutName)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/ApplicationWidgetLayoutName.tsx");

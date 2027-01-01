@@ -1,9 +1,9 @@
-// === Module 20963: ModerationIcon ===
+// === Module 20969: ModerationIcon ===
 
-// Module 20963 (ModerationIcon)
+// Module 20969 (ModerationIcon)
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage from "BaseIconImage" /* 6121 */;
-import _mod20964 from "module_20964" /* 20964 */;
+import _mod20970 from "module_20970" /* 20970 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function ModerationIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod20964, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod20970, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

@@ -1,11 +1,11 @@
-// === Module 16304: message_previews/MessagePreviewStore ===
+// === Module 16318: message_previews/MessagePreviewStore ===
 
-// Module 16304 (message_previews/MessagePreviewStore)
+// Module 16318 (message_previews/MessagePreviewStore)
 import LoggerDefault from "Logger" /* 3 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import requireSortedDescending from "requireSortedDescending" /* 6726 */;
-import PreviewData from "PreviewData" /* 16305 */;
+import PreviewData from "PreviewData" /* 16319 */;
 import _slicedToArray from "module_32" /* 32 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import MessageStore from "MessageStore" /* 6334 */;

@@ -1,19 +1,19 @@
-// === Module 9880: CampaignDevToolsUtils ===
+// === Module 9882: CampaignDevToolsUtils ===
 
-// Module 9880 (CampaignDevToolsUtils)
+// Module 9882 (CampaignDevToolsUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import util from "util" /* 1114 */;
 import ProtoUtils from "ProtoUtils" /* 1237 */;
 import dismissible_content from "dismissible_content" /* 5234 */;
-import MarketingSurfaceType from "MarketingSurfaceType" /* 9833 */;
-import premium_marketing_component_properties from "premium_marketing_component_properties" /* 9834 */;
-import constants from "constants" /* 9879 */;
-import _mod9881 from "module_9881" /* 9881 */;
-import MarketingComponentPlatform from "MarketingComponentPlatform" /* 9884 */;
-import resolveLocalizedProperties from "resolveLocalizedProperties" /* 9885 */;
-import MarketingStringFormat from "MarketingStringFormat" /* 9888 */;
-import MobileBottomSheetDismissibleContent from "MobileBottomSheetDismissibleContent" /* 9889 */;
-import MarketingComponentRecord from "MarketingComponentRecord" /* 9831 */;
+import MarketingSurfaceType from "MarketingSurfaceType" /* 9835 */;
+import premium_marketing_component_properties from "premium_marketing_component_properties" /* 9836 */;
+import constants from "constants" /* 9881 */;
+import _mod9883 from "module_9883" /* 9883 */;
+import MarketingComponentPlatform from "MarketingComponentPlatform" /* 9886 */;
+import resolveLocalizedProperties from "resolveLocalizedProperties" /* 9887 */;
+import MarketingStringFormat from "MarketingStringFormat" /* 9890 */;
+import MobileBottomSheetDismissibleContent from "MobileBottomSheetDismissibleContent" /* 9891 */;
+import MarketingComponentRecord from "MarketingComponentRecord" /* 9833 */;
 
 require = fn;
 function campaignState(start_date, timestamp) {
@@ -215,27 +215,27 @@ let obj = { DRAFT: "Draft", UPCOMING: "Upcoming", ACTIVE: "Active", ENDED: "Ende
 let closure_6 = { [obj.DRAFT]: "start_date", [obj.UPCOMING]: "start_date", [obj.ACTIVE]: "end_date", [obj.ENDED]: "end_date" };
 let obj2 = {};
 let items = [fn(5234).DismissibleContent.PREMIUM_MARKETING_MOMENT_DESKTOP_ANNOUNCEMENT_MODAL];
-obj2[fn(9833).MarketingSurfaceType.ANNOUNCEMENT_MODAL_VARIANT_1] = items;
+obj2[fn(9835).MarketingSurfaceType.ANNOUNCEMENT_MODAL_VARIANT_1] = items;
 let items1 = [fn(5234).DismissibleContent.PREMIUM_TAB_MARKETING_MOMENT_OFFER_BADGE];
-obj2[fn(9833).MarketingSurfaceType.PREMIUM_TAB] = items1;
+obj2[fn(9835).MarketingSurfaceType.PREMIUM_TAB] = items1;
 let items2 = [fn(5234).DismissibleContent.PREMIUM_MARKETING_MOMENT_REMINDER_UPSELL];
-obj2[fn(9833).MarketingSurfaceType.PREMIUM_TAB_POPOVER] = items2;
+obj2[fn(9835).MarketingSurfaceType.PREMIUM_TAB_POPOVER] = items2;
 let items3 = [fn(5234).DismissibleContent.PREMIUM_MARKETING_MOMENT_NAGBAR_UPSELL];
-obj2[fn(9833).MarketingSurfaceType.NAGBAR] = items3;
+obj2[fn(9835).MarketingSurfaceType.NAGBAR] = items3;
 let items4 = [fn(5234).DismissibleContent.GIFTING_PROMOTION_REMINDER];
-obj2[fn(9833).MarketingSurfaceType.GIFT_REMINDER_COACHMARK] = items4;
+obj2[fn(9835).MarketingSurfaceType.GIFT_REMINDER_COACHMARK] = items4;
 let items5 = [fn(5234).DismissibleContent.GIFTING_PROMOTION_REMINDER];
-obj2[fn(9833).MarketingSurfaceType.GIFT_REMINDER_NAGBAR] = items5;
+obj2[fn(9835).MarketingSurfaceType.GIFT_REMINDER_NAGBAR] = items5;
 const items6 = [fn(5234).DismissibleContent.PREMIUM_SHOP_NAGBAR_NOTICE];
-obj2[fn(9833).MarketingSurfaceType.SHOP_NAGBAR] = items6;
+obj2[fn(9835).MarketingSurfaceType.SHOP_NAGBAR] = items6;
 const items7 = [fn(5234).DismissibleContent.SHOP_TAB_TOOLTIP];
-obj2[fn(9833).MarketingSurfaceType.SHOP_TAB_TOOLTIP] = items7;
+obj2[fn(9835).MarketingSurfaceType.SHOP_TAB_TOOLTIP] = items7;
 const items8 = [fn(5234).DismissibleContent.SHOP_TAB_TOOLTIP];
-obj2[fn(9833).MarketingSurfaceType.SHOP_COACHMARK] = items8;
+obj2[fn(9835).MarketingSurfaceType.SHOP_COACHMARK] = items8;
 const items9 = [fn(5234).DismissibleContent.GUILD_HEADER_COACHMARK];
-obj2[fn(9833).MarketingSurfaceType.GUILD_HEADER_COACHMARK] = items9;
+obj2[fn(9835).MarketingSurfaceType.GUILD_HEADER_COACHMARK] = items9;
 const items10 = [fn(5234).DismissibleContent.GUILD_BOOST_TAB_BANNER, fn(5234).DismissibleContent.GUILD_BOOST_TAB_HIGHLIGHT];
-obj2[fn(9833).MarketingSurfaceType.GUILD_BOOST_TAB_BANNER] = items10;
+obj2[fn(9835).MarketingSurfaceType.GUILD_BOOST_TAB_BANNER] = items10;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/devtools/CampaignDevToolsUtils.tsx");
 
@@ -248,7 +248,7 @@ export function filterCampaigns(campaigns, normalizeResult, arg2) {
   };
   items = [arg2, "id"];
   obj2.keys = items;
-  return _mod9881.matchSorter(campaigns, normalizeResult, obj2);
+  return _mod9883.matchSorter(campaigns, normalizeResult, obj2);
 }
 export function groupCampaigns(arg0) {
   closure_0 = arg0;
@@ -346,14 +346,14 @@ export function resolveCampaignComponents(components, arg1, arg2, endDate, arg4)
         if (undefined === closure_1_3) {
           let premiumState = closure_1_0.premiumState;
         } else if (null === closure_1_3) {
-          const obj3 = { premiumSource: closure_0(9886).PremiumSource.NONE, premiumSubscriptionType: closure_0(9887).PremiumSubscriptionType.NONE };
+          const obj3 = { premiumSource: closure_0(9888).PremiumSource.NONE, premiumSubscriptionType: closure_0(9889).PremiumSubscriptionType.NONE };
           premiumState = obj3;
         } else {
           const obj4 = {};
-          obj4[MOBILE.TIER_0] = closure_0(9887).PremiumSubscriptionType.TIER_0;
-          obj4[MOBILE.TIER_1] = closure_0(9887).PremiumSubscriptionType.TIER_1;
-          obj4[MOBILE.TIER_2] = closure_0(9887).PremiumSubscriptionType.TIER_2;
-          premiumState = { premiumSource: closure_0(9886).PremiumSource.SUBSCRIPTION, premiumSubscriptionType: obj4[closure_1_3] };
+          obj4[MOBILE.TIER_0] = closure_0(9889).PremiumSubscriptionType.TIER_0;
+          obj4[MOBILE.TIER_1] = closure_0(9889).PremiumSubscriptionType.TIER_1;
+          obj4[MOBILE.TIER_2] = closure_0(9889).PremiumSubscriptionType.TIER_2;
+          premiumState = { premiumSource: closure_0(9888).PremiumSource.SUBSCRIPTION, premiumSubscriptionType: obj4[closure_1_3] };
         }
         if (isPremiumExactlyResult) {
           let premiumSource;
@@ -379,9 +379,9 @@ export function resolveCampaignComponents(components, arg1, arg2, endDate, arg4)
       found = arr.filter((premium_type) => null == premium_type.premium_type && null == premium_type.premium_source && null == premium_type.premium_subscription_type);
     }
     return found.map((id) => {
-      obj = closure_0(9885);
+      obj = closure_0(9887);
       let tmp3 = null;
-      const localizedProperties = obj.resolveLocalizedProperties(closure_0(1237).b64ToProto(closure_0(9834).PremiumMarketingComponentProperties, id.properties), closure_1_1);
+      const localizedProperties = obj.resolveLocalizedProperties(closure_0(1237).b64ToProto(closure_0(9836).PremiumMarketingComponentProperties, id.properties), closure_1_1);
       if (null != dependencyMap) {
         const _Date = Date;
         const parsed = Date.parse(dependencyMap);
@@ -445,7 +445,7 @@ export function resolveCampaignPreviewComponents(stateFromStoresArray, stateFrom
 export function campaignDetails(found, stateFromStoresArray) {
   const timestamp = Date.now();
   const map = new Map();
-  found = stateFromStoresArray.filter((properties) => !everyResult(1237).b64ToProto(everyResult(9834).PremiumMarketingComponentProperties, properties.properties).isDefaultBase);
+  found = stateFromStoresArray.filter((properties) => !everyResult(1237).b64ToProto(everyResult(9836).PremiumMarketingComponentProperties, properties.properties).isDefaultBase);
   const everyResult = found.every((surface_id) => null != surface_id.surface_id);
   const require = everyResult;
   const iter = found[Symbol.iterator]();

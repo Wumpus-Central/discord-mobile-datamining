@@ -1,9 +1,9 @@
-// === Module 19766: ConjureTipGutterRow ===
+// === Module 19768: ConjureTipGutterRow ===
 
-// Module 19766 (ConjureTipGutterRow)
+// Module 19768 (ConjureTipGutterRow)
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5926 */;
-import ConjureNativeStatusLine from "ConjureNativeStatusLine" /* 11371 */;
+import ConjureNativeStatusLine from "ConjureNativeStatusLine" /* 11375 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

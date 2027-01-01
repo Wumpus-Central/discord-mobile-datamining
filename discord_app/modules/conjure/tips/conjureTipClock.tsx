@@ -1,6 +1,6 @@
-// === Module 11095: conjureTipClock ===
+// === Module 11097: conjureTipClock ===
 
-// Module 11095 (conjureTipClock)
+// Module 11097 (conjureTipClock)
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

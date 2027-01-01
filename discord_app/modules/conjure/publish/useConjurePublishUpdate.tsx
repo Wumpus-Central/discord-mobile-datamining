@@ -1,7 +1,7 @@
-// === Module 19683: useConjurePublishUpdate ===
+// === Module 19720: useConjurePublishUpdate ===
 
-// Module 19683 (useConjurePublishUpdate)
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 8005 */;
+// Module 19720 (useConjurePublishUpdate)
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 8006 */;
 
 const require = globalThis.__r;
 

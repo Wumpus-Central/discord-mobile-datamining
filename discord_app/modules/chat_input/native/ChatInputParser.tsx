@@ -1,6 +1,6 @@
-// === Module 11480: ChatInputParser ===
+// === Module 11489: ChatInputParser ===
 
-// Module 11480 (ChatInputParser)
+// Module 11489 (ChatInputParser)
 import applyDefault from "apply" /* 12 */;
 import _mod17 from "module_17" /* 17 */;
 import size from "module_2" /* 2 */;

@@ -1,9 +1,9 @@
-// === Module 21255: EnableCommunitySharedNavigation ===
+// === Module 21261: EnableCommunitySharedNavigation ===
 
-// Module 21255 (EnableCommunitySharedNavigation)
-import EnableCommunityModalActionCreatorsDefault from "EnableCommunityModalActionCreators" /* 21253 */;
+// Module 21261 (EnableCommunitySharedNavigation)
+import EnableCommunityModalActionCreatorsDefault from "EnableCommunityModalActionCreators" /* 21259 */;
 import noop from "module_19" /* 19 */;
-import GuildSettingsStore from "GuildSettingsStore" /* 9447 */;
+import GuildSettingsStore from "GuildSettingsStore" /* 9449 */;
 
 const require = globalThis.__r;
 

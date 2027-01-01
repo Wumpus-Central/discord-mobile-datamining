@@ -9,7 +9,7 @@ import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 require = fn;
 let closure_3 = ["_state", "_version"];
 const Store = fn(506).Store;
-let closure_6 = { _state: "AnalyticEvents", _version: "Symbol" };
+let closure_6 = { _state: "fileFinishedImporting", _version: "AnalyticEvents" };
 let c7 = null;
 const logger = new fn(4).Logger("PersistedStore");
 let c9 = false;

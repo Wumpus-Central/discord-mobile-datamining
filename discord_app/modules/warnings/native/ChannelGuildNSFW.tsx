@@ -1,8 +1,8 @@
-// === Module 12244: ChannelGuildNSFW ===
+// === Module 12255: ChannelGuildNSFW ===
 
-// Module 12244 (ChannelGuildNSFW)
-import GuildNSFWDefault from "GuildNSFW" /* 12246 */;
-import GatedContentDefault from "GatedContent" /* 12247 */;
+// Module 12255 (ChannelGuildNSFW)
+import GuildNSFWDefault from "GuildNSFW" /* 12257 */;
+import GatedContentDefault from "GatedContent" /* 12258 */;
 import noop from "module_19" /* 19 */;
 import GuildStore from "GuildStore" /* 5262 */;
 
@@ -17,7 +17,7 @@ export default function ChannelGuildNSFW(guildId) {
   items = [GuildStore];
   const stateFromStores = guildId(504).useStateFromStores(items, () => GuildStore.getGuild(guildId));
   const obj = guildId(504);
-  const obj2 = guildId(12245);
+  const obj2 = guildId(12256);
   const adminRestrictedServerGate = obj2.useAdminRestrictedServerGate(stateFromStores, guildId(6094).isAdminRestrictedServerGateChannel(channel));
   if (null == adminRestrictedServerGate) {
     const obj4 = { guildId, channelId: channel.id };

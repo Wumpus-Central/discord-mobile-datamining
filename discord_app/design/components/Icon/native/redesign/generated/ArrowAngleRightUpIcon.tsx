@@ -1,9 +1,9 @@
-// === Module 9280: ArrowAngleRightUpIcon ===
+// === Module 9282: ArrowAngleRightUpIcon ===
 
-// Module 9280 (ArrowAngleRightUpIcon)
+// Module 9282 (ArrowAngleRightUpIcon)
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage from "BaseIconImage" /* 6121 */;
-import _mod9281 from "module_9281" /* 9281 */;
+import _mod9283 from "module_9283" /* 9283 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function ArrowAngleRightUpIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod9281, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod9283, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

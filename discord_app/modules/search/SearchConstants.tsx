@@ -1,7 +1,7 @@
-// === Module 9305: SearchConstants ===
+// === Module 9307: SearchConstants ===
 
-// Module 9305 (SearchConstants)
-import ChannelListLayoutTypes from "ChannelListLayoutTypes" /* 9306 */;
+// Module 9307 (SearchConstants)
+import ChannelListLayoutTypes from "ChannelListLayoutTypes" /* 9308 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

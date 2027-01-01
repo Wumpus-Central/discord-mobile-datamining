@@ -1,8 +1,8 @@
-// === Module 19880: useConjureOwnImages ===
+// === Module 19889: useConjureOwnImages ===
 
-// Module 19880 (useConjureOwnImages)
+// Module 19889 (useConjureOwnImages)
 import _modDef4499 from "module_4499" /* 4499 */;
-import conjureAttachmentRequests from "conjureAttachmentRequests" /* 11208 */;
+import conjureAttachmentRequests from "conjureAttachmentRequests" /* 11210 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -254,7 +254,7 @@ export function useConjureOwnImages(projectId, arg1, arg2) {
                 if (null != arg0[closure_0]) {
                   obj = closure_0(closure_2[5]);
                   const result = obj.deleteStagedAttachment(id, tmp2.attachment.id);
-                  result.catch(/* F150151 */ function() { ... });
+                  result.catch(/* F150252 */ function() { ... });
                 }
                 const obj2 = {};
                 const merged = Object.assign(arg0);
@@ -318,7 +318,7 @@ export function useConjureOwnImages(projectId, arg1, arg2) {
               if (null != arg0[closure_0]) {
                 obj = closure_0(closure_2[5]);
                 const result = obj.deleteStagedAttachment(id, tmp2.attachment.id);
-                result.catch(/* F150151 */ function() { ... });
+                result.catch(/* F150252 */ function() { ... });
               }
               const obj2 = {};
               const merged = Object.assign(arg0);

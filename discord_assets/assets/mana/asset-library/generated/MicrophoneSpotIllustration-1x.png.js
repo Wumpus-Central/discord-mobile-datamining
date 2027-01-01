@@ -1,6 +1,6 @@
-// === Module 14975: ? ===
+// === Module 14988: ? ===
 
-// Module 14975
+// Module 14988
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/MicrophoneSpotIllustration-1x.png.js");

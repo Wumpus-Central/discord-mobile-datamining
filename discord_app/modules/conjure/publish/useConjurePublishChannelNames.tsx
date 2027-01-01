@@ -1,10 +1,10 @@
-// === Module 19666: useConjurePublishChannelNames ===
+// === Module 19703: useConjurePublishChannelNames ===
 
-// Module 19666 (useConjurePublishChannelNames)
-import conjureAppInServer from "conjureAppInServer" /* 8040 */;
-import conjureViewPlacement from "conjureViewPlacement" /* 11159 */;
-import conjureAppChannelNameDefault from "conjureAppChannelName" /* 11160 */;
-import conjurePublishChanges from "conjurePublishChanges" /* 19665 */;
+// Module 19703 (useConjurePublishChannelNames)
+import conjureAppInServer from "conjureAppInServer" /* 8041 */;
+import conjureViewPlacement from "conjureViewPlacement" /* 11161 */;
+import conjureAppChannelNameDefault from "conjureAppChannelName" /* 11162 */;
+import conjurePublishChanges from "conjurePublishChanges" /* 19702 */;
 import _slicedToArray from "module_32" /* 32 */;
 import GuildChannelStore from "GuildChannelStore" /* 5329 */;
 import GuildStore from "GuildStore" /* 5262 */;
@@ -12,8 +12,8 @@ import PermissionStore from "PermissionStore" /* 5330 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
 import UserStore from "UserStore" /* 1392 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
-import ConjurePendingViewPlacementStore from "ConjurePendingViewPlacementStore" /* 11157 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 8005 */;
+import ConjurePendingViewPlacementStore from "ConjurePendingViewPlacementStore" /* 11159 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 8006 */;
 
 const require = globalThis.__r;
 
@@ -417,7 +417,7 @@ export function clearInvalidConjurePublishChannelEdits(arg0) {
             if (isProjectOwner(project1)) {
               mapped1 = null;
               if (PermissionStore.can(Permissions.MANAGE_CHANNELS, guild)) {
-                const result2 = tmp27(8040).findConjureAppChannels(guild.id, project1.application_id);
+                const result2 = tmp27(8041).findConjureAppChannels(guild.id, project1.application_id);
                 const found = result2.filter((isObfuscated) => {
                   const isObfuscatedResult = isObfuscated.isObfuscated();
                   let canResult = !isObfuscatedResult;
@@ -433,7 +433,7 @@ export function clearInvalidConjurePublishChannelEdits(arg0) {
                   const obj = { id: id.id, name: id(closure_1_2[12]).computeChannelName(id, closure_1_8, closure_1_7) };
                   return obj;
                 });
-                const tmp27Result = tmp27(8040);
+                const tmp27Result = tmp27(8041);
               }
             }
             tmp10 = mapped1;
@@ -551,13 +551,13 @@ export function useConjurePublishChannelEditState(id) {
   if (0 === Object.keys(tmp).length) {
     return { changed: false, blocked: false };
   } else {
-    let result = tmp2(19665).conjurePublishChangesPlacement(stateFromStores2, stateFromStores1, stateFromStores3);
-    const tmp2Result = tmp2(19665);
+    let result = tmp2(19702).conjurePublishChangesPlacement(stateFromStores2, stateFromStores1, stateFromStores3);
+    const tmp2Result = tmp2(19702);
     let views;
     if (stateFromStores1 != null) {
       views = stateFromStores1.views;
     }
-    const result1 = tmp2(11159).conjureViewPlacementForMissingViews(views);
+    const result1 = tmp2(11161).conjureViewPlacementForMissingViews(views);
     let mapped;
     if (result1 != null) {
       const appChannels = result1.dropped.appChannels;

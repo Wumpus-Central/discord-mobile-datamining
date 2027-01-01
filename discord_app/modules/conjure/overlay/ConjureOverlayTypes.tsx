@@ -1,6 +1,6 @@
-// === Module 11273: ConjureOverlayTypes ===
+// === Module 11275: ConjureOverlayTypes ===
 
-// Module 11273 (ConjureOverlayTypes)
+// Module 11275 (ConjureOverlayTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/overlay/ConjureOverlayTypes.tsx");

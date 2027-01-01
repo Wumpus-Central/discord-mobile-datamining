@@ -1,12 +1,12 @@
-// === Module 12665: ChannelBrowser ===
+// === Module 12676: ChannelBrowser ===
 
-// Module 12665 (ChannelBrowser)
+// Module 12676 (ChannelBrowser)
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5926 */;
-import MarkupInlineChannelMentionRules from "MarkupInlineChannelMentionRules" /* 11629 */;
+import MarkupInlineChannelMentionRules from "MarkupInlineChannelMentionRules" /* 11640 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import NewChannelsStore from "NewChannelsStore" /* 9996 */;
+import NewChannelsStore from "NewChannelsStore" /* 9998 */;
 import GuildCategoryStore from "GuildCategoryStore" /* 7779 */;
 import GuildChannelStore from "GuildChannelStore" /* 5329 */;
 import GuildStore from "GuildStore" /* 5262 */;
@@ -46,7 +46,7 @@ if (PlatformUtils) {
   obj.channelMention = obj3;
   let obj4 = { react: fn(7016).smartOutput };
   obj.guild = obj4;
-  let obj5 = { react: fn(11629).inlineChannelReact };
+  let obj5 = { react: fn(11640).inlineChannelReact };
   obj.channel = obj5;
   let parseTopic = MarkupUtils.reactParserFor(obj);
 } else {

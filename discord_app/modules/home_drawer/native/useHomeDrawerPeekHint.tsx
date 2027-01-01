@@ -1,13 +1,13 @@
-// === Module 18867: useHomeDrawerPeekHint ===
+// === Module 18881: useHomeDrawerPeekHint ===
 
-// Module 18867 (useHomeDrawerPeekHint)
+// Module 18881 (useHomeDrawerPeekHint)
 import spring_spring from "spring/spring" /* 5937 */;
 import timing_timing from "timing/timing" /* 5952 */;
-import useHomeDrawerGesture from "useHomeDrawerGesture" /* 18865 */;
+import useHomeDrawerGesture from "useHomeDrawerGesture" /* 18879 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
-import HomeDrawerStore from "HomeDrawerStore" /* 18859 */;
+import HomeDrawerStore from "HomeDrawerStore" /* 18873 */;
 
 const require = globalThis.__r;
 
@@ -96,7 +96,7 @@ export function useHomeDrawerPeekHint(enablePeekHint, sharedValue8) {
       closure_11.current = setTimeout(() => {
         ref3.current = null;
         ref4.current = false;
-        const result = _undefined.set(c0(5937).withSpring(0, c0(18865).HOME_DRAWER_FLING_PHYSICS));
+        const result = _undefined.set(c0(5937).withSpring(0, c0(18879).HOME_DRAWER_FLING_PHYSICS));
         const current = ref.current;
         if (current != null) {
           current(first1.AUTO_DISMISS);

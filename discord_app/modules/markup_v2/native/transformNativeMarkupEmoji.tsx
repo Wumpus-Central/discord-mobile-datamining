@@ -1,6 +1,6 @@
-// === Module 8775: transformNativeMarkupEmoji ===
+// === Module 8776: transformNativeMarkupEmoji ===
 
-// Module 8775 (transformNativeMarkupEmoji)
+// Module 8776 (transformNativeMarkupEmoji)
 import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;
 import UnicodeEmojisDefault from "UnicodeEmojis" /* 5344 */;
 import MarkupTypes from "MarkupTypes" /* 5960 */;

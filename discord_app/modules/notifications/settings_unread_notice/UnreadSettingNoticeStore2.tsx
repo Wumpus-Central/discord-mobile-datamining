@@ -1,12 +1,12 @@
-// === Module 12443: UnreadSettingNoticeStore2 ===
+// === Module 12454: UnreadSettingNoticeStore2 ===
 
-// Module 12443 (UnreadSettingNoticeStore2)
+// Module 12454 (UnreadSettingNoticeStore2)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import FlagUtils from "FlagUtils" /* 1410 */;
-import notficationSettingsChannelFlagUtils from "notficationSettingsChannelFlagUtils" /* 12444 */;
+import notficationSettingsChannelFlagUtils from "notficationSettingsChannelFlagUtils" /* 12455 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildStore from "GuildStore" /* 5262 */;

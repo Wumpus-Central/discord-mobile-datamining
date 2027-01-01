@@ -1,6 +1,6 @@
-// === Module 13102: ConnectionsRoleMessageBadgeActionSheet ===
+// === Module 13113: ConnectionsRoleMessageBadgeActionSheet ===
 
-// Module 13102 (ConnectionsRoleMessageBadgeActionSheet)
+// Module 13113 (ConnectionsRoleMessageBadgeActionSheet)
 import applyDefault from "apply" /* 12 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
@@ -17,9 +17,9 @@ import GuildActionCreatorsDefault from "GuildActionCreators" /* 6801 */;
 import CheckmarkLargeIcon from "CheckmarkLargeIcon" /* 7046 */;
 import PlatformsDefault from "Platforms" /* 7644 */;
 import ConnectionsUtils from "ConnectionsUtils" /* 7859 */;
-import BotTagDefault from "BotTag" /* 9496 */;
-import OfficialConnectionIconDefault from "OfficialConnectionIcon" /* 12675 */;
-import GuildRoleConnectionsModalActionCreators from "GuildRoleConnectionsModalActionCreators" /* 12679 */;
+import BotTagDefault from "BotTag" /* 9498 */;
+import OfficialConnectionIconDefault from "OfficialConnectionIcon" /* 12686 */;
+import GuildRoleConnectionsModalActionCreators from "GuildRoleConnectionsModalActionCreators" /* 12690 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import UserRecord from "UserRecord" /* 1411 */;
@@ -27,7 +27,7 @@ import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
 import GuildRoleStore from "GuildRoleStore" /* 5305 */;
 import GuildStore from "GuildStore" /* 5262 */;
-import GuildRoleConnectionEligibilityStore from "GuildRoleConnectionEligibilityStore" /* 13103 */;
+import GuildRoleConnectionEligibilityStore from "GuildRoleConnectionEligibilityStore" /* 13114 */;
 
 require = fn;
 function PopoutCheck(arg0) {
@@ -137,7 +137,7 @@ class PopoutChecks {
               const items1 = [null, , , ];
               let tmp26 = null;
               if (null != tmp7) {
-                const obj6 = { style: closure_1.popoutCheckGroupPlatformIcon, user: tmp7, size: native.AvatarSizes.XSMALL, guildId: "t" };
+                const obj6 = { style: closure_1.popoutCheckGroupPlatformIcon, user: tmp7, size: native.AvatarSizes.XSMALL, guildId: "isArray" };
                 tmp26 = closure_2_16(native.Avatar, obj6);
               }
               items1[1] = tmp26;

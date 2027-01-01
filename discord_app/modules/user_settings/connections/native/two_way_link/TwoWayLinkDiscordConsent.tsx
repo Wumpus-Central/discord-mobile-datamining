@@ -1,6 +1,6 @@
-// === Module 8111: TwoWayLinkDiscordConsent ===
+// === Module 8112: TwoWayLinkDiscordConsent ===
 
-// Module 8111 (TwoWayLinkDiscordConsent)
+// Module 8112 (TwoWayLinkDiscordConsent)
 import LoggerDefault from "Logger" /* 3 */;
 import _modDef38 from "module_38" /* 38 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;

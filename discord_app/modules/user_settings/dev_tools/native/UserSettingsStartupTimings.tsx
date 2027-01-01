@@ -1,19 +1,19 @@
-// === Module 18312: UserSettingsStartupTimings ===
+// === Module 18326: UserSettingsStartupTimings ===
 
-// Module 18312 (UserSettingsStartupTimings)
+// Module 18326 (UserSettingsStartupTimings)
 import nativeDefault from "native" /* 575 */;
 import Stack_Stack from "Stack/Stack" /* 5925 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import TableCheckboxRow from "TableCheckboxRow" /* 7022 */;
 import TableRow from "TableRow" /* 7023 */;
 import TableRowGroup from "TableRowGroup" /* 7114 */;
-import serializeAppStartLogsDefault from "serializeAppStartLogs" /* 11669 */;
-import ShareIcon from "ShareIcon" /* 13080 */;
+import serializeAppStartLogsDefault from "serializeAppStartLogs" /* 11680 */;
+import ShareIcon from "ShareIcon" /* 13091 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import DeveloperOptionsStore from "DeveloperOptionsStore" /* 1365 */;
-import NativeTTIManagerModule from "NativeTTIManagerModule" /* 10027 */;
+import NativeTTIManagerModule from "NativeTTIManagerModule" /* 10029 */;
 
 const require = globalThis.__r;
 
@@ -93,7 +93,7 @@ export default function UserSettingsStartupTimings() {
             closure_128_1 = undefined;
             dependencyMap = 1;
             c3 = 1;
-            const obj5 = { value: tmp5(10027).getAppFirstVisibleTimestamp(), done: false };
+            const obj5 = { value: tmp5(10029).getAppFirstVisibleTimestamp(), done: false };
             return obj5;
           }
         } else if (arg0 === 1) {
@@ -105,9 +105,9 @@ export default function UserSettingsStartupTimings() {
           return obj6;
         } else {
           closure_128_0 = value;
-          closure_128_1 = tmp5(11669)(closure_128_0);
+          closure_128_1 = tmp5(11680)(closure_128_0);
           const obj7 = { message: closure_128_1 };
-          tmp2(9209).showShareActionSheet(obj7, "Startup Timing");
+          tmp2(9210).showShareActionSheet(obj7, "Startup Timing");
           c3 = 3;
           return { value: "JSON", done: null };
         }

@@ -1,6 +1,6 @@
-// === Module 15407: useIsPremiumSubscriber ===
+// === Module 15421: useIsPremiumSubscriber ===
 
-// Module 15407 (useIsPremiumSubscriber)
+// Module 15421 (useIsPremiumSubscriber)
 import PremiumTypeUtils from "PremiumTypeUtils" /* 2117 */;
 import UserStore from "UserStore" /* 1392 */;
 

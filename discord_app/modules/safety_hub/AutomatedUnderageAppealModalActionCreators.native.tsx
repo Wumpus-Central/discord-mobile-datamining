@@ -1,12 +1,12 @@
-// === Module 13246: AutomatedUnderageAppealModalActionCreators ===
+// === Module 13257: AutomatedUnderageAppealModalActionCreators ===
 
-// Module 13246 (AutomatedUnderageAppealModalActionCreators)
+// Module 13257 (AutomatedUnderageAppealModalActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import SafetyHubActionCreators from "SafetyHubActionCreators" /* 13244 */;
+import SafetyHubActionCreators from "SafetyHubActionCreators" /* 13255 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
-const AGE_CHECK_POLL_DELAY_MS = fn(8213).AGE_CHECK_POLL_DELAY_MS;
+const AGE_CHECK_POLL_DELAY_MS = fn(8214).AGE_CHECK_POLL_DELAY_MS;
 let closure_5 = fn(6062).AGE_VERIFICATION_GET_STARTED_MODAL_KEY;
 const jsx = fn(21).jsx;
 const size = fn(2);
@@ -45,7 +45,7 @@ export default {
               onClose = tmp4;
               dependencyMap = 1;
               v3 = 1;
-              const obj6 = { value: onClose(8237).shouldShowManualReviewFallback(onClose(6063).AgeVerificationModalEntryPoint.AUTOMATED_UNDERAGE_APPEALS), done: false };
+              const obj6 = { value: onClose(8238).shouldShowManualReviewFallback(onClose(6063).AgeVerificationModalEntryPoint.AUTOMATED_UNDERAGE_APPEALS), done: false };
               return obj6;
             }
           } else if (arg0 === 1) {
@@ -57,8 +57,8 @@ export default {
             return obj7;
           } else {
             if (value) {
-              const result = closure_1(8207).showManualReviewFallbackModal(onClose(6063).AgeVerificationModalEntryPoint.AUTOMATED_UNDERAGE_APPEALS, closure_129_0);
-              const obj3 = closure_1(8207);
+              const result = closure_1(8208).showManualReviewFallbackModal(onClose(6063).AgeVerificationModalEntryPoint.AUTOMATED_UNDERAGE_APPEALS, closure_129_0);
+              const obj3 = closure_1(8208);
             } else {
               const obj8 = { onClose: closure_129_0 };
               closure_1(5974).pushLazy(v3(async () => {
@@ -75,12 +75,12 @@ export default {
                   },
                   onComplete() {
                     closure_0 = closure_1_1;
-                    closure_2_0(13244).resetAgeCheckStatus();
-                    const obj = closure_2_0(13244);
+                    closure_2_0(13255).resetAgeCheckStatus();
+                    const obj = closure_2_0(13255);
                     closure_2_1(572).dispatch({ type: "SAFETY_HUB_EXPRESSIVE_MODAL_V2_VERIFICATION_SUBMITTED" });
                     const obj2 = closure_2_1(572);
                     closure_2_1(572).dispatch({ type: "SAFETY_HUB_AUTOMATED_UNDERAGE_APPEAL_START_POLL" });
-                    const timerId = setTimeout(/* F151060 */ function() { ... }, closure_2_4);
+                    const timerId = setTimeout(/* F151162 */ function() { ... }, closure_2_4);
                   }
                 });
               }), obj8, closure_1_5);

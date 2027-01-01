@@ -1,6 +1,6 @@
-// === Module 16502: ApplicationWidgetConfigStatus ===
+// === Module 16516: ApplicationWidgetConfigStatus ===
 
-// Module 16502 (ApplicationWidgetConfigStatus)
+// Module 16516 (ApplicationWidgetConfigStatus)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/ApplicationWidgetConfigStatus.tsx");

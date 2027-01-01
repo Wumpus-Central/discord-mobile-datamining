@@ -1,6 +1,6 @@
-// === Module 9716: GameProfileSkeletonCardRow ===
+// === Module 9718: GameProfileSkeletonCardRow ===
 
-// Module 9716 (GameProfileSkeletonCardRow)
+// Module 9718 (GameProfileSkeletonCardRow)
 import nativeDefault from "native" /* 575 */;
 import noop from "module_19" /* 19 */;
 

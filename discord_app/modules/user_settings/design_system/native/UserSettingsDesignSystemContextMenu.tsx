@@ -1,6 +1,6 @@
-// === Module 18543: UserSettingsDesignSystemContextMenu ===
+// === Module 18557: UserSettingsDesignSystemContextMenu ===
 
-// Module 18543 (UserSettingsDesignSystemContextMenu)
+// Module 18557 (UserSettingsDesignSystemContextMenu)
 import apply from "apply" /* 12 */;
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5926 */;
@@ -8,12 +8,12 @@ import components_Button_Button from "components/Button/Button" /* 5940 */;
 import _modDef6145 from "module_6145" /* 6145 */;
 import Card from "Card" /* 7025 */;
 import _modDef7630 from "module_7630" /* 7630 */;
-import _modDef8650 from "module_8650" /* 8650 */;
-import _modDef12673 from "module_12673" /* 12673 */;
-import _modDef12678 from "module_12678" /* 12678 */;
-import _modDef14441 from "module_14441" /* 14441 */;
-import _modDef18544 from "module_18544" /* 18544 */;
-import _modDef18545 from "module_18545" /* 18545 */;
+import _modDef8651 from "module_8651" /* 8651 */;
+import _modDef12684 from "module_12684" /* 12684 */;
+import _modDef12689 from "module_12689" /* 12689 */;
+import _modDef14454 from "module_14454" /* 14454 */;
+import _modDef18558 from "module_18558" /* 18558 */;
+import _modDef18559 from "module_18559" /* 18559 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -48,7 +48,7 @@ function DemoContextMenu(align) {
         const obj2 = text(num[13]);
         const obj3 = { length };
         return Array.from({ length }).map((item, index) => {
-          const obj = { label: length[index % length.length], IconComponent: "isArray", iconSource: length2[index % length2.length], variant: true, action: "(function dispatchCommandNative_Pnpm_dispatchCommandNativeTs1(animatedRef,commandName,args=[]){let[RuntimeKind,logger]=this.__closure;if(globalThis.__RUNTIME_KIND===RuntimeKind.ReactNative){return;}const shadowNodeWrapper=animatedRef.value;if(!shadowNodeWrapper){logger.warn(\"Tried to dispatch command \\\"\"+commandName+\"\\\" with an uninitialized ref. Make sure to pass the animated ref to the component before using it.\");return;}global._dispatchCommand(shadowNodeWrapper,commandName,args);})" };
+          const obj = { label: length[index % length.length], IconComponent: "isArray", iconSource: length2[index % length2.length], variant: true, action: "getLastBreadcrumb" };
           let str = "default";
           if (index === closure_0 - 1) {
             str = "destructive";
@@ -68,7 +68,7 @@ function DemoContextMenu(align) {
       const _Array2 = Array;
       const obj4 = { length: num };
       mapped = Array.from(obj4).map((item, index) => {
-        const obj = { label: length[index % length.length], IconComponent: "isArray", iconSource: length2[index % length2.length], variant: true, action: "(function dispatchCommandNative_Pnpm_dispatchCommandNativeTs1(animatedRef,commandName,args=[]){let[RuntimeKind,logger]=this.__closure;if(globalThis.__RUNTIME_KIND===RuntimeKind.ReactNative){return;}const shadowNodeWrapper=animatedRef.value;if(!shadowNodeWrapper){logger.warn(\"Tried to dispatch command \\\"\"+commandName+\"\\\" with an uninitialized ref. Make sure to pass the animated ref to the component before using it.\");return;}global._dispatchCommand(shadowNodeWrapper,commandName,args);})" };
+        const obj = { label: length[index % length.length], IconComponent: "isArray", iconSource: length2[index % length2.length], variant: true, action: "getLastBreadcrumb" };
         let str = "default";
         if (index === closure_0 - 1) {
           str = "destructive";
@@ -103,7 +103,7 @@ get_ActivityIndicator = fn(17);
 ({ View: c3, ScrollView: closure_4 } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-let items = [_modDef14441, _modDef7630, _modDef8650, _modDef12678, _modDef6145, _modDef18544, _modDef18545, _modDef12673];
+let items = [_modDef14454, _modDef7630, _modDef8651, _modDef12689, _modDef6145, _modDef18558, _modDef18559, _modDef12684];
 let closure_8 = ["Launch Probe!", "Activate Laser", "Teleport Widget", "Engage Hyperdrive", "Deploy Robots", "Initiate Time Warp", "Beam Up Snacks", "Hack Database", "Trigger Cosmic Boom", "Unleash Space Vortex", "Activate Cloaking Device"];
 const createStyles = fn(5398);
 let obj2 = { container: { flexDirection: "column", gap: 12, padding: 16 }, card: { gap: 12 }, divider: { height: 1, backgroundColor: nativeDefault.colors.BORDER_SUBTLE, marginVertical: 12 } };

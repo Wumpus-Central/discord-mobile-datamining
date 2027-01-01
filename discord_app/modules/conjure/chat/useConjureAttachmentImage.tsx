@@ -1,7 +1,7 @@
-// === Module 11212: useConjureAttachmentImage ===
+// === Module 11214: useConjureAttachmentImage ===
 
-// Module 11212 (useConjureAttachmentImage)
-import conjureAttachmentRequests from "conjureAttachmentRequests" /* 11208 */;
+// Module 11214 (useConjureAttachmentImage)
+import conjureAttachmentRequests from "conjureAttachmentRequests" /* 11210 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

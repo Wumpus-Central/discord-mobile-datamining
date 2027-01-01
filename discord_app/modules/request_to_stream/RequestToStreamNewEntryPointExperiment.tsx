@@ -1,6 +1,6 @@
-// === Module 16409: RequestToStreamNewEntryPointExperiment ===
+// === Module 16423: RequestToStreamNewEntryPointExperiment ===
 
-// Module 16409 (RequestToStreamNewEntryPointExperiment)
+// Module 16423 (RequestToStreamNewEntryPointExperiment)
 import apex_ApexExperimentDefault from "apex/ApexExperiment" /* 1457 */;
 
 const obj = { kind: "user", name: "2026-09-request-to-stream-new-entry-point", defaultConfig: { showReminderPanel: false }, variations: null };

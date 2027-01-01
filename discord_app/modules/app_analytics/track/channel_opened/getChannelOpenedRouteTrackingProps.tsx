@@ -1,8 +1,8 @@
-// === Module 20148: getChannelOpenedRouteTrackingProps ===
+// === Module 20154: getChannelOpenedRouteTrackingProps ===
 
-// Module 20148 (getChannelOpenedRouteTrackingProps)
+// Module 20154 (getChannelOpenedRouteTrackingProps)
 import router_utils from "router_utils" /* 1100 */;
-import ThreadAnalyticsUtils from "ThreadAnalyticsUtils" /* 8464 */;
+import ThreadAnalyticsUtils from "ThreadAnalyticsUtils" /* 8465 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 
 require = fn;

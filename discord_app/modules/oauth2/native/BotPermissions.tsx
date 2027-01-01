@@ -1,12 +1,12 @@
-// === Module 15703: BotPermissions ===
+// === Module 15717: BotPermissions ===
 
-// Module 15703 (BotPermissions)
+// Module 15717 (BotPermissions)
 import nativeDefault from "native" /* 575 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
 import Stack_Stack from "Stack/Stack" /* 5925 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import XSmallIcon from "XSmallIcon" /* 7107 */;
-import permissions from "permissions" /* 7993 */;
+import permissions from "permissions" /* 7994 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

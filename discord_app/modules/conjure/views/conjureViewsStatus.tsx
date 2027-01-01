@@ -1,7 +1,7 @@
-// === Module 8006: conjureViewsStatus ===
+// === Module 8007: conjureViewsStatus ===
 
-// Module 8006 (conjureViewsStatus)
-import ConjureViewsTypes from "ConjureViewsTypes" /* 8007 */;
+// Module 8007 (conjureViewsStatus)
+import ConjureViewsTypes from "ConjureViewsTypes" /* 8008 */;
 import size from "module_2" /* 2 */;
 
 function isViewSurface(str) {

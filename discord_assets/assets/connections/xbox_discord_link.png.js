@@ -1,6 +1,6 @@
-// === Module 8105: ? ===
+// === Module 8106: ? ===
 
-// Module 8105
+// Module 8106
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/connections/xbox_discord_link.png.js");

@@ -1,26 +1,26 @@
-// === Module 17812: QuestBottomSheet ===
+// === Module 17826: QuestBottomSheet ===
 
-// Module 17812 (QuestBottomSheet)
+// Module 17826 (QuestBottomSheet)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import QuestTypes from "QuestTypes" /* 6275 */;
 import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7819 */;
-import WarningIcon from "WarningIcon" /* 8271 */;
-import hooks_QuestHooks from "hooks/QuestHooks" /* 9930 */;
-import QuestActionCreators from "QuestActionCreators" /* 9933 */;
-import utils_QuestUtils from "utils/QuestUtils" /* 9942 */;
-import QuestTaskUtils from "QuestTaskUtils" /* 9944 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 9947 */;
-import QuestPlatformUtils from "QuestPlatformUtils" /* 10073 */;
-import QuestHooks from "QuestHooks" /* 12332 */;
-import QuestJoinServerSheetDefault from "QuestJoinServerSheet" /* 17813 */;
-import QuestBottomSheetFooterDefault from "QuestBottomSheetFooter" /* 17817 */;
-import QuestBottomSheetHeaderDefault from "QuestBottomSheetHeader" /* 17856 */;
-import QuestBottomSheetProgressCard from "QuestBottomSheetProgressCard" /* 17858 */;
+import WarningIcon from "WarningIcon" /* 8272 */;
+import hooks_QuestHooks from "hooks/QuestHooks" /* 9932 */;
+import QuestActionCreators from "QuestActionCreators" /* 9935 */;
+import utils_QuestUtils from "utils/QuestUtils" /* 9944 */;
+import QuestTaskUtils from "QuestTaskUtils" /* 9946 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 9949 */;
+import QuestPlatformUtils from "QuestPlatformUtils" /* 10075 */;
+import QuestHooks from "QuestHooks" /* 12343 */;
+import QuestJoinServerSheetDefault from "QuestJoinServerSheet" /* 17827 */;
+import QuestBottomSheetFooterDefault from "QuestBottomSheetFooter" /* 17831 */;
+import QuestBottomSheetHeaderDefault from "QuestBottomSheetHeader" /* 17870 */;
+import QuestBottomSheetProgressCard from "QuestBottomSheetProgressCard" /* 17872 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import QuestStore from "QuestStore" /* 9897 */;
+import QuestStore from "QuestStore" /* 9899 */;
 
 const require = globalThis.__r;
 
@@ -74,15 +74,15 @@ function useEnrolledQuestContentProps(quest) {
   quest = quest.quest;
   ({ location: _location, sourceQuestContent: importDefault } = quest);
   _slicedToArray = undefined;
-  let obj = quest(10071);
+  let obj = quest(10073);
   dependencyMap = obj.useGetQuestImpressionId();
-  const questTaskDetails = quest(9930).useQuestTaskDetails(quest);
-  let obj2 = quest(9930);
-  const isQuestProgressing = quest(9930).useIsQuestProgressing(quest);
-  let obj3 = quest(9930);
-  let tmp6 = _slicedToArray(quest(9930).useTaskPlatformScreen(quest, questTaskDetails), 3);
+  const questTaskDetails = quest(9932).useQuestTaskDetails(quest);
+  let obj2 = quest(9932);
+  const isQuestProgressing = quest(9932).useIsQuestProgressing(quest);
+  let obj3 = quest(9932);
+  let tmp6 = _slicedToArray(quest(9932).useTaskPlatformScreen(quest, questTaskDetails), 3);
   _slicedToArray = tmp6[2];
-  const obj4 = quest(9930);
+  const obj4 = quest(9932);
   closure_129_0 = quest;
   closure_129_1 = undefined;
   closure_129_2 = undefined;
@@ -105,24 +105,24 @@ function useEnrolledQuestContentProps(quest) {
   };
   const userStatus = quest.userStatus;
   let completedAt;
-  const hasWatchVideoOnMobileTasks = quest(12332).useHasWatchVideoOnMobileTasks(quest.config);
+  const hasWatchVideoOnMobileTasks = quest(12343).useHasWatchVideoOnMobileTasks(quest.config);
   if (userStatus != null) {
     completedAt = userStatus.completedAt;
   }
-  const obj5 = quest(12332);
-  const xboxAndPlaystationAccounts = quest(9930).useConnectedAccounts().xboxAndPlaystationAccounts;
+  const obj5 = quest(12343);
+  const xboxAndPlaystationAccounts = quest(9932).useConnectedAccounts().xboxAndPlaystationAccounts;
   closure_129_1 = xboxAndPlaystationAccounts;
   items = [quest, xboxAndPlaystationAccounts];
   const memo = noop.useMemo(() => QuestPlatformUtils.supportedConsoles(quest).filter((item) => {
     closure_0 = item;
     return null != sourceQuestContent.find((type) => type.type === closure_0);
   }), items);
-  const tmpResult = quest(9930);
-  const questTaskDetails1 = quest(9930).useQuestTaskDetails(quest);
-  const tmpResult7 = quest(9930);
-  let isQuestProgressing1 = quest(9930).useIsQuestProgressing(quest);
-  const tmpResult8 = quest(9930);
-  const tmp5Result = _slicedToArray(quest(9930).useTaskPlatformScreen(quest, questTaskDetails1), 3);
+  const tmpResult = quest(9932);
+  const questTaskDetails1 = quest(9932).useQuestTaskDetails(quest);
+  const tmpResult7 = quest(9932);
+  let isQuestProgressing1 = quest(9932).useIsQuestProgressing(quest);
+  const tmpResult8 = quest(9932);
+  const tmp5Result = _slicedToArray(quest(9932).useTaskPlatformScreen(quest, questTaskDetails1), 3);
   const first = tmp5Result[0];
   closure_129_2 = first;
   closure_129_3 = tmp14;
@@ -144,7 +144,7 @@ function useEnrolledQuestContentProps(quest) {
     isQuestProgressing1 = questTaskDetails1.progressSeconds > 0;
   }
   closure_129_7 = isQuestProgressing1;
-  const tmpResult9 = quest(9930);
+  const tmpResult9 = quest(9932);
   if (!tmp21) {
     tmp20(true);
   }
@@ -194,10 +194,10 @@ function useEnrolledQuestContentProps(quest) {
   }, items3);
   closure_129_13 = memo3;
   tmp21 = 0 !== memo.length || null != completedAt || first !== quest(6275).TaskPlatformScreen.CONSOLE || first1;
-  const hasWatchVideoOnMobileTasks1 = quest(12332).useHasWatchVideoOnMobileTasks(quest.config);
+  const hasWatchVideoOnMobileTasks1 = quest(12343).useHasWatchVideoOnMobileTasks(quest.config);
   closure_129_14 = hasWatchVideoOnMobileTasks1;
-  const tmpResult10 = quest(12332);
-  const isMobileActivityQuest = quest(12332).useMobileActivityQuest(quest).isMobileActivityQuest;
+  const tmpResult10 = quest(12343);
+  const isMobileActivityQuest = quest(12343).useMobileActivityQuest(quest).isMobileActivityQuest;
   closure_129_15 = isMobileActivityQuest;
   const items4 = [tmp5Result[1], memo3, memo1, memo2, hasWatchVideoOnMobileTasks1, isMobileActivityQuest];
   const memo4 = noop.useMemo(() => {
@@ -238,11 +238,11 @@ function useEnrolledQuestContentProps(quest) {
   }
   obj6.onNext = onNext;
   items5[1] = obj6;
-  const tmpResult11 = quest(12332);
+  const tmpResult11 = quest(12343);
   closure_130_0 = quest;
   [tmp32, tmp33] = items5;
   const tmp5Result6 = _slicedToArray(items5, 2);
-  const questLogger = quest(9905).getQuestLogger({ quest, location: constants.QUEST_HOME_MOBILE });
+  const questLogger = quest(9907).getQuestLogger({ quest, location: constants.QUEST_HOME_MOBILE });
   closure_130_1 = questLogger;
   const tmp5Result7 = _slicedToArray(useState([]), 2);
   closure_130_2 = tmp36;
@@ -250,7 +250,7 @@ function useEnrolledQuestContentProps(quest) {
   closure_130_3 = tmp38;
   const items6 = [quest, questLogger, tmp5Result8[1], tmp5Result7[1]];
   const obj8 = { quest, location: constants.QUEST_HOME_MOBILE };
-  const tmpResult12 = quest(9905);
+  const tmpResult12 = quest(9907);
   const userStatus2 = quest.userStatus;
   let completedAt1;
   if (userStatus2 != null) {
@@ -291,10 +291,10 @@ function useEnrolledQuestContentProps(quest) {
         DESELECT_PLATFORM = AnalyticsTypes.QuestContentCTA.DESELECT_PLATFORM;
         tmp4 = require;
       }
-      const tmp4Result = tmp4(9935);
-      tmp4Result.captureAdUserAction({ type: tmp4(10037).AdUserActionType.CLICK_INTERNAL, adCreativeType: tmp4(6279).AdCreativeType.QUEST, adCreativeId: quest.id, questContentCTA: DESELECT_PLATFORM, surfaceId: tmp4(6275).QuestContent.QUEST_BOTTOM_SHEET, sourceQuestContent, impressionId: closure_2() });
+      const tmp4Result = tmp4(9937);
+      tmp4Result.captureAdUserAction({ type: tmp4(10039).AdUserActionType.CLICK_INTERNAL, adCreativeType: tmp4(6279).AdCreativeType.QUEST, adCreativeId: quest.id, questContentCTA: DESELECT_PLATFORM, surfaceId: tmp4(6275).QuestContent.QUEST_BOTTOM_SHEET, sourceQuestContent, impressionId: closure_2() });
       closure_3(arg0);
-      const obj = { type: tmp4(10037).AdUserActionType.CLICK_INTERNAL, adCreativeType: tmp4(6279).AdCreativeType.QUEST, adCreativeId: quest.id, questContentCTA: DESELECT_PLATFORM, surfaceId: tmp4(6275).QuestContent.QUEST_BOTTOM_SHEET, sourceQuestContent, impressionId: closure_2() };
+      const obj = { type: tmp4(10039).AdUserActionType.CLICK_INTERNAL, adCreativeType: tmp4(6279).AdCreativeType.QUEST, adCreativeId: quest.id, questContentCTA: DESELECT_PLATFORM, surfaceId: tmp4(6275).QuestContent.QUEST_BOTTOM_SHEET, sourceQuestContent, impressionId: closure_2() };
     }
   };
 }

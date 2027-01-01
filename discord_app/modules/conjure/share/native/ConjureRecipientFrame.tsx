@@ -1,6 +1,6 @@
-// === Module 13050: ConjureRecipientFrame ===
+// === Module 13061: ConjureRecipientFrame ===
 
-// Module 13050 (ConjureRecipientFrame)
+// Module 13061 (ConjureRecipientFrame)
 import nativeDefault from "native" /* 575 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1503 */;
 import _mod1662 from "module_1662" /* 1662 */;
@@ -8,13 +8,13 @@ import _modDef4499 from "module_4499" /* 4499 */;
 import Stack_Stack from "Stack/Stack" /* 5925 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import timing_timing from "timing/timing" /* 5952 */;
-import ConjureAppSheetIconDefault from "ConjureAppSheetIcon" /* 12467 */;
-import useConjureSharedProjectFrameDefault from "useConjureSharedProjectFrame" /* 13039 */;
-import useConjureDemoProgress from "useConjureDemoProgress" /* 13051 */;
-import useConjureRecipientFrameDefault from "useConjureRecipientFrame" /* 13052 */;
-import useInlineFrameOAuthNavigationDefault from "useInlineFrameOAuthNavigation" /* 13053 */;
-import conjureShareIncludesDefault from "conjureShareIncludes" /* 13059 */;
-import conjurePublishIncludeIcons from "conjurePublishIncludeIcons" /* 13061 */;
+import ConjureAppSheetIconDefault from "ConjureAppSheetIcon" /* 12478 */;
+import useConjureSharedProjectFrameDefault from "useConjureSharedProjectFrame" /* 13050 */;
+import useConjureDemoProgress from "useConjureDemoProgress" /* 13062 */;
+import useConjureRecipientFrameDefault from "useConjureRecipientFrame" /* 13063 */;
+import useInlineFrameOAuthNavigationDefault from "useInlineFrameOAuthNavigation" /* 13064 */;
+import conjureShareIncludesDefault from "conjureShareIncludes" /* 13070 */;
+import conjurePublishIncludeIcons from "conjurePublishIncludeIcons" /* 13072 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 
@@ -422,9 +422,9 @@ export default function ConjureRecipientFrame(onClose) {
   const tmp11 = useConjureSharedProjectFrameDefault(shared.project, shared.application, obj2);
   importDefault = tmp11;
   const obj = onClose(504);
-  const sharedFrameDestinationLabel = onClose(13039).useSharedFrameDestinationLabel(shared.project, shared.application, obj2);
+  const sharedFrameDestinationLabel = onClose(13050).useSharedFrameDestinationLabel(shared.project, shared.application, obj2);
   let id = null;
-  const obj3 = onClose(13039);
+  const obj3 = onClose(13050);
   if (!demo) {
     id = null;
     if ("ready" === state) {
@@ -456,11 +456,11 @@ export default function ConjureRecipientFrame(onClose) {
   const items3 = [closure_9(closure_5, obj5), ];
   if (demo) {
     if ("ready" === state) {
-      const obj9 = { variant: "tertiary", size: "sm", icon: closure_8(tmp9(13055).RefreshIcon, { size: "xs" }), accessibilityLabel: null, onPress: null };
+      const obj9 = { variant: "tertiary", size: "sm", icon: closure_8(tmp9(13066).RefreshIcon, { size: "xs" }), accessibilityLabel: null, onPress: null };
       const intl4 = tmp9(1114).intl;
       obj9.accessibilityLabel = intl4.string(tmp2(4499)["jq/Gas"]);
       obj9.onPress = reset;
-      let tmp18Result = closure_8(tmp9(8273).IconButton, obj9);
+      let tmp18Result = closure_8(tmp9(8274).IconButton, obj9);
     }
     items3[1] = tmp18Result;
     obj4.children = items3;
@@ -471,10 +471,10 @@ export default function ConjureRecipientFrame(onClose) {
     items5[1] = obj11;
     obj10.style = items5;
     if ("ready" === state) {
-      const obj12 = { frameId, level: tmp9(12308).FrameStackLevel.AboveAppContent, presentation: null };
+      const obj12 = { frameId, level: tmp9(12319).FrameStackLevel.AboveAppContent, presentation: null };
       const obj13 = { layoutMode: FrameLayoutModes.FOCUSED };
       obj12.presentation = obj13;
-      const items6 = [closure_8(tmp2(13057), obj12), ];
+      const items6 = [closure_8(tmp2(13068), obj12), ];
       let tmp18Result3 = null;
       if (!demo) {
         tmp18Result3 = null;
@@ -487,7 +487,7 @@ export default function ConjureRecipientFrame(onClose) {
       items6[1] = tmp18Result3;
       obj14.children = items6;
       let tmp18Result4 = closure_9(closure_10, obj14);
-      const tmp2Result7 = tmp2(13057);
+      const tmp2Result7 = tmp2(13068);
     } else if ("loading" === state) {
       const obj15 = { style: tmp4.spinner, children: closure_8(tmp9(6868).ActivityIndicator, {}) };
       tmp18Result4 = closure_8(closure_5, obj15);

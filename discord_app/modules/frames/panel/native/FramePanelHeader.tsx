@@ -1,14 +1,14 @@
-// === Module 20518: FramePanelHeader ===
+// === Module 20524: FramePanelHeader ===
 
-// Module 20518 (FramePanelHeader)
+// Module 20524 (FramePanelHeader)
 import initialize from "initialize" /* 504 */;
 import useGetOrFetchApplicationsDefault from "useGetOrFetchApplications" /* 7841 */;
-import ActivityPanelHeader from "ActivityPanelHeader" /* 20499 */;
-import InviteActivityButtonDefault from "InviteActivityButton" /* 20501 */;
-import MinimizeActivityButtonDefault from "MinimizeActivityButton" /* 20505 */;
-import QuestActivityButtonDefault from "QuestActivityButton" /* 20506 */;
-import FramePanelStateContextDefault from "FramePanelStateContext" /* 20514 */;
-import panel_LeaveActivityButtonDefault from "panel/LeaveActivityButton" /* 20519 */;
+import ActivityPanelHeader from "ActivityPanelHeader" /* 20505 */;
+import InviteActivityButtonDefault from "InviteActivityButton" /* 20507 */;
+import MinimizeActivityButtonDefault from "MinimizeActivityButton" /* 20511 */;
+import QuestActivityButtonDefault from "QuestActivityButton" /* 20512 */;
+import FramePanelStateContextDefault from "FramePanelStateContext" /* 20520 */;
+import panel_LeaveActivityButtonDefault from "panel/LeaveActivityButton" /* 20525 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import FramesStore from "FramesStore" /* 5579 */;

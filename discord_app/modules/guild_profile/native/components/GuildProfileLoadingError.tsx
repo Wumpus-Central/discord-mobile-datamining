@@ -1,6 +1,6 @@
-// === Module 15230: GuildProfileLoadingError ===
+// === Module 15244: GuildProfileLoadingError ===
 
-// Module 15230 (GuildProfileLoadingError)
+// Module 15244 (GuildProfileLoadingError)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import useToken from "useToken" /* 5917 */;
@@ -8,8 +8,8 @@ import Text_Text from "Text/Text" /* 5926 */;
 import LinearGradientDefault from "LinearGradient" /* 5953 */;
 import useThemeDefault from "useTheme" /* 6215 */;
 import Pressables from "Pressables" /* 7032 */;
-import WarningIcon from "WarningIcon" /* 8271 */;
-import GuildProfileView from "GuildProfileView" /* 9582 */;
+import WarningIcon from "WarningIcon" /* 8272 */;
+import GuildProfileView from "GuildProfileView" /* 9584 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

@@ -1,6 +1,6 @@
-// === Module 11344: conjureUserMessageLimit ===
+// === Module 11347: conjureUserMessageLimit ===
 
-// Module 11344 (conjureUserMessageLimit)
+// Module 11347 (conjureUserMessageLimit)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/chat/conjureUserMessageLimit.tsx");

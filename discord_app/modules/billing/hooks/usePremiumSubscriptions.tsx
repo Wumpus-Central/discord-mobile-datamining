@@ -1,6 +1,6 @@
-// === Module 14733: usePremiumSubscriptions ===
+// === Module 14746: usePremiumSubscriptions ===
 
-// Module 14733 (usePremiumSubscriptions)
+// Module 14746 (usePremiumSubscriptions)
 import noop from "module_19" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import SubscriptionStore from "SubscriptionStore" /* 2188 */;

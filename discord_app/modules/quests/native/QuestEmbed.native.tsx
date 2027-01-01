@@ -1,34 +1,34 @@
-// === Module 15522: QuestEmbed ===
+// === Module 15536: QuestEmbed ===
 
-// Module 15522 (QuestEmbed)
+// Module 15536 (QuestEmbed)
 import util from "util" /* 1114 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import MetaQuestUtils from "MetaQuestUtils" /* 1634 */;
 import shared from "shared" /* 5405 */;
 import QuestTypes from "QuestTypes" /* 6275 */;
 import assetHelpers from "assetHelpers" /* 7123 */;
-import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 8618 */;
-import AnalyticsActions from "AnalyticsActions" /* 9936 */;
-import QuestDataUtils from "QuestDataUtils" /* 9941 */;
-import utils_QuestUtils from "utils/QuestUtils" /* 9942 */;
-import QuestTaskUtils from "QuestTaskUtils" /* 9944 */;
-import AssetUtils from "AssetUtils" /* 10046 */;
-import QuestCopyHooks from "QuestCopyHooks" /* 15175 */;
-import _modDef15523 from "module_15523" /* 15523 */;
-import _modDef15524 from "module_15524" /* 15524 */;
+import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 8619 */;
+import AnalyticsActions from "AnalyticsActions" /* 9938 */;
+import QuestDataUtils from "QuestDataUtils" /* 9943 */;
+import utils_QuestUtils from "utils/QuestUtils" /* 9944 */;
+import QuestTaskUtils from "QuestTaskUtils" /* 9946 */;
+import AssetUtils from "AssetUtils" /* 10048 */;
+import QuestCopyHooks from "QuestCopyHooks" /* 15188 */;
+import _modDef15537 from "module_15537" /* 15537 */;
+import _modDef15538 from "module_15538" /* 15538 */;
 import ThemeStore from "ThemeStore" /* 1194 */;
-import QuestStore from "QuestStore" /* 9897 */;
+import QuestStore from "QuestStore" /* 9899 */;
 
 require = fn;
 const QuestConstants = fn(6272);
 ({ QuestsExperimentLocations: hasOwnProperty, QuestEmbedFallbackReason: closure_6 } = QuestConstants);
 const ThemeTypes = fn(1071).ThemeTypes;
 const InviteTypes = fn(6038).InviteTypes;
-let obj = { 1: null, 2: { uri: _modDef15523 }, 3: null };
-let obj2 = { uri: _modDef15523 };
-obj[2] = { uri: _modDef15523 };
-let obj3 = { uri: _modDef15523 };
-obj[3] = { uri: _modDef15524 };
+let obj = { 1: null, 2: { uri: _modDef15537 }, 3: null };
+let obj2 = { uri: _modDef15537 };
+obj[2] = { uri: _modDef15537 };
+let obj3 = { uri: _modDef15537 };
+obj[3] = { uri: _modDef15538 };
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/quests/native/QuestEmbed.native.tsx");
 

@@ -1,10 +1,10 @@
-// === Module 8005: ConjurePublishStatusStore ===
+// === Module 8006: ConjurePublishStatusStore ===
 
-// Module 8005 (ConjurePublishStatusStore)
+// Module 8006 (ConjurePublishStatusStore)
 import initializeDefault from "initialize" /* 504 */;
 import discord_common_shallowEqual from "discord_common/shallowEqual" /* 558 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import conjureViewsStatus from "conjureViewsStatus" /* 8006 */;
+import conjureViewsStatus from "conjureViewsStatus" /* 8007 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
 
 require = fn;

@@ -1,7 +1,7 @@
-// === Module 12997: getGameOrganizationJoinViewImpressionStep ===
+// === Module 13008: getGameOrganizationJoinViewImpressionStep ===
 
-// Module 12997 (getGameOrganizationJoinViewImpressionStep)
-import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 12149 */;
+// Module 13008 (getGameOrganizationJoinViewImpressionStep)
+import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 12160 */;
 import size from "module_2" /* 2 */;
 
 const constants = GameOrganizationInviteConstants.GameOrganizationInviteJoinImpressionSteps;

@@ -1,15 +1,15 @@
-// === Module 14930: BaseEmbeddedAppWebView ===
+// === Module 14943: BaseEmbeddedAppWebView ===
 
-// Module 14930 (BaseEmbeddedAppWebView)
+// Module 14943 (BaseEmbeddedAppWebView)
 import LoggerDefault from "Logger" /* 3 */;
 import util from "util" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import URLUtilsDefault from "URLUtils" /* 1384 */;
 import AlertActionCreatorsDefault from "AlertActionCreators" /* 5833 */;
-import WebView from "WebView" /* 8223 */;
-import getPostMessageJavaScriptDefault from "getPostMessageJavaScript" /* 14911 */;
-import useEmbeddedAppCSPDefault from "useEmbeddedAppCSP" /* 14931 */;
-import embeddedWebViewFocus from "embeddedWebViewFocus" /* 14945 */;
+import WebView from "WebView" /* 8224 */;
+import getPostMessageJavaScriptDefault from "getPostMessageJavaScript" /* 14924 */;
+import useEmbeddedAppCSPDefault from "useEmbeddedAppCSP" /* 14944 */;
+import embeddedWebViewFocus from "embeddedWebViewFocus" /* 14958 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
@@ -42,7 +42,9 @@ function BaseEmbeddedAppWebViewContent(shellBridgeSecret) {
   closure_18 = undefined;
   let ref;
   let callback3;
+  let syncIframeColorScheme;
   let origin;
+  let callback4;
   const context = safeAreasConfig.useContext(require("WebViewContext").WebViewContext);
   let tmp = c11();
   [tmp6, tmp7] = onInvalidUrl(safeAreasConfig.useState(false), 2);
@@ -316,13 +318,13 @@ function BaseEmbeddedAppWebViewContent(shellBridgeSecret) {
   if (null != tmp8ResultResult) {
     tmp46 = callback3;
   }
+  syncIframeColorScheme = require("useEmbeddedAppShell").useSyncIframeColorScheme(str2, tmp46);
   origin = undefined;
-  const syncIframeColorScheme = require("useEmbeddedAppShell").useSyncIframeColorScheme(str2, tmp46);
   if (memo1 != null) {
     origin = memo1.origin;
   }
   const items12 = [rect, isPipOrGridMode, null != tmp8ResultResult, memo, origin, safeAreasConfig, callback3];
-  const effect4 = obj2.useEffect(() => {
+  callback4 = obj2.useCallback(() => {
     if (closure_18) {
       if (null != memo) {
         if (null != origin) {
@@ -449,9 +451,14 @@ function BaseEmbeddedAppWebViewContent(shellBridgeSecret) {
       }
     }
   }, items12);
-  let tmp50 = null;
+  const items13 = [callback4];
+  const effect4 = obj2.useEffect(() => {
+    callback4();
+  }, items13);
+  const items14 = [syncIframeColorScheme, callback4];
+  let tmp52 = null;
   if (null != tmp8ResultResult) {
-    tmp50 = null;
+    tmp52 = null;
     if (null != tmp19) {
       const obj6 = { style: tmp.webView, ref, source: null };
       ({ html: obj13.html, url: obj13.baseUrl } = tmp19);
@@ -462,7 +469,7 @@ function BaseEmbeddedAppWebViewContent(shellBridgeSecret) {
       obj6.scrollEnabled = false;
       obj6.cacheEnabled = true;
       obj6.onError = callback;
-      obj6.onLoad = syncIframeColorScheme;
+      obj6.onLoad = tmp51;
       obj6.onLoadEnd = onLoadEnd;
       obj6.onContentProcessDidTerminate = callback2;
       obj6.onRenderProcessGone = callback1;
@@ -475,11 +482,11 @@ function BaseEmbeddedAppWebViewContent(shellBridgeSecret) {
       obj6.minimumFontSize = 1;
       obj6.bounces = false;
       obj6.allowsProtectedMedia = true;
-      tmp50 = jsx(tmp2(tmp3[11]).WebView, { style: tmp.webView, ref, source: null });
+      tmp52 = jsx(tmp2(tmp3[11]).WebView, { style: tmp.webView, ref, source: null });
       const obj7 = { html: null, baseUrl: null };
     }
   }
-  return tmp50;
+  return tmp52;
 }
 const AnalyticEvents = fn(1071).AnalyticEvents;
 let jsx = fn(21).jsx;

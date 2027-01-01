@@ -1,6 +1,6 @@
-// === Module 9972: timeRequire ===
+// === Module 9974: timeRequire ===
 
-// Module 9972 (timeRequire)
+// Module 9974 (timeRequire)
 import AppStartPerformanceDefault from "AppStartPerformance" /* 10 */;
 import size from "module_2" /* 2 */;
 

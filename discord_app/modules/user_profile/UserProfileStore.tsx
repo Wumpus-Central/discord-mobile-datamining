@@ -1,19 +1,19 @@
-// === Module 8041: UserProfileStore ===
+// === Module 8042: UserProfileStore ===
 
-// Module 8041 (UserProfileStore)
+// Module 8042 (UserProfileStore)
 import applyDefault from "apply" /* 12 */;
 import Storage2 from "Storage" /* 510 */;
 import util from "util" /* 1114 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
 import CollectiblesItemType from "CollectiblesItemType" /* 2121 */;
 import Timers from "Timers" /* 5246 */;
-import WidgetType from "WidgetType" /* 8042 */;
-import UserProfileGameWidgetTypes from "UserProfileGameWidgetTypes" /* 8043 */;
-import UserProfileApplicationWidgetTypes from "UserProfileApplicationWidgetTypes" /* 8045 */;
-import UserProfileClipsGalleryWidgetTypes from "UserProfileClipsGalleryWidgetTypes" /* 8046 */;
-import TieredTenureBadgeUtils from "TieredTenureBadgeUtils" /* 8047 */;
-import parseUserProfileCollectiblesDefault from "parseUserProfileCollectibles" /* 8048 */;
-import ProfileReadStateUtils from "ProfileReadStateUtils" /* 8049 */;
+import WidgetType from "WidgetType" /* 8043 */;
+import UserProfileGameWidgetTypes from "UserProfileGameWidgetTypes" /* 8044 */;
+import UserProfileApplicationWidgetTypes from "UserProfileApplicationWidgetTypes" /* 8046 */;
+import UserProfileClipsGalleryWidgetTypes from "UserProfileClipsGalleryWidgetTypes" /* 8047 */;
+import TieredTenureBadgeUtils from "TieredTenureBadgeUtils" /* 8048 */;
+import parseUserProfileCollectiblesDefault from "parseUserProfileCollectibles" /* 8049 */;
+import ProfileReadStateUtils from "ProfileReadStateUtils" /* 8050 */;
 import LocaleStore from "LocaleStore" /* 2199 */;
 import UserRecord from "UserRecord" /* 1411 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
@@ -521,7 +521,7 @@ function handleProfileFetchFailure(arg0) {
   set.delete(userId);
   let value4 = map1.get(userId);
   if (value4 == null) {
-    obj = { connectedAccounts: [], applicationRoleConnections: [], premiumSince: null, premiumGuildSince: null, application: null, legacyUsername: null, userId, banner: null, accentColor: null, bio: "", pronouns: "", premiumType: null, fetchStartedAt: 0, fetchEndedAt: 0, fetchError: "code" };
+    obj = { connectedAccounts: [], applicationRoleConnections: [], premiumSince: null, premiumGuildSince: null, application: null, legacyUsername: null, userId, banner: null, accentColor: null, bio: "", pronouns: "", premiumType: null, fetchStartedAt: 0, fetchEndedAt: 0, fetchError: "unicodeVersion" };
     value4 = obj;
   }
   const timestamp = Date.now();

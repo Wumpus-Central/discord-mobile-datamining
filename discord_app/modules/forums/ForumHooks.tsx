@@ -1,6 +1,6 @@
-// === Module 9315: ForumHooks ===
+// === Module 9317: ForumHooks ===
 
-// Module 9315 (ForumHooks)
+// Module 9317 (ForumHooks)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import applyDefault from "apply" /* 12 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
@@ -8,30 +8,30 @@ import GlobalUtils from "GlobalUtils" /* 1258 */;
 import ThreadSortOrder from "ThreadSortOrder" /* 5258 */;
 import useMessageAuthor from "useMessageAuthor" /* 6712 */;
 import ReadStateActionCreators from "ReadStateActionCreators" /* 7778 */;
-import ForumUtils from "ForumUtils" /* 8462 */;
-import ThreadUtils from "ThreadUtils" /* 8486 */;
-import renderMessageMarkupDefault from "renderMessageMarkup" /* 8765 */;
+import ForumUtils from "ForumUtils" /* 8463 */;
+import ThreadUtils from "ThreadUtils" /* 8487 */;
+import renderMessageMarkupDefault from "renderMessageMarkup" /* 8766 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import EmojiStore from "EmojiStore" /* 6284 */;
 import ActiveJoinedThreadsStore from "ActiveJoinedThreadsStore" /* 6330 */;
 import ActiveThreadsStore from "ActiveThreadsStore" /* 6331 */;
-import ThreadMessageStore from "ThreadMessageStore" /* 8455 */;
+import ThreadMessageStore from "ThreadMessageStore" /* 8456 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildMemberRequesterStore from "GuildMemberRequesterStore" /* 6251 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
 import ReadStateStore from "ReadStateStore" /* 5577 */;
 import UserStore from "UserStore" /* 1392 */;
-import ForumActivePostStore from "ForumActivePostStore" /* 9316 */;
-import ForumPostMessagesStore from "ForumPostMessagesStore" /* 8451 */;
-import ForumPostUnreadCountStore from "ForumPostUnreadCountStore" /* 9317 */;
-import ForumSearchStore from "ForumSearchStore" /* 8452 */;
+import ForumActivePostStore from "ForumActivePostStore" /* 9318 */;
+import ForumPostMessagesStore from "ForumPostMessagesStore" /* 8452 */;
+import ForumPostUnreadCountStore from "ForumPostUnreadCountStore" /* 9319 */;
+import ForumSearchStore from "ForumSearchStore" /* 8453 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const ForumTimestampFormats = fn(8463).ForumTimestampFormats;
+const ForumTimestampFormats = fn(8464).ForumTimestampFormats;
 const Constants = fn(1071);
 ({ AnalyticsObjectTypes: closure_20, AnalyticsObjects: closure_21, EMPTY_STRING_SNOWFLAKE_ID: closure_22, Permissions: closure_23 } = Constants);
 const ChannelFlags = fn(5256).ChannelFlags;

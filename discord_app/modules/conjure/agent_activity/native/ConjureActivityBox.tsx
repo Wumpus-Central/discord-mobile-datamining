@@ -1,15 +1,15 @@
-// === Module 19801: ConjureActivityBox ===
+// === Module 19810: ConjureActivityBox ===
 
-// Module 19801 (ConjureActivityBox)
+// Module 19810 (ConjureActivityBox)
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5926 */;
-import WarningIcon from "WarningIcon" /* 8271 */;
-import ConjureNativeStatusLineDefault from "ConjureNativeStatusLine" /* 11371 */;
-import ConjureSubagentMark from "ConjureSubagentMark" /* 19802 */;
+import WarningIcon from "WarningIcon" /* 8272 */;
+import ConjureNativeStatusLineDefault from "ConjureNativeStatusLine" /* 11375 */;
+import ConjureSubagentMark from "ConjureSubagentMark" /* 19811 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
-const ConjureNativeStepImagesDefault = tmp5(19849);
+const ConjureNativeStepImagesDefault = tmp5(19858);
 require = fn;
 function TurnStatusLine(epoch) {
   ({ projectId: require, tree, turnActive } = epoch);
@@ -204,9 +204,9 @@ function TimelineRow(inGutter) {
   obj.epoch = epoch;
   let tmp4Result = null;
   if (null != node.durationMs) {
-    let obj3 = { variant: "body-xs/normal", color: "text-subtle", children: node(11147).describeDuration(node.durationMs) };
+    let obj3 = { variant: "body-xs/normal", color: "text-subtle", children: node(11149).describeDuration(node.durationMs) };
     tmp4Result = closure_6(node(5926).Text, obj3);
-    const tmp8Result = node(11147);
+    const tmp8Result = node(11149);
   }
   obj.trailing = tmp4Result;
   const children = [closure_6(tmp7, obj), , ];
@@ -257,10 +257,10 @@ const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
 const createStyles = fn(5398);
-let obj2 = { activityBox: { marginLeft: -fn(19772).RAIL_INDENT }, activityDetail: null, stepDetail: null, stepLine: null, stepCommand: null };
-let obj3 = { marginLeft: -fn(19772).RAIL_INDENT };
-obj2.activityDetail = { paddingLeft: fn(19772).RAIL_INDENT };
-let obj4 = { paddingLeft: fn(19772).RAIL_INDENT };
+let obj2 = { activityBox: { marginLeft: -fn(19774).RAIL_INDENT }, activityDetail: null, stepDetail: null, stepLine: null, stepCommand: null };
+let obj3 = { marginLeft: -fn(19774).RAIL_INDENT };
+obj2.activityDetail = { paddingLeft: fn(19774).RAIL_INDENT };
+let obj4 = { paddingLeft: fn(19774).RAIL_INDENT };
 obj2.stepDetail = { marginTop: nativeDefault.space.PX_4, paddingLeft: nativeDefault.space.PX_12, borderLeftWidth: 2, borderLeftColor: nativeDefault.colors.BORDER_SUBTLE, gap: 2 };
 let obj5 = { marginTop: nativeDefault.space.PX_4, paddingLeft: nativeDefault.space.PX_12, borderLeftWidth: 2, borderLeftColor: nativeDefault.colors.BORDER_SUBTLE, gap: 2 };
 obj2.stepLine = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_4 };

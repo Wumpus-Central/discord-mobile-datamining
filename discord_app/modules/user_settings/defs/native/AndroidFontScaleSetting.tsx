@@ -1,25 +1,25 @@
-// === Module 18043: AndroidFontScaleSetting ===
+// === Module 18057: AndroidFontScaleSetting ===
 
-// Module 18043 (AndroidFontScaleSetting)
+// Module 18057 (AndroidFontScaleSetting)
 import util from "util" /* 1114 */;
-import CirclePlusIcon from "CirclePlusIcon" /* 12644 */;
-import CircleMinusIcon from "CircleMinusIcon" /* 18044 */;
+import CirclePlusIcon from "CirclePlusIcon" /* 12655 */;
+import CircleMinusIcon from "CircleMinusIcon" /* 18058 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 function formatFontScale(arg0) {
   return 100 * FontScales[Math.round(Math, arg0)] + "%";
 }
-const useFontScaleStore = fn(17991).useFontScaleStore;
+const useFontScaleStore = fn(18005).useFontScaleStore;
 const FontScales = fn(1081).FontScales;
 const jsx = fn(21).jsx;
-const SettingBuilders = fn(12528);
+const SettingBuilders = fn(12539);
 const slider = SettingBuilders.createSlider({
   useTitle() {
     const intl = util.intl;
     return intl.string(util.t.i19n5L);
   },
-  parent: fn(8658).MobileUserSettings.APPEARANCE,
+  parent: fn(8659).MobileUserSettings.APPEARANCE,
   useProps: function useFontScaleSliderProps() {
     const tmp = useFontScaleStore();
     closure_0 = tmp;

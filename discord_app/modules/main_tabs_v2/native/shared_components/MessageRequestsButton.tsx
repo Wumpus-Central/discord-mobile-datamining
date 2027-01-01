@@ -1,13 +1,13 @@
-// === Module 18871: MessageRequestsButton ===
+// === Module 18885: MessageRequestsButton ===
 
-// Module 18871 (MessageRequestsButton)
+// Module 18885 (MessageRequestsButton)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1114 */;
 import components_Button_Button from "components/Button/Button" /* 5940 */;
-import IconButton from "IconButton" /* 8273 */;
-import _modDef10978 from "module_10978" /* 10978 */;
-import IconActionButton from "IconActionButton" /* 15284 */;
-import _mod18872 from "module_18872" /* 18872 */;
+import IconButton from "IconButton" /* 8274 */;
+import _modDef10980 from "module_10980" /* 10980 */;
+import IconActionButton from "IconActionButton" /* 15298 */;
+import _mod18886 from "module_18886" /* 18886 */;
 import noop from "module_19" /* 19 */;
 import MessageRequestStore from "MessageRequestStore" /* 5575 */;
 import SpamMessageRequestStore from "SpamMessageRequestStore" /* 5576 */;
@@ -32,7 +32,7 @@ function MessageRequestAnimation(color) {
       }
     }
   }, items2);
-  return metroImportDefault(_mod18872.MessageRequestLottie, { ref, color: color.color, size: "sm", autoPlay: true });
+  return metroImportDefault(_mod18886.MessageRequestLottie, { ref, color: color.color, size: "sm", autoPlay: true });
 }
 const View = fn(17).View;
 const jsxProd = fn(21);
@@ -82,7 +82,7 @@ export default function MessageRequestsButton(alternateVariant) {
     obj3.children = items2;
     return React5(View, obj3);
   } else {
-    const obj6 = { source: _modDef10978, IconComponent: MessageRequestAnimation, accessibilityLabel: null, buttonText: null, badge: null, badgePosition: "right" };
+    const obj6 = { source: _modDef10980, IconComponent: MessageRequestAnimation, accessibilityLabel: null, buttonText: null, badge: null, badgePosition: "right" };
     const intl = util.intl;
     obj6.accessibilityLabel = intl.string(util.t.e7GWjQ);
     let str2;

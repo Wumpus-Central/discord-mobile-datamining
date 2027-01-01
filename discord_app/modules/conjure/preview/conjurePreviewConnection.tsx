@@ -1,18 +1,18 @@
-// === Module 11152: conjurePreviewConnection ===
+// === Module 11154: conjurePreviewConnection ===
 
-// Module 11152 (conjurePreviewConnection)
+// Module 11154 (conjurePreviewConnection)
 import discord_common_shallowEqual from "discord_common/shallowEqual" /* 558 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ConjureActionCreators from "ConjureActionCreators" /* 7989 */;
-import conjureProjectSockets from "conjureProjectSockets" /* 8001 */;
-import prefetchConjurePreviewFrame from "prefetchConjurePreviewFrame" /* 8004 */;
-import UserApplicationIdentityActionCreatorsDefault from "UserApplicationIdentityActionCreators" /* 8030 */;
-import conjurePreviewControlLease from "conjurePreviewControlLease" /* 8038 */;
-import ConjurePlatformUtilsDefault from "ConjurePlatformUtils" /* 8069 */;
-import ConjurePreviewActionCreators from "ConjurePreviewActionCreators" /* 11047 */;
-import ConjurePublishActionCreators from "ConjurePublishActionCreators" /* 11066 */;
-import conjurePreviewClaims from "conjurePreviewClaims" /* 11153 */;
-import conjureChatConnection from "conjureChatConnection" /* 11154 */;
+import ConjureActionCreators from "ConjureActionCreators" /* 7990 */;
+import conjureProjectSockets from "conjureProjectSockets" /* 8002 */;
+import prefetchConjurePreviewFrame from "prefetchConjurePreviewFrame" /* 8005 */;
+import UserApplicationIdentityActionCreatorsDefault from "UserApplicationIdentityActionCreators" /* 8031 */;
+import conjurePreviewControlLease from "conjurePreviewControlLease" /* 8039 */;
+import ConjurePlatformUtilsDefault from "ConjurePlatformUtils" /* 8070 */;
+import ConjurePreviewActionCreators from "ConjurePreviewActionCreators" /* 11049 */;
+import ConjurePublishActionCreators from "ConjurePublishActionCreators" /* 11068 */;
+import conjurePreviewClaims from "conjurePreviewClaims" /* 11155 */;
+import conjureChatConnection from "conjureChatConnection" /* 11156 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import UserStore from "UserStore" /* 1392 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;

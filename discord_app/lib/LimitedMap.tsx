@@ -1,6 +1,6 @@
-// === Module 8864: LimitedMap ===
+// === Module 8865: LimitedMap ===
 
-// Module 8864 (LimitedMap)
+// Module 8865 (LimitedMap)
 import size from "module_2" /* 2 */;
 
 class LimitedMap extends Map {

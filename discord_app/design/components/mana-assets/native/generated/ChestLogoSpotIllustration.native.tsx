@@ -1,10 +1,10 @@
-// === Module 17803: ChestLogoSpotIllustration ===
+// === Module 17817: ChestLogoSpotIllustration ===
 
-// Module 17803 (ChestLogoSpotIllustration)
+// Module 17817 (ChestLogoSpotIllustration)
 import assetHelpers from "assetHelpers" /* 7123 */;
-import _modDef17804 from "module_17804" /* 17804 */;
-import _modDef17805 from "module_17805" /* 17805 */;
-import _modDef17806 from "module_17806" /* 17806 */;
+import _modDef17818 from "module_17818" /* 17818 */;
+import _modDef17819 from "module_17819" /* 17819 */;
+import _modDef17820 from "module_17820" /* 17820 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -39,11 +39,11 @@ class ChestLogoSpotIllustration {
   }
 }
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef17804 }, 3: null };
-let obj2 = { uri: _modDef17804 };
-obj[2] = { uri: _modDef17805 };
-const obj3 = { uri: _modDef17805 };
-obj[3] = { uri: _modDef17806 };
+let obj = { 1: null, 2: { uri: _modDef17818 }, 3: null };
+let obj2 = { uri: _modDef17818 };
+obj[2] = { uri: _modDef17819 };
+const obj3 = { uri: _modDef17819 };
+obj[3] = { uri: _modDef17820 };
 ChestLogoSpotIllustration.asset = { kind: "illustration", width: 288, height: 192 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/ChestLogoSpotIllustration.native.tsx");

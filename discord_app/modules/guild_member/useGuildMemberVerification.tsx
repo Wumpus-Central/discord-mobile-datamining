@@ -1,6 +1,6 @@
-// === Module 12085: useGuildMemberVerification ===
+// === Module 12096: useGuildMemberVerification ===
 
-// Module 12085 (useGuildMemberVerification)
+// Module 12096 (useGuildMemberVerification)
 import apply from "apply" /* 12 */;
 import noop from "module_19" /* 19 */;
 

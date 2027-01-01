@@ -1,12 +1,12 @@
-// === Module 13129: ChatInputCommandOptionParser ===
+// === Module 13140: ChatInputCommandOptionParser ===
 
-// Module 13129 (ChatInputCommandOptionParser)
+// Module 13140 (ChatInputCommandOptionParser)
 import getGameMediaRefURLDefault from "getGameMediaRefURL" /* 2161 */;
 import EmojiUtilsDefault from "EmojiUtils" /* 5348 */;
 import useChannelName from "useChannelName" /* 6023 */;
-import _modDef8391 from "module_8391" /* 8391 */;
-import ChatInputParser from "ChatInputParser" /* 11480 */;
-import ApplicationCommandOptionValueParser from "ApplicationCommandOptionValueParser" /* 13130 */;
+import _modDef8392 from "module_8392" /* 8392 */;
+import ChatInputParser from "ChatInputParser" /* 11489 */;
+import ApplicationCommandOptionValueParser from "ApplicationCommandOptionValueParser" /* 13141 */;
 import _slicedToArray from "module_32" /* 32 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 import EmojiStore from "EmojiStore" /* 6284 */;
@@ -64,7 +64,7 @@ function buildGameMentionResult(id) {
   let uri = getGameMediaRefURLDefault(id.id, id.icon, { size: 32 });
   const obj = { location: 0, length: state(id.name).length, icon: null, iconSize: 16, iconCornerRadius: 4, iconSpacing: 4 };
   if (obj2.isNullOrEmpty(uri)) {
-    uri = Image.resolveAssetSource(_modDef8391).uri;
+    uri = Image.resolveAssetSource(_modDef8392).uri;
   }
   obj.icon = uri;
   return obj;

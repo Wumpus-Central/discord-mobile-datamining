@@ -1,13 +1,13 @@
-// === Module 11362: conjureContextualComposerConfig ===
+// === Module 11366: conjureContextualComposerConfig ===
 
-// Module 11362 (conjureContextualComposerConfig)
+// Module 11366 (conjureContextualComposerConfig)
 import _modDef4499 from "module_4499" /* 4499 */;
 
 const obj = { profile_widget: null, app: null, bot: null, voice_channel: null, overlay: null, automod: null, personal: null, server: null };
 const obj2 = { title: _modDef4499.KSdl8e, body: _modDef4499["16yJd1"], placeholder: _modDef4499.EHIeGB, bullets: null, composePrompt: null };
 const items = [_modDef4499.cxedSL, _modDef4499.WrHO5V, _modDef4499.ycJ3Do];
 obj2.bullets = items;
-obj2.composePrompt = fn(11363).composeConjureCustomWidgetPrompt;
+obj2.composePrompt = fn(11367).composeConjureCustomWidgetPrompt;
 obj.profile_widget = obj2;
 const obj3 = { title: _modDef4499["/pVpCa"], body: _modDef4499.kotO1q, placeholder: _modDef4499.Ne8jZd, bullets: null };
 const items1 = [_modDef4499["0cwJX3"], _modDef4499["Y3YHm+"], _modDef4499.eH3q9k];

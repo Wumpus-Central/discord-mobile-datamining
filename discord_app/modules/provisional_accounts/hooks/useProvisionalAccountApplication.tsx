@@ -1,7 +1,7 @@
-// === Module 14255: useProvisionalAccountApplication ===
+// === Module 14268: useProvisionalAccountApplication ===
 
-// Module 14255 (useProvisionalAccountApplication)
-import GameRelationshipStore from "GameRelationshipStore" /* 10017 */;
+// Module 14268 (useProvisionalAccountApplication)
+import GameRelationshipStore from "GameRelationshipStore" /* 10019 */;
 
 const require = globalThis.__r;
 

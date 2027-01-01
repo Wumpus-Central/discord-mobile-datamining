@@ -1,22 +1,22 @@
-// === Module 11054: conjurePublishConnection ===
+// === Module 11056: conjurePublishConnection ===
 
-// Module 11054 (conjurePublishConnection)
+// Module 11056 (conjurePublishConnection)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import utils_FunctionUtils from "utils/FunctionUtils" /* 5490 */;
-import conjureProjectSockets from "conjureProjectSockets" /* 8001 */;
-import conjureViewsStatus from "conjureViewsStatus" /* 8006 */;
-import conjureAppInServer from "conjureAppInServer" /* 8040 */;
-import UserActionCreators from "UserActionCreators" /* 8051 */;
-import requestConjureDevicePermissionsDefault from "requestConjureDevicePermissions" /* 11055 */;
-import conjureDevicePermissions from "conjureDevicePermissions" /* 11057 */;
-import ConjurePublishTypes from "ConjurePublishTypes" /* 11059 */;
-import conjurePublishFailure from "conjurePublishFailure" /* 11060 */;
-import conjureVoiceChannelPin from "conjureVoiceChannelPin" /* 11065 */;
-import ConjurePublishActionCreators from "ConjurePublishActionCreators" /* 11066 */;
+import conjureProjectSockets from "conjureProjectSockets" /* 8002 */;
+import conjureViewsStatus from "conjureViewsStatus" /* 8007 */;
+import conjureAppInServer from "conjureAppInServer" /* 8041 */;
+import UserActionCreators from "UserActionCreators" /* 8052 */;
+import requestConjureDevicePermissionsDefault from "requestConjureDevicePermissions" /* 11057 */;
+import conjureDevicePermissions from "conjureDevicePermissions" /* 11059 */;
+import ConjurePublishTypes from "ConjurePublishTypes" /* 11061 */;
+import conjurePublishFailure from "conjurePublishFailure" /* 11062 */;
+import conjureVoiceChannelPin from "conjureVoiceChannelPin" /* 11067 */;
+import ConjurePublishActionCreators from "ConjurePublishActionCreators" /* 11068 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 8005 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 8006 */;
 
 const require = globalThis.__r;
 
@@ -46,7 +46,7 @@ function rejectPendingPublishOptions(arg0, arg1) {
 const map = new Map();
 const map1 = new Map();
 const map2 = new Map();
-let set = new Set(fn(11059).CONJURE_PUBLISH_PROGRESS_STAGES);
+let set = new Set(fn(11061).CONJURE_PUBLISH_PROGRESS_STAGES);
 const set1 = new Set(["activity", "automod", "widget", "bot"]);
 const map3 = new Map();
 const size = fn(2);
@@ -161,7 +161,7 @@ export function failPendingSafetyRecheck(projectId) {
                             closure_2_7.delete(closure_1_0);
                             if ("pending" === obj2.status) {
                               let _setTimeout = setTimeout;
-                              let result = closure_2_7.set(closure_1_0, setTimeout(/* F102415 */ function() { ... }, 180000));
+                              let result = closure_2_7.set(closure_1_0, setTimeout(/* F102485 */ function() { ... }, 180000));
                             }
                             let obj3 = { type: "CONJURE_PROJECT_SAFETY_RECHECK", projectId: closure_1_0, recheck: obj2 };
                             closure_2_1(closure_2_2[4]).dispatch(obj3);
@@ -276,7 +276,7 @@ export function requestConjureSafetyRecheck(projectId) {
                             closure_2_7.delete(closure_1_0);
                             if ("pending" === obj2.status) {
                               let _setTimeout = setTimeout;
-                              let result = closure_2_7.set(closure_1_0, setTimeout(/* F102415 */ function() { ... }, 180000));
+                              let result = closure_2_7.set(closure_1_0, setTimeout(/* F102485 */ function() { ... }, 180000));
                             }
                             let obj3 = { type: "CONJURE_PROJECT_SAFETY_RECHECK", projectId: closure_1_0, recheck: obj2 };
                             closure_2_1(closure_2_2[4]).dispatch(obj3);
@@ -405,7 +405,7 @@ export const publishStepHandlers = {
                                 closure_2_7.delete(closure_1_0);
                                 if ("pending" === obj2.status) {
                                   let _setTimeout = setTimeout;
-                                  let result = closure_2_7.set(closure_1_0, setTimeout(/* F102415 */ function() { ... }, 180000));
+                                  let result = closure_2_7.set(closure_1_0, setTimeout(/* F102485 */ function() { ... }, 180000));
                                 }
                                 let obj3 = { type: "CONJURE_PROJECT_SAFETY_RECHECK", projectId: closure_1_0, recheck: obj2 };
                                 closure_2_1(closure_2_2[4]).dispatch(obj3);

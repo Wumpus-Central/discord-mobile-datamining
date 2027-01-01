@@ -10,8 +10,8 @@ import Text_Text from "Text/Text" /* 5926 */;
 import components_Button_Button from "components/Button/Button" /* 5940 */;
 import CustomMarkupAll from "CustomMarkup" /* 5959 */;
 import Pressables from "Pressables" /* 7032 */;
-import useIsScreenLandscape from "useIsScreenLandscape" /* 10161 */;
-import ThemedGradientDefault from "ThemedGradient" /* 10818 */;
+import useIsScreenLandscape from "useIsScreenLandscape" /* 10163 */;
+import ThemedGradientDefault from "ThemedGradient" /* 10820 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

@@ -1,9 +1,9 @@
-// === Module 14487: useConjureAppProject ===
+// === Module 14500: useConjureAppProject ===
 
-// Module 14487 (useConjureAppProject)
-import ConjureActionCreators from "ConjureActionCreators" /* 7989 */;
-import useEditableConjureProject from "useEditableConjureProject" /* 14228 */;
-import useConjureOpensExternalAppDefault from "useConjureOpensExternalApp" /* 14488 */;
+// Module 14500 (useConjureAppProject)
+import ConjureActionCreators from "ConjureActionCreators" /* 7990 */;
+import useEditableConjureProject from "useEditableConjureProject" /* 14241 */;
+import useConjureOpensExternalAppDefault from "useConjureOpensExternalApp" /* 14501 */;
 import noop from "module_19" /* 19 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
 import GuildStore from "GuildStore" /* 5262 */;

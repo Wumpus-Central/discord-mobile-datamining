@@ -1,15 +1,15 @@
-// === Module 8501: NodeView ===
+// === Module 8502: NodeView ===
 
-// Module 8501 (NodeView)
+// Module 8502 (NodeView)
 import nativeDefault from "native" /* 575 */;
 import ColorUtils from "ColorUtils" /* 5395 */;
 import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5786 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import CustomMarkupAll from "CustomMarkup" /* 5959 */;
 import CircleInformationIcon from "CircleInformationIcon" /* 6139 */;
-import MenuTypes from "MenuTypes" /* 8494 */;
-import InAppReportsOptionRowDefault from "InAppReportsOptionRow" /* 8503 */;
-import ArrowDefault from "Arrow" /* 8504 */;
+import MenuTypes from "MenuTypes" /* 8495 */;
+import InAppReportsOptionRowDefault from "InAppReportsOptionRow" /* 8504 */;
+import ArrowDefault from "Arrow" /* 8505 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import DevSettingsStore from "DevSettingsStore" /* 5929 */;
@@ -122,8 +122,8 @@ function NullComponent() {
 }
 get_ActivityIndicator = fn(17);
 ({ View: closure_6, ScrollView: metroImportDefault } = get_ActivityIndicator);
-const REMEDIATION_ELEMENT_TYPES = fn(8502).REMEDIATION_ELEMENT_TYPES;
-const IN_APP_REPORTS_NODE = fn(8500).IN_APP_REPORTS_NODE;
+const REMEDIATION_ELEMENT_TYPES = fn(8503).REMEDIATION_ELEMENT_TYPES;
+const IN_APP_REPORTS_NODE = fn(8501).IN_APP_REPORTS_NODE;
 const Constants = fn(1071);
 ({ AnalyticEvents: map1, ChannelTypes: closure_14 } = Constants);
 const Permissions = fn(1082).Permissions;

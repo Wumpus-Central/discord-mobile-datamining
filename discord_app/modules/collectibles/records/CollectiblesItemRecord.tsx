@@ -1,12 +1,12 @@
-// === Module 8526: CollectiblesItemRecord ===
+// === Module 8527: CollectiblesItemRecord ===
 
-// Module 8526 (CollectiblesItemRecord)
+// Module 8527 (CollectiblesItemRecord)
 import CollectiblesItemType from "CollectiblesItemType" /* 2121 */;
-import AvatarDecorationRecord from "AvatarDecorationRecord" /* 8527 */;
+import AvatarDecorationRecord from "AvatarDecorationRecord" /* 8528 */;
 import NameplateRecord from "NameplateRecord" /* 2119 */;
-import ProfileEffectRecord from "ProfileEffectRecord" /* 8528 */;
-import ProfileFrameRecord from "ProfileFrameRecord" /* 8529 */;
-import UnknownCollectiblesItemRecord from "UnknownCollectiblesItemRecord" /* 8530 */;
+import ProfileEffectRecord from "ProfileEffectRecord" /* 8529 */;
+import ProfileFrameRecord from "ProfileFrameRecord" /* 8530 */;
+import UnknownCollectiblesItemRecord from "UnknownCollectiblesItemRecord" /* 8531 */;
 
 require = fn;
 const Constants = fn(1071);

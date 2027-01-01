@@ -1,7 +1,7 @@
-// === Module 8548: CollectiblesMarketingTabTooltipRecord ===
+// === Module 8549: CollectiblesMarketingTabTooltipRecord ===
 
-// Module 8548 (CollectiblesMarketingTabTooltipRecord)
-import CollectiblesMarketingType from "CollectiblesMarketingType" /* 8545 */;
+// Module 8549 (CollectiblesMarketingTabTooltipRecord)
+import CollectiblesMarketingType from "CollectiblesMarketingType" /* 8546 */;
 import size from "module_2" /* 2 */;
 
 const prototype = function CollectiblesMarketingTabTooltipRecord(arg0) {

@@ -1,6 +1,6 @@
-// === Module 8080: useIsSocialLayerParentApplication ===
+// === Module 8081: useIsSocialLayerParentApplication ===
 
-// Module 8080 (useIsSocialLayerParentApplication)
+// Module 8081 (useIsSocialLayerParentApplication)
 import ApplicationFlagUtils from "ApplicationFlagUtils" /* 7909 */;
 import noop from "module_19" /* 19 */;
 

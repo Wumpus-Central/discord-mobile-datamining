@@ -1,10 +1,10 @@
-// === Module 21328: AvatarGraggleExample ===
+// === Module 21334: AvatarGraggleExample ===
 
-// Module 21328 (AvatarGraggleExample)
+// Module 21334 (AvatarGraggleExample)
 import assetHelpers from "assetHelpers" /* 7123 */;
-import _modDef21329 from "module_21329" /* 21329 */;
-import _modDef21330 from "module_21330" /* 21330 */;
-import _modDef21331 from "module_21331" /* 21331 */;
+import _modDef21335 from "module_21335" /* 21335 */;
+import _modDef21336 from "module_21336" /* 21336 */;
+import _modDef21337 from "module_21337" /* 21337 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -39,11 +39,11 @@ class AvatarGraggleExample {
   }
 }
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef21329 }, 3: null };
-let obj2 = { uri: _modDef21329 };
-obj[2] = { uri: _modDef21330 };
-const obj3 = { uri: _modDef21330 };
-obj[3] = { uri: _modDef21331 };
+let obj = { 1: null, 2: { uri: _modDef21335 }, 3: null };
+let obj2 = { uri: _modDef21335 };
+obj[2] = { uri: _modDef21336 };
+const obj3 = { uri: _modDef21336 };
+obj[3] = { uri: _modDef21337 };
 AvatarGraggleExample.asset = { kind: "illustration", width: 100, height: 100 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/AvatarGraggleExample.native.tsx");

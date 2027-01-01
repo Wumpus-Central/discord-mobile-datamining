@@ -1,6 +1,6 @@
-// === Module 8837: EphemeralMessageReason ===
+// === Module 8838: EphemeralMessageReason ===
 
-// Module 8837 (EphemeralMessageReason)
+// Module 8838 (EphemeralMessageReason)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/EphemeralMessageReason.tsx");

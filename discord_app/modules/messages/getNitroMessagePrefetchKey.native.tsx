@@ -1,8 +1,8 @@
-// === Module 9246: getNitroMessagePrefetchKey ===
+// === Module 9248: getNitroMessagePrefetchKey ===
 
-// Module 9246 (getNitroMessagePrefetchKey)
+// Module 9248 (getNitroMessagePrefetchKey)
 import PlatformUtils from "PlatformUtils" /* 1383 */;
-import NitroFetchExperiment from "NitroFetchExperiment" /* 9247 */;
+import NitroFetchExperiment from "NitroFetchExperiment" /* 9249 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/messages/getNitroMessagePrefetchKey.native.tsx");

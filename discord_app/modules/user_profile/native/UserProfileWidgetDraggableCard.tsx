@@ -1,12 +1,12 @@
-// === Module 15591: UserProfileWidgetDraggableCard ===
+// === Module 15605: UserProfileWidgetDraggableCard ===
 
-// Module 15591 (UserProfileWidgetDraggableCard)
+// Module 15605 (UserProfileWidgetDraggableCard)
 import nativeDefault from "native" /* 575 */;
 import _modDef1662 from "module_1662" /* 1662 */;
 import Card from "Card" /* 7025 */;
 import DragHandle from "DragHandle" /* 7027 */;
 import LegacyBaseButton from "LegacyBaseButton" /* 7190 */;
-import useSortable from "useSortable" /* 15592 */;
+import useSortable from "useSortable" /* 15606 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

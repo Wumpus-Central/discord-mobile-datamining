@@ -1,23 +1,25 @@
-// === Module 15202: ConjureProjectsSheet ===
+// === Module 15216: ConjureProjectsSheet ===
 
-// Module 15202 (ConjureProjectsSheet)
+// Module 15216 (ConjureProjectsSheet)
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
 import _modDef1662 from "module_1662" /* 1662 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import useMountEffectDefault from "useMountEffect" /* 5935 */;
+import BottomSheetModal from "BottomSheetModal" /* 7162 */;
+import Search_SearchBar from "Search/SearchBar" /* 7587 */;
 import _modDef7589 from "module_7589" /* 7589 */;
-import useConjureEntryPointPlacementDefault from "useConjureEntryPointPlacement" /* 9923 */;
-import ThemedGradientDefault from "ThemedGradient" /* 10818 */;
-import useAnimatedKeyboardHeightDefault from "useAnimatedKeyboardHeight" /* 11359 */;
-import ConjureHomePromptComposerDefault from "ConjureHomePromptComposer" /* 11389 */;
-import confirmConjureYouBarPinDefault from "confirmConjureYouBarPin" /* 15203 */;
-import ConjureProjectListGradientDefault from "ConjureProjectListGradient" /* 15206 */;
-import ConjureProjectGroupListDefault from "ConjureProjectGroupList" /* 15207 */;
+import useConjureEntryPointPlacementDefault from "useConjureEntryPointPlacement" /* 9925 */;
+import ThemedGradientDefault from "ThemedGradient" /* 10820 */;
+import useAnimatedKeyboardHeightDefault from "useAnimatedKeyboardHeight" /* 11363 */;
+import ConjureHomePromptComposerDefault from "ConjureHomePromptComposer" /* 11393 */;
+import confirmConjureYouBarPinDefault from "confirmConjureYouBarPin" /* 15217 */;
+import ConjureProjectListGradientDefault from "ConjureProjectListGradient" /* 15220 */;
+import ConjureProjectGroupListDefault from "ConjureProjectGroupList" /* 15221 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
-const require = fn;
+require = fn;
 function confirmPin() {
   confirmConjureYouBarPinDefault(true);
 }
@@ -33,6 +35,15 @@ function SheetBackground(style) {
   }
   obj.children = tmp5Result;
   return timestampProducer(View, obj);
+}
+function ProjectSearchBar(arg0) {
+  const shouldHandleKeyboardEvents = BottomSheetModal.useBottomSheetInternal().shouldHandleKeyboardEvents;
+  items = [shouldHandleKeyboardEvents];
+  const callback = noop.useCallback(() => shouldHandleKeyboardEvents.set(false), items);
+  const obj2 = {};
+  const merged = Object.assign(arg0);
+  obj2.onFocus = callback;
+  return timestampProducer(Search_SearchBar.SearchBar, obj2);
 }
 const View = fn(17).View;
 const jsxProd = fn(21);
@@ -61,7 +72,7 @@ obj2.backdropDismiss = { top: 0 };
 let obj8 = { gap: nativeDefault.space.PX_24, paddingHorizontal: nativeDefault.space.PX_16, paddingTop: nativeDefault.space.PX_8, paddingBottom: nativeDefault.space.PX_32 };
 obj2.composerWrap = { marginHorizontal: -nativeDefault.space.PX_16, paddingTop: nativeDefault.space.PX_8 };
 let closure_9 = createStyles.createStyles(obj2);
-let closure_12 = { code: "(function ConjureProjectsSheetTsx1(){let[keyboardHeight,bottomInset]=this.__closure;return{paddingBottom:Math.max(keyboardHeight.get(),bottomInset)};})" };
+let closure_13 = { code: "(function ConjureProjectsSheetTsx1(){let[keyboardHeight,bottomInset]=this.__closure;return{paddingBottom:Math.max(keyboardHeight.get(),bottomInset)};})" };
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/projects/native/ConjureProjectsSheet.tsx");
 
@@ -82,7 +93,7 @@ export default function ConjureProjectsSheet() {
   }
   const tmp3Result4 = expanded(5537);
   const tmp9 = useAnimatedKeyboardHeightDefault();
-  items = [closure_12, tmp9, bound];
+  items = [closure_13, tmp9, bound];
   expanded = undefined;
   importDefault = undefined;
   [tmp10, tmp11, tmp12] = items;
@@ -104,7 +115,7 @@ export default function ConjureProjectsSheet() {
   dependencyMap = tmp18;
   ref = ref1.useRef(null);
   const tmp3Result5 = expanded(1662);
-  const conjureHomeTarget = expanded(11389).useConjureHomeTarget(ConjureProjectsSheet);
+  const conjureHomeTarget = expanded(11393).useConjureHomeTarget(ConjureProjectsSheet);
   ({ target, setTarget, guilds } = conjureHomeTarget);
   const tmp21 = useConjureEntryPointPlacementDefault(ConjureProjectsSheet);
   let placement;
@@ -112,7 +123,7 @@ export default function ConjureProjectsSheet() {
     placement = tmp21.placement;
   }
   ref1 = ref1.useRef(null);
-  const tmp3Result6 = expanded(11389);
+  const tmp3Result6 = expanded(11393);
   [tmp25, tmp26] = ref(ref1.useState(false), 2);
   const tmp14Result = ref(ref1.useState(false), 2);
   [tmp28, View] = ref(ref1.useState(0), 2);
@@ -156,10 +167,10 @@ export default function ConjureProjectsSheet() {
     }
   }, items3);
   const callback3 = obj5.useCallback((arg0) => {
-    closure_1(11045)(arg0, { entryPoint: "create" });
+    closure_1(11047)(arg0, { entryPoint: "create" });
   }, []);
   useMountEffectDefault(() => {
-    first(7989).listMyProjects();
+    first(7990).listMyProjects();
   });
   const intl = tmp3(1114).intl;
   const tmp14Result2 = ref(ref1.useState(0), 2);
@@ -179,14 +190,14 @@ export default function ConjureProjectsSheet() {
   obj11.accessibilityLabel = intl2.string(_modDef4499.u0kEN9);
   obj11.accessibilityState = { expanded };
   obj11.onPress = callback2;
-  const items6 = [closure_6(expanded(8273).IconButton, obj11), ];
+  const items6 = [closure_6(expanded(8274).IconButton, obj11), ];
   let tmp36Result = null;
   if ("you_screen" === placement) {
-    const obj12 = { icon: tmp(11553), variant: "icon-only", size: "sm", accessibilityLabel: null, onPress: null };
+    const obj12 = { icon: tmp(11564), variant: "icon-only", size: "sm", accessibilityLabel: null, onPress: null };
     const intl3 = tmp3(1114).intl;
     obj12.accessibilityLabel = intl3.string(tmp(4499).qCBh6V);
     obj12.onPress = confirmPin;
-    tmp36Result = closure_6(tmp3(8273).IconButton, obj12);
+    tmp36Result = closure_6(tmp3(8274).IconButton, obj12);
   }
   items6[1] = tmp36Result;
   obj10.children = items6;
@@ -200,14 +211,14 @@ export default function ConjureProjectsSheet() {
     obj13.placeholder = intl4.string(tmp(4499)["2y8sUh"]);
     const intl5 = tmp3(1114).intl;
     obj13.accessibilityLabel = intl5.string(tmp(4499).u0kEN9);
-    tmp36Result3 = closure_6(tmp3(7587).SearchBar, obj13);
+    tmp36Result3 = closure_6(ProjectSearchBar, obj13);
   }
   items7[1] = tmp36Result3;
   obj7.children = items7;
   const items8 = [closure_7(View, obj7), closure_6(ConjureProjectGroupListDefault, { query: tmp17[0] })];
   obj6.children = items8;
   const items9 = [closure_7(expanded(7162).BottomSheetScrollView, obj6), , , ];
-  const obj14 = { style: null, pointerEvents: "none", children: closure_6(expanded(13901).ChatInputScrimGradient, { inline: true, scrimBase: gradientValue }) };
+  const obj14 = { style: null, pointerEvents: "none", children: closure_6(expanded(13912).ChatInputScrimGradient, { inline: true, scrimBase: gradientValue }) };
   const items10 = [tmp6.scrimLayer, { height: tmp28 }];
   obj14.style = items10;
   items9[1] = closure_6(View, obj14);

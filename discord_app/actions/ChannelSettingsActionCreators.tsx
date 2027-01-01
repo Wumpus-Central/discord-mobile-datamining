@@ -1,11 +1,11 @@
-// === Module 8444: ChannelSettingsActionCreators ===
+// === Module 8445: ChannelSettingsActionCreators ===
 
-// Module 8444 (ChannelSettingsActionCreators)
+// Module 8445 (ChannelSettingsActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;
 import RootNavigationRef from "RootNavigationRef" /* 5544 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ChannelSettingsStore from "ChannelSettingsStore" /* 8445 */;
+import ChannelSettingsStore from "ChannelSettingsStore" /* 8446 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 
 require = fn;
@@ -200,8 +200,8 @@ let closure_9 = async function _saveChannel(arg0) {
             tmp5 = isThreadResult;
           }
           if (!tmp5) {
-            const result = closure_1(8203).checkGuildTemplateDirty(guildId);
-            const tmpResult = closure_1(8203);
+            const result = closure_1(8204).checkGuildTemplateDirty(guildId);
+            const tmpResult = closure_1(8204);
           }
           return arg0;
         }, (body) => {

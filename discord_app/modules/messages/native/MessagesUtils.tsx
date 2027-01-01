@@ -1,6 +1,6 @@
-// === Module 12100: messages/MessagesUtils ===
+// === Module 12111: messages/MessagesUtils ===
 
-// Module 12100 (messages/MessagesUtils)
+// Module 12111 (messages/MessagesUtils)
 import TTITrackerDefault from "TTITracker" /* 9 */;
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import applyDefault from "apply" /* 12 */;
@@ -29,22 +29,22 @@ import Client from "Client" /* 6725 */;
 import MemberVerificationModalActionCreators from "MemberVerificationModalActionCreators" /* 6851 */;
 import useShowMemberVerificationGate from "useShowMemberVerificationGate" /* 6950 */;
 import ClipboardUtils from "ClipboardUtils" /* 7869 */;
-import ThreadActionCreatorsDefault from "ThreadActionCreators" /* 8446 */;
-import Tracking from "Tracking" /* 8448 */;
-import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8483 */;
-import ReactionActionCreators from "ReactionActionCreators" /* 8629 */;
-import MessageReactionsTypes from "MessageReactionsTypes" /* 8630 */;
-import PopularMusicSystemMessageTypes from "PopularMusicSystemMessageTypes" /* 8634 */;
-import ExplicitMediaRedactionModels from "ExplicitMediaRedactionModels" /* 8850 */;
-import QuestActionCreators from "QuestActionCreators" /* 9933 */;
-import reactions_ReactionUtils from "reactions/ReactionUtils" /* 12101 */;
-import computeScrollData from "computeScrollData" /* 12142 */;
-import NativeChatUtilsDefault from "NativeChatUtils" /* 12143 */;
-import MediaPlaybackFacts from "MediaPlaybackFacts" /* 12146 */;
-import MessageImpressionAnalyticsHelpers from "MessageImpressionAnalyticsHelpers" /* 12147 */;
+import ThreadActionCreatorsDefault from "ThreadActionCreators" /* 8447 */;
+import Tracking from "Tracking" /* 8449 */;
+import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8484 */;
+import ReactionActionCreators from "ReactionActionCreators" /* 8630 */;
+import MessageReactionsTypes from "MessageReactionsTypes" /* 8631 */;
+import PopularMusicSystemMessageTypes from "PopularMusicSystemMessageTypes" /* 8635 */;
+import ExplicitMediaRedactionModels from "ExplicitMediaRedactionModels" /* 8851 */;
+import QuestActionCreators from "QuestActionCreators" /* 9935 */;
+import reactions_ReactionUtils from "reactions/ReactionUtils" /* 12112 */;
+import computeScrollData from "computeScrollData" /* 12153 */;
+import NativeChatUtilsDefault from "NativeChatUtils" /* 12154 */;
+import MediaPlaybackFacts from "MediaPlaybackFacts" /* 12157 */;
+import MessageImpressionAnalyticsHelpers from "MessageImpressionAnalyticsHelpers" /* 12158 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ReferencedMessageStore from "ReferencedMessageStore" /* 8611 */;
+import ReferencedMessageStore from "ReferencedMessageStore" /* 8612 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
 import GuildVerificationStore from "GuildVerificationStore" /* 6242 */;
@@ -211,8 +211,8 @@ function parseVoiceStateChannelIdSummary(prop) {
   }
   return map;
 }
-let closure_5 = fn(10139).updateShouldShowJumpToPresentButton;
-const RowGeneratorConstants = fn(8589);
+let closure_5 = fn(10141).updateShouldShowJumpToPresentButton;
+const RowGeneratorConstants = fn(8590);
 ({ RowType: closure_15, Changeset: closure_16 } = RowGeneratorConstants);
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_17, MessageEmbedTypes: closure_18, MessageTypes: closure_19, Permissions: closure_20, MAX_MESSAGES_PER_CHANNEL: closure_21 } = Constants);

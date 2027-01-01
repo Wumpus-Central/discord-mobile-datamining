@@ -1,14 +1,14 @@
-// === Module 8118: XboxLinkEducation ===
+// === Module 8119: XboxLinkEducation ===
 
-// Module 8118 (XboxLinkEducation)
+// Module 8119 (XboxLinkEducation)
 import util from "util" /* 1114 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2198 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import components_Button_Button from "components/Button/Button" /* 5940 */;
 import FastImageDefault from "FastImage" /* 6122 */;
 import common_SafeAreaView from "common/SafeAreaView" /* 7791 */;
-import TwoWayLinkStyles from "TwoWayLinkStyles" /* 8102 */;
-import _modDef8119 from "module_8119" /* 8119 */;
+import TwoWayLinkStyles from "TwoWayLinkStyles" /* 8103 */;
+import _modDef8120 from "module_8120" /* 8120 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -27,7 +27,7 @@ export default function XboxLinkEducation(onClose) {
   const articleURL = HelpdeskUtilsDefault.getArticleURL(HelpdeskArticles.XBOX_CONNECTION);
   const obj3 = { style: twoWayLinkStyles.container, children: null };
   const obj4 = { style: twoWayLinkStyles.content, children: null };
-  const memo = noop.useMemo(() => ({ uri: _modDef8119 }), []);
+  const memo = noop.useMemo(() => ({ uri: _modDef8120 }), []);
   items = [timestampProducer(FastImageDefault, { source: memo, style: tmp.image }), , ];
   const obj6 = { variant: "heading-xl/semibold", color: "mobile-text-heading-primary", style: twoWayLinkStyles.title, children: null };
   const intl = util.intl;

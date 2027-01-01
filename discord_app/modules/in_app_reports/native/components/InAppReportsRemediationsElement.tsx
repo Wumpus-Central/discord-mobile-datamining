@@ -1,6 +1,6 @@
-// === Module 15654: InAppReportsRemediationsElement ===
+// === Module 15668: InAppReportsRemediationsElement ===
 
-// Module 15654 (InAppReportsRemediationsElement)
+// Module 15668 (InAppReportsRemediationsElement)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import TableRowGroup from "TableRowGroup" /* 7114 */;

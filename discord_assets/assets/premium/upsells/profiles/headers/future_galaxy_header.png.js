@@ -1,6 +1,6 @@
-// === Module 17256: ? ===
+// === Module 17270: ? ===
 
-// Module 17256
+// Module 17270
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/premium/upsells/profiles/headers/future_galaxy_header.png.js");

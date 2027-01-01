@@ -1,6 +1,6 @@
-// === Module 15611: UserProfileWidgetExpandableItems ===
+// === Module 15625: UserProfileWidgetExpandableItems ===
 
-// Module 15611 (UserProfileWidgetExpandableItems)
+// Module 15625 (UserProfileWidgetExpandableItems)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import Text_Text from "Text/Text" /* 5926 */;

@@ -1,6 +1,6 @@
-// === Module 21316: ? ===
+// === Module 21322: ? ===
 
-// Module 21316
+// Module 21322
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/CoinsAndBagSpotIllustration-1x.png.js");

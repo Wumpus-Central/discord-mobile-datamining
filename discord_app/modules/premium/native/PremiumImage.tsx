@@ -1,6 +1,6 @@
-// === Module 10355: PremiumImage ===
+// === Module 10357: PremiumImage ===
 
-// Module 10355 (PremiumImage)
+// Module 10357 (PremiumImage)
 import FastImageDefault from "FastImage" /* 6122 */;
 import assetHelpers from "assetHelpers" /* 7123 */;
 import noop from "module_19" /* 19 */;

@@ -1,6 +1,6 @@
-// === Module 11107: ApplicationWidgetFieldValueType ===
+// === Module 11109: ApplicationWidgetFieldValueType ===
 
-// Module 11107 (ApplicationWidgetFieldValueType)
+// Module 11109 (ApplicationWidgetFieldValueType)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/ApplicationWidgetFieldValueType.tsx");

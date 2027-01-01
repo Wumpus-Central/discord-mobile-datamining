@@ -1,6 +1,6 @@
-// === Module 13411: ? ===
+// === Module 13422: ? ===
 
-// Module 13411
+// Module 13422
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/rive/tex_face_spooked_drop.webp.js");

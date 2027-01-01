@@ -1,6 +1,6 @@
-// === Module 13632: previewSharedClientTheme ===
+// === Module 13643: previewSharedClientTheme ===
 
-// Module 13632 (previewSharedClientTheme)
+// Module 13643 (previewSharedClientTheme)
 import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
 import size from "module_2" /* 2 */;
@@ -8,5 +8,5 @@ import size from "module_2" /* 2 */;
 const result = size.fileFinishedImporting("modules/client_themes/native/chat/previewSharedClientTheme.tsx");
 
 export function handleTapPreviewSharedClientTheme(message) {
-  ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(13633, dependencyMap.paths), "custom-theme-preview", { message: message.message, backdropKind: "none" });
+  ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(13644, dependencyMap.paths), "custom-theme-preview", { message: message.message, backdropKind: "none" });
 }

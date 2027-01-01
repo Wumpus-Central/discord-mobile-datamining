@@ -1,7 +1,7 @@
-// === Module 11285: conjureLinkedApps ===
+// === Module 11287: conjureLinkedApps ===
 
-// Module 11285 (conjureLinkedApps)
-import conjureWorkerFetch from "conjureWorkerFetch" /* 8034 */;
+// Module 11287 (conjureLinkedApps)
+import conjureWorkerFetch from "conjureWorkerFetch" /* 8035 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;

@@ -1,9 +1,9 @@
-// === Module 11173: ImagePlusIcon ===
+// === Module 11175: ImagePlusIcon ===
 
-// Module 11173 (ImagePlusIcon)
+// Module 11175 (ImagePlusIcon)
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage from "BaseIconImage" /* 6121 */;
-import _mod11174 from "module_11174" /* 11174 */;
+import _mod11176 from "module_11176" /* 11176 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function ImagePlusIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod11174, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod11176, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

@@ -1,22 +1,22 @@
-// === Module 8862: ComponentStateContext ===
+// === Module 8863: ComponentStateContext ===
 
-// Module 8862 (ComponentStateContext)
+// Module 8863 (ComponentStateContext)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Server from "Server" /* 2126 */;
 import useMountEffectDefault from "useMountEffect" /* 5935 */;
 import InteractionTypes from "InteractionTypes" /* 6343 */;
 import interactions_InteractionTypes from "interactions/InteractionTypes" /* 6344 */;
 import InteractionComponentTypes from "InteractionComponentTypes" /* 6347 */;
-import InteractionUtils from "InteractionUtils" /* 8865 */;
+import InteractionUtils from "InteractionUtils" /* 8866 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import InteractionStore from "InteractionStore" /* 8608 */;
+import InteractionStore from "InteractionStore" /* 8609 */;
 import LurkingStore from "LurkingStore" /* 5331 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
 import GuildVerificationStore from "GuildVerificationStore" /* 6242 */;
 import UserStore from "UserStore" /* 1392 */;
-import LocalInteractionComponentStateStore from "LocalInteractionComponentStateStore" /* 8863 */;
+import LocalInteractionComponentStateStore from "LocalInteractionComponentStateStore" /* 8864 */;
 
 require = fn;
 function isInteractionComponent(type) {
@@ -142,7 +142,7 @@ function useShouldDisableInteractiveComponents(channel_id) {
   if (channel != null) {
     guild_id = channel.guild_id;
   }
-  const obj5 = channel(8660);
+  const obj5 = channel(8661);
   const isThreadModerator = channel(7949).useIsThreadModerator(channel);
   const tmpResult = channel(7949);
   let tmp9 = !stateFromStores;
@@ -481,9 +481,9 @@ export function ComponentStateContextProvider(children) {
     }
   }, items)}>{children.children}</redux.Provider>;
 }
-export function useComponentState(type, arg1) {
+export function useComponentState(button, arg1) {
   const context = noop.useContext(closure_20);
-  return context.useComponentState(type, arg1);
+  return context.useComponentState(button, arg1);
 }
 export function useGetActionComponentState() {
   const context = noop.useContext(closure_20);

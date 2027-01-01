@@ -1,6 +1,6 @@
-// === Module 13424: ? ===
+// === Module 13435: ? ===
 
-// Module 13424
+// Module 13435
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/rive/tex_headwear_12_trafficCone.webp.js");

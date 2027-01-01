@@ -1,6 +1,6 @@
-// === Module 9174: MediaShareActions ===
+// === Module 9175: MediaShareActions ===
 
-// Module 9174 (MediaShareActions)
+// Module 9175 (MediaShareActions)
 import util from "util" /* 1114 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
 import useChatLayout from "useChatLayout" /* 5547 */;
@@ -15,21 +15,21 @@ import ImageWarningIcon from "ImageWarningIcon" /* 6972 */;
 import ClipboardUtils from "ClipboardUtils" /* 7869 */;
 import ActionSheet from "ActionSheet" /* 7877 */;
 import ActionSheetRow from "ActionSheetRow" /* 7879 */;
-import MaskedLinkUtils from "MaskedLinkUtils" /* 8154 */;
-import MediaViewerAnalyticsManager from "MediaViewerAnalyticsManager" /* 9105 */;
-import MediaSourceUtil from "MediaSourceUtil" /* 9109 */;
-import showShareActionSheet from "showShareActionSheet" /* 9209 */;
-import ForwardModalUtils from "ForwardModalUtils" /* 9217 */;
-import ForwardingIconDefault from "ForwardingIcon" /* 9279 */;
-import ChatArrowRightIcon from "ChatArrowRightIcon" /* 11489 */;
-import ShareIcon from "ShareIcon" /* 13080 */;
-import WindowLaunchIcon from "WindowLaunchIcon" /* 15328 */;
+import MaskedLinkUtils from "MaskedLinkUtils" /* 8155 */;
+import MediaViewerAnalyticsManager from "MediaViewerAnalyticsManager" /* 9106 */;
+import MediaSourceUtil from "MediaSourceUtil" /* 9110 */;
+import showShareActionSheet from "showShareActionSheet" /* 9210 */;
+import ForwardModalUtils from "ForwardModalUtils" /* 9218 */;
+import ForwardingIconDefault from "ForwardingIcon" /* 9281 */;
+import ChatArrowRightIcon from "ChatArrowRightIcon" /* 11500 */;
+import ShareIcon from "ShareIcon" /* 13091 */;
+import WindowLaunchIcon from "WindowLaunchIcon" /* 15342 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import ICYMIStore from "ICYMIStore" /* 9175 */;
+import ICYMIStore from "ICYMIStore" /* 9176 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import MessageStore from "MessageStore" /* 6334 */;
-import MessagePreviewStore from "MessagePreviewStore" /* 9205 */;
+import MessagePreviewStore from "MessagePreviewStore" /* 9206 */;
 
 require = fn;
 function useMediaShareActions(source) {
@@ -127,7 +127,7 @@ function useMediaShareActions(source) {
               dependencyMap = 1;
               v2 = 2;
               c3 = 1;
-              const obj5 = { value: tmp3(9206).copyImageToClipboard(sourceURI), done: false };
+              const obj5 = { value: tmp3(9207).copyImageToClipboard(sourceURI), done: false };
               return obj5;
             }
             const obj6 = v2(5835);
@@ -137,7 +137,7 @@ function useMediaShareActions(source) {
             dependencyMap = 0;
             const intl = tmp3(1114).intl;
             tmp3(6116).presentFailedToast(intl.string(tmp3(1114).t.PTPbjx));
-            const MediaViewerAnalytics2 = tmp3(9105).MediaViewerAnalytics;
+            const MediaViewerAnalytics2 = tmp3(9106).MediaViewerAnalytics;
             const obj8 = { url: closure_128_8, success: false };
             const result = MediaViewerAnalytics2.trackMediaViewerImageCopied(obj8);
             const obj4 = tmp3(6116);
@@ -145,12 +145,12 @@ function useMediaShareActions(source) {
             c3 = 3;
             throw value;
           } else if (arg0 !== 2) {
-            tmp3(9206).presentImageCopied();
-            const MediaViewerAnalytics = tmp3(9105).MediaViewerAnalytics;
+            tmp3(9207).presentImageCopied();
+            const MediaViewerAnalytics = tmp3(9106).MediaViewerAnalytics;
             const obj9 = { url: closure_128_8, success: true };
             const result1 = MediaViewerAnalytics.trackMediaViewerImageCopied(obj9);
             dependencyMap = 0;
-            const obj = tmp3(9206);
+            const obj = tmp3(9207);
           }
           dependencyMap = 0;
           c3 = 3;
@@ -213,7 +213,7 @@ function useMediaShareActions(source) {
       if ("embed" !== source.accessoryType) {
         const attachmentId = source.attachmentId;
         if (null != attachmentId) {
-          const obj3 = { message: stateFromStores, source: "media-viewer", initialSelectedDestinations: "t", forwardOptions: "native-settings" };
+          const obj3 = { message: stateFromStores, source: "media-viewer", initialSelectedDestinations: "t", forwardOptions: "System Messages" };
           const obj4 = { onlyAttachmentIds: null };
           items = [attachmentId];
           obj4.onlyAttachmentIds = items;
@@ -221,7 +221,7 @@ function useMediaShareActions(source) {
           ForwardModalUtils.openForwardModal(obj3);
         }
       } else {
-        const obj6 = { message: stateFromStores, source: "media-viewer", initialSelectedDestinations: "t", forwardOptions: "native-settings" };
+        const obj6 = { message: stateFromStores, source: "media-viewer", initialSelectedDestinations: "t", forwardOptions: "System Messages" };
         const obj7 = { onlyEmbedIndices: null };
         const items1 = [source.mediaIndex];
         obj7.onlyEmbedIndices = items1;
@@ -251,7 +251,7 @@ function useMediaShareActions(source) {
       const obj2 = { messageId: null, channelId: null, attachmentId: null };
       ({ messageId: obj3.messageId, channelId: obj3.channelId } = source);
       obj2.attachmentId = attachmentId;
-      ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(12785, dependencyMap.paths), closure_12, obj2);
+      ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(12796, dependencyMap.paths), closure_12, obj2);
       const tmpResult = ActionSheetActionCreatorsDefault;
     }
     tmp5 = null != attachmentId && null != source.channelId && null != source.messageId;

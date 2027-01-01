@@ -1,6 +1,6 @@
-// === Module 9309: AppChannelInlineChatStore ===
+// === Module 9311: AppChannelInlineChatStore ===
 
-// Module 9309 (AppChannelInlineChatStore)
+// Module 9311 (AppChannelInlineChatStore)
 import noop from "module_19" /* 19 */;
 
 function notify() {

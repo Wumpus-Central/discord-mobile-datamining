@@ -1,10 +1,10 @@
-// === Module 21324: AvatarLokyExample ===
+// === Module 21330: AvatarLokyExample ===
 
-// Module 21324 (AvatarLokyExample)
+// Module 21330 (AvatarLokyExample)
 import assetHelpers from "assetHelpers" /* 7123 */;
-import _modDef21325 from "module_21325" /* 21325 */;
-import _modDef21326 from "module_21326" /* 21326 */;
-import _modDef21327 from "module_21327" /* 21327 */;
+import _modDef21331 from "module_21331" /* 21331 */;
+import _modDef21332 from "module_21332" /* 21332 */;
+import _modDef21333 from "module_21333" /* 21333 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -39,11 +39,11 @@ class AvatarLokyExample {
   }
 }
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef21325 }, 3: null };
-let obj2 = { uri: _modDef21325 };
-obj[2] = { uri: _modDef21326 };
-const obj3 = { uri: _modDef21326 };
-obj[3] = { uri: _modDef21327 };
+let obj = { 1: null, 2: { uri: _modDef21331 }, 3: null };
+let obj2 = { uri: _modDef21331 };
+obj[2] = { uri: _modDef21332 };
+const obj3 = { uri: _modDef21332 };
+obj[3] = { uri: _modDef21333 };
 AvatarLokyExample.asset = { kind: "illustration", width: 100, height: 100 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/AvatarLokyExample.native.tsx");

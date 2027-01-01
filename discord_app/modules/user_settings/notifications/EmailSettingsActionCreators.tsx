@@ -1,11 +1,11 @@
-// === Module 18233: EmailSettingsActionCreators ===
+// === Module 18247: EmailSettingsActionCreators ===
 
-// Module 18233 (EmailSettingsActionCreators)
+// Module 18247 (EmailSettingsActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1267 */;
 import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5773 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import EmailSettingsStore from "EmailSettingsStore" /* 16326 */;
+import EmailSettingsStore from "EmailSettingsStore" /* 16340 */;
 
 require = fn;
 let closure_7 = async function _fetchEmailSettings() {
@@ -174,7 +174,7 @@ let closure_10 = async function _updateMarketingEmailSettings() {
   }
   return value;
 };
-const MarketingEmailCategories = fn(18234).MarketingEmailCategories;
+const MarketingEmailCategories = fn(18248).MarketingEmailCategories;
 const Endpoints = fn(1071).Endpoints;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_settings/notifications/EmailSettingsActionCreators.tsx");

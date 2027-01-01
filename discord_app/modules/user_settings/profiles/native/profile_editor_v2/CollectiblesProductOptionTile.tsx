@@ -1,11 +1,11 @@
-// === Module 15460: CollectiblesProductOptionTile ===
+// === Module 15474: CollectiblesProductOptionTile ===
 
-// Module 15460 (CollectiblesProductOptionTile)
+// Module 15474 (CollectiblesProductOptionTile)
 import initialize from "initialize" /* 504 */;
 import PremiumUtilsDefault from "PremiumUtils" /* 2183 */;
-import CollectiblesUtils from "CollectiblesUtils" /* 8534 */;
-import CollectiblesOptionTile from "CollectiblesOptionTile" /* 8915 */;
-import useCollectiblesDataDefault from "useCollectiblesData" /* 8919 */;
+import CollectiblesUtils from "CollectiblesUtils" /* 8535 */;
+import CollectiblesOptionTile from "CollectiblesOptionTile" /* 8916 */;
+import useCollectiblesDataDefault from "useCollectiblesData" /* 8920 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1392 */;
 

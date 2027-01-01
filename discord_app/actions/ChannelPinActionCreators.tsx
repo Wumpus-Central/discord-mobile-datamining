@@ -1,12 +1,12 @@
-// === Module 12782: ChannelPinActionCreators ===
+// === Module 12793: ChannelPinActionCreators ===
 
-// Module 12782 (ChannelPinActionCreators)
+// Module 12793 (ChannelPinActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ChannelPinsStore from "ChannelPinsStore" /* 12783 */;
+import ChannelPinsStore from "ChannelPinsStore" /* 12794 */;
 
 const require = fn;
-const FetchState = fn(12783).FetchState;
+const FetchState = fn(12794).FetchState;
 const Constants = fn(1071);
 ({ AbortCodes: closure_6, Endpoints: metroImportDefault, MAX_PINS_PER_CHANNEL: closure_8 } = Constants);
 let obj = {
@@ -43,7 +43,7 @@ let obj = {
               ({ id: closure_128_0, name: closure_128_1 } = tmp3);
               dependencyMap = 1;
               c3 = 1;
-              const obj5 = { value: tmp2(8446).unarchiveThreadIfNecessary(tmp3.id), done: false };
+              const obj5 = { value: tmp2(8447).unarchiveThreadIfNecessary(tmp3.id), done: false };
               return obj5;
             }
           } else if (arg0 === 1) {
@@ -162,7 +162,7 @@ let obj = {
               channel = tmp4;
               dependencyMap = 1;
               c3 = 1;
-              const obj5 = { value: id(8446).unarchiveThreadIfNecessary(channel.id), done: false };
+              const obj5 = { value: id(8447).unarchiveThreadIfNecessary(channel.id), done: false };
               return obj5;
             }
           } else if (arg0 === 1) {

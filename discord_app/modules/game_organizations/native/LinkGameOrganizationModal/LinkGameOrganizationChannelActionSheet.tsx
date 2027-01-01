@@ -1,6 +1,6 @@
-// === Module 21207: LinkGameOrganizationChannelActionSheet ===
+// === Module 21213: LinkGameOrganizationChannelActionSheet ===
 
-// Module 21207 (LinkGameOrganizationChannelActionSheet)
+// Module 21213 (LinkGameOrganizationChannelActionSheet)
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
 import TextIcon from "TextIcon" /* 6971 */;
 import TableRowIcon from "TableRowIcon" /* 7035 */;
@@ -10,7 +10,7 @@ import RelationshipStore from "RelationshipStore" /* 5340 */;
 import UserStore from "UserStore" /* 1392 */;
 
 require = fn;
-let closure_5 = fn(21192).LINK_GAME_ORGANIZATION_CHANNEL_ACTION_SHEET_KEY;
+let closure_5 = fn(21198).LINK_GAME_ORGANIZATION_CHANNEL_ACTION_SHEET_KEY;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
 const size = fn(2);
@@ -41,7 +41,7 @@ export default function LinkGameOrganizationChannelActionSheet(selectedValue) {
     hasIcons: true,
     children: null
   };
-  const obj5 = { value: channels(21208).NEW_CHANNEL_OPTION_VALUE, label: null, subLabel: null, disabled: null };
+  const obj5 = { value: channels(21214).NEW_CHANNEL_OPTION_VALUE, label: null, subLabel: null, disabled: null };
   const intl = channels(1114).intl;
   obj5.label = intl.string(selectedValue(2771)["1GilEt"]);
   let stringResult;

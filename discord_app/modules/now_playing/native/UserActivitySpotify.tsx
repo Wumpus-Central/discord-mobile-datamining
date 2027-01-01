@@ -1,11 +1,11 @@
-// === Module 12930: UserActivitySpotify ===
+// === Module 12941: UserActivitySpotify ===
 
-// Module 12930 (UserActivitySpotify)
+// Module 12941 (UserActivitySpotify)
 import native from "native" /* 1189 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;
 import ClientInfoUtilsAll from "ClientInfoUtils" /* 1382 */;
-import _modDef8888 from "module_8888" /* 8888 */;
-import SpotifyUtils from "SpotifyUtils" /* 11266 */;
+import _modDef8889 from "module_8889" /* 8889 */;
+import SpotifyUtils from "SpotifyUtils" /* 11268 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 
@@ -403,7 +403,7 @@ export function SpotifyPlayButton(activity) {
     }
   };
   let obj = { style: activity.style, children: null };
-  let obj2 = { icon: closure_9(activity(5940).Button.Icon, { source: _modDef8888 }), text: null, size: "sm", onPress: null, grow: true };
+  let obj2 = { icon: closure_9(activity(5940).Button.Icon, { source: _modDef8889 }), text: null, size: "sm", onPress: null, grow: true };
   const intl = activity(1114).intl;
   obj2.text = intl.formatToPlainString(activity(1114).t.LEgD7t, { platform: activity.name });
   obj2.onPress = function handlePress() {

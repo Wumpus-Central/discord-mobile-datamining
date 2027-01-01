@@ -1,21 +1,21 @@
-// === Module 17820: VideoQuestModal ===
+// === Module 17834: VideoQuestModal ===
 
-// Module 17820 (VideoQuestModal)
+// Module 17834 (VideoQuestModal)
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
 import _modDef1662 from "module_1662" /* 1662 */;
-import useStateFromSharedValueDefault from "useStateFromSharedValue" /* 9111 */;
-import QuestUtils from "QuestUtils" /* 9927 */;
-import AnalyticsActions from "AnalyticsActions" /* 9936 */;
-import applyOrientationLock2 from "applyOrientationLock" /* 15185 */;
-import QuestModalContentCloudBackgroundDefault from "QuestModalContentCloudBackground" /* 17822 */;
+import useStateFromSharedValueDefault from "useStateFromSharedValue" /* 9112 */;
+import QuestUtils from "QuestUtils" /* 9929 */;
+import AnalyticsActions from "AnalyticsActions" /* 9938 */;
+import applyOrientationLock2 from "applyOrientationLock" /* 15198 */;
+import QuestModalContentCloudBackgroundDefault from "QuestModalContentCloudBackground" /* 17836 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, StyleSheet } = get_ActivityIndicator);
-let closure_6 = fn(12286).QUEST_DOCK_LANDSCAPE_MEDIA_EXPANDED_HEIGHT;
+let closure_6 = fn(12297).QUEST_DOCK_LANDSCAPE_MEDIA_EXPANDED_HEIGHT;
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
@@ -75,7 +75,7 @@ let closure_15 = noop.memo(function VideoQuestModalContent(sourceQuestContent) {
     }, items);
     const tmp15 = closure_12();
     const pillarboxed = tmp15;
-    const tmp17 = useStateFromSharedValueDefault(obj2.useContext(tmp(12336).QuestDockGestureContext).windowDimensions);
+    const tmp17 = useStateFromSharedValueDefault(obj2.useContext(tmp(12347).QuestDockGestureContext).windowDimensions);
     ({ width, height } = tmp17);
     let bound = null;
     if (tmp17.landscape) {
@@ -222,14 +222,14 @@ let closure_15 = noop.memo(function VideoQuestModalContent(sourceQuestContent) {
         bound = width;
       }
       const obj14 = { contentWidth: bound, isFullscreen: tmp12, onNavigateToPostWatchVideo: callback2, onClose, onEnd: callback2, setIsFullscreen, sourceQuestContent };
-      tmp48Result = tmp48(tmp16(17825), obj14);
-      const tmp16Result = tmp16(17825);
+      tmp48Result = tmp48(tmp16(17839), obj14);
+      const tmp16Result = tmp16(17839);
     }
     const items16 = [tmp48Result, ];
     let tmp48Result2 = first === tmp24.POST_WATCH_VIDEO;
     if (tmp48Result2) {
       const obj15 = { onClose, onRestartVideo: callback1, sourceQuestContent };
-      tmp48Result2 = tmp48(tmp16(17852), obj15);
+      tmp48Result2 = tmp48(tmp16(17866), obj15);
     }
     items16[1] = tmp48Result2;
     obj13.children = items16;

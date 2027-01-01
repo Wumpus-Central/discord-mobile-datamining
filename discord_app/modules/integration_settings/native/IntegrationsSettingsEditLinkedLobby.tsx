@@ -1,6 +1,6 @@
-// === Module 20267: IntegrationsSettingsEditLinkedLobby ===
+// === Module 20273: IntegrationsSettingsEditLinkedLobby ===
 
-// Module 20267 (IntegrationsSettingsEditLinkedLobby)
+// Module 20273 (IntegrationsSettingsEditLinkedLobby)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import Text_Text from "Text/Text" /* 5926 */;

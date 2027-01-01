@@ -1,15 +1,15 @@
-// === Module 20898: MobileGiftIntentCardManager ===
+// === Module 20904: MobileGiftIntentCardManager ===
 
-// Module 20898 (MobileGiftIntentCardManager)
+// Module 20904 (MobileGiftIntentCardManager)
 import ChannelTypes from "ChannelTypes" /* 1092 */;
 import Timers from "Timers" /* 5246 */;
-import UserAffinitiesActionCreators from "UserAffinitiesActionCreators" /* 10810 */;
-import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8816 */;
+import UserAffinitiesActionCreators from "UserAffinitiesActionCreators" /* 10812 */;
+import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8817 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import MessageStore from "MessageStore" /* 6334 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;
-import PremiumGiftingIntentStore from "PremiumGiftingIntentStore" /* 8824 */;
-import GiftIntentReconcilingManager from "GiftIntentReconcilingManager" /* 20899 */;
+import PremiumGiftingIntentStore from "PremiumGiftingIntentStore" /* 8825 */;
+import GiftIntentReconcilingManager from "GiftIntentReconcilingManager" /* 20905 */;
 
 require = fn;
 const PremiumConstants = fn(1394);
@@ -30,9 +30,9 @@ prototype["maybeSendCard"] = function maybeSendCard(id, found) {
       if (id === SelectedChannelStore.getChannelId()) {
         if (MessageStore.isReady(id)) {
           if (self.trySendGiftingPromptSystemMessage(id, constants2.FRIEND_ANNIVERSARY, found, constants.SEND_MESSAGE)) {
-            const result = tmp(10698).logMessageGiftIntentShown(found);
+            const result = tmp(10700).logMessageGiftIntentShown(found);
             const userAffinity = self.getUserAffinity(found);
-            const tmpResult = tmp(10698);
+            const tmpResult = tmp(10700);
             const obj = { name: tmp(1267).ImpressionNames.GIFT_INTENT_UNREAD_NOTIFICATION, type: tmp(1267).ImpressionTypes.VIEW, properties: null };
             const obj2 = { gift_intent_type: constants2.FRIEND_ANNIVERSARY, dm_affinity: null, channel_id: null };
             let dmProbability;

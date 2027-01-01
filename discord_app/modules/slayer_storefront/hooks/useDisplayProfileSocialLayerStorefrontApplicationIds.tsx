@@ -1,9 +1,9 @@
-// === Module 8997: useDisplayProfileSocialLayerStorefrontApplicationIds ===
+// === Module 8998: useDisplayProfileSocialLayerStorefrontApplicationIds ===
 
-// Module 8997 (useDisplayProfileSocialLayerStorefrontApplicationIds)
+// Module 8998 (useDisplayProfileSocialLayerStorefrontApplicationIds)
 import apply from "apply" /* 12 */;
-import UserProfileGameWidgetTypes from "UserProfileGameWidgetTypes" /* 8043 */;
-import UserProfileApplicationWidgetTypes from "UserProfileApplicationWidgetTypes" /* 8045 */;
+import UserProfileGameWidgetTypes from "UserProfileGameWidgetTypes" /* 8044 */;
+import UserProfileApplicationWidgetTypes from "UserProfileApplicationWidgetTypes" /* 8046 */;
 import noop from "module_19" /* 19 */;
 import SocialLayerStorefrontStore from "SocialLayerStorefrontStore" /* 7924 */;
 

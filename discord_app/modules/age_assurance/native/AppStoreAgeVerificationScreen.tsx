@@ -1,6 +1,6 @@
-// === Module 8393: AppStoreAgeVerificationScreen ===
+// === Module 8394: AppStoreAgeVerificationScreen ===
 
-// Module 8393 (AppStoreAgeVerificationScreen)
+// Module 8394 (AppStoreAgeVerificationScreen)
 import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 6063 */;
 import MonitoringAgentDefault from "MonitoringAgent" /* 6162 */;
 import MetricEvents from "MetricEvents" /* 6167 */;
@@ -181,6 +181,6 @@ export default function AppStoreAgeVerificationScreen(modalSessionId) {
   }
   const obj9 = { children: null };
   let obj2 = modalSessionId(6053);
-  obj9.children = closure_7(modalSessionId(8217).ModalContent, { children: closure_7(modalSessionId(5925).Stack, { align: "center", justify: "center", spacing: 16, children: tmp15 }) });
-  return closure_7(modalSessionId(8215).ModalScreen, obj9);
+  obj9.children = closure_7(modalSessionId(8218).ModalContent, { children: closure_7(modalSessionId(5925).Stack, { align: "center", justify: "center", spacing: 16, children: tmp15 }) });
+  return closure_7(modalSessionId(8216).ModalScreen, obj9);
 };

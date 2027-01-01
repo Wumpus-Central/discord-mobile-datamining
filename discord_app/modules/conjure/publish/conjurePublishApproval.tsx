@@ -1,7 +1,7 @@
-// === Module 11062: conjurePublishApproval ===
+// === Module 11064: conjurePublishApproval ===
 
-// Module 11062 (conjurePublishApproval)
-import conjurePublishBlockedReason from "conjurePublishBlockedReason" /* 11061 */;
+// Module 11064 (conjurePublishApproval)
+import conjurePublishBlockedReason from "conjurePublishBlockedReason" /* 11063 */;
 import size from "module_2" /* 2 */;
 
 const obj = { enroll: "enroll", publish: "publish", link: "link-app" };

@@ -1,6 +1,6 @@
-// === Module 10427: ? ===
+// === Module 10429: ? ===
 
-// Module 10427
+// Module 10429
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/images/native/premium/illustrations/img_wumpus_lightro-3x.png.js");

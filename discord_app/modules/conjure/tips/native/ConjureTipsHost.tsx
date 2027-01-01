@@ -1,6 +1,6 @@
-// === Module 19750: ConjureTipsHost ===
+// === Module 19752: ConjureTipsHost ===
 
-// Module 19750 (ConjureTipsHost)
+// Module 19752 (ConjureTipsHost)
 import nativeDefault from "native" /* 575 */;
 import noop from "module_19" /* 19 */;
 
@@ -18,7 +18,7 @@ export default function ConjureTipsHost(onShow) {
   let joined;
   ({ projectId, messages, draftHasText, onAskForIdeas } = onShow);
   const tmp = closure_6();
-  const tmp2Result = joined(19751)(onShow(19761).CONJURE_TIPS, projectId, messages, draftHasText, onAskForIdeas);
+  const tmp2Result = joined(19753)(onShow(19763).CONJURE_TIPS, projectId, messages, draftHasText, onAskForIdeas);
   const mapped = tmp2Result.map((tip) => "" + tip.tip.id + ":" + tip.presentation);
   joined = mapped.join(",");
   items = [joined, onShow];

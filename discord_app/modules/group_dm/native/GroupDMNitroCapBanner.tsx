@@ -1,11 +1,11 @@
-// === Module 20094: GroupDMNitroCapBanner ===
+// === Module 20100: GroupDMNitroCapBanner ===
 
-// Module 20094 (GroupDMNitroCapBanner)
+// Module 20100 (GroupDMNitroCapBanner)
 import nativeDefault from "native" /* 575 */;
 import useToken from "useToken" /* 5917 */;
 import LinearGradientDefault from "LinearGradient" /* 5953 */;
-import NitroWheelIcon from "NitroWheelIcon" /* 8916 */;
-import usePremiumPrimaryGradientColorsDefault from "usePremiumPrimaryGradientColors" /* 10617 */;
+import NitroWheelIcon from "NitroWheelIcon" /* 8917 */;
+import usePremiumPrimaryGradientColorsDefault from "usePremiumPrimaryGradientColors" /* 10619 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

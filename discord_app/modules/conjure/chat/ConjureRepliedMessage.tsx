@@ -1,6 +1,6 @@
-// === Module 19744: ConjureRepliedMessage ===
+// === Module 19746: ConjureRepliedMessage ===
 
-// Module 19744 (ConjureRepliedMessage)
+// Module 19746 (ConjureRepliedMessage)
 import util from "util" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import conjureChatTurns from "conjureChatTurns" /* 7982 */;
@@ -70,15 +70,26 @@ function conjureReplyPreviewFallback(proposal) {
   }
   if ("upstream_update_notice" === type) {
     const source_name = proposal.projectEvent.source_name;
-    if (null != source_name) {
-      const intl2 = util.intl;
-      const obj = { source: source_name };
-      let formatToPlainStringResult = intl2.formatToPlainString(_modDef4499["uYy/XJ"], obj);
+    if ("template" === proposal.projectEvent.source_kind) {
+      if (null != source_name) {
+        const intl4 = util.intl;
+        const obj2 = { source: source_name };
+        let formatToPlainStringResult = intl4.formatToPlainString(_modDef4499.fe4Sjl, obj2);
+      } else {
+        const intl3 = util.intl;
+        formatToPlainStringResult = intl3.string(_modDef4499["8RsvL8"]);
+      }
     } else {
-      const intl = util.intl;
-      formatToPlainStringResult = intl.string(_modDef4499.wut0GX);
+      if (null != source_name) {
+        const intl2 = util.intl;
+        const obj = { source: source_name };
+        let formatToPlainStringResult1 = intl2.formatToPlainString(_modDef4499["uYy/XJ"], obj);
+      } else {
+        const intl = util.intl;
+        formatToPlainStringResult1 = intl.string(_modDef4499.wut0GX);
+      }
+      return formatToPlainStringResult1;
     }
-    return formatToPlainStringResult;
   }
 }
 function repliedMessageFromChatMessage(content, arg1) {

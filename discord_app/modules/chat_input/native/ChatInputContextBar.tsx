@@ -1,6 +1,6 @@
-// === Module 14029: ChatInputContextBar ===
+// === Module 14042: ChatInputContextBar ===
 
-// Module 14029 (ChatInputContextBar)
+// Module 14042 (ChatInputContextBar)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
@@ -8,12 +8,12 @@ import useToken from "useToken" /* 5917 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import Pressables from "Pressables" /* 7032 */;
 import _modDef7487 from "module_7487" /* 7487 */;
-import DraftActionCreatorsDefault from "DraftActionCreators" /* 8474 */;
-import ScheduledMessagesUtils from "ScheduledMessagesUtils" /* 10240 */;
-import ScheduledMessageTypes from "ScheduledMessageTypes" /* 10242 */;
+import DraftActionCreatorsDefault from "DraftActionCreators" /* 8475 */;
+import ScheduledMessagesUtils from "ScheduledMessagesUtils" /* 10242 */;
+import ScheduledMessageTypes from "ScheduledMessageTypes" /* 10244 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
-import DraftStore from "DraftStore" /* 8449 */;
+import DraftStore from "DraftStore" /* 8450 */;
 import UserStore from "UserStore" /* 1392 */;
 
 require = fn;
@@ -445,7 +445,7 @@ function ContextBarItem(arg0) {
 }
 get_ActivityIndicator = fn(17);
 ({ StyleSheet: closure_4, View: hasOwnProperty } = get_ActivityIndicator);
-const DraftType = fn(8449).DraftType;
+const DraftType = fn(8450).DraftType;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_10, Routes: closure_11 } = Constants);
 const jsxProd = fn(21);

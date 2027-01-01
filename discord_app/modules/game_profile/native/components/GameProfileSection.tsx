@@ -1,12 +1,12 @@
-// === Module 9706: GameProfileSection ===
+// === Module 9708: GameProfileSection ===
 
-// Module 9706 (GameProfileSection)
+// Module 9708 (GameProfileSection)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import components_Button_Button from "components/Button/Button" /* 5940 */;
 import ChevronSmallRightIcon from "ChevronSmallRightIcon" /* 7889 */;
-import GameProfileSkeleton from "GameProfileSkeleton" /* 9707 */;
+import GameProfileSkeleton from "GameProfileSkeleton" /* 9709 */;
 import noop from "module_19" /* 19 */;
 
 const GameProfileSkeletonDefault = GameProfileSkeleton;

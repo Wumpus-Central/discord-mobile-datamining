@@ -1,7 +1,7 @@
-// === Module 21442: isVoiceRecordingAllowedForUser ===
+// === Module 21448: isVoiceRecordingAllowedForUser ===
 
-// Module 21442 (isVoiceRecordingAllowedForUser)
-import isClipsEnabled from "isClipsEnabled" /* 16156 */;
+// Module 21448 (isVoiceRecordingAllowedForUser)
+import isClipsEnabled from "isClipsEnabled" /* 16170 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ClipsStore from "ClipsStore" /* 2147 */;
 

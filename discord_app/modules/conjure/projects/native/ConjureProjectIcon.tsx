@@ -1,14 +1,14 @@
-// === Module 11323: ConjureProjectIcon ===
+// === Module 11325: ConjureProjectIcon ===
 
-// Module 11323 (ConjureProjectIcon)
+// Module 11325 (ConjureProjectIcon)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import AvatarUtils from "AvatarUtils" /* 1419 */;
 import useToken from "useToken" /* 5917 */;
 import FastImageDefault from "FastImage" /* 6122 */;
-import MagicWandIcon from "MagicWandIcon" /* 11170 */;
-import useConjureProjectIcon from "useConjureProjectIcon" /* 11324 */;
-import ConjureAppIconTileDefault from "ConjureAppIconTile" /* 11326 */;
+import MagicWandIcon from "MagicWandIcon" /* 11172 */;
+import useConjureProjectIcon from "useConjureProjectIcon" /* 11326 */;
+import ConjureAppIconTileDefault from "ConjureAppIconTile" /* 11328 */;
 import noop from "module_19" /* 19 */;
 
 const useConjureProjectIconDefault = useConjureProjectIcon;

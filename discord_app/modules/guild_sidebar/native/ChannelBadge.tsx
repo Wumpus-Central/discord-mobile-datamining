@@ -1,11 +1,11 @@
-// === Module 19082: ChannelBadge ===
+// === Module 19096: ChannelBadge ===
 
-// Module 19082 (ChannelBadge)
+// Module 19096 (ChannelBadge)
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import NumberUtils from "NumberUtils" /* 2034 */;
 import Text_Text from "Text/Text" /* 5926 */;
-import NewBadgeDefault from "NewBadge" /* 13926 */;
-import MentionsBadgeDefault from "MentionsBadge" /* 19083 */;
+import NewBadgeDefault from "NewBadge" /* 13937 */;
+import MentionsBadgeDefault from "MentionsBadge" /* 19097 */;
 import noop from "module_19" /* 19 */;
 import LocaleStore from "LocaleStore" /* 2199 */;
 

@@ -1,10 +1,10 @@
-// === Module 18678: updatePersistentCodesEnabled ===
+// === Module 18692: updatePersistentCodesEnabled ===
 
-// Module 18678 (updatePersistentCodesEnabled)
+// Module 18692 (updatePersistentCodesEnabled)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import util from "util" /* 1114 */;
-import SecureFramesUtils from "SecureFramesUtils" /* 9544 */;
-import SecureFramesPlatformUtilsDefault from "SecureFramesPlatformUtils" /* 9548 */;
+import SecureFramesUtils from "SecureFramesUtils" /* 9546 */;
+import SecureFramesPlatformUtilsDefault from "SecureFramesPlatformUtils" /* 9550 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
@@ -276,7 +276,7 @@ let closure_11 = async function _updatePersistentCodesEnabled(arg0) {
     }
   }
 };
-let closure_7 = fn(9545).SECURE_FRAMES_PUBLIC_KEY_VERSION;
+let closure_7 = fn(9547).SECURE_FRAMES_PUBLIC_KEY_VERSION;
 const ChannelTypes = fn(1071).ChannelTypes;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/rtc/updatePersistentCodesEnabled.tsx");

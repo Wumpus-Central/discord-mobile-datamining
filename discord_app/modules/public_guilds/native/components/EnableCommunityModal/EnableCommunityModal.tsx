@@ -1,12 +1,12 @@
-// === Module 21254: EnableCommunityModal ===
+// === Module 21260: EnableCommunityModal ===
 
-// Module 21254 (EnableCommunityModal)
+// Module 21260 (EnableCommunityModal)
 import util from "util" /* 1114 */;
 import NavigatorHeader from "NavigatorHeader" /* 7051 */;
 import useNavigatorBackPressHandler from "useNavigatorBackPressHandler" /* 7057 */;
 import Navigator from "Navigator" /* 7535 */;
-import EnableCommunityModalActionCreatorsDefault from "EnableCommunityModalActionCreators" /* 21253 */;
-import EnableCommunitySharedNavigation from "EnableCommunitySharedNavigation" /* 21255 */;
+import EnableCommunityModalActionCreatorsDefault from "EnableCommunityModalActionCreators" /* 21259 */;
+import EnableCommunitySharedNavigation from "EnableCommunitySharedNavigation" /* 21261 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -28,10 +28,10 @@ const result = size.fileFinishedImporting("modules/public_guilds/native/componen
 export default function EnableCommunityModal() {
   const memo = noop.useMemo(() => {
     function headerRight() {
-      const obj = { source: closure_1_1(8094), onPress, accessibilityLabel: null };
+      const obj = { source: closure_1_1(8095), onPress, accessibilityLabel: null };
       const intl = closure_1_0(1114).intl;
       obj.accessibilityLabel = intl.string(closure_1_0(1114).t.cpT0Cq);
-      return closure_1_4(closure_1_0(8093).HeaderActionButton, obj);
+      return closure_1_4(closure_1_0(8094).HeaderActionButton, obj);
     }
     return {
       [closure_1_0(closure_1_2[8]).EnableCommunityModalSteps.STEP_1]: {
@@ -41,7 +41,7 @@ export default function EnableCommunityModal() {
           return null;
         },
         render() {
-          return closure_1_4(closure_1_1(21256), {});
+          return closure_1_4(closure_1_1(21262), {});
         }
       },
       [closure_1_0(closure_1_2[8]).EnableCommunityModalSteps.STEP_2]: {
@@ -50,7 +50,7 @@ export default function EnableCommunityModal() {
           return null;
         },
         render() {
-          return closure_1_4(closure_1_1(21268), {});
+          return closure_1_4(closure_1_1(21274), {});
         }
       },
       [closure_1_0(closure_1_2[8]).EnableCommunityModalSteps.STEP_3]: {
@@ -59,7 +59,7 @@ export default function EnableCommunityModal() {
           return null;
         },
         render() {
-          return closure_1_4(closure_1_1(21269), {});
+          return closure_1_4(closure_1_1(21275), {});
         }
       }
     };

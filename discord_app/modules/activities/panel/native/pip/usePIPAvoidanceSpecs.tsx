@@ -1,13 +1,13 @@
-// === Module 12316: pip/usePIPAvoidanceSpecs ===
+// === Module 12327: pip/usePIPAvoidanceSpecs ===
 
-// Module 12316 (pip/usePIPAvoidanceSpecs)
+// Module 12327 (pip/usePIPAvoidanceSpecs)
 import _mod1662 from "module_1662" /* 1662 */;
-import cheapWorkletShallowEqual from "cheapWorkletShallowEqual" /* 10149 */;
-import useAnimatedKeyboardHeightDefault from "useAnimatedKeyboardHeight" /* 11359 */;
-import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 11502 */;
-import getPIPBottomOffsetForPIPModeDefault from "getPIPBottomOffsetForPIPMode" /* 12317 */;
-import useScreenNameSharedValue from "useScreenNameSharedValue" /* 12318 */;
-import getAdjustedBottomOffsetsDefault from "getAdjustedBottomOffsets" /* 12319 */;
+import cheapWorkletShallowEqual from "cheapWorkletShallowEqual" /* 10151 */;
+import useAnimatedKeyboardHeightDefault from "useAnimatedKeyboardHeight" /* 11363 */;
+import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 11513 */;
+import getPIPBottomOffsetForPIPModeDefault from "getPIPBottomOffsetForPIPMode" /* 12328 */;
+import useScreenNameSharedValue from "useScreenNameSharedValue" /* 12329 */;
+import getAdjustedBottomOffsetsDefault from "getAdjustedBottomOffsets" /* 12330 */;
 import size from "module_2" /* 2 */;
 
 const useScreenNameSharedValueDefault = useScreenNameSharedValue;

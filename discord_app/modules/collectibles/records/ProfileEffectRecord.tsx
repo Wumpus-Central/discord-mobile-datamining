@@ -1,6 +1,6 @@
-// === Module 8528: ProfileEffectRecord ===
+// === Module 8529: ProfileEffectRecord ===
 
-// Module 8528 (ProfileEffectRecord)
+// Module 8529 (ProfileEffectRecord)
 import CollectiblesItemType from "CollectiblesItemType" /* 2121 */;
 import BaseCollectiblesItemRecord from "BaseCollectiblesItemRecord" /* 2120 */;
 

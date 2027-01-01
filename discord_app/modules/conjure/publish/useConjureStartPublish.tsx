@@ -1,11 +1,11 @@
-// === Module 19663: useConjureStartPublish ===
+// === Module 19700: useConjureStartPublish ===
 
-// Module 19663 (useConjureStartPublish)
+// Module 19700 (useConjureStartPublish)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import ConjureManagedCopyStore from "ConjureManagedCopyStore" /* 8061 */;
+import ConjureManagedCopyStore from "ConjureManagedCopyStore" /* 8062 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 8005 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 8006 */;
 
 const require = globalThis.__r;
 
@@ -85,12 +85,12 @@ let closure_10 = async function _startConjurePublish() {
               if ((function reviewBlocked(projectId, busy) {
                 let approvalPendingResult = true === busy.busy;
                 if (!approvalPendingResult) {
-                  approvalPendingResult = closure_1_0(11088).approvalPending(projectId);
-                  const obj = closure_1_0(11088);
+                  approvalPendingResult = closure_1_0(11090).approvalPending(projectId);
+                  const obj = closure_1_0(11090);
                 }
                 if (!approvalPendingResult) {
-                  approvalPendingResult = closure_1_0(11088).isConjureProjectPublishing(projectId);
-                  const obj2 = closure_1_0(11088);
+                  approvalPendingResult = closure_1_0(11090).isConjureProjectPublishing(projectId);
+                  const obj2 = closure_1_0(11090);
                 }
                 return approvalPendingResult;
               })(projectId, publishOptions)) {

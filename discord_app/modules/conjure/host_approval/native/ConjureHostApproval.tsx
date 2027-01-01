@@ -1,15 +1,15 @@
-// === Module 11185: host_approval/ConjureHostApproval ===
+// === Module 11187: host_approval/ConjureHostApproval ===
 
-// Module 11185 (host_approval/ConjureHostApproval)
+// Module 11187 (host_approval/ConjureHostApproval)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import Stack_Stack from "Stack/Stack" /* 5925 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import components_Button_Button from "components/Button/Button" /* 5940 */;
-import ConjureHostApproval from "ConjureHostApproval" /* 11081 */;
-import ConjureNativeCardSurfaceDefault from "ConjureNativeCardSurface" /* 11186 */;
-import ConjureAwaitingUser from "ConjureAwaitingUser" /* 11187 */;
+import ConjureHostApproval from "ConjureHostApproval" /* 11083 */;
+import ConjureNativeCardSurfaceDefault from "ConjureNativeCardSurface" /* 11188 */;
+import ConjureAwaitingUser from "ConjureAwaitingUser" /* 11189 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -90,7 +90,7 @@ const result = size.fileFinishedImporting("modules/conjure/host_approval/native/
 export function ConjureHostApprovalCards(projectId) {
   projectId = projectId.projectId;
   const tmp = closure_6();
-  const conjureHostApprovals = projectId(11081).useConjureHostApprovals(projectId);
+  const conjureHostApprovals = projectId(11083).useConjureHostApprovals(projectId);
   let tmp2 = null;
   if (0 !== conjureHostApprovals.length) {
     const obj2 = { style: tmp.cards, children: conjureHostApprovals.map((approval) => React4(ConjureHostApprovalCard, { projectId, approval }, approval.id)) };
@@ -102,7 +102,7 @@ export function ConjureAllowedHostsSetting(projectId) {
   projectId = projectId.projectId;
   let intl = projectId;
   let stringResult = dependencyMap;
-  const conjureAllowedHosts = projectId(11081).useConjureAllowedHosts(projectId);
+  const conjureAllowedHosts = projectId(11083).useConjureAllowedHosts(projectId);
   if (null == conjureAllowedHosts) {
     return null;
   } else {
@@ -136,5 +136,5 @@ export function ConjureAllowedHostsSetting(projectId) {
     obj2.children = mapped;
     closure_4(intl(7114).TableRowGroup, obj2);
   }
-  let obj = projectId(11081);
+  let obj = projectId(11083);
 }

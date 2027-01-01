@@ -1,6 +1,6 @@
-// === Module 14283: WelcomeScreenActionCreators ===
+// === Module 14296: WelcomeScreenActionCreators ===
 
-// Module 14283 (WelcomeScreenActionCreators)
+// Module 14296 (WelcomeScreenActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;

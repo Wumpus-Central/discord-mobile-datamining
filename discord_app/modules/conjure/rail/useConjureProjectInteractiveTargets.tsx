@@ -1,18 +1,18 @@
-// === Module 15319: useConjureProjectInteractiveTargets ===
+// === Module 15333: useConjureProjectInteractiveTargets ===
 
-// Module 15319 (useConjureProjectInteractiveTargets)
+// Module 15333 (useConjureProjectInteractiveTargets)
 import util from "util" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import shared from "shared" /* 5405 */;
 import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5581 */;
-import conjurePreviewTargets from "conjurePreviewTargets" /* 8011 */;
-import conjurePinnableProject from "conjurePinnableProject" /* 11050 */;
-import conjurePreviewConnection from "conjurePreviewConnection" /* 11152 */;
+import conjurePreviewTargets from "conjurePreviewTargets" /* 8012 */;
+import conjurePinnableProject from "conjurePinnableProject" /* 11052 */;
+import conjurePreviewConnection from "conjurePreviewConnection" /* 11154 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ConjurePreviewSurfaceOrderStore from "ConjurePreviewSurfaceOrderStore" /* 8008 */;
-import ConjureLastPublishStatusStore from "ConjureLastPublishStatusStore" /* 8064 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 8005 */;
+import ConjurePreviewSurfaceOrderStore from "ConjurePreviewSurfaceOrderStore" /* 8009 */;
+import ConjureLastPublishStatusStore from "ConjureLastPublishStatusStore" /* 8065 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 8006 */;
 
 require = fn;
 function buildConjureInteractiveTargets(project, views1, previewAppChannels, stateFromStores2) {
@@ -162,7 +162,7 @@ function useConjureProjectInteractiveTargets(id, arg1) {
     }, items8)
   };
 }
-const ensureConnection = fn(8052).ensureConnection;
+const ensureConnection = fn(8053).ensureConnection;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/rail/useConjureProjectInteractiveTargets.tsx");
 

@@ -1,9 +1,9 @@
-// === Module 12284: QuestDockStore ===
+// === Module 12295: QuestDockStore ===
 
-// Module 12284 (QuestDockStore)
+// Module 12295 (QuestDockStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import QuestDockUtils from "QuestDockUtils" /* 12285 */;
+import QuestDockUtils from "QuestDockUtils" /* 12296 */;
 import _slicedToArray from "module_32" /* 32 */;
 
 require = fn;

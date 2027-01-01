@@ -1,9 +1,9 @@
-// === Module 16394: sendUserProfileShareLink ===
+// === Module 16408: sendUserProfileShareLink ===
 
-// Module 16394 (sendUserProfileShareLink)
+// Module 16408 (sendUserProfileShareLink)
 import MessageActionCreatorsDefault from "MessageActionCreators" /* 6229 */;
-import MessageParserDefault from "MessageParser" /* 8828 */;
-import formatResults from "formatResults" /* 9223 */;
+import MessageParserDefault from "MessageParser" /* 8829 */;
+import formatResults from "formatResults" /* 9224 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 

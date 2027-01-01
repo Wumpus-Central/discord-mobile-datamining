@@ -1,6 +1,6 @@
-// === Module 19342: VoicePanelSettingsOverview ===
+// === Module 19356: VoicePanelSettingsOverview ===
 
-// Module 19342 (VoicePanelSettingsOverview)
+// Module 19356 (VoicePanelSettingsOverview)
 import LogAggregator from "LogAggregator" /* 7 */;
 import initialize from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
@@ -16,23 +16,23 @@ import TableRow from "TableRow" /* 7023 */;
 import TableRowIcon from "TableRowIcon" /* 7035 */;
 import TableRowArrow from "TableRowArrow" /* 7036 */;
 import TableSwitchRow from "TableSwitchRow" /* 7880 */;
-import ChannelSettingsActionCreatorsDefault from "ChannelSettingsActionCreators" /* 8444 */;
-import _modDef8490 from "module_8490" /* 8490 */;
-import showShareActionSheet from "showShareActionSheet" /* 9209 */;
-import FormComponents from "FormComponents" /* 9511 */;
-import useIsSecureFramesVerified from "useIsSecureFramesVerified" /* 9525 */;
-import SecureFramesPlatformUtilsDefault from "SecureFramesPlatformUtils" /* 9548 */;
-import useIsSecureFramesUIEnabled from "useIsSecureFramesUIEnabled" /* 9562 */;
-import StageChannelUnifiedCallExperiment from "StageChannelUnifiedCallExperiment" /* 12210 */;
-import ChannelCallConnectingScreen from "ChannelCallConnectingScreen" /* 15030 */;
-import ShieldLockIcon from "ShieldLockIcon" /* 15240 */;
-import WrenchIcon from "WrenchIcon" /* 18307 */;
-import VoicePanelSettingsActionCreators from "VoicePanelSettingsActionCreators" /* 19340 */;
-import getChannelInfoSubtitleDefault from "getChannelInfoSubtitle" /* 19343 */;
+import ChannelSettingsActionCreatorsDefault from "ChannelSettingsActionCreators" /* 8445 */;
+import _modDef8491 from "module_8491" /* 8491 */;
+import showShareActionSheet from "showShareActionSheet" /* 9210 */;
+import FormComponents from "FormComponents" /* 9513 */;
+import useIsSecureFramesVerified from "useIsSecureFramesVerified" /* 9527 */;
+import SecureFramesPlatformUtilsDefault from "SecureFramesPlatformUtils" /* 9550 */;
+import useIsSecureFramesUIEnabled from "useIsSecureFramesUIEnabled" /* 9564 */;
+import StageChannelUnifiedCallExperiment from "StageChannelUnifiedCallExperiment" /* 12221 */;
+import ChannelCallConnectingScreen from "ChannelCallConnectingScreen" /* 15043 */;
+import ShieldLockIcon from "ShieldLockIcon" /* 15254 */;
+import WrenchIcon from "WrenchIcon" /* 18321 */;
+import VoicePanelSettingsActionCreators from "VoicePanelSettingsActionCreators" /* 19354 */;
+import getChannelInfoSubtitleDefault from "getChannelInfoSubtitle" /* 19357 */;
 import noop from "module_19" /* 19 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5249 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5578 */;
-import ChannelCallLifecycleStore from "ChannelCallLifecycleStore" /* 10140 */;
+import ChannelCallLifecycleStore from "ChannelCallLifecycleStore" /* 10142 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import MediaEngineStore from "MediaEngineStore" /* 2140 */;
@@ -132,7 +132,7 @@ function ShareActivityLogsButton() {
       const tmpResult2 = showShareActionSheet;
     }
   }, []);
-  let obj = { onPress: callback, icon: closure_1_19(TableRowIcon.TableRowIcon, { IconComponent: WrenchIcon.WrenchIcon, source: _modDef8490 }), label: null, trailing: null };
+  let obj = { onPress: callback, icon: closure_1_19(TableRowIcon.TableRowIcon, { IconComponent: WrenchIcon.WrenchIcon, source: _modDef8491 }), label: null, trailing: null };
   let intl = util.intl;
   obj.label = intl.string(util.t.iQzQs3);
   obj.trailing = closure_1_19(TableRowArrow.TableRowArrow, {});
@@ -145,7 +145,7 @@ function ActivityDebugToggle() {
     DispatcherDefault.dispatch({ type: "EMBEDDED_ACTIVITY_SET_DEBUG_OVERLAY_VISIBILITY", visible });
   }, []);
   const obj2 = { icon: null, accessibilityHint: null, value: null, onValueChange: null, label: null };
-  obj2.icon = closure_1_19(TableRowIcon.TableRowIcon, { IconComponent: WrenchIcon.WrenchIcon, source: _modDef8490 });
+  obj2.icon = closure_1_19(TableRowIcon.TableRowIcon, { IconComponent: WrenchIcon.WrenchIcon, source: _modDef8491 });
   const intl = util.intl;
   obj2.accessibilityHint = intl.string(util.t["qv5/SP"]);
   obj2.value = stateFromStores;
@@ -158,7 +158,7 @@ const Constants = fn(1071);
 ({ AnalyticsSections: map1, Permissions: closure_14, RPC_APPLICATION_LOGGING_CATEGORY: closure_15 } = Constants);
 const CallConstants = fn(5593);
 ({ isStreamParticipant: closure_16, ParticipantTypes: closure_17 } = CallConstants);
-let closure_18 = fn(9545).SECURE_FRAMES_CALL_VERIFICATION_BOTTOM_SHEET_KEY;
+let closure_18 = fn(9547).SECURE_FRAMES_CALL_VERIFICATION_BOTTOM_SHEET_KEY;
 const jsxProd = fn(21);
 ({ jsx: closure_19, jsxs: closure_20, Fragment: closure_21 } = jsxProd);
 const createStyles = fn(5398);
@@ -252,7 +252,7 @@ export default noop.memo(function VoicePanelSettingsOverview(guildId) {
   }, items9);
   const items11 = [channelId, stateFromStores4];
   const callback4 = stateFromStores1.useCallback(() => {
-    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(19344, dependencyMap.paths), closure_18, { channelId });
+    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(19358, dependencyMap.paths), closure_18, { channelId });
   }, items10);
   const callback5 = stateFromStores1.useCallback(() => {
     if (null != stateFromStores4) {

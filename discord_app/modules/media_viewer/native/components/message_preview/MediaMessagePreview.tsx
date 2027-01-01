@@ -1,26 +1,26 @@
-// === Module 15363: MediaMessagePreview ===
+// === Module 15377: MediaMessagePreview ===
 
-// Module 15363 (MediaMessagePreview)
+// Module 15377 (MediaMessagePreview)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import _mod1662 from "module_1662" /* 1662 */;
 import _mod1715 from "module_1715" /* 1715 */;
 import LegacyBaseButton from "LegacyBaseButton" /* 7190 */;
-import RowGeneratorDefault from "RowGenerator" /* 8588 */;
-import ReactionActionCreators from "ReactionActionCreators" /* 8629 */;
-import RowGeneratorTypes from "RowGeneratorTypes" /* 8876 */;
-import messages_MessagesUtils from "messages/MessagesUtils" /* 12100 */;
-import MessageDataSnowflakeUtils from "MessageDataSnowflakeUtils" /* 12654 */;
-import handleMessagesTapLink from "handleMessagesTapLink" /* 12721 */;
-import showMediaMessagePreviewActionSheetDefault from "showMediaMessagePreviewActionSheet" /* 15365 */;
+import RowGeneratorDefault from "RowGenerator" /* 8589 */;
+import ReactionActionCreators from "ReactionActionCreators" /* 8630 */;
+import RowGeneratorTypes from "RowGeneratorTypes" /* 8877 */;
+import messages_MessagesUtils from "messages/MessagesUtils" /* 12111 */;
+import MessageDataSnowflakeUtils from "MessageDataSnowflakeUtils" /* 12665 */;
+import handleMessagesTapLink from "handleMessagesTapLink" /* 12732 */;
+import showMediaMessagePreviewActionSheetDefault from "showMediaMessagePreviewActionSheet" /* 15379 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ForumPostMessagesStore from "ForumPostMessagesStore" /* 8451 */;
-import SearchMessageStore from "SearchMessageStore" /* 8479 */;
+import ForumPostMessagesStore from "ForumPostMessagesStore" /* 8452 */;
+import SearchMessageStore from "SearchMessageStore" /* 8480 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import MessageStore from "MessageStore" /* 6334 */;
-import MessagePreviewStore from "MessagePreviewStore" /* 9205 */;
+import MessagePreviewStore from "MessagePreviewStore" /* 9206 */;
 
 require = fn;
 function MeasureMessage(message) {

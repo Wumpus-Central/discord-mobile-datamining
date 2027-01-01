@@ -1,6 +1,6 @@
-// === Module 8057: ConjureActiveUsersStore ===
+// === Module 8058: ConjureActiveUsersStore ===
 
-// Module 8057 (ConjureActiveUsersStore)
+// Module 8058 (ConjureActiveUsersStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import PresenceStore from "PresenceStore" /* 5787 */;

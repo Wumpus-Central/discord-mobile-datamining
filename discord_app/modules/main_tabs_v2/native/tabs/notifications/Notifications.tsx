@@ -1,6 +1,6 @@
-// === Module 19414: notifications/Notifications ===
+// === Module 19428: notifications/Notifications ===
 
-// Module 19414 (notifications/Notifications)
+// Module 19428 (notifications/Notifications)
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
 import native from "native" /* 5431 */;
@@ -11,16 +11,16 @@ import useIsWindowLargeDefault from "useIsWindowLarge" /* 7492 */;
 import LayerScope from "LayerScope" /* 7827 */;
 import useAnalyticsLocations from "useAnalyticsLocations" /* 7835 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7862 */;
-import ThemedGradientDefault from "ThemedGradient" /* 10818 */;
-import useAppFrameDefault from "useAppFrame" /* 12703 */;
-import TTIFirstContentfulPaint from "TTIFirstContentfulPaint" /* 12910 */;
-import VoicePanelDockScrimDefault from "VoicePanelDockScrim" /* 14426 */;
-import TabsPerformanceTracker from "TabsPerformanceTracker" /* 18856 */;
-import useForLaterCoachmarkDefault from "useForLaterCoachmark" /* 19415 */;
-import ForLaterOpenActionButtonDefault from "ForLaterOpenActionButton" /* 19416 */;
-import NotificationCenterActionButtonDefault from "NotificationCenterActionButton" /* 19417 */;
-import NotificationCenterPermissionNudgeDefault from "NotificationCenterPermissionNudge" /* 19421 */;
-import NotificationCenterForYou from "NotificationCenterForYou" /* 19422 */;
+import ThemedGradientDefault from "ThemedGradient" /* 10820 */;
+import useAppFrameDefault from "useAppFrame" /* 12714 */;
+import TTIFirstContentfulPaint from "TTIFirstContentfulPaint" /* 12921 */;
+import VoicePanelDockScrimDefault from "VoicePanelDockScrim" /* 14439 */;
+import TabsPerformanceTracker from "TabsPerformanceTracker" /* 18870 */;
+import useForLaterCoachmarkDefault from "useForLaterCoachmark" /* 19429 */;
+import ForLaterOpenActionButtonDefault from "ForLaterOpenActionButton" /* 19430 */;
+import NotificationCenterActionButtonDefault from "NotificationCenterActionButton" /* 19431 */;
+import NotificationCenterPermissionNudgeDefault from "NotificationCenterPermissionNudge" /* 19435 */;
+import NotificationCenterForYou from "NotificationCenterForYou" /* 19436 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -145,7 +145,7 @@ class ThemedNotifications {
   }
 }
 const View = fn(17).View;
-const YouBarNavigatorScreens = fn(10635).YouBarNavigatorScreens;
+const YouBarNavigatorScreens = fn(10637).YouBarNavigatorScreens;
 const ContentDismissActionType = fn(5245).ContentDismissActionType;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
@@ -183,18 +183,18 @@ let closure_11 = noop.memo(function HeaderInner(nestedInLaunchPad) {
     const intl = tmp11(1114).intl;
     obj3.accessibilityLabel = intl.string(tmp11(1114).t["13/7kX"]);
     obj3.onPress = goBack;
-    obj3.children = closure_7(tmp11(17188).LeftBackIconWithBadge, {});
+    obj3.children = closure_7(tmp11(17202).LeftBackIconWithBadge, {});
     const items1 = [closure_7(tmp11(7032).PressableOpacity, obj3), , ];
     const obj4 = { color: "mobile-text-heading-primary", variant: "heading-lg/semibold", style: tmp.headerText, maxFontSizeMultiplier: 1.75, accessibilityRole: "header", children: null };
     const intl2 = tmp11(1114).intl;
     obj4.children = intl2.string(tmp11(1114).t.HcoRu0);
     items1[1] = closure_7(tmp11(5926).Text, obj4);
     const obj5 = { style: tmp.actionButtons, children: null };
-    const obj6 = { ref, type: tmp11(12170).SavedMessageSortTypes.BOOKMARK, onOpen: callback };
+    const obj6 = { ref, type: tmp11(12181).SavedMessageSortTypes.BOOKMARK, onOpen: callback };
     const items2 = [closure_7(ForLaterOpenActionButtonDefault, obj6), , ];
     const obj7 = { type: null, onOpen: null };
     const tmp2Result = ForLaterOpenActionButtonDefault;
-    obj7.type = tmp11(12170).SavedMessageSortTypes.REMINDER;
+    obj7.type = tmp11(12181).SavedMessageSortTypes.REMINDER;
     obj7.onOpen = callback;
     items2[1] = closure_7(ForLaterOpenActionButtonDefault, obj7);
     items2[2] = closure_7(NotificationCenterActionButtonDefault, {});

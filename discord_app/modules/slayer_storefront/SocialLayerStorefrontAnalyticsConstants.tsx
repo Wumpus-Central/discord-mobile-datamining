@@ -1,6 +1,6 @@
-// === Module 10754: SocialLayerStorefrontAnalyticsConstants ===
+// === Module 10756: SocialLayerStorefrontAnalyticsConstants ===
 
-// Module 10754 (SocialLayerStorefrontAnalyticsConstants)
+// Module 10756 (SocialLayerStorefrontAnalyticsConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/slayer_storefront/SocialLayerStorefrontAnalyticsConstants.tsx");

@@ -1,23 +1,23 @@
-// === Module 20508: QuestActivityUnenrolledModal ===
+// === Module 20514: QuestActivityUnenrolledModal ===
 
-// Module 20508 (QuestActivityUnenrolledModal)
+// Module 20514 (QuestActivityUnenrolledModal)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import utils_PlatformUtils from "utils/PlatformUtils" /* 1363 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5974 */;
 import QuestTypes from "QuestTypes" /* 6275 */;
-import HeaderActionButton from "HeaderActionButton" /* 8093 */;
-import _modDef8094 from "module_8094" /* 8094 */;
-import QuestActionCreators from "QuestActionCreators" /* 9933 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 9947 */;
-import QuestContentImpressionTracker from "QuestContentImpressionTracker" /* 15178 */;
-import openQuestAccessSuspendedBottomSheetDefault from "openQuestAccessSuspendedBottomSheet" /* 17810 */;
+import HeaderActionButton from "HeaderActionButton" /* 8094 */;
+import _modDef8095 from "module_8095" /* 8095 */;
+import QuestActionCreators from "QuestActionCreators" /* 9935 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 9949 */;
+import QuestContentImpressionTracker from "QuestContentImpressionTracker" /* 15191 */;
+import openQuestAccessSuspendedBottomSheetDefault from "openQuestAccessSuspendedBottomSheet" /* 17824 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import QuestStore from "QuestStore" /* 9897 */;
-import UnenrolledActivityQuestStore from "UnenrolledActivityQuestStore" /* 20507 */;
+import QuestStore from "QuestStore" /* 9899 */;
+import UnenrolledActivityQuestStore from "UnenrolledActivityQuestStore" /* 20513 */;
 
 require = fn;
 function QuestActivityUnenrolledModalInner(quest) {
@@ -33,11 +33,11 @@ function QuestActivityUnenrolledModalInner(quest) {
   dependencyMap = tmp5[1];
   let obj3 = quest(504);
   let obj4 = quest(7841);
-  const getOrFetchApplication = obj4.useGetOrFetchApplication(quest(9944).getActivityApplicationId(quest));
-  const obj5 = quest(9944);
-  const questTaskDetails = quest(9930).useQuestTaskDetails(quest);
-  let obj6 = quest(9930);
-  const obj7 = quest(15175);
+  const getOrFetchApplication = obj4.useGetOrFetchApplication(quest(9946).getActivityApplicationId(quest));
+  const obj5 = quest(9946);
+  const questTaskDetails = quest(9932).useQuestTaskDetails(quest);
+  let obj6 = quest(9932);
+  const obj7 = quest(15188);
   const items1 = [getOrFetchApplication];
   const questsInstructionsToWinReward = obj7.useQuestsInstructionsToWinReward({ quest, taskDetails: questTaskDetails, location: QuestsExperimentLocations.QUEST_ACTIVITY_UNENROLLED_MODAL, sourceQuestContent: quest(6275).QuestContent.QUEST_ACTIVITY_UNENROLLED_MODAL });
   const memo = noop.useMemo(() => {
@@ -75,10 +75,10 @@ function QuestActivityUnenrolledModalInner(quest) {
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            const obj4 = { questContent: tmp4(6275).QuestContent.QUEST_ACTIVITY_UNENROLLED_MODAL, questContentCTA: tmp4(9947).QuestContentCTA.START_QUEST, sourceQuestContent: tmp4(6275).QuestContent.QUEST_ACTIVITY_UNENROLLED_MODAL };
+            const obj4 = { questContent: tmp4(6275).QuestContent.QUEST_ACTIVITY_UNENROLLED_MODAL, questContentCTA: tmp4(9949).QuestContentCTA.START_QUEST, sourceQuestContent: tmp4(6275).QuestContent.QUEST_ACTIVITY_UNENROLLED_MODAL };
             v1 = 1;
             dependencyMap = 1;
-            const obj6 = { value: tmp4(9933).enrollInQuest(quest.id, obj4), done: false };
+            const obj6 = { value: tmp4(9935).enrollInQuest(quest.id, obj4), done: false };
             return obj6;
           }
         } else if (arg0 === 1) {
@@ -103,9 +103,9 @@ function QuestActivityUnenrolledModalInner(quest) {
   const checkboxA11yNative = quest(5432).useCheckboxA11yNative({ checked });
   ({ accessibilityRole, accessibilityState } = checkboxA11yNative);
   const obj9 = quest(5432);
-  const isQuestAccessSuspended = quest(9930).useIsQuestAccessSuspended();
-  const obj10 = quest(9930);
-  trackQuestContentClickedWithImpression = quest(17762).useTrackQuestContentClickedWithImpression();
+  const isQuestAccessSuspended = quest(9932).useIsQuestAccessSuspended();
+  const obj10 = quest(9932);
+  trackQuestContentClickedWithImpression = quest(17776).useTrackQuestContentClickedWithImpression();
   const items3 = [quest.id, trackQuestContentClickedWithImpression];
   const callback1 = noop.useCallback(() => {
     trackQuestContentClickedWithImpression({ questId: quest.id, questContent: QuestTypes.QuestContent.QUEST_ACTIVITY_UNENROLLED_MODAL, questContentCTA: AnalyticsTypes.QuestContentCTA.QUEST_ACCESS_SUSPENDED, sourceQuestContent: QuestTypes.QuestContent.QUEST_ACTIVITY_UNENROLLED_MODAL });
@@ -125,7 +125,7 @@ function QuestActivityUnenrolledModalInner(quest) {
   const items4 = [tmp18Result, ];
   const obj18 = { style: tmp4.rewardTileContainer, children: null };
   const size = { quest, height: 87, width: 87, style: tmp4.questRewardTile };
-  obj18.children = closure_11(checked(15171), size);
+  obj18.children = closure_11(checked(15184), size);
   items4[1] = closure_11(closure_7, obj18);
   obj15.children = items4;
   obj14.children = closure_12(closure_7, obj15);
@@ -190,7 +190,7 @@ function QuestActivityUnenrolledModalInner(quest) {
 }
 function CloseButton() {
   const obj = {
-    source: _modDef8094,
+    source: _modDef8095,
     onPress: function onClose() {
       return ModalActionCreatorsDefault.pop();
     },
@@ -299,7 +299,7 @@ export default function QuestActivityUnenrolledModal(questId) {
     };
     obj2[constants.MAIN] = obj3;
     const obj4 = { screens: obj2, initialRouteName: constants.MAIN };
-    return closure_11(tmp(12839).Modal, obj4);
+    return closure_11(tmp(12850).Modal, obj4);
   }
   let obj = questId(504);
   tmp = questId;

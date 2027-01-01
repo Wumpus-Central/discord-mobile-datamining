@@ -1,6 +1,6 @@
-// === Module 8273: IconButton ===
+// === Module 8274: IconButton ===
 
-// Module 8273 (IconButton)
+// Module 8274 (IconButton)
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import Button_BaseButton from "Button/BaseButton" /* 5948 */;

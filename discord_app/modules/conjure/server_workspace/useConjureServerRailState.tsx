@@ -1,6 +1,6 @@
-// === Module 19056: useConjureServerRailState ===
+// === Module 19070: useConjureServerRailState ===
 
-// Module 19056 (useConjureServerRailState)
+// Module 19070 (useConjureServerRailState)
 import noop from "module_19" /* 19 */;
 import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6266 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
@@ -9,7 +9,7 @@ const require = globalThis.__r;
 
 const require = fn;
 let items = [];
-items[HermesBuiltin.arraySpread(fn(11544).CONJURE_RAIL_ACTIVITY_STORES, 0)] = UserGuildSettingsStore;
+items[HermesBuiltin.arraySpread(fn(11555).CONJURE_RAIL_ACTIVITY_STORES, 0)] = UserGuildSettingsStore;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/server_workspace/useConjureServerRailState.tsx");
 
@@ -89,5 +89,5 @@ export function useConjureServerOtherActiveUsers(id) {
     const obj = memo(dependencyMap[6]);
   }), items2);
   let obj = memo(504);
-  return memo(11516).useConjureOtherActiveUsersForProjects(stateFromStoresArray, id, { subscribePresence: true });
+  return memo(11527).useConjureOtherActiveUsersForProjects(stateFromStoresArray, id, { subscribePresence: true });
 }

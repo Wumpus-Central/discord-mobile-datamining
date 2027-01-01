@@ -1,6 +1,6 @@
-// === Module 19996: ConjureAppChannelChatSheet ===
+// === Module 20002: ConjureAppChannelChatSheet ===
 
-// Module 19996 (ConjureAppChannelChatSheet)
+// Module 20002 (ConjureAppChannelChatSheet)
 import nativeDefault from "native" /* 575 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1503 */;
 import _mod1662 from "module_1662" /* 1662 */;

@@ -1,6 +1,6 @@
-// === Module 8232: AgeVerificationCustomTab ===
+// === Module 8233: AgeVerificationCustomTab ===
 
-// Module 8232 (AgeVerificationCustomTab)
+// Module 8233 (AgeVerificationCustomTab)
 import LoggerDefault from "Logger" /* 3 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import NativeBrowserManagerModuleDefault from "NativeBrowserManagerModule" /* 6147 */;

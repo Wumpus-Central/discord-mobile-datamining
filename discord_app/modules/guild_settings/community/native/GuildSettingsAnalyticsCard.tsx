@@ -1,6 +1,6 @@
-// === Module 21290: GuildSettingsAnalyticsCard ===
+// === Module 21296: GuildSettingsAnalyticsCard ===
 
-// Module 21290 (GuildSettingsAnalyticsCard)
+// Module 21296 (GuildSettingsAnalyticsCard)
 import nativeDefault from "native" /* 575 */;
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 6117 */;
 import noop from "module_19" /* 19 */;
@@ -64,7 +64,7 @@ export default function GuildSettingsAnalyticsCard(metricKey) {
       const obj7 = { size: "xxs", color: description(575).colors.TEXT_FEEDBACK_POSITIVE, accessible: true, accessibilityLabel: null };
       const intl2 = tmp4(1114).intl;
       obj7.accessibilityLabel = intl2.string(tmp4(1114).t["8mcccd"]);
-      tmp7Result3 = closure_6(tmp4(11494).ArrowLargeUpIcon, obj7);
+      tmp7Result3 = closure_6(tmp4(11505).ArrowLargeUpIcon, obj7);
     }
     const items3 = [tmp7Result3, , ];
     let tmp7Result4 = null;
@@ -72,7 +72,7 @@ export default function GuildSettingsAnalyticsCard(metricKey) {
       const obj8 = { size: "xxs", color: description(575).colors.TEXT_FEEDBACK_CRITICAL, accessible: true, accessibilityLabel: null };
       const intl3 = tmp4(1114).intl;
       obj8.accessibilityLabel = intl3.string(tmp4(1114).t.NLl6Q3);
-      tmp7Result4 = closure_6(tmp4(21291).ArrowLargeDownIcon, obj8);
+      tmp7Result4 = closure_6(tmp4(21297).ArrowLargeDownIcon, obj8);
     }
     items3[1] = tmp7Result4;
     const obj9 = { variant: "body-xs/normal", color: "text-subtle", children: subtext };

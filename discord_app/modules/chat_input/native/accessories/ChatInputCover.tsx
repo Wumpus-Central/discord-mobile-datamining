@@ -1,6 +1,6 @@
-// === Module 13892: ChatInputCover ===
+// === Module 13903: ChatInputCover ===
 
-// Module 13892 (ChatInputCover)
+// Module 13903 (ChatInputCover)
 import noop from "module_19" /* 19 */;
 
 const require = fn;
@@ -27,10 +27,10 @@ class ChatInputCover {
     memo = onSelectKeyboard.useMemo(() => ({
       imperativeHandle() {
         return {
-          focused(setFocused) {
+          focused(conjureCopyNotice) {
             let tmp = closure_1_0;
             if (closure_1_0) {
-              tmp = setFocused;
+              tmp = conjureCopyNotice;
             }
             if (tmp) {
               tmp = dependencyMap !== flag(1635).KeyboardTypes.SYSTEM;

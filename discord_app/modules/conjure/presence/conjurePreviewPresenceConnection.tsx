@@ -1,8 +1,8 @@
-// === Module 15722: conjurePreviewPresenceConnection ===
+// === Module 15736: conjurePreviewPresenceConnection ===
 
-// Module 15722 (conjurePreviewPresenceConnection)
+// Module 15736 (conjurePreviewPresenceConnection)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import conjureProjectSockets from "conjureProjectSockets" /* 8001 */;
+import conjureProjectSockets from "conjureProjectSockets" /* 8002 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/presence/conjurePreviewPresenceConnection.tsx");

@@ -1,10 +1,10 @@
-// === Module 11305: useConjurePublishHistory ===
+// === Module 11307: useConjurePublishHistory ===
 
-// Module 11305 (useConjurePublishHistory)
+// Module 11307 (useConjurePublishHistory)
 import util from "util" /* 1114 */;
 import _modDef2178 from "module_2178" /* 2178 */;
 import _modDef4499 from "module_4499" /* 4499 */;
-import conjurePublishHistoryRequests from "conjurePublishHistoryRequests" /* 11306 */;
+import conjurePublishHistoryRequests from "conjurePublishHistoryRequests" /* 11308 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

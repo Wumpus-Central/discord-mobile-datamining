@@ -1,20 +1,20 @@
-// === Module 17185: useProfileEditorExitHandling ===
+// === Module 17199: useProfileEditorExitHandling ===
 
-// Module 17185 (useProfileEditorExitHandling)
+// Module 17199 (useProfileEditorExitHandling)
 import UserSettingsAccountActionCreators from "UserSettingsAccountActionCreators" /* 7522 */;
-import WidgetActionCreatorsDefault from "WidgetActionCreators" /* 11036 */;
-import maybeShowUnsavedChangesAlertDefault from "maybeShowUnsavedChangesAlert" /* 15400 */;
+import WidgetActionCreatorsDefault from "WidgetActionCreators" /* 11038 */;
+import maybeShowUnsavedChangesAlertDefault from "maybeShowUnsavedChangesAlert" /* 15414 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ProfileCustomizationNavigationStore from "ProfileCustomizationNavigationStore" /* 10644 */;
+import ProfileCustomizationNavigationStore from "ProfileCustomizationNavigationStore" /* 10646 */;
 
 require = fn;
 function discardPendingChanges() {
   UserSettingsAccountActionCreators.resetAllPending();
   WidgetActionCreatorsDefault.clearPendingWidgets();
 }
-const RootNavigatorScreen = fn(10635).RootNavigatorScreen;
+const RootNavigatorScreen = fn(10637).RootNavigatorScreen;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/user_settings/profiles/native/useProfileEditorExitHandling.tsx");
 
@@ -32,7 +32,7 @@ export default function useProfileEditorExitHandling(hasUnsavedChanges) {
     const result = hasUnsavedChanges(7522).resetAndCloseUserProfileForm();
     closure_1_6.resetState();
     const obj = hasUnsavedChanges(7522);
-    shouldBlockExit(11036).clearPendingWidgets();
+    shouldBlockExit(11038).clearPendingWidgets();
   }, []);
   items = [onSave];
   onSave = first.useCallback(onSave(function*() {

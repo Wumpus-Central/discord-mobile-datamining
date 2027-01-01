@@ -1,10 +1,10 @@
-// === Module 14082: ChatInputGuardGuildCommunicationDisabled ===
+// === Module 14095: ChatInputGuardGuildCommunicationDisabled ===
 
-// Module 14082 (ChatInputGuardGuildCommunicationDisabled)
+// Module 14095 (ChatInputGuardGuildCommunicationDisabled)
 import util from "util" /* 1114 */;
-import ClockWarningIcon from "ClockWarningIcon" /* 13215 */;
-import ChatInputGuardDefault from "ChatInputGuard" /* 14069 */;
-import useCommunicationDisabledCountdownCleanup from "useCommunicationDisabledCountdownCleanup" /* 14083 */;
+import ClockWarningIcon from "ClockWarningIcon" /* 13226 */;
+import ChatInputGuardDefault from "ChatInputGuard" /* 14082 */;
+import useCommunicationDisabledCountdownCleanup from "useCommunicationDisabledCountdownCleanup" /* 14096 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

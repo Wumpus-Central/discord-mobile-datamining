@@ -1,9 +1,9 @@
-// === Module 20547: useVoicePanelDockStatus ===
+// === Module 20553: useVoicePanelDockStatus ===
 
-// Module 20547 (useVoicePanelDockStatus)
+// Module 20553 (useVoicePanelDockStatus)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 12250 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 12261 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5578 */;
@@ -15,7 +15,7 @@ import UserStore from "UserStore" /* 1392 */;
 import VoiceStateStore from "VoiceStateStore" /* 5591 */;
 
 const require = fn;
-const VoicePanelDockStatusStore = fn(19352);
+const VoicePanelDockStatusStore = fn(19366);
 ({ releaseDockStatus: closure_12, initDockStatus: map1, setDockActiveSpeakers: closure_14, setDockHasStreamers: closure_15, showVoiceMoment: closure_16, showSelfJoinMoment: closure_17 } = VoicePanelDockStatusStore);
 const ParticipantTypes = fn(5593).ParticipantTypes;
 let result = fn(6911).MAX_SOUND_LENGTH_SECONDS * DurationsDefault.Millis.SECOND;

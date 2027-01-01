@@ -1,8 +1,8 @@
-// === Module 19331: useInviteMembersCallback ===
+// === Module 19345: useInviteMembersCallback ===
 
-// Module 19331 (useInviteMembersCallback)
-import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10925 */;
-import openGroupDMAddMembersDefault from "openGroupDMAddMembers" /* 12852 */;
+// Module 19345 (useInviteMembersCallback)
+import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10927 */;
+import openGroupDMAddMembersDefault from "openGroupDMAddMembers" /* 12863 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 

@@ -1,6 +1,6 @@
-// === Module 13782: AppDetailsOverflowMenu ===
+// === Module 13793: AppDetailsOverflowMenu ===
 
-// Module 13782 (AppDetailsOverflowMenu)
+// Module 13793 (AppDetailsOverflowMenu)
 import ToastUtils from "ToastUtils" /* 6116 */;
 import ClipboardUtils from "ClipboardUtils" /* 7869 */;
 import noop from "module_19" /* 19 */;
@@ -13,10 +13,10 @@ const result = size.fileFinishedImporting("modules/app_launcher/native/screens/a
 export default function AppDetailsOverflowMenu(application) {
   application = application.application;
   const onAddAppMenuClick = application.onAddAppMenuClick;
-  dependencyMap = application(11225).getInstallAppProps(application);
-  let obj = application(11225);
-  const tmp3 = onAddAppMenuClick(13783);
-  let tmp3Result = tmp3(application(11225).getInstallableApplication(application));
+  dependencyMap = application(11227).getInstallAppProps(application);
+  let obj = application(11227);
+  const tmp3 = onAddAppMenuClick(13794);
+  let tmp3Result = tmp3(application(11227).getInstallableApplication(application));
   if (tmp3Result) {
     tmp3Result = null != onAddAppMenuClick;
   }
@@ -28,7 +28,7 @@ export default function AppDetailsOverflowMenu(application) {
     obj3.action = function action() {
       return onAddAppMenuClick({ installAppProps });
     };
-    obj3.IconComponent = tmp(12644).CirclePlusIcon;
+    obj3.IconComponent = tmp(12655).CirclePlusIcon;
     items.push(obj3);
   }
   const DeveloperMode = tmp(5226).DeveloperMode;
@@ -40,7 +40,7 @@ export default function AppDetailsOverflowMenu(application) {
       ClipboardUtils.copy(application.id);
       ToastUtils.presentIdCopied();
     };
-    obj4.IconComponent = tmp(12092).IdIcon;
+    obj4.IconComponent = tmp(12103).IdIcon;
     items.push(obj4);
   }
   let tmp8 = null;
@@ -57,7 +57,7 @@ export default function AppDetailsOverflowMenu(application) {
           return jsx(application(installAppProps[11]).IconButton, { ref: ref.ref, size: "sm", variant: "secondary-overlay", icon: onAddAppMenuClick(installAppProps[12]) });
         }
     };
-    tmp8 = jsx(tmp(10249).ContextMenu, {
+    tmp8 = jsx(tmp(10251).ContextMenu, {
       items,
       children(ref) {
           const merged = Object.assign(ref, Object.assign({ ref: 0 }));

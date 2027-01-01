@@ -1,16 +1,16 @@
-// === Module 13610: TraitPicker ===
+// === Module 13621: TraitPicker ===
 
-// Module 13610 (TraitPicker)
+// Module 13621 (TraitPicker)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import _modDef3715 from "module_3715" /* 3715 */;
 import useWindowSizeClassifier from "useWindowSizeClassifier" /* 5548 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import CheckpointCustomizationUtils from "CheckpointCustomizationUtils" /* 6707 */;
-import CheckpointTextDefault from "CheckpointText" /* 13543 */;
-import TraitOptionListDefault from "TraitOptionList" /* 13608 */;
-import TraitOptionDetailsDefault from "TraitOptionDetails" /* 13611 */;
-import useTraitPicker from "useTraitPicker" /* 13613 */;
+import CheckpointTextDefault from "CheckpointText" /* 13554 */;
+import TraitOptionListDefault from "TraitOptionList" /* 13619 */;
+import TraitOptionDetailsDefault from "TraitOptionDetails" /* 13622 */;
+import useTraitPicker from "useTraitPicker" /* 13624 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -145,13 +145,13 @@ const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6, Fragment: metroImportDefault } = jsxProd);
 const createElement = fn(19).createElement;
 const createStyles = fn(5398);
-let obj2 = { container: { gap: fn(13608).TRAIT_OPTION_SPACING }, earnedRow: null, landscapeGap: null, details: null, landscapeScrollContent: null };
-let obj3 = { gap: fn(13608).TRAIT_OPTION_SPACING };
-obj2.earnedRow = { paddingHorizontal: fn(13608).CONTENT_INSET };
-let obj4 = { paddingHorizontal: fn(13608).CONTENT_INSET };
+let obj2 = { container: { gap: fn(13619).TRAIT_OPTION_SPACING }, earnedRow: null, landscapeGap: null, details: null, landscapeScrollContent: null };
+let obj3 = { gap: fn(13619).TRAIT_OPTION_SPACING };
+obj2.earnedRow = { paddingHorizontal: fn(13619).CONTENT_INSET };
+let obj4 = { paddingHorizontal: fn(13619).CONTENT_INSET };
 obj2.landscapeGap = { flexGrow: 1, minHeight: nativeDefault.space.PX_8, maxHeight: nativeDefault.space.PX_16 };
 let obj5 = { flexGrow: 1, minHeight: nativeDefault.space.PX_8, maxHeight: nativeDefault.space.PX_16 };
-obj2.details = { paddingHorizontal: fn(13608).CONTENT_INSET };
+obj2.details = { paddingHorizontal: fn(13619).CONTENT_INSET };
 obj2.landscapeScrollContent = { flexGrow: 1, justifyContent: "center" };
 const React6 = createStyles.createStyles(obj2);
 const size = fn(2);

@@ -1,6 +1,6 @@
-// === Module 20238: AddModeratorsActionSheet ===
+// === Module 20244: AddModeratorsActionSheet ===
 
-// Module 20238 (AddModeratorsActionSheet)
+// Module 20244 (AddModeratorsActionSheet)
 import nativeDefault from "native" /* 575 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
@@ -9,7 +9,7 @@ import GuildStore from "GuildStore" /* 5262 */;
 
 const require = fn;
 const View = fn(17).View;
-const RowType = fn(8186).RowType;
+const RowType = fn(8187).RowType;
 const jsx = fn(21).jsx;
 const createStyles = fn(5398);
 let obj2 = { container: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, flex: 1 } };
@@ -104,7 +104,7 @@ export default function AddModeratorsActionSheet(channel) {
       obj4.header = jsx(tmp4(7818).BottomSheetTitleHeader, obj2);
       const obj5 = { style: tmp.container, children: null };
       const obj6 = { inActionSheet: true, channel, guild: stateFromStores, permission: tmp4(5257).MODERATE_STAGE_CHANNEL_PERMISSIONS, pendingAdditions, setPendingAdditions: tmp2[1] };
-      obj5.children = jsx(tmp7(9443), { inActionSheet: true, channel, guild: stateFromStores, permission: tmp4(5257).MODERATE_STAGE_CHANNEL_PERMISSIONS, pendingAdditions, setPendingAdditions: tmp2[1] });
+      obj5.children = jsx(tmp7(9445), { inActionSheet: true, channel, guild: stateFromStores, permission: tmp4(5257).MODERATE_STAGE_CHANNEL_PERMISSIONS, pendingAdditions, setPendingAdditions: tmp2[1] });
       obj4.children = <View style={tmp.container}>{null}</View>;
       return jsx(tmp4(7819).BottomSheet, { scrollable: true, header: null, startExpanded: true, children: null });
     }

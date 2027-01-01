@@ -1,7 +1,7 @@
-// === Module 8033: reportConjureCoverState ===
+// === Module 8034: reportConjureCoverState ===
 
-// Module 8033 (reportConjureCoverState)
-import conjureWorkerFetch from "conjureWorkerFetch" /* 8034 */;
+// Module 8034 (reportConjureCoverState)
+import conjureWorkerFetch from "conjureWorkerFetch" /* 8035 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;

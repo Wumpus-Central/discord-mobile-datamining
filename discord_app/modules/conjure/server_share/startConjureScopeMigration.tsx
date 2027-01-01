@@ -1,15 +1,15 @@
-// === Module 11345: startConjureScopeMigration ===
+// === Module 11348: startConjureScopeMigration ===
 
-// Module 11345 (startConjureScopeMigration)
+// Module 11348 (startConjureScopeMigration)
 import util from "util" /* 1114 */;
 import retryAsyncDefault from "retryAsync" /* 1495 */;
 import _modDef4499 from "module_4499" /* 4499 */;
-import createNonce from "createNonce" /* 11024 */;
-import conjureUserMessageLimit from "conjureUserMessageLimit" /* 11344 */;
-import conjureSendToProject from "conjureSendToProject" /* 11346 */;
-import openConjureProjectInBuilderDefault from "openConjureProjectInBuilder" /* 11348 */;
+import createNonce from "createNonce" /* 11026 */;
+import conjureUserMessageLimit from "conjureUserMessageLimit" /* 11347 */;
+import conjureSendToProject from "conjureSendToProject" /* 11349 */;
+import openConjureProjectInBuilderDefault from "openConjureProjectInBuilder" /* 11351 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 8005 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 8006 */;
 
 require = fn;
 function sendWithRetry() {
@@ -61,7 +61,7 @@ let closure_9 = async function _sendWithRetry(arg0) {
                       return 1500;
                     },
             beforeRetry() {
-                      return closure_0(8002).forgetEarlyTicket(closure_1_0);
+                      return closure_0(8003).forgetEarlyTicket(closure_1_0);
                     }
           };
           c7 = 2;
@@ -101,7 +101,7 @@ let closure_9 = async function _sendWithRetry(arg0) {
   }
 };
 function sendConjureScopeMigration(id, removed) {
-  obj = id(11059);
+  obj = id(11061);
   const publishStatus = ConjurePublishStatusStore.getPublishStatus(id.id);
   let publishState;
   if (publishStatus != null) {
@@ -123,8 +123,8 @@ function sendConjureScopeMigration(id, removed) {
     string(obj2[removed]);
   }
   id = id.id;
-  id(11342).watchConjureMoveTurn(id.id, sendWithRetry(id, "scope migration message failed", (nonce) => conjureSendToProject.sendConjureMessageToProject(id, stringResult1, nonce)));
-  const tmpResult = id(11342);
+  id(11344).watchConjureMoveTurn(id.id, sendWithRetry(id, "scope migration message failed", (nonce) => conjureSendToProject.sendConjureMessageToProject(id, stringResult1, nonce)));
+  const tmpResult = id(11344);
 }
 const logger = new fn(4).Logger("startConjureScopeMigration");
 let obj = { added: _modDef4499.YXmrDJ, removed: _modDef4499.OYaecm, moved: _modDef4499.EmQX8f };

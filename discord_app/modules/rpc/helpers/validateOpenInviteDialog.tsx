@@ -1,12 +1,12 @@
-// === Module 17033: validateOpenInviteDialog ===
+// === Module 17047: validateOpenInviteDialog ===
 
-// Module 17033 (validateOpenInviteDialog)
+// Module 17047 (validateOpenInviteDialog)
 import EmbeddedAppTypes from "EmbeddedAppTypes" /* 5587 */;
 import getChannelIdForEmbeddedSurfaceDefault from "getChannelIdForEmbeddedSurface" /* 5588 */;
 import isPostMessageSocketDefault from "isPostMessageSocket" /* 7959 */;
 import RPCErrorDefault from "RPCError" /* 7965 */;
 import getGuildIdForEmbeddedSurfaceDefault from "getGuildIdForEmbeddedSurface" /* 7969 */;
-import canViewInviteModal from "canViewInviteModal" /* 9461 */;
+import canViewInviteModal from "canViewInviteModal" /* 9463 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import PermissionStore from "PermissionStore" /* 5330 */;

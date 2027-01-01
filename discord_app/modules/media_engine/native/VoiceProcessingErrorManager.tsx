@@ -1,6 +1,6 @@
-// === Module 20943: VoiceProcessingErrorManager ===
+// === Module 20949: VoiceProcessingErrorManager ===
 
-// Module 20943 (VoiceProcessingErrorManager)
+// Module 20949 (VoiceProcessingErrorManager)
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7786 */;
 
 let require = fn;

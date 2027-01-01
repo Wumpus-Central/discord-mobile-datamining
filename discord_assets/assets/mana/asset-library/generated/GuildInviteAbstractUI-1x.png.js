@@ -1,6 +1,6 @@
-// === Module 13026: ? ===
+// === Module 13037: ? ===
 
-// Module 13026
+// Module 13037
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/GuildInviteAbstractUI-1x.png.js");

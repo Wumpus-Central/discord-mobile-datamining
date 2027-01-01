@@ -1,8 +1,8 @@
-// === Module 15822: maybeConvertPrivateChannel ===
+// === Module 15836: maybeConvertPrivateChannel ===
 
-// Module 15822 (maybeConvertPrivateChannel)
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8191 */;
-import FakePlaceholderPrivateChannel from "FakePlaceholderPrivateChannel" /* 8632 */;
+// Module 15836 (maybeConvertPrivateChannel)
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8192 */;
+import FakePlaceholderPrivateChannel from "FakePlaceholderPrivateChannel" /* 8633 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 
 require = fn;

@@ -1,10 +1,10 @@
-// === Module 8029: ApplicationWidgetConfigActions ===
+// === Module 8030: ApplicationWidgetConfigActions ===
 
-// Module 8029 (ApplicationWidgetConfigActions)
+// Module 8030 (ApplicationWidgetConfigActions)
 import DurationsDefault from "Durations" /* 1088 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ApplicationWidgetConfigStore from "ApplicationWidgetConfigStore" /* 7990 */;
+import ApplicationWidgetConfigStore from "ApplicationWidgetConfigStore" /* 7991 */;
 import Backoff from "Backoff" /* 559 */;
 import Dispatcher from "Dispatcher" /* 572 */;
 
@@ -271,7 +271,7 @@ let closure_15 = async function _fetchWidgetConfigsFromApi() {
     }
   })();
 };
-const FetchState = fn(7990).FetchState;
+const FetchState = fn(7991).FetchState;
 const Endpoints = fn(1071).Endpoints;
 const promiseDeduper = new fn(5490).PromiseDeduper();
 const importDefaultResult2 = new Backoff(DurationsDefault.Millis.SECOND, DurationsDefault.Millis.MINUTE, true);

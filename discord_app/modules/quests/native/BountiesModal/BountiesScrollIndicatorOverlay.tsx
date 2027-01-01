@@ -1,10 +1,10 @@
-// === Module 17721: BountiesScrollIndicatorOverlay ===
+// === Module 17735: BountiesScrollIndicatorOverlay ===
 
-// Module 17721 (BountiesScrollIndicatorOverlay)
+// Module 17735 (BountiesScrollIndicatorOverlay)
 import nativeDefault from "native" /* 575 */;
 import _modDef1662 from "module_1662" /* 1662 */;
 import LinearGradientDefault from "LinearGradient" /* 5953 */;
-import BountiesScrollIndicatorAnimationDefault from "BountiesScrollIndicatorAnimation" /* 17722 */;
+import BountiesScrollIndicatorAnimationDefault from "BountiesScrollIndicatorAnimation" /* 17736 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -73,7 +73,7 @@ export default function BountiesScrollIndicatorOverlay(enabled) {
             if (closure_1_0) {
               num = closure_2_9;
             }
-            let timeout = setTimeout(/* F150015 */ function() { ... }, num);
+            let timeout = setTimeout(/* F150116 */ function() { ... }, num);
           }, num);
         }, num);
       }, closure_1_9);

@@ -1,6 +1,6 @@
-// === Module 9808: SimpleLoadingModal ===
+// === Module 9810: SimpleLoadingModal ===
 
-// Module 9808 (SimpleLoadingModal)
+// Module 9810 (SimpleLoadingModal)
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5974 */;
 import size from "module_2" /* 2 */;
 
@@ -21,5 +21,5 @@ export function showSimpleLoadingModal(c3, arg1) {
       onDismissed();
     }
   };
-  obj.pushLazy(require("asyncRequireImpl")(9809, dependencyMap.paths), obj2, c3, { animation: "none" });
+  obj.pushLazy(require("asyncRequireImpl")(9811, dependencyMap.paths), obj2, c3, { animation: "none" });
 }

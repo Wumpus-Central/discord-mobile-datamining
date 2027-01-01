@@ -1,6 +1,6 @@
-// === Module 19275: useYouBarCoachmark ===
+// === Module 19289: useYouBarCoachmark ===
 
-// Module 19275 (useYouBarCoachmark)
+// Module 19289 (useYouBarCoachmark)
 import util from "util" /* 1114 */;
 import dismissible_content from "dismissible_content" /* 5234 */;
 import _slicedToArray from "module_32" /* 32 */;

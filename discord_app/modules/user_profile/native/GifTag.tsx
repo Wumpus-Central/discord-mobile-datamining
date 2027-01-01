@@ -1,6 +1,6 @@
-// === Module 8758: GifTag ===
+// === Module 8759: GifTag ===
 
-// Module 8758 (GifTag)
+// Module 8759 (GifTag)
 import _mod17 from "module_17" /* 17 */;
 import jsxProd from "jsxProd" /* 21 */;
 import nativeDefault from "native" /* 575 */;

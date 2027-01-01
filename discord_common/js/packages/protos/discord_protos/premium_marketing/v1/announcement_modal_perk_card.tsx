@@ -1,9 +1,9 @@
-// === Module 9874: announcement_modal_perk_card ===
+// === Module 9876: announcement_modal_perk_card ===
 
-// Module 9874 (announcement_modal_perk_card)
+// Module 9876 (announcement_modal_perk_card)
 import _mod1199 from "module_1199" /* 1199 */;
-import localized_string from "localized_string" /* 9836 */;
-import theme_aware_asset from "theme_aware_asset" /* 9840 */;
+import localized_string from "localized_string" /* 9838 */;
+import theme_aware_asset from "theme_aware_asset" /* 9842 */;
 import _slicedToArray from "module_32" /* 32 */;
 
 require = fn;

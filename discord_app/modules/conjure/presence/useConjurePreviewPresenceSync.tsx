@@ -1,10 +1,10 @@
-// === Module 19637: useConjurePreviewPresenceSync ===
+// === Module 19643: useConjurePreviewPresenceSync ===
 
-// Module 19637 (useConjurePreviewPresenceSync)
-import conjurePreviewPresenceConnection from "conjurePreviewPresenceConnection" /* 15722 */;
+// Module 19643 (useConjurePreviewPresenceSync)
+import conjurePreviewPresenceConnection from "conjurePreviewPresenceConnection" /* 15736 */;
 import noop from "module_19" /* 19 */;
-import ConjureConnectionStore from "ConjureConnectionStore" /* 8052 */;
-import ConjurePreviewPresenceStore from "ConjurePreviewPresenceStore" /* 19060 */;
+import ConjureConnectionStore from "ConjureConnectionStore" /* 8053 */;
+import ConjurePreviewPresenceStore from "ConjurePreviewPresenceStore" /* 19074 */;
 
 const require = globalThis.__r;
 
@@ -12,9 +12,9 @@ require = fn;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/presence/useConjurePreviewPresenceSync.tsx");
 
-export default function useConjurePreviewPresenceSync(id, label) {
+export default function useConjurePreviewPresenceSync(id, previewAppId) {
   _require = id;
-  dependencyMap = label;
+  dependencyMap = previewAppId;
   items = [stateFromStores1];
   const items1 = [id];
   const stateFromStores = require("initialize").useStateFromStores(items, () => {
@@ -26,7 +26,7 @@ export default function useConjurePreviewPresenceSync(id, label) {
   }, items1);
   let obj = require("initialize");
   const items2 = [ref];
-  const items3 = [label];
+  const items3 = [previewAppId];
   stateFromStores1 = require("initialize").useStateFromStores(items2, () => ConjurePreviewPresenceStore.getLocalActivity(closure_1), items3);
   let obj2 = require("initialize");
   const items4 = [stateFromStores, stateFromStores1, id];

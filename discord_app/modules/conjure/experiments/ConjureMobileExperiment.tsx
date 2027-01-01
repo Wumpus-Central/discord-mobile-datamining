@@ -1,6 +1,6 @@
-// === Module 9925: ConjureMobileExperiment ===
+// === Module 9927: ConjureMobileExperiment ===
 
-// Module 9925 (ConjureMobileExperiment)
+// Module 9927 (ConjureMobileExperiment)
 import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 

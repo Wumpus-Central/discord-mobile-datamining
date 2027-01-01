@@ -1,6 +1,6 @@
-// === Module 19186: FavoritesGuildSidebarHeader ===
+// === Module 19200: FavoritesGuildSidebarHeader ===
 
-// Module 19186 (FavoritesGuildSidebarHeader)
+// Module 19200 (FavoritesGuildSidebarHeader)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import _modDef4077 from "module_4077" /* 4077 */;
@@ -9,7 +9,7 @@ import Text_Text from "Text/Text" /* 5926 */;
 import ChatIcon from "ChatIcon" /* 6962 */;
 import TextIcon from "TextIcon" /* 6971 */;
 import VoiceNormalIcon from "VoiceNormalIcon" /* 6992 */;
-import openFavoritesGuildAddChannelModalDefault from "openFavoritesGuildAddChannelModal" /* 14459 */;
+import openFavoritesGuildAddChannelModalDefault from "openFavoritesGuildAddChannelModal" /* 14472 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -58,7 +58,7 @@ function PlaceholderRows() {
   return metroImportDefault(View, obj);
 }
 const View = fn(17).View;
-let closure_5 = fn(19040).useHasFavoritesGuildSuggestions;
+let closure_5 = fn(19054).useHasFavoritesGuildSuggestions;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault, Fragment: closure_8 } = jsxProd);
 const createStyles = fn(5398);

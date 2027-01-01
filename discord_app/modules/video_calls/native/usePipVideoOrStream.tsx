@@ -1,11 +1,11 @@
-// === Module 10144: usePipVideoOrStream ===
+// === Module 10146: usePipVideoOrStream ===
 
-// Module 10144 (usePipVideoOrStream)
+// Module 10146 (usePipVideoOrStream)
 import NavigationRouteUtils from "NavigationRouteUtils" /* 5543 */;
-import ChannelCallModalDefault from "ChannelCallModal" /* 10126 */;
+import ChannelCallModalDefault from "ChannelCallModal" /* 10128 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5249 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5578 */;
-import VideoSpeakerStore from "VideoSpeakerStore" /* 10145 */;
+import VideoSpeakerStore from "VideoSpeakerStore" /* 10147 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5987 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5250 */;

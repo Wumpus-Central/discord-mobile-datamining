@@ -1,6 +1,6 @@
-// === Module 8176: GuildInviteFlags ===
+// === Module 8177: GuildInviteFlags ===
 
-// Module 8176 (GuildInviteFlags)
+// Module 8177 (GuildInviteFlags)
 import size from "module_2" /* 2 */;
 
 const obj = { ALL: new Set([1, 2, 4, 16]) };

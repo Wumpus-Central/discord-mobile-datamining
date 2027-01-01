@@ -1,6 +1,6 @@
-// === Module 11789: useEmojiAndSource ===
+// === Module 11800: useEmojiAndSource ===
 
-// Module 11789 (useEmojiAndSource)
+// Module 11800 (useEmojiAndSource)
 import EmojiTypes from "EmojiTypes" /* 5347 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;

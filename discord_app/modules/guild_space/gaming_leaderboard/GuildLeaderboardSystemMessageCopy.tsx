@@ -1,6 +1,6 @@
-// === Module 8636: GuildLeaderboardSystemMessageCopy ===
+// === Module 8637: GuildLeaderboardSystemMessageCopy ===
 
-// Module 8636 (GuildLeaderboardSystemMessageCopy)
+// Module 8637 (GuildLeaderboardSystemMessageCopy)
 import DurationsDefault from "Durations" /* 1088 */;
 import util from "util" /* 1114 */;
 import _modDef2805 from "module_2805" /* 2805 */;

@@ -1,10 +1,10 @@
-// === Module 11747: RoleSubscriptionEmojiUpsellAlert ===
+// === Module 11758: RoleSubscriptionEmojiUpsellAlert ===
 
-// Module 11747 (RoleSubscriptionEmojiUpsellAlert)
+// Module 11758 (RoleSubscriptionEmojiUpsellAlert)
 import util from "util" /* 1114 */;
 import GuildActionCreatorsDefault from "GuildActionCreators" /* 6801 */;
-import _modDef10195 from "module_10195" /* 10195 */;
-import CreatorRevenueButton from "CreatorRevenueButton" /* 11748 */;
+import _modDef10197 from "module_10197" /* 10197 */;
+import CreatorRevenueButton from "CreatorRevenueButton" /* 11759 */;
 import noop from "module_19" /* 19 */;
 import GuildStore from "GuildStore" /* 5262 */;
 
@@ -45,7 +45,7 @@ export default function RoleSubscriptionEmojiUpsellAlert(arg0) {
     if (stateFromStores != null) {
       name = stateFromStores.name;
     }
-    const obj = { image: _modDef10195, title: null, description: null };
+    const obj = { image: _modDef10197, title: null, description: null };
     const intl = util.intl;
     obj.title = intl.string(util.t.cBjkcx);
     const intl2 = util.intl;

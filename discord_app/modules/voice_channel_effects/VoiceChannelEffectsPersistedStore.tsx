@@ -1,9 +1,9 @@
-// === Module 15047: VoiceChannelEffectsPersistedStore ===
+// === Module 15060: VoiceChannelEffectsPersistedStore ===
 
-// Module 15047 (VoiceChannelEffectsPersistedStore)
+// Module 15060 (VoiceChannelEffectsPersistedStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import VoiceChannelEffectsConstants from "VoiceChannelEffectsConstants" /* 14870 */;
+import VoiceChannelEffectsConstants from "VoiceChannelEffectsConstants" /* 14883 */;
 import size from "module_2" /* 2 */;
 
 const constants = VoiceChannelEffectsConstants.VoiceChannelEffectAnimationType;

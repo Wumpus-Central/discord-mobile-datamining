@@ -1,6 +1,6 @@
-// === Module 10813: SearchableUserListActions ===
+// === Module 10815: SearchableUserListActions ===
 
-// Module 10813 (SearchableUserListActions)
+// Module 10815 (SearchableUserListActions)
 import TableRow from "TableRow" /* 7023 */;
 import TableRowGroup from "TableRowGroup" /* 7114 */;
 import noop from "module_19" /* 19 */;
@@ -36,7 +36,7 @@ const result = size.fileFinishedImporting("modules/main_tabs_v2/native/shared_co
 export function useUserListActionsProps(actions) {
   actions = actions.actions;
   const style = actions.style;
-  const tmp = style(10814)();
+  const tmp = style(10816)();
   dependencyMap = tmp;
   items = [actions, tmp, style];
   return noop.useMemo(() => {

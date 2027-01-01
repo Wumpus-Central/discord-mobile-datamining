@@ -1,8 +1,8 @@
-// === Module 15472: InteractionStatus ===
+// === Module 15486: InteractionStatus ===
 
-// Module 15472 (InteractionStatus)
+// Module 15486 (InteractionStatus)
 import util from "util" /* 1114 */;
-import InteractionUtils from "InteractionUtils" /* 8865 */;
+import InteractionUtils from "InteractionUtils" /* 8866 */;
 import size from "module_2" /* 2 */;
 
 const constants = { LOADING: 0, [0]: "LOADING", FAILED: 1, [1]: "FAILED", EPHEMERAL_SUCCESS: 999, [999]: "EPHEMERAL_SUCCESS" };

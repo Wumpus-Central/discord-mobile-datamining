@@ -1,9 +1,9 @@
-// === Module 10766: ClydeIcon ===
+// === Module 10768: ClydeIcon ===
 
-// Module 10766 (ClydeIcon)
+// Module 10768 (ClydeIcon)
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage from "BaseIconImage" /* 6121 */;
-import _mod10767 from "module_10767" /* 10767 */;
+import _mod10769 from "module_10769" /* 10769 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function ClydeIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod10767, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod10769, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

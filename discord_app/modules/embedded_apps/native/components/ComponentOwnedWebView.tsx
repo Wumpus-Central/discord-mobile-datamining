@@ -1,6 +1,6 @@
-// === Module 20467: ComponentOwnedWebView ===
+// === Module 20473: ComponentOwnedWebView ===
 
-// Module 20467 (ComponentOwnedWebView)
+// Module 20473 (ComponentOwnedWebView)
 import noop from "module_19" /* 19 */;
 
 const require = fn;

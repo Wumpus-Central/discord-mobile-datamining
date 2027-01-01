@@ -1,13 +1,13 @@
-// === Module 12363: useQuestForPlacement ===
+// === Module 12374: useQuestForPlacement ===
 
-// Module 12363 (useQuestForPlacement)
+// Module 12374 (useQuestForPlacement)
 import _mod19 from "module_19" /* 19 */;
 import AdCreativeType from "AdCreativeType" /* 6279 */;
-import QuestActionCreators from "QuestActionCreators" /* 9933 */;
-import ReturnFullQuestStatusInDecisionExperiment from "ReturnFullQuestStatusInDecisionExperiment" /* 12364 */;
-import useAdRefreshLoop from "useAdRefreshLoop" /* 12365 */;
-import AdDeliveryStore from "AdDeliveryStore" /* 9931 */;
-import QuestStore from "QuestStore" /* 9897 */;
+import QuestActionCreators from "QuestActionCreators" /* 9935 */;
+import ReturnFullQuestStatusInDecisionExperiment from "ReturnFullQuestStatusInDecisionExperiment" /* 12375 */;
+import useAdRefreshLoop from "useAdRefreshLoop" /* 12376 */;
+import AdDeliveryStore from "AdDeliveryStore" /* 9933 */;
+import QuestStore from "QuestStore" /* 9899 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

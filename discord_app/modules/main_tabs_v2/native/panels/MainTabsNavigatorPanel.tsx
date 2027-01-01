@@ -1,19 +1,19 @@
-// === Module 18837: MainTabsNavigatorPanel ===
+// === Module 18851: MainTabsNavigatorPanel ===
 
-// Module 18837 (MainTabsNavigatorPanel)
+// Module 18851 (MainTabsNavigatorPanel)
 import LoggerDefault from "Logger" /* 3 */;
 import nativeDefault from "native" /* 575 */;
 import RootNavigationRef from "RootNavigationRef" /* 5544 */;
 import useChatLayoutDefault from "useChatLayout" /* 5547 */;
 import transitionToChannel from "transitionToChannel" /* 5966 */;
 import ChatInputUtils from "ChatInputUtils" /* 5992 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8191 */;
-import useFoldSeamDefault from "useFoldSeam" /* 12325 */;
-import useChatWidthDefault from "useChatWidth" /* 12563 */;
-import useChannelScreensFromNavigation from "useChannelScreensFromNavigation" /* 18838 */;
-import PanelsNavigationUtils from "PanelsNavigationUtils" /* 18839 */;
-import useMainTabsPanelsGestureDefault from "useMainTabsPanelsGesture" /* 18841 */;
-import ChannelScreenAnimatedFrameDefault from "ChannelScreenAnimatedFrame" /* 18844 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8192 */;
+import useFoldSeamDefault from "useFoldSeam" /* 12336 */;
+import useChatWidthDefault from "useChatWidth" /* 12574 */;
+import useChannelScreensFromNavigation from "useChannelScreensFromNavigation" /* 18852 */;
+import PanelsNavigationUtils from "PanelsNavigationUtils" /* 18853 */;
+import useMainTabsPanelsGestureDefault from "useMainTabsPanelsGesture" /* 18855 */;
+import ChannelScreenAnimatedFrameDefault from "ChannelScreenAnimatedFrame" /* 18858 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -90,7 +90,7 @@ export default noop.memo(function MainTabsNavigatorPanel(showHeaderGradient) {
       let obj = require;
       let result = dependencyMap;
       if (current) {
-        obj = obj(18839);
+        obj = obj(18853);
         result = obj.convertPortraitToLandscapeScreens();
       } else {
         obj(5992).dismissKeyboard();
@@ -256,7 +256,7 @@ export default noop.memo(function MainTabsNavigatorPanel(showHeaderGradient) {
     _undefined(drawerWidth[17]).dismissKeyboard();
   }, []);
   if (tmp35) {
-    tmp35 = first2.type !== tmp2(18838).ChannelScreenType.FALLBACK_RENDERED;
+    tmp35 = first2.type !== tmp2(18852).ChannelScreenType.FALLBACK_RENDERED;
   }
   logger = tmp35;
   const tmp24 = _slicedToArray(noop.useState(() => c1), 2);
@@ -296,12 +296,12 @@ export default noop.memo(function MainTabsNavigatorPanel(showHeaderGradient) {
   obj4.foldSeam = seam;
   let prop;
   if (tmp38) {
-    prop = tmp2(12314).APP_CHANNEL_ZOOM_OPEN_CONFIG;
+    prop = tmp2(12325).APP_CHANNEL_ZOOM_OPEN_CONFIG;
   }
   obj4.openAnimationConfig = prop;
   let prop1;
   if (tmp38) {
-    prop1 = tmp2(12314).APP_CHANNEL_ZOOM_CLOSE_CONFIG;
+    prop1 = tmp2(12325).APP_CHANNEL_ZOOM_CLOSE_CONFIG;
   }
   obj4.closeAnimationConfig = prop1;
   const tmp5ResultResult = useMainTabsPanelsGestureDefault(obj4);
@@ -481,9 +481,9 @@ export default noop.memo(function MainTabsNavigatorPanel(showHeaderGradient) {
     const animatedStyle = tmp2(1662).useAnimatedStyle(MainTabsNavigatorPanelTsx1);
     const tmp2Result8 = tmp2(1662);
     const tmp72 = tmp5(7053)("channel_list_scrim");
-    const isCustomThemeActive = tmp2(9301).useIsCustomThemeActive();
+    const isCustomThemeActive = tmp2(9303).useIsCustomThemeActive();
     const obj6 = { value: memo, children: null };
-    const tmp2Result9 = tmp2(9301);
+    const tmp2Result9 = tmp2(9303);
     let tmp76Result = null;
     if (tmp2Result10.isJankScreenReportingEnabled()) {
       const obj7 = { translateX, maxWidth, channelId: null, showCreateThread: null };
@@ -500,8 +500,8 @@ export default noop.memo(function MainTabsNavigatorPanel(showHeaderGradient) {
         flag2 = false;
       }
       obj7.showCreateThread = flag2;
-      tmp76Result = c11(tmp5(18846), obj7);
-      const tmp5Result4 = tmp5(18846);
+      tmp76Result = c11(tmp5(18860), obj7);
+      const tmp5Result4 = tmp5(18860);
     }
     const items15 = [tmp76Result, ];
     const obj8 = { gesture, children: null };
@@ -519,12 +519,12 @@ export default noop.memo(function MainTabsNavigatorPanel(showHeaderGradient) {
     obj11.style = items17;
     obj11.accessibilityElementsHidden = !tmp57;
     obj11.importantForAccessibility = "no-hide-descendants";
-    const items18 = [c11(tmp5(18854), {}), ];
+    const items18 = [c11(tmp5(18868), {}), ];
     let tmp79Result;
     if (tmp72) {
       if (!tmp38) {
         const obj12 = { translateX, maxWidth };
-        tmp79Result = tmp79(tmp2(19539).MainTabsContentScrim, obj12);
+        tmp79Result = tmp79(tmp2(19553).MainTabsContentScrim, obj12);
       }
     }
     items18[1] = tmp79Result;
@@ -532,7 +532,7 @@ export default noop.memo(function MainTabsNavigatorPanel(showHeaderGradient) {
     const items19 = [ref2(tmp5(1662).View, obj11), , , , ];
     let tmp79Result3 = null;
     if (flag) {
-      tmp79Result3 = tmp79(tmp5(19540), {});
+      tmp79Result3 = tmp79(tmp5(19554), {});
     }
     items19[1] = tmp79Result3;
     if (arr2.length > 0) {
@@ -568,23 +568,23 @@ export default noop.memo(function MainTabsNavigatorPanel(showHeaderGradient) {
       obj13.firstScreenWidth = tmp88;
       obj13.firstScreenFrame = memo1;
       obj13.useFirstScreenZoomTransition = tmp38;
-      let tmp79Result4 = tmp79(tmp5(19541), obj13);
-      const tmp5Result5 = tmp5(19541);
+      let tmp79Result4 = tmp79(tmp5(19555), obj13);
+      const tmp5Result5 = tmp5(19555);
     } else {
       tmp79Result4 = null;
       if (tmp30) {
         tmp79Result4 = null;
         if (isChatLockedOpen) {
-          const obj14 = { children: tmp79(tmp5(20141), {}) };
-          tmp79Result4 = tmp79(tmp2(18840).BackgroundChatPortal, obj14);
+          const obj14 = { children: tmp79(tmp5(20147), {}) };
+          tmp79Result4 = tmp79(tmp2(18854).BackgroundChatPortal, obj14);
         }
       }
     }
     items19[2] = tmp79Result4;
-    items19[3] = c11(tmp5(19325), { placement: "main-tabs" });
+    items19[3] = c11(tmp5(19339), { placement: "main-tabs" });
     const obj15 = { placement: "main-tabs", isChannelOpen: first1, activeChannelId: null };
     let tmp90;
-    tmp2Result10 = tmp2(18845);
+    tmp2Result10 = tmp2(18859);
     const tmp80 = c5;
     const tmp81 = !tmp57;
     if (first1) {
@@ -595,13 +595,13 @@ export default noop.memo(function MainTabsNavigatorPanel(showHeaderGradient) {
       tmp90 = channelId3;
     }
     obj15.activeChannelId = tmp90;
-    items19[4] = c11(tmp5(12283), obj15);
+    items19[4] = c11(tmp5(12294), obj15);
     obj10.children = items19;
-    obj9.children = ref2(tmp2(18853).SidebarCoachmarkOverlay, obj10);
+    obj9.children = ref2(tmp2(18867).SidebarCoachmarkOverlay, obj10);
     obj8.children = c11(tmp80, obj9);
     items15[1] = c11(tmp2(7190).GestureDetector, obj8);
     obj6.children = items15;
-    return ref2(tmp5(12282).Provider, obj6);
+    return ref2(tmp5(12293).Provider, obj6);
   }
   tmp57 = !first1;
   const tmp5Result = useMainTabsPanelsGestureDefault;

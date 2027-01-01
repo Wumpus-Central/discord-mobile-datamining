@@ -1,6 +1,6 @@
-// === Module 13773: getCollectionItemAssetUrl ===
+// === Module 13784: getCollectionItemAssetUrl ===
 
-// Module 13773 (getCollectionItemAssetUrl)
+// Module 13784 (getCollectionItemAssetUrl)
 import Constants from "Constants" /* 1071 */;
 import AvatarUtils from "AvatarUtils" /* 1419 */;
 import ImageLoaderUtils from "ImageLoaderUtils" /* 1453 */;

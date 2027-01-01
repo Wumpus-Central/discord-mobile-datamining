@@ -1,12 +1,12 @@
-// === Module 9916: useGetDismissibleContent ===
+// === Module 9918: useGetDismissibleContent ===
 
-// Module 9916 (useGetDismissibleContent)
+// Module 9918 (useGetDismissibleContent)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import Uint8ArrayUtils from "Uint8ArrayUtils" /* 5233 */;
 import dismissible_content from "dismissible_content" /* 5234 */;
 import DismissibleContentUtils from "DismissibleContentUtils" /* 5235 */;
-import DismissibleContentAvailability from "DismissibleContentAvailability" /* 9919 */;
-import markScopedDismissibleContentAsDismissed from "markScopedDismissibleContentAsDismissed" /* 9920 */;
+import DismissibleContentAvailability from "DismissibleContentAvailability" /* 9921 */;
+import markScopedDismissibleContentAsDismissed from "markScopedDismissibleContentAsDismissed" /* 9922 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
@@ -116,8 +116,8 @@ function useScopedDismissibleContentSelection(items1, groupName, deduplicateImpr
     found2 = null;
   }
   if (null != found2) {
-    let dismissibleContentShowing = tmp(9918).getDismissibleContentShowing(found2);
-    const tmpResult = tmp(9918);
+    let dismissibleContentShowing = tmp(9920).getDismissibleContentShowing(found2);
+    const tmpResult = tmp(9920);
   } else {
     dismissibleContentShowing = closure_12;
   }
@@ -138,7 +138,7 @@ function useScopedDismissibleContentSelection(items1, groupName, deduplicateImpr
     if (tmpResult7.isGuildScopedDismissibleContent(found2)) {
       guildId = found2.scope.guildId;
     }
-    tmpResult7 = tmp(9918);
+    tmpResult7 = tmp(9920);
   }
   let content;
   if (found2 != null) {

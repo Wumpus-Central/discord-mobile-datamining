@@ -1,9 +1,9 @@
-// === Module 10543: useAppleSubscriptionOwnership ===
+// === Module 10545: useAppleSubscriptionOwnership ===
 
-// Module 10543 (useAppleSubscriptionOwnership)
+// Module 10545 (useAppleSubscriptionOwnership)
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ApplePurchasesStore from "ApplePurchasesStore" /* 10544 */;
+import ApplePurchasesStore from "ApplePurchasesStore" /* 10546 */;
 import AppStateStore from "AppStateStore" /* 2127 */;
 import IAPStore from "IAPStore" /* 6205 */;
 

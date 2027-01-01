@@ -1,6 +1,6 @@
-// === Module 16279: GuildProductsStore ===
+// === Module 16293: GuildProductsStore ===
 
-// Module 16279 (GuildProductsStore)
+// Module 16293 (GuildProductsStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
