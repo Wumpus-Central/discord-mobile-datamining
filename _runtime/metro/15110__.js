@@ -3,11 +3,11 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/stage_channels/native/images",
-  width: 20,
-  height: 20,
+  httpServerLocation: "/assets/images/native/icons",
+  width: 6,
+  height: 6,
   scales: [2, 3],
-  hash: "fa03ae7a5386d59bf063bb00d307a82a",
-  name: "ic_minimize",
+  hash: "96f4f50193c5df13e000233d90f42a59",
+  name: "ic_sparkle2",
   type: "png",
 });

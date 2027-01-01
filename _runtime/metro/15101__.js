@@ -3,11 +3,11 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/images/native/icons/voice_calls/light_theme",
-  width: 24,
-  height: 24,
+  httpServerLocation: "/assets/modules/game_console/images",
+  width: 126,
+  height: 118,
   scales: [2, 3],
-  hash: "f879d4980a2e6ef68873178eb4fe3d9c",
-  name: "voice_bar_deafen_on",
+  hash: "02b1067b85b45dd047c8c944ed8c1d6e",
+  name: "devices_not_found",
   type: "png",
 });

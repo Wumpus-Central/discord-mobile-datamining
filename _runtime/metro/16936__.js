@@ -1,4 +1,6 @@
 // _runtime/metro/16936__.js
-import _mod17 from "00017__.js";
+import _mod16884 from "16884__.js";
+import _mod16885 from "16885__.js";
 
-const parsed = parseInt(_mod17.Platform.Version, 10);
+export default _mod16884 &&
+  _mod16885(() => 42 !== Object.defineProperty(() => {}, "prototype", { value: 42, writable: false }).prototype);

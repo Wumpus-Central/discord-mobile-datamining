@@ -1,36 +1,46 @@
 // _runtime/metro/16901__.js
-import _mod16892 from "16892__.js";
-import _mod16893 from "16893__.js";
-import _mod16900 from "16900__.js";
+import _mod16881 from "16881__.js";
+import _mod16902 from "16902__.js";
 
-export default (arg0, arg1) => {
-  if ("string" === arg1) {
-    const toString = arg0.toString;
-    if (_mod16893(toString)) {
-      const tmp4 = _mod16900(toString, arg0);
-      if (!tmpResult(tmp4)) {
-        return tmp4;
-      }
-      tmpResult = _mod16892;
-    }
+let tmp = _mod16881.process && _mod16881.process.versions;
+if (!tmp) {
+  tmp = _mod16881.Deno && _mod16881.Deno.version;
+  const tmp2 = _mod16881.Deno && _mod16881.Deno.version;
+}
+let str = tmp;
+if (tmp) {
+  str = tmp.v8;
+}
+let tmp3;
+if (str) {
+  const parts = str.split(".");
+  if (parts[0] <= 0) {
+    let num3 = +parts[0] + parts[1];
+  } else {
+    num3 = 1;
   }
-  const valueOf = arg0.valueOf;
-  if (_mod16893(valueOf)) {
-    const tmp8 = _mod16900(valueOf, arg0);
-    if (!tmp5Result(tmp8)) {
-      return tmp8;
-    }
-    tmp5Result = _mod16892;
+  tmp3 = num3;
+  let tmp4 = parts;
+}
+let _module = !tmp3;
+if (!tmp3) {
+  _module = _mod16902;
+}
+if (_module) {
+  const match = _mod16902.match(/Edge\/(\d+)/);
+  let tmp8 = !match;
+  if (match) {
+    tmp8 = match[1] >= 74;
   }
-  if ("string" !== arg1) {
-    const toString2 = arg0.toString;
-    if (_mod16893(toString2)) {
-      const tmp10 = _mod16900(toString2, arg0);
-      if (!tmp5Result2(tmp10)) {
-        return tmp10;
-      }
-      tmp5Result2 = _mod16892;
-    }
-  }
-  throw new TypeError("Can't convert object to primitive value");
-};
+  _module = tmp8;
+  tmp4 = match;
+}
+if (_module) {
+  _module = _mod16902.match(/Chrome\/(\d+)/);
+  tmp4 = _module;
+}
+if (_module) {
+  tmp3 = +tmp4[1];
+}
+
+export default tmp3;

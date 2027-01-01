@@ -1,11 +1,7 @@
 // _runtime/metro/16673__.js
-import _mod16670 from "16670__.js";
+import _mod16672 from "16672__.js";
 
-export default (arg0, arg1) => {
-  const tmp = new _mod16670(arg0, arg1);
-  return new _mod16670(arg0, arg1).set.map((arr) => {
-    const mapped = arr.map((value) => value.value);
-    const str = mapped.join(" ");
-    return mapped.join(" ").trim().split(" ");
-  });
+export default (arr, arg1) => {
+  closure_0 = arg1;
+  return arr.sort((arg0, arg1) => _mod16672(arg0, arg1, closure_0));
 };

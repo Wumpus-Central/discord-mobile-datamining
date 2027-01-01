@@ -3,11 +3,11 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/conjure/home/images",
-  width: 640,
-  height: 360,
-  scales: [1],
-  hash: "5bc764754b2550fc4b93c5fb5c51008c",
-  name: "conjure-home-movie-night",
-  type: "svg",
+  httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images",
+  width: 24,
+  height: 24,
+  scales: [2, 3],
+  hash: "07694532fe5b5d77fc59f6774ff08cb4",
+  name: "WidgetsIcon",
+  type: "png",
 });

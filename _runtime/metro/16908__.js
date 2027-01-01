@@ -1,19 +1,17 @@
 // _runtime/metro/16908__.js
-import _mod16874 from "16874__.js";
-import _mod16895 from "16895__.js";
-import f2 from "../16909_f.js";
-import _mod16919 from "16919__.js";
-import _mod16920 from "16920__.js";
+import _mod16899 from "16899__.js";
+import _mod16907 from "16907__.js";
+import _mod16909 from "16909__.js";
+import _mod16910 from "16910__.js";
 
-let closure_2 = _mod16874([].concat);
-
-export default _mod16895("Reflect", "ownKeys") ||
-  function ownKeys(arg0) {
-    const fResult = f2.f(_mod16919(arg0));
-    const f = _mod16920.f;
-    let tmp2 = fResult;
-    if (f) {
-      tmp2 = closure_2(fResult, f(arg0));
-    }
-    return tmp2;
-  };
+export default _mod16899
+  ? (arg0) => typeof arg0 === "symbol"
+  : (arg0) => {
+      const tmp3 = _mod16909("Symbol");
+      let tmpResultResult = _mod16907(tmp3);
+      if (tmpResultResult) {
+        tmpResultResult = _mod16910(tmp3.prototype, Object(arg0));
+        const tmpResult = _mod16910;
+      }
+      return tmpResultResult;
+    };

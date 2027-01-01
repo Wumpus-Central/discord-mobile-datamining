@@ -3,11 +3,11 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/images/native/icons",
+  httpServerLocation: "/assets/modules/stage_channels/native/images",
   width: 24,
   height: 24,
   scales: [2, 3],
-  hash: "4782ad45462ec62f2912f2f8f1ed8388",
-  name: "ic_leave_24px",
+  hash: "7f514c360fe5a7d11a0a5e9470d8501a",
+  name: "ic_raised_hand",
   type: "png",
 });

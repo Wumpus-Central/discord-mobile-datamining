@@ -3,11 +3,11 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images",
-  width: 24,
-  height: 24,
+  httpServerLocation: "/assets/modules/media_channel/native/images",
+  width: 284,
+  height: 189,
   scales: [2, 3],
-  hash: "3707ecbdc52255079d75d7398451480d",
-  name: "RibbonIcon",
+  hash: "8c2bdea51e6ab077ef729f3b6fe02c7a",
+  name: "asset_blurred_media_post_preview",
   type: "png",
 });

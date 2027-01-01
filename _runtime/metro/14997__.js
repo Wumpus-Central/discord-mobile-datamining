@@ -3,11 +3,11 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/images/native/icons",
+  httpServerLocation: "/assets/modules/stage_channels/native/images",
   width: 24,
   height: 24,
   scales: [2, 3],
-  hash: "da62561340ac0cea2169f7776825bdc0",
-  name: "ic_channel_arrow_collapsed_24px",
+  hash: "0da055915e0ea2576a36bbbb9b75aee9",
+  name: "ic_stage_music",
   type: "png",
 });

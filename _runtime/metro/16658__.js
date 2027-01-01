@@ -1,8 +1,20 @@
 // _runtime/metro/16658__.js
-import _mod16641 from "16641__.js";
-
-export default (arg0, arg1, arg2) => {
-  const obj = new _mod16641(arg0, arg2);
-  const tmp = new _mod16641(arg1, arg2);
-  return obj.compare(tmp) || obj.compareBuild(tmp);
-};
+if (typeof process === "object") {
+  const _process3 = process;
+  if (process.env) {
+    const _process = process;
+    if (process.env.NODE_DEBUG) {
+      const _process2 = process;
+      if (obj.test(process.env.NODE_DEBUG)) {
+        let fn = () => {
+          items = ["SEMVER"];
+          HermesBuiltin.arraySpread(HermesBuiltin.copyRestArgs(), 1);
+          return console.error.apply(items);
+        };
+      }
+      module.exports = fn;
+      obj = /\bsemver\b/i;
+    }
+  }
+}
+fn = () => {};

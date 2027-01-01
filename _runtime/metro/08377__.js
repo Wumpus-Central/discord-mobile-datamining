@@ -1,17 +1,17 @@
 // _runtime/metro/08377__.js
 import _possibleConstructorReturnDefault from "00093__possibleConstructorReturn.js";
-import appendTransformPropsDefault from "../08284_appendTransformProps.js";
-import extractPropsDefault from "../08291_extractProps.js";
-import extractFontDefault from "../08298_extractFont.js";
-import _modDef8300 from "08300__.js";
-import pointDefault from "../08378_point.js";
+import appendTransformPropsDefault from "../08285_appendTransformProps.js";
+import extractPropsDefault from "../08292_extractProps.js";
+import extractFontDefault from "../08299_extractFont.js";
+import _modDef8301 from "08301__.js";
+import _modDef8380 from "08380__.js";
 import _classCallCheck from "00041__classCallCheck.js";
 import _createClass from "00042__createClass.js";
 import _getPrototypeOf from "../00095__getPrototypeOf.js";
 import _inherits from "../00098__inherits.js";
 import noop from "00019__.js";
 
-const TSpan = fn;
+const Text = fn;
 function _isNativeReflectConstruct() {
   try {
     const _Boolean = Boolean;
@@ -31,16 +31,17 @@ function _isNativeReflectConstruct() {
   } catch (err) {}
 }
 _possibleConstructorReturnDefault;
+_isNativeReflectConstruct = fn(8378);
 const jsx = fn(21).jsx;
-class TSpan {
+class Text {
   constructor() {
     self = this;
     items = [...arguments];
     closure_0 = undefined;
-    tmp = closure_3(this, TSpan);
+    tmp = closure_3(this, Text);
     items1 = [...items];
     tmp2 = hasOwnProperty;
-    obj = hasOwnProperty(TSpan);
+    obj = hasOwnProperty(Text);
     tmp3 = closure_4;
     if (metroImportDefault()) {
       tmp5 = globalThis;
@@ -52,51 +53,51 @@ class TSpan {
     tmp3Result = tmp3(self, constructResult);
     closure_0 = tmp3Result;
     tmp3Result.setNativeProps = (matrix) => {
-      matrix = matrix.matrix;
-      let tmp = !matrix;
-      if (!matrix) {
+      let tmp = matrix;
+      if (matrix) {
+        tmp = !matrix.matrix;
+      }
+      if (tmp) {
         tmp = appendTransformPropsDefault(matrix);
       }
       if (tmp) {
         matrix.matrix = tmp;
       }
-      const propsAndStylesResult = TSpan(8291).propsAndStyles(matrix);
-      const obj = TSpan(8291);
+      const propsAndStylesResult = Text(8292).propsAndStyles(matrix);
+      const obj = Text(8292);
       const merged = Object.assign(
         propsAndStylesResult,
-        TSpan(8292).pickNotNil(extractFontDefault(propsAndStylesResult, false)),
+        Text(8293).pickNotNil(extractFontDefault(propsAndStylesResult, true)),
       );
       if (closure_0.root) {
         const root = closure_0.root;
         root.setNativeProps(propsAndStylesResult);
       }
-      const obj2 = TSpan(8292);
+      const obj2 = Text(8293);
     };
     return tmp3Result;
   }
 }
-_inherits(TSpan, _modDef8300);
+_inherits(Text, _modDef8301);
 const entry = {
   key: "render",
   value: function render() {
-    const propsAndStylesResult = TSpan(8291).propsAndStyles(this.props);
+    const propsAndStylesResult = Text(8292).propsAndStyles(this.props);
     const obj2 = {};
-    const obj = TSpan(8291);
+    const obj = Text(8292);
     const merged = Object.assign(propsAndStylesResult);
     obj2.x = null;
     obj2.y = null;
     const tmp2Result = extractPropsDefault(obj2, this);
-    const merged1 = Object.assign(tmp2Result, extractFontDefault(propsAndStylesResult, false));
+    const merged1 = Object.assign(tmp2Result, extractFontDefault(propsAndStylesResult, true));
     tmp2Result.ref = this.refMethod;
     const obj3 = {};
     const merged2 = Object.assign(tmp2Result);
-    return jsx(pointDefault, {});
+    return jsx(_modDef8380, {});
   },
 };
 let items = [entry];
-const importDefaultResultResult = _createClass(TSpan, items);
-importDefaultResultResult.displayName = "TSpan";
-const extractFont = fn(8298);
-extractFont.setTSpan(importDefaultResultResult);
+const importDefaultResultResult = _createClass(Text, items);
+importDefaultResultResult.displayName = "Text";
 
 export default importDefaultResultResult;

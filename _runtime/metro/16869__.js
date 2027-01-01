@@ -1,28 +1,29 @@
 // _runtime/metro/16869__.js
-import _mod16870 from "16870__.js";
-import _mod16872 from "16872__.js";
-import text from "../16879_text.js";
-import _mod16890 from "16890__.js";
-import _mod16900 from "16900__.js";
-import _mod16902 from "16902__.js";
-import _mod16904 from "16904__.js";
-import _mod16905 from "16905__.js";
+const require = globalThis.__r;
 
-if (!_mod16870) {
-  getOwnPropertyDescriptor = function getOwnPropertyDescriptor(arg0, arg1) {
-    const tmp3 = _mod16872(arg0);
-    const tmp4 = text(arg1);
-    if (!_mod16902) {
-      if (_mod16890(tmp3, tmp4)) {
-        const tmpResult = _mod16904;
-        return tmpResult(!_mod16900(_mod16905.f, tmp3, tmp4), tmp3[tmp4]);
+const require = arg1;
+const dependencyMap = arg6;
+
+export function getSupportedNumberingSystems(locale) {
+  _require = locale;
+  const numberingSystemNames = require("numberingSystemNames").numberingSystemNames;
+  return numberingSystemNames.filter((item) =>
+    (function isSupportedNumberingSystem(item, arg1) {
+      let str = arg1;
+      if (undefined === arg1) {
+        str = "en";
       }
-    } else {
       try {
-        return getOwnPropertyDescriptor(tmp3, tmp4);
+        const concat = "".concat;
+        const combined = "".concat(str, "-u-nu-");
+        const memoizedNumberFormat = locale(closure_1_1[0]).createMemoizedNumberFormat(combined.concat(item));
+        if (memoizedNumberFormat.resolvedOptions().numberingSystem !== item) {
+          if ("123" === memoizedNumberFormat.format(123)) {
+            return false;
+          }
+        }
+        return true;
       } catch (err) {}
-    }
-  };
+    })(item, closure_0),
+  );
 }
-
-export const f = getOwnPropertyDescriptor;

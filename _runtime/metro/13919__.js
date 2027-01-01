@@ -3,11 +3,11 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/images/native/icons",
-  width: 16,
-  height: 16,
+  httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images",
+  width: 24,
+  height: 24,
   scales: [2, 3],
-  hash: "6b37e553071b3a1f760426253196e13f",
-  name: "ic_radio_circle_checked_green",
+  hash: "7a12457578ccd631e10642d2124014f3",
+  name: "ArrowLargeDownIcon",
   type: "png",
 });

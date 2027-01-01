@@ -7,7 +7,7 @@ export default registerAsset.registerAsset({
   width: 24,
   height: 24,
   scales: [2],
-  hash: "3e4f5122df26abfa6096cce24a272773",
-  name: "voice_bar_speaker_new",
+  hash: "8a55e707d10b75645d502c0d52325729",
+  name: "voice_bar_phone",
   type: "png",
 });

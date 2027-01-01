@@ -7,7 +7,7 @@ export default registerAsset.registerAsset({
   width: 24,
   height: 24,
   scales: [2, 3],
-  hash: "b7967e1c069a1d25ab22d1157c869621",
-  name: "MoreVerticalIcon",
+  hash: "e2f35893f933ba61ccefbd78592b084f",
+  name: "ExperimentalCheckpointIcon",
   type: "png",
 });

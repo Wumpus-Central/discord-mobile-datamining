@@ -1,8 +1,12 @@
 // _runtime/metro/16932__.js
-import _mod16910 from "16910__.js";
-import _mod16911 from "16911__.js";
+import _mod16930 from "16930__.js";
 
-export default Object.keys ||
-  function keys(arg0) {
-    return _mod16911(arg0, _mod16910);
-  };
+export default (arg0, arg1) => {
+  const tmp = _mod16930(arg0);
+  if (tmp < 0) {
+    let tmp3 = max(tmp + arg1, 0);
+  } else {
+    tmp3 = min(tmp, arg1);
+  }
+  return tmp3;
+};

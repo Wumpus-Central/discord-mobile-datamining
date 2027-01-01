@@ -1,6 +1,11 @@
 // _runtime/metro/16940__.js
-import _mod16941 from "16941__.js";
-import _mod16948 from "16948__.js";
+import _mod16888 from "16888__.js";
+import _mod16897 from "16897__.js";
+import all from "16907__.js";
 
-export const URL = _mod16941;
-export const URLSearchParams = _mod16948;
+let closure_0 = _mod16888(Function.toString);
+if (!all(_mod16897.inspectSource)) {
+  _mod16897.inspectSource = (arg0) => closure_0(arg0);
+}
+
+export default _mod16897.inspectSource;

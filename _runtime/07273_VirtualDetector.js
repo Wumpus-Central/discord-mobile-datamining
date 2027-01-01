@@ -82,9 +82,9 @@ export function VirtualDetector(children) {
             handlerTags,
             methods: tmp2.gesture.detectorCallbacks,
             viewRef: "isArray",
-            userSelect: "useDisplayNameStylesFont-native",
-            touchAction: "GAME_PROFILE_SET_PENDING_RETURN",
-            enableContextMenu: null,
+            userSelect: "HermesInternal",
+            touchAction: "defineProperty",
+            enableContextMenu: "setTimeout",
           };
           ({
             userSelect: obj.userSelect,

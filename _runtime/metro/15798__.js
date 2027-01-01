@@ -3,9 +3,11 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/../discord_common/js/shared/animations/app/premium_payment_guild",
-  scales: [1],
-  hash: "03818b03424f6506e0d5e2e1aaabc1a3",
-  name: "index",
-  type: "lottiejson",
+  httpServerLocation: "/assets/images/native/premium/guild_boosting/tier_icons/flower_star/light",
+  width: 24,
+  height: 24,
+  scales: [2, 3],
+  hash: "1b5f32142ab22998fa2540426f00d327",
+  name: "tier_0_24px",
+  type: "png",
 });
