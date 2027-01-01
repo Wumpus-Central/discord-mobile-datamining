@@ -892,8 +892,8 @@ function enqueueCommandInteraction(interactionLifecycleOptions) {
     };
     let nonce = interactionLifecycleOptions.nonce;
     if (nonce == null) {
-      nonce = onMessageSuccess(11024).createNonce();
-      let obj2 = onMessageSuccess(11024);
+      nonce = onMessageSuccess(11026).createNonce();
+      let obj2 = onMessageSuccess(11026);
     }
     message.nonce = nonce;
     message.attachments = attachments;
@@ -1340,7 +1340,7 @@ let closure_29 = async function _stageAttachments(arg0) {
             }
             const intl = closure_0(1114).intl;
             const obj2 = { maxSize: null };
-            const obj = closure_2(8866);
+            const obj = closure_2(8867);
             obj2.maxSize = closure_0(6743).sizeString(dependencyMap);
             obj.setFailed(
               closure_1_1,

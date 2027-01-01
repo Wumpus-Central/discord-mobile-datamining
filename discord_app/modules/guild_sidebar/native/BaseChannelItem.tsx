@@ -170,9 +170,9 @@ export default function BaseChannelItem(mode) {
     items1[3] = channelInfo;
     obj.children = items1;
     if (flag) {
-      let AnimatedPressableHighlight = hideIcon(13979);
+      let AnimatedPressableHighlight = hideIcon(13990);
     } else {
-      AnimatedPressableHighlight = mode(9363).AnimatedPressableHighlight;
+      AnimatedPressableHighlight = mode(9365).AnimatedPressableHighlight;
     }
     obj2 = {};
     const merged1 = Object.assign(merged);
@@ -187,8 +187,8 @@ export default function BaseChannelItem(mode) {
       ALL_MESSAGES = UnreadSetting.ALL_MESSAGES;
     }
     obj3.resolvedUnreadSetting = ALL_MESSAGES;
-    closure_8(hideIcon(13978), obj3);
-    const tmp9 = hideIcon(13978);
+    closure_8(hideIcon(13989), obj3);
+    const tmp9 = hideIcon(13989);
   }
 }
 export const ChannelModes = obj2;

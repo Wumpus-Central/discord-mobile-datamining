@@ -89,15 +89,15 @@ let closure_8 = async function _handleEnableSystemNotification() {
 };
 const AnalyticEvents = fn(1071).AnalyticEvents;
 let closure_5 = fn(6748).NotificationAuthorizationStatus;
-const NotificationPermissionConstants = fn(14018);
+const NotificationPermissionConstants = fn(14029);
 ({ EventActionType: closure_6, EventActionLocation: metroImportDefault } = NotificationPermissionConstants);
-const SettingBuilders = fn(12528);
+const SettingBuilders = fn(12539);
 const pressable = SettingBuilders.createPressable({
   useTitle() {
     const intl = util.intl;
     return intl.string(util.t.nl2Dqx);
   },
-  parent: fn(8658).MobileUserSettings.NOTIFICATIONS,
+  parent: fn(8659).MobileUserSettings.NOTIFICATIONS,
   onPress: function handleEnableSystemNotification() {
     const self = this;
     const apply = closure_8.apply;

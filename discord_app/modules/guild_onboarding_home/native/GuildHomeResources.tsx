@@ -5,8 +5,8 @@ import FastImageDefault from "../../../components_native/common/FastImage.tsx";
 import MessageActionCreatorsDefault from "../../../actions/MessageActionCreators.tsx";
 import GuildOnboardingHomeActionCreators from "../GuildOnboardingHomeActionCreators.tsx";
 import useResourceChannelsDefault from "../useResourceChannels.tsx";
-import _modDef19587 from "../../../../discord_assets/assets/images/native/guild_onboarding_home/server_guide_empty-2x.png.js";
-import _modDef19588 from "../../../../discord_assets/assets/images/native/guild_onboarding_home/server_guide_empty-3x.png.js";
+import _modDef19601 from "../../../../discord_assets/assets/images/native/guild_onboarding_home/server_guide_empty-2x.png.js";
+import _modDef19602 from "../../../../discord_assets/assets/images/native/guild_onboarding_home/server_guide_empty-3x.png.js";
 import noop from "../../../../_runtime/metro/00019__.js";
 import ChannelStore from "../../../stores/ChannelStore.tsx";
 import GuildChannelStore from "../../../stores/GuildChannelStore.tsx";
@@ -31,10 +31,10 @@ function ResourceChannelRow(channelId) {
   const stateFromStores2 = channelId(504).useStateFromStores(items2, () => MessageStore.getMessages(channelId));
   const firstResult = stateFromStores2.first();
   const obj3 = channelId(504);
-  const forumPostMediaProperties = channelId(9199).useForumPostMediaProperties(firstResult, false);
-  const obj5 = channelId(9199);
+  const forumPostMediaProperties = channelId(9200).useForumPostMediaProperties(firstResult, false);
+  const obj5 = channelId(9200);
   let length;
-  const firstMediaIsEmbed = channelId(9199).useFirstMediaIsEmbed(firstResult, false);
+  const firstMediaIsEmbed = channelId(9200).useFirstMediaIsEmbed(firstResult, false);
   if (forumPostMediaProperties != null) {
     length = forumPostMediaProperties.length;
   }
@@ -42,9 +42,9 @@ function ResourceChannelRow(channelId) {
   if (length > 0) {
     first = forumPostMediaProperties[0];
   }
-  const obj6 = channelId(9199);
-  let flag = channelId(13144).useSharedMediaProps({ channel: stateFromStores, media: first }).shouldObscure;
-  const tmp11 = stateFromStores(19589)(firstResult);
+  const obj6 = channelId(9200);
+  let flag = channelId(13155).useSharedMediaProps({ channel: stateFromStores, media: first }).shouldObscure;
+  const tmp11 = stateFromStores(19603)(firstResult);
   const tmp12 =
     null != stateFromStores &&
     null == stateFromStores2.first() &&
@@ -146,15 +146,15 @@ function ResourceChannelRow(channelId) {
               if (flag == null) {
                 flag = false;
               }
-              obj19.embedLeftBorderColor = tmp2(9199).getEmbedColor(firstResult, flag);
+              obj19.embedLeftBorderColor = tmp2(9200).getEmbedColor(firstResult, flag);
               let id;
               if (firstResult != null) {
                 id = firstResult.id;
               }
               obj19.firstMessageId = id;
               obj19.containerStyle = tmp.thumbnail;
-              tmp19Result6 = closure_11(tmp2(13144).ForumPostMediaThumbnail, obj19);
-              const tmp2Result2 = tmp2(9199);
+              tmp19Result6 = closure_11(tmp2(13155).ForumPostMediaThumbnail, obj19);
+              const tmp2Result2 = tmp2(9200);
             }
           }
         }
@@ -171,11 +171,11 @@ const Constants = fn(1071);
 ({ Permissions: closure_9, Routes: closure_10 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12 } = jsxProd);
-let obj = { 1: null, 2: { uri: _modDef19587 }, 3: null };
-let obj2 = { uri: _modDef19587 };
-obj[2] = { uri: _modDef19587 };
-let obj3 = { uri: _modDef19587 };
-obj[3] = { uri: _modDef19588 };
+let obj = { 1: null, 2: { uri: _modDef19601 }, 3: null };
+let obj2 = { uri: _modDef19601 };
+obj[2] = { uri: _modDef19601 };
+let obj3 = { uri: _modDef19601 };
+obj[3] = { uri: _modDef19602 };
 const createStyles = fn(5398);
 let obj6 = {
   container: { paddingHorizontal: 12, display: "flex", flexDirection: "column", alignItems: "center" },
@@ -187,7 +187,7 @@ let obj6 = {
   emptyStateImage: null,
   icon: null,
 };
-let obj4 = { uri: _modDef19588 };
+let obj4 = { uri: _modDef19602 };
 obj6.channelContainer = {
   backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW,
   marginBottom: 8,

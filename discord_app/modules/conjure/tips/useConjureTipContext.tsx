@@ -16,7 +16,7 @@ import ConjureSettingsStore from "../settings/ConjureSettingsStore.tsx";
 
 const require = globalThis.__r;
 
-const useConjureRemixSettingsRequestDefault = tmp(19759);
+const useConjureRemixSettingsRequestDefault = tmp(19761);
 require = fn;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/tips/useConjureTipContext.tsx");
@@ -38,8 +38,8 @@ export default function useConjureTipContext(projectId, arr, draftHasText, onAsk
   const atResult = arr.at(-1);
   let entryActivityAtResult = null;
   if (null != atResult) {
-    entryActivityAtResult = tmp5(19758).entryActivityAt(atResult);
-    const tmp5Result = tmp5(19758);
+    entryActivityAtResult = tmp5(19760).entryActivityAt(atResult);
+    const tmp5Result = tmp5(19760);
   }
   let obj = require("initialize");
   const conjureChatVisitOpenedAt = require("conjurePublishEvalVisit").useConjureChatVisitOpenedAt(projectId);
@@ -179,7 +179,7 @@ export default function useConjureTipContext(projectId, arr, draftHasText, onAsk
     if (!tmp5Result27.hasOpenAsk(newestSettledTurnResult)) {
       tmp23 = newestSettledTurnResult;
     }
-    tmp5Result27 = tmp5(19758);
+    tmp5Result27 = tmp5(19760);
   }
   let tmp24 = null;
   if (null != newestSettledTurnResult) {
@@ -190,7 +190,7 @@ export default function useConjureTipContext(projectId, arr, draftHasText, onAsk
         tmp24 = newestSettledTurnResult;
       }
     }
-    tmp5Result28 = tmp5(19758);
+    tmp5Result28 = tmp5(19760);
   }
   let type;
   if (atResult != null) {
@@ -240,8 +240,8 @@ export default function useConjureTipContext(projectId, arr, draftHasText, onAsk
   if (!hasRunningTurnResult) {
     let hasOpenAskResult = null != newestSettledTurnResult;
     if (hasOpenAskResult) {
-      hasOpenAskResult = tmp5(19758).hasOpenAsk(newestSettledTurnResult);
-      const tmp5Result32 = tmp5(19758);
+      hasOpenAskResult = tmp5(19760).hasOpenAsk(newestSettledTurnResult);
+      const tmp5Result32 = tmp5(19760);
     }
     hasRunningTurnResult = hasOpenAskResult;
   }

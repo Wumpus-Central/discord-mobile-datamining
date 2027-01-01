@@ -43,7 +43,7 @@ export function BugReporterNotification(notification) {
   let obj4 = { text: null };
   let intl = notification(1114).intl;
   obj4.text = intl.string(notification(1114).t["hCx3j/"]);
-  obj3.children = jsx(notification(11612).SystemMessageText, { text: null });
+  obj3.children = jsx(notification(11623).SystemMessageText, { text: null });
   obj3.rightAccessory = <View style={tmp.rightAccessoryContainer}>{null}</View>;
   obj3.onPress = function onPress() {
     if (!BugReportStore.getField("isReportOpen")) {
@@ -58,7 +58,7 @@ export function BugReporterNotification(notification) {
       InAppNotificationActionCreatorsDefault.clearNotification();
       BugReportStore.setState({ isReportOpen: true });
       ({ imageUri: obj7.screenshotUri, image: obj7.screenshot } = notification);
-      ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(11661, dependencyMap.paths), {
+      ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(11672, dependencyMap.paths), {
         screenshotUri: null,
         screenshot: null,
       });
@@ -66,10 +66,10 @@ export function BugReporterNotification(notification) {
     }
   };
   obj3.onSettingsPress = function onSettingsPress() {
-    notification(8441).openUserSettings({ screen: constants.OVERVIEW });
+    notification(8442).openUserSettings({ screen: constants.OVERVIEW });
   };
   obj3.notification = notification;
-  return jsx(notification(11648).NotificationPressable, {
+  return jsx(notification(11659).NotificationPressable, {
     header: memo,
     children: null,
     rightAccessory: null,

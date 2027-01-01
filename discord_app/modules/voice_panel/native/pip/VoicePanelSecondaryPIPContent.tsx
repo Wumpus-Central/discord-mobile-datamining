@@ -9,10 +9,10 @@ import ChannelStore from "../../../../stores/ChannelStore.tsx";
 const require = globalThis.__r;
 
 const _modDef1662 = tmp(1662);
-const isVoiceEmbeddedActivityDefault = tmp(11255);
-const FrameRenderTargetDefault = tmp(13057);
-const EmbeddedActivityViewDefault = tmp(14903);
-const getActivityContainerPIPStylesSpecDefault = tmp(20495);
+const isVoiceEmbeddedActivityDefault = tmp(11257);
+const FrameRenderTargetDefault = tmp(13068);
+const EmbeddedActivityViewDefault = tmp(14916);
+const getActivityContainerPIPStylesSpecDefault = tmp(20501);
 const require = fn;
 const ActivityPanelModes = fn(5582).ActivityPanelModes;
 const FramesConstants = fn(5580);
@@ -21,13 +21,10 @@ const FramesConstants = fn(5580);
   FrameLayoutModes: closure_9,
   getPipOrientationLockStateForFrame: closure_10,
 } = FramesConstants);
-const ActivityLayoutMode = fn(11219).ActivityLayoutMode;
+const ActivityLayoutMode = fn(11221).ActivityLayoutMode;
 const jsx = fn(21).jsx;
 const createStyles = fn(5398);
-let closure_13 = createStyles.createStyles({
-  activityContainer: { flex: 1 },
-  wrapper: { position: "absolute", left: "50%", top: "50%" },
-});
+let closure_13 = createStyles.createStyles({ wrapper: { position: "absolute", left: "50%", top: "50%" } });
 let closure_14 = {
   code: "(function VoicePanelSecondaryPIPContentTsx1(){let[workletPipStateScale,workletPipStateWidth,workletPipStateHeight,roundToNearestPixel]=this.__closure;const scale=workletPipStateScale.get();const width=workletPipStateWidth*scale;const height=workletPipStateHeight*scale;return{width:width,height:height,marginLeft:roundToNearestPixel(width/2)*-1,marginTop:roundToNearestPixel(height/2)*-1};})",
 };
@@ -40,8 +37,8 @@ let result = size.fileFinishedImporting("modules/voice_panel/native/pip/VoicePan
 export default function VoicePanelSecondaryPIPContent() {
   let obj = dependencyMap;
   const pIPState = require("VoicePanelPIPStateContext").usePIPState();
-  const tmp4 = closure_13();
   let obj2 = require("VoicePanelPIPStateContext");
+  const tmp4 = closure_13();
   items = [c4];
   const stateFromStoresObject = require("initialize").useStateFromStoresObject(items, () => {
     const connectedActivityLocation = pipOrientationLockState.getConnectedActivityLocation();
@@ -194,9 +191,7 @@ export default function VoicePanelSecondaryPIPContent() {
   const obj7 = { style: null, pointerEvents: "none", children: null };
   const items7 = [tmp4.wrapper, animatedStyle];
   obj7.style = items7;
-  let obj8 = { style: null, children: null };
-  const items8 = [tmp4.activityContainer, animatedStyle1];
-  obj8.style = items8;
+  let obj8 = { style: animatedStyle1, children: null };
   if (!tmp16) {
     const obj9 = { channel: stateFromStores, layoutMode: ActivityLayoutMode.PIP };
     let tmp27Result = jsx(EmbeddedActivityViewDefault, {

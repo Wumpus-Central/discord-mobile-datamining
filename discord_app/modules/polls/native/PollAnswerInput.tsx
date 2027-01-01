@@ -94,8 +94,8 @@ function ImageInput(openImageInputActionSheet) {
 }
 get_ActivityIndicator = fn(17);
 ({ Keyboard: hasOwnProperty, TouchableOpacity: closure_6, View: metroImportDefault } = get_ActivityIndicator);
-const DraftType = fn(8449).DraftType;
-const PollsConstants = fn(8631);
+const DraftType = fn(8450).DraftType;
+const PollsConstants = fn(8632);
 ({ MAX_POLL_ANSWER_LENGTH: closure_10, POLL_CREATION_IMAGE_INPUT_ACTION_SHEET_KEY: closure_11 } = PollsConstants);
 const EmojiIntention = fn(1395).EmojiIntention;
 const jsxProd = fn(21);
@@ -180,7 +180,7 @@ export default function PollAnswerInput(answer) {
       image: answer.image,
       openExpressionPicker,
       openImageInputActionSheet() {
-        ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(13867, dependencyMap.paths), closure_2_11, {
+        ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(13878, dependencyMap.paths), closure_2_11, {
           channelId,
           index,
           answer,
@@ -208,14 +208,14 @@ export default function PollAnswerInput(answer) {
     submitBehavior: "submit",
     style: null,
     selectionColor: "unicodeVersion",
-    textContentType: "isArray",
-    accessibilityLabel: "unicodeVersion",
-    accessibilityHint: "next",
-    maxLength: "AnalyticEvents",
-    returnKeyType: "LengthDelimited",
-    required: "t",
-    autoCorrect: "unicodeVersion",
-    "aria-invalid": "JSON",
+    textContentType: false,
+    accessibilityLabel: false,
+    accessibilityHint: false,
+    maxLength: false,
+    returnKeyType: false,
+    required: false,
+    autoCorrect: false,
+    "aria-invalid": false,
   };
   const intl = tmp8(tmp9[11]).intl;
   obj5.placeholder = intl.string(answer(channelId[11]).t.NNHVlv);

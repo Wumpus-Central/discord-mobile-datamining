@@ -1,9 +1,9 @@
 // discord_app/design/components/mana-assets/native/generated/ShopIllocon.native.tsx
 import FastImageDefault from "../../../../../components_native/common/FastImage.tsx";
 import assetHelpers from "../assetHelpers.native.tsx";
-import _modDef20382 from "../../../../../../discord_assets/assets/mana/asset-library/generated/ShopIllocon-1x.png.js";
-import _modDef20383 from "../../../../../../discord_assets/assets/mana/asset-library/generated/ShopIllocon-2x.png.js";
-import _modDef20384 from "../../../../../../discord_assets/assets/mana/asset-library/generated/ShopIllocon-3x.png.js";
+import _modDef20388 from "../../../../../../discord_assets/assets/mana/asset-library/generated/ShopIllocon-1x.png.js";
+import _modDef20389 from "../../../../../../discord_assets/assets/mana/asset-library/generated/ShopIllocon-2x.png.js";
+import _modDef20390 from "../../../../../../discord_assets/assets/mana/asset-library/generated/ShopIllocon-3x.png.js";
 import noop from "../../../../../../_runtime/metro/00019__.js";
 
 require = fn;
@@ -33,11 +33,11 @@ class ShopIllocon {
   }
 }
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef20382 }, 3: null };
-const obj2 = { uri: _modDef20382 };
-obj[2] = { uri: _modDef20383 };
-const obj3 = { uri: _modDef20383 };
-obj[3] = { uri: _modDef20384 };
+let obj = { 1: null, 2: { uri: _modDef20388 }, 3: null };
+const obj2 = { uri: _modDef20388 };
+obj[2] = { uri: _modDef20389 };
+const obj3 = { uri: _modDef20389 };
+obj[3] = { uri: _modDef20390 };
 ShopIllocon.asset = { kind: "illocon", width: 64, height: 64 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/ShopIllocon.native.tsx");

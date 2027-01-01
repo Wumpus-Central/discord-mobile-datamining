@@ -3,7 +3,7 @@ import nativeDefault from "../../../../../discord_common/js/packages/tokens/nati
 import _modDef1662 from "../../../../../_runtime/metro/01662__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
-const VoicePanelDockConstants = fn(12274);
+const VoicePanelDockConstants = fn(12285);
 ({ DOCK_DRAG_HANDLE_TOP, DOCK_DRAG_HANDLE_WIDTH } = VoicePanelDockConstants);
 const jsx = fn(21).jsx;
 const createStyles = fn(5398);

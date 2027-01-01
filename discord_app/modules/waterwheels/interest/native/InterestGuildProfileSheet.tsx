@@ -61,11 +61,11 @@ export default function InterestGuildProfileSheet(guildId) {
   let obj = guildId(5917);
   const token = guildId(5917).useToken(nativeDefault.colors.BACKGROUND_BASE_LOW);
   let obj2 = guildId(5917);
-  const bottomSheetRef1 = guildId(8909).useBottomSheetRef();
+  const bottomSheetRef1 = guildId(8910).useBottomSheetRef();
   const bottomSheetRef = bottomSheetRef1.bottomSheetRef;
   const bottomSheetClose = bottomSheetRef1.bottomSheetClose;
   const bottom = useSafeAreaInsetsDefault().bottom;
-  const obj3 = guildId(8909);
+  const obj3 = guildId(8910);
   [tmp7, c9] = noop.useState(0);
   const tmp6 = _slicedToArray(noop.useState(0), 2);
   [tmp9, c10] = noop.useState(0);
@@ -81,7 +81,7 @@ export default function InterestGuildProfileSheet(guildId) {
   }
   obj6.footerHeight = sum;
   obj6.safeAreaBottom = bottom;
-  interestGuildProfileSheetLayout = guildId(15921).getInterestGuildProfileSheetLayout(obj6);
+  interestGuildProfileSheetLayout = guildId(15935).getInterestGuildProfileSheetLayout(obj6);
   closure_12 = c9(bottom, interestGuildProfileSheetLayout.reservedBottom);
   onLayout = noop.useCallback((nativeEvent) => {
     _undefined(nativeEvent.nativeEvent.layout.height);

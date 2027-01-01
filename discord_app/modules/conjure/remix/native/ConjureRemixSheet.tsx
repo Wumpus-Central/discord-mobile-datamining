@@ -151,15 +151,16 @@ export default function ConjureRemixSheet(project) {
   c19 = undefined;
   let sharedValue;
   let memo;
+  closure_22 = undefined;
   let onClose;
-  closure_23 = undefined;
+  closure_24 = undefined;
   let phase;
-  c25 = undefined;
+  c26 = undefined;
   let memo1;
-  closure_27 = undefined;
+  closure_28 = undefined;
   let callback4;
   let callback5;
-  closure_30 = undefined;
+  closure_31 = undefined;
   let tmp2 = closeParentSheet;
   const tmp3 = require("useConjureRemixDestination")(project, currentGuildId, "ConjureRemixSheet");
   ({ destination, destinationGuild, setDestination } = tmp3);
@@ -291,8 +292,15 @@ export default function ConjureRemixSheet(project) {
     const tmp32Result = c12(num4);
     const items7 = [project, shareTicket];
     memo = obj.useMemo(() => ConjureRemix.createConjureRemix(closure_0, undefined, shareTicket), items7);
+    closure_22 = obj.useRef(true);
+    const effect3 = obj.useEffect(() => {
+      closure_22.current = true;
+      return () => {
+        closure_1_22.current = false;
+      };
+    }, []);
     const items8 = [memo];
-    const effect3 = obj.useEffect(() => () => memo.dismiss(), items8);
+    const effect4 = obj.useEffect(() => () => memo.dismiss(), items8);
     onClose = obj.useCallback(() => {
       _undefined(closeParentSheet[21]).hideActionSheet(str2);
     }, []);
@@ -311,15 +319,15 @@ export default function ConjureRemixSheet(project) {
       }
     }, items9);
     let obj3 = { remix: memo, onComplete: callback1 };
-    const tmp38 = tmp(tmp2[23])(obj3);
-    closure_23 = tmp38;
-    phase = tmp38.phase;
-    let tmp39 = 0 === tmp(tmp2[24])();
-    if (tmp39) {
-      tmp39 = "running" !== phase.kind;
+    const tmp39 = tmp(tmp2[23])(obj3);
+    closure_24 = tmp39;
+    phase = tmp39.phase;
+    let tmp40 = 0 === tmp(tmp2[24])();
+    if (tmp40) {
+      tmp40 = "running" !== phase.kind;
     }
-    if (tmp39) {
-      tmp39 = !tmp9;
+    if (tmp40) {
+      tmp40 = !tmp9;
     }
     let isValidCopyNameResult = tmp5;
     if (tmp5) {
@@ -327,25 +335,25 @@ export default function ConjureRemixSheet(project) {
       const tmp12Result5 = tmp12(tmp2[20]);
     }
     if (isValidCopyNameResult) {
-      isValidCopyNameResult = !tmp39;
+      isValidCopyNameResult = !tmp40;
     }
-    c25 = isValidCopyNameResult;
+    c26 = isValidCopyNameResult;
     if (tmp18 == null) {
       let stringResult = null;
-      if (tmp39) {
+      if (tmp40) {
         const intl2 = tmp12(tmp2[14]).intl;
         stringResult = intl2.string(tmp(tmp2[15])["lh+h/p"]);
       }
     }
     const items10 = [project.name];
     memo1 = obj.useMemo(() => conjureCopyPlan.conjureCopyChangesMaxLength(closure_0.name), items10);
-    let tmp43 = null;
+    let tmp44 = null;
     if (null != destination) {
       let CONJURE_TARGET_USER = id;
       if (id == null) {
         CONJURE_TARGET_USER = tmp12(tmp2[26]).CONJURE_TARGET_USER;
       }
-      tmp43 = CONJURE_TARGET_USER;
+      tmp44 = CONJURE_TARGET_USER;
     }
     const items11 = [setDestination];
     const items12 = [memo1];
@@ -356,12 +364,12 @@ export default function ConjureRemixSheet(project) {
       }
       return setDestination(CONJURE_REMIX_LIBRARY);
     }, items11);
-    let tmp46 = null != destinationGuild;
+    let tmp47 = null != destinationGuild;
     const callback3 = obj.useCallback((arr) => closure_14(arr.slice(0, memo1)), items12);
-    if (tmp46) {
-      tmp46 = permissions.length > 0;
+    if (tmp47) {
+      tmp47 = permissions.length > 0;
     }
-    closure_27 = tmp46;
+    closure_28 = tmp47;
     if ("permissions" !== tmp22) {
       let str10 = tmp22;
     } else {
@@ -411,18 +419,18 @@ export default function ConjureRemixSheet(project) {
                 closure_2 = tmp5;
                 closure_1 = tmp2;
                 closure_129_0 = undefined;
-                if (closure_1_25) {
+                if (closure_1_26) {
                   closure_1_15(null);
                   const obj4 = { source, serverId, name, changes: null, autoUpdates: null };
                   str2 = "";
-                  if ("copy" !== tmp34) {
+                  if ("copy" !== tmp40) {
                     str2 = first1;
                   }
                   obj4.changes = str2;
-                  obj4.autoUpdates = "copy" === tmp34;
+                  obj4.autoUpdates = "copy" === tmp40;
                   c3 = 1;
                   c4 = 1;
-                  const obj5 = { value: closure_1_23.start(obj4), done: false };
+                  const obj5 = { value: closure_1_24.start(obj4), done: false };
                   return obj5;
                 } else {
                   c4 = 3;
@@ -438,26 +446,34 @@ export default function ConjureRemixSheet(project) {
                 ok = closure_129_0.ok;
               }
               if (false === ok) {
-                closure_1_15(closure_129_0.message);
-                let tmp10 = null;
-                if (closure_129_0.kept) {
-                  const obj = { serverId, name };
-                  tmp10 = obj;
+                if (ref.current) {
+                  closure_1_15(closure_129_0.message);
+                  let tmp16 = null;
+                  if (closure_129_0.kept) {
+                    const obj6 = { serverId, name };
+                    tmp16 = obj6;
+                  }
+                  closure_1_8(tmp16);
+                } else {
+                  const obj7 = { text: closure_129_0.message, variant: "critical" };
+                  source(closeParentSheet[28]).showConjureCopyToast(obj7);
+                  c4 = 3;
+                  const obj8 = { value: undefined, done: true };
+                  return obj8;
                 }
-                closure_1_8(tmp10);
               }
             }
             c4 = 3;
-            const obj6 = { value, done: true };
-            return obj6;
-          } catch (tmp20) {
+            const obj9 = { value, done: true };
+            return obj9;
+          } catch (tmp29) {
             c4 = tmp;
-            throw tmp20;
+            throw tmp29;
           }
         }
       })();
     });
-    const items14 = [isValidCopyNameResult, tmp38, project, id, str2, first1];
+    const items14 = [isValidCopyNameResult, tmp39, project, id, str2, first1];
     callback5 = obj.useCallback(function () {
       const self = this;
       const apply = closure_0.apply;
@@ -468,11 +484,11 @@ export default function ConjureRemixSheet(project) {
       }
       return applyArgumentsResult;
     }, items14);
-    const items15 = [isValidCopyNameResult, callback4, callback5, loading, tmp46];
-    closure_30 = obj.useCallback((arg0) => {
-      if (c25) {
+    const items15 = [isValidCopyNameResult, callback4, callback5, loading, tmp47];
+    closure_31 = obj.useCallback((arg0) => {
+      if (c26) {
         if (!loading) {
-          if (closure_27) {
+          if (closure_28) {
             _undefined3(arg0);
             callback4("permissions", "forward");
           } else {
@@ -487,13 +503,13 @@ export default function ConjureRemixSheet(project) {
       let obj5 = { style: tmp32Result.progressScreen, children: null };
       let obj6 = { project, title: null, subtitle: null, steps: null };
       ({ title: obj53.title, subtitle: obj53.subtitle, steps: obj53.steps } = phase);
-      obj5.children = closure_8(tmp(tmp2[29]), obj6);
+      obj5.children = closure_8(tmp(tmp2[30]), obj6);
       obj4.children = closure_8(closure_6, obj5);
-      return closure_8(tmp12(tmp2[28]).ActionSheet, obj4);
+      return closure_8(tmp12(tmp2[29]).ActionSheet, obj4);
     } else if ("failed" === phase.kind) {
-      const obj7 = { startExpanded: true, footer: null, children: null };
-      const obj8 = { style: tmp32Result.footer, ref, onLayout, children: null };
-      const obj9 = { bottom: true, style: tmp32Result.footerBody, children: null };
+      let obj7 = { startExpanded: true, footer: null, children: null };
+      let obj8 = { style: tmp32Result.footer, ref, onLayout, children: null };
+      let obj9 = { bottom: true, style: tmp32Result.footerBody, children: null };
       const obj10 = { variant: "primary", size: "md", text: null, onPress: null };
       const intl13 = tmp12(tmp2[14]).intl;
       obj10.text = intl13.string(tmp(tmp2[15])["3PvN9Y"]);
@@ -501,21 +517,21 @@ export default function ConjureRemixSheet(project) {
         callback();
         _undefined(phase.projectId, phase.guildId);
       };
-      const items16 = [closure_8(tmp12(tmp2[31]).Button, obj10)];
+      const items16 = [closure_8(tmp12(tmp2[32]).Button, obj10)];
       const obj11 = { variant: "secondary", size: "md", text: null, onPress: null };
       const intl14 = tmp12(tmp2[14]).intl;
       obj11.text = intl14.string(tmp12(tmp2[14]).t.cpT0Cq);
       obj11.onPress = onClose;
-      items16[1] = closure_8(tmp12(tmp2[31]).Button, obj11);
+      items16[1] = closure_8(tmp12(tmp2[32]).Button, obj11);
       obj9.children = items16;
-      obj8.children = closure_9(tmp12(tmp2[30]).SafeAreaPaddingView, obj9);
+      obj8.children = closure_9(tmp12(tmp2[31]).SafeAreaPaddingView, obj9);
       obj7.footer = closure_8(closure_6, obj8);
       const obj12 = { style: tmp32Result.progressScreen, children: null };
       const obj13 = { project, title: null, subtitle: null, steps: null, error: null };
       ({ title: obj50.title, subtitle: obj50.subtitle, steps: obj50.steps, error: obj50.error } = phase);
-      obj12.children = closure_8(tmp(tmp2[29]), obj13);
+      obj12.children = closure_8(tmp(tmp2[30]), obj13);
       obj7.children = closure_8(closure_6, obj12);
-      return closure_8(tmp12(tmp2[28]).ActionSheet, obj7);
+      return closure_8(tmp12(tmp2[29]).ActionSheet, obj7);
     } else {
       const intl15 = tmp12(tmp2[14]).intl;
       const intl16 = tmp12(tmp2[14]).intl;
@@ -524,24 +540,24 @@ export default function ConjureRemixSheet(project) {
       const stringResult3 = intl17.string(tmp(tmp2[15])["ttKjC/"]);
       const obj14 = { style: tmp32Result.appIdentity, children: null };
       const obj15 = { project, size: "card" };
-      const items17 = [closure_8(tmp(tmp2[32]), obj15)];
+      const items17 = [closure_8(tmp(tmp2[33]), obj15)];
       const obj16 = { style: tmp32Result.appIdentityText, children: null };
       const obj17 = { variant: "body-md/semibold", color: "text-strong", children: project.name };
-      const items18 = [closure_8(tmp12(tmp2[33]).Text, obj17)];
-      let tmp73Result = null;
+      const items18 = [closure_8(tmp12(tmp2[34]).Text, obj17)];
+      let tmp74Result = null;
       if (null != owner) {
         const obj18 = { creator: owner, guildId: currentGuildId, surface: null, onClose: null, showDivider: false };
-        const tmpResult = tmp(tmp2[34]);
-        obj18.surface = tmp12(tmp2[35]).getConjureContextualComposerSurfaceForProject(project, currentGuildId);
+        const tmpResult = tmp(tmp2[35]);
+        obj18.surface = tmp12(tmp2[36]).getConjureContextualComposerSurfaceForProject(project, currentGuildId);
         obj18.onClose = onClose;
-        tmp73Result = tmp73(tmpResult, obj18);
-        const tmp12Result6 = tmp12(tmp2[35]);
+        tmp74Result = tmp74(tmpResult, obj18);
+        const tmp12Result6 = tmp12(tmp2[36]);
       }
-      items18[1] = tmp73Result;
+      items18[1] = tmp74Result;
       obj16.children = items18;
       items17[1] = closure_9(closure_6, obj16);
       obj14.children = items17;
-      const tmp71Result = closure_9(closure_6, obj14);
+      const tmp72Result = closure_9(closure_6, obj14);
       const obj19 = {
         startExpanded: true,
         keyboardShouldPersistTaps: "handled",
@@ -551,14 +567,14 @@ export default function ConjureRemixSheet(project) {
       };
       const obj20 = { style: tmp32Result.footer, ref, onLayout, children: null };
       const obj21 = { bottom: true, style: tmp32Result.footerBody, children: null };
-      let tmp73Result3 = null;
+      let tmp74Result3 = null;
       if (null != tmp18) {
         const obj22 = { accessibilityRole: "alert", children: null };
         const obj23 = { variant: "body-xs/normal", color: "text-feedback-critical", children: tmp18 };
-        obj22.children = tmp73(tmp12(tmp2[33]).Text, obj23);
-        tmp73Result3 = tmp73(tmp72, obj22);
+        obj22.children = tmp74(tmp12(tmp2[34]).Text, obj23);
+        tmp74Result3 = tmp74(tmp73, obj22);
       }
-      const items19 = [tmp73Result3];
+      const items19 = [tmp74Result3];
       class ConjureRemixSheetTsx1 {
         constructor() {
           obj = { opacity: 1 - Math.abs(closure_0.get()) / closure_1, transform: null };
@@ -569,18 +585,18 @@ export default function ConjureRemixSheet(project) {
           return obj;
         }
       }
-      if (tmp56) {
+      if (tmp57) {
         const obj24 = { variant: "primary", size: "md", text: stringResult3, disabled: null, onPress: null };
-        let tmp59 = !isValidCopyNameResult;
+        let tmp60 = !isValidCopyNameResult;
         if (isValidCopyNameResult) {
-          tmp59 = loading;
+          tmp60 = loading;
         }
         const obj25 = { children: null };
-        obj24.disabled = tmp59;
+        obj24.disabled = tmp60;
         obj24.onPress = function onPress() {
-          return closure_30("copy");
+          return closure_31("copy");
         };
-        const items20 = [tmp73(tmp12(tmp2[31]).Button, obj24)];
+        const items20 = [tmp74(tmp12(tmp2[32]).Button, obj24)];
         const obj26 = { variant: "secondary", size: "md", text: null, disabled: null, onPress: null };
         const intl5 = tmp12(tmp2[14]).intl;
         obj26.text = intl5.string(tmp(tmp2[15]).k163Pt);
@@ -588,42 +604,42 @@ export default function ConjureRemixSheet(project) {
         obj26.onPress = function onPress() {
           return callback4("customize", "forward");
         };
-        items20[1] = tmp73(tmp12(tmp2[31]).Button, obj26);
+        items20[1] = tmp74(tmp12(tmp2[32]).Button, obj26);
         obj25.children = items20;
         let obj31 = obj25;
       } else if ("customize" === str10) {
         const obj27 = { variant: "primary", size: "md", text: stringResult3, disabled: null, onPress: null };
-        let tmp58 = !isValidCopyNameResult;
+        let tmp59 = !isValidCopyNameResult;
         if (isValidCopyNameResult) {
-          tmp58 = loading;
+          tmp59 = loading;
         }
         const obj28 = { children: null };
-        obj27.disabled = tmp58;
+        obj27.disabled = tmp59;
         obj27.onPress = function onPress() {
-          return closure_30("remix");
+          return closure_31("remix");
         };
-        const items21 = [tmp73(tmp12(tmp2[31]).Button, obj27)];
+        const items21 = [tmp74(tmp12(tmp2[32]).Button, obj27)];
         const obj29 = { variant: "secondary", size: "md", text: null, onPress: null };
         const intl4 = tmp12(tmp2[14]).intl;
         obj29.text = intl4.string(tmp12(tmp2[14]).t["13/7kX"]);
         obj29.onPress = function onPress() {
           return callback4("overview", "back");
         };
-        items21[1] = tmp73(tmp12(tmp2[31]).Button, obj29);
+        items21[1] = tmp74(tmp12(tmp2[32]).Button, obj29);
         obj28.children = items21;
         obj31 = obj28;
       } else {
         const obj30 = { variant: "primary", size: "md", text: stringResult3, disabled: null, onPress: null };
-        let tmp57 = !isValidCopyNameResult;
+        let tmp58 = !isValidCopyNameResult;
         if (isValidCopyNameResult) {
-          tmp57 = loading;
+          tmp58 = loading;
         }
         obj31 = { children: null };
-        obj30.disabled = tmp57;
+        obj30.disabled = tmp58;
         obj30.onPress = function onPress() {
           return callback5(c18);
         };
-        const items22 = [tmp73(tmp12(tmp2[31]).Button, obj30)];
+        const items22 = [tmp74(tmp12(tmp2[32]).Button, obj30)];
         const obj32 = { variant: "secondary", size: "md", text: null, onPress: null };
         const intl3 = tmp12(tmp2[14]).intl;
         obj32.text = intl3.string(tmp12(tmp2[14]).t["13/7kX"]);
@@ -634,54 +650,54 @@ export default function ConjureRemixSheet(project) {
           }
           return callback4(str, "back");
         };
-        items22[1] = tmp73(tmp12(tmp2[31]).Button, obj32);
+        items22[1] = tmp74(tmp12(tmp2[32]).Button, obj32);
         obj31.children = items22;
       }
       items19[1] = closure_9(stateFromStores, obj31);
       obj21.children = items19;
-      obj20.children = closure_9(tmp12(tmp2[30]).SafeAreaPaddingView, obj21);
+      obj20.children = closure_9(tmp12(tmp2[31]).SafeAreaPaddingView, obj21);
       obj19.footer = closure_8(closure_6, obj20);
       const obj33 = { style: animatedStyle, children: null };
-      if (tmp56) {
+      if (tmp57) {
         const obj34 = { style: tmp32Result.screen, children: null };
         const obj35 = { style: tmp32Result.topSection, children: null };
         const obj36 = { variant: "heading-xl/semibold", color: "text-strong", children: stringResult1 };
-        const items23 = [tmp73(tmp12(tmp2[33]).Heading, obj36), tmp71Result];
+        const items23 = [tmp74(tmp12(tmp2[34]).Heading, obj36), tmp72Result];
         obj35.children = items23;
-        const items24 = [tmp71(tmp72, obj35)];
+        const items24 = [tmp72(tmp73, obj35)];
         const obj37 = { style: tmp32Result.actionSection, children: null };
         const obj38 = { variant: "body-sm/medium", color: "text-strong", children: null };
         const intl11 = tmp12(tmp2[14]).intl;
         obj38.children = intl11.string(tmp(tmp2[15]).XGobu3);
-        const items25 = [tmp73(tmp12(tmp2[33]).Text, obj38), ,];
+        const items25 = [tmp74(tmp12(tmp2[34]).Text, obj38), ,];
         const obj39 = { style: tmp32Result.destinationRow, children: null };
         const obj40 = { variant: "body-sm/medium", color: "text-subtle", children: null };
         const intl12 = tmp12(tmp2[14]).intl;
         obj40.children = intl12.string(tmp(tmp2[15]).SA8547);
-        const items26 = [tmp73(tmp12(tmp2[33]).Text, obj40)];
-        const obj41 = { target: tmp43, guilds, onChange: callback2 };
-        items26[1] = tmp73(tmp(tmp2[36]), obj41);
+        const items26 = [tmp74(tmp12(tmp2[34]).Text, obj40)];
+        const obj41 = { target: tmp44, guilds, onChange: callback2 };
+        items26[1] = tmp74(tmp(tmp2[37]), obj41);
         obj39.children = items26;
-        items25[1] = tmp71(tmp72, obj39);
-        let tmp73Result4 = null;
+        items25[1] = tmp72(tmp73, obj39);
+        let tmp74Result4 = null;
         if (null != null) {
           const obj42 = { style: tmp32Result.adaptNote, children: null };
           const obj43 = { variant: "body-xs/normal", color: "text-subtle", children: null };
-          obj42.children = tmp73(tmp12(tmp2[33]).Text, obj43);
-          tmp73Result4 = tmp73(tmp72, obj42);
+          obj42.children = tmp74(tmp12(tmp2[34]).Text, obj43);
+          tmp74Result4 = tmp74(tmp73, obj42);
         }
-        items25[2] = tmp73Result4;
+        items25[2] = tmp74Result4;
         obj37.children = items25;
-        items24[1] = tmp71(tmp72, obj37);
+        items24[1] = tmp72(tmp73, obj37);
         obj34.children = items24;
-        let tmp71Result2 = tmp71(tmp72, obj34);
+        let tmp72Result2 = tmp72(tmp73, obj34);
       } else if ("customize" === str10) {
         const obj44 = { style: tmp32Result.screen, children: null };
         const obj45 = { style: tmp32Result.topSection, children: null };
         const obj46 = { variant: "heading-xl/semibold", color: "text-strong", children: stringResult2 };
-        const items27 = [tmp73(tmp12(tmp2[33]).Heading, obj46), tmp71Result];
+        const items27 = [tmp74(tmp12(tmp2[34]).Heading, obj46), tmp72Result];
         obj45.children = items27;
-        const items28 = [tmp71(tmp72, obj45)];
+        const items28 = [tmp72(tmp73, obj45)];
         const obj47 = { label: null, placeholder: null, value: null, onChange: null, maxLength: null };
         const intl9 = tmp12(tmp2[14]).intl;
         obj47.label = intl9.string(tmp(tmp2[15])["ubBv3/"]);
@@ -689,27 +705,27 @@ export default function ConjureRemixSheet(project) {
         obj47.placeholder = intl10.string(tmp(tmp2[15]).Da7zsg);
         obj47.value = first1;
         obj47.onChange = callback3;
-        let tmp61;
+        let tmp62;
         if (first1.length > memo1 - 500) {
-          tmp61 = memo1;
+          tmp62 = memo1;
         }
-        obj47.maxLength = tmp61;
-        items28[1] = tmp73(tmp12(tmp2[37]).TextArea, obj47);
+        obj47.maxLength = tmp62;
+        items28[1] = tmp74(tmp12(tmp2[38]).TextArea, obj47);
         obj44.children = items28;
-        tmp71Result2 = tmp71(tmp72, obj44);
+        tmp72Result2 = tmp72(tmp73, obj44);
       } else {
-        tmp71Result2 = null;
+        tmp72Result2 = null;
         if (null != destinationGuild) {
           const obj48 = { style: tmp32Result.permissionsScreen, children: null };
           const obj49 = { variant: "heading-lg/semibold", color: "text-strong", children: null };
           const intl6 = tmp12(tmp2[14]).intl;
           obj49.children = intl6.string(tmp(tmp2[15]).XWgAfc);
-          const items29 = [tmp73(tmp12(tmp2[33]).Heading, obj49), ,];
+          const items29 = [tmp74(tmp12(tmp2[34]).Heading, obj49), ,];
           const obj51 = { variant: "body-md/normal", color: "text-subtle", children: null };
           const intl7 = tmp12(tmp2[14]).intl;
           const obj52 = { projectName: str2.trim(), server: destinationGuild.name };
           obj51.children = intl7.formatToPlainString(tmp(tmp2[15])["j6ScA+"], obj52);
-          items29[1] = tmp73(tmp12(tmp2[33]).Text, obj51);
+          items29[1] = tmp74(tmp12(tmp2[34]).Text, obj51);
           const obj54 = { style: tmp32Result.permissions, children: null };
           const obj55 = {
             variant: "body-sm/medium",
@@ -719,18 +735,18 @@ export default function ConjureRemixSheet(project) {
           };
           const intl8 = tmp12(tmp2[14]).intl;
           obj55.children = intl8.string(tmp(tmp2[15]).BQlj3j);
-          const items30 = [tmp73(tmp12(tmp2[33]).Text, obj55)];
+          const items30 = [tmp74(tmp12(tmp2[34]).Text, obj55)];
           const obj56 = { permissions };
-          items30[1] = tmp73(tmp(tmp2[38]), obj56);
+          items30[1] = tmp74(tmp(tmp2[39]), obj56);
           obj54.children = items30;
-          items29[2] = tmp71(tmp72, obj54);
+          items29[2] = tmp72(tmp73, obj54);
           obj48.children = items29;
-          tmp71Result2 = tmp71(tmp72, obj48);
+          tmp72Result2 = tmp72(tmp73, obj48);
         }
       }
-      obj33.children = tmp71Result2;
+      obj33.children = tmp72Result2;
       obj19.children = closure_8(tmp(tmp2[18]).View, obj33);
-      return closure_8(tmp12(tmp2[28]).ActionSheet, obj19);
+      return closure_8(tmp12(tmp2[29]).ActionSheet, obj19);
     }
     const tmp31 = tmp(tmp2[19])();
   } else {

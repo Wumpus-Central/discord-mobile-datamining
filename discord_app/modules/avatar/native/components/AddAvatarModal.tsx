@@ -69,23 +69,23 @@ function AddAvatarScreen() {
             pendingImage = undefined;
             if (null != base64) {
               const obj11 = { imageUri: base64, description: null };
-              const obj = tmp2(15900);
-              obj11.description = tmp2(9079).generateAvatarDescription();
+              const obj = tmp2(15914);
+              obj11.description = tmp2(9080).generateAvatarDescription();
               pendingImage = obj.createPendingImage(obj11);
-              const obj3 = tmp2(9079);
+              const obj3 = tmp2(9080);
             }
             closure_128_1 = pendingImage;
             const obj12 = { avatar: closure_128_1 };
-            tmp2(8902).setPendingChanges(obj12);
-            const obj4 = tmp2(8902);
+            tmp2(8903).setPendingChanges(obj12);
+            const obj4 = tmp2(8903);
             let str = "set";
             if (null == closure_128_1) {
               str = "remove";
             }
-            const result = tmp2(8907).announcePendingAvatarChange(str);
+            const result = tmp2(8908).announcePendingAvatarChange(str);
             closure_129_2(undefined);
             c3 = 3;
-            const obj6 = tmp2(8907);
+            const obj6 = tmp2(8908);
           }
           closure_129_0(true);
         }
@@ -154,7 +154,7 @@ function AddAvatarScreen() {
   obj6.children = items2;
   const items3 = [
     closure_10(View, obj6),
-    closure_9(selectedAvatar(15901), {
+    closure_9(selectedAvatar(15915), {
       avatarSource: source,
       showPendingAvatar: null != pendingImage,
       onSelectAvatar: function handleSelectAvatar() {
@@ -181,7 +181,7 @@ function AddAvatarScreen() {
   obj5.children = items3;
   const items4 = [
     closure_10(View, obj5),
-    closure_9(selectedAvatar(15891), { onAvatarSelect: tmp4[1], selectedAvatar }),
+    closure_9(selectedAvatar(15905), { onAvatarSelect: tmp4[1], selectedAvatar }),
   ];
   let obj12 = { style: tmp.buttonContainer, children: null };
   const obj13 = { text: null, grow: true, onPress: null, disabled: null };
@@ -209,7 +209,7 @@ class AddAvatarModal {
           obj.onPress = function onPress() {
             return closure_1_0(dependencyMap[25]).showSkipAvatarModal();
           };
-          return closure_1_9(closure_1_0(8093).HeaderActionButton, obj);
+          return closure_1_9(closure_1_0(8094).HeaderActionButton, obj);
         },
         headerLeft() {
           return null;

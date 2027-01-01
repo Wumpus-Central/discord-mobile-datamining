@@ -214,8 +214,8 @@ let obj = {
   notifCenterLocalItems: [],
   paginationHasMore: true,
   paginationCursor: "String",
-  notifCenterActive: "POST_CONNECTION_OPEN",
-  notifCenterTabFocused: "OVERLAY_INITIALIZE",
+  notifCenterActive: true,
+  notifCenterTabFocused: "/assets/modules/main_tabs_v2/native/images",
 };
 const PersistedStore = initializeDefault.PersistedStore;
 class NotificationCenterItemsStore extends PersistedStore {}
@@ -398,8 +398,8 @@ const notificationCenterItemsStore = new NotificationCenterItemsStore(Dispatcher
       notifCenterLocalItems: null,
       paginationHasMore: true,
       paginationCursor: "String",
-      notifCenterActive: "POST_CONNECTION_OPEN",
-      notifCenterTabFocused: "OVERLAY_INITIALIZE",
+      notifCenterActive: true,
+      notifCenterTabFocused: "/assets/modules/main_tabs_v2/native/images",
     };
     if (flag) {
       let prop = obj.notifCenterLocalItems;
@@ -540,8 +540,8 @@ const notificationCenterItemsStore = new NotificationCenterItemsStore(Dispatcher
       notifCenterLocalItems: null,
       paginationHasMore: true,
       paginationCursor: "String",
-      notifCenterActive: "POST_CONNECTION_OPEN",
-      notifCenterTabFocused: "OVERLAY_INITIALIZE",
+      notifCenterActive: true,
+      notifCenterTabFocused: "/assets/modules/main_tabs_v2/native/images",
     };
     if (flag) {
       let prop = obj.notifCenterLocalItems;
@@ -599,7 +599,7 @@ const notificationCenterItemsStore = new NotificationCenterItemsStore(Dispatcher
       const user = UserStore.getUser(id);
       if (tmp6) {
         items = [];
-        obj = id(9291);
+        obj = id(9293);
         items[HermesBuiltin.arraySpread(obj.notifCenterLocalItems, 0)] = obj.incomingGameFriendRequestLocalItem(
           user,
           since,
@@ -711,8 +711,8 @@ const notificationCenterItemsStore = new NotificationCenterItemsStore(Dispatcher
       notifCenterLocalItems: null,
       paginationHasMore: true,
       paginationCursor: "String",
-      notifCenterActive: "POST_CONNECTION_OPEN",
-      notifCenterTabFocused: "OVERLAY_INITIALIZE",
+      notifCenterActive: true,
+      notifCenterTabFocused: "/assets/modules/main_tabs_v2/native/images",
     };
     if (flag) {
       let prop = obj.notifCenterLocalItems;

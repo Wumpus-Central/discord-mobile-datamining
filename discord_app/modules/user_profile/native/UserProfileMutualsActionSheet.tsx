@@ -20,8 +20,8 @@ function MutualFriendRow(mutualFriend) {
   const guildId = mutualFriend.guildId;
   ({ onPress, start, end } = mutualFriend);
   const tmp = closure_9();
-  const avatarDecoration = user(10134).useAvatarDecoration(user);
-  const obj = user(10134);
+  const avatarDecoration = user(10136).useAvatarDecoration(user);
+  const obj = user(10136);
   items = [PresenceStore];
   const stateFromStoresObject = user(504).useStateFromStoresObject(items, () => ({
     status: PresenceStore.getStatus(user.id),
@@ -109,7 +109,7 @@ class MutualGuildRow {
 }
 get_ActivityIndicator = fn(17);
 ({ View: c3, ActivityIndicator: closure_4 } = get_ActivityIndicator);
-const UserProfileSections = fn(8979).UserProfileSections;
+const UserProfileSections = fn(8980).UserProfileSections;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
 const createStyles = fn(5398);
@@ -151,7 +151,7 @@ export default function UserProfileMutualsActionSheet(user) {
   }
   obj2.defaultIndex = num2;
   let length;
-  const obj = user(9481);
+  const obj = user(9483);
   if (mutualFriends != null) {
     length = mutualFriends.length;
   }
@@ -161,7 +161,7 @@ export default function UserProfileMutualsActionSheet(user) {
     let tmp10 = closure_7(closure_3, obj4);
     let tmp9 = closure_7;
   } else if (0 === mutualFriends.length) {
-    const obj5 = { style: tmp.emptyState, children: closure_7(tmp6(14237).NoMutualFriends, {}) };
+    const obj5 = { style: tmp.emptyState, children: closure_7(tmp6(14250).NoMutualFriends, {}) };
     tmp10 = closure_7(closure_3, obj5);
     tmp9 = closure_7;
   } else {
@@ -184,7 +184,7 @@ export default function UserProfileMutualsActionSheet(user) {
         });
       },
     };
-    tmp10 = closure_7(tmp6(14231).UserProfileStackedActionSheetList, obj6);
+    tmp10 = closure_7(tmp6(14244).UserProfileStackedActionSheetList, obj6);
   }
   obj3.page = tmp10;
   items = [obj3];
@@ -198,7 +198,7 @@ export default function UserProfileMutualsActionSheet(user) {
     const obj8 = { style: tmp.loadingState, children: tmp9(closure_4, {}) };
     let tmp9Result = tmp9(closure_3, obj8);
   } else if (0 === mutualGuilds.length) {
-    const obj9 = { style: tmp.emptyState, children: tmp9(tmp6(14232).NoMutualServers, {}) };
+    const obj9 = { style: tmp.emptyState, children: tmp9(tmp6(14245).NoMutualServers, {}) };
     tmp9Result = tmp9(closure_3, obj9);
   } else {
     const obj10 = {
@@ -219,7 +219,7 @@ export default function UserProfileMutualsActionSheet(user) {
         });
       },
     };
-    tmp9Result = tmp9(tmp6(14231).UserProfileStackedActionSheetList, obj10);
+    tmp9Result = tmp9(tmp6(14244).UserProfileStackedActionSheetList, obj10);
   }
   obj7.page = tmp9Result;
   items[1] = obj7;
@@ -232,8 +232,8 @@ export default function UserProfileMutualsActionSheet(user) {
   const obj12 = { style: tmp.container, ref, onLayout, children: null };
   const tmp2Result4 = UserProfileStackedActionSheetDefault;
   const items1 = [
-    tmp9(closure_3, { children: tmp9(user(11293).Tabs, { state: segmentedControlState }) }),
-    tmp9(user(14241).SegmentedControlPages, { state: segmentedControlState, bounces: false }),
+    tmp9(closure_3, { children: tmp9(user(11295).Tabs, { state: segmentedControlState }) }),
+    tmp9(user(14254).SegmentedControlPages, { state: segmentedControlState, bounces: false }),
   ];
   obj12.children = items1;
   obj11.children = closure_8(closure_3, obj12);

@@ -95,7 +95,7 @@ export function reset() {
       isPaymentSuccess: false,
       mobileWebRedirectCheckoutStatus: str,
       onPaymentSuccess: "DARK",
-      onPaymentDismiss: "unicodeVersion",
+      onPaymentDismiss: "flags",
     });
   });
 }

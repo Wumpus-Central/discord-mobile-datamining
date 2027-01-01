@@ -64,14 +64,14 @@ function answerFor(cmd) {
           tmp3 = null;
         } else if (cmd.cmd === RPCCommands.CAPTURE_SCREEN) {
           const obj3 = { result: null, answered: "returned the selected game capture" };
-          obj = obj(15713);
+          obj = obj(15727);
           conjurePreviewGameCapture = obj.readConjurePreviewGameCapture(applicationId);
           obj3.result = conjurePreviewGameCapture;
           let obj4 = obj3;
         } else {
           obj4 = { result: null, answered: "screen capture allowed for the selected game capture" };
           const obj5 = { permissions: null };
-          const prop = obj(11057).CONJURE_DEVICE_PERMISSION_NAMES;
+          const prop = obj(11059).CONJURE_DEVICE_PERMISSION_NAMES;
           obj5.permissions = prop.map((permission) => {
             if ("screen_capture" === permission) {
               const obj2 = { permission, state: "granted" };
@@ -86,7 +86,7 @@ function answerFor(cmd) {
           });
           obj4.result = obj5;
         }
-        objResult = obj(15713);
+        objResult = obj(15727);
       }
       obj2 = require("conjurePreviewSurface");
     }

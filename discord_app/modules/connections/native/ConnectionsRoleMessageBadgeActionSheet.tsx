@@ -139,7 +139,7 @@ class PopoutChecks {
               style: closure_1.popoutCheckGroupPlatformIcon,
               user: tmp7,
               size: native.AvatarSizes.XSMALL,
-              guildId: "t",
+              guildId: "isArray",
             };
             tmp26 = closure_2_16(native.Avatar, obj6);
           }

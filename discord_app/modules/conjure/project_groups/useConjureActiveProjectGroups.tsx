@@ -19,7 +19,7 @@ export default function useConjureActiveProjectGroups(arg0) {
   const conjureProjectsByActivity = require("useConjureHomeOwnProjects").useConjureProjectsByActivity(
     require("useConjureProjectGroups").getListedConjureProjects,
   );
-  const tmp2 = conjureProjectsByActivity(15216)(conjureProjectsByActivity, null);
+  const tmp2 = conjureProjectsByActivity(15230)(conjureProjectsByActivity, null);
   dependencyMap = tmp2;
   let obj = require("useConjureHomeOwnProjects");
   const conjureProjectActivityTimes =
@@ -129,7 +129,7 @@ export default function useConjureActiveProjectGroups(arg0) {
       }
     });
     const set1 = new Set(new Set(map1.map((id) => id.id)));
-    let result = closure_0(11546).filterConjureProjectsByName(map, set1);
+    let result = closure_0(11557).filterConjureProjectsByName(map, set1);
     const map2 = new Map();
     const iter = result[Symbol.iterator]();
     const nextResult = iter.next();
@@ -168,9 +168,9 @@ export default function useConjureActiveProjectGroups(arg0) {
         return IDLE - IDLE2;
       }),
     };
-    const obj2 = closure_0(11546);
+    const obj2 = closure_0(11557);
     const merged = Object.assign(
-      closure_0(11545).groupConjureProjects(
+      closure_0(11556).groupConjureProjects(
         result.filter((id) => !set1.has(id.id)),
         stateFromStoresArray2,
         stateFromStores,

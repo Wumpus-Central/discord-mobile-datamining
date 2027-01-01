@@ -87,7 +87,7 @@ function ChannelSecondaryViewChatScreen(arg0) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const NativeStackNavigator = fn(10891);
+const NativeStackNavigator = fn(10893);
 let closure_7 = NativeStackNavigator.createNativeStackNavigator();
 const createStyles = fn(5398);
 let obj3 = {

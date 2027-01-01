@@ -409,7 +409,7 @@ function enqueuePhoenixRollout() {
 }
 const logger = new LoggerDefault("PhoenixRolloutManager");
 const PhoenixRolloutManager = "PhoenixRolloutManager";
-let LEGACY = fn(14603).LaunchClient.LEGACY;
+let LEGACY = fn(14616).LaunchClient.LEGACY;
 let closure_17 = Promise.resolve();
 class PhoenixRolloutManager extends tmp3 {
   constructor() {

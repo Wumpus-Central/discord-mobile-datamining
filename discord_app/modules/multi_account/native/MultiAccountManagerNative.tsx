@@ -20,7 +20,7 @@ let obj = Object.create(
     obj.cancelled = false;
     obj.push = function push() {
       obj = ModalActionCreatorsDefault;
-      obj.pushLazy(obj(2128)(20873, dependencyMap.paths), {}, c7);
+      obj.pushLazy(obj(2128)(20879, dependencyMap.paths), {}, c7);
       if (obj.cancelled) {
         ModalActionCreatorsDefault.popWithKey(c7);
         const tmpResult = ModalActionCreatorsDefault;
@@ -54,7 +54,7 @@ let obj = Object.create(
 obj.cancelled = false;
 obj.push = function push() {
   obj = ModalActionCreatorsDefault;
-  obj.pushLazy(obj(2128)(20873, dependencyMap.paths), {}, c7);
+  obj.pushLazy(obj(2128)(20879, dependencyMap.paths), {}, c7);
   if (obj.cancelled) {
     ModalActionCreatorsDefault.popWithKey(c7);
     const tmpResult = ModalActionCreatorsDefault;
@@ -104,10 +104,10 @@ prototype["onSwitchSuccess"] = function onSwitchSuccess(currentUser, navigateHom
   if (navigateHome) {
     const self = this;
     if (!this.transitionToLastChannel(currentUser.id)) {
-      user(9204).transitionToGuild(closure_5);
-      obj = user(9204);
+      user(9205).transitionToGuild(closure_5);
+      obj = user(9205);
     }
-    const MobileHomeDrawerExperiment = user(16605).MobileHomeDrawerExperiment;
+    const MobileHomeDrawerExperiment = user(16619).MobileHomeDrawerExperiment;
     if (MobileHomeDrawerExperiment.getConfig({ location: "multi-account" }).enableHome) {
       tmp5(5543).setHomeDrawerState(false);
       const tmp5Result = tmp5(5543);
@@ -119,7 +119,7 @@ prototype["onSwitchSuccess"] = function onSwitchSuccess(currentUser, navigateHom
     const obj2 = { text: null, icon: null };
     const intl = obj(1114).intl;
     obj2.text = intl.formatToPlainString(obj(1114).t.wx7O3L, { username: user.username });
-    obj2.icon = obj(20875).ArrowsLeftRightIcon;
+    obj2.icon = obj(20881).ArrowsLeftRightIcon;
     obj.open("SWITCH_ACCOUNTS_TOAST_LOGIN_SUCCESS", obj2);
   }, 100);
 };
@@ -128,7 +128,7 @@ prototype["onSwitchError"] = function onSwitchError() {
   const obj2 = { text: null, icon: null };
   const intl = obj(1114).intl;
   obj2.text = intl.string(obj(1114).t.pqvKWA);
-  obj2.icon = obj(20875).ArrowsLeftRightIcon;
+  obj2.icon = obj(20881).ArrowsLeftRightIcon;
   obj.open("SWITCH_ACCOUNTS_TOAST_LOGIN_ERROR", obj2);
 };
 prototype["onSwitchComplete"] = function onSwitchComplete() {

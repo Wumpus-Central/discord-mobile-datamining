@@ -23,7 +23,7 @@ const require = globalThis.__r;
 const _modDef1662 = _mod1662;
 const useChatLayoutDefault = useChatLayout;
 
-const useBackgroundConjureAppChannelIdsDefault = tmp(20140);
+const useBackgroundConjureAppChannelIdsDefault = tmp(20146);
 require = fn;
 function EnabledChannelScreenNavigationTTIVisibility(children) {
   ({ translateX, maxWidth, highestFullyRenderedScreenIndex, index, isStackVisible, alwaysVisible } = children);
@@ -233,8 +233,8 @@ function getKey(index) {
 }
 get_ActivityIndicator = fn(17);
 ({ NativeModules: hasOwnProperty, StyleSheet: closure_6, View: metroImportDefault } = get_ActivityIndicator);
-const setVisibleChannelScreen = fn(19542).setVisibleChannelScreen;
-const ONYX_BORDER_WIDTH = fn(9284).ONYX_BORDER_WIDTH;
+const setVisibleChannelScreen = fn(19556).setVisibleChannelScreen;
+const ONYX_BORDER_WIDTH = fn(9286).ONYX_BORDER_WIDTH;
 const Constants = fn(1071);
 ({ AnalyticsObjectTypes: closure_9, AnalyticsObjects: closure_10, AnalyticsSections: closure_11 } = Constants);
 const StaticChannelRoute = fn(5256).StaticChannelRoute;
@@ -453,12 +453,12 @@ let closure_31 = noop.memo(function ChannelScreen(transitionState) {
   };
   let prop;
   if (tmp6) {
-    prop = tmp5(12314).APP_CHANNEL_ZOOM_OPEN_CONFIG;
+    prop = tmp5(12325).APP_CHANNEL_ZOOM_OPEN_CONFIG;
   }
   obj2.openAnimationConfig = prop;
   let prop1;
   if (tmp6) {
-    prop1 = tmp5(12314).APP_CHANNEL_ZOOM_CLOSE_CONFIG;
+    prop1 = tmp5(12325).APP_CHANNEL_ZOOM_CLOSE_CONFIG;
   }
   obj2.closeAnimationConfig = prop1;
   const tmp10 = transitionState !== require("native").TransitionStates.YEETED && !tmp6;
@@ -639,7 +639,7 @@ let closure_31 = noop.memo(function ChannelScreen(transitionState) {
   const items9 = [ref3(require("Suspender").Freeze, obj9)];
   let tmp29Result = null;
   if (!tmp6) {
-    tmp29Result = tmp29(tmp5(19547).ChannelScreenFrameTopBorder, {});
+    tmp29Result = tmp29(tmp5(19561).ChannelScreenFrameTopBorder, {});
   }
   items9[1] = tmp29Result;
   obj8.children = items9;
@@ -823,7 +823,7 @@ export default noop.memo(function MainTabsChannelScreenStack(screens) {
           type1 = value.type;
         }
         channelId = null;
-        if (type1 === tmp6(18838).ChannelScreenType.BACKGROUND_SAVED) {
+        if (type1 === tmp6(18852).ChannelScreenType.BACKGROUND_SAVED) {
           channelId = value.channelId;
         }
       }
@@ -907,7 +907,7 @@ export default noop.memo(function MainTabsChannelScreenStack(screens) {
   if (shouldFreeze) {
     let tmp40 = null == value;
     if (!tmp40) {
-      tmp40 = value.type !== tmp6(18838).ChannelScreenType.DEFAULT;
+      tmp40 = value.type !== tmp6(18852).ChannelScreenType.DEFAULT;
     }
     shouldFreeze = tmp40;
   }

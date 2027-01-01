@@ -99,7 +99,7 @@ function File(upload) {
   return React6(TableRow.TableRow, obj);
 }
 const View = fn(17).View;
-const DraftType = fn(8449).DraftType;
+const DraftType = fn(8450).DraftType;
 const NOOP = fn(1071).NOOP;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
@@ -313,7 +313,7 @@ export default function FileUploadActionComponent(maxValues) {
       extensions: allowedExtensions,
       uploadLimit: InteractionModal,
       onDismissKeyboard() {
-        return InteractionModal(11410).hideMediaKeyboardActionSheet();
+        return InteractionModal(11431).hideMediaKeyboardActionSheet();
       },
       onRestoreKeyboard: effectiveUploadLimit,
       onSelectFiles(arg0) {
@@ -367,9 +367,9 @@ export default function FileUploadActionComponent(maxValues) {
           obj.handleViewAllDialog(obj2);
         },
         onManageLimited() {
-          obj = InteractionModal(11409);
+          obj = InteractionModal(11430);
           const result = obj.handleLimitedPickerDialog({
-            onDismissKeyboard: InteractionModal(11410).hideMediaKeyboardActionSheet,
+            onDismissKeyboard: InteractionModal(11431).hideMediaKeyboardActionSheet,
             onRestoreKeyboard,
           });
         },

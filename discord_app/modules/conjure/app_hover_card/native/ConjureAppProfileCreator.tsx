@@ -283,8 +283,8 @@ export default function ConjureAppProfileCreator(surface) {
   if (tmp6) {
     tmp6 = flag2;
   }
-  surface(11356)(introGuildId, ConjureAppProfileCreator, tmp6);
-  introGuildId(9925);
+  surface(11360)(introGuildId, ConjureAppProfileCreator, tmp6);
+  introGuildId(9927);
   if (null == creator) {
     if (flag2) {
       const intl = tmp8(1114).intl;
@@ -361,7 +361,7 @@ export default function ConjureAppProfileCreator(surface) {
     return closure_8(closure_5, obj);
   }
   tmp2 = surface;
-  const tmp4 = surface(11356);
+  const tmp4 = surface(11360);
 }
 export { useStyledCreatorName };
 export function ConjureAppOriginalCreator(originalCreator) {

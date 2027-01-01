@@ -45,7 +45,7 @@ export default function GIFPickerItemView(onPressGIF) {
   const items2 = [index, item.src];
   const callback1 = noop.useCallback(() => {
     ActionSheetActionCreatorsDefault.openLazy(
-      asyncRequireImpl(11837, dependencyMap.paths),
+      asyncRequireImpl(11848, dependencyMap.paths),
       "GIFPickerItemActionSheet",
       { item },
       "stack",

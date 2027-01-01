@@ -13,9 +13,9 @@ import PIPSpeakerStore from "PIPSpeakerStore.tsx";
 
 const require = globalThis.__r;
 
-const useExternalPipSelectedTileDefault = tmp6(20540);
+const useExternalPipSelectedTileDefault = tmp6(20546);
 require = fn;
-const VoicePanelModes = fn(12251).VoicePanelModes;
+const VoicePanelModes = fn(12262).VoicePanelModes;
 const ActivityPanelModes = fn(5582).ActivityPanelModes;
 const asLaunched = fn(5580).asLaunched;
 let closure_12 = {
@@ -44,7 +44,7 @@ export function useControllerPIPState(channelId) {
     mode: "AnalyticEvents",
     width: false,
     height: null,
-    containerHeight: "box-none",
+    containerHeight: "sku",
     showSecondaryPIP: null,
     scale: sharedValue,
   });

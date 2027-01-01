@@ -1407,31 +1407,44 @@ export default {
     const items6 = [intl12.string(util.t["3D5yo/"])];
     obj4[constants.SETTINGS] = items6;
     const items7 = [];
-    for (const key10167 in obj4) {
-      let tmp20 = constants[key10167];
-      let tmp21 = obj4[tmp20];
-      if (null == tmp21) {
+    for (const key10169 in obj4) {
+      let tmp25 = constants[key10169];
+      let tmp26 = obj4[tmp25];
+      if (null == tmp26) {
         continue;
       } else {
-        for (const item10171 of tmp21) {
-          let toLocaleLowerCaseResult1 = item10171.toLocaleLowerCase();
-          let tmp7 = toLocaleLowerCaseResult1;
-          let tmp9 = getMatchValue(toLocaleLowerCaseResult1, obj, flag);
-          if (tmp9 > 0) {
-            let obj5 = {
-              type: AutocompleterResultTypes.IN_APP_NAVIGATION,
-              record: hasOwnProperty.fromType(tmp20),
-              score: null,
-              comparator: null,
-              sortable: null,
-            };
-            obj5.score = calculateScore(tmp10);
-            obj5.comparator = tmp7;
-            obj5.sortable = tmp7;
-            let arr = items7.push(obj5);
+        let num = 0;
+        let tmp4 = null;
+        for (const item10175 of tmp26) {
+          let toLocaleLowerCaseResult1 = item10175.toLocaleLowerCase();
+          let tmp10 = getMatchValue(toLocaleLowerCaseResult1, obj, flag);
+          if (tmp10 > num) {
+            num = tmp10;
+            tmp4 = toLocaleLowerCaseResult1;
           }
           continue;
         }
+        let tmp14 = num > 0;
+        if (tmp14) {
+          tmp14 = null != tmp4;
+        }
+        if (!tmp14) {
+          continue;
+        } else {
+          let obj5 = {
+            type: AutocompleterResultTypes.IN_APP_NAVIGATION,
+            record: hasOwnProperty.fromType(tmp25),
+            score: null,
+            comparator: null,
+            sortable: null,
+          };
+          obj5.score = calculateScore(num);
+          obj5.comparator = tmp4;
+          obj5.sortable = tmp4;
+          let arr = items7.push(obj5);
+          continue;
+        }
+        continue;
       }
       continue;
     }
@@ -2083,7 +2096,7 @@ export default {
         return hasItem;
       },
       type,
-      allowEmptyQueries: "Arabic",
+      allowEmptyQueries: "Lithuanian",
     };
     obj.channels = this.queryChannels(obj2).map((record) => record.record);
     return obj;
@@ -2182,7 +2195,7 @@ export default {
     closure_5 = items1;
     const FrecencyUserSettingsActionCreators = flag(5231).FrecencyUserSettingsActionCreators;
     const ifNecessary = FrecencyUserSettingsActionCreators.loadIfNecessary();
-    function _loop() {
+    function _loop2() {
       if ("" === closure_6) {
         return 1;
       } else {
@@ -2261,7 +2274,7 @@ export default {
                   closure_2_5.push(obj);
                 }
               }
-              obj2 = flag(11846);
+              obj2 = flag(11857);
             }
           });
         });
@@ -2271,7 +2284,7 @@ export default {
     let iter2 = items[Symbol.iterator]();
     while (iter2 !== undefined) {
       closure_6 = iter2.next();
-      let _loopResult = _loop();
+      let _loop2Result = _loop2();
       continue;
     }
     let obj = applyDefault(items1);

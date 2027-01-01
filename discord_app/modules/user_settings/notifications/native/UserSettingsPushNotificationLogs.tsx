@@ -198,7 +198,7 @@ export default function UserSettingsPushNotificationLogs() {
             closure_128_0 = undefined;
             dependencyMap = 1;
             c3 = 1;
-            const obj4 = { value: tmp5(11666)(), done: false };
+            const obj4 = { value: tmp5(11677)(), done: false };
             return obj4;
           }
         } else if (arg0 === 1) {
@@ -210,8 +210,8 @@ export default function UserSettingsPushNotificationLogs() {
           return obj5;
         } else {
           closure_128_0 = value;
-          const obj6 = { message: tmp5(11668)(closure_128_0, false) };
-          tmp2(9209).showShareActionSheet(obj6, "push-notification-logs");
+          const obj6 = { message: tmp5(11679)(closure_128_0, false) };
+          tmp2(9210).showShareActionSheet(obj6, "push-notification-logs");
           c3 = 3;
           return { value: "JSON", done: null };
         }
@@ -221,7 +221,7 @@ export default function UserSettingsPushNotificationLogs() {
       }
     }
   });
-  obj3.children = closure_7(defaultValue(13080).ShareIcon, {});
+  obj3.children = closure_7(defaultValue(13091).ShareIcon, {});
   items1[1] = closure_7(defaultValue(7032).PressableOpacity, obj3);
   obj2.children = items1;
   let items2 = [closure_8(View, obj2)];

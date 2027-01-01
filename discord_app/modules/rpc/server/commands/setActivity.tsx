@@ -18,7 +18,7 @@ let closure_15 = ["1402418171662569542"];
 let items = [, ,];
 ({ IPC: arr[0], WEBSOCKET: arr[1], POST_MESSAGE: arr[2] } = TransportTypes);
 let obj = {};
-const CONTEXT_MENU_ICON_NAMES = fn(17006);
+const CONTEXT_MENU_ICON_NAMES = fn(17020);
 let obj3 = { scope: null, handler: null };
 let obj4 = {};
 let items1 = [
@@ -93,7 +93,7 @@ obj3.handler = function handler(isSocketConnected) {
             }
             let result = null;
             if (tmp41) {
-              let tmp300Result = tmp300(12292);
+              let tmp300Result = tmp300(12303);
               result = tmp300Result.validateEmbeddedAppFrameOnAnySurface(user);
             }
             if (closure_1_16.includes(user.transport)) {
@@ -118,7 +118,7 @@ obj3.handler = function handler(isSocketConnected) {
               if (result == null) {
                 result1 = null;
                 if (user.transport === PRIVATE.POST_MESSAGE) {
-                  let tmp300Result4 = tmp300(12292);
+                  let tmp300Result4 = tmp300(12303);
                   result1 = tmp300Result4.tryValidateEmbeddedAppFrame(user);
                 }
               }
@@ -193,7 +193,7 @@ obj3.handler = function handler(isSocketConnected) {
                 c19 = 3;
               } else {
                 let obj7 = {};
-                let tmp305 = result1(17042)(tmp69);
+                let tmp305 = result1(17056)(tmp69);
                 if (null != tmp305) {
                   obj7.channel_id = tmp305;
                 }
@@ -216,7 +216,7 @@ obj3.handler = function handler(isSocketConnected) {
                 closure_142_4 = obj10;
                 obj10.application_id = id1;
                 let tmp93 = user.transport === PRIVATE.POST_MESSAGE;
-                let ActivityGamePlatforms = tmp300(8110).ActivityGamePlatforms;
+                let ActivityGamePlatforms = tmp300(8111).ActivityGamePlatforms;
                 obj10.platform = tmp93 ? ActivityGamePlatforms.EMBEDDED : ActivityGamePlatforms.DESKTOP;
                 _undefined2 = id1;
                 if (id1 == null) {
@@ -240,10 +240,10 @@ obj3.handler = function handler(isSocketConnected) {
                 if (obj10.party != null) {
                   delete tmp8[tmp6];
                 }
-                let tmp300Result5 = tmp300(12940);
+                let tmp300Result5 = tmp300(12951);
                 let isFrameAppResult = null != application;
                 if (isFrameAppResult) {
-                  let tmp300Result6 = tmp300(11224);
+                  let tmp300Result6 = tmp300(11226);
                   isFrameAppResult = tmp300Result6.isFrameApp(application);
                 }
                 if (isFrameAppResult) {

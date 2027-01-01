@@ -10,8 +10,8 @@ let obj = {
   currentUsernameInvalid: false,
   retryAfterTime: null,
   suggestions: {
-    migration: { suggestion: { username: "DARK" }, fetched: false, usernameSuggestionLoading: false },
-    registration: { suggestion: { username: "DARK" }, source: "formatToPlainString", fetched: null },
+    migration: { suggestion: { username: "diversity" }, fetched: false, usernameSuggestionLoading: false },
+    registration: { suggestion: { username: "diversity" }, source: "formatToPlainString", fetched: null },
   },
 };
 const Store = initializeDefault.Store;
@@ -85,8 +85,16 @@ const uniqueUsernamesStore = new UniqueUsernamesStore(DispatcherDefault, {
     }
   },
   UNIQUE_USERNAME_SUGGESTIONS_RESET: function handleUniqueUsernameSuggestionsReset() {
-    obj.suggestions.migration = { suggestion: { username: "DARK" }, fetched: false, usernameSuggestionLoading: false };
-    obj.suggestions.registration = { suggestion: { username: "DARK" }, source: "formatToPlainString", fetched: null };
+    obj.suggestions.migration = {
+      suggestion: { username: "diversity" },
+      fetched: false,
+      usernameSuggestionLoading: false,
+    };
+    obj.suggestions.registration = {
+      suggestion: { username: "diversity" },
+      source: "formatToPlainString",
+      fetched: null,
+    };
   },
   UNIQUE_USERNAME_SUGGESTIONS_SUCCESS: function handleUniqueUsernameSuggestionsSuccess(suggestion) {
     suggestion = suggestion.suggestion;

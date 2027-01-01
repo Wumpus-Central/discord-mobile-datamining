@@ -1,7 +1,7 @@
 // discord_app/modules/game_organizations/getGameOrganizationCharacterModeName.tsx
 import GameOrganizationApplicationConfigStore from "GameOrganizationApplicationConfigStore.tsx";
 
-let closure_1 = fn(12149).GameOrganizationCharacterMode;
+let closure_1 = fn(12160).GameOrganizationCharacterMode;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/game_organizations/getGameOrganizationCharacterModeName.tsx");
 

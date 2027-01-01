@@ -92,17 +92,17 @@ function CreatorLine(creator) {
   if (member != null) {
     colorStrings = member.colorStrings;
   }
-  const processColorStringsArray = creator(8645).useProcessColorStringsArray(colorStrings);
-  let tmpResult = creator(8645);
-  const isRoleStyleAndRoleColorsEligibleForERC = creator(8645).useIsRoleStyleAndRoleColorsEligibleForERC(
+  const processColorStringsArray = creator(8646).useProcessColorStringsArray(colorStrings);
+  let tmpResult = creator(8646);
+  const isRoleStyleAndRoleColorsEligibleForERC = creator(8646).useIsRoleStyleAndRoleColorsEligibleForERC(
     guildId,
     creator.id,
     stateFromStores,
     processColorStringsArray,
   );
-  const tmpResult4 = creator(8645);
-  const tmp11 = guildId(11356)(null, "AvailableWidgetFooter");
-  dependencyMap = creator(9925).useIsConjureMobileEnabled(tmp11, "AvailableWidgetFooter");
+  const tmpResult4 = creator(8646);
+  const tmp11 = guildId(11360)(null, "AvailableWidgetFooter");
+  dependencyMap = creator(9927).useIsConjureMobileEnabled(tmp11, "AvailableWidgetFooter");
   const intl = tmp(1114).intl;
   let obj2 = {
     conjureHook(children, arg1) {

@@ -1567,8 +1567,8 @@ const result4 = UserSettingDefinitions.wrapSettingWithSelectiveSyncing(
 fn(5230);
 let items = [ListDensityMode.AUTO, ,];
 const obj88 = { comparator: discord_common_shallowEqualDefault };
-items[1] = fn(9306).ChannelListLayoutTypes.COZY;
-items[2] = fn(9306).ChannelListLayoutTypes.COMPACT;
+items[1] = fn(9308).ChannelListLayoutTypes.COZY;
+items[2] = fn(9308).ChannelListLayoutTypes.COMPACT;
 const set1 = new Set(items);
 UserSettingDefinitions = fn(5230);
 const defineProtoSettingResult77 = UserSettingDefinitions.defineProtoSetting(
@@ -1594,9 +1594,9 @@ const defineProtoSettingResult77 = UserSettingDefinitions.defineProtoSetting(
   },
 );
 const items1 = [
-  fn(9306).MessagePreviewTypes.ALL,
-  fn(9306).MessagePreviewTypes.UNREADS,
-  fn(9306).MessagePreviewTypes.NONE,
+  fn(9308).MessagePreviewTypes.ALL,
+  fn(9308).MessagePreviewTypes.UNREADS,
+  fn(9308).MessagePreviewTypes.NONE,
 ];
 const set2 = new Set(items1);
 UserSettingDefinitions = fn(5230);

@@ -74,7 +74,7 @@ function SortSection(analyticsContext) {
   analyticsContext = analyticsContext.analyticsContext;
   onSetSort = undefined;
   let POPULARITY;
-  obj = analyticsContext(18647);
+  obj = analyticsContext(18661);
   const filterState = obj.useFilterState();
   ({ sort, onSetSort } = filterState);
   const hasRelevanceFiltersResult = filterState.hasRelevanceFilters();

@@ -1,8 +1,8 @@
 // discord_app/design/components/mana-assets/native/generated/DisplayNameStylesV2AbstractUI.native.tsx
 import assetHelpers from "../assetHelpers.native.tsx";
-import _modDef20372 from "../../../../../../discord_assets/assets/mana/asset-library/generated/DisplayNameStylesV2AbstractUI-1x.png.js";
-import _modDef20373 from "../../../../../../discord_assets/assets/mana/asset-library/generated/DisplayNameStylesV2AbstractUI-2x.png.js";
-import _modDef20374 from "../../../../../../discord_assets/assets/mana/asset-library/generated/DisplayNameStylesV2AbstractUI-3x.png.js";
+import _modDef20378 from "../../../../../../discord_assets/assets/mana/asset-library/generated/DisplayNameStylesV2AbstractUI-1x.png.js";
+import _modDef20379 from "../../../../../../discord_assets/assets/mana/asset-library/generated/DisplayNameStylesV2AbstractUI-2x.png.js";
+import _modDef20380 from "../../../../../../discord_assets/assets/mana/asset-library/generated/DisplayNameStylesV2AbstractUI-3x.png.js";
 import noop from "../../../../../../_runtime/metro/00019__.js";
 
 require = fn;
@@ -37,11 +37,11 @@ class DisplayNameStylesV2AbstractUI {
   }
 }
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef20372 }, 3: null };
-let obj2 = { uri: _modDef20372 };
-obj[2] = { uri: _modDef20373 };
-const obj3 = { uri: _modDef20373 };
-obj[3] = { uri: _modDef20374 };
+let obj = { 1: null, 2: { uri: _modDef20378 }, 3: null };
+let obj2 = { uri: _modDef20378 };
+obj[2] = { uri: _modDef20379 };
+const obj3 = { uri: _modDef20379 };
+obj[3] = { uri: _modDef20380 };
 DisplayNameStylesV2AbstractUI.asset = { kind: "illustration", width: 288, height: 162 };
 let size = fn(2);
 const result = size.fileFinishedImporting(

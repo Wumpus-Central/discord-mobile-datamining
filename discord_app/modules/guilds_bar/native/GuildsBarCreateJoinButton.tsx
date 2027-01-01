@@ -123,8 +123,8 @@ export default noop.memo(function GuildsBarCreateJoinButton() {
     () => ({
       onPress() {
         const obj = { location: closure_1_1(7862).GUILDS_LIST, button: "add_server" };
-        closure_1_1(19216)(obj);
-        const tmp3 = closure_1_1(19216);
+        closure_1_1(19230)(obj);
+        const tmp3 = closure_1_1(19230);
         if (obj2.isAtGuildCapAndNonPremium()) {
           (function handleCreateJoinGuildPress() {
             const self = this;
@@ -137,7 +137,7 @@ export default noop.memo(function GuildsBarCreateJoinButton() {
             return applyArgumentsResult;
           })();
         } else {
-          closure_1_1(15880)(closure_1_8);
+          closure_1_1(15894)(closure_1_8);
         }
         obj2 = closure_1_0(7892);
       },

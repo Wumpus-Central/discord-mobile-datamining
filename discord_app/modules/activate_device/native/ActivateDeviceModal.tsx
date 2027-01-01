@@ -1,5 +1,5 @@
 // discord_app/modules/activate_device/native/ActivateDeviceModal.tsx
-import _modDef8094 from "../../../../_runtime/metro/08094__.js";
+import _modDef8095 from "../../../../_runtime/metro/08095__.js";
 import noop from "../../../../_runtime/metro/00019__.js";
 
 const require = fn;
@@ -23,11 +23,11 @@ export default function ActivateDeviceModal(userCode) {
           return null;
         },
         headerLeft() {
-          const obj = { source: _modDef8094, onPress: onClose, accessibilityLabel: null };
+          const obj = { source: _modDef8095, onPress: onClose, accessibilityLabel: null };
           const intl = userCode(1114).intl;
           obj.accessibilityLabel = intl.string(userCode(1114).t.cpT0Cq);
-          return jsx(userCode(8093).HeaderActionButton, {
-            source: _modDef8094,
+          return jsx(userCode(8094).HeaderActionButton, {
+            source: _modDef8095,
             onPress: onClose,
             accessibilityLabel: null,
           });
@@ -36,7 +36,7 @@ export default function ActivateDeviceModal(userCode) {
           return null;
         },
         render() {
-          return jsx(userCode(15956).ActivateDevice, { onClose, prefilledUserCode });
+          return jsx(userCode(15970).ActivateDevice, { onClose, prefilledUserCode });
         },
       },
     };

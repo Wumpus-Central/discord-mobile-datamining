@@ -18,6 +18,9 @@ const util = obj(1114);
 const _modDef4499 = LF5BJo(4499);
 const UserUtils = obj(5599);
 require = fn;
+function close() {
+  ActionSheetActionCreatorsDefault.hideActionSheet(ConjureProjectMoreSheet);
+}
 function MoreHeader(project) {
   project = project.project;
   const tmp = closure_10();
@@ -105,7 +108,7 @@ function MoreRow(row) {
     if (true === row.destructive) {
       str = "danger";
     }
-    const obj = { label: row.label, variant: str, icon: null, onPress: null };
+    const obj = { label: row.label, variant: str, disabled: true === row.disabled, icon: null, onPress: null };
     const obj7 = { IconComponent: row.IconComponent, variant: str };
     obj.icon = closure_7(row(7035).TableRowIcon, obj7);
     obj.onPress = function onPress() {
@@ -139,9 +142,10 @@ let closure_10 = createStyles.createStyles(obj2);
 size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/projects/native/ConjureProjectMoreSheet.tsx");
 
-export default function ConjureProjectMoreSheet(arg0) {
-  ({ guildId: require, onMakeCopy } = arg0);
-  const merged = Object.assign(arg0, Object.assign({ guildId: 0, onMakeCopy: 0 }));
+export default function ConjureProjectMoreSheet(presence) {
+  ({ guildId: require, onMakeCopy } = presence);
+  presence = presence.presence;
+  const merged = Object.assign(presence, Object.assign({ guildId: 0, onMakeCopy: 0, presence: 0 }));
   const project = merged.project;
   const id = project.id;
   const isConjureProjectMuted = require("conjureProjectMute").useIsConjureProjectMuted(id);
@@ -207,18 +211,24 @@ export default function ConjureProjectMoreSheet(arg0) {
   const obj9 = { dismissAccessibilityLabel: null, children: null };
   const intl = require("util").intl;
   obj9.dismissAccessibilityLabel = intl.string(onMakeCopy(merged[13]).OsD9T0);
-  const items2 = [
-    closure_7(MoreHeader, { project }),
-    result1.map((rows) => {
-      rows = rows.rows;
-      ({ key, title } = rows);
-      return closure_1_7(
-        require("TableRowGroup").TableRowGroup,
-        { title, hasIcons: true, children: rows.map((row) => closure_1_7(closure_1_12, { row }, row.key)) },
-        key,
-      );
-    }),
-  ];
+  const items2 = [closure_7(MoreHeader, { project }), ,];
+  let tmp15Result = null;
+  if (null != presence) {
+    const obj14 = { project, previewApplicationId: null, previewFrameId: null, inSheet: true, onBeforeOpen: null };
+    ({ previewApplicationId: obj10.previewApplicationId, previewFrameId: obj10.previewFrameId } = presence);
+    obj14.onBeforeOpen = close;
+    tmp15Result = closure_7(onMakeCopy(tmp3[31]), obj14);
+  }
+  items2[1] = tmp15Result;
+  items2[2] = result1.map((rows) => {
+    rows = rows.rows;
+    ({ key, title } = rows);
+    return closure_1_7(
+      require("TableRowGroup").TableRowGroup,
+      { title, hasIcons: true, children: rows.map((row) => closure_1_7(closure_1_13, { row }, row.key)) },
+      key,
+    );
+  });
   obj9.children = items2;
   return closure_8(require("ActionSheet").ActionSheet, obj9);
 }

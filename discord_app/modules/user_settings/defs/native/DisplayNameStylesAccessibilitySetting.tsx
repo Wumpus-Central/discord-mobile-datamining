@@ -13,13 +13,13 @@ function useValue() {
 function onValueChange(enabled) {
   const result = AccessibilityActionCreators.setDisplayNameStylesEnabled(enabled);
 }
-const SettingBuilders = fn(12528);
+const SettingBuilders = fn(12539);
 const toggle = SettingBuilders.createToggle({
   useTitle() {
     const intl = util.intl;
     return intl.string(_modDef3491["2gFUEw"]);
   },
-  parent: fn(8658).MobileUserSettings.ACCESSIBILITY,
+  parent: fn(8659).MobileUserSettings.ACCESSIBILITY,
   useValue,
   onValueChange,
 });

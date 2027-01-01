@@ -241,7 +241,7 @@ function AddConnectionButton(locked) {
     obj2.onCompleteIdentityApplication = function onCompleteIdentityApplication(arg0) {
       return closure_1_0(closure_2_9, arg0);
     };
-    obj.openLazy(asyncRequireImpl(21183, dependencyMap.paths), combined, obj2);
+    obj.openLazy(asyncRequireImpl(21189, dependencyMap.paths), combined, obj2);
   };
   return closure_10(components_Button_Button.Button, obj);
 }
@@ -427,7 +427,7 @@ export default function GuildSettingsRolesEditConnectionsControls(guild) {
         connectionType,
         connectionMetadataField: "t",
         applicationId,
-        operator: "fileFinishedImporting",
+        operator: "backgroundColor",
         value: null,
       };
       items.push(obj);

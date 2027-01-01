@@ -3,6 +3,7 @@ import _modDef4499 from "../intl/ConjureUntranslated.messages.js";
 import getTimestampString from "../../notification_center/getTimestampString.tsx";
 import conjureUnread from "../chat/conjureUnread.tsx";
 import conjureProjectMute from "../projects/conjureProjectMute.tsx";
+import ConjureRemixStoreDefault from "../remix/ConjureRemixStore.tsx";
 import ConjurePublishTypes from "../publish/ConjurePublishTypes.tsx";
 import conjureRailActivity from "../rail/conjureRailActivity.tsx";
 import UserSettingsProtoStore from "../../user_settings/UserSettingsProtoStore.tsx";
@@ -66,7 +67,14 @@ function readConjureHomeProjectState(id) {
   }
   return str;
 }
-let items = [ConjureProjectStore, ConjureChatStore, ReadStateStore, UserSettingsProtoStore, ConjurePublishStatusStore];
+let items = [
+  ConjureProjectStore,
+  ConjureChatStore,
+  ConjureRemixStoreDefault,
+  ReadStateStore,
+  UserSettingsProtoStore,
+  ConjurePublishStatusStore,
+];
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/home/conjureHomeProjectState.tsx");
 
@@ -193,9 +201,9 @@ export function useConjureProjectItemState(project) {
     num = 0;
   }
   closure_1 = tmp;
-  let result = id(11059).conjureProjectHasBuild(project, null);
+  let result = id(11061).conjureProjectHasBuild(project, null);
   dependencyMap = result;
-  let obj = id(11059);
+  let obj = id(11061);
   items = [id, num > 0, result];
   return id(504).useStateFromStoresObject(
     items,

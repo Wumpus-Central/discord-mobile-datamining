@@ -78,7 +78,7 @@ const Constants = fn(1071);
   UpsellTypes: closure_14,
 } = Constants);
 const BOOLEAN_CHOICES = fn(6896).BOOLEAN_CHOICES;
-const ApplicationCommandsConstants = fn(11714);
+const ApplicationCommandsConstants = fn(11725);
 ({ AUTOCOMPLETE_EMOJI_ROW_HEIGHT: closure_16, AUTOCOMPLETE_ROW_HEIGHT: closure_17 } = ApplicationCommandsConstants);
 const ChannelAutocompleteConstants = fn(6897);
 ({
@@ -89,7 +89,7 @@ const ChannelAutocompleteConstants = fn(6897);
   GAME_MENTION_INPUT_PREFIX: closure_22,
   TIMESTAMP_MENTION_INPUT_PREFIX: closure_23,
 } = ChannelAutocompleteConstants);
-const AutocompleteTypes = fn(11883).AutocompleteTypes;
+const AutocompleteTypes = fn(11894).AutocompleteTypes;
 const EmojiInteractionPoint = fn(1395).EmojiInteractionPoint;
 const jsxProd = fn(21);
 ({ jsx: closure_26, Fragment: closure_27, jsxs: closure_28 } = jsxProd);
@@ -986,9 +986,9 @@ class ACWrapper {
       () =>
         autocompleteType === AutocompleteTypes.GAME_MENTIONS
           ? () => {
-              const gameSearchSession = analyticsLocations(9233).getGameSearchSession(
-                analyticsLocations(9814).GameSearchSurface.CHAT_MENTION,
-                analyticsLocations(9234).GameSearchFilterGroup.DEFAULT,
+              const gameSearchSession = analyticsLocations(9234).getGameSearchSession(
+                analyticsLocations(9816).GameSearchSurface.CHAT_MENTION,
+                analyticsLocations(9235).GameSearchFilterGroup.DEFAULT,
               );
               return gameSearchSession.end();
             }

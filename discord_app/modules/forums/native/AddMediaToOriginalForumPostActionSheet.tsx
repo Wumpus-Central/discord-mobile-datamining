@@ -90,7 +90,7 @@ let closure_16 = async function _upload2(arg0) {
                 guildId: id.id,
                 analyticsLocations,
               };
-              closure_1(10187)(obj4);
+              closure_1(10189)(obj4);
               const obj3 = closure_1(5835);
             }
             const obj2 = closure_0(6772);
@@ -101,8 +101,8 @@ let closure_16 = async function _upload2(arg0) {
           });
           closure_132_5.on("complete", () => {
             dependencyMap(false);
-            closure_1(10183).clearAll(closure_1_0, ChannelMessage.ChannelMessage);
-            const obj = closure_1(10183);
+            closure_1(10185).clearAll(closure_1_0, ChannelMessage.ChannelMessage);
+            const obj = closure_1(10185);
             closure_1(5835).hideActionSheet();
           });
           const messages = closure_133_10.getMessages(closure_132_0);
@@ -258,7 +258,7 @@ let closure_16 = async function _upload2(arg0) {
   }
 };
 const View = fn(17).View;
-const DraftType = fn(8449).DraftType;
+const DraftType = fn(8450).DraftType;
 const Constants = fn(1071);
 ({ AbortCodes: closure_11, Endpoints: closure_12 } = Constants);
 const jsxProd = fn(21);

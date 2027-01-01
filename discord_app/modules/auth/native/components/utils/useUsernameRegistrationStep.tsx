@@ -10,8 +10,8 @@ import UniqueUsernamesStore from "../../../../unique_usernames/UniqueUsernamesSt
 const require = globalThis.__r;
 
 require = fn;
-const useRegistrationUIStore = fn(18782).useRegistrationUIStore;
-const RegistrationConstants = fn(18783);
+const useRegistrationUIStore = fn(18796).useRegistrationUIStore;
+const RegistrationConstants = fn(18797);
 ({ authStateToRegisterTransitionStep: metroImportDefault, RegistrationTransitionActionTypes: closure_8 } =
   RegistrationConstants);
 const size = fn(2);

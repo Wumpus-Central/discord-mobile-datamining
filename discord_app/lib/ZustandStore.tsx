@@ -55,8 +55,8 @@ export function createZustandStore(arg0) {
       }
       return closure_1((arg0) => arg0[closure_0], tmp);
     },
-    getField(blocklist) {
-      return closure_1.getState()[blocklist];
+    getField(keyboard) {
+      return closure_1.getState()[keyboard];
     },
     subscribe(arg0, arg1, arg2) {
       return closure_1.subscribe(arg0, arg1, arg2);

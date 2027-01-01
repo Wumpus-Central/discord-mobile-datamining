@@ -1,7 +1,7 @@
 // discord_app/modules/user_settings/profiles/native/profile_editor_v2/CollectiblesNoneOptionTile.tsx
 import nativeDefault from "../../../../../../discord_common/js/packages/tokens/native.tsx";
 import util from "../../../../../intl/index.native.tsx";
-import _modDef8917 from "../../../../../../_runtime/metro/08917__.js";
+import _modDef8918 from "../../../../../../_runtime/metro/08918__.js";
 import noop from "../../../../../../_runtime/metro/00019__.js";
 
 require = fn;
@@ -43,7 +43,7 @@ export function CollectiblesNoneOptionTile(isGuildProfile) {
   const obj = { size, isSelected, onSelect, name: stringResult, children: null };
   items = [
     React3(tmp6(1189).Icon, {
-      source: _modDef8917,
+      source: _modDef8918,
       size: tmp6(1189).IconSizes.LARGE,
       style: tmp.icon,
       resizeMode: "contain",
@@ -57,5 +57,5 @@ export function CollectiblesNoneOptionTile(isGuildProfile) {
     }),
   ];
   obj.children = items;
-  return React4(tmp6(8915).CollectiblesOptionTile, obj);
+  return React4(tmp6(8916).CollectiblesOptionTile, obj);
 }

@@ -563,13 +563,32 @@ VoiceEngineModule.VoiceEngine.setVoiceProcessingErrorCallback = (arg0) => {
   global = arg0;
   return arg0;
 };
-let closure_142_0 = (imgdata) => {
-  items = [imgdata.imgdata];
+let closure_142_0 = (pcm) => {
+  items = [Buffer.from(pcm.pcm, "base64").buffer];
   return items;
 };
 let closure_142_1 = null;
 const VoiceEngineEmitter14 = VoiceEngineModule.VoiceEngineEmitter;
-VoiceEngineEmitter14.addListener("on-broadcast-thumbnail", (arg0) => {
+VoiceEngineEmitter14.addListener("microphone-audio", (arg0) => {
+  let applyResult;
+  if (global != null) {
+    items = [];
+    HermesBuiltin.arraySpread(require(arg0), 0);
+    applyResult = HermesBuiltin.apply(items, undefined);
+  }
+  return applyResult;
+});
+VoiceEngineModule.VoiceEngine.setMicrophoneStreamCallback = (arg0) => {
+  global = arg0;
+  return arg0;
+};
+let closure_143_0 = (imgdata) => {
+  items = [imgdata.imgdata];
+  return items;
+};
+let closure_143_1 = null;
+const VoiceEngineEmitter15 = VoiceEngineModule.VoiceEngineEmitter;
+VoiceEngineEmitter15.addListener("on-broadcast-thumbnail", (arg0) => {
   let applyResult;
   if (global != null) {
     items = [];
@@ -591,13 +610,13 @@ VoiceEngineModule.VoiceEngine.setBroadcastThumbnailCallback = (arg0, arg1, arg2,
     throw new TypeError("Trying to call a non-function");
   }
 };
-let closure_143_0 = (arg0) => {
+let closure_144_0 = (arg0) => {
   items = [arg0];
   return items;
 };
-let closure_143_1 = null;
-const VoiceEngineEmitter15 = VoiceEngineModule.VoiceEngineEmitter;
-VoiceEngineEmitter15.addListener("audio-input-initialized", (arg0) => {
+let closure_144_1 = null;
+const VoiceEngineEmitter16 = VoiceEngineModule.VoiceEngineEmitter;
+VoiceEngineEmitter16.addListener("audio-input-initialized", (arg0) => {
   let applyResult;
   if (global != null) {
     items = [];

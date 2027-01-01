@@ -318,7 +318,7 @@ function handleConnectionOpen() {
           guildId,
           channelId: currentSidebarChannelId,
           messageId: ChannelSectionStore.getCurrentSidebarMessageId(id),
-          skipFirstUnreadRecovery: "t",
+          skipFirstUnreadRecovery: "isArray",
         };
         fetchMessages(obj4);
       }
@@ -361,7 +361,7 @@ function loadSelectedChannelIfNecessary() {
             guildId,
             channelId: currentSidebarChannelId,
             messageId: ChannelSectionStore.getCurrentSidebarMessageId(id3),
-            skipFirstUnreadRecovery: "t",
+            skipFirstUnreadRecovery: "isArray",
           };
           fetchMessages(obj9);
         }
@@ -374,7 +374,7 @@ function loadSelectedChannelIfNecessary() {
             guildId: guildId1,
             channelId: currentSidebarChannelId1,
             messageId: ChannelSectionStore.getCurrentSidebarMessageId(id),
-            skipFirstUnreadRecovery: "t",
+            skipFirstUnreadRecovery: "isArray",
           };
           fetchMessages(obj10);
         }
@@ -395,7 +395,7 @@ function handleChannelSelect(skipMessageFetch) {
         guildId,
         channelId: currentSidebarChannelId,
         messageId: ChannelSectionStore.getCurrentSidebarMessageId(channelId),
-        skipFirstUnreadRecovery: "t",
+        skipFirstUnreadRecovery: "isArray",
       };
       fetchMessages(obj3);
     }
@@ -429,7 +429,7 @@ function handleChannelSectionStoreChange() {
             guildId,
             channelId: currentSidebarChannelId,
             messageId: ChannelSectionStore.getCurrentSidebarMessageId(channelId),
-            skipFirstUnreadRecovery: "t",
+            skipFirstUnreadRecovery: "isArray",
           };
           fetchMessages(obj);
         }

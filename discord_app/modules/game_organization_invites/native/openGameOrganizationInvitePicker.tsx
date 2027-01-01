@@ -10,7 +10,7 @@ const result = size.fileFinishedImporting(
 );
 
 export default function openGameOrganizationInvitePicker(userId, source) {
-  ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(12881, dependencyMap.paths), closure_3, {
+  ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(12892, dependencyMap.paths), closure_3, {
     userId,
     source,
   });

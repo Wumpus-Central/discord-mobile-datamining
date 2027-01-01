@@ -180,15 +180,15 @@ export function useRequestConjureMentionedUsers(text) {
   );
 }
 export function withConjureMentionNames(text) {
-  const f103842 = (arg0) => user.getUser(arg0);
-  const f103843 = (arg0) => attachment.getAttachment(arg0);
+  const f103931 = (arg0) => user.getUser(arg0);
+  const f103932 = (arg0) => attachment.getAttachment(arg0);
   return text.replace(closure_6, (arg0, arg1, arg2) => {
     if (null == arg1) {
       let str2 = arg2;
       if (arg2 == null) {
         str2 = "";
       }
-      const tmp7Result = f134828(str2);
+      const tmp7Result = f134937(str2);
       let name;
       if (tmp7Result != null) {
         name = tmp7Result.name;
@@ -201,7 +201,7 @@ export function withConjureMentionNames(text) {
       return "@" + name;
     } else {
       let combined = arg0;
-      const tmp3 = f134827(arg1);
+      const tmp3 = f134936(arg1);
       if (null != tmp3) {
         const _HermesInternal = HermesInternal;
         combined = "@" + closure_0(5599).getName(tmp3);
@@ -218,15 +218,15 @@ export function useConjureMentionNames(trimmed) {
   return require("initialize").useStateFromStores(
     items,
     () => {
-      const f134827 = (arg0) => user.getUser(arg0);
-      const f134828 = (arg0) => attachment.getAttachment(arg0);
+      const f134936 = (arg0) => user.getUser(arg0);
+      const f134937 = (arg0) => attachment.getAttachment(arg0);
       return trimmed.replace(re6, (arg0, arg1, arg2) => {
         if (null == arg1) {
           let str2 = arg2;
           if (arg2 == null) {
             str2 = "";
           }
-          const tmp7Result = f134828(str2);
+          const tmp7Result = f134937(str2);
           let name;
           if (tmp7Result != null) {
             name = tmp7Result.name;
@@ -239,7 +239,7 @@ export function useConjureMentionNames(trimmed) {
           return "@" + name;
         } else {
           let combined = arg0;
-          const tmp3 = f134827(arg1);
+          const tmp3 = f134936(arg1);
           if (null != tmp3) {
             const _HermesInternal = HermesInternal;
             combined = "@" + closure_0(5599).getName(tmp3);

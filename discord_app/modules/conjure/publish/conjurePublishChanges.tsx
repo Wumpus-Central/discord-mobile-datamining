@@ -997,8 +997,8 @@ export function useConjurePublishChanges(projectId) {
           previewApplication: null,
           pendingBotPermissions: null,
           liveCoverImage: "t",
-          previewCoverImage: "AnalyticEvents",
-          removedBotPermissions: null,
+          previewCoverImage: "unicodeVersion",
+          removedBotPermissions: true,
         };
       }
       return obj;

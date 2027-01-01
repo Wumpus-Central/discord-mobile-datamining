@@ -823,7 +823,7 @@ function ThemePicker(defaultIndex) {
           }
           const obj = { theme: tmp4, children: null };
           const obj2 = { navigation };
-          obj.children = obj4(dependencyMap(9297), obj2);
+          obj.children = obj4(dependencyMap(9299), obj2);
           return obj4(closure_0(5431).ThemeContextProvider, obj);
         } else {
           return null;
@@ -896,7 +896,7 @@ function ThemePicker(defaultIndex) {
       hasOnyxNux,
       onThemeSelected: callback4,
     };
-    let tmp62 = obj4(tmp6(18000), obj5);
+    let tmp62 = obj4(tmp6(18014), obj5);
     let tmp63 = obj4;
   } else {
     let tmp58;
@@ -910,7 +910,7 @@ function ThemePicker(defaultIndex) {
     let obj6 = { style: tmp.segmentedControlContainer, ref, onLayout, children: null };
     let obj7 = { theme: tmp58, children: null };
     let obj8 = { variant: "experimental_Large", state: segmentedControlState };
-    obj7.children = obj4(tmp3(9482).SegmentedControl, obj8);
+    obj7.children = obj4(tmp3(9484).SegmentedControl, obj8);
     const items15 = [obj4(tmp3(5431).ThemeContextProvider, obj7)];
     const obj9 = { animated: true, variant: "body-xs/medium", style: null, children: null };
     const items16 = [obj4.headerSecondary, tmp.textCentered];
@@ -940,7 +940,7 @@ function ThemePicker(defaultIndex) {
     }
     _undefined(str);
   }, items17);
-  const memo3 = obj2.useMemo(tmp6(18010), []);
+  const memo3 = obj2.useMemo(tmp6(18024), []);
   const obj10 = {
     themes: mobileThemes,
     themeIndex,
@@ -955,8 +955,8 @@ function ThemePicker(defaultIndex) {
     result = isPreview;
   }
   if (result) {
-    result = tmp3(16606).isNitroGatedMobileTheme(mobileThemes[themeIndex]);
-    const tmp3Result16 = tmp3(16606);
+    result = tmp3(16620).isNitroGatedMobileTheme(mobileThemes[themeIndex]);
+    const tmp3Result16 = tmp3(16620);
   }
   obj10.isNitroLocked = result;
   const tmp63Result = tmp63(SettingsAppearanceChannelListDefault, obj10);
@@ -970,7 +970,7 @@ function ThemePicker(defaultIndex) {
   let tmp63Result2 = null;
   if ("nitro" === themeSelector) {
     const obj12 = { themes: mobileThemes, themeIndex, isDimmed: true };
-    tmp63Result2 = tmp63(tmp6(18031), obj12);
+    tmp63Result2 = tmp63(tmp6(18045), obj12);
   }
   const items19 = [tmp63Result2];
   const items20 = [tmp.container, ,];

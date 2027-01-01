@@ -26,10 +26,10 @@ class ChatInputCover {
       () => ({
         imperativeHandle() {
           return {
-            focused(setFocused) {
+            focused(conjureCopyNotice) {
               let tmp = closure_1_0;
               if (closure_1_0) {
-                tmp = setFocused;
+                tmp = conjureCopyNotice;
               }
               if (tmp) {
                 tmp = dependencyMap !== flag(1635).KeyboardTypes.SYSTEM;

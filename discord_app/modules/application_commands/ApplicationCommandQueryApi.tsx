@@ -177,7 +177,7 @@ function useCommandsForApplication(isUserInstalled, arg1, arg2) {
     return obj;
   }, items);
 }
-let ApplicationCommandIndexStore = fn(10166);
+let ApplicationCommandIndexStore = fn(10168);
 ({
   useContextIndexState: closure_6,
   useDiscoveryState: metroImportDefault,
@@ -188,7 +188,7 @@ let ApplicationCommandIndexStore = ApplicationCommandIndexStore_mod;
 const BuiltInSectionId = fn(6896).BuiltInSectionId;
 const NOOP = fn(1071).NOOP;
 let items = [fn(2126).ApplicationCommandType.CHAT];
-let section = { id: "placeholder-section", type: fn(8485).ApplicationCommandSectionType.APPLICATION, name: "" };
+let section = { id: "placeholder-section", type: fn(8486).ApplicationCommandSectionType.APPLICATION, name: "" };
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/application_commands/ApplicationCommandQueryApi.tsx");
 
@@ -587,7 +587,7 @@ export function useCommand(arg0, commandId) {
         }
       }
     }
-    return { command: "AnalyticEvents", application: "Symbol" };
+    return { command: "fileFinishedImporting", application: "AnalyticEvents" };
   }, items);
 }
 export { useCommandsForApplication };

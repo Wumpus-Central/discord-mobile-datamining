@@ -140,7 +140,7 @@ function useShouldDisableInteractiveComponents(channel_id) {
   if (channel != null) {
     guild_id = channel.guild_id;
   }
-  const obj5 = channel(8660);
+  const obj5 = channel(8661);
   const isThreadModerator = channel(7949).useIsThreadModerator(channel);
   const tmpResult = channel(7949);
   let tmp9 = !stateFromStores;
@@ -479,9 +479,9 @@ export function ComponentStateContextProvider(children) {
     }
   }, items)}>{children.children}</redux.Provider>;
 }
-export function useComponentState(type, arg1) {
+export function useComponentState(button, arg1) {
   const context = noop.useContext(closure_20);
-  return context.useComponentState(type, arg1);
+  return context.useComponentState(button, arg1);
 }
 export function useGetActionComponentState() {
   const context = noop.useContext(closure_20);

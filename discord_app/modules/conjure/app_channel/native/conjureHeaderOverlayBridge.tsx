@@ -1,7 +1,7 @@
 // discord_app/modules/conjure/app_channel/native/conjureHeaderOverlayBridge.tsx
 import URLUtilsDefault from "../../../../utils/URLUtils.tsx";
 import EmbeddedAppTypes from "../../../embedded_apps/EmbeddedAppTypes.tsx";
-import WebView from "../../../../../_runtime/08223_WebView.js";
+import WebView from "../../../../../_runtime/08224_WebView.js";
 import getPostMessageJavaScriptDefault from "../../../embedded_apps/native/webview/getPostMessageJavaScript.tsx";
 import asyncGeneratorStep from "../../../../../_runtime/00005_asyncGeneratorStep.js";
 import FramesStore from "../../../frames/FramesStore.tsx";
@@ -91,7 +91,7 @@ let closure_16 = async function _injectToFrame(arg0) {
     }
   }
 };
-const ConjureAppChannelHeaderOverlayStore = fn(14928);
+const ConjureAppChannelHeaderOverlayStore = fn(14941);
 ({
   getConjureHeaderInsets: hasOwnProperty,
   parseHeaderOverlayMode: closure_6,

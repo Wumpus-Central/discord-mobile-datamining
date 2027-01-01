@@ -78,9 +78,9 @@ const conjurePendingViewPlacementStore = new ConjurePendingViewPlacementStore(Di
       closure_6[projectId] = baseRequestedAppLauncher;
       let activity;
       if (obj3.byProject[projectId] != null) {
-        activity = tmp5.activity;
+        activity = tmp4.activity;
       }
-      let flag = activity !== placement.activity || tmp5.voiceChannel !== placement.voiceChannel;
+      let flag = activity !== placement.activity || tmp4.voiceChannel !== placement.voiceChannel;
       if (flag) {
         obj = { byProject: null };
         obj3 = {};

@@ -273,7 +273,7 @@ export default function SoundboardSoundEditModalRootScreen(localSource) {
                   obj5.localSource = tmp77;
                   obj5.durationMs = first4;
                   obj5.trim = first5;
-                  ref.current = emojiId(21078).createSoundboardSound(obj5);
+                  ref.current = emojiId(21084).createSoundboardSound(obj5);
                   v4 = 3;
                   c7 = 1;
                   const obj8 = { value: ref.current, done: false };
@@ -299,7 +299,7 @@ export default function SoundboardSoundEditModalRootScreen(localSource) {
                   obj9.emojiName = emojiName;
                   v4 = 4;
                   c7 = 1;
-                  const obj10 = { value: emojiId(12507).updateSound(obj9), done: false };
+                  const obj10 = { value: emojiId(12518).updateSound(obj9), done: false };
                   return obj10;
                 }
               }

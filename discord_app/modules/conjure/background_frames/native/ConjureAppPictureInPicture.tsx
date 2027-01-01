@@ -190,7 +190,7 @@ const View = fn(17).View;
 let ThemeTypes = fn(1071).ThemeTypes;
 const FramesConstants = fn(5580);
 ({ asLaunched: closure_8, FrameLayoutModes } = FramesConstants);
-const MIN_PAN_GESTURE_MOVE = fn(12252).MIN_PAN_GESTURE_MOVE;
+const MIN_PAN_GESTURE_MOVE = fn(12263).MIN_PAN_GESTURE_MOVE;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
 let DeviceUtils = fn(5355);
@@ -205,7 +205,7 @@ let obj = { size: "xs", color: nativeDefault.colors.ICON_STRONG };
 const sum = nativeDefault.space.PX_24 + 2 * nativeDefault.space.PX_6;
 let presentation = {
   layoutMode: FrameLayoutModes.PIP,
-  portraitSafeAreasConfig: fn(20342).DEFAULT_PORTRAIT_LETTERBOX_CONFIG,
+  portraitSafeAreasConfig: fn(20348).DEFAULT_PORTRAIT_LETTERBOX_CONFIG,
 };
 const createStyles = fn(5398);
 let obj3 = {
@@ -929,7 +929,7 @@ export default noop.memo(function ConjureAppPictureInPicture(frameId) {
       importantForAccessibility: "no-hide-descendants",
       children: null,
     };
-    const obj10 = { frameId, level: tmp2(12308).FrameStackLevel.AboveAppContent, presentation };
+    const obj10 = { frameId, level: tmp2(12319).FrameStackLevel.AboveAppContent, presentation };
     const items18 = [c10(FrameRenderTargetDefault, obj10)];
     let tmp56Result = null;
     if (c12) {

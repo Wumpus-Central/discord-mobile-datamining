@@ -160,4 +160,4 @@ const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/rail/ConjurePinnedAppsStore.tsx");
 
 export default conjurePinnedAppsStore;
-export const MAX_PINNED_CONJURE_APPS = fn(7995).MAX_PINNED_CONJURE_APPS;
+export const MAX_PINNED_CONJURE_APPS = fn(7996).MAX_PINNED_CONJURE_APPS;

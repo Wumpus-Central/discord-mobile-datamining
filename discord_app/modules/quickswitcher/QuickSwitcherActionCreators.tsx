@@ -2,6 +2,7 @@
 import DispatcherDefault from "../../Dispatcher.tsx";
 import router_utils from "../routing/router_utils.tsx";
 import AnalyticsUtilsDefault from "../../utils/AnalyticsUtils.tsx";
+import conjureServerProject from "../conjure/server_workspace/conjureServerProject.tsx";
 import transitionToChannel from "../routing/transitionToChannel.tsx";
 import useGuildIdForChannelRoute from "../routing/useGuildIdForChannelRoute.tsx";
 import ChannelRTCActionCreatorsDefault from "../../actions/ChannelRTCActionCreators.tsx";
@@ -241,7 +242,7 @@ function switchToResult(record) {
       const obj3 = { state: null, navigationReplace: true };
       const obj4 = { analyticsSource: obj2 };
       obj3.state = obj4;
-      if (tmp5Result14.switchToOpenChannelTab(id4, "quick_switcher", obj3)) {
+      if (tmp5Result16.switchToOpenChannelTab(id4, "quick_switcher", obj3)) {
         const activeTab = ChannelTabsStore.getActiveTab();
         let kind;
         if (activeTab != null) {
@@ -252,9 +253,9 @@ function switchToResult(record) {
         }
       } else {
         const result = transitionToChannel.transitionToChannelFromDirectNavigation(id4, obj3);
-        const tmp5Result15 = transitionToChannel;
+        const tmp5Result17 = transitionToChannel;
       }
-      tmp5Result14 = ChannelTabsActionCreators;
+      tmp5Result16 = ChannelTabsActionCreators;
     }
   } else if (sortByMatchScore.AutocompleterResultTypes.VOICE_CHANNEL === type) {
     const channel1 = ChannelStore.getChannel(record.id);
@@ -266,13 +267,13 @@ function switchToResult(record) {
         const voiceChannel = SelectedChannelActionCreatorsDefault.selectVoiceChannel(record.id);
         const tmp2Result7 = SelectedChannelActionCreatorsDefault;
         ChannelTabsActionCreators.showCallViewOnJoin(record.id);
-        const tmp5Result16 = ChannelTabsActionCreators;
+        const tmp5Result18 = ChannelTabsActionCreators;
       }
       const id3 = channel1.id;
       const obj5 = { state: null, navigationReplace: true };
       const obj6 = { analyticsSource: obj2 };
       obj5.state = obj6;
-      if (tmp5Result17.switchToOpenChannelTab(id3, "quick_switcher", obj5)) {
+      if (tmp5Result19.switchToOpenChannelTab(id3, "quick_switcher", obj5)) {
         const activeTab1 = ChannelTabsStore.getActiveTab();
         let kind1;
         if (activeTab1 != null) {
@@ -283,9 +284,9 @@ function switchToResult(record) {
         }
       } else {
         const result1 = transitionToChannel.transitionToChannelFromDirectNavigation(id3, obj5);
-        const tmp5Result18 = transitionToChannel;
+        const tmp5Result20 = transitionToChannel;
       }
-      tmp5Result17 = ChannelTabsActionCreators;
+      tmp5Result19 = ChannelTabsActionCreators;
     }
   } else if (sortByMatchScore.AutocompleterResultTypes.USER === type) {
     const dMFromUserId = ChannelStore.getDMFromUserId(record.id);
@@ -294,14 +295,14 @@ function switchToResult(record) {
       let result2 = null != channel2;
       if (result2) {
         result2 = useGuildIdForChannelRoute.shouldOpenInFavoritesGuild(channel2, "QuickSwitcher");
-        const tmp5Result19 = useGuildIdForChannelRoute;
+        const tmp5Result21 = useGuildIdForChannelRoute;
       }
       if (result2) {
         router_utils.transitionTo(closure_1_19.CHANNEL(gesture, channel2.id), {
           openChannel: true,
           navigationReplace: true,
         });
-        const tmp5Result20 = router_utils;
+        const tmp5Result22 = router_utils;
       } else {
         const obj7 = { recipientIds: null, location: "Quickswitcher" };
         items = [record.id];
@@ -314,14 +315,14 @@ function switchToResult(record) {
         ChannelStore.getDMFromUserId(record.id),
       );
       const tmp2Result9 = DimensionActionCreatorsDefault;
-      const tmp34 = result2 ? gesture : state;
+      const tmp36 = result2 ? gesture : state;
     } else {
       ChannelTabsActionCreators;
     }
   } else if (sortByMatchScore.AutocompleterResultTypes.GROUP_DM === type) {
     const id2 = record.id;
     const obj8 = { navigationReplace: true };
-    if (tmp5Result22.switchToOpenChannelTab(id2, "quick_switcher", obj8)) {
+    if (tmp5Result24.switchToOpenChannelTab(id2, "quick_switcher", obj8)) {
       const activeTab2 = ChannelTabsStore.getActiveTab();
       let kind2;
       if (activeTab2 != null) {
@@ -334,9 +335,9 @@ function switchToResult(record) {
       let result3 = guildId1;
     } else {
       result3 = transitionToChannel.transitionToChannelFromDirectNavigation(id2, obj8);
-      const tmp5Result23 = transitionToChannel;
+      const tmp5Result25 = transitionToChannel;
     }
-    tmp5Result22 = ChannelTabsActionCreators;
+    tmp5Result24 = ChannelTabsActionCreators;
     if (result3 == null) {
       result3 = state;
     }
@@ -368,7 +369,7 @@ function switchToResult(record) {
       })(record.inviteCode);
     } else {
       const result4 = safeTransitionTo.safeTransitionToForDirectNavigation(record.path, { navigationReplace: true });
-      const tmp5Result24 = safeTransitionTo;
+      const tmp5Result26 = safeTransitionTo;
     }
   } else if (sortByMatchScore.AutocompleterResultTypes.IN_APP_NAVIGATION === type) {
     if (record.record.type !== InAppNavigationType.SETTINGS) {
@@ -380,9 +381,22 @@ function switchToResult(record) {
         obj11.analyticsLocations = items1;
         obj11.analyticsSource = AnalyticsLocationDefault.QUICK_SWITCHER;
         CollectiblesActionCreators.openCollectiblesShop(obj11);
-        const tmp5Result26 = CollectiblesActionCreators;
+        const tmp5Result28 = CollectiblesActionCreators;
       } else {
-        safeTransitionToDefault(record.path, { navigationReplace: true });
+        if (record.record.type !== InAppNavigationType.CONJURE_PROJECT) {
+          if (record.record.type !== InAppNavigationType.CONJURE_HOME) {
+            safeTransitionToDefault(record.path, { navigationReplace: true });
+          }
+        }
+        if (record.record.type === InAppNavigationType.CONJURE_PROJECT) {
+          if (null != record.record.projectId) {
+            let path = conjureServerProject.conjureProjectRoute(record.record.projectId);
+            const tmp5Result29 = conjureServerProject;
+          }
+          router_utils.transitionTo(path, { navigationReplace: true });
+          const tmp5Result30 = router_utils;
+        }
+        path = record.record.path;
       }
     }
   }
@@ -450,7 +464,7 @@ let closure_29 = async function _openInviteFromQuickSwitcher(arg0) {
     }
   }
 };
-const InAppNavigationType = fn(6271).InAppNavigationType;
+let InAppNavigationType = fn(6271).InAppNavigationType;
 const ChannelRecordBase = fn(5253).ChannelRecordBase;
 const Constants = fn(1071);
 ({
@@ -466,23 +480,23 @@ const Constants = fn(1071);
 const isStaticChannelRoute = fn(5256).isStaticChannelRoute;
 const CollectibleShopTab = fn(1073).CollectibleShopTab;
 let obj = {};
-obj[fn(9225).AutocompleterQuerySymbols.USER] = fn(9225).AutocompleterResultTypes.USER;
-obj[fn(9225).AutocompleterQuerySymbols.TEXT_CHANNEL] = fn(9225).AutocompleterResultTypes.TEXT_CHANNEL;
-obj[fn(9225).AutocompleterQuerySymbols.VOICE_CHANNEL] = fn(9225).AutocompleterResultTypes.VOICE_CHANNEL;
-obj[fn(9225).AutocompleterQuerySymbols.GUILD] = fn(9225).AutocompleterResultTypes.GUILD;
-obj[fn(9225).AutocompleterQuerySymbols.GAME_PROFILE] = fn(9225).AutocompleterResultTypes.GAME_PROFILE;
+obj[fn(9226).AutocompleterQuerySymbols.USER] = fn(9226).AutocompleterResultTypes.USER;
+obj[fn(9226).AutocompleterQuerySymbols.TEXT_CHANNEL] = fn(9226).AutocompleterResultTypes.TEXT_CHANNEL;
+obj[fn(9226).AutocompleterQuerySymbols.VOICE_CHANNEL] = fn(9226).AutocompleterResultTypes.VOICE_CHANNEL;
+obj[fn(9226).AutocompleterQuerySymbols.GUILD] = fn(9226).AutocompleterResultTypes.GUILD;
+obj[fn(9226).AutocompleterQuerySymbols.GAME_PROFILE] = fn(9226).AutocompleterResultTypes.GAME_PROFILE;
 let closure_22 = Object.freeze(obj);
 const regExp = new RegExp(
   "^" +
-    fn(9225).AutocompleterQuerySymbols.USER +
+    fn(9226).AutocompleterQuerySymbols.USER +
     "|" +
-    fn(9225).AutocompleterQuerySymbols.TEXT_CHANNEL +
+    fn(9226).AutocompleterQuerySymbols.TEXT_CHANNEL +
     "|" +
-    fn(9225).AutocompleterQuerySymbols.VOICE_CHANNEL +
+    fn(9226).AutocompleterQuerySymbols.VOICE_CHANNEL +
     "|\\" +
-    fn(9225).AutocompleterQuerySymbols.GUILD +
+    fn(9226).AutocompleterQuerySymbols.GUILD +
     "|\\" +
-    fn(9225).AutocompleterQuerySymbols.GAME_PROFILE,
+    fn(9226).AutocompleterQuerySymbols.GAME_PROFILE,
 );
 let items = [, ,];
 ({ SETTINGS: arr[0], PLAYGROUND: arr[1], SHOP_ORBS_TAB: arr[2] } = InAppNavigationType);
@@ -554,7 +568,8 @@ export function switchToResultInNewTab(type) {
     prop = null;
   }
   asyncGeneratorStep = undefined;
-  let record;
+  let record2;
+  InAppNavigationType = undefined;
   let path;
   type = type.type;
   if (require("sortByMatchScore").AutocompleterResultTypes.TEXT_CHANNEL !== type) {
@@ -564,12 +579,12 @@ export function switchToResultInNewTab(type) {
           if (tmp2(tmp3[13]).AutocompleterResultTypes.USER === type) {
             trackClose(constants.QUICKSWITCHER_RESULT_SELECTED, type, QuickSwitcherStore.isTabPicker());
             str(tmp3[16]).dispatch({ type: "QUICKSWITCHER_HIDE" });
-            let obj3 = str(tmp3[16]);
+            let obj4 = str(tmp3[16]);
             let obj2 = { type: "QUICKSWITCHER_SWITCH_TO", result: type };
             str(tmp3[16]).dispatch(obj2);
-            let obj4 = str(tmp3[16]);
+            let obj5 = str(tmp3[16]);
             if (tmp2Result.ensureRoomForChannelTab()) {
-              asyncGeneratorStep = ChannelTabsStore.getActiveTabId();
+              asyncGeneratorStep = path.getActiveTabId();
               asyncGeneratorStep(async () => {
                 if (c3 === 2) {
                   c3 = 3;
@@ -601,7 +616,7 @@ export function switchToResultInNewTab(type) {
                         obj5.recipientIds = items;
                         dependencyMap = 1;
                         c3 = 1;
-                        const obj6 = { value: tmp2(8191).openPrivateChannel(obj5), done: false };
+                        const obj6 = { value: tmp2(8192).openPrivateChannel(obj5), done: false };
                         return obj6;
                       }
                     } else if (arg0 === 1) {
@@ -613,7 +628,7 @@ export function switchToResultInNewTab(type) {
                       return obj7;
                     } else {
                       closure_128_0 = value;
-                      const obj = tmp5(14469);
+                      const obj = tmp5(14482);
                       const obj8 = { sourceTabId: closure_129_3, newTabPickerSelection: closure_129_2 };
                       obj.openChannelTabActive(closure_128_0, null, closure_129_1, obj8);
                       c3 = 3;
@@ -656,7 +671,7 @@ export function switchToResultInNewTab(type) {
                         obj5.recipientIds = items;
                         dependencyMap = 1;
                         c3 = 1;
-                        const obj6 = { value: tmp2(8191).openPrivateChannel(obj5), done: false };
+                        const obj6 = { value: tmp2(8192).openPrivateChannel(obj5), done: false };
                         return obj6;
                       }
                     } else if (arg0 === 1) {
@@ -668,7 +683,7 @@ export function switchToResultInNewTab(type) {
                       return obj7;
                     } else {
                       closure_128_0 = value;
-                      const obj = tmp5(14469);
+                      const obj = tmp5(14482);
                       const obj8 = { sourceTabId: closure_129_3, newTabPickerSelection: closure_129_2 };
                       obj.openChannelTabActive(closure_128_0, null, closure_129_1, obj8);
                       c3 = 3;
@@ -681,7 +696,7 @@ export function switchToResultInNewTab(type) {
                 }
               })();
             }
-            tmp2Result = tmp2(tmp3[32]);
+            tmp2Result = tmp2(tmp3[33]);
           } else {
             function navigateInNewTab(path, fn) {
               if (obj.getTabsExperimentEnabled("switchToResultInNewTab")) {
@@ -714,26 +729,42 @@ export function switchToResultInNewTab(type) {
             if (tmp2(tmp3[13]).AutocompleterResultTypes.GUILD === type) {
               const CHANNEL = closure_19.CHANNEL;
               items = [type.record.id];
-              HermesBuiltin.arraySpread(tmp2(tmp3[35]).getGuildTransitionRoute(type.record.id), 1);
+              HermesBuiltin.arraySpread(tmp2(tmp3[36]).getGuildTransitionRoute(type.record.id), 1);
               navigateInNewTab(HermesBuiltin.apply(items, closure_19), () =>
                 transitionToGuild.transitionToGuild(result.record.id, { navigationReplace: true }),
               );
-              const tmp2Result4 = tmp2(tmp3[35]);
+              const tmp2Result5 = tmp2(tmp3[36]);
             } else if (tmp2(tmp3[13]).AutocompleterResultTypes.LINK === type) {
-              record = type.record;
-              if (null != record.inviteCode) {
+              record2 = type.record;
+              if (null != record2.inviteCode) {
                 switchToResult(type);
               } else {
-                navigateInNewTab(record.path, () =>
-                  safeTransitionTo.safeTransitionToForDirectNavigation(record.path, { navigationReplace: true }),
+                navigateInNewTab(record2.path, () =>
+                  safeTransitionTo.safeTransitionToForDirectNavigation(record2.path, { navigationReplace: true }),
                 );
               }
             } else if (tmp2(tmp3[13]).AutocompleterResultTypes.IN_APP_NAVIGATION === type) {
               if (set.has(type.record.type)) {
                 switchToResult(type);
               } else {
-                path = type.record.path;
-                navigateInNewTab(path, () => safeTransitionToDefault(path, { navigationReplace: true }));
+                const record = type.record;
+                InAppNavigationType =
+                  record.type === InAppNavigationType.CONJURE_PROJECT || record.type === tmp7.CONJURE_HOME;
+                if (record.type === InAppNavigationType.CONJURE_PROJECT) {
+                  if (null != record.projectId) {
+                    path = tmp2(tmp3[32]).conjureProjectRoute(record.projectId);
+                    const tmp2Result6 = tmp2(tmp3[32]);
+                  }
+                  navigateInNewTab(path, () => {
+                    if (closure_5) {
+                      let transitionToResult = router_utils.transitionTo(path, { navigationReplace: true });
+                    } else {
+                      transitionToResult = safeTransitionToDefault(path, { navigationReplace: true });
+                    }
+                    return transitionToResult;
+                  });
+                }
+                path = record.path;
               }
             } else {
               switchToResult(type);
@@ -754,15 +785,15 @@ export function switchToResultInNewTab(type) {
     }
     trackClose(constants.QUICKSWITCHER_RESULT_SELECTED, type, QuickSwitcherStore.isTabPicker());
     str(tmp3[16]).dispatch({ type: "QUICKSWITCHER_HIDE" });
-    let obj8 = str(tmp3[16]);
-    let obj5 = { type: "QUICKSWITCHER_SWITCH_TO", result: type };
-    str(tmp3[16]).dispatch(obj5);
     const obj9 = str(tmp3[16]);
-    if (tmp2Result5.ensureRoomForChannelTab()) {
-      const tmp2Result6 = tmp2(tmp3[17]);
+    let obj3 = { type: "QUICKSWITCHER_SWITCH_TO", result: type };
+    str(tmp3[16]).dispatch(obj3);
+    const obj10 = str(tmp3[16]);
+    if (tmp2Result7.ensureRoomForChannelTab()) {
+      const tmp2Result8 = tmp2(tmp3[17]);
       let obj6 = { newTabPickerSelection: prop };
-      tmp2Result6.openChannelTabActive(id, guildId, str, obj6);
+      tmp2Result8.openChannelTabActive(id, guildId, str, obj6);
     }
-    tmp2Result5 = tmp2(tmp3[32]);
+    tmp2Result7 = tmp2(tmp3[33]);
   }
 }

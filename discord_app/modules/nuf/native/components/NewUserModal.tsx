@@ -12,7 +12,7 @@ const NativeModules = fn(17).NativeModules;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
 let closure_7 = new LoggerDefault("SteamContactSync");
-const NativeStackNavigator = fn(10891);
+const NativeStackNavigator = fn(10893);
 const Navigator = NativeStackNavigator.createNativeStackNavigator();
 const createStyles = fn(5398);
 let obj3 = { header: null };
@@ -115,14 +115,14 @@ export default function NewUserModal(arg0) {
     closure_5(Navigator.Screen, {
       name: "enable-notification",
       getComponent() {
-        return closure_0(15885).RedesignNotificationScreen;
+        return closure_0(15899).RedesignNotificationScreen;
       },
       initialParams: { onComplete },
     }),
     closure_5(Navigator.Screen, {
       name: "choose-avatar",
       getComponent() {
-        return closure_0(15890).default;
+        return closure_0(15904).default;
       },
       options() {
         return {
@@ -141,7 +141,7 @@ export default function NewUserModal(arg0) {
                 }),
               );
             };
-            return closure_2_5(closure_1(14318), obj);
+            return closure_2_5(closure_1(14331), obj);
           },
         };
       },
@@ -151,7 +151,7 @@ export default function NewUserModal(arg0) {
       name: "contact-sync",
       options: { headerShown: false },
       getComponent() {
-        return closure_0(14306).ContactSyncOnboardingModal;
+        return closure_0(14319).ContactSyncOnboardingModal;
       },
       initialParams: { onComplete },
     }),
@@ -159,7 +159,7 @@ export default function NewUserModal(arg0) {
       name: "steam-contact-sync",
       options: { headerShown: false },
       getComponent() {
-        return closure_0(15905).default;
+        return closure_0(15919).default;
       },
       initialParams: { onComplete },
     }),
@@ -167,7 +167,7 @@ export default function NewUserModal(arg0) {
       name: "interest-picker",
       options: { headerShown: false },
       getComponent() {
-        return closure_0(15910).default;
+        return closure_0(15924).default;
       },
       initialParams: { onComplete },
     }),
@@ -175,14 +175,14 @@ export default function NewUserModal(arg0) {
       name: "discoverability",
       options: { headerShown: false },
       getComponent() {
-        return closure_0(15943).default;
+        return closure_0(15957).default;
       },
       initialParams: { onComplete },
     }),
     closure_5(Navigator.Screen, {
       name: "connect-guardian",
       getComponent() {
-        return closure_0(15949).default;
+        return closure_0(15963).default;
       },
       initialParams: { onComplete },
     }),

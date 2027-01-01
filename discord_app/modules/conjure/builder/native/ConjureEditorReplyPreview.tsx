@@ -5,18 +5,14 @@ import _mod1662 from "../../../../../_runtime/metro/01662__.js";
 import _modDef4499 from "../../intl/ConjureUntranslated.messages.js";
 import shared from "../../../../design/shared.tsx";
 import Text_Text from "../../../../design/components/Text/native/Text.tsx";
-import LinearGradientDefault from "../../../../../_runtime/05953_LinearGradient.js";
 import conjureChatTurns from "../../chat/conjureChatTurns.tsx";
-import inlineStyles from "../../../../../_runtime/08276_inlineStyles.js";
 import conjureFileMentions from "../../chat/conjureFileMentions.tsx";
 import conjureMentions from "../../chat/conjureMentions.tsx";
 import _slicedToArray from "../../../../../_runtime/metro/00032__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 import ConjureChatStore from "../../chat/ConjureChatStore.tsx";
-import n_mod from "../../../../../_runtime/metro/00671__.js";
 
 const _modDef1662 = _mod1662;
-const inlineStylesDefault = inlineStyles;
 
 require = fn;
 function isReadableAssistantMessage(role) {
@@ -76,25 +72,18 @@ function isSettledReadableAssistantMessage(role) {
   }
   return turnSettledResult;
 }
-function ReplyBubble(depthFromNewest) {
-  depthFromNewest = depthFromNewest.depthFromNewest;
-  let newest;
-  ({ item, onOpenChat } = depthFromNewest);
-  const tmp = closure_16(depthFromNewest.bottomOffset);
+function ReplyToast(bottomOffset) {
+  ({ item, onOpenChat } = bottomOffset);
+  const tmp = closure_9(bottomOffset.bottomOffset);
   closure_0 = tmp;
   const conjureMentionNames = conjureMentions.useConjureMentionNames(item.text);
-  if (0 === depthFromNewest) {
-    newest = tmp.newest;
-  } else {
-    newest = 1 === depthFromNewest ? tmp.olderOne : tmp.olderTwo;
-  }
   const obj2 = { entering: null, exiting: null, layout: null, style: null, children: null };
   const FadeInDown = _mod1662.FadeInDown;
   obj2.entering = FadeInDown.duration(180);
   const FadeOutDown = _mod1662.FadeOutDown;
   obj2.exiting = FadeOutDown.duration(140);
   obj2.layout = _mod1662.LinearTransition;
-  obj2.style = tmp.bubbleItem;
+  obj2.style = tmp.toastWrap;
   const obj3 = {
     onPress: onOpenChat,
     accessibilityRole: "button",
@@ -106,131 +95,62 @@ function ReplyBubble(depthFromNewest) {
   const intl = util.intl;
   obj3.accessibilityHint = intl.string(_modDef4499.Xgqbtc);
   obj3.style = function style(pressed) {
-    let bubblePressed = pressed.pressed;
-    items = [closure_0.bubbleShadow, newest];
-    if (bubblePressed) {
-      bubblePressed = closure_0.bubblePressed;
+    let toastPressed = pressed.pressed;
+    items = [closure_0.toast];
+    if (toastPressed) {
+      toastPressed = closure_0.toastPressed;
     }
-    items[2] = bubblePressed;
+    items[1] = toastPressed;
     return items;
   };
-  items = [tmp.bubble];
-  let bubbleWithTail = tmp5;
-  if (0 === depthFromNewest) {
-    bubbleWithTail = tmp.bubbleWithTail;
-  }
-  const obj4 = { style: items, children: null };
-  items[1] = bubbleWithTail;
-  const items1 = [
-    React6(LinearGradientDefault, { colors: items, start, end, style: absoluteFill.absoluteFill }),
-    React6(Text_Text.Text, {
-      variant: "body-sm/medium",
-      color: "text-overlay-light",
-      lineClamp: 2,
-      children: conjureMentionNames,
-    }),
-  ];
-  obj4.children = items1;
-  const items2 = [refs(metroImportDefault, obj4)];
-  let tmp6Result = null;
-  if (0 === depthFromNewest) {
-    const obj6 = {
-      style: tmp.tailWrap,
-      pointerEvents: "none",
-      importantForAccessibility: "no-hide-descendants",
-      children: null,
-    };
-    const size = { width: 18, height: 11, viewBox: "0 0 18 11", children: null };
-    const obj7 = { d: "M 0 0 C 5 0 11 4 16 10.5 C 14.5 5 15 1.5 18 0 Z", fill: hexResult };
-    size.children = React6(inlineStyles.Path, obj7);
-    obj6.children = React6(inlineStylesDefault, size);
-    tmp6Result = React6(metroImportDefault, obj6);
-    const tmp7Result = inlineStylesDefault;
-  }
-  items2[1] = tmp6Result;
-  obj3.children = items2;
-  obj2.children = refs(hasOwnProperty, obj3);
-  return React6(_modDef1662.View, obj2);
+  obj3.children = jsx(Text_Text.Text, {
+    variant: "body-md/normal",
+    color: "text-default",
+    lineClamp: 2,
+    children: conjureMentionNames,
+  });
+  obj2.children = (
+    <hasOwnProperty
+      onPress={onOpenChat}
+      accessibilityRole="button"
+      accessibilityLabel={conjureMentionNames}
+      accessibilityHint={null}
+      style={null}
+    >
+      {null}
+    </hasOwnProperty>
+  );
+  return jsx(_modDef1662.View, { entering: null, exiting: null, layout: null, style: null, children: null });
 }
 get_ActivityIndicator = fn(17);
-({ Pressable: hasOwnProperty, StyleSheet: closure_6, View: metroImportDefault } = get_ActivityIndicator);
-const jsxProd = fn(21);
-({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
-const dependencyMap = [1, 0.78, 0.56];
-const start = { x: 0, y: 0 };
-const end = { x: 1, y: 1 };
-let n = n_mod;
-const importDefaultResultResult = n(nativeDefault.unsafe_rawColors.ILLO_PINK_40);
-const hexResult = n(nativeDefault.unsafe_rawColors.ILLO_PINK_40).darken(1.25).hex();
-let n = n_mod;
-const darkenResult = n(nativeDefault.unsafe_rawColors.ILLO_PINK_40).darken(1.25);
-const importDefaultResult1Result = n(nativeDefault.unsafe_rawColors.BRAND_500);
-let items = [n(nativeDefault.unsafe_rawColors.BRAND_500).darken(0.35).hex(), ,];
-let n = n_mod;
-const darkenResult1 = n(nativeDefault.unsafe_rawColors.BRAND_500).darken(0.35);
-const importDefaultResult2Result = n(nativeDefault.unsafe_rawColors.ILLO_PURPLE_40);
-items[1] = n(nativeDefault.unsafe_rawColors.ILLO_PURPLE_40).darken(0.75).hex();
-items[2] = hexResult;
+({ Pressable: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
+const jsx = fn(21).jsx;
 const createStyles = fn(5398);
-let closure_16 = createStyles.createStyles((bottom) => {
-  const obj = {
-    stack: null,
-    bubbleItem: null,
-    bubbleShadow: null,
-    bubblePressed: null,
-    bubble: null,
-    bubbleWithTail: null,
-    tailWrap: null,
-    newest: null,
-    olderOne: null,
-    olderTwo: null,
-  };
+let closure_9 = createStyles.createStyles((bottom) => {
+  const obj = { stack: null, toastWrap: null, toastPressed: null, toast: null };
   const rect = {
     position: "absolute",
-    left: nativeDefault.space.PX_64,
-    right: nativeDefault.space.PX_16,
+    left: nativeDefault.space.PX_32,
+    right: nativeDefault.space.PX_32,
     bottom,
-    alignItems: "flex-end",
-    gap: nativeDefault.space.PX_6,
+    alignItems: "center",
   };
   obj.stack = rect;
-  obj.bubbleItem = { maxWidth: "100%", alignItems: "flex-end" };
-  obj.bubbleShadow = {
-    shadowColor: nativeDefault.unsafe_rawColors.BLACK,
-    shadowOpacity: 0.38,
-    shadowRadius: 8,
-    shadowOffset: { width: 0, height: 3 },
-    elevation: 6,
-  };
-  obj.bubblePressed = { opacity: 0.85 };
-  const obj2 = {
-    shadowColor: nativeDefault.unsafe_rawColors.BLACK,
-    shadowOpacity: 0.38,
-    shadowRadius: 8,
-    shadowOffset: { width: 0, height: 3 },
-    elevation: 6,
-  };
-  obj.bubble = {
+  obj.toastWrap = { width: "100%" };
+  obj.toastPressed = { opacity: 0.85 };
+  const merged = Object.assign(nativeDefault.shadows.SHADOW_MEDIUM);
+  obj.toast = {
+    width: "100%",
+    backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH,
+    borderWidth: 1,
+    borderColor: nativeDefault.colors.BORDER_SUBTLE,
     borderRadius: nativeDefault.radii.lg,
     paddingHorizontal: nativeDefault.space.PX_12,
-    paddingVertical: nativeDefault.space.PX_8,
-    overflow: "hidden",
+    paddingVertical: nativeDefault.space.PX_10,
   };
-  const obj3 = {
-    borderRadius: nativeDefault.radii.lg,
-    paddingHorizontal: nativeDefault.space.PX_12,
-    paddingVertical: nativeDefault.space.PX_8,
-    overflow: "hidden",
-  };
-  obj.bubbleWithTail = { borderBottomRightRadius: nativeDefault.radii.md };
-  const obj4 = { borderBottomRightRadius: nativeDefault.radii.md };
-  obj.tailWrap = { alignSelf: "flex-end", marginRight: nativeDefault.space.PX_8, marginTop: -1 };
-  obj.newest = { opacity: 32 };
-  obj.olderOne = { opacity: 19 };
-  obj.olderTwo = { opacity: 17 };
   return obj;
 });
-let size = fn(2);
+const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/builder/native/ConjureEditorReplyPreview.tsx");
 
 export default function ConjureEditorReplyPreview(projectId) {
@@ -238,30 +158,30 @@ export default function ConjureEditorReplyPreview(projectId) {
   const bottomOffset = projectId.bottomOffset;
   ({ chatOpen, hidden } = projectId);
   const onOpenChat = projectId.onOpenChat;
+  let id;
   let num;
   let first;
-  let memo;
   let user;
-  const tmp = closure_16(bottomOffset);
-  items = [num];
+  const tmp = first(bottomOffset);
+  items = [id];
   let items1 = [projectId];
-  const stateFromStores = projectId(hidden[17]).useStateFromStores(
+  const stateFromStores = projectId(hidden[14]).useStateFromStores(
     items,
     () => ConjureChatStore.getMessages(projectId),
     items1,
   );
-  let obj = projectId(hidden[17]);
-  let items2 = [num];
+  let obj = projectId(hidden[14]);
+  let items2 = [id];
   let items3 = [projectId];
-  const stateFromStores1 = projectId(hidden[17]).useStateFromStores(
+  const stateFromStores1 = projectId(hidden[14]).useStateFromStores(
     items2,
     () => ConjureChatStore.getTurnSummary(projectId),
     items3,
   );
-  const obj3 = projectId(hidden[17]);
-  const isConjureProjectUnread = projectId(hidden[18]).useIsConjureProjectUnread(projectId);
-  let findLastResult = stateFromStores.findLast(isSettledReadableAssistantMessage);
-  let id;
+  const obj3 = projectId(hidden[14]);
+  const isConjureProjectUnread = projectId(hidden[15]).useIsConjureProjectUnread(projectId);
+  let findLastResult = stateFromStores.findLast(user);
+  id = undefined;
   if (findLastResult != null) {
     id = findLastResult.id;
   }
@@ -320,7 +240,7 @@ export default function ConjureEditorReplyPreview(projectId) {
       let items4 = [hidden, isConjureProjectUnread, stateFromStores, , ,];
       ({ seenId: arr5[3], summaryNonce: arr5[4] } = first);
       items4[5] = stateFromStores1;
-      memo = obj5.useMemo(() => {
+      const memo = obj5.useMemo(() => {
         if (hidden) {
           items = [];
         } else {
@@ -370,19 +290,19 @@ export default function ConjureEditorReplyPreview(projectId) {
             }
           }
           if (found.length > 0) {
-            const substr3 = found.slice(-3);
+            const substr3 = found.slice(-1);
             items = substr3.map((id) => {
               const obj = { id: id.id, text: null };
-              const str2 = id.content.replace(seenId(hidden[8]).CONJURE_FILE_MENTION, "");
+              const str2 = id.content.replace(seenId(hidden[7]).CONJURE_FILE_MENTION, "");
               const str3 = id.content
-                .replace(seenId(hidden[8]).CONJURE_FILE_MENTION, "")
+                .replace(seenId(hidden[7]).CONJURE_FILE_MENTION, "")
                 .replace(/\[([^\]]+)\]\([^)]+\)/g, "$1");
               const str4 = id.content
-                .replace(seenId(hidden[8]).CONJURE_FILE_MENTION, "")
+                .replace(seenId(hidden[7]).CONJURE_FILE_MENTION, "")
                 .replace(/\[([^\]]+)\]\([^)]+\)/g, "$1")
                 .replace(/[`*_~]+/g, "");
               obj.text = id.content
-                .replace(seenId(hidden[8]).CONJURE_FILE_MENTION, "")
+                .replace(seenId(hidden[7]).CONJURE_FILE_MENTION, "")
                 .replace(/\[([^\]]+)\]\([^)]+\)/g, "$1")
                 .replace(/[`*_~]+/g, "")
                 .replace(/\s+/g, " ")
@@ -447,11 +367,11 @@ export default function ConjureEditorReplyPreview(projectId) {
         const obj2 = {
           style: tmp.stack,
           pointerEvents: "box-none",
-          children: memo.map((item, index) =>
-            React6(ReplyBubble, { item, depthFromNewest: memo.length - 1 - index, bottomOffset, onOpenChat }, item.id),
-          ),
+          children: memo.map((item) => (
+            <ReplyToast key={item.id} item={item} bottomOffset={bottomOffset} onOpenChat={onOpenChat} />
+          )),
         };
-        tmp16 = first(id, obj2);
+        tmp16 = num(isConjureProjectUnread, obj2);
       }
       return tmp16;
     }

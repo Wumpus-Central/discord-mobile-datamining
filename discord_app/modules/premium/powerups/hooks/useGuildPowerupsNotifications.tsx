@@ -82,7 +82,7 @@ function maybeGetPerkPurchaseablePopoutDCF(arg0, unlockedPowerups, available) {
         )
       ) {
         let obj = {
-          type: tmp4(14120).GuildPowerupNotificationPopoutType.PERKS_PURCHASABLE,
+          type: tmp4(14133).GuildPowerupNotificationPopoutType.PERKS_PURCHASABLE,
           powerups: found,
           markAsDismissed(AUTO_DISMISS) {
             const result = GuildDismissibleContentUtils.markContentAsDismissed(
@@ -105,7 +105,7 @@ function maybeGetPerkPurchaseablePopoutDCF(arg0, unlockedPowerups, available) {
         )
       ) {
         const obj2 = {
-          type: tmp4(14120).GuildPowerupNotificationPopoutType.PERKS_PURCHASABLE,
+          type: tmp4(14133).GuildPowerupNotificationPopoutType.PERKS_PURCHASABLE,
           powerups: found,
           markAsDismissed(AUTO_DISMISS) {
             const result = GuildDismissibleContentUtils.markContentAsDismissed(
@@ -118,7 +118,7 @@ function maybeGetPerkPurchaseablePopoutDCF(arg0, unlockedPowerups, available) {
         };
         tmp6 = obj2;
       }
-      tmp4Result2 = tmp4(14119);
+      tmp4Result2 = tmp4(14132);
     }
     obj = tmp6;
   }
@@ -439,7 +439,7 @@ function useGuildPowerupsChannelListPopout(id, stateFromStores1) {
     }
   }, items1);
 }
-const GuildPowerupsConstants = fn(8698);
+const GuildPowerupsConstants = fn(8699);
 ({
   BOOSTING_TIER_TO_LEVEL_SKU_ID: closure_9,
   BOOSTING_TIER_TO_LEVEL_UNLOCKED_DC: closure_10,
@@ -501,7 +501,7 @@ export function maybeGetLevelUnlockedPopoutDCF(arg0, arg1) {
         }
         if (null != tmp6) {
           const obj = {
-            type: tmp(14120).GuildPowerupNotificationPopoutType.LEVEL_REACHED,
+            type: tmp(14133).GuildPowerupNotificationPopoutType.LEVEL_REACHED,
             powerup: tmp6,
             markAsDismissed(AUTO_DISMISS) {
               const result = closure_0(closure_2[10]).markContentAsDismissed(closure_2, closure_0, true, AUTO_DISMISS);
@@ -510,7 +510,7 @@ export function maybeGetLevelUnlockedPopoutDCF(arg0, arg1) {
           return obj;
         }
       }
-      tmpResult = tmp(14119);
+      tmpResult = tmp(14132);
     }
   }
 }

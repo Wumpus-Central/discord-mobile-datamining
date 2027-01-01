@@ -121,14 +121,14 @@ function GiftPurchaseSKUView(selectedSkuId) {
   [first, dependencyMap] = noop.useState(false);
   const currentUser = memo1.getCurrentUser();
   _slicedToArray = noop.useRef({});
-  const giftStyle = selectedSkuId(10679).useNativeGiftContext().giftStyle;
+  const giftStyle = selectedSkuId(10681).useNativeGiftContext().giftStyle;
   let obj = noop;
-  let obj2 = selectedSkuId(10679);
+  let obj2 = selectedSkuId(10681);
   const tmp3 = _slicedToArray;
   items = [closure_8];
   const stateFromStores = selectedSkuId(504).useStateFromStores(items, () => SKUStore.get(selectedSkuId));
   let obj3 = selectedSkuId(504);
-  const fetchCollectiblesProduct = selectedSkuId(12505).useFetchCollectiblesProduct(selectedSkuId);
+  const fetchCollectiblesProduct = selectedSkuId(12516).useFetchCollectiblesProduct(selectedSkuId);
   const product = fetchCollectiblesProduct.product;
   noop = product;
   let isFetching = fetchCollectiblesProduct.isFetching;
@@ -272,9 +272,9 @@ function GiftPurchaseSKUView(selectedSkuId) {
       options: { recipient_id: giftRecipientId, custom_message: giftMessage, gift_style: giftStyle },
     },
   };
-  closure_8 = tmp(14510)(obj6);
+  closure_8 = tmp(14523)(obj6);
   const items5 = [product];
-  let obj4 = selectedSkuId(12505);
+  let obj4 = selectedSkuId(12516);
   const obj7 = {
     isGift: true,
     options: { recipient_id: giftRecipientId, custom_message: giftMessage, gift_style: giftStyle },
@@ -361,7 +361,7 @@ function GiftPurchaseSKUView(selectedSkuId) {
   const obj12 = { variant: "body-md/medium", color: "text-overlay-light", children: null };
   const items8 = ["Select style: ", giftStyle];
   obj12.children = items8;
-  const items9 = [closure_11(selectedSkuId(5926).Text, obj12), closure_12(first(10777), {})];
+  const items9 = [closure_11(selectedSkuId(5926).Text, obj12), closure_12(first(10779), {})];
   obj11.children = items9;
   items7[2] = closure_11(selectedSkuId(7025).Card, obj11);
   obj8.children = items7;
@@ -384,7 +384,7 @@ function SimpleRequestOTPActionSheet(giftMessage) {
         };
         const obj3 = { selectedSkuId, giftRecipientId, giftMessage: giftMessage.giftMessage };
         obj2.children = closure_12(GiftPurchaseSKUView, obj3);
-        let tmp6Result = closure_12(tmp(10679).NativeGiftContextProvider, obj2);
+        let tmp6Result = closure_12(tmp(10681).NativeGiftContextProvider, obj2);
         let tmp8 = closure_12;
       }
       const obj4 = { children: tmp6Result };

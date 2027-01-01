@@ -2,9 +2,9 @@
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import spring_spring from "../../../../design/animation/reanimated/spring/spring.tsx";
 import useThemeDefault from "../../../../hooks/useTheme.tsx";
-import _modDef15756 from "../../../../../_runtime/metro/15756__.js";
-import _modDef15757 from "../../../../../_runtime/metro/15757__.js";
-import _modDef15758 from "../../../../../_runtime/metro/15758__.js";
+import _modDef15770 from "../../../../../_runtime/metro/15770__.js";
+import _modDef15771 from "../../../../../_runtime/metro/15771__.js";
+import _modDef15772 from "../../../../../_runtime/metro/15772__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 const require = globalThis.__r;
@@ -85,7 +85,7 @@ function ProgressBarMarkerInnerContent(arg0) {
     }
     return tmp18;
   } else if (isDisabled) {
-    BoostGemSlashIcon = BoostGemSlashIcon(14206).BoostGemSlashIcon;
+    BoostGemSlashIcon = BoostGemSlashIcon(14219).BoostGemSlashIcon;
     let tmp22Result = closure_6(BoostGemSlashIcon, { size: "xxs", color: "currentColor" });
   } else {
     const obj4 = { source: obj2[tier], style: null };
@@ -111,7 +111,7 @@ const TierMarkerPositions = {
   [BoostedGuildTiers.TIER_2]: 0.6666666666666666,
   [BoostedGuildTiers.TIER_3]: 1,
 };
-let obj2 = { [TIER_1]: _modDef15756, [TIER_2]: _modDef15757, [TIER_3]: _modDef15758 };
+let obj2 = { [TIER_1]: _modDef15770, [TIER_2]: _modDef15771, [TIER_3]: _modDef15772 };
 ({ TIER_1, TIER_2, TIER_3 } = BoostedGuildTiers);
 let createStyles = fn(5398);
 let obj4 = {
@@ -275,14 +275,14 @@ export default function ProgressBarMarker(arg0) {
       tmp25Result = tier !== BoostedGuildTiers.NONE;
     }
     if (tmp25Result) {
-      const obj7 = { source: tmp2(12673), style: tmp.progressBarMarkerUnlockedIcon };
+      const obj7 = { source: tmp2(12684), style: tmp.progressBarMarkerUnlockedIcon };
       tmp25Result = closure_6(tmp2(6122), obj7);
       const tmp2Result = tmp2(6122);
     }
     const items7 = [tmp25Result];
     const obj8 = { variant: "body-xs/medium", children: null };
     const tmp5Result = tmp5(1662);
-    obj8.children = tmp5(8687).getTierName(tier, { useLevels: false });
+    obj8.children = tmp5(8688).getTierName(tier, { useLevels: false });
     items7[1] = closure_6(tmp5(5926).Text, obj8);
     obj6.children = items7;
     items5[2] = closure_7(View, obj6);

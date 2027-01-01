@@ -582,7 +582,7 @@ function ChannelLongPressActionSheetConnected(channel) {
       obj15.label = intl5.string(tmp5(tmp2[25]).t.OQ9MKu);
       obj15.IconComponent = tmp5(tmp2[34]).LinkIcon;
       obj15.onPress = function onPress() {
-        ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(10907, dependencyMap.paths), { channelId: channel.id });
+        ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(10909, dependencyMap.paths), { channelId: channel.id });
       };
       buttons4.push(obj15);
     }
@@ -965,7 +965,7 @@ function ChannelLongPressActionSheetConnected(channel) {
             obj44.IconComponent = tmp5(tmp2[76]).ChatIcon;
             obj44.onPress = function onPress() {
               ActionSheetActionCreatorsDefault.hideActionSheet();
-              ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(11571, dependencyMap.paths), { channel });
+              ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(11582, dependencyMap.paths), { channel });
               hideLaunchPadDefault();
             };
             buttons20.push(obj44);
@@ -1374,7 +1374,7 @@ function ChannelLongPressActionSheetConnected(channel) {
   const tmp5Result33 = tmp5(tmp2[118]);
   tmp87 = null != remixProject && null != guildId1;
 }
-const SafetyWarningTypes = fn(10881).SafetyWarningTypes;
+const SafetyWarningTypes = fn(10883).SafetyWarningTypes;
 const ChannelRecord = fn(5253);
 ({
   isGuildTextChannelType: closure_9,
@@ -1394,7 +1394,7 @@ const Constants = fn(1071);
   Permissions: closure_32,
   ZERO_STRING_GUILD_ID: items,
 } = Constants);
-let closure_34 = fn(10882).ChannelDetailsNavigatorScreens;
+let closure_34 = fn(10884).ChannelDetailsNavigatorScreens;
 const jsx = fn(21).jsx;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/channel/native/ChannelLongPressActionSheet.tsx");

@@ -12,8 +12,8 @@ function UserRow(user) {
   user = user.user;
   const channel = user.channel;
   ({ onPress, start, end } = user);
-  const avatarDecoration = user(10134).useAvatarDecoration(user, channel.guild_id);
-  const obj = user(10134);
+  const avatarDecoration = user(10136).useAvatarDecoration(user, channel.guild_id);
+  const obj = user(10136);
   items = [PresenceStore];
   const stateFromStoresObject = user(504).useStateFromStoresObject(items, () => ({
     status: PresenceStore.getStatus(user.id),

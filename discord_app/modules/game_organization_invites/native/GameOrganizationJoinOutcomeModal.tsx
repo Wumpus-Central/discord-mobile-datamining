@@ -69,7 +69,7 @@ function GameOrganizationJoinOutcomeScreen(arg0) {
   return metroImportDefault(ModalScreen.ModalScreen, obj6);
 }
 const View = fn(17).View;
-const GameOrganizationInviteConstants = fn(12149);
+const GameOrganizationInviteConstants = fn(12160);
 ({ GameOrganizationInviteJoinImpressionSteps: closure_4, GAME_ORGANIZATION_JOIN_OUTCOME_MODAL_KEY: hasOwnProperty } =
   GameOrganizationInviteConstants);
 const jsxProd = fn(21);
@@ -111,7 +111,7 @@ export default function GameOrganizationJoinOutcomeModal(code) {
     obj[constants.OUTCOME] = obj2;
     return obj;
   }, items);
-  return closure_6(code(12839).Modal, {
+  return closure_6(code(12850).Modal, {
     screens: navigatorScreens,
     initialRouteName: constants2.OUTCOME,
     gradientColor: "purple",

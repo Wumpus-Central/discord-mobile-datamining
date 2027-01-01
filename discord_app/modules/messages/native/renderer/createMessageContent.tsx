@@ -10,7 +10,7 @@ import GuildTagConstants from "../../../guild_tag/GuildTagConstants.tsx";
 import getEmbedThemeColorsDefault from "row_data/embeds/getEmbedThemeColors.tsx";
 import MessageCountUtils from "../../../threads/MessageCountUtils.tsx";
 import renderer_EmbedUtils from "EmbedUtils.tsx";
-import _modDef8621 from "../../../../../_runtime/metro/08621__.js";
+import _modDef8622 from "../../../../../_runtime/metro/08622__.js";
 import transformMessageComponentsDefault from "transformMessageComponents.tsx";
 import AccessibilityStore from "../../../a11y/AccessibilityStore.tsx";
 import ApplicationStore from "../../../applications/ApplicationStore.tsx";
@@ -84,7 +84,7 @@ function createThreadEmbed(message, roleStyle, isInlineReplyPreview, channel1, o
                 };
                 const intl4 = util.intl;
                 obj3.messagePreviewString = intl4.string(util.t.ZTo4HS);
-                obj3.archivedIconUrl = renderer_EmbedUtils.getAssetUriForEmbed(_modDef8621);
+                obj3.archivedIconUrl = renderer_EmbedUtils.getAssetUriForEmbed(_modDef8622);
                 obj3.backgroundColor = backgroundColor;
                 obj4 = obj3;
                 const tmp15Result2 = renderer_EmbedUtils;
@@ -311,7 +311,7 @@ function createMessageContent(message) {
       const obj9 = { message, theme: forcedTheme, reactions: items, roleStyle };
       const merged2 = Object.assign(tmp14(tmp5[44]).createSystemMessageContent(obj9));
       let systemMessageContent = obj8;
-      const tmp14Result68 = tmp14(tmp5[44]);
+      const tmp14Result70 = tmp14(tmp5[44]);
     } else {
       const obj10 = { message, theme: forcedTheme, reactions: items, roleStyle, isForumPost: null };
       let isForumPostResult;
@@ -320,7 +320,7 @@ function createMessageContent(message) {
       }
       obj10.isForumPost = isForumPostResult;
       systemMessageContent = tmp14(tmp5[44]).createSystemMessageContent(obj10);
-      const tmp14Result69 = tmp14(tmp5[44]);
+      const tmp14Result71 = tmp14(tmp5[44]);
     }
     return systemMessageContent;
   } else {
@@ -336,7 +336,7 @@ function createMessageContent(message) {
     const result = tmp14(tmp5[45]).isMessageNewerThanImprovedMarkdownEpoch(timestamp.valueOf());
     if (null != message2.content) {
       if ("" !== message2.content) {
-        const tmp14Result71 = tmp14(tmp5[46]);
+        const tmp14Result73 = tmp14(tmp5[46]);
         if (!forceHideSimpleEmbedContent) {
           let tmp24 = tmp8;
           if (tmp8) {
@@ -345,7 +345,7 @@ function createMessageContent(message) {
           forceHideSimpleEmbedContent = tmp24;
         }
         const tmp25 = null != channel1 && message.isFirstMessageInForumPost(channel1);
-        let parseMessageMarkupResult = tmp14Result71.parseMessageMarkup(
+        let parseMessageMarkupResult = tmp14Result73.parseMessageMarkup(
           message,
           message2,
           forceHideSimpleEmbedContent,
@@ -365,7 +365,7 @@ function createMessageContent(message) {
         stringResult = tmp4(tmp5[47])(content);
       }
       enabledHarmTypesForMessage = tmp14(tmp5[48]).getEnabledHarmTypesForMessage(message);
-      const tmp14Result72 = tmp14(tmp5[48]);
+      const tmp14Result74 = tmp14(tmp5[48]);
       result1 = tmp14(tmp5[49]).shouldAgeVerifyForExplicitMedia();
       const ViewImageDescriptions = tmp14(tmp5[37]).ViewImageDescriptions;
       setting = ViewImageDescriptions.getSetting();
@@ -433,7 +433,7 @@ function createMessageContent(message) {
         const tmp4Result8 = tmp4(tmp5[50]);
       }
       const obj12 = { message, isSystemDM, channel, colors: tmp6 };
-      const tmp14Result73 = tmp14(tmp5[49]);
+      const tmp14Result75 = tmp14(tmp5[49]);
       ({
         tagText,
         tagAccessibilityLabel,
@@ -468,12 +468,12 @@ function createMessageContent(message) {
         const obj15 = { errorMessage: message4.errorMessage, colors: tmp6 };
         items2.push(tmp14(tmp5[53]).createAutomodBlockedMessageEmbed(obj15));
         tmp52 = items2;
-        const tmp14Result74 = tmp14(tmp5[53]);
+        const tmp14Result76 = tmp14(tmp5[53]);
       }
       tmp47 = message.state !== constants2.SEND_FAILED || message.isCommandType();
       const userAuthor = tmp14(tmp5[54]).getUserAuthor(message.author, channel);
       ({ guildMemberAvatar, guildMemberAvatarDecoration, iconRoleId } = userAuthor);
-      const tmp14Result75 = tmp14(tmp5[54]);
+      const tmp14Result77 = tmp14(tmp5[54]);
       if (message.isInteractionPlaceholder()) {
         if (null == message.author.avatar) {
           if (null == guildMemberAvatar) {
@@ -491,15 +491,15 @@ function createMessageContent(message) {
               let applicationIconSource = tmp4(tmp5[56]).getApplicationIconSource(obj16);
               const tmp4Result9 = tmp4(tmp5[56]);
             }
-            const ensureAvatarSourceResult = tmp14Result76.ensureAvatarSource(applicationIconSource);
+            const ensureAvatarSourceResult = tmp14Result78.ensureAvatarSource(applicationIconSource);
             if (null == guildMemberAvatarDecoration) {
               guildMemberAvatarDecoration = author.avatarDecoration;
             }
             const obj17 = { avatarDecoration: guildMemberAvatarDecoration, size: null };
-            const tmp14Result77 = tmp14(tmp5[56]);
+            const tmp14Result79 = tmp14(tmp5[56]);
             obj17.size = tmp14(tmp5[57]).getDecorationSizeForAvatarSize(tmp14(tmp5[58]).AvatarSizes.NORMAL);
             let member = null;
-            const avatarDecorationURL = tmp14Result77.getAvatarDecorationURL(obj17);
+            const avatarDecorationURL = tmp14Result79.getAvatarDecorationURL(obj17);
             if (null != guildId1) {
               member = GuildMemberStore.getMember(guildId1, author.id);
             }
@@ -510,16 +510,16 @@ function createMessageContent(message) {
             let tmp63 = null;
             if (null != guild) {
               tmp63 = null;
-              if (tmp14Result79.isGuildSpaceVisibleToMembers(guild)) {
+              if (tmp14Result81.isGuildSpaceVisibleToMembers(guild)) {
                 let prop;
                 if (member != null) {
                   prop = member.gamingLeaderboardData;
                 }
                 tmp63 = prop;
               }
-              tmp14Result79 = tmp14(tmp5[59]);
+              tmp14Result81 = tmp14(tmp5[59]);
             }
-            const tmp14Result78 = tmp14(tmp5[57]);
+            const tmp14Result80 = tmp14(tmp5[57]);
             const activeLeaderboardWinnerData = tmp14(tmp5[60]).getActiveLeaderboardWinnerData(tmp63);
             let tmp67;
             if (null != activeLeaderboardWinnerData) {
@@ -531,7 +531,7 @@ function createMessageContent(message) {
                 }
               }
             }
-            const tmp14Result80 = tmp14(tmp5[60]);
+            const tmp14Result82 = tmp14(tmp5[60]);
             const activeLeaderboardLeaderData = tmp14(tmp5[60]).getActiveLeaderboardLeaderData(tmp63);
             if (null != tmp67) {
               let num2 = tmp67.winningStreak;
@@ -549,9 +549,9 @@ function createMessageContent(message) {
                 size: 18,
                 alt: null,
               };
-              const tmp14Result82 = tmp14(tmp5[63]);
+              const tmp14Result84 = tmp14(tmp5[63]);
               obj18.alt = tmp14(tmp5[63]).getLeaderboardWinnerBadgeText(tmp67);
-              const tmp14Result83 = tmp14(tmp5[63]);
+              const tmp14Result85 = tmp14(tmp5[63]);
             } else {
               if (null != activeLeaderboardLeaderData) {
                 const obj19 = { source: tmp4(tmp5[64]), name: null, size: 18, alt: null };
@@ -562,12 +562,12 @@ function createMessageContent(message) {
                 obj19.name = tmp14(tmp5[63]).LEADERBOARD_LEADER_ROLE_NAME_PREFIX + num;
                 obj19.alt = tmp14(tmp5[63]).getLeaderboardLeaderBadgeText(activeLeaderboardLeaderData);
                 let roleIcon = obj19;
-                const tmp14Result84 = tmp14(tmp5[63]);
+                const tmp14Result86 = tmp14(tmp5[63]);
               } else if (null != iconRoleId) {
                 if (null != guildId1) {
                   const obj20 = { guildId: guildId1, roleId: iconRoleId, size: 18 };
                   roleIcon = tmp14(tmp5[65]).getRoleIcon(obj20);
-                  const tmp14Result85 = tmp14(tmp5[65]);
+                  const tmp14Result87 = tmp14(tmp5[65]);
                 }
               }
               if (message.hasFlag(constants3.SOURCE_MESSAGE_DELETED)) {
@@ -640,7 +640,7 @@ function createMessageContent(message) {
                           if (tmp4(tmp5[66])(message, message3)) {
                             tmp86.username = `@${tmp86.username}`;
                           }
-                          const tmp14Result88 = tmp14(tmp5[54]);
+                          const tmp14Result90 = tmp14(tmp5[54]);
                         }
                         const _Array = Array;
                         let isArray = Array.isArray(tmp86.content);
@@ -659,7 +659,7 @@ function createMessageContent(message) {
                         }
                         if ("stickers" in message5) {
                           let messageStickers = tmp14(tmp5[33]).getMessageStickers(message5);
-                          const tmp14Result89 = tmp14(tmp5[33]);
+                          const tmp14Result91 = tmp14(tmp5[33]);
                         } else {
                           messageStickers = [];
                         }
@@ -675,14 +675,14 @@ function createMessageContent(message) {
                               }
                             }
                           }
-                          if (tmp14Result90.hasFlag(message5.flags, constants3.IS_VOICE_MESSAGE)) {
+                          if (tmp14Result92.hasFlag(message5.flags, constants3.IS_VOICE_MESSAGE)) {
                             const intl7 = tmp14(tmp5[29]).intl;
                             stringResult1 = intl7.string(tmp14(tmp5[29]).t["6bhHrc"]);
                           } else if (message5.type === constants.POLL_RESULT) {
                             stringResult1 = tmp14(tmp5[35]).getPollResultsReplyPreviewMobile(message5);
-                            const tmp14Result91 = tmp14(tmp5[35]);
+                            const tmp14Result93 = tmp14(tmp5[35]);
                           } else {
-                            if (tmp14Result92.hasFlag(message5.flags, constants3.IS_COMPONENTS_V2)) {
+                            if (tmp14Result94.hasFlag(message5.flags, constants3.IS_COMPONENTS_V2)) {
                               const intl6 = tmp14(tmp5[29]).intl;
                               stringResult1 = intl6.string(tmp14(tmp5[29]).t.Xxm5i3);
                             } else {
@@ -690,7 +690,7 @@ function createMessageContent(message) {
                                 if ("guildSpaceData" in message5) {
                                   if (null != channel) {
                                     stringResult1 = tmp14(tmp5[36]).stringifyGuildSpaceSystemMessage(message5, channel);
-                                    const tmp14Result93 = tmp14(tmp5[36]);
+                                    const tmp14Result95 = tmp14(tmp5[36]);
                                   }
                                 }
                               }
@@ -702,9 +702,9 @@ function createMessageContent(message) {
                               }
                               stringResult1 = stringResult2;
                             }
-                            tmp14Result92 = tmp14(tmp5[34]);
+                            tmp14Result94 = tmp14(tmp5[34]);
                           }
-                          tmp14Result90 = tmp14(tmp5[34]);
+                          tmp14Result92 = tmp14(tmp5[34]);
                         }
                         if (message3.type === constants.POLL_RESULT) {
                           tmp86.content = stringResult1;
@@ -717,7 +717,7 @@ function createMessageContent(message) {
                         }
                       }
                     }
-                    const tmp14Result87 = tmp14(tmp5[40]);
+                    const tmp14Result89 = tmp14(tmp5[40]);
                   } else if (ReferencedMessageState.NOT_LOADED === state) {
                     const obj28 = { state: ReferencedMessageRowState.SYSTEM, content: null };
                     const intl4 = tmp14(tmp5[29]).intl;
@@ -730,7 +730,7 @@ function createMessageContent(message) {
                     tmp74 = obj29;
                   } else {
                     tmp14(tmp5[67]).assertNever(messageByReference1);
-                    const tmp14Result94 = tmp14(tmp5[67]);
+                    const tmp14Result96 = tmp14(tmp5[67]);
                   }
                 }
               }
@@ -744,9 +744,9 @@ function createMessageContent(message) {
                   forcedTheme,
                 );
               }
-              const tmp14Result86 = tmp14(tmp5[54]);
+              const tmp14Result88 = tmp14(tmp5[54]);
               const interactionStatus = tmp14(tmp5[68]).createInteractionStatus(message, interaction);
-              const tmp14Result95 = tmp14(tmp5[68]);
+              const tmp14Result97 = tmp14(tmp5[68]);
               const useReducedMotion = AccessibilityStore.useReducedMotion;
               let parent_id;
               const result3 = tmp14(tmp5[69]).isMemberCommunicationDisabled(member);
@@ -764,7 +764,7 @@ function createMessageContent(message) {
                   channel2 = ChannelStore.getChannel(channel.parent_id);
                 }
               }
-              const tmp14Result96 = tmp14(tmp5[69]);
+              const tmp14Result98 = tmp14(tmp5[69]);
               const obj30 = { guildMember: member, channel: channel2, onlyChannelConnectionRoles: true };
               const visibleConnectionsRole = tmp14(tmp5[70]).getVisibleConnectionsRole(obj30);
               let tmp113 = tmp45;
@@ -835,7 +835,7 @@ function createMessageContent(message) {
                   }
                   if (!tmp121) {
                     stringResult5 = tmp14(tmp5[35]).getPollReplyPreview(message);
-                    const tmp14Result98 = tmp14(tmp5[35]);
+                    const tmp14Result100 = tmp14(tmp5[35]);
                   }
                   if (renderPolls) {
                     const obj33 = { theme: forcedTheme, animateEmoji };
@@ -847,9 +847,9 @@ function createMessageContent(message) {
                       ensureAvatarSourceResult,
                       nick,
                     );
-                    const tmp14Result99 = tmp14(tmp5[75]);
+                    const tmp14Result101 = tmp14(tmp5[75]);
                   }
-                  if (tmp14Result100.shouldDisplayGuildTag(author.id, tmp126)) {
+                  if (tmp14Result102.shouldDisplayGuildTag(author.id, tmp126)) {
                     const userPrimaryGuild = tmp14(tmp5[76]).getUserPrimaryGuild(author.primaryGuild);
                     let guildTagBadgeUrl;
                     ({ guildId, tag } = userPrimaryGuild);
@@ -859,10 +859,10 @@ function createMessageContent(message) {
                         userPrimaryGuild.badge,
                         GuildTagBadgeSize.SIZE_12,
                       );
-                      const tmp14Result102 = tmp14(tmp5[76]);
+                      const tmp14Result104 = tmp14(tmp5[76]);
                     }
                     const tmp127 = guildTagBadgeUrl;
-                    const tmp14Result101 = tmp14(tmp5[76]);
+                    const tmp14Result103 = tmp14(tmp5[76]);
                   }
                   let linkedLobby;
                   if (channel != null) {
@@ -889,13 +889,13 @@ function createMessageContent(message) {
                     }
                   }
                   tmp126 = guildId1;
-                  tmp14Result100 = tmp14(tmp5[76]);
+                  tmp14Result102 = tmp14(tmp5[76]);
                   let tmp139 = message2;
                   if (message2 == null) {
                     tmp139 = message;
                   }
                   let str10 = message.applicationId;
-                  const tmp14Result103 = tmp14(tmp5[34]);
+                  const tmp14Result105 = tmp14(tmp5[34]);
                   if (str10 == null) {
                     str10 = "";
                   }
@@ -906,7 +906,7 @@ function createMessageContent(message) {
                       message.flags,
                       constants3.SENT_BY_SOCIAL_LAYER_INTEGRATION,
                     );
-                    const tmp14Result104 = tmp14(tmp5[34]);
+                    const tmp14Result106 = tmp14(tmp5[34]);
                   }
                   if (hasFlagResult1) {
                     const id = application2.id;
@@ -919,7 +919,7 @@ function createMessageContent(message) {
                   if (hasFlagResult2) {
                     const guild1 = GuildStore.getGuild(guildId1);
                     if (null != guild1) {
-                      if (tmp14Result105.isGuildOfficialMessagesEnabled(guild1, "createMessageContent")) {
+                      if (tmp14Result107.isGuildOfficialMessagesEnabled(guild1, "createMessageContent")) {
                         let officialMessageColor = guild1.officialMessageColor;
                         if (officialMessageColor == null) {
                           officialMessageColor = closure_24;
@@ -930,9 +930,9 @@ function createMessageContent(message) {
                         if (result5) {
                           tmp150 = officialMessageColor | closure_26;
                         }
-                        const tmp14Result106 = tmp14(tmp5[77]);
+                        const tmp14Result108 = tmp14(tmp5[77]);
                         let numResult;
-                        if (tmp14Result107.showGuildOfficialMessageTextColor(officialMessageStyle)) {
+                        if (tmp14Result109.showGuildOfficialMessageTextColor(officialMessageStyle)) {
                           const internal = tmp4(tmp5[78]).internal;
                           const semanticColor = internal.resolveSemanticColor(
                             forcedTheme,
@@ -942,12 +942,12 @@ function createMessageContent(message) {
                           if (tmp108.desaturateUserColors) {
                             num8 = tmp108.saturation;
                           }
-                          const tmp14Result108 = tmp14(tmp5[77]);
+                          const tmp14Result110 = tmp14(tmp5[77]);
                           let num9 = 0;
                           if (result5) {
                             num9 = closure_25;
                           }
-                          const accessibleGuildOfficialTextColor = tmp14Result108.getAccessibleGuildOfficialTextColor(
+                          const accessibleGuildOfficialTextColor = tmp14Result110.getAccessibleGuildOfficialTextColor(
                             officialMessageColor,
                             semanticColor,
                             num8,
@@ -958,9 +958,9 @@ function createMessageContent(message) {
                         const intl16 = tmp14(tmp5[29]).intl;
                         items4.push(intl16.string(tmp14(tmp5[29]).t.GzDTxY));
                         const tmp146 = tmp150;
-                        tmp14Result107 = tmp14(tmp5[77]);
+                        tmp14Result109 = tmp14(tmp5[77]);
                       }
-                      tmp14Result105 = tmp14(tmp5[77]);
+                      tmp14Result107 = tmp14(tmp5[77]);
                     }
                   }
                   let obj78 = message2;
@@ -1107,7 +1107,7 @@ function createMessageContent(message) {
                       if (!renderContentOnly) {
                         if (null != message.editedTimestamp) {
                           dateFormatResult = tmp14(tmp5[73]).dateFormat(message.editedTimestamp, "LLLL");
-                          const tmp14Result110 = tmp14(tmp5[73]);
+                          const tmp14Result112 = tmp14(tmp5[73]);
                         }
                       }
                     }
@@ -1174,7 +1174,7 @@ function createMessageContent(message) {
                         processColorStringsResult = null;
                         if (!tmp22) {
                           processColorStringsResult = tmp14(tmp5[80]).processColorStrings(colorStrings);
-                          const tmp14Result111 = tmp14(tmp5[80]);
+                          const tmp14Result113 = tmp14(tmp5[80]);
                         }
                       }
                       obj35.roleColors = processColorStringsResult;
@@ -1199,7 +1199,7 @@ function createMessageContent(message) {
                       let connectionsRoleTag;
                       if (null != visibleConnectionsRole) {
                         connectionsRoleTag = tmp14(tmp5[81]).createConnectionsRoleTag(visibleConnectionsRole);
-                        const tmp14Result112 = tmp14(tmp5[81]);
+                        const tmp14Result114 = tmp14(tmp5[81]);
                       }
                       obj35.connectionsRoleTag = connectionsRoleTag;
                       let tmp181;
@@ -1210,7 +1210,7 @@ function createMessageContent(message) {
                       let dateFormatResult1;
                       if (!tmp22) {
                         dateFormatResult1 = tmp14(tmp5[73]).dateFormat(message.timestamp, "LLLL");
-                        const tmp14Result113 = tmp14(tmp5[73]);
+                        const tmp14Result115 = tmp14(tmp5[73]);
                       }
                       obj35.timestampTooltip = dateFormatResult1;
                       let timestampColor;
@@ -1233,15 +1233,15 @@ function createMessageContent(message) {
                           forcedTheme,
                           pushFeedbackType,
                         );
-                        const tmp14Result114 = tmp14(tmp5[82]);
+                        const tmp14Result116 = tmp14(tmp5[82]);
                       }
                       obj35.surveyIndication = surveyIndication;
                       obj35.ephemeralIndication = tmp14(tmp5[83]).createEphemeralIndication(message);
                       obj35.interactionStatus = interactionStatus;
                       let executedCommand;
                       if (renderExecutedCommands) {
-                        const tmp14Result116 = tmp14(tmp5[84]);
-                        executedCommand = tmp14Result116.createExecutedCommand(
+                        const tmp14Result118 = tmp14(tmp5[84]);
+                        executedCommand = tmp14Result118.createExecutedCommand(
                           message,
                           channel,
                           roleStyle,
@@ -1251,22 +1251,32 @@ function createMessageContent(message) {
                       }
                       obj35.executedCommand = executedCommand;
                       let tmp192;
-                      if (message2.components.length > 0) {
+                      if (0 !== message2.components.length) {
                         if (renderComponents) {
-                          const obj36 = {
-                            message,
-                            guildId: guildId1,
-                            interaction,
-                            shouldDisableInteractiveComponents,
-                            shouldShowMedia: tmp7,
-                            shouldObscureSpoiler,
-                            enabledContentHarmTypeFlags: enabledHarmTypesForMessage,
-                            shouldAgeVerify: result1,
-                            shouldShowMosaicMediaDescriptions: setting,
-                            shouldAutoPlayGifs: gifAutoPlay,
-                            colors: tmp6,
-                          };
-                          tmp192 = tmp4(tmp5[51])(obj36, message2.components);
+                          if (tmp14Result119.isBotDMChannel(channel)) {
+                            if (message2 === message) {
+                              let result6 = tmp14(tmp5[85]).stripSuggestedActionRows(message2.components);
+                              const tmp14Result120 = tmp14(tmp5[85]);
+                            }
+                            if (0 !== result6.length) {
+                              const obj36 = {
+                                message,
+                                guildId: guildId1,
+                                interaction,
+                                shouldDisableInteractiveComponents,
+                                shouldShowMedia: tmp7,
+                                shouldObscureSpoiler,
+                                enabledContentHarmTypeFlags: enabledHarmTypesForMessage,
+                                shouldAgeVerify: result1,
+                                shouldShowMosaicMediaDescriptions: setting,
+                                shouldAutoPlayGifs: gifAutoPlay,
+                                colors: tmp6,
+                              };
+                              tmp192 = tmp4(tmp5[51])(obj36, result6);
+                            }
+                          }
+                          result6 = message2.components;
+                          tmp14Result119 = tmp14(tmp5[85]);
                         }
                       }
                       obj35.components = tmp192;
@@ -1282,15 +1292,15 @@ function createMessageContent(message) {
                       obj35.highlightColor = num13;
                       obj35.embeds = tmp52;
                       if (renderGiftCode) {
-                        let giftCodeEmbed = tmp14(tmp5[85]).createGiftCodeEmbed(message, forcedTheme);
-                        const tmp14Result117 = tmp14(tmp5[85]);
+                        let giftCodeEmbed = tmp14(tmp5[86]).createGiftCodeEmbed(message, forcedTheme);
+                        const tmp14Result121 = tmp14(tmp5[86]);
                       } else {
                         giftCodeEmbed = [];
                       }
                       obj35.giftCodes = giftCodeEmbed;
                       if (renderCodedLinks) {
-                        const tmp14Result118 = tmp14(tmp5[86]);
-                        let codedLinkEmbeds = tmp14Result118.createCodedLinkEmbeds(
+                        const tmp14Result122 = tmp14(tmp5[87]);
+                        let codedLinkEmbeds = tmp14Result122.createCodedLinkEmbeds(
                           message,
                           message2,
                           channel,
@@ -1302,18 +1312,18 @@ function createMessageContent(message) {
                       obj35.codedLinks = codedLinkEmbeds;
                       let activityInstanceEmbed;
                       if (renderActivityInstanceEmbed) {
-                        activityInstanceEmbed = tmp14(tmp5[87]).createActivityInstanceEmbed(message);
-                        const tmp14Result119 = tmp14(tmp5[87]);
+                        activityInstanceEmbed = tmp14(tmp5[88]).createActivityInstanceEmbed(message);
+                        const tmp14Result123 = tmp14(tmp5[88]);
                       }
                       obj35.activityInstanceEmbed = activityInstanceEmbed;
                       let activityRichPresenceInviteEmbed;
                       if (renderActivityInviteEmbed) {
-                        activityRichPresenceInviteEmbed = tmp14(tmp5[88]).createActivityRichPresenceInviteEmbed(
+                        activityRichPresenceInviteEmbed = tmp14(tmp5[89]).createActivityRichPresenceInviteEmbed(
                           message,
                           channel,
                           forcedTheme,
                         );
-                        const tmp14Result120 = tmp14(tmp5[88]);
+                        const tmp14Result124 = tmp14(tmp5[89]);
                       }
                       obj35.activityRichPresenceInviteEmbed = activityRichPresenceInviteEmbed;
                       if (tmp11) {
@@ -1344,8 +1354,8 @@ function createMessageContent(message) {
                         const AnimateStickers = tmp14(tmp5[37]).AnimateStickers;
                         obj37.animateStickersSetting = AnimateStickers.getSetting();
                         obj37.isUserInteracting = message.id === animatingStickerMessageId;
-                        items5 = tmp4(tmp5[89])(obj37);
-                        const tmp4Result13 = tmp4(tmp5[89]);
+                        items5 = tmp4(tmp5[90])(obj37);
+                        const tmp4Result13 = tmp4(tmp5[90]);
                       }
                       obj35.stickers = items5;
                       if (renderCommunicationDisabled) {
@@ -1387,7 +1397,7 @@ function createMessageContent(message) {
                                 }
                                 const obj38 = { defaultReactionEmoji, customGuildEmoji: usableCustomEmojiById };
                                 defaultReaction = tmp14(tmp5[32]).createDefaultReaction(obj38);
-                                const tmp14Result121 = tmp14(tmp5[32]);
+                                const tmp14Result125 = tmp14(tmp5[32]);
                               }
                               const hasJoinedResult = JoinedThreadsStore.hasJoined(message.channel_id);
                               const shouldDisplayPromptResult = MediaPostSharePromptStore.shouldDisplayPrompt(
@@ -1400,7 +1410,7 @@ function createMessageContent(message) {
                                 showMediaPostSharePrompt: shouldDisplayPromptResult,
                               };
                               forumPostActions = tmp14(tmp5[32]).createForumPostActions(obj39);
-                              const tmp14Result122 = tmp14(tmp5[32]);
+                              const tmp14Result126 = tmp14(tmp5[32]);
                             }
                           }
                           tmp204 = forumPostActions;
@@ -1409,34 +1419,34 @@ function createMessageContent(message) {
                       obj35.postActions = tmp204;
                       obj35.isCurrentUserMessageAuthor = message.author.id === id1;
                       obj35.usingGradientTheme = null != guildId1.gradientPreset;
-                      const tmp14Result115 = tmp14(tmp5[83]);
-                      obj35.swipeToReplyIconUrl = tmp14(tmp5[30]).getAssetUriForEmbed(tmp4(tmp5[90]));
-                      const tmp14Result123 = tmp14(tmp5[30]);
-                      obj35.swipeToEditIconUrl = tmp14(tmp5[30]).getAssetUriForEmbed(tmp4(tmp5[91]));
+                      const tmp14Result117 = tmp14(tmp5[83]);
+                      obj35.swipeToReplyIconUrl = tmp14(tmp5[30]).getAssetUriForEmbed(tmp4(tmp5[91]));
+                      const tmp14Result127 = tmp14(tmp5[30]);
+                      obj35.swipeToEditIconUrl = tmp14(tmp5[30]).getAssetUriForEmbed(tmp4(tmp5[92]));
                       if (tmp8) {
-                        let postPreviewEmbeds = tmp14(tmp5[92]).createPostPreviewEmbeds(
+                        let postPreviewEmbeds = tmp14(tmp5[93]).createPostPreviewEmbeds(
                           message,
                           roleStyle,
                           useReducedMotion,
                         );
-                        const tmp14Result125 = tmp14(tmp5[92]);
+                        const tmp14Result129 = tmp14(tmp5[93]);
                       } else {
                         postPreviewEmbeds = [];
                       }
                       obj35.postPreviewEmbeds = postPreviewEmbeds;
                       const intl19 = tmp14(tmp5[29]).intl;
                       obj35.obscureLearnMoreLabel = intl19.string(tmp14(tmp5[29]).t["2aXnfa"]);
-                      const tmp14Result124 = tmp14(tmp5[30]);
-                      obj35.safetyPolicyNoticeEmbed = tmp14(tmp5[93]).createSafetyPolicyNoticeEmbed(message);
+                      const tmp14Result128 = tmp14(tmp5[30]);
+                      obj35.safetyPolicyNoticeEmbed = tmp14(tmp5[94]).createSafetyPolicyNoticeEmbed(message);
                       obj35.pollData = tmp124;
                       obj35.sharedClientTheme = result4;
-                      const tmp14Result126 = tmp14(tmp5[93]);
-                      obj35.safetySystemNotificationEmbed = tmp14(tmp5[94]).createSafetySystemNotificationEmbed(
+                      const tmp14Result130 = tmp14(tmp5[94]);
+                      obj35.safetySystemNotificationEmbed = tmp14(tmp5[95]).createSafetySystemNotificationEmbed(
                         message,
                       );
-                      const tmp14Result127 = tmp14(tmp5[94]);
+                      const tmp14Result131 = tmp14(tmp5[95]);
                       const merged4 = Object.assign(
-                        tmp14(tmp5[95]).createCtaButtons(message.id, message.channel_id, tmp6),
+                        tmp14(tmp5[96]).createCtaButtons(message.id, message.channel_id, tmp6),
                       );
                       let embedBackgroundColor;
                       if (hasFlagResult) {
@@ -1445,11 +1455,11 @@ function createMessageContent(message) {
                       obj35.audioAttachmentBackgroundColor = embedBackgroundColor;
                       let messageAccessibilityActions;
                       if (!disableAccessibilityActions) {
-                        messageAccessibilityActions = tmp14(tmp5[96]).createMessageAccessibilityActions(
+                        messageAccessibilityActions = tmp14(tmp5[97]).createMessageAccessibilityActions(
                           message,
                           channel,
                         );
-                        const tmp14Result129 = tmp14(tmp5[96]);
+                        const tmp14Result133 = tmp14(tmp5[97]);
                       }
                       obj35.accessibilityActions = messageAccessibilityActions;
                       obj35.clanTagGuildId = guildId;
@@ -1464,24 +1474,24 @@ function createMessageContent(message) {
                         type = channel.type;
                       }
                       obj35.isAnnouncementChannel = type === constants4.GUILD_ANNOUNCEMENT;
-                      const tmp14Result128 = tmp14(tmp5[95]);
-                      obj35.displayNameStyles = tmp14(tmp5[97]).createDisplayNameStylesMobile(message.author, member);
+                      const tmp14Result132 = tmp14(tmp5[96]);
+                      obj35.displayNameStyles = tmp14(tmp5[98]).createDisplayNameStylesMobile(message.author, member);
                       obj35.voiceChannelBadge = voiceChannelBadge;
                       return obj35;
                     }
                     defaultUsernameColor = tmp6.defaultUsernameColor;
                   }
                   nonce = message.nonce;
-                  const tmp14Result109 = tmp14(tmp5[79]);
+                  const tmp14Result111 = tmp14(tmp5[79]);
                 }
                 stringResult4 = tmp14(tmp5[73]).accessibilityLabelCalendarFormat(message.timestamp);
-                const tmp14Result131 = tmp14(tmp5[73]);
+                const tmp14Result135 = tmp14(tmp5[73]);
               }
-              const tmp14Result97 = tmp14(tmp5[70]);
+              const tmp14Result99 = tmp14(tmp5[70]);
               stringResult3 = tmp14(tmp5[73]).calendarFormat(message.timestamp, true, timestampHourCycle);
-              const tmp14Result132 = tmp14(tmp5[73]);
+              const tmp14Result136 = tmp14(tmp5[73]);
             }
-            const tmp14Result81 = tmp14(tmp5[60]);
+            const tmp14Result83 = tmp14(tmp5[60]);
           }
         }
       }
@@ -1493,14 +1503,14 @@ function createMessageContent(message) {
         }
       }
       applicationIconSource = author.getAvatarSource(undefined);
-      tmp14Result76 = tmp14(tmp5[55]);
+      tmp14Result78 = tmp14(tmp5[55]);
     }
     parseMessageMarkupResult = {
       content: "String",
-      hasSpoilerEmbeds: "POST_CONNECTION_OPEN",
-      hasBailedAst: "OVERLAY_INITIALIZE",
+      hasSpoilerEmbeds: true,
+      hasBailedAst: "/assets/modules/main_tabs_v2/native/images",
     };
-    const tmp14Result70 = tmp14(tmp5[45]);
+    const tmp14Result72 = tmp14(tmp5[45]);
   }
   const obj4 = message(tmp5[39]);
 }

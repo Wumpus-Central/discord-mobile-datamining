@@ -5,10 +5,10 @@ import size from "../../../../_runtime/metro/00002__.js";
 const FrameLayoutModes = FramesConstants.FrameLayoutModes;
 const result = size.fileFinishedImporting("modules/frames/native/getInlineFramePresentation.tsx");
 
-export default function getInlineFramePresentation(top, arg1) {
+export default function getInlineFramePresentation(top, flag2) {
   let num = 0;
   ({ bottom, left, right } = top);
-  if (!arg1) {
+  if (!flag2) {
     num = top.top;
   }
   const rect = {

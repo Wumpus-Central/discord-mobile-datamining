@@ -76,12 +76,12 @@ export default noop.memo(function VocalChannelJoinButton(channel) {
     small = false;
   }
   let VJlc0S = dependencyMap;
-  const tmp = voiceStates(9300)();
+  const tmp = voiceStates(9302)();
   const tmp2 = voiceStates(6215)();
   let joinButtonText = closure_11(tmp, channel(5405).isThemeLight(tmp2));
   const obj = channel(5405);
-  const isConnectedToVoiceChannel = channel(10124).useIsConnectedToVoiceChannel(channel);
-  const obj2 = channel(10124);
+  const isConnectedToVoiceChannel = channel(10126).useIsConnectedToVoiceChannel(channel);
+  const obj2 = channel(10126);
   items = [PermissionStore];
   const stateFromStores = channel(563).useStateFromStores(
     items,
@@ -112,9 +112,9 @@ export default noop.memo(function VocalChannelJoinButton(channel) {
     tmp12 = tmp8;
   }
   const tmp3Result = channel(563);
-  const connectedUserLimit = channel(13924).useConnectedUserLimit({ channel, video: tmp12 });
-  const tmp3Result3 = channel(13924);
-  let connectedUserLimitFormatted = channel(13924).useConnectedUserLimitFormatted({
+  const connectedUserLimit = channel(13935).useConnectedUserLimit({ channel, video: tmp12 });
+  const tmp3Result3 = channel(13935);
+  let connectedUserLimitFormatted = channel(13935).useConnectedUserLimitFormatted({
     channel,
     video: tmp12,
     userCount: sum,
@@ -242,5 +242,5 @@ export default noop.memo(function VocalChannelJoinButton(channel) {
       formatted = str(toUpperCase.VJlc0S);
     }
   }
-  const tmp3Result4 = channel(13924);
+  const tmp3Result4 = channel(13935);
 });

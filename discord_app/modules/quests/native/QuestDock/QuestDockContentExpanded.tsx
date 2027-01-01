@@ -9,7 +9,7 @@ import noop from "../../../../../_runtime/metro/00019__.js";
 const _modDef1662 = _mod1662;
 
 require = fn;
-let closure_4 = fn(12286).QUEST_DOCK_MODE_CHANGE_PHYSICS;
+let closure_4 = fn(12297).QUEST_DOCK_MODE_CHANGE_PHYSICS;
 const jsx = fn(21).jsx;
 const EXPANDED = fn(6272).QuestDockMode.EXPANDED;
 const createStyles = fn(5398);

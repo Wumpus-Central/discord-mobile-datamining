@@ -55,14 +55,14 @@ export function openAvatarDecorationActionSheet(currentAvatarDecoration) {
       const tmpResult = ActionSheetActionCreatorsDefault;
       const obj2 = { user, guildId, analyticsLocations };
       tmpResult.openLazy(
-        asyncRequireImpl(8893, dependencyMap.paths),
+        asyncRequireImpl(8894, dependencyMap.paths),
         UserProfileCosmeticSheetKeys.AVATAR_DECORATION_SELECTION_SHEET_V2_KEY,
         obj2,
       );
-      const tmp5 = asyncRequireImpl(8893, dependencyMap.paths);
+      const tmp5 = asyncRequireImpl(8894, dependencyMap.paths);
     }
   }
-  ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(15462, dependencyMap.paths), "Edit Avatar Decoration", {
+  ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(15476, dependencyMap.paths), "Edit Avatar Decoration", {
     user,
     guildId,
     currentAvatarDecoration: currentAvatarDecoration.currentAvatarDecoration,

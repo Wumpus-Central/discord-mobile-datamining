@@ -4,8 +4,8 @@ import LegacyBaseButton from "../../../../../_runtime/07190_LegacyBaseButton.js"
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 require = fn;
-const VoicePanelModes = fn(12251).VoicePanelModes;
-const VoicePanelControlsModes = fn(12249).VoicePanelControlsModes;
+const VoicePanelModes = fn(12262).VoicePanelModes;
+const VoicePanelControlsModes = fn(12260).VoicePanelControlsModes;
 let closure_6 = {
   code: "(function useControlsHoverGestureTsx1(){let[connected,mode,workletVoicePanelModesPanel,controlsSpecs,workletVoicePanelControlsModesHidden,scheduleOnRN,showControls,lastIdleRefreshMillis,IDLE_REFRESH_DEBOUNCE_MILLIS,refreshIdleTimeout]=this.__closure;if(!connected.get())return;if(mode.get()!==workletVoicePanelModesPanel)return;const controlsHidden=controlsSpecs.get().mode===workletVoicePanelControlsModesHidden;if(controlsHidden){scheduleOnRN(showControls);return;}const currentTimeMillis=Date.now();if(currentTimeMillis-lastIdleRefreshMillis.get()<IDLE_REFRESH_DEBOUNCE_MILLIS)return;lastIdleRefreshMillis.set(currentTimeMillis);refreshIdleTimeout();})",
 };

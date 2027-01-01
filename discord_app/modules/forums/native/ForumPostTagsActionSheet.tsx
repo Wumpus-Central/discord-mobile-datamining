@@ -7,7 +7,7 @@ import noop from "../../../../_runtime/metro/00019__.js";
 
 const require = fn;
 const View = fn(17).View;
-const MAX_FORUM_POST_TAGS = fn(8463).MAX_FORUM_POST_TAGS;
+const MAX_FORUM_POST_TAGS = fn(8464).MAX_FORUM_POST_TAGS;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
 const createStyles = fn(5398);
@@ -47,15 +47,15 @@ export default function ForumPostTagsActionSheet(thread) {
     }
   }
   const tmp3 = closure_9();
-  let appliedTags = thread(11691).useAppliedTags(thread);
+  let appliedTags = thread(11702).useAppliedTags(thread);
   if (null != tags) {
     appliedTags = tags;
   }
-  let obj = thread(11691);
+  let obj = thread(11702);
   [first, closure_5] = first.useState(new Set(appliedTags));
   closure_6 = first.size >= closure_6;
   set = new Set(appliedTags);
-  const visibleForumTags = thread(11691).useVisibleForumTags(thread.parentChannel);
+  const visibleForumTags = thread(11702).useVisibleForumTags(thread.parentChannel);
   let obj2 = {
     onDismiss() {
       let tmp;
@@ -72,7 +72,7 @@ export default function ForumPostTagsActionSheet(thread) {
   obj3.subtitle = intl2.string(thread(1114).t["+HS9+m"]);
   obj3.subtitleStyle = tmp3.subtitle;
   obj2.header = toggleTag(thread(7818).BottomSheetTitleHeader, obj3);
-  const tmp4Result = thread(11691);
+  const tmp4Result = thread(11702);
   items = [
     toggleTag(closure_5, {
       style: tmp3.tagsContainer,

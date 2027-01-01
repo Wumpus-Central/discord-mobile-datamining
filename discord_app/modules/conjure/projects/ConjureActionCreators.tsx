@@ -1859,7 +1859,7 @@ function refreshConjureInstallState(id) {
 }
 let projectId = ["ws_ticket", "remix_preview"];
 let closure_5 = ["ws_ticket", "remix_preview", "remix_accepted"];
-const ConjureTurnedOffBotPermissionsStore = fn(7991);
+const ConjureTurnedOffBotPermissionsStore = fn(7992);
 ({ clearConjureTurnedOffBotPermissions: closure_12, recordConjureBotPermissionsChange: map1 } =
   ConjureTurnedOffBotPermissionsStore);
 const Endpoints = fn(1071).Endpoints;

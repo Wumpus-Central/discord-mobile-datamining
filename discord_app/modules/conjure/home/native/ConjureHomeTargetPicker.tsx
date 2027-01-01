@@ -14,39 +14,50 @@ const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
 const CONJURE_HOME_TARGET_SHEET = "CONJURE_HOME_TARGET_SHEET";
+const rect = { top: nativeDefault.space.PX_6, bottom: nativeDefault.space.PX_6, left: 0, right: 0 };
 const createStyles = fn(5398);
-let obj2 = {
+let obj = {
   pill: {
     flexDirection: "row",
     alignItems: "center",
-    gap: nativeDefault.space.PX_6,
+    gap: nativeDefault.space.PX_8,
     maxWidth: nativeDefault.space.PX_192,
     minHeight: nativeDefault.space.PX_32,
-    paddingHorizontal: nativeDefault.space.PX_10,
-    borderWidth: 1,
-    borderColor: nativeDefault.colors.BORDER_SUBTLE,
-    borderRadius: nativeDefault.radii.round,
-    backgroundColor: nativeDefault.colors.BACKGROUND_MOD_SUBTLE,
+    padding: nativeDefault.space.PX_6,
+    borderRadius: nativeDefault.radii.sm,
   },
+  personalIcon: null,
+  unselectedPill: null,
   guildIcon: null,
   label: null,
+  chevron: null,
 };
+let size = {
+  width: nativeDefault.space.PX_20,
+  height: nativeDefault.space.PX_20,
+  borderRadius: nativeDefault.radii.xs,
+  backgroundColor: nativeDefault.colors.BACKGROUND_MOD_SUBTLE,
+  alignItems: "center",
+  justifyContent: "center",
+};
+obj.personalIcon = size;
 let obj3 = {
   flexDirection: "row",
   alignItems: "center",
-  gap: nativeDefault.space.PX_6,
+  gap: nativeDefault.space.PX_8,
   maxWidth: nativeDefault.space.PX_192,
   minHeight: nativeDefault.space.PX_32,
-  paddingHorizontal: nativeDefault.space.PX_10,
-  borderWidth: 1,
-  borderColor: nativeDefault.colors.BORDER_SUBTLE,
-  borderRadius: nativeDefault.radii.round,
-  backgroundColor: nativeDefault.colors.BACKGROUND_MOD_SUBTLE,
+  padding: nativeDefault.space.PX_6,
+  borderRadius: nativeDefault.radii.sm,
 };
-obj2.guildIcon = { borderRadius: nativeDefault.radii.xs };
-obj2.label = { flexShrink: 1 };
-let closure_8 = createStyles.createStyles(obj2);
-const size = fn(2);
+obj.unselectedPill = { backgroundColor: nativeDefault.colors.BACKGROUND_MOD_NORMAL };
+let obj4 = { backgroundColor: nativeDefault.colors.BACKGROUND_MOD_NORMAL };
+obj.guildIcon = { borderRadius: nativeDefault.radii.xs };
+obj.label = { flexShrink: 1 };
+let obj5 = { borderRadius: nativeDefault.radii.xs };
+obj.chevron = { marginStart: -nativeDefault.space.PX_4 };
+let closure_9 = createStyles.createStyles(obj);
+size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/home/native/ConjureHomeTargetPicker.tsx");
 
 export default function ConjureHomeTargetPicker(target) {
@@ -55,7 +66,7 @@ export default function ConjureHomeTargetPicker(target) {
   let placeholder = target.placeholder;
   let guilds;
   let guildIcon;
-  const tmp = closure_8();
+  const tmp = closure_9();
   guilds = onChange(guilds[5])(target.guilds);
   let intl = target(guilds[6]).intl;
   const stringResult = intl.string(onChange(guilds[7]).UPLaGM);
@@ -98,48 +109,73 @@ export default function ConjureHomeTargetPicker(target) {
   items = [id, onChange, guilds, target, stringResult];
   if (null == target) {
     if (tmp10) {
+      const items1 = [tmp.pill];
+      let unselectedPill;
+      if (null == target) {
+        unselectedPill = tmp.unselectedPill;
+      }
       let obj2 = {
         scaleAmountInPx: 4,
-        style: tmp.pill,
-        onPress: tmp12,
+        style: null,
+        hitSlop: null,
+        onPress: null,
         accessibilityRole: "button",
-        accessibilityLabel: formatToPlainStringResult,
+        accessibilityLabel: null,
         children: null,
       };
-      const items1 = [null, ,];
-      let str = "text-default";
+      items1[1] = unselectedPill;
+      obj2.style = items1;
+      obj2.hitSlop = rect;
+      obj2.onPress = tmp12;
+      obj2.accessibilityLabel = formatToPlainStringResult;
+      const items2 = [null, ,];
+      let str = "text-subtle";
       if (null == target) {
-        str = "text-subtle";
+        str = "text-strong";
       }
-      let obj3 = { variant: "body-xs/medium", color: str, lineClamp: 1, style: tmp.label, children: placeholder };
-      items1[1] = closure_5(tmp4(tmp3[14]).Text, obj3);
-      let obj4 = { size: "xxs", color: tmp2(tmp3[4]).colors.ICON_SUBTLE, accessible: false };
-      items1[2] = closure_5(tmp4(tmp3[16]).ChevronSmallDownIcon, obj4);
-      obj2.children = items1;
-      let tmp18Result = closure_6(tmp4(tmp3[15]).PressableScale, obj2);
+      let obj3 = { variant: "body-sm/medium", color: str, lineClamp: 1, style: tmp.label, children: placeholder };
+      items2[1] = closure_5(tmp4(tmp3[14]).Text, obj3);
+      let obj4 = {
+        style: tmp.chevron,
+        importantForAccessibility: "no-hide-descendants",
+        accessibilityElementsHidden: true,
+        children: null,
+      };
+      colors = tmp2(tmp3[3]).colors;
+      let obj5 = { size: "xxs", color: null == target ? colors.ICON_DEFAULT : colors.ICON_SUBTLE, accessible: false };
+      obj4.children = closure_5(tmp4(tmp3[16]).ChevronSmallDownIcon, obj5);
+      items2[2] = closure_5(guildIcon, obj4);
+      obj2.children = items2;
+      return closure_6(tmp4(tmp3[15]).PressableScale, obj2);
     } else {
-      let obj5 = { style: tmp.pill, accessible: true, accessibilityLabel: formatToPlainStringResult, children: null };
-      const items2 = [null];
-      const obj6 = {
-        variant: "body-xs/medium",
+      const obj6 = { style: tmp.pill, accessible: true, accessibilityLabel: formatToPlainStringResult, children: null };
+      const items3 = [null];
+      const obj7 = {
+        variant: "body-sm/medium",
         color: "text-subtle",
         lineClamp: 1,
         style: tmp.label,
         children: placeholder,
       };
-      items2[1] = closure_5(tmp4(tmp3[14]).Text, obj6);
-      obj5.children = items2;
-      tmp18Result = closure_6(guildIcon, obj5);
+      items3[1] = closure_5(tmp4(tmp3[14]).Text, obj7);
+      obj6.children = items3;
+      return closure_6(guildIcon, obj6);
     }
-    return tmp18Result;
   } else if (null != guildIcon) {
-    const obj7 = { guild: guildIcon, size: tmp4(tmp3[13]).GuildIconSizes.XXSMALL, selected: false, style: null };
+    const obj8 = { guild: guildIcon, size: tmp4(tmp3[13]).GuildIconSizes.XSMALL_20, selected: false, style: null };
     guildIcon = tmp.guildIcon;
-    obj7.style = guildIcon;
-    let tmp14 = closure_5(tmp2(tmp3[13]), obj7);
+    obj8.style = guildIcon;
+    let tmp15 = closure_5(tmp2(tmp3[13]), obj8);
     const tmp2Result = tmp2(tmp3[13]);
   } else {
-    let obj = { size: "xxs", color: tmp2(tmp3[4]).colors.ICON_SUBTLE, accessible: false };
-    tmp14 = closure_5(tmp4(tmp3[12]).UserIcon, obj);
+    let obj = {
+      style: tmp.personalIcon,
+      importantForAccessibility: "no-hide-descendants",
+      accessibilityElementsHidden: true,
+      children: null,
+    };
+    const obj9 = { size: "xxs", color: tmp2(tmp3[3]).colors.ICON_SUBTLE, accessible: false };
+    obj.children = closure_5(tmp4(tmp3[12]).UserIcon, obj9);
+    tmp15 = closure_5(guildIcon, obj);
   }
 }

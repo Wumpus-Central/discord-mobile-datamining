@@ -140,8 +140,8 @@ function getFocusedChannelId() {
     }
   }
 }
-let closure_5 = fn(9309).isAppChannelInlineChatOpen;
-const CHANNEL_PREFIX = fn(11587).CHANNEL_PREFIX;
+let closure_5 = fn(9311).isAppChannelInlineChatOpen;
+const CHANNEL_PREFIX = fn(11598).CHANNEL_PREFIX;
 let c10 = null;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/panels/isChannelFocused.native.tsx");

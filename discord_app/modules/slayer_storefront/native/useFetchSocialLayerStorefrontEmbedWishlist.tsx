@@ -19,7 +19,7 @@ let closure_8 = {
   updatedAt: "user",
   storedUpdatedAt: null,
   fetching: null,
-  error: "Daily limit",
+  error: "primary",
 };
 const size = fn(2);
 const result = size.fileFinishedImporting(

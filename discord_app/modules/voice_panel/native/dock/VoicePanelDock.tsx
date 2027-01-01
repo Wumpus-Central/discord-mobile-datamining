@@ -88,7 +88,7 @@ function DockPressTargetGuard(arg0) {
   items = [ChannelStore];
   const items1 = [channelId];
   const stateFromStores = channelId(504).useStateFromStores(items, () => ChannelStore.getChannel(channelId), items1);
-  channelId(12276);
+  channelId(12287);
   if (null == stateFromStores) {
     return null;
   } else if (tmp5) {
@@ -116,8 +116,8 @@ function DockPressTargetGuard(arg0) {
 }
 get_ActivityIndicator = fn(17);
 ({ Pressable: closure_4, View: hasOwnProperty } = get_ActivityIndicator);
-const VoicePanelModes = fn(12251).VoicePanelModes;
-const VoicePanelDockConstants = fn(12274);
+const VoicePanelModes = fn(12262).VoicePanelModes;
+const VoicePanelDockConstants = fn(12285);
 ({
   DOCK_EXPAND_GESTURE_CANCEL_DISTANCE: closure_8,
   DOCK_PULL_SNAP_DISTANCE: closure_9,
@@ -127,7 +127,7 @@ const VoicePanelDockConstants = fn(12274);
   DOCK_PADDING_TOP,
   DOCK_ROW_HEIGHT,
 } = VoicePanelDockConstants);
-const GestureConstants = fn(12275);
+const GestureConstants = fn(12286);
 ({
   FLING_MIN_DISTANCE: closure_12,
   FLING_MIN_VELOCITY: map1,
@@ -1037,14 +1037,14 @@ export default noop.memo(function VoicePanelDock(isInSlot) {
   if (null != dockedSessionId) {
     const obj8 = { children: null };
     const obj9 = { channelId, onPress: callback1 };
-    const items25 = [tmp74(tmp5(19356).CallTransferRemoteControlsButton, obj9)];
+    const items25 = [tmp74(tmp5(19370).CallTransferRemoteControlsButton, obj9)];
     const obj10 = { channelId, sessionId: dockedSessionId };
-    items25[1] = tmp74(tmp5(19356).CallTransferButton, obj10);
+    items25[1] = tmp74(tmp5(19370).CallTransferButton, obj10);
     obj8.children = items25;
     let tmp74Result = closure_20(closure_19, obj8);
   } else {
     const obj11 = { measureGlowOffset };
-    tmp74Result = tmp74(tmp2(19380), obj11);
+    tmp74Result = tmp74(tmp2(19394), obj11);
   }
   items24[1] = tmp74Result;
   obj6.children = items24;

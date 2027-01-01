@@ -217,7 +217,7 @@ function renderUnreadIndicator(arg0, sharedId, transitionState, cleanUp) {
   );
 }
 const IOS_POINTER_STYLE = fn(5949).IOS_POINTER_STYLE;
-const GuildsBarConstants = fn(19189);
+const GuildsBarConstants = fn(19203);
 ({
   GUILD_ITEM_HIT_SLOP: hasOwnProperty,
   GUILD_ITEM_INSET_LEFT: closure_6,
@@ -397,7 +397,7 @@ export default function GuildsBarAnimatedItemWrapper(id) {
   const animatedStyle = require("../../../../_runtime/metro/01662__.js").useAnimatedStyle(
     GuildsBarAnimatedItemWrapperTsx4,
   );
-  const enableHome = noop.useContext(tmp2(18865).HomeDrawerStateContext).enableHome;
+  const enableHome = noop.useContext(tmp2(18879).HomeDrawerStateContext).enableHome;
   const obj3 = require("../../../../_runtime/metro/01662__.js");
   const drawerOpen = require("useDrawerState").useDrawerOpen(enableHome);
   const items2 = [isDragTarget, dragState, num, overState, zIndex, tmp];

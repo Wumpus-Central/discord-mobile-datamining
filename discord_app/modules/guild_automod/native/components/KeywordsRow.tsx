@@ -37,8 +37,8 @@ export default function KeywordsRow(label) {
       obj4 = { type, maxWordCount };
     }
     const merged = Object.assign(obj4);
-    obj.openLazy(asyncRequireImpl(21004, dependencyMap.paths), "AutomodKeywords", obj2);
-    const tmp = asyncRequireImpl(21004, dependencyMap.paths);
+    obj.openLazy(asyncRequireImpl(21010, dependencyMap.paths), "AutomodKeywords", obj2);
+    const tmp = asyncRequireImpl(21010, dependencyMap.paths);
   };
   return keywords(label(7023).TableRow, obj);
 }

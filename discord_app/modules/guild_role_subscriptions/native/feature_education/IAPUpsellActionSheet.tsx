@@ -16,7 +16,7 @@ const result = size.fileFinishedImporting(
 export default function IAPUpsellActionSheet(arg0) {
   ({ guildId: require, markAsDismissed } = arg0);
   const obj = {
-    imageSource: markAsDismissed(19103),
+    imageSource: markAsDismissed(19117),
     header: null,
     body: null,
     cta: null,
@@ -34,8 +34,8 @@ export default function IAPUpsellActionSheet(arg0) {
     markAsDismissed(ContentDismissActionType.UNKNOWN);
   };
   obj.markAsDismissed = markAsDismissed;
-  return jsx(markAsDismissed(19102), {
-    imageSource: markAsDismissed(19103),
+  return jsx(markAsDismissed(19116), {
+    imageSource: markAsDismissed(19117),
     header: null,
     body: null,
     cta: null,

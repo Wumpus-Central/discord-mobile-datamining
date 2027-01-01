@@ -1,10 +1,10 @@
 // discord_app/modules/guild_settings/community/native/IntroHeaderIllustration.tsx
 import noop from "../../../../../_runtime/metro/00019__.js";
-import "module_21247";
-import "module_21248";
-import "module_21249";
-import "module_21250";
-import "module_21251";
+import "module_21253";
+import "module_21254";
+import "module_21255";
+import "module_21256";
+import "module_21257";
 import metadata from "../../../../../discord_assets/assets/images/native/illustrations/intro_header_light-3x.png.js";
 
 const ThemeTypes = fn(1071).ThemeTypes;
@@ -35,7 +35,7 @@ export function IntroHeaderIllustration(arg0) {
   const merged = Object.assign(arg0);
   const tmp3 = theme === ThemeTypes.DARK || theme === ThemeTypes.ONYX;
   const tmp5 = metadata(6122);
-  obj2.source = metadata(9439).getIllustrationSource(theme, obj);
+  obj2.source = metadata(9441).getIllustrationSource(theme, obj);
   obj2.width = 375;
   let num = 212;
   if (tmp3) {

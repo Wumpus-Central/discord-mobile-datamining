@@ -79,7 +79,7 @@ function destroyFrame(id) {
 }
 prototype["destroyFrame"] = destroyFrame;
 const destroyFrame1 = new destroyFrame(
-  { maxBackgrounded: 1, timeoutMs: fn(12307).FRAME_POOL_BACKGROUND_TIMEOUT_MS },
+  { maxBackgrounded: 1, timeoutMs: fn(12318).FRAME_POOL_BACKGROUND_TIMEOUT_MS },
   tmp2,
   tmp,
   "destroyFrame",
@@ -89,7 +89,7 @@ const destroyFrame1 = new destroyFrame(
   globalThis,
 );
 destroyFrame1.poolNodeTag = 0;
-let obj = { maxBackgrounded: 1, timeoutMs: fn(12307).FRAME_POOL_BACKGROUND_TIMEOUT_MS };
+let obj = { maxBackgrounded: 1, timeoutMs: fn(12318).FRAME_POOL_BACKGROUND_TIMEOUT_MS };
 destroyFrame1.loadedWebViewKeys = new Map();
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/frames/native/FramePoolManager.tsx");

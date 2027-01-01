@@ -8,7 +8,7 @@ const result = size.fileFinishedImporting("modules/display_name_styles/native/sh
 
 export default function showGummyCustomColorSheet(arg0) {
   ActionSheetActionCreatorsDefault.openLazy(
-    asyncRequireImpl(18079, dependencyMap.paths),
+    asyncRequireImpl(18093, dependencyMap.paths),
     DisplayNameStylesGummyCustomColorSheet,
     arg0,
     "stack",

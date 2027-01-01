@@ -6,7 +6,7 @@ let size = {
   mode: "AnalyticEvents",
   width: false,
   height: null,
-  containerHeight: "box-none",
+  containerHeight: "sku",
   showSecondaryPIP: null,
   scale: null,
 };

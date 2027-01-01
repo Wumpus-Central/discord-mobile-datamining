@@ -52,7 +52,7 @@ const items = [
       }
     },
     analyticsType: "@Everyone Warning",
-    animation: "color",
+    animation: "round",
   },
   {
     check(arg0) {

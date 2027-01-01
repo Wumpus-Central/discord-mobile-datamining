@@ -455,8 +455,8 @@ const map1 = new Map();
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/settings/conjureSettingsConnection.tsx");
 
-export const ConjureSettingsSaveError = fn(11195).ConjureSettingsSaveError;
-export const conjureSettingsSaveErrorMessage = fn(11195).conjureSettingsSaveErrorMessage;
+export const ConjureSettingsSaveError = fn(11197).ConjureSettingsSaveError;
+export const conjureSettingsSaveErrorMessage = fn(11197).conjureSettingsSaveErrorMessage;
 export const settingsFrameHandlers = {
   settings(schema, projectId) {
     projectId = projectId.projectId;

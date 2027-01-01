@@ -27,7 +27,7 @@ class StageLurkingManager extends tmp2 {
     applyArgumentsResult.handleDisconnectFromStageChannel = function handleDisconnectFromStageChannel(guildId) {
       guildId = guildId.getGuildId();
       items = [guildId, guildId];
-      applyArgumentsResult(15668).stopLurkingAll(items.filter(applyArgumentsResult(1258).isNotNullish));
+      applyArgumentsResult(15682).stopLurkingAll(items.filter(applyArgumentsResult(1258).isNotNullish));
     };
     applyArgumentsResult.handleLogout = function handleLogout() {
       applyArgumentsResult.terminate();

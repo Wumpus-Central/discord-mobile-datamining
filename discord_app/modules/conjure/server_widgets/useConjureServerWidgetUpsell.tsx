@@ -159,7 +159,7 @@ let closure_17 = async function _migrateLegacyServerWidgetUpsellDismissals(arg0)
     }
   }
 };
-const FetchState = fn(7990).FetchState;
+const FetchState = fn(7991).FetchState;
 const conjureServerWidgetUpsellDismissals = "conjureServerWidgetUpsellDismissals";
 let closure_14 = [];
 const size = fn(2);
@@ -391,7 +391,7 @@ export function useConjureCopyWidgetUpsellOffers() {
     if (!closure_1) {
       if (0 !== set.length) {
         const _Set = Set;
-        const found = dependencyMap.filter((item) => item instanceof set(8045).ApplicationWidget);
+        const found = dependencyMap.filter((item) => item instanceof set(8046).ApplicationWidget);
         set = new Set(found.map((applicationId) => applicationId.applicationId));
         const found1 = arr.filter((item) => {
           const hasItem = set.has(item);
@@ -402,7 +402,7 @@ export function useConjureCopyWidgetUpsellOffers() {
           return result;
         });
         return found1.map((applicationId) => {
-          const applicationWidget = new set(8045).ApplicationWidget({ applicationId });
+          const applicationWidget = new set(8046).ApplicationWidget({ applicationId });
           return applicationWidget;
         });
       }
@@ -418,7 +418,7 @@ export function useConjureCopyWidgetUpsellCard(userId, widget) {
   const applicationId = widget.applicationId;
   _require = applicationId;
   const getOrFetchApplication = require("useGetOrFetchApplications").useGetOrFetchApplication(applicationId);
-  const tmp5 = dismiss(15630)(userId, applicationId);
+  const tmp5 = dismiss(15644)(userId, applicationId);
   _require = tmp5;
   items = [tmp5];
   const memo = noop.useMemo(() => {
@@ -529,8 +529,8 @@ export function useConjureServerWidgetUpsellDetails(userId, widget, guildId) {
   }
   obj4 = require("ConjureGuildExperiment");
   obj5 = { guildId, location: "ConjureServerWidgetUpsell" };
-  const messageAuthorUser = tmp(11026).useMessageAuthorUser(tmp6);
-  const tmp8 = applicationId(15630)(userId, applicationId);
+  const messageAuthorUser = tmp(11028).useMessageAuthorUser(tmp6);
+  const tmp8 = applicationId(15644)(userId, applicationId);
   _require = tmp8;
   [][0] = tmp8;
   let tmp10 = null;

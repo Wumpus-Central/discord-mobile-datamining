@@ -14,9 +14,9 @@ import usePremiumTrialOffer from "../../../hooks/usePremiumTrialOffer.android.ts
 import assetHelpers from "../../../../../design/components/mana-assets/native/assetHelpers.native.tsx";
 import TableSwitchRow from "../../../../../design/components/TableRow/native/TableSwitchRow.native.tsx";
 import useMessageMaxLengthDefault from "../../../../messages/useMessageMaxLength.tsx";
-import _modDef10195 from "../../../../../../_runtime/metro/10195__.js";
+import _modDef10197 from "../../../../../../_runtime/metro/10197__.js";
 import PremiumUpsellAlertImages from "PremiumUpsellAlertImages.tsx";
-import _modDef10325 from "../../../../../../_runtime/metro/10325__.js";
+import _modDef10327 from "../../../../../../_runtime/metro/10327__.js";
 import _slicedToArray from "../../../../../../_runtime/metro/00032__.js";
 import noop from "../../../../../../_runtime/metro/00019__.js";
 import UnsyncedUserSettingsStore from "../../../../user_settings/UnsyncedUserSettingsStore.tsx";
@@ -110,7 +110,7 @@ function GlobalEmojiUpsell(arg0) {
     }
   }
   const obj5 = { alertWidth, upsellItem: null };
-  const obj6 = { image: _modDef10195, title: null, description: null };
+  const obj6 = { image: _modDef10197, title: null, description: null };
   const intl4 = util.intl;
   obj6.title = intl4.string(util.t.UNtcBV);
   obj6.description = formatResult1;
@@ -329,7 +329,7 @@ class PremiumUpsellAlert {
     obj24.confirmColor = formatToPlainString(closure_2[35]).ButtonColors.GREEN;
     obj24.confirmText = getNitroText;
     obj24.renderConfirmIcon = function renderConfirmIcon() {
-      const obj = { source: _modDef10325, style: legacyClassComponentStyles.nitroWheel, resizeMode: "contain" };
+      const obj = { source: _modDef10327, style: legacyClassComponentStyles.nitroWheel, resizeMode: "contain" };
       if (constants2.GLOBAL_EMOJI !== initialUpsellKey) {
         if (constants2.ANIMATED_EMOJI !== initialUpsellKey) {
           if (constants2.CUSTOM_PROFILES !== initialUpsellKey) {
@@ -447,7 +447,7 @@ const PremiumConstants = fn(1394);
 ({ PremiumSubscriptionSKUs: closure_8, PremiumTypes: closure_9 } = PremiumConstants);
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_10, UpsellTypes: closure_11 } = Constants);
-const getIcons = fn(10297).getIcons;
+const getIcons = fn(10299).getIcons;
 const jsxProd = fn(21);
 ({ jsx: map1, jsxs: closure_14, Fragment: closure_15 } = jsxProd);
 const createStyles = fn(5398);

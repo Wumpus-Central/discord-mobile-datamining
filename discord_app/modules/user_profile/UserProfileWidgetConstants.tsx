@@ -5,41 +5,41 @@ import ApplicationStore from "../applications/ApplicationStore.tsx";
 
 require = fn;
 const items = [
-  fn(8042).WidgetType.CLIPS_GALLERY,
-  fn(8042).WidgetType.APPLICATION,
-  fn(8042).WidgetType.FAVORITE_GAMES,
-  fn(8042).WidgetType.PLAYED_GAMES,
-  fn(8042).WidgetType.CURRENT_GAMES,
-  fn(8042).WidgetType.WANT_TO_PLAY_GAMES,
+  fn(8043).WidgetType.CLIPS_GALLERY,
+  fn(8043).WidgetType.APPLICATION,
+  fn(8043).WidgetType.FAVORITE_GAMES,
+  fn(8043).WidgetType.PLAYED_GAMES,
+  fn(8043).WidgetType.CURRENT_GAMES,
+  fn(8043).WidgetType.WANT_TO_PLAY_GAMES,
 ];
-const items1 = [fn(8042).WidgetType.FAVORITE_GAMES];
+const items1 = [fn(8043).WidgetType.FAVORITE_GAMES];
 const items2 = [
-  fn(8042).WidgetType.CURRENT_GAMES,
-  fn(8042).WidgetType.FAVORITE_GAMES,
-  fn(8042).WidgetType.CLIPS_GALLERY,
+  fn(8043).WidgetType.CURRENT_GAMES,
+  fn(8043).WidgetType.FAVORITE_GAMES,
+  fn(8043).WidgetType.CLIPS_GALLERY,
 ];
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_profile/UserProfileWidgetConstants.tsx");
 
 export const WIDGET_SORT_ORDER = items;
 export const WIDGET_TITLES_BY_TYPE = {
-  [fn(8042).WidgetType.FAVORITE_GAMES]: () => {
+  [fn(8043).WidgetType.FAVORITE_GAMES]: () => {
     const intl = util.intl;
     return intl.string(util.t.Rpf6Ak);
   },
-  [fn(8042).WidgetType.CURRENT_GAMES]: () => {
+  [fn(8043).WidgetType.CURRENT_GAMES]: () => {
     const intl = util.intl;
     return intl.string(util.t.zs6NsE);
   },
-  [fn(8042).WidgetType.WANT_TO_PLAY_GAMES]: () => {
+  [fn(8043).WidgetType.WANT_TO_PLAY_GAMES]: () => {
     const intl = util.intl;
     return intl.string(util.t.I509Dl);
   },
-  [fn(8042).WidgetType.PLAYED_GAMES]: () => {
+  [fn(8043).WidgetType.PLAYED_GAMES]: () => {
     const intl = util.intl;
     return intl.string(util.t.QTq6Pf);
   },
-  [fn(8042).WidgetType.APPLICATION]: (applicationId) => {
+  [fn(8043).WidgetType.APPLICATION]: (applicationId) => {
     const application = ApplicationStore.getApplication(applicationId.applicationId);
     let str;
     if (application != null) {
@@ -50,7 +50,7 @@ export const WIDGET_TITLES_BY_TYPE = {
     }
     return str;
   },
-  [fn(8042).WidgetType.CLIPS_GALLERY]: () => {
+  [fn(8043).WidgetType.CLIPS_GALLERY]: () => {
     const intl = util.intl;
     return intl.string(_modDef2737.zY8Ghg);
   },

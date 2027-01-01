@@ -85,7 +85,7 @@ export default function ExemptChannelsActionSheet(guildId) {
   obj3.renderLabel = getChannelOptionName;
   obj3.renderIcon = callback;
   obj3.onSave = onSave;
-  return jsx(stateFromStores(21015), {
+  return jsx(stateFromStores(21021), {
     title: null,
     searchPlaceholder: null,
     listId: "automod-exempt-channels",

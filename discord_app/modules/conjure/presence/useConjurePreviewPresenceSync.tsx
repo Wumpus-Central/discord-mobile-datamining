@@ -10,9 +10,9 @@ require = fn;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/presence/useConjurePreviewPresenceSync.tsx");
 
-export default function useConjurePreviewPresenceSync(id, label) {
+export default function useConjurePreviewPresenceSync(id, previewAppId) {
   _require = id;
-  dependencyMap = label;
+  dependencyMap = previewAppId;
   items = [stateFromStores1];
   const items1 = [id];
   const stateFromStores = require("initialize").useStateFromStores(
@@ -28,7 +28,7 @@ export default function useConjurePreviewPresenceSync(id, label) {
   );
   let obj = require("initialize");
   const items2 = [ref];
-  const items3 = [label];
+  const items3 = [previewAppId];
   stateFromStores1 = require("initialize").useStateFromStores(
     items2,
     () => ConjurePreviewPresenceStore.getLocalActivity(closure_1),

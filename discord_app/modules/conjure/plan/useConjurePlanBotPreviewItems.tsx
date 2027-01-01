@@ -269,7 +269,7 @@ export function useConjurePlanBotPreviewItems(projectId, exchanges) {
                 }
                 const obj4 = {};
                 obj3.type = messageType;
-                const merged = Object.assign(exchanges(11239)(obj3));
+                const merged = Object.assign(exchanges(11241)(obj3));
                 obj4.id = StringResult;
                 obj4.state = constants.SENT;
                 if (null != interactionName) {
@@ -278,16 +278,16 @@ export function useConjurePlanBotPreviewItems(projectId, exchanges) {
                     id: StringResult,
                     name: interactionName,
                     type: projectId(6343).InteractionTypes.APPLICATION_COMMAND,
-                    user: projectId(11239).userRecordToServer(currentUser),
+                    user: projectId(11241).userRecordToServer(currentUser),
                   };
                   obj5.interaction = obj6;
                   let obj7 = obj5;
-                  const tmp2Result = projectId(11239);
+                  const tmp2Result = projectId(11241);
                 } else {
                   obj7 = {};
                 }
                 const merged1 = Object.assign(obj7);
-                const tmp4 = exchanges(11239);
+                const tmp4 = exchanges(11241);
                 items.push({
                   key: StringResult,
                   record: obj2.createMessageRecord(obj4),

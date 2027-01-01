@@ -63,7 +63,7 @@ export function pinConjureAppToRail(id) {
       let str = "already_pinned";
       if (!pinnedProjectIds.includes(id)) {
         let str2 = "limit_reached";
-        if (pinnedProjectIds.length < tmp(7995).MAX_PINNED_CONJURE_APPS) {
+        if (pinnedProjectIds.length < tmp(7996).MAX_PINNED_CONJURE_APPS) {
           const PreloadedUserSettingsActionCreators = tmp(5231).PreloadedUserSettingsActionCreators;
           PreloadedUserSettingsActionCreators.updateAsync(
             "conjure",

@@ -109,7 +109,7 @@ export default function useScreenshareUtils(arg0) {
         if (tmp11) {
           if (flag) {
             let fn = function l() {
-              return closure_0(12949).showMobileGoLiveActionSheet(closure_1);
+              return closure_0(12960).showMobileGoLiveActionSheet(closure_1);
             };
           } else {
             fn = tmp14;
@@ -125,17 +125,17 @@ export default function useScreenshareUtils(arg0) {
           const obj = closure_0(5812);
           obj.reportAVError({ type: closure_0(5812).AVError.SCREENSHARE_OS_NOT_SUPPORTED, channelId: closure_0.id });
           const obj2 = { type: closure_0(5812).AVError.SCREENSHARE_OS_NOT_SUPPORTED, channelId: closure_0.id };
-          const result = closure_0(9500).showMinOSScreenshareRequirementAlert();
+          const result = closure_0(9502).showMinOSScreenshareRequirementAlert();
         };
       }
       obj.onPress = fn;
       if (obj2.isMetaQuest()) {
-        importDefault(tmp ? 12959 : 12960);
+        importDefault(tmp ? 12970 : 12971);
       } else {
         if (showMobileGoLiveUpsell) {
-          let tmp20 = 12961;
+          let tmp20 = 12972;
         } else {
-          tmp20 = tmp ? 12962 : 12961;
+          tmp20 = tmp ? 12973 : 12972;
         }
         obj.imgSource = importDefault(tmp20);
         return obj;
@@ -171,7 +171,7 @@ export function getStreamPressHandler(analyticsLocations) {
     if (hasPermission) {
       if (showMobileGoLiveUpsell) {
         let fn = function l() {
-          return closure_0(12949).showMobileGoLiveActionSheet(closure_1);
+          return closure_0(12960).showMobileGoLiveActionSheet(closure_1);
         };
       } else {
         fn = tmp;
@@ -187,7 +187,7 @@ export function getStreamPressHandler(analyticsLocations) {
       const obj = closure_0(5812);
       obj.reportAVError({ type: closure_0(5812).AVError.SCREENSHARE_OS_NOT_SUPPORTED, channelId: closure_0.id });
       const obj2 = { type: closure_0(5812).AVError.SCREENSHARE_OS_NOT_SUPPORTED, channelId: closure_0.id };
-      const result = closure_0(9500).showMinOSScreenshareRequirementAlert();
+      const result = closure_0(9502).showMinOSScreenshareRequirementAlert();
     };
   }
   return fn;

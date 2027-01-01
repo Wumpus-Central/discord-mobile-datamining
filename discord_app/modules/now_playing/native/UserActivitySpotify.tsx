@@ -2,7 +2,7 @@
 import native from "../../../design/void/native.tsx";
 import HTTPUtils from "../../../../discord_common/js/packages/http-utils/HTTPUtils.tsx";
 import ClientInfoUtilsAll from "../../../utils/native/ClientInfoUtils.tsx";
-import _modDef8888 from "../../../../_runtime/metro/08888__.js";
+import _modDef8889 from "../../../../_runtime/metro/08889__.js";
 import SpotifyUtils from "../../spotify/SpotifyUtils.tsx";
 import asyncGeneratorStep from "../../../../_runtime/00005_asyncGeneratorStep.js";
 import noop from "../../../../_runtime/metro/00019__.js";
@@ -414,7 +414,7 @@ export function SpotifyPlayButton(activity) {
   };
   let obj = { style: activity.style, children: null };
   let obj2 = {
-    icon: closure_9(activity(5940).Button.Icon, { source: _modDef8888 }),
+    icon: closure_9(activity(5940).Button.Icon, { source: _modDef8889 }),
     text: null,
     size: "sm",
     onPress: null,

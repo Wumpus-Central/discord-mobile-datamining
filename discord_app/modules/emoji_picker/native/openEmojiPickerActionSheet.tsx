@@ -15,7 +15,7 @@ export function openEmojiPickerActionSheet(arg0, stack) {
     EmojiInteractionPoint.EmojiPickerActionSheetOpened,
   );
   ActionSheetActionCreatorsDefault.openLazy(
-    asyncRequireImpl(12114, dependencyMap.paths),
+    asyncRequireImpl(12125, dependencyMap.paths),
     EmojiPickerActionSheet,
     arg0,
     stack,

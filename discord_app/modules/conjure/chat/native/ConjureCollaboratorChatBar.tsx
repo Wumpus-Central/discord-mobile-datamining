@@ -78,7 +78,7 @@ export default function ConjureCollaboratorChatBar(projectId) {
   let substr;
   let mapped;
   const tmp = closure_9();
-  arr = arr(11516)(projectId);
+  arr = arr(11527)(projectId);
   items = [ConjureProjectStore];
   const items1 = [projectId];
   dependencyMap = projectId(504).useStateFromStores(
@@ -107,10 +107,10 @@ export default function ConjureCollaboratorChatBar(projectId) {
         substr = arr.slice(0, 2);
       }
       mapped = arr.map((item) => projectId(closure_2[10]).getName(item));
-      const listSummaryLabel = tmp4(11517).getListSummaryLabel(mapped, arr.length);
+      const listSummaryLabel = tmp4(11528).getListSummaryLabel(mapped, arr.length);
       const intl = tmp4(1114).intl;
       const obj5 = { users: listSummaryLabel };
-      const tmp4Result = tmp4(11517);
+      const tmp4Result = tmp4(11528);
       const intl2 = tmp4(1114).intl;
       const obj6 = {
         users: listSummaryLabel,

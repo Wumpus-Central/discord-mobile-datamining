@@ -7,9 +7,9 @@ import noop from "../../../../../_runtime/metro/00019__.js";
 require = fn;
 function renderActivityOrPIP(key, arg1, transitionState, transitionCleanUp) {
   if ("pip" === arg1) {
-    let tmp4 = 20516;
+    let tmp4 = 20522;
   } else {
-    tmp4 = 20517;
+    tmp4 = 20523;
   }
   return jsx(importDefault(tmp4), { transitionState, transitionCleanUp }, key);
 }

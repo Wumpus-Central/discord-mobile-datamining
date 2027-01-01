@@ -21,7 +21,7 @@ export default function AppChannelApplicationActionSheet(surface) {
     label = intl.string(APP_CHANNEL(1114).t.F2FMFR);
   }
   ({ guildId, selectedApplicationId, onChange } = surface);
-  const options = APP_CHANNEL(9409).useAppChannelApplicationOptions(
+  const options = APP_CHANNEL(9411).useAppChannelApplicationOptions(
     guildId,
     surface.channelId,
     selectedApplicationId,

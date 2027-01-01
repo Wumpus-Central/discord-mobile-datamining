@@ -61,13 +61,13 @@ function migrateLegacyPinnedConjureApps() {
   const id = AuthenticationStore.getId();
   if (null != id) {
     if (UserSettingsProtoStore.hasLoaded(UserSettingsTypes.PRELOADED_USER_SETTINGS)) {
-      const legacyPinnedProjectIds = found(7995).getLegacyPinnedProjectIds(id);
+      const legacyPinnedProjectIds = found(7996).getLegacyPinnedProjectIds(id);
       if (0 !== legacyPinnedProjectIds.length) {
         if (
           null == UserSettingsProtoStore.getFullState()[UserSettingsTypes.PRELOADED_USER_SETTINGS].editInfo.protoToSave
         ) {
           c9 = false;
-          found = legacyPinnedProjectIds.filter(tmp2(7995).isValidFixed64Id);
+          found = legacyPinnedProjectIds.filter(tmp2(7996).isValidFixed64Id);
           const conjure = UserSettingsProtoStore.settings.conjure;
           let pinnedProjectIds;
           if (conjure != null) {
@@ -77,7 +77,7 @@ function migrateLegacyPinnedConjureApps() {
             pinnedProjectIds = [];
           }
           const _Math = Math;
-          let bound = Math.max(0, tmp2(7995).MAX_PINNED_CONJURE_APPS - pinnedProjectIds.length);
+          let bound = Math.max(0, tmp2(7996).MAX_PINNED_CONJURE_APPS - pinnedProjectIds.length);
           const found1 = found.filter((item) => !pinnedProjectIds.includes(item));
           if (0 !== found1.slice(0, bound).length) {
             const PreloadedUserSettingsActionCreators = tmp2(5231).PreloadedUserSettingsActionCreators;
@@ -112,8 +112,8 @@ function migrateLegacyPinnedConjureApps() {
             );
             let result = set.size > 0;
             if (result) {
-              result = tmp2(7995).removeLegacyPinnedProjectIds(id, set);
-              const tmp2Result = tmp2(7995);
+              result = tmp2(7996).removeLegacyPinnedProjectIds(id, set);
+              const tmp2Result = tmp2(7996);
             }
             if (result) {
               pinnedProjectIds(572).dispatch({ type: "CONJURE_RAIL_LEGACY_PINS_UPDATED" });
@@ -124,7 +124,7 @@ function migrateLegacyPinnedConjureApps() {
           c9 = true;
         }
       }
-      const obj = found(7995);
+      const obj = found(7996);
     }
   }
 }
@@ -249,7 +249,7 @@ function handleUserSettingsProtoUpdate(local) {
       if (local.settings.type === UserSettingsTypes.PRELOADED_USER_SETTINGS) {
         const id = AuthenticationStore.getId();
         if (null != id) {
-          const legacyPinnedProjectIds = pinnedProjectIds(7995).getLegacyPinnedProjectIds(id);
+          const legacyPinnedProjectIds = pinnedProjectIds(7996).getLegacyPinnedProjectIds(id);
           if (0 !== legacyPinnedProjectIds.length) {
             const conjure = local.settings.proto.conjure;
             pinnedProjectIds = undefined;
@@ -272,8 +272,8 @@ function handleUserSettingsProtoUpdate(local) {
             );
             let result = set.size > 0;
             if (result) {
-              result = tmp15(7995).removeLegacyPinnedProjectIds(id, set);
-              const tmp15Result = tmp15(7995);
+              result = tmp15(7996).removeLegacyPinnedProjectIds(id, set);
+              const tmp15Result = tmp15(7996);
             }
             if (result) {
               (function deferNotifyLegacyUpdated() {
@@ -292,10 +292,10 @@ function handleUserSettingsProtoUpdate(local) {
               if (tmp15Result2.getLegacyPinnedProjectIds(id).length > 0) {
                 deferMigrateForUser(id);
               }
-              tmp15Result2 = tmp15(7995);
+              tmp15Result2 = tmp15(7996);
             }
           }
-          const obj3 = pinnedProjectIds(7995);
+          const obj3 = pinnedProjectIds(7996);
         }
       }
     }

@@ -48,7 +48,7 @@ function GlobalChatScene(projectId) {
     },
     items1,
   );
-  return closure_11(fallbackGuildId(19609), { guildId, projectId, entryPoint, onExit });
+  return closure_11(fallbackGuildId(19623), { guildId, projectId, entryPoint, onExit });
 }
 function RoutedProjectOpener(request) {
   request = request.request;
@@ -142,23 +142,29 @@ export default function ConjureStandaloneScreen(guildId) {
   if (null != context) {
     projectId = context.projectId;
   }
-  const tmp8 = onBack(focusRequest[19])({ enabled: inline });
-  const tmp9 = closure_15(tmp8.insets.top + guildId(focusRequest[20]).CONJURE_EDITOR_HEADER_HEIGHT);
+  let isDuoResult = inline;
   let obj = guildId(focusRequest[15]);
+  if (!inline) {
+    isDuoResult = tmp2(tmp3[20]).isDuo();
+    const tmp2Result = tmp2(tmp3[20]);
+  }
+  const tmp5ResultResult = onBack(focusRequest[19])({ enabled: isDuoResult });
+  const tmp11 = closure_15(tmp5ResultResult.insets.top + guildId(focusRequest[21]).CONJURE_EDITOR_HEADER_HEIGHT);
+  const tmp5Result = onBack(focusRequest[19]);
   let items1 = [stateFromStores];
   const items2 = [guildId];
   stateFromStores = guildId(focusRequest[12]).useStateFromStores(items1, () => GuildStore.getGuild(guildId), items2);
-  const tmp2Result = guildId(focusRequest[12]);
-  const isConjureGuildEnabled = guildId(focusRequest[21]).useIsConjureGuildEnabled({
+  const tmp2Result7 = guildId(focusRequest[12]);
+  const isConjureGuildEnabled = guildId(focusRequest[22]).useIsConjureGuildEnabled({
     guildId,
     location: "ConjureStandaloneScreen",
   });
-  const tmp2Result6 = guildId(focusRequest[21]);
-  isConjureMobileEnabled = guildId(focusRequest[22]).useIsConjureMobileEnabled(
+  const tmp2Result8 = guildId(focusRequest[22]);
+  isConjureMobileEnabled = guildId(focusRequest[23]).useIsConjureMobileEnabled(
     isConjureGuildEnabled,
     "ConjureStandaloneScreen",
   );
-  const tmp2Result7 = guildId(focusRequest[22]);
+  const tmp2Result9 = guildId(focusRequest[23]);
   const items3 = [projectId];
   const items4 = [guildId];
   const stateFromStoresArray = guildId(focusRequest[12]).useStateFromStoresArray(
@@ -176,7 +182,7 @@ export default function ConjureStandaloneScreen(guildId) {
     },
     items4,
   );
-  const tmp2Result8 = guildId(focusRequest[12]);
+  const tmp2Result10 = guildId(focusRequest[12]);
   const items5 = [stateFromStores, isConjureMobileEnabled];
   const items6 = [guildId];
   const items7 = [
@@ -250,12 +256,12 @@ export default function ConjureStandaloneScreen(guildId) {
   };
   let serverHeader;
   if (null == context) {
-    serverHeader = tmp9.serverHeader;
+    serverHeader = tmp11.serverHeader;
   }
   obj3.headerStyle = serverHeader;
   if (null != context) {
-    let fn = tmp2(tmp3[24]).getHeaderBackButton(onClose, true);
-    const tmp2Result10 = tmp2(tmp3[24]);
+    let fn = tmp2(tmp3[25]).getHeaderBackButton(onClose, true);
+    const tmp2Result12 = tmp2(tmp3[25]);
   } else if (null != onBack) {
     fn = () => closure_2_11(ServerBackButton, { onPress: onBack });
   }
@@ -333,9 +339,9 @@ export default function ConjureStandaloneScreen(guildId) {
       [guildId(focusRequest[16]).ConjureScreenScenes.DEBUG]: {
         headerTitle() {
           const obj = { title: null };
-          const intl = guildId(focusRequest[25]).intl;
-          obj.title = intl.string(onBack(focusRequest[26])["Q4FN+H"]);
-          return memo(guildId(focusRequest[24]).NavigatorHeader, obj);
+          const intl = guildId(focusRequest[26]).intl;
+          obj.title = intl.string(onBack(focusRequest[27])["Q4FN+H"]);
+          return memo(guildId(focusRequest[25]).NavigatorHeader, obj);
         },
         render(projectId) {
           projectId = projectId.projectId;
@@ -380,12 +386,12 @@ export default function ConjureStandaloneScreen(guildId) {
     headerBackTitle: null,
   };
   let framedHeaderRight;
-  if (tmp8.hasFrame) {
-    framedHeaderRight = tmp9.framedHeaderRight;
+  if (tmp5ResultResult.hasFrame) {
+    framedHeaderRight = tmp11.framedHeaderRight;
   }
   obj8.headerRightContainerStyle = framedHeaderRight;
-  let intl = tmp2(tmp3[25]).intl;
-  obj8.headerBackTitle = intl.string(onBack(focusRequest[26]).uk6jhJ);
-  obj7.children = memo(guildId(focusRequest[32]).Navigator, obj8);
-  return memo(guildId(focusRequest[31]).ConjureBuilderInlineContext.Provider, obj7);
+  let intl = tmp2(tmp3[26]).intl;
+  obj8.headerBackTitle = intl.string(onBack(focusRequest[27]).uk6jhJ);
+  obj7.children = memo(guildId(focusRequest[33]).Navigator, obj8);
+  return memo(guildId(focusRequest[32]).ConjureBuilderInlineContext.Provider, obj7);
 }

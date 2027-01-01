@@ -11,7 +11,7 @@ function ChannelOverflowMenuButton(items) {
   if (flag === undefined) {
     flag = true;
   }
-  return jsx(flag(10249).ContextMenu, {
+  return jsx(flag(10251).ContextMenu, {
     items: items.items,
     children(onPress) {
       onPress = onPress.onPress;

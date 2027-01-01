@@ -443,9 +443,9 @@ function AppChannelBottomBarShell(channel) {
   let callback4;
   ({ top, bottom } = useSafeAreaInsetsKeyboardAwareDefault().insets);
   const tmp5 = useSystemKeyboardHeightDefault();
-  let obj = channel(12283);
+  let obj = channel(12294);
   const connectedConjureAppsDockHeight = obj.useConnectedConjureAppsDockHeight(
-    channel(12273).useChannelDockHeight(),
+    channel(12284).useChannelDockHeight(),
     bottom,
     channel.id,
   );
@@ -456,13 +456,13 @@ function AppChannelBottomBarShell(channel) {
   const tmp8Result = closure_29(0, num, topSpacerBg);
   let tmp10 = null;
   if (useIsUsingClientThemeDefault()) {
-    tmp10 = closure_23(tmp3(19684), {});
+    tmp10 = closure_23(tmp3(19668), {});
   }
   ref = noop.useRef(null);
   const ref1 = noop.useRef(null);
   importDefault = tmp14;
-  let obj2 = channel(12273);
-  const appChannelZoomTransitionStyles = channel(12314).useAppChannelZoomTransitionStyles(channel.id, tmp14, frame);
+  let obj2 = channel(12284);
+  const appChannelZoomTransitionStyles = channel(12325).useAppChannelZoomTransitionStyles(channel.id, tmp14, frame);
   let zoomEnabled = appChannelZoomTransitionStyles.zoomEnabled;
   ({ onCardLayout, backdropStyle, cardStyle, viewportStyle, bottomBarStyle, toastsStyle } =
     appChannelZoomTransitionStyles);
@@ -475,7 +475,7 @@ function AppChannelBottomBarShell(channel) {
   first = tmp18[0];
   noop = tmp20;
   const tmp17 = first;
-  const tmp6Result = channel(12314);
+  const tmp6Result = channel(12325);
   if (tmp21[0] !== channel.id) {
     tmp22(channel.id);
     tmp20(tmp16);
@@ -508,8 +508,8 @@ function AppChannelBottomBarShell(channel) {
   if (bound <= 0) {
     num2 = bottom;
   }
-  bottomBarDefaultHeight = channel(19995).getBottomBarDefaultHeight(num2);
-  const tmp6Result8 = channel(19995);
+  bottomBarDefaultHeight = channel(20001).getBottomBarDefaultHeight(num2);
+  const tmp6Result8 = channel(20001);
   [tmp33, tmp34] = tmp17(
     noop.useState(() => closure_7 + bottomBarDefaultHeight + bound),
     2,
@@ -710,8 +710,8 @@ function AppChannelBottomBarShell(channel) {
       str = "dark-content";
     }
     const obj8 = { barStyle: str };
-    tmp47Result8 = closure_23(tmp3(10135), obj8);
-    const tmp3Result6 = tmp3(10135);
+    tmp47Result8 = closure_23(tmp3(10137), obj8);
+    const tmp3Result6 = tmp3(10137);
   }
   items10[1] = tmp47Result8;
   const items11 = [tmp8Result.appStage];
@@ -804,13 +804,13 @@ function AppChannelBottomBarShell(channel) {
       }
       obj16.isActive = flag;
       obj16.chatInputRef = ref;
-      tmp47Result10 = closure_23(tmp3(12239), obj16);
-      const tmp3Result8 = tmp3(12239);
+      tmp47Result10 = closure_23(tmp3(12250), obj16);
+      const tmp3Result8 = tmp3(12250);
     }
     obj15.children = tmp47Result10;
-    obj14.children = closure_23(tmp3(19996), obj15);
+    obj14.children = closure_23(tmp3(20002), obj15);
     tmp47Result11 = closure_23(tmp3(1662).View, obj14);
-    const tmp3Result7 = tmp3(19996);
+    const tmp3Result7 = tmp3(20002);
   }
   items10[3] = tmp47Result11;
   let tmp47Result12 = null;
@@ -827,7 +827,7 @@ function AppChannelBottomBarShell(channel) {
         items16[1] = zoomEnabled;
         obj17.style = items16;
         const obj18 = { channelId: channel.id, topInset: top, onOpenChat: onOpenChatFromToast };
-        obj17.children = closure_23(tmp3(19992), obj18);
+        obj17.children = closure_23(tmp3(19998), obj18);
         tmp47Result12 = closure_23(tmp3(1662).View, obj17);
       }
     }
@@ -909,7 +909,7 @@ function AppChannel(headerVisible) {
   };
   tmp = undefined === headerVisible || headerVisible;
   tmp3 = undefined !== useBottomNavBar && useBottomNavBar;
-  tmp5 = viewId(14453)({
+  tmp5 = viewId(14466)({
     applicationId,
     surface: memo,
     shouldStartClosed() {
@@ -924,7 +924,7 @@ function AppChannel(headerVisible) {
 }
 get_ActivityIndicator = fn(17);
 ({ StyleSheet: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
-const ConjureAppChannelHeaderOverlayStore = fn(14928);
+const ConjureAppChannelHeaderOverlayStore = fn(14941);
 ({
   isFloatingHeaderOverlayMode: metroImportDefault,
   resolveHeaderOverlaySurface: closure_8,
@@ -932,8 +932,8 @@ const ConjureAppChannelHeaderOverlayStore = fn(14928);
   resolveNativeHeaderColor: closure_10,
   useConjureHeaderOverlay: closure_11,
 } = ConjureAppChannelHeaderOverlayStore);
-let closure_12 = fn(19986).useConjureFrameUpdateAvailable;
-const AppChannelInlineChatStore = fn(9309);
+let closure_12 = fn(19992).useConjureFrameUpdateAvailable;
+const AppChannelInlineChatStore = fn(9311);
 ({
   closeAppChannelInlineChat: map1,
   isAppChannelInlineChatOpen: closure_14,
@@ -1076,13 +1076,13 @@ export default function ConnectedAppChannel(channel) {
   }
   let activeFrameTarget = null;
   if (channel.type === constants4.DM) {
-    activeFrameTarget = tmp(15319).resolveActiveFrameTarget(frameTargets, null, tmp10);
-    const tmpResult5 = tmp(15319);
+    activeFrameTarget = tmp(15333).resolveActiveFrameTarget(frameTargets, null, tmp10);
+    const tmpResult5 = tmp(15333);
   }
   let previewTargetKeyResult = null;
   if (null != activeFrameTarget) {
-    previewTargetKeyResult = tmp(8011).previewTargetKey(activeFrameTarget);
-    const tmpResult6 = tmp(8011);
+    previewTargetKeyResult = tmp(8012).previewTargetKey(activeFrameTarget);
+    const tmpResult6 = tmp(8012);
   }
   let id1;
   if (activeFrameTarget != null) {
@@ -1126,9 +1126,9 @@ export default function ConnectedAppChannel(channel) {
   closure_16(channel.id, flag2, channel(5992).dismissKeyboard);
   useChannelAppFrameTeardownDefault(channel);
   const tmp8 = useConjureProjectInteractiveTargetsDefault(tmp5Result, { connect: channel.type === constants4.DM });
-  const channelContentGate = channel(12240).useChannelContentGate(channel.guild_id, channel);
+  const channelContentGate = channel(12251).useChannelContentGate(channel.guild_id, channel);
   if (null != channelContentGate) {
-    let result = tmp(12240).renderChannelContentGate(channelContentGate);
+    let result = tmp(12251).renderChannelContentGate(channelContentGate);
     if (null != result) {
       let tmp37Result = result;
       if (useBottomNavBar) {
@@ -1238,5 +1238,5 @@ export default function ConnectedAppChannel(channel) {
     }
     return tmp20Result;
   }
-  const tmpResult7 = channel(12240);
+  const tmpResult7 = channel(12251);
 }

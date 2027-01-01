@@ -43,7 +43,7 @@ function dismissChannelSecondaryViewChat(id) {
   }
   const obj3 = require("RootNavigationRef");
 }
-const AppChannelInlineChatStore = fn(9309);
+const AppChannelInlineChatStore = fn(9311);
 ({ closeAppChannelInlineChat: hasOwnProperty, openAppChannelInlineChat: closure_6 } = AppChannelInlineChatStore);
 const Constants = fn(1071);
 ({ ChannelTypes: metroImportDefault, ME: closure_8 } = Constants);

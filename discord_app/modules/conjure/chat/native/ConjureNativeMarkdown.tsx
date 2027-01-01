@@ -50,7 +50,7 @@ class ConjureNativeMarkdown {
             const obj6 = {
               variant: "body-md/normal",
               color: "text-default",
-              children: source(11198).parseConjureMarkup(children.text, true, obj2),
+              children: source(11200).parseConjureMarkup(children.text, true, obj2),
             };
             obj5.children = closure_2_5(source(5926).Text, obj6);
             items1[1] = closure_2_5(View, obj5);

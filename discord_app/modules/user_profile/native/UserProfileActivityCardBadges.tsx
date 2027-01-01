@@ -10,13 +10,13 @@ const result = size.fileFinishedImporting("modules/user_profile/native/UserProfi
 export default function UserProfileActivityCardBadges(activity) {
   activity = activity.activity;
   if (activity.type === activity(5788).ActivityTypes.PLAYING) {
-    items = [tmp(16418).PartyBadge, tmp(16418).TimestampBadge];
+    items = [tmp(16432).PartyBadge, tmp(16432).TimestampBadge];
     let items3 = items;
   } else if (activity.type === tmp(5788).ActivityTypes.LISTENING) {
-    const items1 = [tmp(16418).TimestampBadge];
+    const items1 = [tmp(16432).TimestampBadge];
     items3 = items1;
   } else if (activity.type === tmp(5788).ActivityTypes.WATCHING) {
-    const items2 = [tmp(16418).TimestampBadge, tmp(16418).EpisodeBadge];
+    const items2 = [tmp(16432).TimestampBadge, tmp(16432).EpisodeBadge];
     items3 = items2;
   } else {
     items3 = [];

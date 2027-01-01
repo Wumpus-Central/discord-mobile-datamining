@@ -113,6 +113,7 @@ class PreviewFrame {
     top = undefined;
     left = undefined;
     right = undefined;
+    closure_31 = undefined;
     tmp = applicationId;
     tmp2 = frameSurface;
     obj = applicationId(frameSurface[20]);
@@ -333,42 +334,59 @@ class PreviewFrame {
         }
       }
     }, items7);
+    context = obj2.useContext(top);
     insets = tmp9(tmp2[30])().insets;
     top = insets.top;
     left = insets.left;
     right = insets.right;
-    items8 = [, , ,];
+    isDuoResult = context;
+    if (!context) {
+      tmpResult2 = tmp(tmp2[31]);
+      isDuoResult = tmpResult2.isDuo();
+    }
+    closure_31 = isDuoResult;
+    items8 = [, , , ,];
     items8[0] = top;
     items8[1] = left;
     items8[2] = right;
-    items8[3] = flag2;
+    items8[3] = isDuoResult;
+    items8[4] = flag2;
     memo1 = obj2.useMemo(() => {
-      const rect = { top, bottom: 0, left, right };
+      const rect = { top, bottom: 0, left: null, right: null };
+      let num = 0;
+      if (!c31) {
+        num = left;
+      }
+      rect.left = num;
+      let num2 = 0;
+      if (!c31) {
+        num2 = right;
+      }
+      rect.right = num2;
       return getInlineFramePresentationDefault(rect, flag2);
     }, items8);
-    context = obj2.useContext(top);
     applicationId1 = undefined;
-    tmp9Result = tmp9(tmp2[32]);
+    tmp9Result = tmp9(tmp2[33]);
     if (tmp11 != null) {
       applicationId1 = tmp11.applicationId;
     }
     if (applicationId1 == null) {
       applicationId1 = null;
     }
-    tmp38Result = tmp9Result(applicationId1);
-    tmp41 = null;
+    tmp39Result = tmp9Result(applicationId1);
+    tmp42 = null;
     if (tmp30) {
-      tmp42 = closure_24;
-      tmp43 = closure_27;
+      tmp43 = closure_24;
+      tmp44 = closure_27;
       obj1 = { title: null, body: null, children: null };
-      intl = tmp(tmp2[33]).intl;
-      obj1.title = intl.string(tmp9(tmp2[34]).lTPbnG);
-      intl2 = tmp(tmp2[33]).intl;
-      obj1.body = intl2.string(tmp9(tmp2[34]).e6GiAZ);
-      obj15 = { variant: "primary", size: "sm", text: null, onPress: null, loading: null };
-      intl3 = tmp(tmp2[33]).intl;
-      obj15.text = intl3.string(tmp9(tmp2[34])["WFJ/vb"]);
-      obj15.onPress = function onPress() {
+      intl = tmp(tmp2[34]).intl;
+      obj1.title = intl.string(tmp9(tmp2[35]).lTPbnG);
+      intl2 = tmp(tmp2[34]).intl;
+      obj1.body = intl2.string(tmp9(tmp2[35]).e6GiAZ);
+      obj16 = { variant: "primary", size: "sm", text: null, onPress: null, loading: null };
+      intl3 = tmp(tmp2[34]).intl;
+      obj16.text = intl3.string(tmp9(tmp2[35])["WFJ/vb"]);
+      obj16.onPress = function onPress() {
         if (closure_19) {
           closure_27();
         } else if (null != closure_14) {
@@ -377,78 +395,78 @@ class PreviewFrame {
           closure_17(null);
         }
       };
-      obj15.loading = tmp15Result1[0];
-      obj1.children = closure_24(tmp(tmp2[35]).Button, obj15);
-      tmp41 = closure_24(closure_27, obj1);
+      obj16.loading = tmp15Result1[0];
+      obj1.children = closure_24(tmp(tmp2[36]).Button, obj16);
+      tmp42 = closure_24(closure_27, obj1);
     }
     if (null != tmp11) {
-      tmp48 = isLoading;
-      tmp49 = c8;
-      obj16 = { style: null, children: null };
-      obj16.style = tmp5.frame;
-      obj17 = { projectId: null, active: null, visible: null, children: null };
-      obj17.projectId = projectId;
-      obj17.active = conjureControlActive;
-      obj17.visible = visible;
-      tmp51 = closure_24;
-      tmp9Result1 = tmp9(tmp2[37]);
-      obj18 = { frameId: null, level: null, presentation: null, spinnerWhileLoading: null };
-      obj18.frameId = tmp11.id;
-      tmp9Result2 = tmp9(tmp2[38]);
-      obj18.level = tmp(tmp2[39]).FrameStackLevel.WithinAppContent;
-      obj18.presentation = memo1;
-      tmpResult2 = tmp(tmp2[22]);
-      obj18.spinnerWhileLoading = tmpResult2.isConjurePreviewSurface(tmp11.surface);
+      tmp49 = isLoading;
+      tmp50 = c8;
+      obj17 = { style: null, children: null };
+      obj17.style = tmp5.frame;
+      obj18 = { projectId: null, active: null, visible: null, children: null };
+      obj18.projectId = projectId;
+      obj18.active = conjureControlActive;
+      obj18.visible = visible;
+      tmp52 = closure_24;
+      tmp9Result1 = tmp9(tmp2[38]);
+      obj19 = { frameId: null, level: null, presentation: null, spinnerWhileLoading: null };
+      obj19.frameId = tmp11.id;
+      tmp9Result2 = tmp9(tmp2[39]);
+      obj19.level = tmp(tmp2[40]).FrameStackLevel.WithinAppContent;
+      obj19.presentation = memo1;
+      tmpResult3 = tmp(tmp2[22]);
+      obj19.spinnerWhileLoading = tmpResult3.isConjurePreviewSurface(tmp11.surface);
       items9 = [, ,];
-      items9[0] = closure_24(tmp9Result2, obj18);
-      tmp51Result = null;
+      items9[0] = closure_24(tmp9Result2, obj19);
+      tmp52Result = null;
       if (visible) {
-        tmp51Result = null;
+        tmp52Result = null;
         if (c15(projectId).active) {
-          tmp51Result = null;
+          tmp52Result = null;
           if (!conjureControlActive) {
-            obj19 = { projectId: null };
-            obj19.projectId = projectId;
-            tmp51Result = tmp51(tmp9(tmp2[40]), obj19);
+            obj20 = { projectId: null };
+            obj20.projectId = projectId;
+            tmp52Result = tmp52(tmp9(tmp2[41]), obj20);
           }
         }
       }
-      items9[1] = tmp51Result;
-      tmp51Result1 = null;
-      if (null != tmp41) {
-        obj20 = { style: null, children: null };
-        obj20.style = tmp5.recovery;
-        obj20.children = tmp41;
-        tmp51Result1 = tmp51(tmp49, obj20);
+      items9[1] = tmp52Result;
+      tmp52Result1 = null;
+      if (null != tmp42) {
+        obj21 = { style: null, children: null };
+        obj21.style = tmp5.recovery;
+        obj21.children = tmp42;
+        tmp52Result1 = tmp52(tmp50, obj21);
       }
-      items9[2] = tmp51Result1;
-      obj17.children = items9;
+      items9[2] = tmp52Result1;
+      obj18.children = items9;
       items10 = [,];
-      items10[0] = tmp48(tmp9Result1, obj17);
-      tmp51Result2 = null;
+      items10[0] = tmp49(tmp9Result1, obj18);
+      tmp52Result2 = null;
       if (visible) {
-        tmp51Result2 = null;
+        tmp52Result2 = null;
         if (context) {
-          tmp56 = left;
-          tmp51Result2 = tmp51(left, {});
+          tmp57 = left;
+          tmp52Result2 = tmp52(left, {});
         }
       }
-      items10[1] = tmp51Result2;
-      obj16.children = items10;
-      tmp48Result = tmp48(tmp49, obj16);
+      items10[1] = tmp52Result2;
+      obj17.children = items10;
+      tmp49Result = tmp49(tmp50, obj17);
     } else {
-      tmp48Result = tmp41;
-      if (null == tmp41) {
-        tmp45 = closure_24;
-        tmp46 = c8;
-        obj21 = { style: null, children: null };
-        obj21.style = tmp5.centered;
-        tmp47 = onLoadEnd;
-        obj21.children = closure_24(onLoadEnd, {});
-        tmp48Result = closure_24(c8, obj21);
+      tmp49Result = tmp42;
+      if (null == tmp42) {
+        tmp46 = closure_24;
+        tmp47 = c8;
+        obj22 = { style: null, children: null };
+        obj22.style = tmp5.centered;
+        tmp48 = onLoadEnd;
+        obj22.children = closure_24(onLoadEnd, {});
+        tmp49Result = closure_24(c8, obj22);
       }
     }
-    return tmp48Result;
+    return tmp49Result;
   }
 }
 function PreviewWidgetAuthorize(arg0) {
@@ -489,7 +507,7 @@ function PreviewWidget(applicationId) {
   const tmp = closure_26();
   const tmp4 = UserProfileSharedStylesDefault();
   const tmp5 = useThemeDefault();
-  const obj = applicationId(8983);
+  const obj = applicationId(8984);
   items = [AuthenticationStore];
   const stateFromStores = applicationId(504).useStateFromStores(items, () => id.getId());
   const items1 = [applicationId];
@@ -566,7 +584,7 @@ function PreviewBot(projectId) {
     if (null == stateFromStores) {
       if (!closure_6) {
         c0 = false;
-        const conjurePreviewDm = projectId(_undefined[49]).loadConjurePreviewDm(c0);
+        const conjurePreviewDm = projectId(_undefined[50]).loadConjurePreviewDm(c0);
         conjurePreviewDm.then(
           (channelId) => {
             if (!c0) {
@@ -661,10 +679,10 @@ function PreviewBot(projectId) {
       disableGradient: true,
       hideSafeAreaBottom: true,
     };
-    const items8 = [closure_24(previewApplicationId(12239), obj7, stateFromStores.id)];
+    const items8 = [closure_24(previewApplicationId(12250), obj7, stateFromStores.id)];
     let tmp30Result = null;
     if (tmp7Result4.isAndroid()) {
-      tmp30Result = closure_24(tmp7(19695).PortalKeyboardRenderer, { portal: true });
+      tmp30Result = closure_24(tmp7(19680).PortalKeyboardRenderer, { portal: true });
     }
     items8[1] = tmp30Result;
     obj6.children = items8;
@@ -696,7 +714,7 @@ function PausedPreview(onResume) {
 }
 get_ActivityIndicator = fn(17);
 ({ ActivityIndicator: closure_6, ScrollView: metroImportDefault, View: closure_8, StyleSheet } = get_ActivityIndicator);
-const conjureDesignFeedbackStore = fn(19610);
+const conjureDesignFeedbackStore = fn(19624);
 ({ exitConjureDesignFeedback: closure_14, useConjureDesignFeedback: closure_15 } = conjureDesignFeedbackStore);
 const Constants = fn(1071);
 ({

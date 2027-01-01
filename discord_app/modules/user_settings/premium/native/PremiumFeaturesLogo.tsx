@@ -1,7 +1,7 @@
 // discord_app/modules/user_settings/premium/native/PremiumFeaturesLogo.tsx
 import PremiumUtils from "../../../../utils/PremiumUtils.tsx";
 import _modDef6213 from "../../../../../_runtime/metro/06213__.js";
-import _modDef10352 from "../../../../../_runtime/metro/10352__.js";
+import _modDef10354 from "../../../../../_runtime/metro/10354__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 require = fn;
@@ -13,7 +13,7 @@ const result = size.fileFinishedImporting("modules/user_settings/premium/native/
 export default function PremiumFeaturesLogo(premiumType) {
   premiumType = premiumType.premiumType;
   if (premiumType === PremiumTypes.TIER_0) {
-    let tmp3 = _modDef10352;
+    let tmp3 = _modDef10354;
     let tmp = importDefault;
   } else {
     tmp = importDefault;

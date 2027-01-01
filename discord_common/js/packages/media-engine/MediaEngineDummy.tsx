@@ -193,6 +193,10 @@ prototype["startLocalAudioRecording"] = function startLocalAudioRecording() {
   return Promise.reject(error);
 };
 prototype["stopLocalAudioRecording"] = function stopLocalAudioRecording() {};
+prototype["startMicrophoneStream"] = function startMicrophoneStream() {};
+prototype["stopMicrophoneStream"] = function stopMicrophoneStream() {
+  return Promise.resolve();
+};
 prototype["setHasFullbandPerformance"] = function setHasFullbandPerformance() {};
 prototype["setNcModels"] = function setNcModels() {};
 prototype["getSupportedSecureFramesProtocolVersion"] = function getSupportedSecureFramesProtocolVersion() {

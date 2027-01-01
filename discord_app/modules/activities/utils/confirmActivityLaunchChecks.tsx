@@ -187,7 +187,7 @@ let closure_9 = async function _confirmActivityChange(arg0) {
                   if (dependencyMap != null) {
                     dependencyMap();
                   }
-                  shouldClosePopout(11250)(
+                  shouldClosePopout(11252)(
                     tmp,
                     channel,
                     () => {

@@ -145,5 +145,12 @@ export default function ConjureHomeScreen(navigation) {
     }
   }
   obj5.children = tmp15Result;
-  return ref(first, obj5);
+  const tmp15Result3 = ref(first, obj5);
+  const obj4 = navigation(num[9]);
+  let tmp15Result4 = tmp15Result3;
+  if (tmp2Result.isDuo()) {
+    const obj12 = { children: tmp15Result3 };
+    tmp15Result4 = tmp15(projectId(tmp3[17]), obj12);
+  }
+  return tmp15Result4;
 }

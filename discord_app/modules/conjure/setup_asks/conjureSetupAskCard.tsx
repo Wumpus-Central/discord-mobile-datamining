@@ -61,12 +61,12 @@ export function useConjureSetupAskCard(projectId, merged) {
     const fields1 = request.fields;
     obj4.tags = fields1.map((id) => ({ id: id.name, label: id.label }));
     const fields2 = request.fields;
-    obj4.summary = tmp2(19731).conjureSavedKeysSummary(fields2.map((label) => label.label));
+    obj4.summary = tmp2(19735).conjureSavedKeysSummary(fields2.map((label) => label.label));
     obj4.awaiting = null != awaiting;
     obj4.transitionId = cardId;
     let tmp9 = askId1;
     let obj6 = obj4;
-    const tmp2Result = tmp2(19731);
+    const tmp2Result = tmp2(19735);
   } else {
     const request2 = merged.request;
     const summary = conjureSettingsAskSource.summary;
@@ -126,7 +126,7 @@ export function useConjureSetupAskCard(projectId, merged) {
     flag = 1 === length;
   }
   if (flag) {
-    flag = keys[0] === tmp2(11273).CONJURE_OVERLAY_GAMES_SETTING_KEY;
+    flag = keys[0] === tmp2(11275).CONJURE_OVERLAY_GAMES_SETTING_KEY;
   }
   const obj8 = {
     state: conjureSetupAskStateResult,

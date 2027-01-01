@@ -28,8 +28,8 @@ function useConnectedConjureAppsChatInset(id) {
   let tmp = id;
   const context = noop.useContext(MainTabsNavigatorPanelContextDefault);
   ({ isInMainTabs, isNavigatorPanelsBesideChannelList } = context);
-  const connectedConjureAppFrameIds = stateFromStores(12287).useConnectedConjureAppFrameIds();
-  const obj = stateFromStores(12287);
+  const connectedConjureAppFrameIds = stateFromStores(12298).useConnectedConjureAppFrameIds();
+  const obj = stateFromStores(12298);
   items = [SelectedChannelStore];
   stateFromStores = stateFromStores(504).useStateFromStores(items, () => channelId.getChannelId());
   const obj2 = stateFromStores(504);
@@ -300,7 +300,7 @@ get_ActivityIndicator = fn(17);
 ({ Pressable: closure_4, StyleSheet: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
 const StaticChannelRoute = fn(5256).StaticChannelRoute;
 const asLaunched = fn(5580).asLaunched;
-let closure_12 = fn(12286).QUEST_DOCK_COLLAPSED_HEIGHT;
+let closure_12 = fn(12297).QUEST_DOCK_COLLAPSED_HEIGHT;
 const jsxProd = fn(21);
 ({ jsx: map1, jsxs: closure_14 } = jsxProd);
 let c15 = 20;
@@ -317,7 +317,7 @@ let obj5 = { borderTopWidth: 1, borderTopColor: nativeDefault.colors.BORDER_SUBT
 obj.appButton = { flex: 1, minWidth: 0, height: 40, flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_8 };
 obj.appButtonPressed = { opacity: 0.7 };
 let size = { width: 20, height: 20, borderRadius: null, overflow: "hidden", flexShrink: 0 };
-const useConjureProjectIcon = fn(11324);
+const useConjureProjectIcon = fn(11326);
 size.borderRadius = useConjureProjectIcon.conjureProjectIconMetrics(20).radius;
 obj.iconFrame = size;
 obj.iconImage = { width: 20, height: 20 };
@@ -333,8 +333,8 @@ export default noop.memo(function ConjureConnectedAppsDock(activeChannelId) {
   if (isChannelOpen === undefined) {
     isChannelOpen = false;
   }
-  const connectedConjureAppFrameIds = activeChannelId(12287).useConnectedConjureAppFrameIds();
-  const obj = activeChannelId(12287);
+  const connectedConjureAppFrameIds = activeChannelId(12298).useConnectedConjureAppFrameIds();
+  const obj = activeChannelId(12298);
   const tmp3 = useKeyboardIsOpenDefault({ includeCustomKeyboard: true });
   const tmp4 = useIsDockCoveredByActivityDefault();
   items = [QuestDockStore];

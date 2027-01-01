@@ -128,7 +128,7 @@ function SystemNotifPermissionHeader() {
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_8, NOOP: closure_9 } = Constants);
 let closure_10 = fn(6748).NotificationAuthorizationStatus;
-const NotificationPermissionConstants = fn(14018);
+const NotificationPermissionConstants = fn(14029);
 ({
   EventActionLocation: closure_11,
   EventActionType: closure_12,
@@ -200,8 +200,8 @@ export default function SystemNotifPermissionLayout(node) {
         closure_128_0 = value;
         if (closure_129_0) {
           if (null != closure_128_0) {
-            const result = node(14020).updateNotificationAuthorizationStatus(closure_128_0);
-            node(14020);
+            const result = node(14031).updateNotificationAuthorizationStatus(closure_128_0);
+            node(14031);
           }
           v2(true);
           c2 = 0;

@@ -2,6 +2,7 @@
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import PlatformUtils from "../../../../utils/PlatformUtils.tsx";
 import useMeasuredLayoutDefault from "../../../screen/native/useMeasuredLayout.tsx";
+import ConjureEditorIconButton from "ConjureEditorIconButton.tsx";
 import useConjureStartPublishDefault from "../../publish/useConjureStartPublish.tsx";
 import noop from "../../../../../_runtime/metro/00019__.js";
 import ActionSheetStore from "../../../action_sheet/native/ActionSheetStore.tsx";
@@ -11,15 +12,30 @@ const View = fn(17).View;
 const jsx = fn(21).jsx;
 const createStyles = fn(5398);
 let closure_6 = createStyles.createStyles((minWidth) => {
-  const obj = { adding: { minWidth }, spinner: null };
-  let tmp2;
-  if (obj3.isIOS()) {
-    items = [{ scale: 0.8 }];
-    tmp2 = items;
-  }
+  const obj = {
+    adding: { minWidth },
+    pill: {
+      minHeight: ConjureEditorIconButton.CONJURE_EDITOR_BUTTON_SIZES.lg,
+      minWidth: nativeDefault.space.PX_64,
+      borderRadius: nativeDefault.radii.lg,
+      paddingHorizontal: nativeDefault.space.PX_16,
+    },
+    spinner: null,
+  };
   const obj2 = { minWidth };
-  obj3 = PlatformUtils;
-  obj.spinner = { transform: tmp2, marginEnd: nativeDefault.space.PX_4 / 2 };
+  const obj3 = {
+    minHeight: ConjureEditorIconButton.CONJURE_EDITOR_BUTTON_SIZES.lg,
+    minWidth: nativeDefault.space.PX_64,
+    borderRadius: nativeDefault.radii.lg,
+    paddingHorizontal: nativeDefault.space.PX_16,
+  };
+  let tmp3;
+  if (obj4.isIOS()) {
+    items = [{ scale: 0.8 }];
+    tmp3 = items;
+  }
+  obj4 = PlatformUtils;
+  obj.spinner = { transform: tmp3, marginEnd: nativeDefault.space.PX_4 / 2 };
   return obj;
 });
 const size = fn(2);
@@ -31,22 +47,22 @@ export default function ConjurePublishHeaderButton(project) {
   ({ publish, state, text, hint } = button);
   ({ publishOptions, variant } = button);
   importDefault = useConjureStartPublishDefault(project.id, publish, publishOptions);
-  const publishReviewStatus = project(19669).usePublishReviewStatus((arg0) => arg0[project.id]);
-  const obj = project(19669);
-  const conjurePublishStarting = project(19664).useConjurePublishStarting(project.id);
-  const obj2 = project(19664);
-  const conjurePublishHeaderVariant = project(19683).useConjurePublishHeaderVariant(project.id, button);
-  const obj3 = project(19683);
+  const publishReviewStatus = project(19706).usePublishReviewStatus((arg0) => arg0[project.id]);
+  const obj = project(19706);
+  const conjurePublishStarting = project(19701).useConjurePublishStarting(project.id);
+  const obj2 = project(19701);
+  const conjurePublishHeaderVariant = project(19720).useConjurePublishHeaderVariant(project.id, button);
+  const obj3 = project(19720);
   items = [ActionSheetStore];
   const stateFromStores = project(504).useStateFromStores(items, () => {
     key = key.getKey();
-    return key === project(dependencyMap[8]).CONJURE_PUBLISH_CHANGES_SHEET_KEY;
+    return key === project(dependencyMap[9]).CONJURE_PUBLISH_CHANGES_SHEET_KEY;
   });
   const obj4 = project(504);
-  let preparingPublish = project(11088).usePreparingPublish(project.id);
+  let preparingPublish = project(11090).usePreparingPublish(project.id);
   const tmp9 = useMeasuredLayoutDefault();
   const tmp10 = closure_6(tmp9.width);
-  const obj5 = project(11088);
+  const obj5 = project(11090);
   project(5946);
   if (null == publish) {
     return null;
@@ -86,8 +102,8 @@ export default function ConjurePublishHeaderButton(project) {
     }
     let tmp16 = "guild" === project.install_scope;
     if (tmp16) {
-      tmp16 = "first_publish" === tmp3(13060).conjurePublishReviewReason(project, publish.status, null);
-      const tmp3Result = tmp3(13060);
+      tmp16 = "first_publish" === tmp3(13071).conjurePublishReviewReason(project, publish.status, null);
+      const tmp3Result = tmp3(13071);
     }
     let tmp17 = tmp16;
     if (tmp16) {
@@ -108,6 +124,7 @@ export default function ConjurePublishHeaderButton(project) {
     const obj7 = {
       size: "sm",
       variant: str6,
+      pillStyle: tmp10.pill,
       text,
       icon: null,
       onLayout: null,
@@ -175,9 +192,10 @@ export default function ConjurePublishHeaderButton(project) {
       hint = stringResult;
     }
     obj7.accessibilityHint = hint;
-    const tmp18Result3 = jsx(tmp3(5940).Button, {
+    const tmp18Result3 = jsx(tmp3(5941).BaseTextButton, {
       size: "sm",
       variant: str6,
+      pillStyle: tmp10.pill,
       text,
       icon: null,
       onLayout: null,

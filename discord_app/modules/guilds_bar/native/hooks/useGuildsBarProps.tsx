@@ -80,7 +80,7 @@ function isAnchorIdEqual(arg0, arg1, arg2) {
   return tmp;
 }
 const GuildsNodeType = fn(6263).GuildsNodeType;
-const GuildsBarConstants = fn(19189);
+const GuildsBarConstants = fn(19203);
 ({ FastListRenderSections: closure_21, useGuildWrapperSize: closure_22 } = GuildsBarConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_23, Fragment: closure_24, jsxs: closure_25 } = jsxProd);
@@ -644,13 +644,13 @@ export default function useGuildsBarProps(arg0) {
         const obj = {
           children: items1.map((item) => {
             if ("unavailable-guilds" === item) {
-              return pendingFolderNode(closure_1_1(19257), {}, item);
+              return pendingFolderNode(closure_1_1(19271), {}, item);
             } else if ("empty-nux" === item) {
-              return pendingFolderNode(closure_1_1(19258), {}, item);
+              return pendingFolderNode(closure_1_1(19272), {}, item);
             } else if ("waterwheels" === item) {
-              return pendingFolderNode(closure_1_1(19259), {}, item);
+              return pendingFolderNode(closure_1_1(19273), {}, item);
             } else if ("create-join-guild" === item) {
-              return pendingFolderNode(closure_1_1(19260), {}, item);
+              return pendingFolderNode(closure_1_1(19274), {}, item);
             }
           }),
         };
@@ -676,8 +676,8 @@ export default function useGuildsBarProps(arg0) {
       obj.renderAccessory = function renderAccessory(memo1) {
         const obj = { children: null };
         items = [
-          pendingFolderNode(closure_1_1(19262), { scrollPosition: memo1.scrollPosValue }),
-          pendingFolderNode(closure_1_1(19263), { fastList: memo1 }),
+          pendingFolderNode(closure_1_1(19276), { scrollPosition: memo1.scrollPosValue }),
+          pendingFolderNode(closure_1_1(19277), { fastList: memo1 }),
         ];
         obj.children = items;
         return isScreenReaderEnabled(stateFromStores3, obj);

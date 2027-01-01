@@ -43,8 +43,8 @@ function GameMeta(arg0) {
   dependencyMap = undefined;
   const tmp = closure_14();
   _require = tmp;
-  ({ data, isLoading } = gameId(9816)(gameId));
-  const filteredGuilds = gameId(9819)(gameId, data).filteredGuilds;
+  ({ data, isLoading } = gameId(9818)(gameId));
+  const filteredGuilds = gameId(9821)(gameId, data).filteredGuilds;
   let num;
   if (profile != null) {
     const communityGuildIds = profile.communityGuildIds;
@@ -60,7 +60,7 @@ function GameMeta(arg0) {
     tmp5 = gameId;
   }
   gameId = tmp5;
-  const tmp4 = gameId(9816)(gameId);
+  const tmp4 = gameId(9818)(gameId);
   dependencyMap = _slicedToArray(noop.useState(null), 2)[1];
   items = [tmp5];
   const effect = noop.useEffect(() => {
@@ -135,23 +135,23 @@ function GameMeta(arg0) {
 }
 get_ActivityIndicator = fn(17);
 ({ PixelRatio, Platform, Pressable: hasOwnProperty, StyleSheet, View: closure_6 } = get_ActivityIndicator);
-const MAX_ART_REQUEST_WIDTH = fn(19140).MAX_ART_REQUEST_WIDTH;
+const MAX_ART_REQUEST_WIDTH = fn(19154).MAX_ART_REQUEST_WIDTH;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
-const DiscoverShortWindowLayout = fn(19143);
+const DiscoverShortWindowLayout = fn(19157);
 let closure_11 = DiscoverShortWindowLayout.anchorGradientStopsToBottom(
-  fn(19143).GAME_GRADIENT_STOPS,
-  fn(19143).DISCOVER_ART_HEIGHT,
-  fn(19143).DISCOVER_SHORT_WINDOW_ART_HEIGHT,
+  fn(19157).GAME_GRADIENT_STOPS,
+  fn(19157).DISCOVER_ART_HEIGHT,
+  fn(19157).DISCOVER_SHORT_WINDOW_ART_HEIGHT,
 );
 let c12 = 100;
 let obj2 = {};
-obj2[fn(9004).PlatformType.DESKTOP] = fn(9785).ScreenIcon;
+obj2[fn(9005).PlatformType.DESKTOP] = fn(9787).ScreenIcon;
 obj2.mobile = fn(7507).MobilePhoneIcon;
-obj2[fn(9004).PlatformType.XBOX] = fn(9630).XboxNeutralIcon;
-obj2[fn(9004).PlatformType.PLAYSTATION] = fn(9787).PlaystationNeutralIcon;
-obj2[fn(9004).PlatformType.NINTENDO] = fn(9789).NintendoSwitchNeutralIcon;
-obj2[fn(9004).PlatformType.ROBLOX] = fn(9620).RobloxNeutralIcon;
+obj2[fn(9005).PlatformType.XBOX] = fn(9632).XboxNeutralIcon;
+obj2[fn(9005).PlatformType.PLAYSTATION] = fn(9789).PlaystationNeutralIcon;
+obj2[fn(9005).PlatformType.NINTENDO] = fn(9791).NintendoSwitchNeutralIcon;
+obj2[fn(9005).PlatformType.ROBLOX] = fn(9622).RobloxNeutralIcon;
 const createStyles = fn(5398);
 let obj4 = {
   row: {
@@ -220,16 +220,16 @@ obj4.card = {
 };
 let PlatformUtils = fn(1383);
 if (PlatformUtils.isAndroid()) {
-  let DISCOVER_ART_HEIGHT = PixelRatio.roundToNearestPixel(fn(19143).DISCOVER_ART_HEIGHT);
+  let DISCOVER_ART_HEIGHT = PixelRatio.roundToNearestPixel(fn(19157).DISCOVER_ART_HEIGHT);
 } else {
-  DISCOVER_ART_HEIGHT = fn(19143).DISCOVER_ART_HEIGHT;
+  DISCOVER_ART_HEIGHT = fn(19157).DISCOVER_ART_HEIGHT;
 }
 obj4.art = { height: DISCOVER_ART_HEIGHT, width: "100%" };
 PlatformUtils = fn(1383);
 if (PlatformUtils.isAndroid()) {
-  let DISCOVER_SHORT_WINDOW_ART_HEIGHT = PixelRatio.roundToNearestPixel(fn(19143).DISCOVER_SHORT_WINDOW_ART_HEIGHT);
+  let DISCOVER_SHORT_WINDOW_ART_HEIGHT = PixelRatio.roundToNearestPixel(fn(19157).DISCOVER_SHORT_WINDOW_ART_HEIGHT);
 } else {
-  DISCOVER_SHORT_WINDOW_ART_HEIGHT = fn(19143).DISCOVER_SHORT_WINDOW_ART_HEIGHT;
+  DISCOVER_SHORT_WINDOW_ART_HEIGHT = fn(19157).DISCOVER_SHORT_WINDOW_ART_HEIGHT;
 }
 obj4.shortArt = { height: DISCOVER_SHORT_WINDOW_ART_HEIGHT };
 const merged1 = Object.assign(StyleSheet.absoluteFillObject);
@@ -315,8 +315,8 @@ export default function WaterwheelsDiscoverGameCard(game) {
   noop = undefined;
   c5 = undefined;
   let tmp = closure_14();
-  const discoverShortWindow = game(19143).useDiscoverShortWindow();
-  let obj = game(19143);
+  const discoverShortWindow = game(19157).useDiscoverShortWindow();
+  let obj = game(19157);
   [tmp6, c3] = noop.useState(0);
   const tmp5 = _slicedToArray(noop.useState(0), 2);
   [tmp8, c4] = noop.useState(null);
@@ -405,7 +405,7 @@ export default function WaterwheelsDiscoverGameCard(game) {
   if (discoverShortWindow) {
     let GAME_GRADIENT_STOPS = closure_11;
   } else {
-    GAME_GRADIENT_STOPS = tmp2(19143).GAME_GRADIENT_STOPS;
+    GAME_GRADIENT_STOPS = tmp2(19157).GAME_GRADIENT_STOPS;
   }
   let iconURL;
   if (stateFromStores != null) {
@@ -426,7 +426,7 @@ export default function WaterwheelsDiscoverGameCard(game) {
   let joined;
   if (stateFromStores != null) {
     const genres = stateFromStores.genres;
-    const mapped = genres.map(tmp2(9641).getGenreText);
+    const mapped = genres.map(tmp2(9643).getGenreText);
     joined = mapped.join(", ");
   }
   let id;
@@ -460,7 +460,7 @@ export default function WaterwheelsDiscoverGameCard(game) {
     num5 = tmp10.height;
   }
   let num6 = 0;
-  const diff = sum - tmp2(19143).DISCOVER_SHORT_WINDOW_ART_DELTA;
+  const diff = sum - tmp2(19157).DISCOVER_SHORT_WINDOW_ART_DELTA;
   if (isIntegerResult) {
     const sum1 = nativeDefault.space.PX_12 + num5;
     const _Math = Math;
@@ -533,7 +533,7 @@ export default function WaterwheelsDiscoverGameCard(game) {
   };
   const tmp2Result7 = game(5917);
   const items8 = [
-    tmp50(game(8098).GameControllerIcon, {
+    tmp50(game(8099).GameControllerIcon, {
       size: "custom",
       style: tmp.subtitleIcon,
       color: nativeDefault.colors.ICON_MUTED,
@@ -669,7 +669,7 @@ export default function WaterwheelsDiscoverGameCard(game) {
     let tmp50Result6 = tmp50(FastImageDefault, obj29);
   } else {
     const obj32 = { size: "md", color: nativeDefault.colors.ICON_MUTED, accessible: false };
-    tmp50Result6 = tmp50(tmp2(8098).GameControllerIcon, obj32);
+    tmp50Result6 = tmp50(tmp2(8099).GameControllerIcon, obj32);
   }
   const items17 = [tmp50Result6, tmp50(gameId, { pointerEvents: "none", style: tmp.coverBorder })];
   obj28.children = items17;

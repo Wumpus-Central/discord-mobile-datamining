@@ -3,9 +3,8 @@ import size from "../../../../_runtime/metro/00002__.js";
 
 const result = size.fileFinishedImporting("modules/conjure/shared/ConjureProgressSteps.tsx");
 
-export function buildConjureProgressSteps(labels, step, stringResult, arg3) {
+export function buildConjureProgressSteps(labels, step, detail, arg3) {
   closure_1 = step;
-  const detail = stringResult;
   closure_3 = arg3;
   items = ["step-0", "step-1", "step-2"];
   return items.map((id, index) => {

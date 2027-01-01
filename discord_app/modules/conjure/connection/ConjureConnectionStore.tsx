@@ -168,7 +168,7 @@ function handleEvent(projectId, pendingEvents, type) {
         setRunningTurn(projectId, pendingEvents, type.active_turn_id);
       }
       if (tmp37) {
-        let obj9 = { type: "CONJURE_CHAT_TURN_FINISHING", projectId, turnId: type.active_turn_id, replayed: true };
+        const obj9 = { type: "CONJURE_CHAT_TURN_FINISHING", projectId, turnId: type.active_turn_id, replayed: true };
         DispatcherDefault.dispatch(obj9);
         const tmp27Result = DispatcherDefault;
       }
@@ -298,6 +298,10 @@ function handleEvent(projectId, pendingEvents, type) {
             };
             DispatcherDefault.dispatch(obj3);
           }
+          let deleteResult = set.delete(projectId);
+          if (deleteResult) {
+            deleteResult = "cancelled" === kind.result;
+          }
           const obj4 = require("ConjureAnalytics");
           const obj6 = {
             type: "CONJURE_CHAT_TURN_FINISHED",
@@ -308,23 +312,19 @@ function handleEvent(projectId, pendingEvents, type) {
             awaitsRelease: null,
           };
           ({ turn_id: obj8.turnId, summary: obj8.summary } = kind);
-          let tmp17 = "cancelled" === kind.result;
-          if (!tmp17) {
-            tmp17 = "error" === kind.result;
+          let tmp19 = "cancelled" === kind.result;
+          if (!tmp19) {
+            tmp19 = "error" === kind.result;
           }
-          let tmp18 = turnReleaseSupported;
-          obj6.discardSetupRequest = tmp17;
+          let tmp20 = turnReleaseSupported;
+          obj6.discardSetupRequest = tmp19;
           if (turnReleaseSupported) {
-            tmp18 = "cancelled" !== kind.result;
+            tmp20 = "cancelled" !== kind.result;
           }
-          obj6.awaitsRelease = tmp18;
+          obj6.awaitsRelease = tmp20;
+          const tmp21 = deleteResult ? { interrupted: true } : {};
+          const merged = Object.assign(tmp21);
           DispatcherDefault.dispatch(obj6);
-          if (tmp21) {
-            const obj9 = { type: "CONJURE_CHAT_INTERRUPTED", projectId };
-            DispatcherDefault.dispatch(obj9);
-            const tmp16Result = DispatcherDefault;
-          }
-          tmp21 = set.delete(projectId) && "cancelled" === kind.result;
         } else if (null != closure_1_21[kind.kind]) {
           tmp5(kind, projectId);
         } else {
@@ -644,7 +644,7 @@ function connect(projectId) {
     obj2.ws = conjureWebSocket;
     const tmp9 = new conjureWebSocket(559)(1000, 30000);
     obj2.backoff = tmp9;
-    const conjureSocketHeartbeat = new tmp29(15728).ConjureSocketHeartbeat(
+    const conjureSocketHeartbeat = new tmp29(15742).ConjureSocketHeartbeat(
       () => conjureWebSocket.sendPing(),
       () => {
         value = map.get(closure_0);
@@ -868,20 +868,20 @@ function closeAllConnections() {
   conjureMediaTickets.clearMediaTickets();
 }
 const getOlderHistoryCursor = fn(7981).getOlderHistoryCursor;
-const ConjureBrowserSessionsStore = fn(8056);
-const ConjureActiveUsersStore = fn(8057);
-const ConjureDebugLogStore = fn(8058);
-const ConjureLiveReloadStore = fn(8060);
-const ConjureManagedCopyStore = fn(8061);
-const ConjureModelSettingsStore = fn(8062);
-const ConjureOverlayBackgroundStore = fn(8063);
-const ConjurePreviewSurfaceOrderStore = fn(8008);
-const ConjureLastPublishStatusStore = fn(8064);
-const ConjurePublishStatusStore = fn(8005);
-const ConjureRemixStore = fn(8065);
-const ConjureSettingsStore = fn(8066);
-const ConjureSpendLimitStore = fn(8067);
-const ConjureVoiceChannelPinStore = fn(8068);
+const ConjureBrowserSessionsStore = fn(8057);
+const ConjureActiveUsersStore = fn(8058);
+const ConjureDebugLogStore = fn(8059);
+const ConjureLiveReloadStore = fn(8061);
+const ConjureManagedCopyStore = fn(8062);
+const ConjureModelSettingsStore = fn(8063);
+const ConjureOverlayBackgroundStore = fn(8064);
+const ConjurePreviewSurfaceOrderStore = fn(8009);
+const ConjureLastPublishStatusStore = fn(8065);
+const ConjurePublishStatusStore = fn(8006);
+const ConjureRemixStore = fn(8066);
+const ConjureSettingsStore = fn(8067);
+const ConjureSpendLimitStore = fn(8068);
+const ConjureVoiceChannelPinStore = fn(8069);
 const map = new Map();
 const map1 = new Map();
 let set = new Set();
@@ -889,29 +889,29 @@ const set1 = new Set();
 let c15 = "optimistic:";
 const map2 = new Map();
 let obj = {};
-let merged = Object.assign(fn(15717).activeUsersFrameHandlers);
-let merged1 = Object.assign(fn(15718).browserSessionsFrameHandlers);
-let merged2 = Object.assign(fn(11154).chatFrameHandlers);
-let merged3 = Object.assign(fn(15719).debugFrameHandlers);
-const merged4 = Object.assign(fn(11081).hostAccessFrameHandlers);
-const merged5 = Object.assign(fn(11077).liveReloadFrameHandlers);
-const merged6 = Object.assign(fn(11176).managedCopyFrameHandlers);
-const merged7 = Object.assign(fn(11333).modelSettingsFrameHandlers);
-const merged8 = Object.assign(fn(11152).previewFrameHandlers);
-const merged9 = Object.assign(fn(15722).previewPresenceFrameHandlers);
-const merged10 = Object.assign(fn(11054).publishFrameHandlers);
-const merged11 = Object.assign(fn(11097).publishEvalFrameHandlers);
-const merged12 = Object.assign(fn(11318).publishScheduleFrameHandlers);
-const merged13 = Object.assign(fn(11023).remixFrameHandlers);
-const merged14 = Object.assign(fn(11194).settingsFrameHandlers);
+let merged = Object.assign(fn(15731).activeUsersFrameHandlers);
+let merged1 = Object.assign(fn(15732).browserSessionsFrameHandlers);
+let merged2 = Object.assign(fn(11156).chatFrameHandlers);
+let merged3 = Object.assign(fn(15733).debugFrameHandlers);
+const merged4 = Object.assign(fn(11083).hostAccessFrameHandlers);
+const merged5 = Object.assign(fn(11079).liveReloadFrameHandlers);
+const merged6 = Object.assign(fn(11178).managedCopyFrameHandlers);
+const merged7 = Object.assign(fn(11335).modelSettingsFrameHandlers);
+const merged8 = Object.assign(fn(11154).previewFrameHandlers);
+const merged9 = Object.assign(fn(15736).previewPresenceFrameHandlers);
+const merged10 = Object.assign(fn(11056).publishFrameHandlers);
+const merged11 = Object.assign(fn(11099).publishEvalFrameHandlers);
+const merged12 = Object.assign(fn(11320).publishScheduleFrameHandlers);
+const merged13 = Object.assign(fn(11025).remixFrameHandlers);
+const merged14 = Object.assign(fn(11196).settingsFrameHandlers);
 let obj2 = {};
-const merged15 = Object.assign(fn(15723).appBuildRequestStepHandlers);
-const merged16 = Object.assign(fn(11154).chatStepHandlers);
-const merged17 = Object.assign(fn(15719).debugStepHandlers);
-const merged18 = Object.assign(fn(11152).previewStepHandlers);
-const merged19 = Object.assign(fn(15724).projectStepHandlers);
-const merged20 = Object.assign(fn(11054).publishStepHandlers);
-const merged21 = Object.assign(fn(15725).usageStepHandlers);
+const merged15 = Object.assign(fn(15737).appBuildRequestStepHandlers);
+const merged16 = Object.assign(fn(11156).chatStepHandlers);
+const merged17 = Object.assign(fn(15733).debugStepHandlers);
+const merged18 = Object.assign(fn(11154).previewStepHandlers);
+const merged19 = Object.assign(fn(15738).projectStepHandlers);
+const merged20 = Object.assign(fn(11056).publishStepHandlers);
+const merged21 = Object.assign(fn(15739).usageStepHandlers);
 const set2 = new Set([
   "hello",
   "preview_bot_ready",

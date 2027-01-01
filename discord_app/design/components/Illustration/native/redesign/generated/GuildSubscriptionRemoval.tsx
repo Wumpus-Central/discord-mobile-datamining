@@ -1,7 +1,7 @@
 // discord_app/design/components/Illustration/native/redesign/generated/GuildSubscriptionRemoval.tsx
 import shared from "../../../../../shared.tsx";
 import FastImageDefault from "../../../../../../components_native/common/FastImage.tsx";
-import _mod9439 from "../../index.tsx";
+import _mod9441 from "../../index.tsx";
 import noop from "../../../../../../../_runtime/metro/00019__.js";
 
 const require = globalThis.__r;
@@ -14,55 +14,55 @@ const result = size.fileFinishedImporting(
 );
 
 export function getGuildSubscriptionRemovalSource(theme) {
-  return _mod9439.getIllustrationSource(theme, {
+  return _mod9441.getIllustrationSource(theme, {
     dark() {
-      return require("../../../../../../../_runtime/metro/15793__.js");
+      return require("../../../../../../../_runtime/metro/15807__.js");
     },
     darker() {
-      return require("../../../../../../../_runtime/metro/15794__.js");
+      return require("../../../../../../../_runtime/metro/15808__.js");
     },
     light() {
-      return require("../../../../../../../_runtime/metro/15795__.js");
+      return require("../../../../../../../_runtime/metro/15809__.js");
     },
   });
 }
 export function useGuildSubscriptionRemovalSource() {
   const obj = shared;
-  return _mod9439.getIllustrationSource(obj.useThemeContext().theme, {
+  return _mod9441.getIllustrationSource(obj.useThemeContext().theme, {
     dark() {
-      return require("../../../../../../../_runtime/metro/15793__.js");
+      return require("../../../../../../../_runtime/metro/15807__.js");
     },
     darker() {
-      return require("../../../../../../../_runtime/metro/15794__.js");
+      return require("../../../../../../../_runtime/metro/15808__.js");
     },
     light() {
-      return require("../../../../../../../_runtime/metro/15795__.js");
+      return require("../../../../../../../_runtime/metro/15809__.js");
     },
   });
 }
 export function GuildSubscriptionRemoval(arg0) {
   const obj = shared;
-  const illustrationSource = _mod9439.getIllustrationSource(obj.useThemeContext().theme, {
+  const illustrationSource = _mod9441.getIllustrationSource(obj.useThemeContext().theme, {
     dark() {
-      return require("../../../../../../../_runtime/metro/15793__.js");
+      return require("../../../../../../../_runtime/metro/15807__.js");
     },
     darker() {
-      return require("../../../../../../../_runtime/metro/15794__.js");
+      return require("../../../../../../../_runtime/metro/15808__.js");
     },
     light() {
-      return require("../../../../../../../_runtime/metro/15795__.js");
+      return require("../../../../../../../_runtime/metro/15809__.js");
     },
   });
   const obj4 = {};
   const obj3 = {
     dark() {
-      return require("../../../../../../../_runtime/metro/15793__.js");
+      return require("../../../../../../../_runtime/metro/15807__.js");
     },
     darker() {
-      return require("../../../../../../../_runtime/metro/15794__.js");
+      return require("../../../../../../../_runtime/metro/15808__.js");
     },
     light() {
-      return require("../../../../../../../_runtime/metro/15795__.js");
+      return require("../../../../../../../_runtime/metro/15809__.js");
     },
   };
   const merged = Object.assign(arg0);

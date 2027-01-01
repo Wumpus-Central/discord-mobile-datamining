@@ -613,13 +613,13 @@ export function resumeAppStoreAgeSignalReport() {
     c7 = null;
     let tmp6 = null != UserStore.getCurrentUser();
     if (tmp6) {
-      let result = connection(8246).isAppStoreAgeSignalSupported();
+      let result = connection(8247).isAppStoreAgeSignalSupported();
       if (result) {
         result = tmp3(6066).shouldCollectAppStoreSignal();
         const tmp3Result = tmp3(6066);
       }
       tmp6 = result;
-      let obj = connection(8246);
+      let obj = connection(8247);
       tmp3 = connection;
     }
     if (tmp6) {

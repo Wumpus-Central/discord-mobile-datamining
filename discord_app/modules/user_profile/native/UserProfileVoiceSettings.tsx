@@ -281,8 +281,8 @@ function CurrentUserVoiceSettings(channel) {
   ({ user, style } = channel);
   const tmp = closure_15();
   let tmp9Result = dependencyMap;
-  const trackUserProfileAction = channel(9093).useUserProfileAnalyticsContext().trackUserProfileAction;
-  const obj = channel(9093);
+  const trackUserProfileAction = channel(9094).useUserProfileAnalyticsContext().trackUserProfileAction;
+  const obj = channel(9094);
   items = [MediaEngineStore];
   const stateFromStores = channel(504).useStateFromStores(items, () => selfMute.isSelfMute());
   const obj2 = channel(504);
@@ -315,9 +315,9 @@ function CurrentUserVoiceSettings(channel) {
     }
     const obj5 = { label: stringResult, icon: null, onPress: null };
     if (stateFromStores) {
-      let MicrophoneIcon = tmp2(9521).MicrophoneSlashIcon;
+      let MicrophoneIcon = tmp2(9523).MicrophoneSlashIcon;
     } else {
-      MicrophoneIcon = tmp2(13333).MicrophoneIcon;
+      MicrophoneIcon = tmp2(13344).MicrophoneIcon;
     }
     const obj6 = { children: null };
     obj5.icon = MicrophoneIcon;
