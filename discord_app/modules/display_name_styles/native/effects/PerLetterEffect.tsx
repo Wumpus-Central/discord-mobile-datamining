@@ -19,10 +19,10 @@ export default function PerLetterEffect(name) {
   const items1 = [closure_7().container, containerStyle];
   obj.style = items1;
   const memo = noop.useMemo(() => {
-    regex = colors(10676)();
+    regex = colors(10677)();
     closure_1 = 0;
-    let obj = name(10677);
-    return name(10677)
+    let obj = name(10678);
+    return name(10678)
       .splitGraphemes(regex)
       .map((children, index) => {
         regex.lastIndex = 0;
@@ -58,7 +58,7 @@ export default function PerLetterEffect(name) {
     accessibilityLabel = name;
   }
   obj2.accessibilityLabel = accessibilityLabel;
-  const items2 = [textStyle, { lineHeight: "diversity" }];
+  const items2 = [textStyle, { lineHeight: "DARK" }];
   obj2.style = items2;
   obj2.children = memo;
   obj.children = jsx(name(5926).Text, {});

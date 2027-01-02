@@ -6,8 +6,8 @@ import components_Button_Button from "../../../design/components/Button/native/B
 import FastImageDefault from "../../../components_native/common/FastImage.tsx";
 import common_SafeAreaView from "../../../components_native/common/SafeAreaView.tsx";
 import GameConsoleActionCreators from "../GameConsoleActionCreators.tsx";
-import _modDef15100 from "../../../../_runtime/metro/15100__.js";
-import _modDef15101 from "../../../../_runtime/metro/15101__.js";
+import _modDef15104 from "../../../../_runtime/metro/15104__.js";
+import _modDef15105 from "../../../../_runtime/metro/15105__.js";
 import asyncGeneratorStep from "../../../../_runtime/00005_asyncGeneratorStep.js";
 import _slicedToArray from "../../../../_runtime/metro/00032__.js";
 import noop from "../../../../_runtime/metro/00019__.js";
@@ -33,7 +33,7 @@ function TransferFooter(arg0) {
 function DeviceOption(children) {
   const tmp = closure_14();
   const obj = { style: tmp.deviceOption, children: null };
-  const obj2 = { style: tmp.deviceIcon, source: _modDef15100 };
+  const obj2 = { style: tmp.deviceIcon, source: _modDef15104 };
   items = [
     closure_1_11(FastImageDefault, obj2),
     closure_1_11(Text_Text.Text, {
@@ -49,7 +49,7 @@ function DeviceOption(children) {
 function EmptyState() {
   const tmp = closure_14();
   const obj = { style: tmp.emptyContainer, children: null };
-  const obj2 = { source: _modDef15101, style: tmp.emptyArt };
+  const obj2 = { source: _modDef15105, style: tmp.emptyArt };
   items = [closure_1_11(FastImageDefault, obj2), ,];
   const obj3 = {
     style: tmp.emptyHeader,
@@ -123,7 +123,7 @@ export default function GameConsoleListActionSheet(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -142,7 +142,7 @@ export default function GameConsoleListActionSheet(arg0) {
             v1 = 1;
             dependencyMap = 1;
             const obj4 = {
-              value: tmp4(15092).transferToPlaystationWithAlert(
+              value: tmp4(15096).transferToPlaystationWithAlert(
                 require,
                 stateFromStores[_slicedToArray],
                 importDefault,
@@ -163,7 +163,7 @@ export default function GameConsoleListActionSheet(arg0) {
           const ComponentDispatch = tmp4(1109).ComponentDispatch;
           ComponentDispatch.dispatch(constants.TOGGLE_CALL_CONTROL_DRAWER);
           dependencyMap = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } catch (tmp13) {
         dependencyMap = tmp;

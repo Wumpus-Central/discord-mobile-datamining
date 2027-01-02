@@ -103,17 +103,17 @@ export default function QuestBottomSheetConsoleConnect(quest) {
   quest = quest.quest;
   ({ step: importDefault, sourceQuestContent: dependencyMap } = quest);
   function openQuestBottomSheet() {
-    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(17826, dependencyMap.paths), "QuestBottomSheet", {
+    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(17831, dependencyMap.paths), "QuestBottomSheet", {
       questId: quest.id,
       initialStep,
       sourceQuestContent,
     });
   }
-  const xboxAndPlaystationAccounts = quest(9932).useConnectedAccounts().xboxAndPlaystationAccounts;
-  let obj = quest(9932);
-  closure_4 = quest(10073).useGetQuestImpressionId();
+  const xboxAndPlaystationAccounts = quest(9933).useConnectedAccounts().xboxAndPlaystationAccounts;
+  let obj = quest(9933);
+  closure_4 = quest(10074).useGetQuestImpressionId();
   items = [quest, xboxAndPlaystationAccounts];
-  let obj2 = quest(10073);
+  let obj2 = quest(10074);
   return closure_6(NonInlineConsoleConnection, {
     consoles: xboxAndPlaystationAccounts.useMemo(
       () =>

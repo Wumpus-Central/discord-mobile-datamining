@@ -283,11 +283,11 @@ class ChatPreviewBase extends PureComponent {
           rows: previousRows,
           scrollToMessageId: jumpTargetId,
           jumpTargetId,
-          jumpType: "String",
+          jumpType: "format",
           shouldInitialScroll: "t",
-          animated: "useDisplayNameStylesFont-native",
-          scrollPosition: "GAME_PROFILE_SET_PENDING_RETURN",
-          focusTargetId: null,
+          animated: true,
+          scrollPosition: "/assets/images/platforms",
+          focusTargetId: 256,
         };
         applyArgumentsResult.scrollData = computeScrollDataDefault(obj3);
         if (!tmp7) {
@@ -322,11 +322,11 @@ class ChatPreviewBase extends PureComponent {
       if (null != jumpTargetId) {
         const resolved = Promise.resolve();
         resolved.then(() => {
-          const result = applyArgumentsResult(12707).setSelectedConversation(closure_1_0, roleStyle, {
+          const result = applyArgumentsResult(12718).setSelectedConversation(closure_1_0, roleStyle, {
             cacheType: "preview",
             shouldJump: false,
           });
-          const obj = applyArgumentsResult(12707);
+          const obj = applyArgumentsResult(12718);
           applyArgumentsResult(5966).transitionToMessage(closure_1_0, jumpTargetId, { navigationReplace: true });
         });
       }
@@ -365,7 +365,7 @@ class ChatPreviewBase extends PureComponent {
           }
         },
         message: applyArgumentsResult.getMessage(data.messageId),
-        messageChannel: "&angst;",
+        messageChannel: "&AElig;",
         selectedChannelId: "absolute",
         tapLinkData: null,
       };
@@ -483,7 +483,7 @@ class ChatPreviewBase extends PureComponent {
             allowWithinModal: true,
             message,
             messageChannel: channel,
-            selectedChannelId: "JSON",
+            selectedChannelId: "Icon",
             showContextName: null,
           };
           const result = handleMessagesTapImage.handleMessagesTapImage(obj);

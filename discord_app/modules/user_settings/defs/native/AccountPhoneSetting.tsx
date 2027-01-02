@@ -8,7 +8,7 @@ import UserStore from "../../../../stores/UserStore.tsx";
 
 require = fn;
 let closure_4 = fn(7580).PHONE_VERIFICATION_MODAL_KEY;
-const SettingBuilders = fn(12539);
+const SettingBuilders = fn(12550);
 const pressable = SettingBuilders.createPressable({
   useTitle() {
     const intl = util.intl;

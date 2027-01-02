@@ -46,7 +46,7 @@ let closure_16 = async function _handleThumbnailUpload() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -168,7 +168,7 @@ prototype["_initialize"] = function _initialize() {
     channel = channel.getChannel(voiceChannelId.getVoiceChannelId());
     if (null != channel) {
       const guildId = channel.getGuildId();
-      currentUserActiveStream(12740).startStream(guildId, channel.id, { sourceId: "screen:0" });
+      currentUserActiveStream(12751).startStream(guildId, channel.id, { sourceId: "screen:0" });
       currentUserActiveStream = authStore.getCurrentUserActiveStream();
       if (null != currentUserActiveStream) {
         const tmp2Result = closure_1(5970);
@@ -194,7 +194,7 @@ prototype["_initialize"] = function _initialize() {
         }
         const tmp9Result = tmp9(5988);
       }
-      obj2 = currentUserActiveStream(12740);
+      obj2 = currentUserActiveStream(12751);
       tmp9 = currentUserActiveStream;
     } else {
       const intl = currentUserActiveStream(1114).intl;

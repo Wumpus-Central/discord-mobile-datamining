@@ -26,7 +26,7 @@ let closure_6 = async function _onAddDirectoryGuildEntry() {
     },
     isDismissable: false,
   });
-  await "JSON";
+  await "Icon";
   closure_1 = tmp2;
   ({
     directoryChannelId: closure_129_0,
@@ -36,7 +36,7 @@ let closure_6 = async function _onAddDirectoryGuildEntry() {
     category: closure_129_4,
     onClose: closure_129_5,
   } = closure_0);
-  return "formatToPlainString";
+  return "Set";
 };
 const jsx = fn(21).jsx;
 const size = fn(2);

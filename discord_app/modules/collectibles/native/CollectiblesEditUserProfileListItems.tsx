@@ -142,7 +142,7 @@ export function EditCollectiblesListItemShop(analyticsSource) {
   const merged1 = Object.assign(merged);
   const items1 = [
     closure_7(analyticsSource(1189).Icon, {
-      source: analyticsLocations(15481),
+      source: analyticsLocations(15485),
       size: analyticsSource(1189).IconSizes.LARGE,
     }),
     ,

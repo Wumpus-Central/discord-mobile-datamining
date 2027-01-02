@@ -104,7 +104,7 @@ let closure_32 = async function _getOrFetchApplicationCommandIndexForTarget(arg0
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "Icon", done: null };
     }
   } else {
     try {
@@ -669,7 +669,7 @@ function useQueryState(type, commandTypes, allowFetch) {
 function queryIndex(allowApplicationCommands) {
   ({ permissionContext, contextState, userState, applicationStates, text, builtIns } = allowApplicationCommands);
   if (builtIns === undefined) {
-    builtIns = NONE(10174).BuiltInCommandFilter.ALLOW;
+    builtIns = NONE(10175).BuiltInCommandFilter.ALLOW;
   }
   let flag = allowApplicationCommands.allowApplicationCommands;
   if (flag === undefined) {
@@ -685,7 +685,7 @@ function queryIndex(allowApplicationCommands) {
   }
   NONE = allowApplicationCommands.scoreMethod;
   if (NONE === undefined) {
-    NONE = NONE(10174).ScoreMethod.NONE;
+    NONE = NONE(10175).ScoreMethod.NONE;
   }
   let sortOptions = allowApplicationCommands.sortOptions;
   if (sortOptions === undefined) {
@@ -704,10 +704,10 @@ function queryIndex(allowApplicationCommands) {
   if (formatted != null) {
     parts = formatted.split(" ");
   }
-  if (builtIns !== NONE(10174).BuiltInCommandFilter.DENY) {
-    const tmp12 = builtIns === NONE(10174).BuiltInCommandFilter.ONLY_TEXT;
-    let builtInCommands = tmp9(10176).getBuiltInCommands(permissionContext.commandTypes, true, tmp12);
-    const tmp9Result = tmp9(10176);
+  if (builtIns !== NONE(10175).BuiltInCommandFilter.DENY) {
+    const tmp12 = builtIns === NONE(10175).BuiltInCommandFilter.ONLY_TEXT;
+    let builtInCommands = tmp9(10177).getBuiltInCommands(permissionContext.commandTypes, true, tmp12);
+    const tmp9Result = tmp9(10177);
   } else {
     builtInCommands = [];
   }
@@ -888,7 +888,7 @@ function queryIndex(allowApplicationCommands) {
   });
   if (builtInCommands.length > 0) {
     const tmp87 = queryIndexSection(
-      NONE(10176).BUILT_IN_SECTIONS[constants.BUILT_IN],
+      NONE(10177).BUILT_IN_SECTIONS[constants.BUILT_IN],
       builtInCommands,
       true,
       true,
@@ -907,7 +907,7 @@ function queryIndex(allowApplicationCommands) {
       return obj;
     });
   });
-  if (NONE === NONE(10174).ScoreMethod.COMMAND_ONLY) {
+  if (NONE === NONE(10175).ScoreMethod.COMMAND_ONLY) {
     const context = permissionContext.context;
     let guild_id;
     if (permissionContext != null) {

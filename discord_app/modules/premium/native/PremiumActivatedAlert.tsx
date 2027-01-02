@@ -9,11 +9,11 @@ import useThemeDefault from "../../../hooks/useTheme.tsx";
 import _modDef8813 from "../../../../_runtime/metro/08813__.js";
 import PremiumImages4 from "PremiumImages.tsx";
 import PremiumImage from "PremiumImage.tsx";
-import _modDef10495 from "../../../../_runtime/metro/10495__.js";
 import _modDef10496 from "../../../../_runtime/metro/10496__.js";
 import _modDef10497 from "../../../../_runtime/metro/10497__.js";
 import _modDef10498 from "../../../../_runtime/metro/10498__.js";
 import _modDef10499 from "../../../../_runtime/metro/10499__.js";
+import _modDef10500 from "../../../../_runtime/metro/10500__.js";
 import ShineAnimationDefault from "ShineAnimation.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
 
@@ -142,7 +142,7 @@ export default function PremiumActivatedAlert(onClose) {
   } else if (PremiumUtils.Branding.TIER_2 === premiumBranding) {
     boostHeaderBackground = PremiumImages4.PremiumImages.tier2HeaderBackground;
   } else if (PremiumUtils.Branding.BUNDLE === premiumBranding) {
-    boostHeaderBackground = _modDef10495;
+    boostHeaderBackground = _modDef10496;
   } else if (PremiumUtils.Branding.PREMIUM_GUILD === premiumBranding) {
     boostHeaderBackground = PremiumImages4.PremiumImages.boostHeaderBackground;
   }
@@ -159,7 +159,7 @@ export default function PremiumActivatedAlert(onClose) {
     if (PremiumUtils.Branding.BUNDLE !== premiumBranding) {
       if (PremiumUtils.Branding.TIER_2 !== premiumBranding) {
         if (PremiumUtils.Branding.PREMIUM_GUILD === premiumBranding) {
-          tier1Logo = _modDef10496;
+          tier1Logo = _modDef10497;
         }
       }
     }
@@ -168,7 +168,7 @@ export default function PremiumActivatedAlert(onClose) {
   items[1] = hasOwnProperty(PremiumImage.PremiumImage, { image: tier1Logo, style: tmp9.logo });
   let tmp15Result = null;
   if (premiumBranding === PremiumUtils.Branding.BUNDLE) {
-    const obj10 = { source: _modDef10499, style: tmp.logoPlusPremiumGuild };
+    const obj10 = { source: _modDef10500, style: tmp.logoPlusPremiumGuild };
     tmp15Result = hasOwnProperty(FastImageDefault, obj10);
     const tmp4Result4 = FastImageDefault;
   }
@@ -201,9 +201,9 @@ export default function PremiumActivatedAlert(onClose) {
   } else {
     if (PremiumUtils.Branding.TIER_1 === premiumBranding) {
       if (tmp7Result5.isThemeDark(tmp6)) {
-        let tmp4Result6 = _modDef10497;
+        let tmp4Result6 = _modDef10498;
       } else {
-        tmp4Result6 = _modDef10498;
+        tmp4Result6 = _modDef10499;
       }
       let boostActivated = tmp4Result6;
       tmp7Result5 = shared;

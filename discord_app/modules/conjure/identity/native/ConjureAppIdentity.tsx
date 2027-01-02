@@ -31,7 +31,7 @@ let closure_11 = async function _pickConjureAppImage() {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "Icon", done: null };
     }
   } else {
     try {
@@ -168,7 +168,7 @@ function useConjureAppImagePicker(onChange) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -206,7 +206,7 @@ function useConjureAppImagePicker(onChange) {
         } else if (1 === tmp7) {
           c2 = 0;
           c4 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         } else if (arg0 === 1) {
           c4 = 3;
           throw value;

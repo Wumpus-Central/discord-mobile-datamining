@@ -30,7 +30,7 @@ let closure_15 = async function _validatePurchase(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "Icon", done: null };
     }
   } else {
     try {
@@ -62,7 +62,7 @@ let closure_15 = async function _validatePurchase(arg0) {
           } = closure_0);
           c5 = 1;
           c6 = 1;
-          return { value: "formatToPlainString", done: true };
+          return { value: "Set", done: true };
         }
       } else if (1 === tmp8) {
         if (arg0 === 1) {
@@ -114,7 +114,7 @@ let closure_15 = async function _validatePurchase(arg0) {
       } else {
         c4 = 0;
         c6 = 3;
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } catch (tmp25) {
       closure_3 = tmp25;
@@ -128,7 +128,7 @@ let closure_15 = async function _validatePurchase(arg0) {
   }
 };
 let closure_3 = ["succeededOnlyFields"];
-const setGPlayAnalytics = fn(10333).setGPlayAnalytics;
+const setGPlayAnalytics = fn(10334).setGPlayAnalytics;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_11, Endpoints: closure_12 } = Constants);
 const PaymentGateways = fn(1082).PaymentGateways;
@@ -383,8 +383,8 @@ export function useHandlePremiumPurchase() {
           billingError = new premiumSubscription(6079).BillingError(message);
         }
         if (tmpResult.isSpendingLimitError(billingError)) {
-          const result = premiumSubscription(10501).showSpendingLimitReachedAlert();
-          const tmpResult2 = premiumSubscription(10501);
+          const result = premiumSubscription(10502).showSpendingLimitReachedAlert();
+          const tmpResult2 = premiumSubscription(10502);
         } else {
           const intl = premiumSubscription(1114).intl;
           let tmp8 = billingError.code !== premiumSubscription(6081).ErrorCodes.UNKNOWN;
@@ -406,7 +406,7 @@ export function useHandlePremiumPurchase() {
           price1(5833).show(obj);
           const obj2 = price1(5833);
         }
-        tmpResult = premiumSubscription(10501);
+        tmpResult = premiumSubscription(10502);
       })(closure_132_26);
       if (closure_132_26 instanceof premiumTrialOffer(premiumDiscountOffer[10])) {
         throw closure_132_26;
@@ -478,7 +478,7 @@ export function useHandlePremiumPurchase() {
       c9 = 3;
       return { value, done: true };
     }
-    yield "JSON";
+    yield "Icon";
     closure_5 = tmp4;
     ({
       productId: closure_132_0,
@@ -510,7 +510,7 @@ export function useHandlePremiumPurchase() {
       onPurchaseComplete: closure_132_12,
       onPurchaseError: closure_132_13,
     } = premiumSubscription);
-    return "formatToPlainString";
+    return "Set";
   });
   const items1 = [
     null != stateFromStores,

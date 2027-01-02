@@ -57,7 +57,7 @@ function DirectMessageIcon(channel) {
       status: "done",
       isMobileOnline: true,
       isVROnline: null,
-      statusStyle: "body-sm/medium",
+      statusStyle: "secondary",
     };
     let isSystemUserResult;
     if (stateFromStores != null) {

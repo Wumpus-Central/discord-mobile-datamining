@@ -21,7 +21,7 @@ export function useICYMIReloadHandler(showDot) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -35,7 +35,7 @@ export function useICYMIReloadHandler(showDot) {
               const obj4 = { value, done: true };
               return obj4;
             } else {
-              const ICYMIAnalytics = tmp2(16984).ICYMIAnalytics;
+              const ICYMIAnalytics = tmp2(16989).ICYMIAnalytics;
               let str = "NoDotShown";
               if (tmp2) {
                 str = "DotShown";
@@ -85,7 +85,7 @@ export function useICYMIReloadHandler(showDot) {
           } else {
             const recommendedGuilds = v3(9188).getRecommendedGuilds();
             dependencyMap = 3;
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         } catch (tmp19) {
           dependencyMap = tmp;

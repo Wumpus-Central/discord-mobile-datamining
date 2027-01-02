@@ -149,7 +149,7 @@ export function GuildUpsellList(numColumns) {
           }
         });
       }
-      await "JSON";
+      await "Icon";
       closure_128_7(false);
     }),
     items1,

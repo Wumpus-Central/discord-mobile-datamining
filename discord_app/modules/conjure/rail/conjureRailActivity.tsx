@@ -134,11 +134,11 @@ export function readConjureProjectPriority(id) {
   IDLE = conjureHomeProjectOrder.ConjureProjectPriority.IDLE;
 }
 export { readConjureRailActivity };
-export function useConjureRailTabActivity(arg0) {
-  _require = arg0;
+export function useConjureRailTabActivity(id) {
+  _require = id;
   const tmp = _slicedToArray(noop.useState(false), 2);
   const first = tmp[0];
-  items = [arg0, first];
+  items = [id, first];
   const stateFromStores = require("initialize").useStateFromStores(
     items,
     () => readConjureRailActivity(closure_0, first),

@@ -15,7 +15,7 @@ let closure_8 = async function _handleEnableSystemNotification() {
       let obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "Icon", done: null };
     }
   } else {
     try {
@@ -89,9 +89,9 @@ let closure_8 = async function _handleEnableSystemNotification() {
 };
 const AnalyticEvents = fn(1071).AnalyticEvents;
 let closure_5 = fn(6748).NotificationAuthorizationStatus;
-const NotificationPermissionConstants = fn(14029);
+const NotificationPermissionConstants = fn(14036);
 ({ EventActionType: closure_6, EventActionLocation: metroImportDefault } = NotificationPermissionConstants);
-const SettingBuilders = fn(12539);
+const SettingBuilders = fn(12550);
 const pressable = SettingBuilders.createPressable({
   useTitle() {
     const intl = util.intl;

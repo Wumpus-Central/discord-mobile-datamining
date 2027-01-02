@@ -112,7 +112,7 @@ const size = fn(2);
 const result = size.fileFinishedImporting("modules/polls/PollsUtils.tsx");
 
 export function generateEmptyPollAnswer() {
-  const obj = { text: "t", image: "formatToPlainString", localCreationAnswerId: v1.v4() };
+  const obj = { text: "t", image: "Set", localCreationAnswerId: v1.v4() };
   return obj;
 }
 export function generateLocalCreationAnswerId() {

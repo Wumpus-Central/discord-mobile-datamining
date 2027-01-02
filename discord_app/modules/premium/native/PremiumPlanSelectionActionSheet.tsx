@@ -124,16 +124,16 @@ function PlanOption(premiumItem) {
   items = [IAPStore];
   const stateFromStores = premiumItem(504).useStateFromStores(items, () => IAPStore.getProduct(premiumItem.productId));
   const obj = premiumItem(504);
-  let checkoutPlanPriceString = premiumItem(14807).useCheckoutPlanPriceString(premiumItem.productId, stateFromStores);
-  const obj2 = premiumItem(14807);
+  let checkoutPlanPriceString = premiumItem(14811).useCheckoutPlanPriceString(premiumItem.productId, stateFromStores);
+  const obj2 = premiumItem(14811);
   const obj4 = { discountedPriceString, regularPriceString: null };
   let priceString;
   if (stateFromStores != null) {
     priceString = stateFromStores.priceString;
   }
   obj4.regularPriceString = priceString;
-  const checkoutPlanDiscountPrices = premiumItem(14807).useCheckoutPlanDiscountPrices(premiumItem.productId, obj4);
-  const obj3 = premiumItem(14807);
+  const checkoutPlanDiscountPrices = premiumItem(14811).useCheckoutPlanDiscountPrices(premiumItem.productId, obj4);
+  const obj3 = premiumItem(14811);
   ({ orderRequired, orderRecord } = useNativeCheckoutStore((orderRequired) => ({
     orderRequired: orderRequired.orderRequired,
     orderRecord: orderRequired.orderRecord,
@@ -466,7 +466,7 @@ function PremiumPlanSelectionActionSheet(premiumItems) {
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -535,7 +535,7 @@ function PremiumPlanSelectionActionSheet(premiumItems) {
           c4 = 0;
           closure_130_23.current = false;
           c6 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
         closure_130_22(closure_129_1);
         c4 = 0;
@@ -773,7 +773,7 @@ function PremiumPlanSelectionActionSheet(premiumItems) {
           const obj4 = { value, done: true };
           return obj4;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -800,7 +800,7 @@ function PremiumPlanSelectionActionSheet(premiumItems) {
               let paymentFlowStepAnalyticsFields;
               c5 = 1;
               c6 = 1;
-              return { value: "formatToPlainString", done: true };
+              return { value: "Set", done: true };
             }
           } else {
             if (1 === tmp7) {

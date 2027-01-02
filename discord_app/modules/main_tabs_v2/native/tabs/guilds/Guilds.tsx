@@ -10,7 +10,7 @@ import noop from "../../../../../../_runtime/metro/00019__.js";
 import GatewayConnectionStore from "../../../../gateway/GatewayConnectionStore.tsx";
 
 require = fn;
-const YouBarNavigatorScreens = fn(10637).YouBarNavigatorScreens;
+const YouBarNavigatorScreens = fn(10638).YouBarNavigatorScreens;
 const ComponentActions = fn(1071).ComponentActions;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
@@ -20,11 +20,11 @@ const result = size.fileFinishedImporting("modules/main_tabs_v2/native/tabs/guil
 
 export default noop.memo(
   function GuildsOnly() {
-    const trackTabPerformance = enabled(18870).useTrackTabPerformance(YouBarNavigatorScreens.GUILDS);
-    let obj = enabled(18870);
+    const trackTabPerformance = enabled(18875).useTrackTabPerformance(YouBarNavigatorScreens.GUILDS);
+    let obj = enabled(18875);
     const tmp5 = isChatBesideChannelList(5539)();
-    const isEligibleForQuests = enabled(9924).getIsEligibleForQuests();
-    const GuildsRenderExperiment = enabled(18871).GuildsRenderExperiment;
+    const isEligibleForQuests = enabled(9925).getIsEligibleForQuests();
+    const GuildsRenderExperiment = enabled(18876).GuildsRenderExperiment;
     enabled = GuildsRenderExperiment.useConfig({ location: "GuildsOnly" }).enabled;
     isChatBesideChannelList = undefined;
     dependencyMap = undefined;
@@ -105,22 +105,22 @@ export default noop.memo(
     if (!enabled) {
       const obj3 = { gradient: tmp5, children: null };
       const items1 = [
-        closure_8(tmp4(18872), {}),
-        closure_8(tmp4(19287), {}),
-        closure_8(tmp4(19331), {}),
-        closure_8(tmp4(19339), { placement: "channel-list" }),
-        closure_8(tmp4(12294), { placement: "channel-list" }),
+        closure_8(tmp4(18877), {}),
+        closure_8(tmp4(19312), {}),
+        closure_8(tmp4(19356), {}),
+        closure_8(tmp4(19364), { placement: "channel-list" }),
+        closure_8(tmp4(12305), { placement: "channel-list" }),
         ,
       ];
       let tmp10Result = isEligibleForQuests;
       if (isEligibleForQuests) {
-        tmp10Result = closure_8(tmp4(17897), {});
+        tmp10Result = closure_8(tmp4(17902), {});
       }
       const obj4 = { children: null };
       items1[5] = tmp10Result;
-      items1[6] = closure_8(tmp(18854).BackgroundChatHost, {});
+      items1[6] = closure_8(tmp(18859).BackgroundChatHost, {});
       obj4.children = items1;
-      obj3.children = closure_9(tmp(12348).QuestDockExternalCoordinationContextProvider, obj4);
+      obj3.children = closure_9(tmp(12359).QuestDockExternalCoordinationContextProvider, obj4);
       let tmp10Result2 = closure_8(tmp(5431).ThemeContextProvider, obj3);
     } else {
       tmp10Result2 = null;

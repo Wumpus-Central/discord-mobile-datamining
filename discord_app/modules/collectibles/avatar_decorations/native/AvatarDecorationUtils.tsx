@@ -62,7 +62,7 @@ export function openAvatarDecorationActionSheet(currentAvatarDecoration) {
       const tmp5 = asyncRequireImpl(8894, dependencyMap.paths);
     }
   }
-  ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(15476, dependencyMap.paths), "Edit Avatar Decoration", {
+  ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(15480, dependencyMap.paths), "Edit Avatar Decoration", {
     user,
     guildId,
     currentAvatarDecoration: currentAvatarDecoration.currentAvatarDecoration,

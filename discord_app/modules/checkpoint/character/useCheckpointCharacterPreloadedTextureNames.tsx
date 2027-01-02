@@ -4,7 +4,7 @@ import noop from "../../../../_runtime/metro/00019__.js";
 
 const set = new Set();
 const obj = {};
-const items = [fn(13543).WIREFRAME_TEXTURE];
+const items = [fn(13552).WIREFRAME_TEXTURE];
 obj[fn(6709).CheckpointCharacterStage.FINALIZE] = new Set(items);
 const size = fn(2);
 const result = size.fileFinishedImporting(

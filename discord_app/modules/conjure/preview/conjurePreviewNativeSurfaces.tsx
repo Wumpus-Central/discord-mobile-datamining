@@ -64,7 +64,7 @@ function answerFor(cmd) {
           tmp3 = null;
         } else if (cmd.cmd === RPCCommands.CAPTURE_SCREEN) {
           const obj3 = { result: null, answered: "returned the selected game capture" };
-          obj = obj(15727);
+          obj = obj(15731);
           conjurePreviewGameCapture = obj.readConjurePreviewGameCapture(applicationId);
           obj3.result = conjurePreviewGameCapture;
           let obj4 = obj3;
@@ -86,7 +86,7 @@ function answerFor(cmd) {
           });
           obj4.result = obj5;
         }
-        objResult = obj(15727);
+        objResult = obj(15731);
       }
       obj2 = require("conjurePreviewSurface");
     }
@@ -275,8 +275,14 @@ let obj = {
   [RPCCommands.HIDE_TOOLTIP]: () => ({ result: { hidden: true }, answered: "hidden" }),
   [RPCCommands.OPEN_MEDIA_VIEWER]: () => ({ result: { opened: true }, answered: "opened" }),
   [RPCCommands.SHOW_TOAST]: () => ({ result: { shown: true }, answered: "shown" }),
-  [RPCCommands.OPEN_INVITE_DIALOG]: () => ({ result: "unicodeVersion", answered: false }),
-  [RPCCommands.OPEN_SHARE_MOMENT_DIALOG]: () => ({ result: "unicodeVersion", answered: false }),
+  [RPCCommands.OPEN_INVITE_DIALOG]: () => ({
+    result: "id",
+    answered: 0.00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000006266759731591815,
+  }),
+  [RPCCommands.OPEN_SHARE_MOMENT_DIALOG]: () => ({
+    result: "id",
+    answered: 0.00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000006266759731591815,
+  }),
 };
 let closure_7 = {
   drain() {

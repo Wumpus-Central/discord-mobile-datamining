@@ -8,9 +8,9 @@ import PlatformUtils from "../../../utils/PlatformUtils.tsx";
 import IntlLoaderStore from "../../../intl/IntlLoaderStore.tsx";
 import NativeDeviceAccessibilityModuleDefault from "../../../../discord_common/js/packages/rtn-codegen/js/NativeDeviceAccessibilityModule.tsx";
 import TextVariants from "../../../../discord_common/js/packages/tokens/typography/generated/TextVariants.tsx";
+import VoiceMessageConstants from "../VoiceMessageConstants.tsx";
 import VoiceMessagePlaybackSpeed from "VoiceMessagePlaybackSpeed.tsx";
 import NativeAudioPlayerModuleDefault from "../../../../discord_common/js/packages/rtn-codegen/js/NativeAudioPlayerModule.tsx";
-import VoiceMessageConstants from "../VoiceMessageConstants.tsx";
 import MediaPlaybackStore2 from "../../media/MediaPlaybackStore.tsx";
 import AccessibilityStore from "../../a11y/AccessibilityStore.tsx";
 import ClientThemesBackgroundStore from "../../client_themes/ClientThemesBackgroundStore.tsx";
@@ -50,8 +50,8 @@ class VoiceMessagesPlaybackManager extends tmp2 {
         num = playbackRate;
       }
       const result = (PLAYBACK_RATES.indexOf(num) + 1) % PLAYBACK_RATES.length;
-      applyArgumentsResult(17127).setMediaPlaybackRate(PLAYBACK_RATES[result], constants.VOICE_MESSAGE);
-      const obj = applyArgumentsResult(17127);
+      applyArgumentsResult(17132).setMediaPlaybackRate(PLAYBACK_RATES[result], constants.VOICE_MESSAGE);
+      const obj = applyArgumentsResult(17132);
     };
     applyArgumentsResult.syncPlaybackRate = function syncPlaybackRate() {
       _modDef38(null != closure_13, "Playback speed typography must exist");

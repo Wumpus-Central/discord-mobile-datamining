@@ -27,7 +27,7 @@ let closure_12 = async function _toggleSocialLayerStorefrontWishlist(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "Icon", done: null };
     }
   } else {
     try {
@@ -81,7 +81,7 @@ let closure_12 = async function _toggleSocialLayerStorefrontWishlist(arg0) {
           return obj;
         }
         c1 = 3;
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } catch (tmp12) {
       c1 = tmp;
@@ -150,7 +150,7 @@ export function openSocialLayerStorefrontProductDetailsModal(skuId) {
       );
     const tmpResult = SocialLayerStorefrontActionCreators;
   }
-  ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(10755, dependencyMap.paths), skuId, c10, {
+  ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(10756, dependencyMap.paths), skuId, c10, {
     presentation: "modal",
   });
 }
@@ -186,7 +186,7 @@ export function openSocialLayerStorefrontGiftModal(skuId) {
       const tmpResult2 = SocialLayerStorefrontActionCreators;
     }
     const tmpResult = BillingPlatformUtils;
-    ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(10774, dependencyMap.paths), skuId, c11);
+    ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(10775, dependencyMap.paths), skuId, c11);
   } else {
     const value2 = SKUStore.get(skuId.skuId);
     let applicationId;
@@ -205,7 +205,7 @@ export function openSocialLayerStorefrontProductSelfPurchaseSuccessModal(arg0) {
   closure_0 = arg0;
   return actions_AlertActionCreatorsDefault.openLazy({
     importer() {
-      return asyncRequireImpl(14515, dependencyMap.paths).then(
+      return asyncRequireImpl(14519, dependencyMap.paths).then(
         (SocialLayerStorefrontProductSelfPurchaseSuccessModal) => {
           closure_0 =
             SocialLayerStorefrontProductSelfPurchaseSuccessModal.SocialLayerStorefrontProductSelfPurchaseSuccessModal;
@@ -224,7 +224,7 @@ export function openSocialLayerStorefrontProductGiftPurchaseSuccessModal(arg0) {
   closure_0 = arg0;
   return actions_AlertActionCreatorsDefault.openLazy({
     importer() {
-      return asyncRequireImpl(14515, dependencyMap.paths).then(
+      return asyncRequireImpl(14519, dependencyMap.paths).then(
         (SocialLayerStorefrontProductGiftPurchaseSuccessModal) => {
           closure_0 =
             SocialLayerStorefrontProductGiftPurchaseSuccessModal.SocialLayerStorefrontProductGiftPurchaseSuccessModal;

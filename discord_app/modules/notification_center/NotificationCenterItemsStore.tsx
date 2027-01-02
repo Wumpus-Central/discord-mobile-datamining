@@ -213,9 +213,9 @@ let obj = {
   notifCenterIds: new Set(),
   notifCenterLocalItems: [],
   paginationHasMore: true,
-  paginationCursor: "String",
-  notifCenterActive: true,
-  notifCenterTabFocused: "/assets/modules/main_tabs_v2/native/images",
+  paginationCursor: "format",
+  notifCenterActive: 30,
+  notifCenterTabFocused: "quests_3p_data_opted_out",
 };
 const PersistedStore = initializeDefault.PersistedStore;
 class NotificationCenterItemsStore extends PersistedStore {}
@@ -397,9 +397,9 @@ const notificationCenterItemsStore = new NotificationCenterItemsStore(Dispatcher
       notifCenterIds: new Set(),
       notifCenterLocalItems: null,
       paginationHasMore: true,
-      paginationCursor: "String",
-      notifCenterActive: true,
-      notifCenterTabFocused: "/assets/modules/main_tabs_v2/native/images",
+      paginationCursor: "format",
+      notifCenterActive: 30,
+      notifCenterTabFocused: "quests_3p_data_opted_out",
     };
     if (flag) {
       let prop = obj.notifCenterLocalItems;
@@ -539,9 +539,9 @@ const notificationCenterItemsStore = new NotificationCenterItemsStore(Dispatcher
       notifCenterIds: new Set(),
       notifCenterLocalItems: null,
       paginationHasMore: true,
-      paginationCursor: "String",
-      notifCenterActive: true,
-      notifCenterTabFocused: "/assets/modules/main_tabs_v2/native/images",
+      paginationCursor: "format",
+      notifCenterActive: 30,
+      notifCenterTabFocused: "quests_3p_data_opted_out",
     };
     if (flag) {
       let prop = obj.notifCenterLocalItems;
@@ -710,9 +710,9 @@ const notificationCenterItemsStore = new NotificationCenterItemsStore(Dispatcher
       notifCenterIds: new Set(),
       notifCenterLocalItems: null,
       paginationHasMore: true,
-      paginationCursor: "String",
-      notifCenterActive: true,
-      notifCenterTabFocused: "/assets/modules/main_tabs_v2/native/images",
+      paginationCursor: "format",
+      notifCenterActive: 30,
+      notifCenterTabFocused: "quests_3p_data_opted_out",
     };
     if (flag) {
       let prop = obj.notifCenterLocalItems;

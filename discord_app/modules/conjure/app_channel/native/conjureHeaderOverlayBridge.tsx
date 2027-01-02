@@ -28,7 +28,7 @@ let closure_16 = async function _injectToFrame(arg0) {
       const obj4 = { value, done: true };
       return obj4;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "Icon", done: null };
     }
   } else {
     try {
@@ -91,7 +91,7 @@ let closure_16 = async function _injectToFrame(arg0) {
     }
   }
 };
-const ConjureAppChannelHeaderOverlayStore = fn(14941);
+const ConjureAppChannelHeaderOverlayStore = fn(14945);
 ({
   getConjureHeaderInsets: hasOwnProperty,
   parseHeaderOverlayMode: closure_6,

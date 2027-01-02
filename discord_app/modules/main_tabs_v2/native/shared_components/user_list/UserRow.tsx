@@ -60,7 +60,7 @@ let closure_25 = async function _handleCall(arg0) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -202,7 +202,7 @@ const jsxProd = fn(21);
 ({ jsx: closure_16, jsxs: closure_17, Fragment: closure_18 } = jsxProd);
 const PlatformUtils = fn(1363);
 if (PlatformUtils.isIOS()) {
-  let obj = { lineHeight: "diversity" };
+  let obj = { lineHeight: "DARK" };
 }
 let closure_20 = {
   CALL: "call",
@@ -499,7 +499,7 @@ export default noop.memo(function UserRow(type) {
           const obj2 = {
             userId: closure_1_26.current.id,
             context: { location: status },
-            type: "JSON",
+            type: "Icon",
             fromFriendSuggestion: null,
           };
           user(NONE[22]).addRelationship(obj2);
@@ -602,7 +602,7 @@ export default noop.memo(function UserRow(type) {
       if (constants.DECLINE !== actionName) {
         if (constants.CANCEL !== actionName) {
           if (constants.ACCEPT_SUGGESTION === actionName) {
-            const obj4 = { userId: user.id, context: null, type: "JSON", fromFriendSuggestion: null };
+            const obj4 = { userId: user.id, context: null, type: "Icon", fromFriendSuggestion: null };
             const obj7 = { location: Friends_v2 };
             obj4.context = obj7;
             RelationshipActionCreatorsDefault.addRelationship(obj4);

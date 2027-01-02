@@ -404,10 +404,10 @@ export default function BotSuggestedActionsBar(suppressed) {
   }
   let latestBotSuggestedActions;
   const tmp = closure_9();
-  latestBotSuggestedActions = latestBotSuggestedActions(14041).useLatestBotSuggestedActions(suppressed.channel, {
+  latestBotSuggestedActions = latestBotSuggestedActions(14048).useLatestBotSuggestedActions(suppressed.channel, {
     suppressed: flag,
   });
-  let obj = latestBotSuggestedActions(14041);
+  let obj = latestBotSuggestedActions(14048);
   items = [AccessibilityStore];
   importDefault = latestBotSuggestedActions(504).useStateFromStores(items, () => useReducedMotion.useReducedMotion);
   let tmp5 = null;

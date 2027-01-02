@@ -77,7 +77,7 @@ function ViewPicker(label) {
   }
   const items1 = [
     label(label(5926).Text, { variant: "body-sm/medium", color: str, style: tmp.pickerLabel, children: label }),
-    label(label(10251).ContextMenu, {
+    label(label(10252).ContextMenu, {
       items: memo,
       title: label,
       enabled: !disabled,

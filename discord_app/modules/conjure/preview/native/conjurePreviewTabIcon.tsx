@@ -4,7 +4,8 @@ import VoiceNormalIcon from "../../../../design/components/Icon/native/redesign/
 import AppsIcon from "../../../../design/components/Icon/native/redesign/generated/AppsIcon.tsx";
 import GameControllerIcon from "../../../../design/components/Icon/native/redesign/generated/GameControllerIcon.tsx";
 import UserSquareIcon from "../../../../design/components/Icon/native/redesign/generated/UserSquareIcon.tsx";
-import RobotIcon from "../../../../design/components/Icon/native/redesign/generated/RobotIcon.tsx";
+import RobotIcon2 from "../../../../design/components/Icon/native/redesign/generated/RobotIcon.tsx";
+import SlashBoxIcon from "../../../../design/components/Icon/native/redesign/generated/SlashBoxIcon.tsx";
 import ActivitiesIcon from "../../../../design/components/Icon/native/redesign/generated/ActivitiesIcon.tsx";
 import size from "../../../../../_runtime/metro/00002__.js";
 
@@ -23,6 +24,11 @@ export function previewTabIcon(mode) {
   } else if ("overlay" === mode) {
     return GameControllerIcon.GameControllerIcon;
   } else if ("bot" === mode) {
-    return RobotIcon.RobotIcon;
+    if (true === mode.commandsOnly) {
+      let RobotIcon = SlashBoxIcon.SlashBoxIcon;
+    } else {
+      RobotIcon = RobotIcon2.RobotIcon;
+    }
+    return RobotIcon;
   }
 }

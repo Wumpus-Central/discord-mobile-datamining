@@ -33,7 +33,7 @@ export function SmartSearchCitation(smartSearchQuery) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -49,7 +49,7 @@ export function SmartSearchCitation(smartSearchQuery) {
             } else {
               closure_0 = tmp3;
               const obj4 = { smartSearchQuery, citation, index, numCitationsPresented };
-              const result = v2(12644).trackSmartSearchCitationOpened(obj4, v2(12637));
+              const result = v2(12655).trackSmartSearchCitationOpened(obj4, v2(12648));
               if ("conversation" === citation.sourceType) {
                 dependencyMap = 1;
                 v2 = 2;
@@ -57,7 +57,7 @@ export function SmartSearchCitation(smartSearchQuery) {
                 const obj5 = { value: onPressConversationCitation(citation), done: false };
                 return obj5;
               }
-              const obj6 = v2(12644);
+              const obj6 = v2(12655);
             }
           } else if (1 === tmp7) {
             dependencyMap = 0;

@@ -10,8 +10,8 @@ let map = new Map();
 let set = new Set();
 const Store = initializeDefault.Store;
 class ConjureServerProjectActivityStore extends Store {}
-ConjureServerProjectActivityStore.prototype["getTurnStartedAt"] = function getTurnStartedAt(arg0) {
-  value = map.get(arg0);
+ConjureServerProjectActivityStore.prototype["getTurnStartedAt"] = function getTurnStartedAt(id) {
+  value = map.get(id);
   if (value == null) {
     value = null;
   }

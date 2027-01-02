@@ -48,7 +48,7 @@ function ChannelPermissionSettingsBasicView(channel) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -65,13 +65,13 @@ function ChannelPermissionSettingsBasicView(channel) {
             closure_1 = tmp5;
             closure_128_0 = undefined;
             accessPermissions = accessPermissions.accessPermissions;
-            const result = v2(9402).isPrivateGuildChannel(accessPermissions);
-            const obj9 = v2(9402);
+            const result = v2(9403).isPrivateGuildChannel(accessPermissions);
+            const obj9 = v2(9403);
             const tmp21 = v2;
-            closure_128_0 = v2(9402).flipEveryonePermission(accessPermissions, accessPermissions, result);
+            closure_128_0 = v2(9403).flipEveryonePermission(accessPermissions, accessPermissions, result);
             currentUser = currentUser.getCurrentUser();
             let tmp7 = ChannelSettingsPermissionsStore;
-            const obj10 = v2(9402);
+            const obj10 = v2(9403);
             if (!ChannelSettingsPermissionsStore) {
               tmp7 = null == currentUser;
             }
@@ -82,7 +82,7 @@ function ChannelPermissionSettingsBasicView(channel) {
               v2 = 1;
               dependencyMap = 1;
               const obj4 = {
-                value: tmp21(9402).grantUserChannelAccess(accessPermissions, accessPermissions),
+                value: tmp21(9403).grantUserChannelAccess(accessPermissions, accessPermissions),
                 done: false,
               };
               return obj4;
@@ -107,12 +107,12 @@ function ChannelPermissionSettingsBasicView(channel) {
           return obj;
         } else {
           dependencyMap = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
         items = [closure_128_0];
         v2 = 2;
         dependencyMap = 1;
-        const obj7 = { value: tmp2(9403).savePermissionUpdates(closure_129_0.id, items), done: false };
+        const obj7 = { value: tmp2(9404).savePermissionUpdates(closure_129_0.id, items), done: false };
         return obj7;
       } catch (tmp16) {
         dependencyMap = tmp;
@@ -131,7 +131,7 @@ function ChannelPermissionSettingsBasicView(channel) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -153,7 +153,7 @@ function ChannelPermissionSettingsBasicView(channel) {
                 c2 = 1;
                 dependencyMap = 1;
                 const obj6 = {
-                  value: tmp5(9404).checkChattableChannelThresholdMetAfterChannelPermissionDeny(
+                  value: tmp5(9405).checkChattableChannelThresholdMetAfterChannelPermissionDeny(
                     guild_id,
                     constants.VIEW_CHANNEL,
                   ),
@@ -172,7 +172,7 @@ function ChannelPermissionSettingsBasicView(channel) {
           return obj;
         } else if (!value) {
           dependencyMap = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
         const intl = tmp5(1114).intl;
         const string = intl.string;
@@ -247,7 +247,7 @@ function ChannelPermissionSettingsBasicView(channel) {
   const sortedGuildRoles = stateFromStoresObject.sortedGuildRoles;
   const items1 = [navigation];
   const layoutEffect = togglePrivateChannel.useLayoutEffect(() => {
-    navigation.setOptions({ headerRight: "diversity" });
+    navigation.setOptions({ headerRight: "DARK" });
   }, items1);
   const items2 = [guild, sortedGuildRoles, channel];
   const memo = togglePrivateChannel.useMemo(() => {

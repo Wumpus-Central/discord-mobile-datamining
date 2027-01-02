@@ -22,7 +22,7 @@ function useGoreContentNonFriendsDmSettingValue() {
 function onGoreContentNonFriendsDmOnPress() {
   const selectedTeenId = FamilyCenterStore.getSelectedTeenId();
   if (null != selectedTeenId) {
-    const obj = selectedTeenId(17491);
+    const obj = selectedTeenId(17496);
     const obj3 = { title: null, subtitle: null, handlePress: null, currentValue: null, excluded: null };
     const intl = selectedTeenId(1114).intl;
     obj3.title = intl.string(selectedTeenId(1114).t["16/3Bi"]);
@@ -34,11 +34,11 @@ function onGoreContentNonFriendsDmOnPress() {
     obj3.currentValue = obj.getGoreContentSettingOrDefault(selectedTeenId).goreContentNonFriendDm;
     items = [selectedTeenId(1198).ExplicitContentRedaction.SHOW];
     obj3.excluded = items;
-    const result = selectedTeenId(17497).handleSensitiveMediaFilterPress(obj3);
-    const obj2 = selectedTeenId(17497);
+    const result = selectedTeenId(17502).handleSensitiveMediaFilterPress(obj3);
+    const obj2 = selectedTeenId(17502);
   }
 }
-const SettingBuilders = fn(12539);
+const SettingBuilders = fn(12550);
 const pressable = SettingBuilders.createPressable({
   useTitle: function getTitle() {
     const intl = util.intl;

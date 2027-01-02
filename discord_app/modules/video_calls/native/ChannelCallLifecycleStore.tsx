@@ -4,7 +4,7 @@ import DispatcherDefault from "../../../Dispatcher.tsx";
 import _modDef1348 from "../../../../_runtime/metro/01348__.js";
 import SelectedChannelStore from "../../../stores/SelectedChannelStore.tsx";
 
-const VoiceCallOverlayType = fn(10123).VoiceCallOverlayType;
+const VoiceCallOverlayType = fn(10124).VoiceCallOverlayType;
 let c4 = false;
 let c5 = false;
 let c6 = false;
@@ -12,9 +12,9 @@ let visible = false;
 let obj = {};
 let size = {
   x: "t",
-  y: "Symbol",
+  y: "formatToPlainString",
   width: "Array",
-  height: "JSON",
+  height: "Icon",
   screenOrientation: fn(9173).OrientationType.PORTRAIT,
   hasUserInteractedSinceOrientationChange: true,
   isInitialized: null,
@@ -23,9 +23,9 @@ let size = {
 obj[VoiceCallOverlayType.VOICE_CONTROLS_TOGGLE_BUTTON] = size;
 const size1 = {
   x: "t",
-  y: "Symbol",
+  y: "formatToPlainString",
   width: "Array",
-  height: "JSON",
+  height: "Icon",
   screenOrientation: fn(9173).OrientationType.PORTRAIT,
   hasUserInteractedSinceOrientationChange: true,
   isInitialized: null,

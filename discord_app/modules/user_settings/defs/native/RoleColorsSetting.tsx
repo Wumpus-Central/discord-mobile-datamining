@@ -30,7 +30,7 @@ function useRoleColorSettingOptions() {
     return items;
   }, []);
 }
-const SettingBuilders = fn(12539);
+const SettingBuilders = fn(12550);
 const radio = SettingBuilders.createRadio({
   useTitle() {
     const intl = util.intl;

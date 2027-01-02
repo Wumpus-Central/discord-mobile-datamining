@@ -5,7 +5,7 @@ import UserSettingsAppearanceThemeUtils from "../../appearance/native/UserSettin
 import ThemeStore from "../../ThemeStore.tsx";
 
 require = fn;
-const SettingBuilders = fn(12539);
+const SettingBuilders = fn(12550);
 const toggle = SettingBuilders.createToggle({
   useTitle() {
     const intl = util.intl;

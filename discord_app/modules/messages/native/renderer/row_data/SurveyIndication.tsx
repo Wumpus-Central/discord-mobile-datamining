@@ -1,8 +1,8 @@
 // discord_app/modules/messages/native/renderer/row_data/SurveyIndication.tsx
 import util from "../../../../../intl/index.native.tsx";
 import PushNotificationConstants from "../../../../push_notifications/PushNotificationConstants.tsx";
-import _modDef15495 from "../../../../../../_runtime/metro/15495__.js";
-import _modDef15496 from "../../../../../../_runtime/metro/15496__.js";
+import _modDef15499 from "../../../../../../_runtime/metro/15499__.js";
+import _modDef15500 from "../../../../../../_runtime/metro/15500__.js";
 import size from "../../../../../../_runtime/metro/00002__.js";
 
 const NotificationTypes = PushNotificationConstants.NotificationTypes;
@@ -26,9 +26,9 @@ export function createSurveyIndication(message, forcedTheme, pushFeedbackType) {
   obj.notificationType = TOP_MESSAGE_PUSH;
   const tmp2Result = tmp2(8621);
   if (tmp2Result2.isThemeDark(forcedTheme)) {
-    let tmp7Result = _modDef15495;
+    let tmp7Result = _modDef15499;
   } else {
-    tmp7Result = _modDef15496;
+    tmp7Result = _modDef15500;
   }
   obj2.feedbackIconUrl = tmp2Result.getAssetUriForEmbed(tmp7Result);
   return obj2;

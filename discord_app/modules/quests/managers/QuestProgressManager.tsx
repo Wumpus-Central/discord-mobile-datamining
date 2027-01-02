@@ -79,7 +79,7 @@ const QuestConstants = fn(6272);
 const isLaunched = fn(5580).isLaunched;
 const MINUTE = DurationsDefault.Millis.MINUTE;
 const SECOND = DurationsDefault.Millis.SECOND;
-const getQuestLogger = fn(9907);
+const getQuestLogger = fn(9908);
 const logger = getQuestLogger.getQuestLogger({ location: QuestsExperimentLocations.QUESTS_MANAGER });
 class QuestProgressManager extends tmp4 {
   constructor() {
@@ -99,7 +99,7 @@ class QuestProgressManager extends tmp4 {
       if (null != value) {
         if (null != value.config) {
           if (null != value.userStatus) {
-            const questTaskDetails = applyArgumentsResult(9946).getQuestTaskDetails(
+            const questTaskDetails = applyArgumentsResult(9947).getQuestTaskDetails(
               value,
               applyArgumentsResult(6280).FirstPartyQuestTaskTypesSets.DESKTOP,
             );
@@ -175,15 +175,15 @@ class QuestProgressManager extends tmp4 {
                   executablePath,
                   executableFingerprint: prop,
                 };
-                timerId(9935).sendHeartbeat(obj2);
-                const timerIdResult1 = timerId(9935);
+                timerId(9936).sendHeartbeat(obj2);
+                const timerIdResult1 = timerId(9936);
               }
             } else {
               const _HermesInternal2 = HermesInternal;
               logger.log("~ initiateHeartbeat -> Sending heartbeat for questId: " + questId);
               const obj3 = { questId, applicationId, executablePath, executableFingerprint: prop };
-              timerId(9935).sendHeartbeat(obj3);
-              const timerIdResult2 = timerId(9935);
+              timerId(9936).sendHeartbeat(obj3);
+              const timerIdResult2 = timerId(9936);
             }
             prop = applyArgumentsResult.calculateHeartbeatDurationMs(questId);
             const _window = window;
@@ -363,10 +363,10 @@ class QuestProgressManager extends tmp4 {
         }
         return !hasItem;
       });
-      await "JSON";
+      await "Icon";
       closure_1 = tmp2;
       applicationId = applyArgumentsResult.applicationId;
-      return "formatToPlainString";
+      return "Set";
     });
     obj1.FRAME_LAUNCH = function FRAME_LAUNCH(arg0) {
       const self = this;

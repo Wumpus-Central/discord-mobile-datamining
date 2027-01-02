@@ -52,8 +52,8 @@ function NameplateUser(arg0) {
       size: native.AvatarSizes.NORMAL,
       avatarDecoration,
       animate: !stateFromStores,
-      autoStatusCutout: null,
-      "aria-hidden": "\u{1FA72}",
+      autoStatusCutout: "/assets/design/components/LottieIcon/native/generated/lotties",
+      "aria-hidden": null,
     };
     return timestampProducer(native.Avatar, obj);
   }, items1);

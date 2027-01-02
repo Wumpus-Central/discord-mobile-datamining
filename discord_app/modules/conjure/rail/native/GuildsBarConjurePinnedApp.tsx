@@ -68,7 +68,7 @@ function GuildsBarConjurePinnedAppItem(project) {
     config: memo,
     cutouts,
     externalChildren: badge,
-    children: "underline line-through",
+    children: null,
   };
   if (null != url) {
     const obj8 = { style: tmp.icon, source: null };
@@ -93,7 +93,7 @@ function GuildsBarConjurePinnedAppItem(project) {
     config: memo,
     cutouts,
     externalChildren: badge,
-    children: "underline line-through",
+    children: null,
   });
 }
 const jsx = fn(21).jsx;

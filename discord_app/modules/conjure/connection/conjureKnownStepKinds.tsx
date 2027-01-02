@@ -22,7 +22,6 @@ let closure_0 = {
   healthcheck_deferred: true,
   healthcheck_failed: true,
   ideas: true,
-  intake: true,
   node: true,
   patch_notes_draft: true,
   plan_proposed: true,

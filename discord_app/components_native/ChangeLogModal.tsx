@@ -8,9 +8,9 @@ import Navigator from "../design/components/Navigator/native/Navigator.native.ts
 import ChangeLogStandardTemplateDefault from "ChangeLogStandardTemplate.tsx";
 import openMediaModal from "../modules/media_viewer/native/components/openMediaModal.tsx";
 import common_VideoDefault from "common/Video.tsx";
-import _modDef11445 from "../../_runtime/metro/11445__.js";
+import _modDef11442 from "../../_runtime/metro/11442__.js";
 import TouchableHitBoxDefault from "../design/void/TouchableHitBox/native/TouchableHitBox.tsx";
-import _modDef18302 from "../../_runtime/metro/18302__.js";
+import _modDef18307 from "../../_runtime/metro/18307__.js";
 import noop from "../../_runtime/metro/00019__.js";
 
 require = fn;
@@ -308,7 +308,7 @@ prototype["renderVideo"] = function renderVideo() {
         },
         useLocalHTML: true,
       };
-      items = [closure_7(_modDef18302, obj4)];
+      items = [closure_7(_modDef18307, obj4)];
       let tmp6Result = null;
       if (!tmp2) {
         const obj5 = { style: tmp.videoOverlay, source: null };
@@ -358,7 +358,7 @@ prototype["renderVideo"] = function renderVideo() {
     const obj10 = {
       accessibilityLabel: "Play Video",
       accessibilityRole: "button",
-      source: _modDef11445,
+      source: _modDef11442,
       onPress: self.playVideo,
       style: tmp.playButton,
       iconSize: tmp18(1189).IconSizes.CUSTOM,

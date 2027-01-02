@@ -23,7 +23,7 @@ const require = globalThis.__r;
 const _modDef1662 = _mod1662;
 const useChatLayoutDefault = useChatLayout;
 
-const useBackgroundConjureAppChannelIdsDefault = tmp(20146);
+const useBackgroundConjureAppChannelIdsDefault = tmp(20159);
 require = fn;
 function EnabledChannelScreenNavigationTTIVisibility(children) {
   ({ translateX, maxWidth, highestFullyRenderedScreenIndex, index, isStackVisible, alwaysVisible } = children);
@@ -233,7 +233,7 @@ function getKey(index) {
 }
 get_ActivityIndicator = fn(17);
 ({ NativeModules: hasOwnProperty, StyleSheet: closure_6, View: metroImportDefault } = get_ActivityIndicator);
-const setVisibleChannelScreen = fn(19556).setVisibleChannelScreen;
+const setVisibleChannelScreen = fn(19581).setVisibleChannelScreen;
 const ONYX_BORDER_WIDTH = fn(9286).ONYX_BORDER_WIDTH;
 const Constants = fn(1071);
 ({ AnalyticsObjectTypes: closure_9, AnalyticsObjects: closure_10, AnalyticsSections: closure_11 } = Constants);
@@ -424,7 +424,7 @@ let closure_31 = noop.memo(function ChannelScreen(transitionState) {
   const isChatBesideChannelList = useChatLayoutDefault().isChatBesideChannelList;
   const tmp4 = closure_16();
   const tmp6 =
-    require("AppChannelTransition").useIsGuildAppZoomChannel(channelId, showCreateThread) && !isChatBesideChannelList;
+    require("AppChannelTransition").useIsAppChannelPipZoom(channelId, showCreateThread) && !isChatBesideChannelList;
   const enabled = tmp6;
   let obj = require("AppChannelTransition");
   const navigation = require("Link").useNavigation();
@@ -441,33 +441,36 @@ let closure_31 = noop.memo(function ChannelScreen(transitionState) {
       }
     }
   }, items);
-  const tmp5Result = require("Link");
-  const tmpResult = useMainTabsPanelsGestureDefault;
   const obj2 = {
-    canDrag: transitionState !== require("native").TransitionStates.YEETED && !tmp6,
-    onVisibilityChange: callback,
-    onDragStart: require("ChatInputUtils").dismissKeyboard,
+    canDrag: null,
+    onVisibilityChange: null,
+    onDragStart: null,
     startShown: false,
     openAnimationConfig: null,
     closeAnimationConfig: null,
   };
+  const tmp5Result = require("Link");
+  obj2.canDrag = transitionState !== require("native").TransitionStates.YEETED;
+  obj2.onVisibilityChange = callback;
+  obj2.onDragStart = require("ChatInputUtils").dismissKeyboard;
   let prop;
   if (tmp6) {
-    prop = tmp5(12325).APP_CHANNEL_ZOOM_OPEN_CONFIG;
+    prop = tmp5(12340).APP_CHANNEL_ZOOM_OPEN_CONFIG;
   }
   obj2.openAnimationConfig = prop;
   let prop1;
   if (tmp6) {
-    prop1 = tmp5(12325).APP_CHANNEL_ZOOM_CLOSE_CONFIG;
+    prop1 = tmp5(12340).APP_CHANNEL_ZOOM_CLOSE_CONFIG;
   }
   obj2.closeAnimationConfig = prop1;
-  const tmp10 = transitionState !== require("native").TransitionStates.YEETED && !tmp6;
-  ({ isDragging, translateX, maxWidth, gesture, panelGestureContext, movePanel } = tmpResult(obj2));
-  const tmpResultResult = tmpResult(obj2);
+  const tmpResult = useMainTabsPanelsGestureDefault;
+  ({ isDragging, translateX, maxWidth, gesture, panelGestureContext, movePanel } =
+    useMainTabsPanelsGestureDefault(obj2));
+  const tmpResultResult = useMainTabsPanelsGestureDefault(obj2);
   const items1 = [closure_28, maxWidth, translateX];
   _require = undefined;
   importDefault = undefined;
-  [tmp14, tmp15, tmp16] = items1;
+  [tmp13, tmp14, tmp15] = items1;
   class MainTabsChannelScreenStackTsx8 {
     constructor() {
       num = 1;
@@ -481,30 +484,30 @@ let closure_31 = noop.memo(function ChannelScreen(transitionState) {
       return num;
     }
   }
-  const items2 = [tmp15, tmp16];
+  const items2 = [tmp14, tmp15];
   MainTabsChannelScreenStackTsx8.__closure = items2;
   MainTabsChannelScreenStackTsx8.__workletHash = 13907540814123;
-  MainTabsChannelScreenStackTsx8.__initData = tmp14;
+  MainTabsChannelScreenStackTsx8.__initData = tmp13;
   progress = require("../../../../../_runtime/metro/01662__.js").useDerivedValue(MainTabsChannelScreenStackTsx8);
   const tmp5Result5 = require("../../../../../_runtime/metro/01662__.js");
-  const tmp17 = useIsCompletelyCovered(index, highestFullyRenderedScreenIndex, translateX);
+  const tmp16 = useIsCompletelyCovered(index, highestFullyRenderedScreenIndex, translateX);
   const items3 = [closure_29, translateX, maxWidth];
   _require = undefined;
   importDefault = undefined;
-  [tmp18, tmp19, tmp20] = items3;
+  [tmp17, tmp18, tmp19] = items3;
   class MainTabsChannelScreenStackTsx9 {
     constructor() {
       return closure_0.get() < closure_1;
     }
   }
-  const items4 = [tmp19, tmp20];
+  const items4 = [tmp18, tmp19];
   MainTabsChannelScreenStackTsx9.__closure = items4;
   MainTabsChannelScreenStackTsx9.__workletHash = 17539872937847;
-  MainTabsChannelScreenStackTsx9.__initData = tmp18;
+  MainTabsChannelScreenStackTsx9.__initData = tmp17;
   const items5 = [closure_30, index, transitionState.useContext(MainTabsNavigatorPanelContextDefault).disallowGesture];
   _require = undefined;
   importDefault = undefined;
-  [tmp21, tmp22, tmp23] = items5;
+  [tmp20, tmp21, tmp22] = items5;
   class MainTabsChannelScreenStackTsx10 {
     constructor(arg0, arg1) {
       tmp = transitionState !== arg1;
@@ -520,10 +523,10 @@ let closure_31 = noop.memo(function ChannelScreen(transitionState) {
       return;
     }
   }
-  const items6 = [tmp22, tmp23];
+  const items6 = [tmp21, tmp22];
   MainTabsChannelScreenStackTsx10.__closure = items6;
   MainTabsChannelScreenStackTsx10.__workletHash = 15992250736910;
-  MainTabsChannelScreenStackTsx10.__initData = tmp21;
+  MainTabsChannelScreenStackTsx10.__initData = tmp20;
   const animatedReaction = require("../../../../../_runtime/metro/01662__.js").useAnimatedReaction(
     MainTabsChannelScreenStackTsx9,
     MainTabsChannelScreenStackTsx10,
@@ -588,7 +591,7 @@ let closure_31 = noop.memo(function ChannelScreen(transitionState) {
     isDragging,
     translateX,
     maxWidth,
-    { isCompletelyCovered: tmp17, freezeValue: parentFreezeValue, useZoomTransition: tmp6 },
+    { isCompletelyCovered: tmp16, freezeValue: parentFreezeValue, useZoomTransition: tmp6 },
   );
   const obj6 = { gesture, children: null };
   const obj7 = { value: panelGestureContext, children: null };
@@ -637,18 +640,18 @@ let closure_31 = noop.memo(function ChannelScreen(transitionState) {
     }),
   };
   const items9 = [ref3(require("Suspender").Freeze, obj9)];
-  let tmp29Result = null;
+  let tmp28Result = null;
   if (!tmp6) {
-    tmp29Result = tmp29(tmp5(19561).ChannelScreenFrameTopBorder, {});
+    tmp28Result = tmp28(tmp5(19586).ChannelScreenFrameTopBorder, {});
   }
-  items9[1] = tmp29Result;
+  items9[1] = tmp28Result;
   obj8.children = items9;
   obj7.children = closure_15(_modDef1662.View, obj8);
   obj6.children = ref3(require("MainTabsNavigatorPanelContext").MainTabsChannelScreenStackContext.Provider, obj7);
   return ref3(require("LegacyBaseButton").GestureDetector, obj6);
 });
 let closure_33 = {
-  code: "(function MainTabsChannelScreenStackTsx11(){let[translateX,maxWidth,savingProjectList,isDragging]=this.__closure;const currentTranslateX=translateX.get();const nextPanelState=currentTranslateX===maxWidth?'hidden':savingProjectList&&isDragging.get()?'dragging':'visible';const nearEnd=maxWidth>0&&currentTranslateX>=maxWidth*0.97;return nextPanelState+\":\"+(nearEnd?'1':'0');})",
+  code: "(function MainTabsChannelScreenStackTsx11(){let[translateX,isDragging,maxWidth,savingProjectList]=this.__closure;const currentTranslateX=translateX.get();const dragging=isDragging.get();const nextPanelState=currentTranslateX===maxWidth?'hidden':savingProjectList&&dragging?'dragging':'visible';const nearEnd=!dragging&&maxWidth>0&&currentTranslateX>=maxWidth*0.97;return nextPanelState+\":\"+(nearEnd?'1':'0');})",
 };
 let closure_34 = {
   code: "(function MainTabsChannelScreenStackTsx12(value,prev){let[scheduleOnRN,setPanelState,setIsRootZoomNearEnd]=this.__closure;if(value===prev)return;const sep=value.indexOf(':');const nextPanelState=value.slice(0,sep);const nearEnd=value.slice(sep+1)==='1';scheduleOnRN(setPanelState,nextPanelState);scheduleOnRN(setIsRootZoomNearEnd,nearEnd);})",
@@ -712,23 +715,31 @@ export default noop.memo(function MainTabsChannelScreenStack(screens) {
     2,
   );
   [tmp14, tmp15] = translateX.useState(() => {
-    let tmp2 = maxWidth > 0;
+    value = isDragging.get();
+    let tmp2 = !value;
+    if (!value) {
+      tmp2 = maxWidth > 0;
+    }
     if (tmp2) {
-      tmp2 = translateX.get() >= 0.97 * tmp;
+      tmp2 = translateX.get() >= 0.97 * maxWidth;
     }
     return tmp2;
   });
   const tmp13 = _slicedToArray(
     translateX.useState(() => {
-      let tmp2 = maxWidth > 0;
+      value = isDragging.get();
+      let tmp2 = !value;
+      if (!value) {
+        tmp2 = maxWidth > 0;
+      }
       if (tmp2) {
-        tmp2 = translateX.get() >= 0.97 * tmp;
+        tmp2 = translateX.get() >= 0.97 * maxWidth;
       }
       return tmp2;
     }),
     2,
   );
-  items = [closure_33, translateX, maxWidth, tmp7, isDragging];
+  items = [closure_33, translateX, isDragging, maxWidth, tmp7];
   _require = undefined;
   importDefault = undefined;
   dependencyMap = undefined;
@@ -737,27 +748,31 @@ export default noop.memo(function MainTabsChannelScreenStack(screens) {
   class MainTabsChannelScreenStackTsx11 {
     constructor() {
       value = closure_0.get();
-      tmp2 = closure_1;
+      value1 = closure_1.get();
+      tmp3 = closure_2;
       str = "hidden";
-      if (value !== closure_1) {
-        tmp3 = closure_2;
+      if (value !== closure_2) {
+        tmp4 = closure_3;
         str2 = "visible";
         str3 = "visible";
-        if (closure_2) {
-          tmp4 = closure_3;
+        if (closure_3) {
           str3 = "visible";
-          if (closure_3.get()) {
+          if (value1) {
             str3 = "dragging";
           }
         }
         str = str3;
       }
       str4 = "0";
-      if (tmp2 > 0) {
-        num = 0.97;
+      if (!value1) {
+        num = 0;
         str4 = "0";
-        if (value >= 0.97 * tmp2) {
-          str4 = "1";
+        if (tmp3 > 0) {
+          num2 = 0.97;
+          str4 = "0";
+          if (value >= 0.97 * tmp3) {
+            str4 = "1";
+          }
         }
       }
       return "" + str + ":" + str4;
@@ -765,7 +780,7 @@ export default noop.memo(function MainTabsChannelScreenStack(screens) {
   }
   const items1 = [tmp17, tmp18, tmp19, tmp20];
   MainTabsChannelScreenStackTsx11.__closure = items1;
-  MainTabsChannelScreenStackTsx11.__workletHash = 16576113434425;
+  MainTabsChannelScreenStackTsx11.__workletHash = 15967941380236;
   MainTabsChannelScreenStackTsx11.__initData = tmp16;
   const items2 = [closure_34, require("../../../../../_runtime/metro/01715__.js").scheduleOnRN, tmp12, tmp15];
   _require = undefined;
@@ -823,7 +838,7 @@ export default noop.memo(function MainTabsChannelScreenStack(screens) {
           type1 = value.type;
         }
         channelId = null;
-        if (type1 === tmp6(18852).ChannelScreenType.BACKGROUND_SAVED) {
+        if (type1 === tmp6(18857).ChannelScreenType.BACKGROUND_SAVED) {
           channelId = value.channelId;
         }
       }
@@ -907,7 +922,7 @@ export default noop.memo(function MainTabsChannelScreenStack(screens) {
   if (shouldFreeze) {
     let tmp40 = null == value;
     if (!tmp40) {
-      tmp40 = value.type !== tmp6(18852).ChannelScreenType.DEFAULT;
+      tmp40 = value.type !== tmp6(18857).ChannelScreenType.DEFAULT;
     }
     shouldFreeze = tmp40;
   }
@@ -936,8 +951,8 @@ export default noop.memo(function MainTabsChannelScreenStack(screens) {
     screenStackActive,
     navigationTTIStackVisible,
     highestFullyRenderedScreenIndex,
-    onZoomExitChange,
     flag,
+    onZoomExitChange,
   ];
   let channelId1;
   const callback1 = obj.useCallback((arg0, channelId, transitionState, cleanup) => {

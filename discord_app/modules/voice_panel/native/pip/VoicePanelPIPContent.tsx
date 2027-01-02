@@ -555,7 +555,7 @@ function User(participantId) {
       tmp46Result2 = null;
       if (consumedRequestToRespondToSeriousThermalState) {
         const obj10 = { style: tmp.thermalAlertIconContainer, children: null };
-        const obj11 = { style: tmp.thermalAlertIcon, source: tmp6(13198), color: tmp.thermalAlertIcon.color };
+        const obj11 = { style: tmp.thermalAlertIcon, source: tmp6(13209), color: tmp.thermalAlertIcon.color };
         obj10.children = closure_21(tmp3(1189).Icon, obj11);
         tmp46Result2 = closure_21(tmp6(6877), obj10);
         const tmp6Result6 = tmp6(6877);
@@ -611,7 +611,7 @@ function Stream(participantId) {
   let callback2;
   ({ layoutTransition, onStreamReady } = participantId);
   let tmp = closure_23();
-  const mode = participantId(12271).usePIPState().mode;
+  const mode = participantId(12282).usePIPState().mode;
   closure_129_0 = transitionState;
   closure_129_1 = transitionCleanUp;
   items = [transitionState, transitionCleanUp];
@@ -645,9 +645,9 @@ function Stream(participantId) {
     }
   }, items);
   let tmp5 = transitionState === participantId(5431).TransitionStates.YEETED ? tmp.onTop : tmp.onBottom;
-  const context = obj2.useContext(mode(12261));
+  const context = obj2.useContext(mode(12272));
   ({ channelId: c2, layoutManager } = context);
-  let obj = participantId(12271);
+  let obj = participantId(12282);
   const items1 = [callback2];
   const stateFromStoresObject = participantId(563).useStateFromStoresObject(items1, () => {
     const participant = ChannelRTCStore.getParticipant(c2, participantId);
@@ -748,7 +748,7 @@ function Stream(participantId) {
   }, items7);
   if (stateFromStores === constants.ENDED) {
     const obj3 = { style: tmp.streamEmptyImage, resizeMode: "contain" };
-    let tmp23 = closure_21(tmp2(20635).StreamEnded, obj3);
+    let tmp23 = closure_21(tmp2(20648).StreamEnded, obj3);
   } else {
     tmp23 = null;
     if (stateFromStores !== tmp17.FAILED) {
@@ -810,8 +810,8 @@ function areParticipantsEqual(arg0, arg1) {
 }
 get_ActivityIndicator = fn(17);
 ({ PixelRatio: hasOwnProperty, StyleSheet } = get_ActivityIndicator);
-const VoicePanelModes = fn(12262).VoicePanelModes;
-const VoicePanelPIPModes = fn(20486).VoicePanelPIPModes;
+const VoicePanelModes = fn(12273).VoicePanelModes;
+const VoicePanelPIPModes = fn(20499).VoicePanelPIPModes;
 const Constants = fn(1071);
 ({ ApplicationStreamStates: closure_16, ComponentActions: closure_17 } = Constants);
 const CallConstants = fn(5593);

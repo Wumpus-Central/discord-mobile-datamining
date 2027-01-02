@@ -258,7 +258,7 @@ export function PlayOnSpotifyButton(arg0) {
   ({ activity, onAction: require } = arg0);
   const sync_id = activity.sync_id;
   let tmp4 = null;
-  if (sync_id(10846)(activity)) {
+  if (sync_id(10847)(activity)) {
     tmp4 = null;
     if (null != sync_id) {
       let obj = { text: null, icon: null, variant: "secondary", onPress: null };
@@ -275,11 +275,11 @@ export function PlayOnSpotifyButton(arg0) {
       obj.onPress = asyncGeneratorStep(async () => {
         require({ action: "PRESS_PLAY_ON_SPOTIFY_BUTTON" });
         await v3(tmp14[34]).openUrl(constants.TRACK, sync_id, () => {
-          v3(12941).attributeInstall();
-          const obj = v3(12941);
+          v3(12952).attributeInstall();
+          const obj = v3(12952);
           closure_1_1(6114).openURL(constants.APP_STORE);
         });
-        await "JSON";
+        await "Icon";
         return value;
       });
       tmp4 = jsx(components_Button_Button.Button, { text: null, icon: null, variant: "secondary", onPress: null });
@@ -472,7 +472,7 @@ export function CustomActivityButton(index) {
               const obj3 = { value, done: true };
               return obj3;
             } else {
-              return { value: "JSON", done: null };
+              return { value: "Icon", done: null };
             }
           } else {
             try {
@@ -515,13 +515,13 @@ export function CustomActivityButton(index) {
                   if (closure_128_0.button_urls.length <= closure_129_2) {
                     c3 = 0;
                     c5 = 3;
-                    return { value: "JSON", done: null };
+                    return { value: "Icon", done: null };
                   } else {
                     closure_128_1 = closure_128_0.button_urls[closure_129_2];
                     if (typeof closure_128_1 !== "string") {
                       c3 = 0;
                       c5 = 3;
-                      return { value: "JSON", done: null };
+                      return { value: "Icon", done: null };
                     } else {
                       closure_128_2 = tmp3(tmp20[47]).safeParseWithQuery(closure_128_1);
                       let protocol;
@@ -554,7 +554,7 @@ export function CustomActivityButton(index) {
                 }
                 c3 = 0;
                 c5 = 3;
-                return { value: "JSON", done: null };
+                return { value: "Icon", done: null };
               }
             } catch (tmp20) {
               if (tmp4 === c3) {
@@ -581,7 +581,7 @@ export function CustomActivityButton(index) {
               const obj3 = { value, done: true };
               return obj3;
             } else {
-              return { value: "JSON", done: null };
+              return { value: "Icon", done: null };
             }
           } else {
             try {
@@ -624,13 +624,13 @@ export function CustomActivityButton(index) {
                   if (closure_128_0.button_urls.length <= closure_129_2) {
                     c3 = 0;
                     c5 = 3;
-                    return { value: "JSON", done: null };
+                    return { value: "Icon", done: null };
                   } else {
                     closure_128_1 = closure_128_0.button_urls[closure_129_2];
                     if (typeof closure_128_1 !== "string") {
                       c3 = 0;
                       c5 = 3;
-                      return { value: "JSON", done: null };
+                      return { value: "Icon", done: null };
                     } else {
                       closure_128_2 = tmp3(tmp20[47]).safeParseWithQuery(closure_128_1);
                       let protocol;
@@ -663,7 +663,7 @@ export function CustomActivityButton(index) {
                 }
                 c3 = 0;
                 c5 = 3;
-                return { value: "JSON", done: null };
+                return { value: "Icon", done: null };
               }
             } catch (tmp20) {
               if (tmp4 === c3) {

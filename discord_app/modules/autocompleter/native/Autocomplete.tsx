@@ -37,7 +37,7 @@ const jsxProd = fn(21);
 const createStyles = fn(5398);
 let obj2 = {
   row: {
-    height: fn(11725).AUTOCOMPLETE_ROW_HEIGHT,
+    height: fn(11736).AUTOCOMPLETE_ROW_HEIGHT,
     paddingVertical: 0,
     backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH,
   },
@@ -56,7 +56,7 @@ let obj2 = {
   labelRow: null,
 };
 let obj3 = {
-  height: fn(11725).AUTOCOMPLETE_ROW_HEIGHT,
+  height: fn(11736).AUTOCOMPLETE_ROW_HEIGHT,
   paddingVertical: 0,
   backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH,
 };
@@ -149,7 +149,7 @@ export default {
     const items1 = [,];
     ({ trailing: arr2[0], username: arr2[1] } = tmp);
     obj5.usernameStyle = items1;
-    obj2.trailing = closure_9(guildId(9497), obj5);
+    obj2.trailing = closure_9(guildId(9498), obj5);
     return closure_9(user(8421).FormRow, obj2);
   },
   Global(arg0) {

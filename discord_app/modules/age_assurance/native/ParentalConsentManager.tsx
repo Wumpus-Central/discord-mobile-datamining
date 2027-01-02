@@ -13,7 +13,7 @@ class ParentalConsentManager extends tmp2 {
       CONNECTION_OPEN_SUPPLEMENTAL() {
         const result = applyArgumentsResult(8395).beginAppStoreAgeSignalReport();
         const obj = applyArgumentsResult(8395);
-        const result1 = applyArgumentsResult(20893).beginAppStoreConsentReinstatement();
+        const result1 = applyArgumentsResult(20906).beginAppStoreConsentReinstatement();
       },
       POST_CONNECTION_OPEN() {
         return applyArgumentsResult(8395).startPendingAppStoreAgeSignalReport();
@@ -22,7 +22,7 @@ class ParentalConsentManager extends tmp2 {
         return applyArgumentsResult.handleAppStateUpdate(arg0);
       },
       LOGOUT() {
-        return applyArgumentsResult(20893).cancelAppStoreConsentReinstatement();
+        return applyArgumentsResult(20906).cancelAppStoreConsentReinstatement();
       },
     };
     return applyArgumentsResult;

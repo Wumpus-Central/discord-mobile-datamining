@@ -24,7 +24,7 @@ let closure_4 = async function _sendMessageOnShortLivedSocket(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "Icon", done: null };
     }
   } else {
     try {
@@ -149,7 +149,7 @@ let closure_4 = async function _sendMessageOnShortLivedSocket(arg0) {
         clearTimeout(closure_131_2);
         closure_131_6.close();
         c8 = 3;
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } catch (tmp31) {
       url = tmp31;
@@ -173,7 +173,7 @@ let closure_5 = async function _publishConjureProjectOnSocket(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "Icon", done: null };
     }
   } else {
     try {

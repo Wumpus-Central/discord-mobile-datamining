@@ -47,7 +47,7 @@ function EditableShareAttachmentTile(attachment) {
   ({ id: arr3[0], name: arr3[1] } = attachment);
   items2[2] = onUpdate;
   const callback = appEntryKey.useCallback((uri) => {
-    const size = { uri: uri.uri, name: null, mimeType: null, width: null, height: null, originalSize: "colors" };
+    const size = { uri: uri.uri, name: null, mimeType: null, width: null, height: null, originalSize: "applicationId" };
     let name = uri.filename;
     if (name == null) {
       name = attachment.name;
@@ -74,7 +74,7 @@ function EditableShareAttachmentTile(attachment) {
           const obj4 = { value, done: true };
           return obj4;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {

@@ -1,22 +1,22 @@
 // discord_app/modules/soundboard/native/creation/SoundboardWaveformDisplay.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
-import downsampleWaveformDefault from "../../../voice_messages/downsampleWaveform.tsx";
 import VoiceMessageChat from "../../../voice_messages/native/components/VoiceMessageChat.tsx";
+import downsampleWaveformDefault from "../../../voice_messages/downsampleWaveform.tsx";
 import _slicedToArray from "../../../../../_runtime/metro/00032__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 require = fn;
 const View = fn(17).View;
-const WAVEFORM_WAVE_MAX_VALUE = fn(13659).WAVEFORM_WAVE_MAX_VALUE;
+const WAVEFORM_WAVE_MAX_VALUE = fn(11493).WAVEFORM_WAVE_MAX_VALUE;
 const jsx = fn(21).jsx;
 const createStyles = fn(5398);
 let obj2 = {
   container: { flexDirection: "row", alignItems: "center", justifyContent: "space-between" },
-  bar: { width: fn(14287).WAVE_WIDTH, borderRadius: fn(14287).WAVE_WIDTH / 2 },
+  bar: { width: fn(11556).WAVE_WIDTH, borderRadius: fn(11556).WAVE_WIDTH / 2 },
   barActive: null,
   barTrimmedOut: null,
 };
-const obj3 = { width: fn(14287).WAVE_WIDTH, borderRadius: fn(14287).WAVE_WIDTH / 2 };
+const obj3 = { width: fn(11556).WAVE_WIDTH, borderRadius: fn(11556).WAVE_WIDTH / 2 };
 obj2.barActive = { backgroundColor: nativeDefault.colors.MOBILE_VOICE_MESSAGE_RECORDING_WAVEFORM_BAR_BACKGROUND };
 const obj4 = { backgroundColor: nativeDefault.colors.MOBILE_VOICE_MESSAGE_RECORDING_WAVEFORM_BAR_BACKGROUND };
 obj2.barTrimmedOut = { backgroundColor: nativeDefault.colors.ICON_MUTED };

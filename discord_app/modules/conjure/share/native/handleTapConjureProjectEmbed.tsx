@@ -19,7 +19,7 @@ let closure_8 = async function _handleTapConjureProjectEmbed(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "Icon", done: null };
     }
   } else {
     try {
@@ -106,7 +106,7 @@ let closure_8 = async function _handleTapConjureProjectEmbed(arg0) {
         return obj;
       } else if (value.openConjureSharedProjectFrame(closure_133_3, closure_133_4, closure_133_2)) {
         c8 = 3;
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
       c8 = 3;
       const obj8 = { value, done: true };

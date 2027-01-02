@@ -117,7 +117,7 @@ function FrecentApp(app) {
   if (null == app.section) {
     return null;
   } else {
-    const appLauncherIconSource = app(13707).getAppLauncherIconSource(app.section.application);
+    const appLauncherIconSource = app(13714).getAppLauncherIconSource(app.section.application);
     let obj = {
       style: disabled ? tmp.appContainerDisabled : tmp.appContainer,
       disabled,
@@ -153,14 +153,14 @@ function FrecentApp(app) {
     }
     items = [tmp3];
     const obj3 = { submitting, style: tmp.submittingOverlay };
-    items[1] = closure_11(app(13719).SubmittingOverlay, obj3);
+    items[1] = closure_11(app(13726).SubmittingOverlay, obj3);
     obj.children = items;
     return closure_12(app(7032).PressableOpacity, obj, app.applicationId);
   }
 }
 get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, ScrollView: closure_6 } = get_ActivityIndicator);
-let FrecencySectionSelection = fn(13709).FrecencySectionSelection;
+let FrecencySectionSelection = fn(13716).FrecencySectionSelection;
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12 } = jsxProd);

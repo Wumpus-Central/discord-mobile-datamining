@@ -9,7 +9,7 @@ import SelfPresenceStore from "../../stores/SelfPresenceStore.tsx";
 import SlowmodeStore from "../../stores/SlowmodeStore.tsx";
 
 require = fn;
-const SlowmodeType = fn(10183).SlowmodeType;
+const SlowmodeType = fn(10184).SlowmodeType;
 const ActivityActionTypes = fn(1071).ActivityActionTypes;
 const ChannelFlags = fn(5256).ChannelFlags;
 const size = fn(2);
@@ -162,7 +162,7 @@ export function useCreateGameInvitePost(parentChannel) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {

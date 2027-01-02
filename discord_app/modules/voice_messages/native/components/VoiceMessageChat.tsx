@@ -58,24 +58,27 @@ function WaveformBar(value) {
   obj5.style = items4;
   return closure_13(module_1662.View, obj5);
 }
-function ScrollingWaveform(waveform) {
-  waveform = waveform.waveform;
-  c0 = undefined;
-  const tmp = closure_17();
-  [tmp3, c0] = noop.useState(0);
-  const obj = {
-    style: tmp.waveformContainer,
-    onLayout: noop.useCallback((nativeEvent) => {
-      _undefined(Math.round(nativeEvent.nativeEvent.layout.width / 6) + 2);
-    }, []),
-    children: null,
-  };
-  const substr = waveform.slice(-tmp3);
-  obj.children = substr.map((item) => {
-    [tmp, tmp2] = item;
-    return closure_1_13(WaveformBar, { value }, tmp2);
-  });
-  return closure_13(closure_5, obj);
+class ScrollingWaveform {
+  constructor(arg0) {
+    waveform = global.waveform;
+    closure_0 = undefined;
+    tmp = closure_17();
+    tmp2 = closure_3(closure_4.useState(0), 2);
+    [tmp3, closure_0] = tmp2;
+    obj = {
+      style: tmp.waveformContainer,
+      onLayout: closure_4.useCallback((nativeEvent) => {
+        _undefined(Math.round(nativeEvent.nativeEvent.layout.width / 6) + 2);
+      }, []),
+      children: null,
+    };
+    substr = waveform.slice(-tmp3);
+    obj.children = substr.map((item) => {
+      [tmp, tmp2] = item;
+      return closure_1_13(WaveformBar, { value }, tmp2);
+    });
+    return jsx(View, obj);
+  }
 }
 function VoiceMessageStoreWaveform() {
   useVoiceMessagesUIStore((waveformVersion) => waveformVersion.waveformVersion);
@@ -228,8 +231,8 @@ function DurationLabel(durationMillis) {
 }
 get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, ActivityIndicator } = get_ActivityIndicator);
-const useVoiceMessagesUIStore = fn(13658).useVoiceMessagesUIStore;
-const VoiceMessageConstants = fn(13659);
+const useVoiceMessagesUIStore = fn(11557).useVoiceMessagesUIStore;
+const VoiceMessageConstants = fn(11493);
 ({
   VOICE_RECORDING_MAX_DURATION_MILLIS: closure_8,
   VOICE_RECORDING_MAX_DURATION_OFFSET: closure_9,
@@ -513,3 +516,4 @@ export const WAVE_WIDTH = 2;
 export const WAVE_PADDING = 4;
 export const WAVE_MIN_HEIGHT = 2;
 export const WAVEFORM_SCALE_FACTOR = 1.25;
+export { ScrollingWaveform };

@@ -1505,11 +1505,7 @@ function createMessageContent(message) {
       applicationIconSource = author.getAvatarSource(undefined);
       tmp14Result78 = tmp14(tmp5[55]);
     }
-    parseMessageMarkupResult = {
-      content: "String",
-      hasSpoilerEmbeds: true,
-      hasBailedAst: "/assets/modules/main_tabs_v2/native/images",
-    };
+    parseMessageMarkupResult = { content: "format", hasSpoilerEmbeds: 30, hasBailedAst: "quests_3p_data_opted_out" };
     const tmp14Result72 = tmp14(tmp5[45]);
   }
   const obj4 = message(tmp5[39]);

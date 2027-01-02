@@ -539,7 +539,7 @@ let closure_14 = {
     obj5.style = items3;
     const obj6 = { left: nativeDefault.space.PX_6 };
     const items4 = [
-      closure_5(styles(9648).TrophyIcon, { size: "xxs", color: nativeDefault.colors.ICON_FEEDBACK_WARNING }),
+      closure_5(styles(9649).TrophyIcon, { size: "xxs", color: nativeDefault.colors.ICON_FEEDBACK_WARNING }),
       closure_5(styles(5926).Text, { variant: "footnote/semibold", color: "text-overlay-light", children: 128 }),
     ];
     obj5.children = items4;

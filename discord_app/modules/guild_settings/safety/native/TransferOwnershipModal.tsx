@@ -10,7 +10,7 @@ require = fn;
 function closeModal() {
   TransferOwnershipModalActionCreatorsDefault.close();
 }
-const TransferOwnershipConstants = fn(13215);
+const TransferOwnershipConstants = fn(13226);
 ({ TransferOwnershipModalScenes: hasOwnProperty, TransferOwnershipVerificationTypes: closure_6 } =
   TransferOwnershipConstants);
 const jsx = fn(21).jsx;
@@ -47,7 +47,7 @@ export default function TransferOwnershipModal(guild) {
         c2 = 0;
         c1 = 0;
         return (function* (arg0) {
-          yield toUser(9448).transferOwnership(id.id, id2.id, constants.EMAIL, id);
+          yield toUser(9449).transferOwnership(id.id, id2.id, constants.EMAIL, id);
           return value;
         })();
       });
@@ -62,10 +62,10 @@ export default function TransferOwnershipModal(guild) {
         return applyArgumentsResult;
       };
       obj.onSuccess = function onSuccess() {
-        toUser(13213).close();
-        const obj = toUser(13213);
-        toUser(9448).close();
-        const obj2 = toUser(9448);
+        toUser(13224).close();
+        const obj = toUser(13224);
+        toUser(9449).close();
+        const obj2 = toUser(9449);
         const result = closure_0(6116).showTransferOwnershipSuccess();
       };
       obj.onResend = closure_1_3(function* () {
@@ -79,7 +79,7 @@ export default function TransferOwnershipModal(guild) {
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         } else {
           try {
@@ -107,7 +107,7 @@ export default function TransferOwnershipModal(guild) {
               return obj;
             } else {
               c0 = 3;
-              return { value: "JSON", done: null };
+              return { value: "Icon", done: null };
             }
           } catch (tmp8) {
             c0 = tmp;

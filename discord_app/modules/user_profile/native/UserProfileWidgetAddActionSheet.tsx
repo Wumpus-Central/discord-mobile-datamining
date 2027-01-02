@@ -13,13 +13,13 @@ import SegmentedControlState from "../../../design/components/SegmentedControl/n
 import ConjureMobileExperiment from "../../conjure/experiments/ConjureMobileExperiment.tsx";
 import UserWidgetLimits from "../../../../discord_common/js/shared/shared-constants/UserWidgetLimits.tsx";
 import Tabs_Tabs from "../../../design/components/Tabs/native/Tabs.native.tsx";
-import ConjureCustomWidget from "../../conjure/custom_widget/ConjureCustomWidget.tsx";
 import SegmentedControlPages from "../../../design/components/SegmentedControl/native/SegmentedControlPages.native.tsx";
 import useConjureServerWidgetOffersDefault from "../../conjure/server_widgets/useConjureServerWidgetOffers.tsx";
 import useIsWidgetLimitReachedDefault from "../hooks/useIsWidgetLimitReached.tsx";
 import turnOnConjureServerWidgetDefault from "../../conjure/server_widgets/native/turnOnConjureServerWidget.tsx";
 import UserProfileWidgetOptionAddButtonDefault from "UserProfileWidgetOptionAddButton.tsx";
 import useAddProfileWidgetDefault from "../hooks/native/useAddProfileWidget.tsx";
+import ConjureCustomWidget from "../../conjure/custom_widget/ConjureCustomWidget.tsx";
 import UserProfileWidgetOptionConjureButtonDefault from "UserProfileWidgetOptionConjureButton.tsx";
 import useWidgetPickerCategoriesDefault from "../hooks/useWidgetPickerCategories.tsx";
 import _slicedToArray from "../../../../_runtime/metro/00032__.js";
@@ -110,7 +110,7 @@ function ServerWidgetOptionRow(widget) {
   }
   const obj2 = { icon: null, label: null, subLabel: null, onPress: null };
   const obj = widget(7841);
-  obj2.icon = closure_6(widget(7023).TableRow.Icon, { IconComponent: widget(12655).CirclePlusIcon });
+  obj2.icon = closure_6(widget(7023).TableRow.Icon, { IconComponent: widget(12666).CirclePlusIcon });
   obj2.label = str;
   const intl = tmp(1114).intl;
   obj2.subLabel = intl.formatToPlainString(_modDef4499.ZZywee, { applicationName: str });

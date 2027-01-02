@@ -396,7 +396,7 @@ export function readConjurePublishChannelRenames(arg0) {
       return { renames: null, blocked: null };
     }
   }
-  return { renames: "formatToPlainString", blocked: true };
+  return { renames: "Set", blocked: true };
 }
 export function clearInvalidConjurePublishChannelEdits(arg0) {
   _require = arg0;
@@ -593,8 +593,8 @@ export function useConjurePublishChannelEditState(id) {
   if (0 === Object.keys(tmp).length) {
     return { changed: false, blocked: false };
   } else {
-    let result = tmp2(19702).conjurePublishChangesPlacement(stateFromStores2, stateFromStores1, stateFromStores3);
-    const tmp2Result = tmp2(19702);
+    let result = tmp2(19714).conjurePublishChangesPlacement(stateFromStores2, stateFromStores1, stateFromStores3);
+    const tmp2Result = tmp2(19714);
     let views;
     if (stateFromStores1 != null) {
       views = stateFromStores1.views;

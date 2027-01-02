@@ -38,7 +38,7 @@ let closure_8 = async function _showAccountRemovalAlert(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "Icon", done: null };
     }
   } else {
     try {
@@ -184,7 +184,7 @@ let closure_9 = async function _handleDisableAccount() {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "Icon", done: null };
     }
   } else {
     try {
@@ -208,7 +208,7 @@ let closure_9 = async function _handleDisableAccount() {
           closure_129_0 = flag;
           c5 = 1;
           c6 = 1;
-          return { value: "formatToPlainString", done: true };
+          return { value: "Set", done: true };
         }
       } else {
         if (1 === tmp8) {

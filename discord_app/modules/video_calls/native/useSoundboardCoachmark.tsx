@@ -14,7 +14,7 @@ require = fn;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/video_calls/native/useSoundboardCoachmark.tsx");
 
-export default function useSoundboardCoachmark(arg0, selectedIndex) {
+export default function useSoundboardCoachmark(arg0, derivedValue) {
   _require = arg0;
   closure_129_0 = arg0;
   let enabled = require("SoundboardMobileNUXExperiment").useSoundboardMobileNUXConfig({
@@ -67,7 +67,7 @@ export default function useSoundboardCoachmark(arg0, selectedIndex) {
   const floatingCTAProps = require("VoicePanelFloatingCTAUtils").useFloatingCTAProps(stateFromStores4);
   const tmpResult6 = require("VoicePanelFloatingCTAUtils");
   if (enabled) {
-    enabled = tmpResult7.useDerivedStateFromSharedValue(selectedIndex, (hidden) => {
+    enabled = tmpResult7.useDerivedStateFromSharedValue(derivedValue, (hidden) => {
       hidden = hidden.hidden;
       let tmp = !hidden;
       if (!hidden) {

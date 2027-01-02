@@ -68,5 +68,5 @@ export default noop.memo(function CircleWithCutout(arg0) {
   size.children = items2;
   return React4(inlineStylesDefault, size);
 });
-export const getBadgeLeft = fn(10155).getBadgeLeft;
-export const getBadgeTop = fn(10155).getBadgeTop;
+export const getBadgeLeft = fn(10156).getBadgeLeft;
+export const getBadgeTop = fn(10156).getBadgeTop;

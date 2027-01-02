@@ -10,7 +10,7 @@ function isTranscriptNote(kind) {
   return tmp;
 }
 function endsOnAsk(proposal) {
-  return null != proposal.proposal || null != proposal.clarification || null != proposal.intake;
+  return null != proposal.proposal || null != proposal.clarification;
 }
 const result = size.fileFinishedImporting("modules/conjure/tips/conjureTipTurn.tsx");
 
@@ -84,16 +84,7 @@ export function hasRunningTurn(arr) {
   return tmp4;
 }
 export function hasBlockingAsk(newestSettledTurnResult) {
-  const intake = newestSettledTurnResult.intake;
-  let num;
-  if (intake != null) {
-    num = intake.questions.length;
-  }
-  if (num == null) {
-    num = 0;
-  }
   return (
-    num > 0 ||
     null != newestSettledTurnResult.clarification ||
     null != newestSettledTurnResult.appBuildRequest ||
     null != newestSettledTurnResult.restoreProposal ||
@@ -103,16 +94,7 @@ export function hasBlockingAsk(newestSettledTurnResult) {
   );
 }
 export function hasOpenAsk(newestSettledTurnResult) {
-  const intake = newestSettledTurnResult.intake;
-  let num;
-  if (intake != null) {
-    num = intake.questions.length;
-  }
-  if (num == null) {
-    num = 0;
-  }
   return (
-    num > 0 ||
     null != newestSettledTurnResult.clarification ||
     null != newestSettledTurnResult.appBuildRequest ||
     null != newestSettledTurnResult.restoreProposal ||

@@ -27,7 +27,7 @@ let closure_8 = async function _exchangeConsentCode() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -66,7 +66,7 @@ let closure_8 = async function _exchangeConsentCode() {
           closure_130_0 = value;
           if (closure_130_0.ok) {
             c4 = 3;
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           } else {
             const _Error = Error;
             const _HermesInternal = HermesInternal;
@@ -105,7 +105,7 @@ let closure_11 = async function _addConjureWidgetToProfile() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -216,7 +216,7 @@ let closure_13 = async function _addOwnConjureWidgetToProfile(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "Icon", done: null };
     }
   } else {
     try {
@@ -286,7 +286,7 @@ let closure_14 = async function _exchangeAndAdd(arg0) {
       const obj4 = { value, done: true };
       return obj4;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "Icon", done: null };
     }
   } else {
     try {
@@ -369,7 +369,7 @@ let closure_14 = async function _exchangeAndAdd(arg0) {
             } else {
               closure_133_12();
               c9 = 3;
-              return { value: "JSON", done: null };
+              return { value: "Icon", done: null };
             }
           }
         } else if (4 === tmp8) {
@@ -414,7 +414,7 @@ let closure_15 = async function _finishTurnOn(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "Icon", done: null };
     }
   } else {
     try {

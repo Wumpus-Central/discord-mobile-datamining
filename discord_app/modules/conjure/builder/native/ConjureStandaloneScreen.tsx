@@ -7,8 +7,8 @@ import ConjureActivity from "../../projects/ConjureActivity.tsx";
 import NavigatorHeader from "../../../../design/components/Navigator/native/NavigatorHeader.native.tsx";
 import ConjureActionCreators from "../../projects/ConjureActionCreators.tsx";
 import PressableNavigatorBackIcon from "../../../main_tabs_v2/native/shared_components/navigator/PressableNavigatorBackIcon.tsx";
-import ConjureChatSceneDefault from "ConjureChatScene.tsx";
 import conjureStandaloneScenes from "conjureStandaloneScenes.tsx";
+import ConjureChatSceneDefault from "ConjureChatScene.tsx";
 import ConjureHomeLandingDefault from "../../home/native/ConjureHomeLanding.tsx";
 import ConjureProjectListDefault from "../../projects/native/ConjureProjectList.tsx";
 import ConjureAddToServerSceneDefault from "../../publish/native/ConjureAddToServerScene.tsx";
@@ -48,7 +48,7 @@ function GlobalChatScene(projectId) {
     },
     items1,
   );
-  return closure_11(fallbackGuildId(19623), { guildId, projectId, entryPoint, onExit });
+  return closure_11(fallbackGuildId(19648), { guildId, projectId, entryPoint, onExit });
 }
 function RoutedProjectOpener(request) {
   request = request.request;

@@ -14,7 +14,7 @@ import ProfileFrameSamplePreviewDefault from "../profile_frames/native/previews/
 import NameplateCardPreviewDefault from "../nameplates/native/NameplateCardPreview.tsx";
 import CollectiblesShopCardV2 from "CollectiblesShopCardV2.tsx";
 import useDefaultVariantIndex from "../hooks/useDefaultVariantIndex.tsx";
-import _modDef9738 from "../../../../discord_assets/assets/orbs/orb_profile_badge_icon-2x.png.js";
+import _modDef9739 from "../../../../discord_assets/assets/orbs/orb_profile_badge_icon-2x.png.js";
 import _slicedToArray from "../../../../_runtime/metro/00032__.js";
 import noop from "../../../../_runtime/metro/00019__.js";
 
@@ -96,7 +96,7 @@ function ProductPreviewInner(arg0) {
     return closure_7(BundleSampleV2Default, obj2);
   } else if (product.skuId === EXTERNAL_PRODUCT_SKU_IDS.ORB_PROFILE_BADGE) {
     const obj3 = { source: null, style: null };
-    const obj4 = { uri: _modDef9738 };
+    const obj4 = { uri: _modDef9739 };
     obj3.source = obj4;
     obj3.style = tmp.externalProductImage;
     return closure_7(FastImageDefault, obj3);
@@ -105,10 +105,10 @@ function ProductPreviewInner(arg0) {
     if (ALL.has(product.skuId)) {
       let size = {
         skuId: product.skuId,
-        width: cardWidth(9739).FRACTIONAL_NITRO_COIN_SIZE.CARD,
-        height: cardWidth(9739).FRACTIONAL_NITRO_COIN_SIZE.CARD,
+        width: cardWidth(9740).FRACTIONAL_NITRO_COIN_SIZE.CARD,
+        height: cardWidth(9740).FRACTIONAL_NITRO_COIN_SIZE.CARD,
       };
-      return closure_7(cardWidth(9739).FractionalNitroCoinIllustration, size);
+      return closure_7(cardWidth(9740).FractionalNitroCoinIllustration, size);
     } else {
       const first = _slicedToArray(product.items, 1)[0];
       let type;
@@ -127,7 +127,7 @@ function ProductPreviewInner(arg0) {
         const obj8 = { style: tmp.profileFrameContainer, children: null };
         const obj9 = {
           profileFrame: first,
-          previewWidth: cardWidth(9732).COLLECTIBLES_SHOP_CARD_WIDTH - nativeDefault.space.PX_32,
+          previewWidth: cardWidth(9733).COLLECTIBLES_SHOP_CARD_WIDTH - nativeDefault.space.PX_32,
           previewHeight,
           profileBackgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW,
         };
@@ -173,7 +173,7 @@ get_ActivityIndicator = fn(17);
 const EXTERNAL_PRODUCT_SKU_IDS = fn(1073).EXTERNAL_PRODUCT_SKU_IDS;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const diff = fn(9732).COLLECTIBLES_SHOP_CARD_HEIGHT - 2 * nativeDefault.space.PX_16;
+const diff = fn(9733).COLLECTIBLES_SHOP_CARD_HEIGHT - 2 * nativeDefault.space.PX_16;
 const createStyles = fn(5398);
 let obj = {
   assetContainer: null,

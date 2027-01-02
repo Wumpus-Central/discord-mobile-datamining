@@ -53,7 +53,7 @@ function isLoadingAtTop(arg0, arg1) {
     return false;
   }
 }
-let closure_6 = fn(10141).updateShouldShowJumpToPresentButton;
+let closure_6 = fn(10142).updateShouldShowJumpToPresentButton;
 let closure_7 = fn(5311).getUserCommunicationDisabledVersion;
 const Changeset = fn(8590).Changeset;
 const Constants = fn(1071);
@@ -177,7 +177,7 @@ class MessagesRenderer {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -210,7 +210,7 @@ class MessagesRenderer {
                     const tmp26 = findMessageIndex(tmp11(tmp12[22]).castChannelIdAsMessageId(channel.id));
                     if (null == tmp26) {
                       previousMessages = 3;
-                      return { value: "JSON", done: null };
+                      return { value: "Icon", done: null };
                     } else {
                       const obj8 = { animated: !useReducedMotion };
                       tmp11(tmp12[17]).scrollTo(ref.current, tmp26, obj8);

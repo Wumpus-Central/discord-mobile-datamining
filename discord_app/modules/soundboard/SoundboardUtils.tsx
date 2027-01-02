@@ -139,7 +139,7 @@ let closure_21 = async function _maybePlayCustomJoinSound(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "Icon", done: null };
     }
   } else {
     try {
@@ -212,9 +212,9 @@ let closure_21 = async function _maybePlayCustomJoinSound(arg0) {
                 tmp26 = null;
                 if (!closure_130_20(closure_129_1)) {
                   (function playCustomJoinSound(sound, id) {
-                    closure_1_0(12518).playSoundLocally(id, sound);
-                    const obj = closure_1_0(12518);
-                    const result = closure_1_0(15059).sendVoiceChannelCustomCallSoundEffect(id, sound, false);
+                    closure_1_0(12529).playSoundLocally(id, sound);
+                    const obj = closure_1_0(12529);
+                    const result = closure_1_0(15063).sendVoiceChannelCustomCallSoundEffect(id, sound, false);
                   })(closure_129_4, closure_129_1.id);
                 }
               }
@@ -226,7 +226,7 @@ let closure_21 = async function _maybePlayCustomJoinSound(arg0) {
         }
       }
       c4 = 3;
-      return { value: "JSON", done: null };
+      return { value: "Icon", done: null };
     } catch (tmp40) {
       c4 = tmp;
       throw tmp40;

@@ -158,7 +158,7 @@ function AvatarDecorationSectionPreview(previewSkuId) {
   obj3.size = tmp10(1189).AvatarSizes.EDIT_AVATAR_DECORATION;
   const items1 = [
     closure_10(purchase(9092), obj3),
-    closure_10(purchase(15484), { user, guildId, pendingAvatarSrc, pendingAvatarDecoration: memo }),
+    closure_10(purchase(15488), { user, guildId, pendingAvatarSrc, pendingAvatarDecoration: memo }),
   ];
   obj.children = items1;
   return closure_11(View, obj);
@@ -185,7 +185,7 @@ const result = size.fileFinishedImporting("modules/user_profile/native/EditAvata
 export default function EditAvatarDecorationActionSheet(arg0) {
   ({ user, guildId, currentAvatarDecoration, isTryItOut, analyticsLocations } = arg0);
   let selectedAvatarDecoration;
-  const tmp4 = selectedAvatarDecoration(10669)({ analyticsLocations, isTryItOut, guildId });
+  const tmp4 = selectedAvatarDecoration(10670)({ analyticsLocations, isTryItOut, guildId });
   const setPendingAvatarDecoration = tmp4.setPendingAvatarDecoration;
   const tmp = closure_13();
   const pendingAvatarSrc = setPendingAvatarDecoration(9080).getPendingAvatarSrc({

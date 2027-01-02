@@ -7,8 +7,8 @@ import useThemeDefault from "../../../../hooks/useTheme.tsx";
 import LegacyBaseButton from "../../../../../_runtime/07190_LegacyBaseButton.js";
 import SettingBuilders from "../../../settings/native/renderer/SettingBuilders.tsx";
 import KrispLogo2 from "KrispLogo.tsx";
-import _modDef15075 from "../../../../../_runtime/metro/15075__.js";
-import _modDef15076 from "../../../../../_runtime/metro/15076__.js";
+import _modDef15079 from "../../../../../_runtime/metro/15079__.js";
+import _modDef15080 from "../../../../../_runtime/metro/15080__.js";
 import SettingLayoutDefault from "../../../settings/native/renderer/SettingLayout.tsx";
 import noop from "../../../../../_runtime/metro/00019__.js";
 import MediaEngineStore from "../../../../stores/MediaEngineStore.tsx";
@@ -19,9 +19,9 @@ function KrispLogo() {
   const tmp = closure_12();
   const tmp4 = useThemeDefault();
   if (obj.isThemeLight(tmp4)) {
-    let tmp2Result = _modDef15075;
+    let tmp2Result = _modDef15079;
   } else {
-    tmp2Result = _modDef15076;
+    tmp2Result = _modDef15080;
   }
   const obj2 = { style: tmp.krisp, children: null };
   const obj3 = { style: tmp.logo, source: tmp2Result, accessibilityLabel: null };

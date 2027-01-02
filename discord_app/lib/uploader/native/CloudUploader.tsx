@@ -39,7 +39,7 @@ prototype["uploadFiles"] = function uploadFiles(guildId) {
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -62,7 +62,7 @@ prototype["uploadFiles"] = function uploadFiles(guildId) {
             closure_130_5 = undefined;
             closure_130_6 = undefined;
             let uploadTarget;
-            closure_130_0 = files(11710).backgroundTaskIdentifierInvalid;
+            closure_130_0 = files(11721).backgroundTaskIdentifierInvalid;
             self.once(
               "start",
               tmp4(function* () {
@@ -76,7 +76,7 @@ prototype["uploadFiles"] = function uploadFiles(guildId) {
                     const obj2 = { value, done: true };
                     return obj2;
                   } else {
-                    return { value: "JSON", done: null };
+                    return { value: "Icon", done: null };
                   }
                 } else {
                   try {
@@ -97,7 +97,7 @@ prototype["uploadFiles"] = function uploadFiles(guildId) {
                         const obj5 = { count: length.length };
                         obj4.content = intl2.formatToPlainString(closure_2_0(1114).t.D0noUt, obj5);
                         c2 = 1;
-                        const obj7 = { value: files(11710).startBackgroundTask(obj4), done: false };
+                        const obj7 = { value: files(11721).startBackgroundTask(obj4), done: false };
                         return obj7;
                       }
                     } else if (arg0 === 1) {
@@ -110,11 +110,11 @@ prototype["uploadFiles"] = function uploadFiles(guildId) {
                     } else {
                       closure_128_0 = value;
                       if (tmp2._aborted) {
-                        files(11710).endBackgroundTask(closure_128_0);
-                        const obj = files(11710);
+                        files(11721).endBackgroundTask(closure_128_0);
+                        const obj = files(11721);
                       }
                       c2 = 3;
-                      return { value: "JSON", done: null };
+                      return { value: "Icon", done: null };
                     }
                   } catch (tmp13) {
                     c2 = tmp;
@@ -157,7 +157,7 @@ prototype["uploadFiles"] = function uploadFiles(guildId) {
             }
             self._file.attachmentsCount = arr.length;
             self._handleStart(undefined);
-            obj8 = _self(11715);
+            obj8 = _self(11726);
             closure_130_3 = obj8.shouldCheckUploadSizeOnlyAfterCompression();
             closure_130_4 = 0;
             files = self.files;
@@ -196,7 +196,7 @@ prototype["uploadFiles"] = function uploadFiles(guildId) {
           closure_131_0._file.totalPreCompressionSize = closure_130_4;
           closure_131_0._file.currentSize = closure_130_4;
           items = [closure_130_6];
-          const result = _self(10195).trackEclairUploadExposure(items);
+          const result = _self(10196).trackEclairUploadExposure(items);
           if (!closure_130_3) {
             uploadTarget = _self(6784).getUploadTarget(closure_130_5.item.target);
             if (closure_130_6 > uploadTarget.getMaxFileSize(closure_130_5.channelId)) {
@@ -228,7 +228,7 @@ prototype["uploadFiles"] = function uploadFiles(guildId) {
           if (_self === undefined) {
             const _HermesInternal2 = HermesInternal;
             logger.log("" + closure_131_0.id + " queued");
-            files(11717).enqueue(() => {
+            files(11728).enqueue(() => {
               closure_1_0.startUpload();
               return closure_1_0;
             });
@@ -241,10 +241,10 @@ prototype["uploadFiles"] = function uploadFiles(guildId) {
             closure_130_5 = tmp49;
             constants = 3;
             logger = 1;
-            const obj17 = { value: _self(11716).getPreCompressionFileSize(closure_130_5.item), done: false };
+            const obj17 = { value: _self(11727).getPreCompressionFileSize(closure_130_5.item), done: false };
             return obj17;
           }
-          const obj15 = _self(10195);
+          const obj15 = _self(10196);
         }
       } catch (tmp63) {
         if (tmp5 === c5) {
@@ -272,7 +272,7 @@ prototype["startUpload"] = function startUpload() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -369,7 +369,7 @@ prototype["startUpload"] = function startUpload() {
             } else {
               c3 = 0;
               c5 = 3;
-              return { value: "JSON", done: null };
+              return { value: "Icon", done: null };
             }
           }
           const _HermesInternal2 = HermesInternal;

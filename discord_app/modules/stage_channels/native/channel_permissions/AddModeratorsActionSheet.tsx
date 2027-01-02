@@ -119,7 +119,7 @@ export default function AddModeratorsActionSheet(channel) {
         pendingAdditions,
         setPendingAdditions: tmp2[1],
       };
-      obj5.children = jsx(tmp7(9445), {
+      obj5.children = jsx(tmp7(9446), {
         inActionSheet: true,
         channel,
         guild: stateFromStores,

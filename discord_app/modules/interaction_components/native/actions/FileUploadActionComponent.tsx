@@ -169,7 +169,7 @@ export default function FileUploadActionComponent(maxValues) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       while (true) {
@@ -205,7 +205,7 @@ export default function FileUploadActionComponent(maxValues) {
               }
             }
             c8 = 3;
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         } else if (1 === tmp5) {
           let v1 = 0;
@@ -313,7 +313,7 @@ export default function FileUploadActionComponent(maxValues) {
       extensions: allowedExtensions,
       uploadLimit: InteractionModal,
       onDismissKeyboard() {
-        return InteractionModal(11431).hideMediaKeyboardActionSheet();
+        return InteractionModal(11428).hideMediaKeyboardActionSheet();
       },
       onRestoreKeyboard: effectiveUploadLimit,
       onSelectFiles(arg0) {
@@ -367,9 +367,9 @@ export default function FileUploadActionComponent(maxValues) {
           obj.handleViewAllDialog(obj2);
         },
         onManageLimited() {
-          obj = InteractionModal(11430);
+          obj = InteractionModal(11427);
           const result = obj.handleLimitedPickerDialog({
-            onDismissKeyboard: InteractionModal(11431).hideMediaKeyboardActionSheet,
+            onDismissKeyboard: InteractionModal(11428).hideMediaKeyboardActionSheet,
             onRestoreKeyboard,
           });
         },

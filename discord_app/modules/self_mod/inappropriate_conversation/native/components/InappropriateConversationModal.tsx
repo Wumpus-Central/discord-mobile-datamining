@@ -117,7 +117,7 @@ function CrisisTextLineScreen(trackAnalyticsEvent) {
   trackAnalyticsEvent = trackAnalyticsEvent.trackAnalyticsEvent;
   const tmp = closure_17();
   const obj = { children: null };
-  items = [closure_14(trackAnalyticsEvent(18495).SafetyChatSpotIllustration, {}), ,];
+  items = [closure_14(trackAnalyticsEvent(18500).SafetyChatSpotIllustration, {}), ,];
   const obj2 = { style: tmp.warningText, children: null };
   const obj3 = {
     variant: "heading-xl/semibold",
@@ -159,7 +159,7 @@ function CrisisTextLineScreen(trackAnalyticsEvent) {
 const useState = fn(19).useState;
 get_ActivityIndicator = fn(17);
 ({ Linking: closure_6, ScrollView: metroImportDefault, View: closure_8 } = get_ActivityIndicator);
-const Constants = fn(12390);
+const Constants = fn(12401);
 ({
   CRISIS_TEXT_LINE_SMS_URI: closure_10,
   CRISIS_TEXT_LINE_URL: closure_11,

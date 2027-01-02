@@ -37,14 +37,14 @@ let closure_5 = async function _writeCaches() {
     c4 = 3;
     return { value, done: true };
   }
-  await "JSON";
+  await "Icon";
   closure_1 = tmp2;
   let flag = closure_0;
   if (closure_0 === undefined) {
     flag = false;
   }
   closure_129_0 = flag;
-  return "formatToPlainString";
+  return "Set";
 };
 const ChannelLoader = fn(5250).ChannelLoader;
 const size = fn(2);

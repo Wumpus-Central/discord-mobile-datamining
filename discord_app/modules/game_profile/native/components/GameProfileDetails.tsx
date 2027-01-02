@@ -32,12 +32,12 @@ const IGDB_ATTRIBUTION_LINK = fn(9184).IGDB_ATTRIBUTION_LINK;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
 let obj = {};
-obj[fn(9005).PlatformType.DESKTOP] = fn(9787).ScreenIcon;
+obj[fn(9005).PlatformType.DESKTOP] = fn(9788).ScreenIcon;
 obj.mobile = fn(7507).MobilePhoneIcon;
-obj[fn(9005).PlatformType.XBOX] = fn(9632).XboxNeutralIcon;
-obj[fn(9005).PlatformType.PLAYSTATION] = fn(9789).PlaystationNeutralIcon;
-obj[fn(9005).PlatformType.NINTENDO] = fn(9791).NintendoSwitchNeutralIcon;
-obj[fn(9005).PlatformType.ROBLOX] = fn(9622).RobloxNeutralIcon;
+obj[fn(9005).PlatformType.XBOX] = fn(9633).XboxNeutralIcon;
+obj[fn(9005).PlatformType.PLAYSTATION] = fn(9790).PlaystationNeutralIcon;
+obj[fn(9005).PlatformType.NINTENDO] = fn(9792).NintendoSwitchNeutralIcon;
+obj[fn(9005).PlatformType.ROBLOX] = fn(9623).RobloxNeutralIcon;
 const createStyles = fn(5398);
 let obj3 = {
   container: { gap: nativeDefault.space.PX_8 },
@@ -95,8 +95,8 @@ export default function GameProfileDetails(game) {
   const hideLinks = game.hideLinks;
   const tmp = closure_11();
   dependencyMap = tmp;
-  const gameProfileLinks = game(9793).useGameProfileLinks(game);
-  const tmp5 = trackAction(9794)(game);
+  const gameProfileLinks = game(9794).useGameProfileLinks(game);
+  const tmp5 = trackAction(9795)(game);
   const length = tmp5;
   items = [, , , , , ,];
   ({ linksContainer: arr[0], platformsContainer: arr[1] } = tmp);
@@ -162,7 +162,7 @@ export default function GameProfileDetails(game) {
             }
             if (length.length <= 0) {
               const mapped3 = gameProfileLinks.map((item) =>
-                trackAction(9795)(item, trackAction(575).colors.ICON_SUBTLE),
+                trackAction(9796)(item, trackAction(575).colors.ICON_SUBTLE),
               );
               const found = mapped3.filter((item) => null != item);
               let tmp75 = !hideLinks;
@@ -212,7 +212,7 @@ export default function GameProfileDetails(game) {
                   obj = {
                     size: "md",
                     color: trackAction(575).colors.ICON_SUBTLE,
-                    accessibilityLabel: game(9794).getGameProfilePlatformText(item),
+                    accessibilityLabel: game(9795).getGameProfilePlatformText(item),
                   };
                   return closure_1_8(closure_1_10[item], obj, item);
                 }),

@@ -5,7 +5,7 @@ import noop from "../../../../../_runtime/metro/00019__.js";
 
 require = fn;
 const StickerAnimationSettings = fn(5229).StickerAnimationSettings;
-const SettingBuilders = fn(12539);
+const SettingBuilders = fn(12550);
 const radio = SettingBuilders.createRadio({
   useTitle() {
     const intl = util.intl;

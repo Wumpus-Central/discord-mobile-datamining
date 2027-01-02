@@ -136,7 +136,7 @@ export default noop.memo(function FocusedControlsRevamped(disableGradient) {
     require("GlobalStatusIndicator").useGlobalStatusIndicatorHeightSharedValue(globalStatusIndicatorState);
   let obj2 = require("GlobalStatusIndicator");
   let reveal = noop.useContext(require("RevealProvider").RevealContext).reveal;
-  const tmp6 = analyticsLocations(12219)();
+  const tmp6 = analyticsLocations(12230)();
   const isScreenReaderEnabled = require("useIsScreenReaderEnabled").useIsScreenReaderEnabled();
   if (!reveal) {
     reveal = forceReveal;
@@ -202,7 +202,7 @@ export default noop.memo(function FocusedControlsRevamped(disableGradient) {
   const animatedStyle = require("../../../../../_runtime/metro/01662__.js").useAnimatedStyle(FocusedControlsTsx5);
   const tmpResult4 = require("../../../../../_runtime/metro/01662__.js");
   analyticsLocations = analyticsLocations(7835)(tmp5(7862).FOCUSED_VOICE_CONTROLS).analyticsLocations;
-  dependencyMap = tmp5(13717)();
+  dependencyMap = tmp5(13724)();
   if (containerStyle == null) {
     containerStyle = absoluteFill.absoluteFill;
   }
@@ -253,7 +253,7 @@ export default noop.memo(function FocusedControlsRevamped(disableGradient) {
         reveal,
         children,
       };
-      tmp27Result = closure_7(tmp5(14984), obj5);
+      tmp27Result = closure_7(tmp5(14988), obj5);
     }
   }
   items7[2] = tmp27Result;

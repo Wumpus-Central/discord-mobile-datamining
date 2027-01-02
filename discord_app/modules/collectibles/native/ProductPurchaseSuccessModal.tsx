@@ -437,7 +437,7 @@ export default function ProductPurchaseSuccessModal(stageCollectibleChangeForEdi
     const obj8 = { style: tmp6.headerLeading, children: null };
     if (showOrbBalancePill) {
       const obj9 = { initialRenderedBalance: prop, balance: tmp2Result22.useFetchVirtualCurrencyBalance().balance };
-      showOrbBalancePill = tmp40(tmp2(10648).BalanceWidgetPill, obj9);
+      showOrbBalancePill = tmp40(tmp2(10649).BalanceWidgetPill, obj9);
     }
     obj8.children = showOrbBalancePill;
     const items11 = [tmp40(closure_7, obj8)];
@@ -495,12 +495,12 @@ export default function ProductPurchaseSuccessModal(stageCollectibleChangeForEdi
       tmp39Result2 = tmp39(tmp4(9071), obj16);
     } else if (tmp2(2121).CollectiblesItemType.PROFILE_FRAME === type) {
       const obj17 = { user: currentUser, profileFrame: product.items[0] };
-      tmp39Result2 = tmp39(tmp4(10667), obj17);
+      tmp39Result2 = tmp39(tmp4(10668), obj17);
     } else {
       tmp39Result2 = null;
       if (tmp2(2121).CollectiblesItemType.NAMEPLATE === type) {
         const obj18 = { user: currentUser, nameplate: product.items[0], animate: true };
-        tmp39Result2 = tmp39(tmp2(10668).NameplatePreview, obj18);
+        tmp39Result2 = tmp39(tmp2(10669).NameplatePreview, obj18);
       }
     }
     obj12.children = tmp39Result2;

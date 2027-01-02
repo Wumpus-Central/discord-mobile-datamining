@@ -8,7 +8,7 @@ const View = fn(17).View;
 const jsx = fn(21).jsx;
 const createStyles = fn(5398);
 let closure_4 = createStyles.createStyles({
-  placeholder: { position: "absolute", left: 0, right: 0, height: fn(12297).QUEST_DOCK_COLLAPSED_HEIGHT, opacity: 0 },
+  placeholder: { position: "absolute", left: 0, right: 0, height: fn(12308).QUEST_DOCK_COLLAPSED_HEIGHT, opacity: 0 },
 });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/quests/native/QuestDock/NoFillQuestDock.tsx");
@@ -21,11 +21,11 @@ export default function NoFillQuestDock(noFillDecision) {
   youBarTotalHeight = require("useYouBarTotalHeight").useYouBarTotalHeight();
   if (null == noFillDecision.adContentId) {
     const obj2 = {
-      ref: "JSON",
+      ref: "Icon",
       accessibilityElementsHidden: "no-hide-descendants",
       importantForAccessibility: "none",
       pointerEvents: null,
-      style: "MASTERPASS_BROWSER_NOT_SUPPORTED",
+      style: "INVALID_USE_OF_INTERNAL_FUNCTION",
     };
     items = [tmp.placeholder];
     const obj3 = { bottom: youBarTotalHeight - 1 };
@@ -33,11 +33,11 @@ export default function NoFillQuestDock(noFillDecision) {
     obj2.style = items;
     let tmp7 = (
       <View
-        ref="JSON"
+        ref="Icon"
         accessibilityElementsHidden="no-hide-descendants"
         importantForAccessibility="none"
         pointerEvents={null}
-        style="MASTERPASS_BROWSER_NOT_SUPPORTED"
+        style="INVALID_USE_OF_INTERNAL_FUNCTION"
       />
     );
   } else {

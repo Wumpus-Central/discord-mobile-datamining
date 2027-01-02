@@ -206,6 +206,6 @@ export default function _default(rowGenerator) {
   }
   const tmp3 = onLayout(messageSizeCacheRef.useState(0), 2);
 }
-export const DCDMessageView = fn(10261).default;
-export const DCDSystemMessageView = fn(10262).default;
-export const DCDAutoModerationSystemMessageView = fn(10260).default;
+export const DCDMessageView = fn(10262).default;
+export const DCDSystemMessageView = fn(10263).default;
+export const DCDAutoModerationSystemMessageView = fn(10261).default;

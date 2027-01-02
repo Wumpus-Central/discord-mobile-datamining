@@ -78,7 +78,7 @@ export default function UserSettingsStartupTimings() {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -96,7 +96,7 @@ export default function UserSettingsStartupTimings() {
               closure_128_1 = undefined;
               dependencyMap = 1;
               c3 = 1;
-              const obj5 = { value: tmp5(10029).getAppFirstVisibleTimestamp(), done: false };
+              const obj5 = { value: tmp5(10030).getAppFirstVisibleTimestamp(), done: false };
               return obj5;
             }
           } else if (arg0 === 1) {
@@ -108,11 +108,11 @@ export default function UserSettingsStartupTimings() {
             return obj6;
           } else {
             closure_128_0 = value;
-            closure_128_1 = tmp5(11680)(closure_128_0);
+            closure_128_1 = tmp5(11691)(closure_128_0);
             const obj7 = { message: closure_128_1 };
             tmp2(9210).showShareActionSheet(obj7, "Startup Timing");
             c3 = 3;
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         } catch (tmp17) {
           c3 = tmp;

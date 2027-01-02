@@ -27,10 +27,10 @@ export default noop.memo(function DMChannel(navigationReplace) {
     flag = false;
   }
   const tmp = closure_6();
-  const tmp4 = flag(20049)();
-  const baseChannelUnreadBadgeState = channel(19263).useBaseChannelUnreadBadgeState(channel, muted);
+  const tmp4 = flag(20062)();
+  const baseChannelUnreadBadgeState = channel(19288).useBaseChannelUnreadBadgeState(channel, muted);
   ({ unread, mentionCount } = baseChannelUnreadBadgeState);
-  const tmp7 = flag(18063)(channel, { unread });
+  const tmp7 = flag(18068)(channel, { unread });
   let extractTimestampResult;
   if (null != tmp7) {
     extractTimestampResult = tmp2(11).extractTimestamp(tmp7.id);
@@ -43,7 +43,7 @@ export default noop.memo(function DMChannel(navigationReplace) {
       str = "text-default";
     }
   }
-  const obj = channel(19263);
+  const obj = channel(19288);
   const fontScale = channel(5947).useFontScale();
   const tmp5Result = channel(5947);
   const obj2 = { style: null, underlayColor: tmp.pressableUnderlayColor.backgroundColor };
@@ -72,12 +72,12 @@ export default noop.memo(function DMChannel(navigationReplace) {
     channelName: null,
     fontScale: null,
   };
-  const tmp2Result3 = flag(20451);
-  obj4.unreadBadge = jsx(flag(20452), { unread, resolvedUnreadSetting: UnreadSetting.ALL_MESSAGES, muted });
+  const tmp2Result3 = flag(20464);
+  obj4.unreadBadge = jsx(flag(20465), { unread, resolvedUnreadSetting: UnreadSetting.ALL_MESSAGES, muted });
   let tmp11Result = null != tmp7;
   if (tmp11Result) {
     const obj6 = { channel, message: tmp7, color: str, muted, layout: channel(9308).ChannelListLayoutTypes.COMPACT };
-    tmp11Result = jsx(channel(11625).ChannelRowPreview, {
+    tmp11Result = jsx(channel(11636).ChannelRowPreview, {
       channel,
       message: tmp7,
       color: str,
@@ -89,7 +89,7 @@ export default noop.memo(function DMChannel(navigationReplace) {
   obj4.latestMessageTimestamp = extractTimestampResult;
   obj4.channelName = flag(6023)(channel);
   obj4.fontScale = fontScale;
-  obj2.children = flag(20048)(obj4);
+  obj2.children = flag(20061)(obj4);
   return tmp2Result3(
     jsx(channel(7032).PressableHighlight, { style: null, underlayColor: tmp.pressableUnderlayColor.backgroundColor }),
   );

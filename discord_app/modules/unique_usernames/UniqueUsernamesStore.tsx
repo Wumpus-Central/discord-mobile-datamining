@@ -4,14 +4,14 @@ import DispatcherDefault from "../../Dispatcher.tsx";
 import DurationsDefault from "../../utils/Durations.tsx";
 import privDefault from "../../../_runtime/01460_priv.js";
 
-let closure_2 = { taken: null, error: "JSON", rateLimited: null };
+let closure_2 = { taken: null, error: "Icon", rateLimited: null };
 let obj = {
   validations: new privDefault({ max: 100, maxAge: 60000 }),
   currentUsernameInvalid: false,
   retryAfterTime: null,
   suggestions: {
-    migration: { suggestion: { username: "diversity" }, fetched: false, usernameSuggestionLoading: false },
-    registration: { suggestion: { username: "diversity" }, source: "formatToPlainString", fetched: null },
+    migration: { suggestion: { username: "DARK" }, fetched: false, usernameSuggestionLoading: false },
+    registration: { suggestion: { username: "DARK" }, source: "Set", fetched: null },
   },
 };
 const Store = initializeDefault.Store;
@@ -85,16 +85,8 @@ const uniqueUsernamesStore = new UniqueUsernamesStore(DispatcherDefault, {
     }
   },
   UNIQUE_USERNAME_SUGGESTIONS_RESET: function handleUniqueUsernameSuggestionsReset() {
-    obj.suggestions.migration = {
-      suggestion: { username: "diversity" },
-      fetched: false,
-      usernameSuggestionLoading: false,
-    };
-    obj.suggestions.registration = {
-      suggestion: { username: "diversity" },
-      source: "formatToPlainString",
-      fetched: null,
-    };
+    obj.suggestions.migration = { suggestion: { username: "DARK" }, fetched: false, usernameSuggestionLoading: false };
+    obj.suggestions.registration = { suggestion: { username: "DARK" }, source: "Set", fetched: null };
   },
   UNIQUE_USERNAME_SUGGESTIONS_SUCCESS: function handleUniqueUsernameSuggestionsSuccess(suggestion) {
     suggestion = suggestion.suggestion;

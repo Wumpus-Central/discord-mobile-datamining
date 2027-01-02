@@ -32,10 +32,10 @@ function WishlistContent(userId) {
     let obj2 = { containerWidth: width, sidePadding: 0 };
     tmp5 = obj2;
   }
-  const tmp4 = editingDisabled(16403);
-  ({ cardWidth: c4, rowWidth } = editingDisabled(16403)(tmp5));
+  const tmp4 = editingDisabled(16407);
+  ({ cardWidth: c4, rowWidth } = editingDisabled(16407)(tmp5));
   let WishlistEmptyState = _require;
-  const tmp4Result = editingDisabled(16403)(tmp5);
+  const tmp4Result = editingDisabled(16407)(tmp5);
   items = [wishlist];
   let items1 = [userId];
   stateFromStores = require("initialize").useStateFromStores(
@@ -106,7 +106,7 @@ function WishlistContent(userId) {
       const result = UserProfileAnalyticsUtils.trackUserProfileWishlistAction(obj2);
       const obj4 = { wishlistId: stateFromStores, analyticsLocations, isUserProfileEditingRefresh: true };
       ActionSheetActionCreatorsDefault.openLazy(
-        asyncRequireImpl(16582, dependencyMap.paths),
+        asyncRequireImpl(16587, dependencyMap.paths),
         "EditWishlistActionSheet",
         obj4,
       );
@@ -123,7 +123,7 @@ function WishlistContent(userId) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -220,7 +220,7 @@ function WishlistContent(userId) {
       accessibilityLabel: null,
     };
     const obj11 = { size: "sm", color: tmp2(575).colors.CONTROL_SECONDARY_TEXT_DEFAULT };
-    obj10.icon = closure_12(WishlistEmptyState(13814).ArrowsUpDownIcon, obj11);
+    obj10.icon = closure_12(WishlistEmptyState(13821).ArrowsUpDownIcon, obj11);
     obj10.onPress = callback1;
     obj10.disabled = editingDisabled;
     const intl3 = WishlistEmptyState(1114).intl;
@@ -241,7 +241,7 @@ function WishlistContent(userId) {
     }
   }
   if (0 === memo.length) {
-    WishlistEmptyState = WishlistEmptyState(16574).WishlistEmptyState;
+    WishlistEmptyState = WishlistEmptyState(16579).WishlistEmptyState;
     obj = {};
     closure_12(WishlistEmptyState, obj);
   } else {

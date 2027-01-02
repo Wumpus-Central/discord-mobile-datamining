@@ -22,7 +22,7 @@ let closure_8 = async function _showReportModal(arg0, arg1, arg2) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -54,7 +54,7 @@ let closure_8 = async function _showReportModal(arg0, arg1, arg2) {
             closure_131_7 = undefined;
             c6 = 1;
             c7 = 1;
-            return { value: "formatToPlainString", done: true };
+            return { value: "Set", done: true };
           }
         } else {
           if (1 === tmp7) {

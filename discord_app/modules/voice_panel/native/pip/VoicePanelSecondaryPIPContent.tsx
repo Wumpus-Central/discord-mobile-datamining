@@ -10,9 +10,9 @@ const require = globalThis.__r;
 
 const _modDef1662 = tmp(1662);
 const isVoiceEmbeddedActivityDefault = tmp(11257);
-const FrameRenderTargetDefault = tmp(13068);
-const EmbeddedActivityViewDefault = tmp(14916);
-const getActivityContainerPIPStylesSpecDefault = tmp(20501);
+const FrameRenderTargetDefault = tmp(13079);
+const EmbeddedActivityViewDefault = tmp(14920);
+const getActivityContainerPIPStylesSpecDefault = tmp(20514);
 const require = fn;
 const ActivityPanelModes = fn(5582).ActivityPanelModes;
 const FramesConstants = fn(5580);

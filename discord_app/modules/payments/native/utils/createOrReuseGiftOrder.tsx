@@ -12,7 +12,7 @@ const size = fn(2);
 let result = size.fileFinishedImporting("modules/payments/native/utils/createOrReuseGiftOrder.tsx");
 
 export function useCreateOrReuseGiftOrder(GiftPurchaseButton) {
-  mobileStoreFront = mobileStoreFront(10331).useMobileStoreFront();
+  mobileStoreFront = mobileStoreFront(10332).useMobileStoreFront();
   closure_0 = asyncGeneratorStep(async (_location) => {
     if (c6 === 2) {
       c6 = 3;
@@ -24,7 +24,7 @@ export function useCreateOrReuseGiftOrder(GiftPurchaseButton) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -51,7 +51,7 @@ export function useCreateOrReuseGiftOrder(GiftPurchaseButton) {
             closure_129_7 = undefined;
             c5 = 1;
             c6 = 1;
-            return { value: "formatToPlainString", done: true };
+            return { value: "Set", done: true };
           }
         } else if (1 === tmp7) {
           if (_location === 1) {

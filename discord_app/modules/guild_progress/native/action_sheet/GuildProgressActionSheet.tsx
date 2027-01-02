@@ -41,7 +41,7 @@ class GuildProgressHeader {
   }
 }
 const View = fn(17).View;
-const GuildProgressConstants = fn(14103);
+const GuildProgressConstants = fn(14110);
 ({ AnalyticsSetupTypes: closure_8, AnalyticsActions: closure_9 } = GuildProgressConstants);
 const Constants = fn(1071);
 ({
@@ -79,7 +79,7 @@ export default function GuildProgressActionSheet(guild) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -94,10 +94,10 @@ export default function GuildProgressActionSheet(guild) {
             return obj3;
           } else {
             let base64;
-            tmp5(9448).init(View);
-            const obj6 = tmp5(9448);
-            tmp2(14109).hideActionSheet(id.id);
-            const obj7 = tmp2(14109);
+            tmp5(9449).init(View);
+            const obj6 = tmp5(9449);
+            tmp2(14116).hideActionSheet(id.id);
+            const obj7 = tmp2(14116);
             const obj4 = { size };
             dependencyMap = 1;
             c3 = 1;
@@ -114,11 +114,11 @@ export default function GuildProgressActionSheet(guild) {
         } else {
           base64 = value.base64;
           if (null != base64) {
-            tmp5(9448).updateIcon(closure_129_5, base64);
-            const obj = tmp5(9448);
+            tmp5(9449).updateIcon(closure_129_5, base64);
+            const obj = tmp5(9449);
           }
           c3 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } catch (tmp16) {
         c3 = tmp;

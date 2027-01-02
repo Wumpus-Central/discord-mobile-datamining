@@ -4,7 +4,7 @@ import asyncGeneratorStep from "../../_runtime/00005_asyncGeneratorStep.js";
 import ChannelPinsStore from "../stores/ChannelPinsStore.tsx";
 
 const require = fn;
-const FetchState = fn(12794).FetchState;
+const FetchState = fn(12805).FetchState;
 const Constants = fn(1071);
 ({ AbortCodes: closure_6, Endpoints: metroImportDefault, MAX_PINS_PER_CHANNEL: closure_8 } = Constants);
 let obj = {
@@ -22,7 +22,7 @@ let obj = {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -121,7 +121,7 @@ let obj = {
               const obj4 = channelName(5833);
             });
             c3 = 3;
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         } catch (tmp10) {
           c3 = tmp;
@@ -142,7 +142,7 @@ let obj = {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -192,7 +192,7 @@ let obj = {
               return closure_1(5833).show(obj2);
             });
             c3 = 3;
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         } catch (tmp8) {
           c3 = tmp;

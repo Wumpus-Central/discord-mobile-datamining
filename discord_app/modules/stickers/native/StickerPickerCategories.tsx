@@ -10,7 +10,7 @@ import GuildStore from "../../../stores/GuildStore.tsx";
 
 require = fn;
 const View = fn(17).View;
-let useStickerPickerStore = fn(11859).useStickerPickerStore;
+let useStickerPickerStore = fn(11870).useStickerPickerStore;
 const Constants = fn(1071);
 ({
   AnalyticEvents: closure_8,
@@ -272,7 +272,7 @@ export default function _default(categories) {
   );
   let obj = { portalHostName: "expression-footer", style: categories.style, children: null };
   const tmp17 = categoryIndex;
-  const tmp19 = categoryIndex(11824)();
+  const tmp19 = categoryIndex(11835)();
   const items9 = [
     closure_14(categoryIndex(7592), {
       estimatedListSize: "windowSize",
@@ -300,12 +300,12 @@ export default function _default(categories) {
     const items10 = [,];
     ({ item: arr11[0], fadedItem: arr11[1] } = tmp);
     obj4.style = items10;
-    const obj5 = { style: tmp.guildIcon, source: tmp17(11890) };
+    const obj5 = { style: tmp.guildIcon, source: tmp17(11901) };
     obj4.children = closure_14(categories(1189).Icon, obj5);
     obj3.children = closure_14(closure_5, obj4);
     tmp22Result = closure_14(categories(7032).PressableOpacity, obj3);
   }
   items9[1] = tmp22Result;
   obj.children = items9;
-  return closure_15(categoryIndex(11825), obj);
+  return closure_15(categoryIndex(11836), obj);
 }

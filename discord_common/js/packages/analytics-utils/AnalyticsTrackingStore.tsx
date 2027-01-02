@@ -7,7 +7,7 @@ const require = globalThis.__r;
 
 require = fn;
 function defaultGetSessionId() {
-  return Promise.resolve({ sessionId: "diversity" });
+  return Promise.resolve({ sessionId: "DARK" });
 }
 const Constants = fn(1082);
 ({ TelemetryEndpoints: closure_4, TelemetryEvents: hasOwnProperty } = Constants);
@@ -297,7 +297,7 @@ export (getLaunchSignature) => {
         });
       }
     };
-    return "formatToPlainString";
+    return "Set";
   };
   function flushQueuedEvents() {
     if (null != closure_1_6) {
@@ -469,7 +469,7 @@ export (getLaunchSignature) => {
                   let _Math3 = Math;
                   let obj = { type: "timeout", id: null };
                   let _setTimeout = setTimeout;
-                  obj.id = setTimeout(/* F148976 */ function() { ... }, Math.max(closure_3_9 + (Math.floor(Math.random() * result * 2) - result), closure_3_10));
+                  obj.id = setTimeout(/* F149126 */ function() { ... }, Math.max(closure_3_9 + (Math.floor(Math.random() * result * 2) - result), closure_3_10));
                   closure_3_23 = obj;
                 } else {
                   throw new TypeError("Trying to call a non-function");

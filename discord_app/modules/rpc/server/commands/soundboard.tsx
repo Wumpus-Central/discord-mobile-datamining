@@ -53,7 +53,7 @@ obj4.handler = function handler(args) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -73,7 +73,7 @@ obj4.handler = function handler(args) {
             closure_128_3 = undefined;
             dependencyMap = 1;
             c3 = 1;
-            const obj5 = { value: tmp2(12518).maybeFetchSoundboardSounds(), done: false };
+            const obj5 = { value: tmp2(12529).maybeFetchSoundboardSounds(), done: false };
             return obj5;
           }
         } else if (arg0 === 1) {
@@ -86,14 +86,14 @@ obj4.handler = function handler(args) {
         } else {
           currentUser2 = currentUser.getCurrentUser();
           sound2 = sound.getSound(closure_129_0, closure_129_1);
-          closure_128_2 = tmp5(15063)();
+          closure_128_2 = tmp5(15067)();
           let result = null != sound2;
           if (result) {
             result = null != currentUser2;
           }
           if (result) {
-            result = tmp2(15058).canUseSoundboardSound(currentUser2, sound2, closure_128_2);
-            const obj = tmp2(15058);
+            result = tmp2(15062).canUseSoundboardSound(currentUser2, sound2, closure_128_2);
+            const obj = tmp2(15062);
           }
           closure_128_3 = result;
           if (null == closure_128_2) {
@@ -101,14 +101,14 @@ obj4.handler = function handler(args) {
             const tmp52 = new tmp5(7965)(obj8, "Invalid Channel.");
             throw tmp52;
           } else if (closure_128_3) {
-            if (tmp5(15065)(closure_128_2)) {
+            if (tmp5(15069)(closure_128_2)) {
               if (null != sound2) {
                 items = [tmp5(7862).RPC];
-                tmp2(15058).playSound(sound2, closure_128_2.id, items);
-                const obj4 = tmp2(15058);
+                tmp2(15062).playSound(sound2, closure_128_2.id, items);
+                const obj4 = tmp2(15062);
               }
               c3 = 3;
-              return { value: "JSON", done: null };
+              return { value: "Icon", done: null };
             } else {
               const obj9 = { errorCode: constants.INVALID_PERMISSIONS };
               const tmp32 = new tmp5(7965)(obj9, "Invalid Permissions.");

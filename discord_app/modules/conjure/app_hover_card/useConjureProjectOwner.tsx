@@ -32,7 +32,7 @@ export default function useConjureProjectOwner(owner_user_id, arg1) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -69,7 +69,7 @@ export default function useConjureProjectOwner(owner_user_id, arg1) {
               tmp5(closure_129_0);
             }
             c4 = 3;
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         } catch (tmp20) {
           c4 = tmp;
@@ -134,7 +134,7 @@ export default function useConjureProjectOwner(owner_user_id, arg1) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -171,7 +171,7 @@ export default function useConjureProjectOwner(owner_user_id, arg1) {
               tmp5(closure_129_0);
             }
             c4 = 3;
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         } catch (tmp20) {
           c4 = tmp;

@@ -381,5 +381,5 @@ export default noop.memo(function Avatar(isMobileOnline) {
     tmp10(cutout, obj14);
   }
 });
-export const AvatarSizes = fn(11533).AvatarSizes;
+export const AvatarSizes = fn(11539).AvatarSizes;
 export { getStatusSize };

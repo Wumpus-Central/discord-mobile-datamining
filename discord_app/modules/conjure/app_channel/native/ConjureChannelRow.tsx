@@ -47,20 +47,20 @@ export default function ConjureChannelRow(arg0) {
   }, items);
   ({ hasUnread, badgeCount } = useConjureGuildUnreadSummaryDefault(id));
   const tmp5 = useConjureGuildUnreadSummaryDefault(id);
-  const conjureServerOtherActiveUsers = id(19070).useConjureServerOtherActiveUsers(id);
+  const conjureServerOtherActiveUsers = id(19075).useConjureServerOtherActiveUsers(id);
   if (true === selected) {
-    let SELECTED = tmp6(13988).ChannelModes.SELECTED;
+    let SELECTED = tmp6(13995).ChannelModes.SELECTED;
   } else {
-    const ChannelModes = tmp6(13988).ChannelModes;
+    const ChannelModes = tmp6(13995).ChannelModes;
     SELECTED = hasUnread ? ChannelModes.UNREAD_IMPORTANT : ChannelModes.DEFAULT;
   }
   const intl = tmp6(1114).intl;
-  const obj = id(19070);
-  const result = id(19071).isConjureStaffOnlyServer(guild);
+  const obj = id(19075);
+  const result = id(19076).isConjureStaffOnlyServer(guild);
   const tmp3Result = _modDef4499;
   const stringResult = intl.string(result ? tmp3Result["4orqSc"] : tmp3Result.uk6jhJ);
-  const tmp6Result = id(19071);
-  const result1 = id(11527).formatConjureActiveUsersAriaLabel(conjureServerOtherActiveUsers);
+  const tmp6Result = id(19076);
+  const result1 = id(11533).formatConjureActiveUsersAriaLabel(conjureServerOtherActiveUsers);
   let combined = stringResult;
   if (null != result1) {
     const _HermesInternal = HermesInternal;
@@ -79,14 +79,14 @@ export default function ConjureChannelRow(arg0) {
     icon: null,
     channelInfo: null,
   };
-  const tmp6Result2 = id(11527);
-  obj2.name = closure_7(id(13988).BaseChannelName, { name: stringResult, mode: SELECTED });
+  const tmp6Result2 = id(11533);
+  obj2.name = closure_7(id(13995).BaseChannelName, { name: stringResult, mode: SELECTED });
   const tmp3Result2 = BaseChannelItemDefault;
-  obj2.icon = closure_7(id(13988).BaseChannelIcon, { mode: SELECTED, IconComponent: id(11172).MagicWandIcon });
+  obj2.icon = closure_7(id(13995).BaseChannelIcon, { mode: SELECTED, IconComponent: id(11172).MagicWandIcon });
   if (conjureServerOtherActiveUsers.length > 0) {
     const obj4 = { style: tmp.trailing, children: null };
     const obj5 = { users: conjureServerOtherActiveUsers, guildId: id, size: "sm", maxAvatars: 3, accessible: false };
-    const items1 = [closure_7(tmp6(19073).ConjureBouncingAvatarPile, obj5)];
+    const items1 = [closure_7(tmp6(19078).ConjureBouncingAvatarPile, obj5)];
     let tmp13Result = null;
     if (badgeCount > 0) {
       const obj6 = { value: badgeCount };

@@ -124,7 +124,7 @@ export default function EditGuildEventWhere(guild) {
               const error1 = new Error(intl2.string(guild(1114).t.q91szp));
               throw error1;
             }
-            obj = guild(9357);
+            obj = guild(9358);
           }
           if (null == tmp) {
             if (entityType !== constants.EXTERNAL) {

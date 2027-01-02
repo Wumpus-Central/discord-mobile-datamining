@@ -7,10 +7,10 @@ import HapticUtils from "../../haptics/HapticUtils.native.tsx";
 import IconButton from "../../../design/components/Button/native/IconButton.native.tsx";
 import CallTransferDockedCall from "CallTransferDockedCall.tsx";
 import useDockBoxShadowDefault from "../../voice_panel/native/dock/useDockBoxShadow.tsx";
-import _modDef19378 from "../../../../_runtime/metro/19378__.js";
+import _modDef19403 from "../../../../_runtime/metro/19403__.js";
 import CallTransferDevices from "../CallTransferDevices.tsx";
 import useGuardedVoiceJoinDefault from "../../voice_panel/native/hooks/useGuardedVoiceJoin.tsx";
-import _modDef19391 from "../../../../_runtime/metro/19391__.js";
+import _modDef19416 from "../../../../_runtime/metro/19416__.js";
 import _slicedToArray from "../../../../_runtime/metro/00032__.js";
 import noop from "../../../../_runtime/metro/00019__.js";
 import VoicePanelStore from "../../voice_panel/VoicePanelStore.tsx";
@@ -115,10 +115,10 @@ function useCallTransferStatus(channelId) {
 const View = fn(17).View;
 const jsx = fn(21).jsx;
 let obj = {
-  browser: fn(19371).ExperimentalBrowserTransferIcon,
-  computer: fn(19373).ExperimentalScreenTransferIcon,
-  laptop: fn(19375).ExperimentalLaptopTransferIcon,
-  phone: fn(19377).ExperimentalMobilePhoneTransferIcon,
+  browser: fn(19396).ExperimentalBrowserTransferIcon,
+  computer: fn(19398).ExperimentalScreenTransferIcon,
+  laptop: fn(19400).ExperimentalLaptopTransferIcon,
+  phone: fn(19402).ExperimentalMobilePhoneTransferIcon,
 };
 const createStyles = fn(5398);
 let obj3 = { button: { borderRadius: nativeDefault.modules.button.BORDER_RADIUS } };
@@ -237,7 +237,7 @@ export function CallTransferButton(arg0) {
   const obj3 = {
     variant: "active",
     size: "sm",
-    icon: _modDef19378,
+    icon: _modDef19403,
     accessibilityLabel: null,
     accessibilityHint: null,
     onPress: null,
@@ -255,7 +255,7 @@ export function CallTransferButton(arg0) {
   obj2.children = jsx(require("IconButton").IconButton, {
     variant: "active",
     size: "sm",
-    icon: _modDef19378,
+    icon: _modDef19403,
     accessibilityLabel: null,
     accessibilityHint: null,
     onPress: null,
@@ -278,7 +278,7 @@ export function CallTransferRemoteControlsButton(arg0) {
     const obj4 = {
       variant: "secondary",
       size: "sm",
-      icon: _modDef19391,
+      icon: _modDef19416,
       accessibilityLabel: null,
       accessibilityHint: null,
       onPress: null,
@@ -292,7 +292,7 @@ export function CallTransferRemoteControlsButton(arg0) {
     obj2.children = jsx(IconButton.IconButton, {
       variant: "secondary",
       size: "sm",
-      icon: _modDef19391,
+      icon: _modDef19416,
       accessibilityLabel: null,
       accessibilityHint: null,
       onPress: null,

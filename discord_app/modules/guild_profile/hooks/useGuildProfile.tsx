@@ -34,7 +34,7 @@ export function useGuildProfile(guildId) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -57,7 +57,7 @@ export function useGuildProfile(guildId) {
               closure_129_0 = flag;
               c3 = 1;
               c4 = 1;
-              return { value: "formatToPlainString", done: true };
+              return { value: "Set", done: true };
             }
           } else if (1 === tmp5) {
             if (arg0 === 1) {

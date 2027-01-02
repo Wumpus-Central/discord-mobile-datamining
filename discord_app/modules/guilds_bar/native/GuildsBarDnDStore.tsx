@@ -16,18 +16,17 @@ const withEqualityFn = identity.createWithEqualityFn((arg0, arg1) => {
   closure_1 = arg1;
   let obj = {
     dragSpecs: "y",
-    overSpecs: "exports",
+    overSpecs: "error",
     dropSpecs: "AnalyticEvents",
     dragRegion: require("../../../../_runtime/metro/01662__.js").makeMutable({ min: 0, max: 0 }),
     gestureState: null,
     dragDropInProgress: null,
-    listInsets: "goat",
-    scrollPosition: -0.000000000007275969645862927,
-    windowSize: 275990590992903600000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000,
-    setStateShallow:
-      -0.0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000008173175262172829,
-    dropStart: 71705375588570790000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000,
-    dropComplete: -0.00000000000000000000000011632242769811413,
+    listInsets: 5,
+    scrollPosition: 10,
+    windowSize: "context-not-initialized",
+    setStateShallow: "getGuild",
+    dropStart: true,
+    dropComplete: true,
   };
   let obj2 = require("../../../../_runtime/metro/01662__.js");
   obj.gestureState = require("../../../../_runtime/metro/01662__.js").makeMutable(obj);
@@ -69,7 +68,7 @@ const withEqualityFn = identity.createWithEqualityFn((arg0, arg1) => {
       );
       throw error;
     } else {
-      dropSpecs(1266).batchUpdates(() => dropSpecs({ dropSpecs, dragSpecs: "t", overSpecs: "default" }));
+      dropSpecs(1266).batchUpdates(() => dropSpecs({ dropSpecs, dragSpecs: "t", overSpecs: "application" }));
       const _clearTimeout = clearTimeout;
       clearTimeout(timeout);
       const _setTimeout = setTimeout;
@@ -94,7 +93,7 @@ const withEqualityFn = identity.createWithEqualityFn((arg0, arg1) => {
     obj2.data = { gestureState: gestureState.get(), dropSpecs, dragSpecs };
     obj.addBreadcrumb(obj2);
     if (null != dropSpecs) {
-      ReactBatchUpdates.batchUpdates(() => closure_1_0({ dropSpecs: "diversity" }));
+      ReactBatchUpdates.batchUpdates(() => closure_1_0({ dropSpecs: "DARK" }));
       const _clearTimeout = clearTimeout;
       clearTimeout(c5);
       if (null == dragSpecs) {
@@ -125,7 +124,7 @@ export function useItemDragState(guildId, flag) {
       if (null == dropSpecs) {
         const obj2 = {
           isDragTarget: false,
-          dragState: "exports",
+          dragState: "error",
           overState: "AnalyticEvents",
           itemSize: null,
           dragDropInProgress,

@@ -100,8 +100,8 @@ function NativeCheckoutStoreProvider(children) {
         const obj2 = { checkoutSucceeded: tmp2, order: null };
         ({ id: obj3.id, status: obj3.status } = orderRecord);
         obj2.order = { id: null, status: null };
-        checkoutInitParameters(10763).discardDraftOrder(obj2);
-        const obj = checkoutInitParameters(10763);
+        checkoutInitParameters(10764).discardDraftOrder(obj2);
+        const obj = checkoutInitParameters(10764);
         const obj5 = { id: null, status: null };
       }
     },
@@ -204,10 +204,10 @@ export default function NativeCheckoutStoreProviderWrapper(isGift) {
       onOrderCreated(closure_129_2);
     }
     closure_1_10(false);
-    yield "JSON";
+    yield "Icon";
     isGift = tmp2;
     ({ orderLineItems: closure_129_0, subscriptionFacet: closure_129_1 } = paymentGateway);
-    return "formatToPlainString";
+    return "Set";
   });
   items = [paymentGateway, onOrderCreated, isGift, mobileStoreFront, tmp4];
   callback = obj.useCallback(function () {

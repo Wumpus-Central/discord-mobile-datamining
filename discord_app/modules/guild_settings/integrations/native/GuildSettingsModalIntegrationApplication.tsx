@@ -180,7 +180,7 @@ export default function GuildSettingsModalIntegrationApplication(applicationId) 
                 const obj2 = { value, done: true };
                 return obj2;
               } else {
-                return { value: "JSON", done: null };
+                return { value: "Icon", done: null };
               }
             } else {
               try {
@@ -212,7 +212,7 @@ export default function GuildSettingsModalIntegrationApplication(applicationId) 
                     closure_128_5.onEdit();
                   }
                   integration = 3;
-                  return { value: "JSON", done: null };
+                  return { value: "Icon", done: null };
                 }
               } catch (tmp12) {
                 integration = tmp;

@@ -35,12 +35,12 @@ export default function GuildEnableCommunicationAlert(guildId) {
   const userId = guildId.userId;
   const merged = Object.assign(guildId, Object.assign({ guildId: 0, userId: 0, onCancel: 0 }));
   _slicedToArray = async function _handleConfirmRemoveTimeout() {
-    await v2(13211).setCommunicationDisabledDuration(guildId, userId);
+    await v2(13222).setCommunicationDisabledDuration(guildId, userId);
     const obj10 = { text: null, variant: "success" };
     const intl2 = tmp3(1114).intl;
     obj10.text = intl2.string(tmp3(1114).t["/Mmbfv"]);
     v2(6117).open("GUILD_ENABLE_COMMUNICATION_SUCCESS", obj10);
-    await "JSON";
+    await "Icon";
     const obj7 = { text: null, variant: "critical" };
     const intl = tmp3(1114).intl;
     obj7.text = intl.string(tmp3(1114).t.fEptJP);

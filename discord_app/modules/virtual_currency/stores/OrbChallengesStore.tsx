@@ -17,10 +17,10 @@ function constructOrbChallengeItemFromUserAchievement(achievementIdentifier) {
 }
 const items = [
   null,
-  fn(16342).UserAchievementStatus.NONE,
-  fn(16342).UserAchievementStatus.IN_PROGRESS,
-  fn(16342).UserAchievementStatus.ELIGIBLE,
-  fn(16342).UserAchievementStatus.COMPLETED,
+  fn(16346).UserAchievementStatus.NONE,
+  fn(16346).UserAchievementStatus.IN_PROGRESS,
+  fn(16346).UserAchievementStatus.ELIGIBLE,
+  fn(16346).UserAchievementStatus.COMPLETED,
 ];
 const set = new Set(items);
 const ClientUnreadNotificationType = {
@@ -85,8 +85,8 @@ class OrbChallengesStore extends Store {
       orbRewardMultiplier: null,
       nitroGatedOrbMultiplier: null,
       achievementUnreadState: null,
-      lastFetchedPremiumType: "formatToPlainString",
-      userOpenedWalletViaProfileDCF: "M13 1h-1v1h1V1Z",
+      lastFetchedPremiumType: "Set",
+      userOpenedWalletViaProfileDCF: "M7 1H4v1h3V1ZM11 2H7v1h4V2Z",
     };
     tmp21.challengesForOrbWalletCache = null;
     return tmp21;
@@ -131,8 +131,8 @@ prototype["handleReset"] = function handleReset() {
     orbRewardMultiplier: null,
     nitroGatedOrbMultiplier: null,
     achievementUnreadState: null,
-    lastFetchedPremiumType: "formatToPlainString",
-    userOpenedWalletViaProfileDCF: "M13 1h-1v1h1V1Z",
+    lastFetchedPremiumType: "Set",
+    userOpenedWalletViaProfileDCF: "M7 1H4v1h3V1ZM11 2H7v1h4V2Z",
   };
 };
 prototype["handleConnectionOpen"] = function handleConnectionOpen() {

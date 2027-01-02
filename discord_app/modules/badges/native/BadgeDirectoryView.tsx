@@ -233,12 +233,12 @@ export default function BadgeDirectoryView(arg0) {
   if (!(null != targetUserId && targetUserId !== stateFromStores)) {
     someResult = stateFromStoresArray.some((has_updates) => true === has_updates.has_updates);
   }
-  isBadgeUnreadStateEnabled = targetUsername(14540).useIsBadgeUnreadStateEnabled({
+  isBadgeUnreadStateEnabled = targetUsername(14544).useIsBadgeUnreadStateEnabled({
     location: "BadgeDirectoryView",
     hasUnread: someResult,
   });
-  const tmp5Result7 = targetUsername(14540);
-  badgeIndicatorIds = targetUsername(14582).useBadgeDirectoryBadgeIndicators({
+  const tmp5Result7 = targetUsername(14544);
+  badgeIndicatorIds = targetUsername(14586).useBadgeDirectoryBadgeIndicators({
     badges: stateFromStoresArray,
     enabled: tmp31Result,
   }).badgeIndicatorIds;
@@ -381,5 +381,5 @@ export default function BadgeDirectoryView(arg0) {
   }
   const intl = targetUsername(1114).intl;
   formatToPlainStringResult = intl.string(targetUsername(1114).t.UqnlQF);
-  const tmp5Result8 = targetUsername(14582);
+  const tmp5Result8 = targetUsername(14586);
 }

@@ -9,10 +9,10 @@ import showUserProfileActionSheetDefault from "../../../user_profile/native/show
 import _modDef8116 from "../../../../../_runtime/metro/08116__.js";
 import RevealProvider from "RevealProvider.tsx";
 import TouchableStreamPreviewDefault from "../../../../components_native/TouchableStreamPreview.tsx";
-import _modDef15157 from "../../../../../_runtime/metro/15157__.js";
-import _modDef15158 from "../../../../../_runtime/metro/15158__.js";
-import _modDef15159 from "../../../../../_runtime/metro/15159__.js";
-import _modDef15160 from "../../../../../_runtime/metro/15160__.js";
+import _modDef15161 from "../../../../../_runtime/metro/15161__.js";
+import _modDef15162 from "../../../../../_runtime/metro/15162__.js";
+import _modDef15163 from "../../../../../_runtime/metro/15163__.js";
+import _modDef15164 from "../../../../../_runtime/metro/15164__.js";
 import ParticipantTitleDefault from "ParticipantTitle.tsx";
 import noop from "../../../../../_runtime/metro/00019__.js";
 import ApplicationStreamingStore from "../../../../stores/ApplicationStreamingStore.tsx";
@@ -30,7 +30,7 @@ class StreamPreviewTile {
     obj1 = {
       guildId: participant.stream.guildId,
       userId: participant.user.id,
-      style: { aspectRatio: "exports", borderRadius: false },
+      style: { aspectRatio: "error", borderRadius: false },
       disableTransition: true,
       onPress() {
         return closure_1_8();
@@ -43,17 +43,17 @@ class StreamPreviewTile {
 function ParticipantIcon(participant) {
   participant = participant.participant;
   if (participant.type === constants.STREAM) {
-    let tmp3 = _modDef15157;
+    let tmp3 = _modDef15161;
   } else if (participant.type === tmp2.USER) {
     const voicePlatform = participant.voicePlatform;
     if (constants2.MOBILE === voicePlatform) {
-      tmp3 = _modDef15158;
+      tmp3 = _modDef15162;
     } else if (constants2.XBOX === voicePlatform) {
       tmp3 = _modDef8116;
     } else if (constants2.PLAYSTATION === voicePlatform) {
-      tmp3 = _modDef15159;
+      tmp3 = _modDef15163;
     } else if (constants2.QUEST === voicePlatform) {
-      tmp3 = _modDef15160;
+      tmp3 = _modDef15164;
     }
   }
   let tmp14 = null;
@@ -160,7 +160,7 @@ class TileOverlay {
 }
 get_ActivityIndicator = fn(17);
 ({ StyleSheet: closure_4, View: hasOwnProperty } = get_ActivityIndicator);
-const ChannelCallStore = fn(10122);
+const ChannelCallStore = fn(10123);
 ({ resetFocus: closure_8, toggleFocus: closure_9 } = ChannelCallStore);
 const CallConstants = fn(5593);
 ({ ParticipantTypes: closure_10, isStreamParticipant: closure_11, VoicePlatforms: closure_12 } = CallConstants);

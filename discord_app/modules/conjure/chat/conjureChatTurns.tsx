@@ -25,8 +25,7 @@ function findOpenTurn(messages) {
                 true === tmp.continued ||
                 "" !== tmp.content ||
                 null != tmp.proposal ||
-                null != tmp.clarification ||
-                null != tmp.intake;
+                null != tmp.clarification;
               if (!hasTerminalStepResult) {
                 let obj = conjureStepTimeline;
                 hasTerminalStepResult = obj.hasTerminalStep(tmp.steps);
@@ -43,8 +42,7 @@ function findOpenTurn(messages) {
                 true === tmp.continued ||
                 "" !== tmp.content ||
                 null != tmp.proposal ||
-                null != tmp.clarification ||
-                null != tmp.intake;
+                null != tmp.clarification;
               if (!hasTerminalStepResult1) {
                 let obj2 = conjureStepTimeline;
                 hasTerminalStepResult1 = obj2.hasTerminalStep(tmp.steps);
@@ -78,9 +76,6 @@ export function turnSettled(message) {
     hasTerminalStepResult = null != message.clarification;
   }
   if (!hasTerminalStepResult) {
-    hasTerminalStepResult = null != message.intake;
-  }
-  if (!hasTerminalStepResult) {
     hasTerminalStepResult = conjureStepTimeline.hasTerminalStep(message.steps);
   }
   return hasTerminalStepResult;
@@ -102,8 +97,7 @@ export function isStrandedSegment(arr, diff) {
             true === tmp.continued ||
             "" !== tmp.content ||
             null != tmp.proposal ||
-            null != tmp.clarification ||
-            null != tmp.intake;
+            null != tmp.clarification;
           if (!hasTerminalStepResult) {
             hasTerminalStepResult = conjureStepTimeline.hasTerminalStep(tmp.steps);
           }
@@ -122,8 +116,7 @@ export function isStrandedSegment(arr, diff) {
                     true === tmp7.continued ||
                     "" !== tmp7.content ||
                     null != tmp7.proposal ||
-                    null != tmp7.clarification ||
-                    null != tmp7.intake;
+                    null != tmp7.clarification;
                   if (!hasTerminalStepResult1) {
                     let obj2 = conjureStepTimeline;
                     hasTerminalStepResult1 = obj2.hasTerminalStep(tmp7.steps);
@@ -226,8 +219,7 @@ export function resolveTurnIndex(value, activeTurnId) {
             true === tmp8.continued ||
             "" !== tmp8.content ||
             null != tmp8.proposal ||
-            null != tmp8.clarification ||
-            null != tmp8.intake;
+            null != tmp8.clarification;
           if (!hasTerminalStepResult) {
             let obj = conjureStepTimeline;
             hasTerminalStepResult = obj.hasTerminalStep(tmp8.steps);
@@ -282,9 +274,6 @@ export function stoppable(role) {
     }
     if (!hasTerminalStepResult) {
       hasTerminalStepResult = null != role.clarification;
-    }
-    if (!hasTerminalStepResult) {
-      hasTerminalStepResult = null != role.intake;
     }
     if (!hasTerminalStepResult) {
       hasTerminalStepResult = conjureStepTimeline.hasTerminalStep(role.steps);

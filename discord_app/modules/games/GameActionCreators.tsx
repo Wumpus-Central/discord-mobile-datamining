@@ -64,14 +64,14 @@ let closure_9 = async function _fetchGamesWithSupplementalData(arg0) {
     c5 = 3;
     return { value, done: true };
   }
-  await "JSON";
+  await "Icon";
   closure_130_0 = closure_0;
   let flag = closure_1;
   if (closure_1 === undefined) {
     flag = false;
   }
   closure_130_1 = flag;
-  return "formatToPlainString";
+  return "Set";
 };
 const Endpoints = fn(1071).Endpoints;
 let closure_0 = asyncGeneratorStep(async (arg0) => {
@@ -85,7 +85,7 @@ let closure_0 = asyncGeneratorStep(async (arg0) => {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "Icon", done: null };
     }
   } else {
     try {
@@ -114,7 +114,7 @@ let closure_0 = asyncGeneratorStep(async (arg0) => {
         return obj;
       } else {
         v3 = 3;
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } catch (tmp10) {
       v3 = tmp;

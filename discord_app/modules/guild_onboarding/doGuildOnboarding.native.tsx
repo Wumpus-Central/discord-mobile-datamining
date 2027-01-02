@@ -93,10 +93,10 @@ let closure_14 = async function _doGuildOnboarding(arg0) {
       c6 = 3;
       return { value, done: true };
     }
-    await "JSON";
+    await "Icon";
     closure_3 = tmp2;
     guildId2 = guildId.guildId;
-    return "formatToPlainString";
+    return "Set";
   })();
   iter.next();
   return iter;
@@ -112,7 +112,7 @@ let closure_15 = async function _fetchLandingAsset(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "Icon", done: null };
     }
   } else {
     try {

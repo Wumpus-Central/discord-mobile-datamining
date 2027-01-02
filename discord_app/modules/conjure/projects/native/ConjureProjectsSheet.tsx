@@ -145,7 +145,7 @@ export default function ConjureProjectsSheet() {
   dependencyMap = tmp18;
   ref = ref1.useRef(null);
   const tmp3Result5 = expanded(1662);
-  const conjureHomeTarget = expanded(11393).useConjureHomeTarget(ConjureProjectsSheet);
+  const conjureHomeTarget = expanded(11390).useConjureHomeTarget(ConjureProjectsSheet);
   ({ target, setTarget, guilds } = conjureHomeTarget);
   const tmp21 = useConjureEntryPointPlacementDefault(ConjureProjectsSheet);
   let placement;
@@ -153,7 +153,7 @@ export default function ConjureProjectsSheet() {
     placement = tmp21.placement;
   }
   ref1 = ref1.useRef(null);
-  const tmp3Result6 = expanded(11393);
+  const tmp3Result6 = expanded(11390);
   [tmp25, tmp26] = ref(ref1.useState(false), 2);
   const tmp14Result = ref(ref1.useState(false), 2);
   [tmp28, View] = ref(ref1.useState(0), 2);
@@ -197,7 +197,7 @@ export default function ConjureProjectsSheet() {
     }
   }, items3);
   const callback3 = obj5.useCallback((arg0) => {
-    closure_1(11047)(arg0, { entryPoint: "create" });
+    closure_1(11048)(arg0, { entryPoint: "create" });
   }, []);
   useMountEffectDefault(() => {
     first(7990).listMyProjects();
@@ -252,7 +252,7 @@ export default function ConjureProjectsSheet() {
   const items6 = [closure_6(expanded(8274).IconButton, obj11)];
   let tmp36Result = null;
   if ("you_screen" === placement) {
-    const obj12 = { icon: tmp(11564), variant: "icon-only", size: "sm", accessibilityLabel: null, onPress: null };
+    const obj12 = { icon: tmp(11575), variant: "icon-only", size: "sm", accessibilityLabel: null, onPress: null };
     const intl3 = tmp3(1114).intl;
     obj12.accessibilityLabel = intl3.string(tmp(4499).qCBh6V);
     obj12.onPress = confirmPin;
@@ -280,7 +280,7 @@ export default function ConjureProjectsSheet() {
   const obj14 = {
     style: null,
     pointerEvents: "none",
-    children: closure_6(expanded(13912).ChatInputScrimGradient, { inline: true, scrimBase: gradientValue }),
+    children: closure_6(expanded(13919).ChatInputScrimGradient, { inline: true, scrimBase: gradientValue }),
   };
   const items10 = [tmp6.scrimLayer, { height: tmp28 }];
   obj14.style = items10;

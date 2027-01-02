@@ -28,7 +28,7 @@ function useApplicationsInContext(allowFetch) {
     channel = context.channel;
   }
   items = [onlyWithCommands(2126).ApplicationCommandType.CHAT];
-  const hasBaseAccessPermissions = onlyWithCommands(10173).usePermissionContext(
+  const hasBaseAccessPermissions = onlyWithCommands(10174).usePermissionContext(
     channel,
     items,
   ).hasBaseAccessPermissions;
@@ -134,14 +134,14 @@ function sortApplicationAlpha(FAKE_BUILT_IN_APP, FAKE_BUILT_IN_APP) {
 function sortCommandsAlpha(displayName, displayName2) {
   return metroImportDefault(displayName.displayName, displayName2.displayName);
 }
-const ApplicationCommandIndexStore = fn(10168);
+const ApplicationCommandIndexStore = fn(10169);
 ({
   appLauncherOnlyCompareNames: metroImportDefault,
   getSection: closure_8,
   useContextIndexState: closure_9,
   useUserIndexState: closure_10,
 } = ApplicationCommandIndexStore);
-const FetchState = fn(13726).FetchState;
+const FetchState = fn(13733).FetchState;
 const BuiltInSectionId = fn(6896).BuiltInSectionId;
 const COMMAND_SENTINEL = fn(6897).COMMAND_SENTINEL;
 const size = fn(2);

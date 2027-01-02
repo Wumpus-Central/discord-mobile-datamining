@@ -21,13 +21,13 @@ import HeaderActionButton from "../../../design/components/Navigator/native/Head
 import Form from "../../../design/void/Form/native/index.tsx";
 import ChannelSettingsActionCreators from "../../../actions/ChannelSettingsActionCreators.tsx";
 import AppChannelPermissionUtils from "../../app_channels/AppChannelPermissionUtils.tsx";
-import _modDef12986 from "../../../../_runtime/metro/12986__.js";
+import _modDef12997 from "../../../../_runtime/metro/12997__.js";
 import canManageChannelList from "../../channel_sorting/canManageChannelList.tsx";
 import ChannelSortingUtils from "../../channel_sorting/ChannelSortingUtils.tsx";
-import _modDef18044 from "../../../../_runtime/metro/18044__.js";
+import _modDef18049 from "../../../../_runtime/metro/18049__.js";
 import GuildSettingsModalChannelsActionCreatorsDefault from "../GuildSettingsModalChannelsActionCreators.tsx";
 import ChannelReorderActions from "ChannelReorderActions.tsx";
-import _modDef19005 from "../../../../_runtime/metro/19005__.js";
+import _modDef19010 from "../../../../_runtime/metro/19010__.js";
 import noop from "../../../../_runtime/metro/00019__.js";
 import ChannelStore from "../../../stores/ChannelStore.tsx";
 import GuildStore from "../../../stores/GuildStore.tsx";
@@ -185,20 +185,20 @@ function CreateButton(guild) {
       const intl2 = util.intl;
       obj4.label = intl2.string(util.t.vHCZwr);
       obj4.onPress = function onPress() {
-        bottom(9405).open(constants.GUILD_CATEGORY, user.id, null, null);
+        bottom(9406).open(constants.GUILD_CATEGORY, user.id, null, null);
       };
       items = [obj4, ];
       const obj5 = { label: null, onPress: null };
       const intl3 = util.intl;
       obj5.label = intl3.string(util.t.GK18KJ);
       obj5.onPress = function onPress() {
-        bottom(9405).open(null, user.id, null, null);
+        bottom(9406).open(null, user.id, null, null);
       };
       items[1] = obj5;
       obj2.options = items;
       const result = showSimpleActionSheet.showSimpleActionSheet(obj2);
     };
-    obj3.icon = closure_16(tmp(9768).PlusSmallIcon, { color: "white" });
+    obj3.icon = closure_16(tmp(9769).PlusSmallIcon, { color: "white" });
     obj2.children = closure_16(tmp(5940).Button, obj3);
     tmp5 = closure_16(closure_5, obj2);
   }
@@ -330,7 +330,7 @@ Category.prototype["render"] = function render() {
   } else {
     tmp3Result = null;
     if (null != sortHandlers) {
-      const obj7 = { source: tmp12(19003), style: actionIconStyle };
+      const obj7 = { source: tmp12(19008), style: actionIconStyle };
       tmp3Result = closure_1_16(native.Icon, obj7);
     }
   }
@@ -492,7 +492,7 @@ class GuildSettingsModalChannels extends PureComponent3 {
                                   if (closure_2_0.pendingFocusId === closure_1_0) {
                                     if (0 < diff) {
                                       let _setTimeout = setTimeout;
-                                      closure_2_0.focusTimer = setTimeout(/* F150188 */ function() { ... }, 100);
+                                      closure_2_0.focusTimer = setTimeout(/* F150340 */ function() { ... }, 100);
                                     }
                                     closure_2_0.revealPendingRow();
                                   }
@@ -719,26 +719,26 @@ class GuildSettingsModalChannels extends PureComponent3 {
         const obj = { label: null, icon: null, onPress: null };
         const intl = util.intl;
         obj.label = intl.string(util.t.ffgJrs);
-        obj.icon = _modDef19005;
+        obj.icon = _modDef19010;
         obj.onPress = function onPress() {
-          closure_1_1(18999).startReordering(constants.GUILD_CATEGORY);
+          closure_1_1(19004).startReordering(constants.GUILD_CATEGORY);
         };
         items.push(obj);
       }
       const obj2 = { label: null, icon: null, onPress: null };
       const intl2 = util.intl;
       obj2.label = intl2.string(util.t.nIfr0Y);
-      obj2.icon = _modDef12986;
+      obj2.icon = _modDef12997;
       obj2.onPress = function onPress() {
-        closure_1_1(18999).startReordering(constants.GUILD_TEXT, constants.GUILD_ANNOUNCEMENT, constants.GUILD_FORUM, constants.GUILD_MEDIA, constants.GUILD_APP);
+        closure_1_1(19004).startReordering(constants.GUILD_TEXT, constants.GUILD_ANNOUNCEMENT, constants.GUILD_FORUM, constants.GUILD_MEDIA, constants.GUILD_APP);
       };
       items.push(obj2);
       const obj3 = { label: null, icon: null, onPress: null };
       const intl3 = util.intl;
       obj3.label = intl3.string(util.t.CYnO4s);
-      obj3.icon = _modDef18044;
+      obj3.icon = _modDef18049;
       obj3.onPress = function onPress() {
-        closure_1_1(18999).startReordering(constants.GUILD_VOICE, constants.GUILD_STAGE_VOICE);
+        closure_1_1(19004).startReordering(constants.GUILD_VOICE, constants.GUILD_STAGE_VOICE);
       };
       items.push(obj3);
       const obj5 = { key: "GuildSettingsChannelsSort", header: null, options: null, hasIcons: true };
@@ -870,7 +870,7 @@ class GuildSettingsModalChannels extends PureComponent3 {
         tmp = parent_id;
       }
       if (channel.canMove(tmp)) {
-        const reorderSiblings = applyArgumentsResult(14493).getReorderSiblings(channel, obj.props.channels);
+        const reorderSiblings = applyArgumentsResult(14497).getReorderSiblings(channel, obj.props.channels);
         const findIndexResult = reorderSiblings.findIndex((channel) => channel.channel.id === user.id);
         let fn;
         if (findIndexResult > 0) {
@@ -916,7 +916,7 @@ class GuildSettingsModalChannels extends PureComponent3 {
         const obj2 = { key: null, name: null, title: null, returnRef: null, onClose: null, options: null };
         const _HermesInternal = HermesInternal;
         obj2.key = "ChannelReorderCategory-" + id;
-        let obj = applyArgumentsResult(19001);
+        let obj = applyArgumentsResult(19006);
         obj2.name = applyArgumentsResult(6023).computeChannelName(localChannel, UserStore, RelationshipStore);
         const intl = applyArgumentsResult(1114).intl;
         obj2.title = intl.string(_modDef5109.FINzph);
@@ -968,8 +968,8 @@ class GuildSettingsModalChannels extends PureComponent3 {
             if (obj2.isFavoritesGuildId(guild.id)) {
               GuildSettingsModalChannelsActionCreatorsDefault.localChannelUpdate(channelMoveUpdates);
               obj.announceMove(localChannel.id);
-              const result = tmp5(11002).updateFavoriteChannels(channelMoveUpdates);
-              const tmp5Result = tmp5(11002);
+              const result = tmp5(11003).updateFavoriteChannels(channelMoveUpdates);
+              const tmp5Result = tmp5(11003);
             } else {
               const found = channelMoveUpdates.filter((id) => {
                 channel = ChannelStore.getChannel(id.id);

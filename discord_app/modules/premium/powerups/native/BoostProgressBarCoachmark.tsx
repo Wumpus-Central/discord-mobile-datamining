@@ -59,6 +59,6 @@ export default function BoostProgressBarCoachmark(guild) {
     obj.onButtonPress = callback1;
     return obj;
   }, items2);
-  const coachmark = guild(12130).useCoachmark(guild.targetRef, memo);
+  const coachmark = guild(12141).useCoachmark(guild.targetRef, memo);
   return null;
 }

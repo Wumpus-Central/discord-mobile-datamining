@@ -10,16 +10,16 @@ const createStyles = fn(5398);
 let obj = {
   back: {
     justifyContent: "center",
-    height: fn(13979).SEARCH_BAR_HEIGHT,
-    paddingStart: fn(10884).CHANNEL_DETAILS_MARGIN,
+    height: fn(13986).SEARCH_BAR_HEIGHT,
+    paddingStart: fn(10885).CHANNEL_DETAILS_MARGIN,
     paddingEnd: 8,
   },
 };
 let closure_7 = createStyles.createStyles(obj);
 let obj3 = {
   justifyContent: "center",
-  height: fn(13979).SEARCH_BAR_HEIGHT,
-  paddingStart: fn(10884).CHANNEL_DETAILS_MARGIN,
+  height: fn(13986).SEARCH_BAR_HEIGHT,
+  paddingStart: fn(10885).CHANNEL_DETAILS_MARGIN,
   paddingEnd: 8,
 };
 const size = fn(2);

@@ -48,10 +48,10 @@ export default function ClassificationEvidence(arg0) {
   const items1 = [id];
   const resolveAssetSource = first3.resolveAssetSource;
   if (obj3.useStateFromStores(items1, () => ref(5405).isThemeLight(id.theme))) {
-    let assetSource = resolveAssetSource(tmp11(13265));
+    let assetSource = resolveAssetSource(tmp11(13276));
     let tmp13 = tmp11;
   } else {
-    assetSource = resolveAssetSource(tmp11(13266));
+    assetSource = resolveAssetSource(tmp11(13277));
     tmp13 = tmp11;
   }
   let first2 = arg0.flaggedContent[0];
@@ -260,9 +260,9 @@ export default function ClassificationEvidence(arg0) {
     let obj10 = obj4;
   } else {
     const obj6 = { ref, onTapImage: callback, inverted: false };
-    const items9 = [closure_18(tmp13(12913), obj6)];
+    const items9 = [closure_18(tmp13(12924), obj6)];
     const obj7 = { rowGenerator, message: null, modifyRow: null, pointerEvents: "none" };
-    const tmp13Result = tmp13(10259);
+    const tmp13Result = tmp13(10260);
     const obj8 = {
       id: first2.id,
       timestamp: null,

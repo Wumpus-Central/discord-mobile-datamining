@@ -12,7 +12,7 @@ import TableRowGroup from "../../../design/components/TableRow/native/TableRowGr
 import AnalyticsLocationDefault from "../../app_analytics/AnalyticsLocation.tsx";
 import UserActionCreators from "../../../actions/UserActionCreators.tsx";
 import RelationshipActionCreatorsDefault from "../../../actions/RelationshipActionCreators.tsx";
-import _modDef12422 from "../../../../_runtime/metro/12422__.js";
+import _modDef12433 from "../../../../_runtime/metro/12433__.js";
 import asyncGeneratorStep from "../../../../_runtime/00005_asyncGeneratorStep.js";
 import _slicedToArray from "../../../../_runtime/metro/00032__.js";
 import noop from "../../../../_runtime/metro/00019__.js";
@@ -40,7 +40,7 @@ function BlockedInformationTable() {
 }
 const View = fn(17).View;
 const UserRemediationAction = fn(8196).UserRemediationAction;
-const RestrictionConfirmationConstants = fn(12420);
+const RestrictionConfirmationConstants = fn(12431);
 ({
   BLOCK_CONFIRMATION_ACTION_SHEET_KEY: closure_11,
   IGNORE_CONFIRMATION_ACTION_SHEET_KEY: closure_12,
@@ -89,7 +89,7 @@ let closure_20 = createStyles.createStyles(obj);
 let obj8 = { textAlign: "center", marginTop: nativeDefault.space.PX_12, paddingBottom: nativeDefault.space.PX_4 };
 let items = [
   {
-    icon: _modDef12422,
+    icon: _modDef12433,
     text() {
       const intl = util.intl;
       return intl.string(util.t.fjFJFV);
@@ -106,7 +106,7 @@ let items = [
   ,
 ];
 let obj9 = {
-  icon: _modDef12422,
+  icon: _modDef12433,
   text() {
     const intl = util.intl;
     return intl.string(util.t.fjFJFV);
@@ -121,7 +121,7 @@ let obj9 = {
   },
 };
 items[1] = {
-  icon: _modDef12422,
+  icon: _modDef12433,
   text() {
     const intl = util.intl;
     return intl.string(util.t.QCrmqS);
@@ -136,7 +136,7 @@ items[1] = {
   },
 };
 let obj10 = {
-  icon: _modDef12422,
+  icon: _modDef12433,
   text() {
     const intl = util.intl;
     return intl.string(util.t.QCrmqS);
@@ -193,7 +193,7 @@ export default noop.memo(function BlockConfirmationActionSheet(userId) {
   items = [channelId(7862).IGNORE_CONFIRMATION_ACTION_SHEET];
   const tmp4 = channelId(7835);
   [tmp6, c5] = noop.useState(false);
-  closure_6 = channelId(10905)();
+  closure_6 = channelId(10906)();
   const tmp5 = _slicedToArray(noop.useState(false), 2);
   const items1 = [UserStore];
   const items2 = [userId];
@@ -259,7 +259,7 @@ export default noop.memo(function BlockConfirmationActionSheet(userId) {
     };
     const items8 = [closure_18(tmp7(1189).Avatar, obj9)];
     const obj10 = { style: tmp.avatarIconContainer, children: null };
-    const obj11 = { size: tmp7(1189).Icon.Sizes.MEDIUM, source: tmp2(12423) };
+    const obj11 = { size: tmp7(1189).Icon.Sizes.MEDIUM, source: tmp2(12434) };
     obj10.children = closure_18(tmp7(1189).Icon, obj11);
     items8[1] = closure_18(closure_6, obj10);
     obj8.children = items8;
@@ -311,7 +311,7 @@ export default noop.memo(function BlockConfirmationActionSheet(userId) {
         });
         const obj2 = { action: UserRemediationAction.GOTO_IGNORE, location: "user-profile-context-menu" };
         const obj3 = ActionSheetActionCreatorsDefault;
-        const tmp2 = asyncRequireImpl(12424, dependencyMap.paths);
+        const tmp2 = asyncRequireImpl(12435, dependencyMap.paths);
         obj3.openLazy(
           tmp2,
           application_id,
@@ -355,7 +355,7 @@ export default noop.memo(function BlockConfirmationActionSheet(userId) {
               const obj4 = { value, done: true };
               return obj4;
             } else {
-              return { value: "JSON", done: null };
+              return { value: "Icon", done: null };
             }
           } else {
             try {
@@ -398,7 +398,7 @@ export default noop.memo(function BlockConfirmationActionSheet(userId) {
               }
               v1(5835).hideActionSheet(closure_1_11);
               dependencyMap = 3;
-              return { value: "JSON", done: null };
+              return { value: "Icon", done: null };
             } catch (tmp24) {
               dependencyMap = tmp;
               throw tmp24;

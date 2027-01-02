@@ -16,7 +16,7 @@ let closure_7 = async function _finishLinkedChannelRefresh(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "Icon", done: null };
     }
   } else {
     try {
@@ -123,7 +123,7 @@ let closure_8 = async function _createConjureVibeyardLinkProject(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "Icon", done: null };
     }
   } else {
     try {
@@ -159,7 +159,7 @@ let closure_8 = async function _createConjureVibeyardLinkProject(arg0) {
           closure_129_9 = undefined;
           c5 = 1;
           c6 = 1;
-          return { value: "formatToPlainString", done: true };
+          return { value: "Set", done: true };
         }
       } else if (1 === tmp10) {
         if (arg0 === 1) {

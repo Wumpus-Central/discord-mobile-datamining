@@ -9,7 +9,7 @@ import AuthenticationStore from "../../../stores/AuthenticationStore.tsx";
 
 const AccessibilityAnnouncer2 = trackUserProfileEditAction(5407);
 const UserProfileAnalyticsUtils = trackUserProfileEditAction(9095);
-const WidgetUtils = trackUserProfileEditAction(11035);
+const WidgetUtils = trackUserProfileEditAction(11036);
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ Pressable: closure_4, View: hasOwnProperty } = get_ActivityIndicator);

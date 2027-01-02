@@ -4,10 +4,10 @@ import util from "../../../../intl/index.native.tsx";
 import HapticUtils from "../../../haptics/HapticUtils.native.tsx";
 import SelectedChannelActionCreatorsDefault from "../../../../actions/SelectedChannelActionCreators.tsx";
 import IconButton from "../../../../design/components/Button/native/IconButton.native.tsx";
-import _modDef9315 from "../../../../../_runtime/metro/09315__.js";
+import _modDef9316 from "../../../../../_runtime/metro/09316__.js";
 import VoicePanelStateContextDefault from "../VoicePanelStateContext.tsx";
 import VoiceActionUtils from "../../../video_calls/native/VoiceActionUtils.tsx";
-import _modDef14163 from "../../../../../_runtime/metro/14163__.js";
+import _modDef14170 from "../../../../../_runtime/metro/14170__.js";
 import useDockBoxShadowDefault from "useDockBoxShadow.tsx";
 import SoundboardNewSoundsBadgeMobileExperiment from "../../../soundboard/native/SoundboardNewSoundsBadgeMobileExperiment.tsx";
 import SoundboardNewIcon from "../../../../design/components/Icon/native/redesign/generated/SoundboardNewIcon.tsx";
@@ -91,7 +91,7 @@ function DockHangUpButton(channelId) {
   const obj = { accessibilityLabel: null, variant: "critical-primary", size: "sm", icon: null, onPress: null };
   const intl = channelId(1114).intl;
   obj.accessibilityLabel = intl.string(channelId(1114).t["6vrfgt"]);
-  obj.icon = _modDef9315;
+  obj.icon = _modDef9316;
   obj.onPress = callback;
   return closure_9(channelId(8274).IconButton, obj);
 }
@@ -126,7 +126,7 @@ function DockSoundboardButton(disabled) {
     const obj4 = { size: "sm", color: nativeDefault.colors.CONTROL_SECONDARY_TEXT_DEFAULT };
     let tmp5Result = React6(SoundboardNewIcon.SoundboardNewIcon, obj4);
   } else {
-    tmp5Result = _modDef14163;
+    tmp5Result = _modDef14170;
   }
   obj3.icon = tmp5Result;
   obj3.onPress = onPress;
@@ -141,7 +141,7 @@ const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
 const createStyles = fn(5398);
 let obj = {
-  actions: { flexDirection: "row", alignItems: "center", gap: fn(12285).DOCK_GAP },
+  actions: { flexDirection: "row", alignItems: "center", gap: fn(12296).DOCK_GAP },
   buttonShadow: { borderRadius: nativeDefault.modules.button.BORDER_RADIUS },
   soundboardButton: { justifyContent: "center", alignItems: "center" },
 };

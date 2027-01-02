@@ -11,7 +11,7 @@ import noop from "../../../../../_runtime/metro/00019__.js";
 import AuthenticationStore from "../../../../stores/AuthenticationStore.tsx";
 import ChannelStore from "../../../../stores/ChannelStore.tsx";
 
-const _modDef15010 = tmp4(15010);
+const _modDef15014 = tmp4(15014);
 require = fn;
 function ManageSelfSpeakerRow(channel) {
   channel = channel.channel;
@@ -35,9 +35,9 @@ function ManageSelfSpeakerRow(channel) {
     stringResult = string(t["8Joh+p"]);
   }
   if (tmp8) {
-    let MicrophoneArrowRightIcon = tmp(15006).GroupArrowDownIcon;
+    let MicrophoneArrowRightIcon = tmp(15010).GroupArrowDownIcon;
   } else {
-    MicrophoneArrowRightIcon = tmp(15008).MicrophoneArrowRightIcon;
+    MicrophoneArrowRightIcon = tmp(15012).MicrophoneArrowRightIcon;
   }
   let obj2 = {
     onPress: function handleSetSelfSpeaker() {
@@ -59,7 +59,7 @@ function ManageSelfSpeakerRow(channel) {
     trailing: null,
   };
   const tmp5Result = useAudienceRequestToSpeakStateDefault(stateFromStores, id);
-  obj2.trailing = closure_9(channel(1189).Icon, { source: _modDef15010 });
+  obj2.trailing = closure_9(channel(1189).Icon, { source: _modDef15014 });
   return closure_9(channel(7023).TableRow, obj2);
 }
 const View = fn(17).View;
@@ -133,7 +133,7 @@ export default function RequestToSpeakActionSheet(channelId) {
     };
     const obj9 = { hasIcons: true, children: null };
     const obj10 = { channel: stateFromStores };
-    const items2 = [closure_9(tmp(15011).RequestToSpeakSwitchRow, obj10)];
+    const items2 = [closure_9(tmp(15015).RequestToSpeakSwitchRow, obj10)];
     const obj11 = { channel: stateFromStores };
     items2[1] = closure_9(ManageSelfSpeakerRow, obj11);
     obj9.children = items2;
@@ -154,13 +154,13 @@ export default function RequestToSpeakActionSheet(channelId) {
     const obj16 = { channel: stateFromStores, height: null };
     const _Math = Math;
     obj16.height = Math.max(first1 - first - 8, 0);
-    items4[1] = closure_9(tmp3(15016), obj16);
+    items4[1] = closure_9(tmp3(15020), obj16);
     obj7.children = items4;
     obj6.children = closure_10(tmp(5925).Stack, obj7);
     obj5.children = closure_9(tmp(7162).BottomSheetScrollView, obj6);
     obj4.children = closure_9(tmp(7819).BottomSheet, obj5);
     tmp14 = closure_9(tmp(7835).AnalyticsLocationProvider, obj4);
-    const tmp3Result = tmp3(15016);
+    const tmp3Result = tmp3(15020);
   }
   return tmp14;
 }

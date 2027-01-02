@@ -43,8 +43,8 @@ function dismissChannelSecondaryViewChat(id) {
   }
   const obj3 = require("RootNavigationRef");
 }
-const AppChannelInlineChatStore = fn(9311);
-({ closeAppChannelInlineChat: hasOwnProperty, openAppChannelInlineChat: closure_6 } = AppChannelInlineChatStore);
+const AppChannelChatPanelStore = fn(9311);
+({ closeAppChannelChatPanel: hasOwnProperty, openAppChannelChatPanel: closure_6 } = AppChannelChatPanelStore);
 const Constants = fn(1071);
 ({ ChannelTypes: metroImportDefault, ME: closure_8 } = Constants);
 const size = fn(2);
@@ -66,9 +66,7 @@ export default function openChannelSecondaryViewChat(guildId, channelId) {
   if (basicChannel != null) {
     type = basicChannel.type;
   }
-  if (type === constants.GUILD_APP) {
-    closure_6(channelId);
-  } else {
+  if (!closure_6(channelId, obj4)) {
     const result = require("RootNavigationRef").runWhenRootNavigationReady(() => {
       const rootNavigationRef = RootNavigationRef.getRootNavigationRef();
       if (rootNavigationRef != null) {
@@ -76,9 +74,10 @@ export default function openChannelSecondaryViewChat(guildId, channelId) {
         rootNavigationRef.navigate("channel-secondary-view-chat", obj2, { pop: true });
       }
     });
-    const obj4 = require("RootNavigationRef");
+    const obj5 = require("RootNavigationRef");
   }
   let obj2 = { guildId: tmp2, channelId };
+  obj4 = { queueIfUnmounted: type === constants.GUILD_APP };
 }
 export function getChannelSecondaryViewChatIndex(channelId) {
   _require = channelId;
@@ -111,9 +110,7 @@ export function presentChannelSecondaryViewChat(guildId, channelId) {
   if (basicChannel != null) {
     type = basicChannel.type;
   }
-  if (type === constants.GUILD_APP) {
-    closure_6(channelId);
-  } else {
+  if (!closure_6(channelId, obj2)) {
     const result = require("RootNavigationRef").runWhenRootNavigationReady(() => {
       const rootNavigationRef = RootNavigationRef.getRootNavigationRef();
       if (rootNavigationRef != null) {
@@ -121,8 +118,9 @@ export function presentChannelSecondaryViewChat(guildId, channelId) {
         rootNavigationRef.navigate("channel-secondary-view-chat", obj2, { pop: true });
       }
     });
-    const obj2 = require("RootNavigationRef");
+    const obj3 = require("RootNavigationRef");
   }
+  obj2 = { queueIfUnmounted: type === constants.GUILD_APP };
 }
 export { dismissChannelSecondaryViewChat };
 export function useDismissChannelSecondaryViewChatOnFrameDeepLink(channelId) {

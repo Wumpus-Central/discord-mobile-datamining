@@ -9,18 +9,18 @@ const result = size.fileFinishedImporting("modules/themes/native/useNativeThemeU
 export default function useNativeThemeUpdater() {
   closure_0 = noop.useRef(ThemeStore.theme);
   const layoutEffect = noop.useLayoutEffect(() => {
-    closure_0(20433).updateVisualRefresh(true);
+    closure_0(20446).updateVisualRefresh(true);
   }, []);
   const layoutEffect1 = noop.useLayoutEffect(() => {
     function handleThemeUpdate() {
       const theme = ThemeStore.theme;
       if (theme !== handleThemeUpdate.current) {
         handleThemeUpdate.current = theme;
-        handleThemeUpdate(20434).updateTheme(theme);
-        const obj = handleThemeUpdate(20434);
+        handleThemeUpdate(20447).updateTheme(theme);
+        const obj = handleThemeUpdate(20447);
       }
     }
-    handleThemeUpdate(20434).updateTheme(ThemeStore.theme);
+    handleThemeUpdate(20447).updateTheme(ThemeStore.theme);
     ThemeStore.addChangeListener(handleThemeUpdate);
     return () => {
       ThemeStore.removeChangeListener(handleThemeUpdate);

@@ -19,7 +19,7 @@ let closure_13 = async function _navigateToGuild() {
     category_id: closure_129_3,
     location: closure_129_4,
   });
-  await "JSON";
+  await "Icon";
   closure_1 = tmp2;
   ({
     loadId: closure_129_0,
@@ -29,9 +29,9 @@ let closure_13 = async function _navigateToGuild() {
     analyticsLocation: closure_129_4,
     options: closure_129_5,
   } = closure_0);
-  return "formatToPlainString";
+  return "Set";
 };
-const GlobalDiscoveryServersConstants = fn(9450);
+const GlobalDiscoveryServersConstants = fn(9451);
 ({
   GlobalDiscoveryServerTab: closure_6,
   FEATURED_GUILDS_CACHE_DURATION: metroImportDefault,
@@ -216,15 +216,16 @@ export function fromDiscoverableGuildSearchResult(id) {
     presenceCount: null,
     memberCount: null,
     premiumSubscriptionCount: "DARK",
-    preferredLocale: "backgroundColor",
+    preferredLocale: "error",
     discoverySplash: null,
-    emojis: [],
+    emojis: "All enabled",
   };
   ({
     approximate_presence_count: obj.presenceCount,
     approximate_member_count: obj.memberCount,
     discovery_splash: obj.discoverySplash,
   } = id);
+  obj.emojis = [];
   return obj;
 }
 export function getLanguageCodeFallback() {

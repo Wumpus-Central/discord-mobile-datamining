@@ -150,7 +150,7 @@ export default function ConjureNativeAudioAttachment(projectId) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -196,12 +196,12 @@ export default function ConjureNativeAudioAttachment(projectId) {
             return obj;
           } else {
             c3 = 3;
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
           closure_129_6(true);
           closure_129_5(true);
           c3 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         } catch (tmp25) {
           c3 = tmp;
           throw tmp25;
@@ -238,7 +238,7 @@ export default function ConjureNativeAudioAttachment(projectId) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -282,7 +282,7 @@ export default function ConjureNativeAudioAttachment(projectId) {
               closure_129_5(true);
             }
             c3 = 3;
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         } catch (tmp25) {
           c3 = tmp;

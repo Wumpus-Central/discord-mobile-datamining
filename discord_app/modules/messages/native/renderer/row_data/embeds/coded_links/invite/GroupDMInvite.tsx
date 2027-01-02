@@ -53,8 +53,8 @@ export function createGroupDMInvite(invite, arg1, theme) {
   }
   let channelIconSource = null;
   if (null != channel) {
-    channelIconSource = tmp8(11535).getChannelIconSource(channel);
-    const tmp8Result = tmp8(11535);
+    channelIconSource = tmp8(11541).getChannelIconSource(channel);
+    const tmp8Result = tmp8(11541);
   }
   let uri = null;
   if (null != channelIconSource) {

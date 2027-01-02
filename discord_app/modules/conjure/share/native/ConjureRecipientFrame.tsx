@@ -554,13 +554,13 @@ export default function ConjureRecipientFrame(onClose) {
   const tmp11 = useConjureSharedProjectFrameDefault(shared.project, shared.application, obj2);
   importDefault = tmp11;
   const obj = onClose(504);
-  const sharedFrameDestinationLabel = onClose(13050).useSharedFrameDestinationLabel(
+  const sharedFrameDestinationLabel = onClose(13061).useSharedFrameDestinationLabel(
     shared.project,
     shared.application,
     obj2,
   );
   let id = null;
-  const obj3 = onClose(13050);
+  const obj3 = onClose(13061);
   if (!demo) {
     id = null;
     if ("ready" === state) {
@@ -607,7 +607,7 @@ export default function ConjureRecipientFrame(onClose) {
       const obj9 = {
         variant: "tertiary",
         size: "sm",
-        icon: closure_8(tmp9(13066).RefreshIcon, { size: "xs" }),
+        icon: closure_8(tmp9(13077).RefreshIcon, { size: "xs" }),
         accessibilityLabel: null,
         onPress: null,
       };
@@ -625,10 +625,10 @@ export default function ConjureRecipientFrame(onClose) {
     items5[1] = obj11;
     obj10.style = items5;
     if ("ready" === state) {
-      const obj12 = { frameId, level: tmp9(12319).FrameStackLevel.AboveAppContent, presentation: null };
+      const obj12 = { frameId, level: tmp9(12330).FrameStackLevel.AboveAppContent, presentation: null };
       const obj13 = { layoutMode: FrameLayoutModes.FOCUSED };
       obj12.presentation = obj13;
-      const items6 = [closure_8(tmp2(13068), obj12)];
+      const items6 = [closure_8(tmp2(13079), obj12)];
       let tmp18Result3 = null;
       if (!demo) {
         tmp18Result3 = null;
@@ -641,7 +641,7 @@ export default function ConjureRecipientFrame(onClose) {
       items6[1] = tmp18Result3;
       obj14.children = items6;
       let tmp18Result4 = closure_9(closure_10, obj14);
-      const tmp2Result7 = tmp2(13068);
+      const tmp2Result7 = tmp2(13079);
     } else if ("loading" === state) {
       const obj15 = { style: tmp4.spinner, children: closure_8(tmp9(6868).ActivityIndicator, {}) };
       tmp18Result4 = closure_8(closure_5, obj15);

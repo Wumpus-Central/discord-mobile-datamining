@@ -25,7 +25,7 @@ let closure_8 = async function _sendGameOrganizationInvite(arg0, arg1, arg2, arg
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -163,7 +163,7 @@ let closure_8 = async function _sendGameOrganizationInvite(arg0, arg1, arg2, arg
     }
   })();
 };
-const setSendState = fn(10991).setSendState;
+const setSendState = fn(10992).setSendState;
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const InviteSendStates = fn(6038).InviteSendStates;
 const map = new Map();

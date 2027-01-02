@@ -53,14 +53,14 @@ export default function OrbsArcadeGameContextMenu(game) {
     obj.label = intl.string(util.t["3AT3DL"]);
     obj.IconComponent = CircleQuestionIcon.CircleQuestionIcon;
     obj.action = function action() {
-      const result = game(17790).trackOrbsArcadeCtaClicked(
+      const result = game(17795).trackOrbsArcadeCtaClicked(
         id,
-        game(17790).OrbsArcadeCta.WHAT_IS_ORBS_ARCADE,
-        game(17790).OrbsArcadeCtaLocation.GAME_TILE,
+        game(17795).OrbsArcadeCta.WHAT_IS_ORBS_ARCADE,
+        game(17795).OrbsArcadeCtaLocation.GAME_TILE,
         surface,
       );
-      const obj = game(17790);
-      const result1 = game(17791).openOrbsArcadeInfoSheet(id.id, surface);
+      const obj = game(17795);
+      const result1 = game(17796).openOrbsArcadeInfoSheet(id.id, surface);
     };
     items = [obj];
     return items;
@@ -92,7 +92,7 @@ export default function OrbsArcadeGameContextMenu(game) {
   } else {
     items4 = [memo];
   }
-  return jsx(game(10251).ContextMenu, {
+  return jsx(game(10252).ContextMenu, {
     items: items4,
     triggerOnTap: true,
     children(ref) {

@@ -14,7 +14,7 @@ let obj = {
   skuId: "123",
   skuProductLine: null,
   skuApplicationId: "DARK",
-  loadId: "String",
+  loadId: "format",
   analyticsLocations: null,
   analyticsSourceLocation: null,
   isRedeeming: false,

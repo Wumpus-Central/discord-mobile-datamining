@@ -97,6 +97,6 @@ export default function UserSettingsVoiceInputOptions() {
   }
   items1[1] = tmp4Result;
   obj2.children = items1;
-  return closure_8(inputMode(15044).UserSettingsTableRowGroup, obj2);
+  return closure_8(inputMode(15048).UserSettingsTableRowGroup, obj2);
 }
 export { handleInputModePress };

@@ -6,9 +6,9 @@ const require = globalThis.__r;
 
 const require = fn;
 let obj = {};
-obj[fn(9635).GameProfileNavTab.OVERVIEW] = fn(9610).GameProfileTrackActionActions.Overview;
-obj[fn(9635).GameProfileNavTab.COMMUNITIES] = fn(9610).GameProfileTrackActionActions.Communities;
-obj[fn(9635).GameProfileNavTab.COMMERCE] = fn(9610).GameProfileTrackActionActions.GameShop;
+obj[fn(9636).GameProfileNavTab.OVERVIEW] = fn(9611).GameProfileTrackActionActions.Overview;
+obj[fn(9636).GameProfileNavTab.COMMUNITIES] = fn(9611).GameProfileTrackActionActions.Communities;
+obj[fn(9636).GameProfileNavTab.COMMERCE] = fn(9611).GameProfileTrackActionActions.GameShop;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/game_profile/hooks/useGameProfileNavigation.tsx");
 

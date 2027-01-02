@@ -154,16 +154,16 @@ export function useOutboundPromotions() {
       let result = !hasItem;
       if (!hasItem) {
         const obj2 = { promotionType: promotion.promotionType };
-        result = false === flag(9894).isRecurringPromotion(obj2);
-        const obj = flag(9894);
+        result = false === flag(9895).isRecurringPromotion(obj2);
+        const obj = flag(9895);
       }
       if (result) {
-        result = !flag(9894).isDedicatedSurfacePromotion(promotion);
-        const obj3 = flag(9894);
+        result = !flag(9895).isDedicatedSurfacePromotion(promotion);
+        const obj3 = flag(9895);
       }
       if (result) {
-        result = flag(9894).shouldShowOutboundPromotionOnPlatform(promotion);
-        const obj4 = flag(9894);
+        result = flag(9895).shouldShowOutboundPromotionOnPlatform(promotion);
+        const obj4 = flag(9895);
       }
       return result;
     });

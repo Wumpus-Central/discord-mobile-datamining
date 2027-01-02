@@ -8,11 +8,11 @@ import ActionSheetActionCreatorsDefault from "../../action_sheet/native/ActionSh
 import Text_Text from "../../../design/components/Text/native/Text.tsx";
 import useUserLinks from "../hooks/useUserLinks.tsx";
 import FamilyCenterUtils from "../FamilyCenterUtils.tsx";
-import _modDef10552 from "../../../../_runtime/metro/10552__.js";
+import _modDef10553 from "../../../../_runtime/metro/10553__.js";
 import TouchableHitBoxDefault from "../../../design/void/TouchableHitBox/native/TouchableHitBox.tsx";
 import useAgeSpecificText from "../hooks/useAgeSpecificText.tsx";
 import useIsParentExperienceDefault from "../hooks/useIsParentExperience.tsx";
-import _modDef17564 from "../../../../_runtime/metro/17564__.js";
+import _modDef17569 from "../../../../_runtime/metro/17569__.js";
 import FamilyCenterUsernameHeaderDefault from "FamilyCenterUsernameHeader.tsx";
 import useSelectedTeenUser from "../hooks/useSelectedTeenUser.tsx";
 import FamilyCenterActivityTotalDefault from "FamilyCenterActivityTotal.tsx";
@@ -48,7 +48,7 @@ function FamilyCenterActivityCardPrefaceText() {
   let tmp14 = null;
   const ageSpecificText1 = obj6.useAgeSpecificText(intl3.string(_modDef2935.n6LOrh), intl4.string(_modDef2935.JNLpDZ));
   if (!tmp4) {
-    const obj8 = { color: tmp.icon.color, source: _modDef17564, style: tmp.icon };
+    const obj8 = { color: tmp.icon.color, source: _modDef17569, style: tmp.icon };
     tmp14 = React5(native.Icon, obj8);
   }
   items = [tmp14, ,];
@@ -74,7 +74,7 @@ function FamilyCenterActivityCardPrefaceText() {
   const tmp2Result = TouchableHitBoxDefault;
   obj10.children = React5(native.Icon, {
     color: tmp.icon.color,
-    source: _modDef10552,
+    source: _modDef10553,
     size: native.Icon.Sizes.EXTRA_SMALL,
     style: tmp.icon,
   });
@@ -195,8 +195,8 @@ class FamilyCenterActivityCardAccountSelect {
             });
           };
           obj2.selectedItem = tmp.id;
-          obj.openLazy(asyncRequireImpl(9375, dependencyMap.paths), FamilyCenterTeenAccountSelect, obj2);
-          const tmp5 = asyncRequireImpl(9375, dependencyMap.paths);
+          obj.openLazy(asyncRequireImpl(9376, dependencyMap.paths), FamilyCenterTeenAccountSelect, obj2);
+          const tmp5 = asyncRequireImpl(9376, dependencyMap.paths);
         }
       };
       tmp12 = closure_15;
@@ -287,7 +287,7 @@ const memoResult = noop.memo((arg0) => {
   const obj3 = {
     avatarStyle: tmp.avatar,
     user,
-    guildId: "JSON",
+    guildId: "Icon",
     disablePlaceholder: null,
     avatarDecoration: user.avatarDecoration,
     size: NORMAL,

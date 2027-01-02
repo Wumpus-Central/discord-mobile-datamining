@@ -43,7 +43,7 @@ export default function useGuildPowerupsBoostAction(arg0, arg1, arg2, arg3, arg4
           const obj4 = { value, done: true };
           return obj4;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -64,8 +64,8 @@ export default function useGuildPowerupsBoostAction(arg0, arg1, arg2, arg3, arg4
                 tmp15 = dependencyMap;
                 if (dependencyMap > 0) {
                   if (!handleMobileWebRedirectCheckout.hasFetched) {
-                    items = [tmp2(10461).init()];
-                    let obj2 = tmp2(10461);
+                    items = [tmp2(10462).init()];
+                    let obj2 = tmp2(10462);
                     items[1] = tmp3(8691).fetchGuildBoostSlots();
                     dependencyMap = 1;
                     c3 = 1;
@@ -120,8 +120,8 @@ export default function useGuildPowerupsBoostAction(arg0, arg1, arg2, arg3, arg4
               }
               const obj = guildId(dependencyMap[9]);
             };
-            const result = tmp3(14173).launchGuildBoostFlowOrAlert(obj10);
-            const obj6 = tmp3(14173);
+            const result = tmp3(14180).launchGuildBoostFlowOrAlert(obj10);
+            const obj6 = tmp3(14180);
           }
           const obj5 = tmp3(8688);
         } catch (tmp50) {

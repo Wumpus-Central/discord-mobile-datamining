@@ -8,8 +8,8 @@ import FastImageDefault from "../../../../components_native/common/FastImage.tsx
 import CheckmarkSmallIcon from "../../../../design/components/Icon/native/redesign/generated/CheckmarkSmallIcon.tsx";
 import ConjurePlanBotPreviewDefault from "../../plan/native/ConjurePlanBotPreview.tsx";
 import ConjurePlanAutomodExamplesDefault from "../../plan/native/ConjurePlanAutomodExamples.tsx";
-import _modDef11391 from "../../../../../_runtime/metro/11391__.js";
-import _modDef11392 from "../../../../../_runtime/metro/11392__.js";
+import _modDef11388 from "../../../../../_runtime/metro/11388__.js";
+import _modDef11389 from "../../../../../_runtime/metro/11389__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 const require = globalThis.__r;
@@ -227,7 +227,7 @@ function SurfaceMockup(surface) {
             importantForAccessibility: "no-hide-descendants",
             children: null,
           };
-          const obj44 = { source: _modDef11391, style: StyleSheet.absoluteFill, resizeMode: "cover" };
+          const obj44 = { source: _modDef11388, style: StyleSheet.absoluteFill, resizeMode: "cover" };
           const items20 = [closure_6(FastImageDefault, obj44), ,];
           const obj45 = { style: tmp.voiceRoomHud, children: null };
           const obj46 = { style: tmp.voiceHudPill, children: null };
@@ -267,7 +267,7 @@ function SurfaceMockup(surface) {
             importantForAccessibility: "no-hide-descendants",
             children: null,
           };
-          const obj50 = { source: _modDef11392, style: StyleSheet.absoluteFill, resizeMode: "cover" };
+          const obj50 = { source: _modDef11389, style: StyleSheet.absoluteFill, resizeMode: "cover" };
           const items22 = [closure_6(FastImageDefault, obj50), ,];
           const obj51 = { style: tmp.overlayScrim };
           items22[1] = closure_6(View, obj51);

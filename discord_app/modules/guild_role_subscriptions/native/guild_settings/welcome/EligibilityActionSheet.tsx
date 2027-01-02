@@ -29,8 +29,8 @@ export default function EligibilityActionSheet(onRequireModeratorMFAClick) {
         onEnableMFAClick() {
           closure_1_1(5835).hideActionSheet(closure_1_7);
           const obj = closure_1_1(5835);
-          closure_1_1(9448).close();
-          const obj2 = closure_1_1(9448);
+          closure_1_1(9449).close();
+          const obj2 = closure_1_1(9449);
           onRequireModeratorMFAClick(8442).openUserSettings({ screen: constants.ACCOUNT });
         },
         onRequireModeratorMFAClick() {

@@ -448,7 +448,7 @@ let closure_46 = async function _transitionToGuildFromEventInvite(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "Icon", done: null };
     }
   } else {
     try {
@@ -482,7 +482,7 @@ let closure_46 = async function _transitionToGuildFromEventInvite(arg0) {
         return obj;
       }
       c1 = 3;
-      return { value: "JSON", done: null };
+      return { value: "Icon", done: null };
     } catch (tmp12) {
       c1 = tmp;
       throw tmp12;
@@ -550,13 +550,13 @@ export default {
                     closure_2 = closure_1_2;
                     if (obj.isDispatching()) {
                       let resolved = Promise.resolve();
-                      let nextPromise = resolved.then(/* F96624 */ function() { ... });
+                      let nextPromise = resolved.then(/* F96677 */ function() { ... });
                     } else {
                       let obj2 = { type: "INVITE_RESOLVE", code: closure_1_0 };
                       closure_2_1(closure_2_3[40]).dispatch(obj2);
                       let invite = closure_2_21.getInvite(closure_1_0);
                       let tmp4Result = closure_2_1(closure_2_3[40]);
-                      nextPromise = closure_2_1(closure_2_3[41])(closure_1_0, closure_1_1, closure_1_2).then(/* F96625 */ function() { ... });
+                      nextPromise = closure_2_1(closure_2_3[41])(closure_1_0, closure_1_1, closure_1_2).then(/* F96678 */ function() { ... });
                       let promise = closure_2_1(closure_2_3[41])(closure_1_0, closure_1_1, closure_1_2);
                     }
                     return nextPromise;
@@ -650,7 +650,7 @@ export default {
       tmp(572).dispatch(obj2);
       dependencyMap = InviteStore.getInvite(code);
       const tmpResult = tmp(572);
-      return tmp(15686)(code, arg1, arg2).then((result) => {
+      return tmp(15690)(code, arg1, arg2).then((result) => {
         ({ invite, code, cancelled, status, rateLimitedLocally } = result);
         if (cancelled) {
           if (closure_2_21.getInvite(code) === closure_3) {
@@ -720,7 +720,7 @@ export default {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -827,7 +827,7 @@ export default {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -1061,7 +1061,7 @@ export default {
               const obj2 = { value, done: true };
               return obj2;
             } else {
-              return { value: "JSON", done: null };
+              return { value: "Icon", done: null };
             }
           } else {
             try {
@@ -1923,8 +1923,8 @@ export default {
         hasItem = features.includes(constants3.HUB);
       }
       if (hasItem) {
-        obj(15691).onOpenHubInvite(flags);
-        const obj6 = obj(15691);
+        obj(15695).onOpenHubInvite(flags);
+        const obj6 = obj(15695);
       }
     }
     let num = flags.flags;
@@ -1940,10 +1940,10 @@ export default {
       if (!hasFlagResult) {
         if (flags.new_member) {
           if (tmp6Result3.inviteGuildHasPendingMemberDisabledVerification(guild)) {
-            const result1 = tmp6(15692).openVerificationModalOrTransitionToApplication(guild.id);
-            const tmp6Result4 = tmp6(15692);
+            const result1 = tmp6(15696).openVerificationModalOrTransitionToApplication(guild.id);
+            const tmp6Result4 = tmp6(15696);
           }
-          tmp6Result3 = tmp6(15692);
+          tmp6Result3 = tmp6(15696);
         }
       }
     }
@@ -2407,9 +2407,9 @@ export default {
       const obj4 = require("DynamicLinkTemplates");
     }
     let obj3 = { type: "INVITE_APP_OPENING", code };
-    const attemptId = tmp18(15694).generateAttemptId();
+    const attemptId = tmp18(15698).generateAttemptId();
     inviteType = undefined;
-    const tmp18Result = tmp18(15694);
+    const tmp18Result = tmp18(15698);
     if (inviteType != null) {
       inviteType = inviteType.inviteType;
     }

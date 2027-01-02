@@ -109,12 +109,16 @@ export default noop.memo(function TextChannel(channel) {
   const tmp = closure_15(muted, selected);
   const id = channel.id;
   const guild_id = channel.guild_id;
-  const tmp4 = channel.type === channel(id[16]).ChannelTypes.GUILD_APP;
-  closure_4 = tmp4;
-  const ref = guild_id.useRef(null);
-  items = [ChannelStore, GatedChannelStore, PermissionStore, ReadStateStore, UserGuildSettingsStore, ref];
+  items = [
+    ChannelStore,
+    GatedChannelStore,
+    PermissionStore,
+    ReadStateStore,
+    UserGuildSettingsStore,
+    EmbeddedActivitiesStore,
+  ];
   const items1 = [channel, id];
-  const stateFromStoresObject = channel(id[17]).useStateFromStoresObject(
+  const stateFromStoresObject = channel(id[16]).useStateFromStoresObject(
     items,
     () => {
       const channelRoleSubscriptionStatus = useChannelRoleSubscriptionStatus.getChannelRoleSubscriptionStatus(
@@ -159,55 +163,50 @@ export default noop.memo(function TextChannel(channel) {
   );
   ({ hasUnread, mentionCount, isSubscriptionGated, needSubscriptionToAccess, resolvedUnreadSetting } =
     stateFromStoresObject);
-  const items2 = [id, guild_id, tmp4];
+  const items2 = [id, guild_id];
   const callback = guild_id.useCallback(() => {
     ChannelActionCreatorsDefault.preload(guild_id, id);
     const result = preloadChannelAppFrame.preloadChannelAppFrame(id);
-    if (closure_4) {
-      const result1 = AppChannelTransition.measureAppChannelTransitionOrigin(id, ref.current);
-      const tmp4Result = AppChannelTransition;
-    }
+    const result1 = AppChannelTransition.captureAppChannelPipOrigin(id);
   }, items2);
-  const items3 = [id, tmp4, isSuggestedSection];
+  const items3 = [id, isSuggestedSection];
   const callback1 = guild_id.useCallback(() => {
-    if (closure_4) {
-      const result = AppChannelTransition.measureAppChannelTransitionOrigin(id, ref.current);
-    }
-    let tmp7;
+    const result = AppChannelTransition.captureAppChannelPipOrigin(id);
+    let tmp4;
     if (isSuggestedSection) {
       const obj3 = { source: RoutingSourcesDefault.CHANNEL_LIST_SUGGESTED_SECTION };
-      tmp7 = obj3;
+      tmp4 = obj3;
     }
-    transitionToChannel.transitionToChannel(id, tmp7);
+    transitionToChannel.transitionToChannel(id, tmp4);
   }, items3);
   const items4 = [id];
   const callback2 = guild_id.useCallback(() => {
     const result = openChannelLongPressActionSheet.openChannelLongPressActionSheet(id);
   }, items4);
-  let tmp10 = hasUnread;
+  let tmp8 = hasUnread;
   if (hasUnread) {
-    tmp10 = !muted;
+    tmp8 = !muted;
   }
-  let obj = channel(id[17]);
-  const channelMode = channel(id[25]).getChannelMode({
+  let obj = channel(id[16]);
+  const channelMode = channel(id[24]).getChannelMode({
     muted,
     selected,
-    unread: tmp10,
+    unread: tmp8,
     resolvedUnreadSetting,
     mentionCount,
     locked: false,
     channel,
   });
-  const tmp2Result = channel(id[25]);
-  const isActivitiesInTextEnabled = channel(id[26]).useIsActivitiesInTextEnabled(id);
-  const tmp2Result8 = channel(id[26]);
-  ({ frameId, runningLabel, userMuted } = isSuggestedSection(id[27])(channel));
+  const tmp2Result = channel(id[24]);
+  const isActivitiesInTextEnabled = channel(id[25]).useIsActivitiesInTextEnabled(id);
+  const tmp2Result8 = channel(id[25]);
+  ({ frameId, runningLabel, userMuted } = isSuggestedSection(id[26])(channel));
   if (userMuted) {
-    let WaveformSlashIcon = tmp2(tmp3[28]).WaveformSlashIcon;
+    let WaveformSlashIcon = tmp2(tmp3[27]).WaveformSlashIcon;
   } else {
     WaveformSlashIcon = null;
-    if (tmp15) {
-      WaveformSlashIcon = tmp2(tmp3[29]).WaveformIcon;
+    if (tmp13) {
+      WaveformSlashIcon = tmp2(tmp3[28]).WaveformIcon;
     }
   }
   if (channel.isRulesChannel) {
@@ -219,14 +218,14 @@ export default noop.memo(function TextChannel(channel) {
     BookCheckIcon = tmp2(tmp3[14]).getChannelIconComponent(channel, { isRulesChannel: false });
     const tmp2Result10 = tmp2(tmp3[14]);
   }
-  const tmp14 = isSuggestedSection(id[27])(channel);
-  const tmp17 = null != runningLabel;
+  const tmp12 = isSuggestedSection(id[26])(channel);
+  const tmp15 = null != runningLabel;
   const tmp2Result11 = channel(id[15]);
   const BaseChannelIconResult = channel(id[15]).BaseChannelIcon({
     mode: channelMode,
     source: channelIcon,
     IconComponent: BookCheckIcon,
-    isChannelLive: tmp17,
+    isChannelLive: tmp15,
   });
   let obj2 = {
     channel,
@@ -237,41 +236,37 @@ export default noop.memo(function TextChannel(channel) {
     needSubscriptionToAccess: null,
   };
   let num = 0;
-  const tmp20 = isSuggestedSection(id[30])(channel);
+  const tmp18 = isSuggestedSection(id[29])(channel);
   if (isActivitiesInTextEnabled) {
     num = stateFromStoresObject.embeddedActivitiesCount;
   }
   obj2.embeddedActivitiesCount = num;
   obj2.isSubscriptionGated = isSubscriptionGated;
   obj2.needSubscriptionToAccess = needSubscriptionToAccess;
-  const tmp13Result1Result = isSuggestedSection(id[31])(obj2);
+  const tmp11Result1Result = isSuggestedSection(id[30])(obj2);
   let obj3 = { experimental_useNativeText: true, lineClamp: 1, style: tmp.channelLabelText };
-  const tmp13Result2 = isSuggestedSection(id[31]);
+  const tmp11Result2 = isSuggestedSection(id[30]);
   const merged = Object.assign(channel(id[15]).useChannelNameTextProps(channelMode));
-  obj3.children = tmp20;
-  const tmp25 = closure_13(channel(id[32]).Text, obj3);
-  let tmp28;
-  if (tmp4) {
-    tmp28 = ref;
-  }
-  const obj4 = { ref: tmp28, collapsable: !tmp4, style: null, children: null };
-  const items5 = [tmp.row, null != subtitle && tmp.rowWithSubtitle];
-  obj4.style = items5;
+  obj3.children = tmp18;
+  const tmp23 = closure_13(channel(id[31]).Text, obj3);
+  const items5 = [tmp.row];
+  const obj4 = { style: items5, children: null };
+  items5[1] = null != subtitle && tmp.rowWithSubtitle;
   const items6 = [BaseChannelIconResult, , ,];
-  let tmp26Result = tmp25;
+  let tmp24Result = tmp23;
   if (null != subtitle) {
     const obj5 = { style: tmp.channelLabel, children: null };
-    const items7 = [tmp25];
+    const items7 = [tmp23];
     const obj6 = { experimental_useNativeText: true, lineClamp: 1 };
     const merged1 = Object.assign(tmp2(tmp3[15]).getChannelSubtitleTextProps(channelMode));
     const tmp2Result13 = tmp2(tmp3[15]);
-    obj6.children = tmp2(tmp3[33]).getChannelSubtitleData(subtitle).subtitle;
-    items7[1] = closure_13(tmp2(tmp3[32]).Text, obj6);
+    obj6.children = tmp2(tmp3[32]).getChannelSubtitleData(subtitle).subtitle;
+    items7[1] = closure_13(tmp2(tmp3[31]).Text, obj6);
     obj5.children = items7;
-    tmp26Result = closure_14(tmp27, obj5);
-    const tmp2Result14 = tmp2(tmp3[33]);
+    tmp24Result = closure_14(View, obj5);
+    const tmp2Result14 = tmp2(tmp3[32]);
   }
-  items6[1] = tmp26Result;
+  items6[1] = tmp24Result;
   if (null == WaveformSlashIcon) {
     items6[2] = null;
     const obj7 = {
@@ -282,25 +277,25 @@ export default noop.memo(function TextChannel(channel) {
       needSubscriptionToAccess,
       enableActivities: isActivitiesInTextEnabled,
     };
-    items6[3] = closure_13(isSuggestedSection(tmp3[34]), obj7);
+    items6[3] = closure_13(isSuggestedSection(tmp3[33]), obj7);
     obj4.children = items6;
-    const tmp26Result2 = closure_14(tmp27, obj4);
+    const tmp24Result2 = closure_14(View, obj4);
     if (null != frameId) {
       if (null != runningLabel) {
-        const obj8 = { unread: tmp10, resolvedUnreadSetting };
-        const items8 = [closure_13(isSuggestedSection(tmp3[36]), obj8)];
+        const obj8 = { unread: tmp8, resolvedUnreadSetting };
+        const items8 = [closure_13(isSuggestedSection(tmp3[35]), obj8)];
         const items9 = [, ,];
         ({ container: arr12[0], containerWithClose: arr12[1] } = tmp);
         const obj9 = { style: null, children: null };
         items9[2] = channelMode === tmp2(tmp3[15]).ChannelModes.SELECTED && tmp.selected;
         obj9.style = items9;
-        let tmp23Result = channelMode === tmp2(tmp3[15]).ChannelModes.SELECTED;
-        if (tmp23Result) {
+        let tmp21Result = channelMode === tmp2(tmp3[15]).ChannelModes.SELECTED;
+        if (tmp21Result) {
           const obj10 = { style: tmp.selectedBorder };
-          tmp23Result = closure_13(tmp27, obj10);
+          tmp21Result = closure_13(View, obj10);
         }
         const obj11 = { children: null };
-        const items10 = [tmp23Result, ,];
+        const items10 = [tmp21Result, ,];
         const obj12 = {
           onPressIn: callback,
           onPress: callback1,
@@ -313,25 +308,25 @@ export default noop.memo(function TextChannel(channel) {
           children: null,
         };
         const _HermesInternal = HermesInternal;
-        obj12.accessibilityLabel = "" + tmp13Result1Result + ", " + runningLabel;
+        obj12.accessibilityLabel = "" + tmp11Result1Result + ", " + runningLabel;
         const obj13 = { selected };
         obj12.accessibilityState = obj13;
-        obj12.children = tmp26Result2;
-        items10[1] = closure_13(tmp2(tmp3[37]).AnimatedPressableHighlight, obj12);
+        obj12.children = tmp24Result2;
+        items10[1] = closure_13(tmp2(tmp3[36]).AnimatedPressableHighlight, obj12);
         const obj14 = { style: tmp.appCloseButton, children: null };
         const obj15 = { channel, frameId };
         obj14.children = closure_13(closure_16, obj15);
-        items10[2] = closure_13(tmp27, obj14);
+        items10[2] = closure_13(View, obj14);
         obj9.children = items10;
-        items8[1] = closure_14(tmp27, obj9);
+        items8[1] = closure_14(View, obj9);
         obj11.children = items8;
         let obj20 = obj11;
-        const tmp37 = channelMode === tmp2(tmp3[15]).ChannelModes.SELECTED && tmp.selected;
+        const tmp34 = channelMode === tmp2(tmp3[15]).ChannelModes.SELECTED && tmp.selected;
       }
-      return closure_14(tmp34, obj20);
+      return closure_14(tmp31, obj20);
     }
-    const obj16 = { unread: tmp10, resolvedUnreadSetting };
-    const items11 = [closure_13(isSuggestedSection(tmp3[36]), obj16)];
+    const obj16 = { unread: tmp8, resolvedUnreadSetting };
+    const items11 = [closure_13(isSuggestedSection(tmp3[35]), obj16)];
     const obj17 = {
       onPressIn: callback,
       onPress: callback1,
@@ -345,28 +340,28 @@ export default noop.memo(function TextChannel(channel) {
     };
     const items12 = [tmp.container, channelMode === tmp2(tmp3[15]).ChannelModes.SELECTED && tmp.selected];
     obj17.style = items12;
-    obj17.accessibilityLabel = tmp13Result1Result;
+    obj17.accessibilityLabel = tmp11Result1Result;
     const obj18 = { selected };
     obj17.accessibilityState = obj18;
-    let tmp23Result3 = channelMode === tmp2(tmp3[15]).ChannelModes.SELECTED;
-    if (tmp23Result3) {
+    let tmp21Result3 = channelMode === tmp2(tmp3[15]).ChannelModes.SELECTED;
+    if (tmp21Result3) {
       const obj19 = { style: tmp.selectedBorder };
-      tmp23Result3 = closure_13(tmp27, obj19);
+      tmp21Result3 = closure_13(View, obj19);
     }
     obj20 = { children: null };
-    const items13 = [tmp23Result3, tmp26Result2];
+    const items13 = [tmp21Result3, tmp24Result2];
     obj17.children = items13;
-    items11[1] = closure_14(tmp2(tmp3[37]).AnimatedPressableHighlight, obj17);
+    items11[1] = closure_14(tmp2(tmp3[36]).AnimatedPressableHighlight, obj17);
     obj20.children = items11;
-    const tmp35 = channelMode === tmp2(tmp3[15]).ChannelModes.SELECTED && tmp.selected;
+    const tmp32 = channelMode === tmp2(tmp3[15]).ChannelModes.SELECTED && tmp.selected;
   } else {
     isSuggestedSection(tmp3[11]).colors;
     colors = { size: "xs", color: null, style: null };
     colors.color = userMuted ? colors.ICON_MUTED : colors.ICON_FEEDBACK_POSITIVE;
     colors.style = tmp.appSoundIcon;
     closure_13(WaveformSlashIcon, colors);
-    const tmp31 = userMuted ? colors.ICON_MUTED : colors.ICON_FEEDBACK_POSITIVE;
+    const tmp28 = userMuted ? colors.ICON_MUTED : colors.ICON_FEEDBACK_POSITIVE;
   }
-  const tmp29 = !tmp4;
+  const tmp26 = null != subtitle && tmp.rowWithSubtitle;
   const tmp2Result12 = channel(id[15]);
 });

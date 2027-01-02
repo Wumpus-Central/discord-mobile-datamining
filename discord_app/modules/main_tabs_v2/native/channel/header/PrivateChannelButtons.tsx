@@ -112,9 +112,9 @@ export default noop.memo(function PrivateChannelButtons(channelId) {
   );
   const tmp2Result = channelId(504);
   inappropriateConversationSafetyToolsWarningForChannel =
-    channelId(12436).useInappropriateConversationSafetyToolsWarningForChannel(channelId);
+    channelId(12447).useInappropriateConversationSafetyToolsWarningForChannel(channelId);
   closure_6 = tmp7;
-  const tmp2Result9 = channelId(12436);
+  const tmp2Result9 = channelId(12447);
   const items3 = [visibleParticipants, totalParticipantCount];
   let stateFromStores2 = channelId(504).useStateFromStores(items3, () => {
     let type;
@@ -142,7 +142,7 @@ export default noop.memo(function PrivateChannelButtons(channelId) {
   const tmp2Result10 = channelId(504);
   const items4 = [callParticipants];
   const stateFromStores3 = channelId(504).useStateFromStores(items4, () => callParticipants.supports(constants2.VIDEO));
-  const VideoGuardExperiment = tmp2(15312).VideoGuardExperiment;
+  const VideoGuardExperiment = tmp2(15316).VideoGuardExperiment;
   const videoEnabled = VideoGuardExperiment.useConfig({ location: "PrivateChannelButtons" }).videoEnabled;
   closure_7 = tmp10;
   const tmp2Result11 = channelId(504);
@@ -191,7 +191,7 @@ export default noop.memo(function PrivateChannelButtons(channelId) {
     tmp15 = callParticipants.length > 0;
   }
   closure_11 = tmp15;
-  const tmp17 = screenIndex(15313)({ context: { type: "channel", channel: stateFromStores } });
+  const tmp17 = screenIndex(15317)({ context: { type: "channel", channel: stateFromStores } });
   application = tmp17.application;
   let obj2 = { context: { type: "channel", channel: stateFromStores } };
   const tmp2Result13 = channelId(504);
@@ -294,7 +294,7 @@ export default noop.memo(function PrivateChannelButtons(channelId) {
       AppAnalyticsUtilsDefault.trackWithMetadata(constants.SETTINGS_PANE_VIEWED, obj2);
       const obj4 = { userId: recipientId, channel: stateFromStores, application };
       ActionSheetActionCreatorsDefault.openLazy(
-        asyncRequireImpl(15339, dependencyMap.paths),
+        asyncRequireImpl(15343, dependencyMap.paths),
         "AppDMOptionsBottomSheet",
         obj4,
       );
@@ -342,7 +342,7 @@ export default noop.memo(function PrivateChannelButtons(channelId) {
     };
     const intl7 = tmp2(1114).intl;
     obj3.accessibilityLabel = intl7.string(tmp2(1114).t["+KSnWX"]);
-    obj3.children = closure_21(tmp2(15342).WindowLaunchIcon, { size: "sm" });
+    obj3.children = closure_21(tmp2(15346).WindowLaunchIcon, { size: "sm" });
     let tmp31Result = closure_21(tmp2(7032).PressableOpacity, obj3);
   } else if (tmp17.isAppDM) {
     let tmp50Result2 = null;
@@ -383,7 +383,7 @@ export default noop.memo(function PrivateChannelButtons(channelId) {
         obj6.accessibilityLabel = intl4.string(tmp2(1114).t.kkKapG);
         const items14 = [closure_21(tmp2(6962).ChatIcon, { size: "sm" })];
         if (hasUnread) {
-          let tmp55Result = closure_21(tmp2(15298).ButtonBadge, { badgePosition: "right" });
+          let tmp55Result = closure_21(tmp2(15302).ButtonBadge, { badgePosition: "right" });
         } else {
           tmp55Result = null;
         }
@@ -412,7 +412,7 @@ export default noop.memo(function PrivateChannelButtons(channelId) {
       };
       const intl6 = tmp2(1114).intl;
       obj8.accessibilityLabel = intl6.string(tmp2(1114).t["+1H47t"]);
-      obj8.children = closure_21(tmp2(10949).SettingsIcon, { size: "sm" });
+      obj8.children = closure_21(tmp2(10950).SettingsIcon, { size: "sm" });
       items13[3] = closure_21(tmp2(7032).PressableOpacity, obj8);
       obj4.children = items13;
       tmp50Result2 = closure_22(recipientId, obj4);
@@ -471,7 +471,7 @@ export default noop.memo(function PrivateChannelButtons(channelId) {
       } else {
         if (stateFromStores1) {
           const obj13 = { size: "sm", color: tmp16(575).unsafe_rawColors.RED_400 };
-          let tmp36Result2 = closure_21(tmp2(9314).PhoneHangUpIcon, obj13);
+          let tmp36Result2 = closure_21(tmp2(9315).PhoneHangUpIcon, obj13);
           let tmp39 = closure_21;
         } else {
           let GREEN_360;
@@ -479,7 +479,7 @@ export default noop.memo(function PrivateChannelButtons(channelId) {
             GREEN_360 = tmp16(575).unsafe_rawColors.GREEN_360;
           }
           const obj14 = { size: "sm", color: GREEN_360 };
-          tmp36Result2 = closure_21(tmp2(9312).PhoneCallIcon, obj14);
+          tmp36Result2 = closure_21(tmp2(9313).PhoneCallIcon, obj14);
           tmp39 = closure_21;
         }
         const items16 = [
@@ -551,9 +551,9 @@ export default noop.memo(function PrivateChannelButtons(channelId) {
             const intl2 = tmp2(1114).intl;
             obj17.accessibilityLabel = intl2.string(tmp2(1114).t.oCqlGG);
             if (videoEnabled) {
-              let VideoDenyIcon = tmp2(11626).VideoIcon;
+              let VideoDenyIcon = tmp2(11637).VideoIcon;
             } else {
-              VideoDenyIcon = tmp2(15344).VideoDenyIcon;
+              VideoDenyIcon = tmp2(15348).VideoDenyIcon;
             }
             obj17.children = tmp39(VideoDenyIcon, { size: "sm" });
             tmp39(tmp2(7032).PressableOpacity, obj17);

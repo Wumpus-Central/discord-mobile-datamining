@@ -22,11 +22,11 @@ let obj = {
   CONTEXT_MENU_OPENED: "number_context_menu_opened",
 };
 let obj2 = {
-  guildId: "exports",
+  guildId: "error",
   channelId: "AnalyticEvents",
   channelType: "AnalyticEvents",
   numMediaItems: "t",
-  hasMediaOptions: "unicodeVersion",
+  hasMediaOptions: "id",
   source: false,
   incrementableActions: false,
 };

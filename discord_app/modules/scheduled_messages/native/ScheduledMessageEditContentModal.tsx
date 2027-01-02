@@ -68,7 +68,7 @@ export default function ScheduledMessageEditContentModal(scheduledMessage) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -90,7 +90,7 @@ export default function ScheduledMessageEditContentModal(scheduledMessage) {
               v1 = 1;
               dependencyMap = 1;
               const obj7 = {
-                value: tmp4(10242).editScheduledMessage(scheduledMessage.scheduledMessageId, obj4),
+                value: tmp4(10243).editScheduledMessage(scheduledMessage.scheduledMessageId, obj4),
                 done: false,
               };
               return obj7;
@@ -108,7 +108,7 @@ export default function ScheduledMessageEditContentModal(scheduledMessage) {
               const arr = v1(5974);
             }
             dependencyMap = 3;
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         } catch (tmp9) {
           dependencyMap = tmp;

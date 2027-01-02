@@ -58,11 +58,11 @@ export default noop.memo(function TextChannel(subtitle) {
   let arr4;
   dependencyMap = undefined;
   const isForumLikeChannelResult = channel.isForumLikeChannel();
-  const channelUnreadBadgeState = channel(19263).useChannelUnreadBadgeState(channel, flag);
+  const channelUnreadBadgeState = channel(19288).useChannelUnreadBadgeState(channel, flag);
   ({ newChannel, unread, resolvedUnreadSetting, mentionCount } = channelUnreadBadgeState);
   ({ optInEnabled, isMentionLowImportance } = channelUnreadBadgeState);
   const tmp5 = closure_12(flag, unread);
-  let obj = channel(19263);
+  let obj = channel(19288);
   const obj2 = channel(7949);
   items = [ActiveJoinedThreadsStore];
   const stateFromStores = channel(504).useStateFromStores(items, () =>
@@ -73,24 +73,24 @@ export default noop.memo(function TextChannel(subtitle) {
   const stateFromStores1 = channel(504).useStateFromStores(items1, () => ChannelStore.getChannel(channel.parent_id));
   const obj4 = channel(504);
   const tmp9 = arr4(6023)(stateFromStores1);
-  const unreadThreadsCountForParent = channel(9317).useUnreadThreadsCountForParent(channel.guild_id, channel.id);
+  const unreadThreadsCountForParent = channel(9318).useUnreadThreadsCountForParent(channel.guild_id, channel.id);
   let tmp12 = unread;
-  const tmp2Result = channel(9317);
+  const tmp2Result = channel(9318);
   if (unread) {
     tmp12 = !flag;
   }
-  const tmp8ResultResult = arr4(18063)(channel, { unread: tmp12 });
-  const tmp8Result = arr4(18063);
+  const tmp8ResultResult = arr4(18068)(channel, { unread: tmp12 });
+  const tmp8Result = arr4(18068);
   const isChannelSpoilerGated = channel(6097).useIsChannelSpoilerGated(channel);
   const tmp2Result8 = channel(6097);
   const fontScale = channel(5947).useFontScale();
   const tmp2Result9 = channel(5947);
   const items2 = [LocaleStore];
   const stateFromStores2 = channel(504).useStateFromStores(items2, () => locale.locale);
-  const tmp17 = arr4(20455)();
+  const tmp17 = arr4(20468)();
   const tmp2Result10 = channel(504);
   ({ isSubscriptionGated, needSubscriptionToAccess } = arr4(6904)(channel.id));
-  arr4 = tmp8(13716)(channel);
+  arr4 = tmp8(13723)(channel);
   if (null != tmp8ResultResult) {
     if (!isChannelSpoilerGated) {
       const obj5 = {
@@ -100,7 +100,7 @@ export default noop.memo(function TextChannel(subtitle) {
         muted: flag,
         layout: tmp2(9308).ChannelListLayoutTypes.COMPACT,
       };
-      let result = closure_10(tmp2(11625).ChannelRowPreview, obj5);
+      let result = closure_10(tmp2(11636).ChannelRowPreview, obj5);
     }
     dependencyMap = tmp22;
     const items3 = [arr4.length > 0, arr4];
@@ -125,11 +125,11 @@ export default noop.memo(function TextChannel(subtitle) {
     obj6.underlayColor = tmp17;
     const obj7 = { color: tmp17 };
     obj6.androidRippleConfig = getThemedRippleConfig(obj7);
-    const tmp8Result4 = tmp8(20451);
-    const merged = Object.assign(tmp2(20458).useTextChannelPressEvents(channel, flag2));
-    const tmp2Result12 = tmp2(20458);
+    const tmp8Result4 = tmp8(20464);
+    const merged = Object.assign(tmp2(20471).useTextChannelPressEvents(channel, flag2));
+    const tmp2Result12 = tmp2(20471);
     const obj8 = { channel, unread, mentionCount };
-    const merged1 = Object.assign(tmp2(20048).getChannelAccessibilityProps(obj8));
+    const merged1 = Object.assign(tmp2(20061).getChannelAccessibilityProps(obj8));
     if (selected) {
       const obj9 = { style: tmp5.selectedBorder, pointerEvents: "none" };
       selected = closure_10(View, obj9);
@@ -153,10 +153,10 @@ export default noop.memo(function TextChannel(subtitle) {
       showGuildBadgeIcon: null,
       end: null,
     };
-    const tmp2Result13 = tmp2(20048);
+    const tmp2Result13 = tmp2(20061);
     const obj11 = { unread, resolvedUnreadSetting, muted: flag };
-    obj10.unreadBadge = closure_10(tmp8(20452), obj11);
-    const tmp8Result5 = tmp8(20048);
+    obj10.unreadBadge = closure_10(tmp8(20465), obj11);
+    const tmp8Result5 = tmp8(20061);
     if (newChannel) {
       newChannel = optInEnabled;
     }
@@ -189,7 +189,7 @@ export default noop.memo(function TextChannel(subtitle) {
     }
     obj12.newPostCount = tmp40;
     obj12.locale = stateFromStores2;
-    obj10.mentionBadge = tmp8(20453)(obj12);
+    obj10.mentionBadge = tmp8(20466)(obj12);
     obj10.unread = unread;
     obj10.resolvedUnreadSetting = resolvedUnreadSetting;
     obj10.mentionCount = mentionCount;
@@ -209,11 +209,11 @@ export default noop.memo(function TextChannel(subtitle) {
     return tmp8Result4(closure_11(tmp2(7032).PressableHighlight, obj6));
   }
   const tmp18 = arr4(6904)(channel.id);
-  result = channel(20457).renderChannelSubtitle({
+  result = channel(20470).renderChannelSubtitle({
     subtitle: subtitle.subtitle,
     muted: flag,
     channelId: channel.id,
     guildId: channel.guild_id,
   });
-  const tmp2Result14 = channel(20457);
+  const tmp2Result14 = channel(20470);
 });

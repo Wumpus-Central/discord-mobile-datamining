@@ -35,8 +35,8 @@ function useIsMobileQuestDockRenderedBase(mobileQuestDock) {
   }
   let isDismissedResult = null != userStatus1;
   if (isDismissedResult) {
-    isDismissedResult = tmp(9943).isDismissed(questDockQuest.userStatus, tmp(6275).QuestContent.QUEST_BAR_MOBILE);
-    const tmpResult = tmp(9943);
+    isDismissedResult = tmp(9944).isDismissed(questDockQuest.userStatus, tmp(6275).QuestContent.QUEST_BAR_MOBILE);
+    const tmpResult = tmp(9944);
   }
   let claimedAt;
   if (questDockQuest != null) {
@@ -315,7 +315,7 @@ export function useMobileActivityQuest(quest) {
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         } else {
           try {
@@ -350,7 +350,7 @@ export function useMobileActivityQuest(quest) {
               return obj;
             }
             c0 = 3;
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           } catch (tmp12) {
             c0 = tmp;
             throw tmp12;

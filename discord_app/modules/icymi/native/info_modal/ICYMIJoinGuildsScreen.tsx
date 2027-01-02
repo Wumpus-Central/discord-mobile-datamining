@@ -285,7 +285,7 @@ get_ActivityIndicator = fn(17);
 const GuildFeatures = fn(1071).GuildFeatures;
 const jsxProd = fn(21);
 ({ jsx: closure_12, jsxs: map1, Fragment: closure_14 } = jsxProd);
-const createICYMIStyles = fn(19479);
+const createICYMIStyles = fn(19504);
 let closure_15 = createICYMIStyles.createICYMIStyles((margin) => {
   const obj = {
     container: {
@@ -467,7 +467,7 @@ export default function ICYMIJoinGuildsScreen() {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -517,7 +517,7 @@ export default function ICYMIJoinGuildsScreen() {
               const obj8 = v3(9188);
               const recommendedGuilds = v3(9188).getRecommendedGuilds();
               const obj9 = v3(9188);
-              v3(5974).popWithKey(stateFromStoresArray(19494).ICYMI_INFO_MODAL_KEY);
+              v3(5974).popWithKey(stateFromStoresArray(19519).ICYMI_INFO_MODAL_KEY);
               dependencyMap = 3;
               const obj13 = { value: undefined, done: true };
               return obj13;
@@ -548,9 +548,9 @@ export default function ICYMIJoinGuildsScreen() {
             const obj19 = v3(9188);
             const recommendedGuilds1 = v3(9188).getRecommendedGuilds();
             const obj20 = v3(9188);
-            v3(5974).popWithKey(stateFromStoresArray(19494).ICYMI_INFO_MODAL_KEY);
+            v3(5974).popWithKey(stateFromStoresArray(19519).ICYMI_INFO_MODAL_KEY);
             dependencyMap = 3;
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         } catch (tmp33) {
           dependencyMap = tmp;

@@ -1,7 +1,6 @@
 // discord_app/modules/app_channels/native/AppChannelTransition.tsx
 import useWindowDimensionsDefault from "../../screen/useWindowDimensions.native.tsx";
 import useSafeAreaInsetsDefault from "../../safe_area/useSafeAreaInsets.native.tsx";
-import useChannelRoleSubscriptionStatusDefault from "../../guild_role_subscriptions/useChannelRoleSubscriptionStatus.tsx";
 import conjureAppPictureInPictureLayout from "../../conjure/background_frames/native/conjureAppPictureInPictureLayout.tsx";
 import pip_usePIPAvoidanceSpecsDefault from "../../activities/panel/native/pip/usePIPAvoidanceSpecs.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
@@ -18,43 +17,6 @@ function notifyOriginListeners(id, arg1) {
       let item10010Result = item10010(arg1);
       continue;
     }
-  }
-}
-function setAppChannelTransitionOrigin(id, size) {
-  let str = pip;
-  if (pip === undefined) {
-    str = "element";
-  }
-  let isFiniteResult = null != size;
-  if (isFiniteResult) {
-    const _Number = Number;
-    isFiniteResult = Number.isFinite(size.x);
-  }
-  if (isFiniteResult) {
-    const _Number2 = Number;
-    isFiniteResult = Number.isFinite(size.y);
-  }
-  if (isFiniteResult) {
-    const _Number3 = Number;
-    isFiniteResult = Number.isFinite(size.width);
-  }
-  if (isFiniteResult) {
-    const _Number4 = Number;
-    isFiniteResult = Number.isFinite(size.height);
-  }
-  if (isFiniteResult) {
-    isFiniteResult = size.width > 0;
-  }
-  if (isFiniteResult) {
-    isFiniteResult = size.height > 0;
-  }
-  if (isFiniteResult) {
-    const obj = { rect: size, source: str, timestamp: null };
-    const _Date = Date;
-    obj.timestamp = Date.now();
-    const result = map.set(id, obj);
-    const obj2 = { rect: size, source: str };
-    notifyOriginListeners(id, obj2);
   }
 }
 function clearAppChannelTransitionOrigin(id) {
@@ -90,20 +52,16 @@ const map1 = new Map();
 const map2 = new Map();
 let items = [
   {
-    code: "(function computeAppChannelZoomStart_AppChannelTransitionTsx1(origin,cardSize,windowHeight){let[FALLBACK_CENTERED_START_SCALE,MIN_PIP_START_SCALE,MAX_PIP_START_SCALE,MIN_ORIGIN_START_SCALE,MAX_ORIGIN_START_SCALE]=this.__closure;const cardWidth=Math.max(1,cardSize.width);const cardHeight=Math.max(1,cardSize.height);const rect=origin==null?null:'rect'in origin?origin.rect:origin;const isPip=origin!=null&&'source'in origin&&origin.source==='pip';if(rect==null||rect.width<=0||rect.height<=0){return{translateX:0,translateY:0,scale:FALLBACK_CENTERED_START_SCALE,scaleY:FALLBACK_CENTERED_START_SCALE,isPip:false};}const cardCenterX=cardWidth/2;const cardCenterY=cardHeight/2;const maxY=Math.max(cardHeight,windowHeight);const originCenterX=Math.max(0,Math.min(cardWidth,rect.x+rect.width/2));const originCenterY=Math.max(0,Math.min(maxY,rect.y+rect.height/2));const widthRatio=rect.width/cardWidth;const heightRatio=rect.height/cardHeight;const scale=isPip?Math.max(MIN_PIP_START_SCALE,Math.min(MAX_PIP_START_SCALE,widthRatio)):Math.max(MIN_ORIGIN_START_SCALE,Math.min(MAX_ORIGIN_START_SCALE,Math.sqrt(Math.max(0,widthRatio*heightRatio))));const pipAspectRatio=scale>0?heightRatio/scale:1;const scaleY=isPip&&pipAspectRatio>=0.8&&pipAspectRatio<=1.25?Math.max(MIN_PIP_START_SCALE,Math.min(MAX_PIP_START_SCALE,heightRatio)):scale;return{translateX:originCenterX-cardCenterX,translateY:originCenterY-cardCenterY,scale:scale,scaleY:scaleY,isPip:isPip};})",
+    code: "(function computeAppChannelZoomStart_AppChannelTransitionTsx1(origin,cardSize,windowHeight){let[FALLBACK_CENTERED_START_SCALE,MIN_PIP_START_SCALE,MAX_PIP_START_SCALE]=this.__closure;const cardWidth=Math.max(1,cardSize.width);const cardHeight=Math.max(1,cardSize.height);const rect=origin==null?null:'rect'in origin?origin.rect:origin;if(rect==null||rect.width<=0||rect.height<=0){return{translateX:0,translateY:0,scale:FALLBACK_CENTERED_START_SCALE,scaleY:FALLBACK_CENTERED_START_SCALE,isPip:false};}const cardCenterX=cardWidth/2;const cardCenterY=cardHeight/2;const maxY=Math.max(cardHeight,windowHeight);const originCenterX=Math.max(0,Math.min(cardWidth,rect.x+rect.width/2));const originCenterY=Math.max(0,Math.min(maxY,rect.y+rect.height/2));const widthRatio=rect.width/cardWidth;const heightRatio=rect.height/cardHeight;const scale=Math.max(MIN_PIP_START_SCALE,Math.min(MAX_PIP_START_SCALE,widthRatio));const pipAspectRatio=scale>0?heightRatio/scale:1;const scaleY=pipAspectRatio>=0.8&&pipAspectRatio<=1.25?Math.max(MIN_PIP_START_SCALE,Math.min(MAX_PIP_START_SCALE,heightRatio)):scale;return{translateX:originCenterX-cardCenterX,translateY:originCenterY-cardCenterY,scale:scale,scaleY:scaleY,isPip:true};})",
   },
   0.88,
   0.15,
   0.85,
-  0.28,
-  0.62,
 ];
 let closure_129_0;
 let closure_129_1;
 let closure_129_2;
-let closure_129_3;
-let closure_129_4;
-[tmp6, tmp7, tmp8, tmp9, tmp10, tmp11] = items;
+[tmp6, tmp7, tmp8, tmp9] = items;
 function computeAppChannelZoomStart(rect, width, arg2) {
   const bound = Math.max(1, width.width);
   const bound1 = Math.max(1, width.height);
@@ -114,169 +72,161 @@ function computeAppChannelZoomStart(rect, width, arg2) {
     }
     tmp3 = rect;
   }
-  let tmp4 = null != rect;
-  if (tmp4) {
-    tmp4 = "source" in rect;
-  }
-  if (tmp4) {
-    tmp4 = "pip" === rect.source;
-  }
   if (null != tmp3) {
     if (tmp3.width > 0) {
       if (tmp3.height > 0) {
+        const _Math3 = Math;
+        const _Math4 = Math;
+        const _Math5 = Math;
+        const bound2 = Math.max(bound1, arg2);
+        const _Math6 = Math;
         const _Math7 = Math;
+        const bound3 = Math.max(0, Math.min(bound, tmp3.x + tmp3.width / 2));
+        const result = tmp3.height / bound1;
         const _Math8 = Math;
         const _Math9 = Math;
-        const bound2 = Math.max(bound1, arg2);
-        const _Math10 = Math;
-        const _Math11 = Math;
-        const bound3 = Math.max(0, Math.min(bound, tmp3.x + tmp3.width / 2));
-        const result = tmp3.width / bound;
-        const result1 = tmp3.height / bound1;
-        const _Math12 = Math;
         const bound4 = Math.max(0, Math.min(bound2, tmp3.y + tmp3.height / 2));
-        if (tmp4) {
-          const _Math4 = Math;
-          let maxResult = max(importDefault, Math.min(dependencyMap, result));
-        } else {
-          const _Math = Math;
-          const _Math2 = Math;
-          const _Math3 = Math;
-          maxResult = max(noop, Math.min(FramesStore, Math.sqrt(Math.max(0, result * result1))));
-        }
+        const bound5 = Math.max(importDefault, Math.min(dependencyMap, tmp3.width / bound));
         let num = 1;
-        if (maxResult > 0) {
-          num = result1 / maxResult;
+        if (bound5 > 0) {
+          num = result / bound5;
         }
         const obj = {
           translateX: bound3 - bound / 2,
           translateY: bound4 - bound1 / 2,
-          scale: maxResult,
+          scale: bound5,
           scaleY: null,
-          isPip: null,
+          isPip: true,
         };
-        let bound5 = maxResult;
-        if (tmp4) {
-          bound5 = maxResult;
-          if (num >= 0.8) {
-            bound5 = maxResult;
-            if (num <= 1.25) {
-              const _Math5 = Math;
-              const _Math6 = Math;
-              bound5 = Math.max(importDefault, Math.min(dependencyMap, result1));
-            }
+        let bound6 = bound5;
+        if (num >= 0.8) {
+          bound6 = bound5;
+          if (num <= 1.25) {
+            const _Math = Math;
+            const _Math2 = Math;
+            bound6 = Math.max(importDefault, Math.min(dependencyMap, result));
           }
         }
-        obj.scaleY = bound5;
-        obj.isPip = tmp4;
+        obj.scaleY = bound6;
         return obj;
       }
     }
   }
   return { translateX: 0, translateY: 0, scale: require, scaleY: require, isPip: false };
 }
-let items1 = [tmp7, tmp8, tmp9, tmp10, tmp11];
+let items1 = [tmp7, tmp8, tmp9];
 computeAppChannelZoomStart.__closure = items1;
-computeAppChannelZoomStart.__workletHash = 10626406515032;
+computeAppChannelZoomStart.__workletHash = 14120718987751;
 computeAppChannelZoomStart.__initData = tmp6;
 let items2 = [
   {
-    code: "(function resolveCardZoomFrame_AppChannelTransitionTsx2({progress:progress,origin:origin,pipMeta:pipMeta,pipSpecs:pipSpecs,cardSize:cardSize,windowWidth:windowWidth,windowHeight:windowHeight,safeArea:safeArea,radiusXl:radiusXl,radiusLg:radiusLg}){let[getPictureInPictureBounds,getStackedPosition,computeAppChannelZoomStart,interpolate,Extrapolation,TOP_RADIUS_IN_FLIGHT]=this.__closure;let activeOrigin=origin;if(pipMeta!=null){const size={width:pipMeta.width,height:pipMeta.height};const bounds=getPictureInPictureBounds({windowWidth:windowWidth,windowHeight:windowHeight,safeArea:safeArea,size:size,topAvoidance:pipSpecs.top,bottomAvoidance:pipSpecs.bottom});const pos=getStackedPosition(pipMeta.stackOffset,bounds);activeOrigin={rect:{x:pos.x,y:pos.y,width:size.width,height:size.height},source:'pip'};}const start=computeAppChannelZoomStart(activeOrigin,cardSize,windowHeight);const pipCornerRadius=Math.min(64,radiusLg/Math.max(0.2,start.scale));const topRadius=start.isPip?interpolate(progress,[0,0.8,1],[pipCornerRadius,radiusXl,0],Extrapolation.CLAMP):interpolate(progress,[0,0.78,1],[TOP_RADIUS_IN_FLIGHT,radiusXl,0],Extrapolation.CLAMP);const bottomRadius=start.isPip?interpolate(progress,[0,0.8,1],[pipCornerRadius,radiusXl,radiusXl],Extrapolation.CLAMP):radiusXl;return{start:start,topRadius:topRadius,bottomRadius:bottomRadius};})",
+    code: "(function resolveCardZoomFrame_AppChannelTransitionTsx2({progress:progress,origin:origin,pipMeta:pipMeta,pipSpecs:pipSpecs,cardSize:cardSize,windowWidth:windowWidth,windowHeight:windowHeight,safeArea:safeArea,radiusXl:radiusXl,radiusLg:radiusLg}){let[getPictureInPictureBounds,getStackedPosition,computeAppChannelZoomStart,interpolate,Extrapolation]=this.__closure;let activeOrigin=origin;if(activeOrigin==null&&pipMeta!=null){const size={width:pipMeta.width,height:pipMeta.height};const bounds=getPictureInPictureBounds({windowWidth:windowWidth,windowHeight:windowHeight,safeArea:safeArea,size:size,topAvoidance:pipSpecs.top,bottomAvoidance:pipSpecs.bottom});const pos=getStackedPosition(pipMeta.stackOffset,bounds);activeOrigin={rect:{x:pos.x,y:pos.y,width:size.width,height:size.height},source:'pip'};}const start=computeAppChannelZoomStart(activeOrigin,cardSize,windowHeight);const pipCornerRadius=Math.min(64,radiusLg/Math.max(0.2,start.scale));const topRadius=interpolate(progress,[0,0.8,1],[pipCornerRadius,radiusXl,0],Extrapolation.CLAMP);const bottomRadius=interpolate(progress,[0,0.8,1],[pipCornerRadius,radiusXl,radiusXl],Extrapolation.CLAMP);return{start:start,topRadius:topRadius,bottomRadius:bottomRadius};})",
   },
-  fn(12326).getPictureInPictureBounds,
-  fn(12326).getStackedPosition,
+  fn(12341).getPictureInPictureBounds,
+  fn(12341).getStackedPosition,
   computeAppChannelZoomStart,
   fn(1662).interpolate,
   fn(1662).Extrapolation,
-  44,
 ];
 let closure_130_0;
 let closure_130_1;
 let closure_130_2;
 let closure_130_3;
 let closure_130_4;
-let closure_130_5;
-[tmp12, tmp13, tmp14, tmp15, tmp16, tmp17, tmp18] = items2;
+[tmp10, tmp11, tmp12, tmp13, tmp14, tmp15] = items2;
 function resolveCardZoomFrame(arg0) {
   ({ progress, origin, pipMeta, pipSpecs, windowHeight, radiusXl } = arg0);
+  let tmp3 = origin;
   ({ cardSize, radiusLg } = arg0);
-  if (null != pipMeta) {
-    const size = { width: null, height: null };
-    ({ width: obj2.width, height: obj2.height } = pipMeta);
-    const obj4 = { windowWidth: tmp, windowHeight, safeArea: tmp2, size, topAvoidance: null, bottomAvoidance: null };
-    ({ top: obj3.topAvoidance, bottom: obj3.bottomAvoidance } = pipSpecs);
-    const obj7 = { rect: null, source: "pip" };
-    const size1 = { x: null, y: null, width: null, height: null };
-    ({ x: obj5.x, y: obj5.y } = importDefault(pipMeta.stackOffset, require(obj4)));
-    ({ width: obj5.width, height: obj5.height } = size);
-    obj7.rect = size1;
-    origin = obj7;
-    const tmp20 = importDefault(pipMeta.stackOffset, require(obj4));
+  if (null == origin) {
+    tmp3 = origin;
+    if (null != pipMeta) {
+      const size = { width: null, height: null };
+      ({ width: obj2.width, height: obj2.height } = pipMeta);
+      const obj4 = { windowWidth: tmp, windowHeight, safeArea: tmp2, size, topAvoidance: null, bottomAvoidance: null };
+      ({ top: obj3.topAvoidance, bottom: obj3.bottomAvoidance } = pipSpecs);
+      const obj7 = { rect: null, source: "pip" };
+      const size1 = { x: null, y: null, width: null, height: null };
+      ({ x: obj5.x, y: obj5.y } = importDefault(pipMeta.stackOffset, require(obj4)));
+      ({ width: obj5.width, height: obj5.height } = size);
+      obj7.rect = size1;
+      tmp3 = obj7;
+      const tmp8 = importDefault(pipMeta.stackOffset, require(obj4));
+    }
   }
-  const tmp3 = dependencyMap(origin, cardSize, windowHeight);
-  const bound = Math.min(64, radiusLg / Math.max(0.2, tmp3.scale));
-  const obj = { start: tmp3, topRadius: null, bottomRadius: null };
-  if (tmp3.isPip) {
-    items = [bound, radiusXl, 0];
-    let tmp5Result = noop(progress, [0, 0.8, 1], items, FramesStore.CLAMP);
-    let tmp7 = FramesStore;
-    let tmp11 = noop;
-  } else {
-    const items1 = [ChannelStore, radiusXl, 0];
-    tmp7 = FramesStore;
-    tmp5Result = noop(progress, [0, 0.78, 1], items1, FramesStore.CLAMP);
-    tmp11 = noop;
-  }
-  obj.topRadius = tmp5Result;
-  let tmp11Result = radiusXl;
-  if (tmp3.isPip) {
-    const items2 = [bound, radiusXl, radiusXl];
-    tmp11Result = tmp11(progress, [0, 0.8, 1], items2, tmp7.CLAMP);
-  }
-  obj.bottomRadius = tmp11Result;
+  const tmp4 = dependencyMap(tmp3, cardSize, windowHeight);
+  const bound = Math.min(64, radiusLg / Math.max(0.2, tmp4.scale));
+  const obj = { start: tmp4, topRadius: null, bottomRadius: null };
+  items = [bound, radiusXl, 0];
+  obj.topRadius = noop(progress, [0, 0.8, 1], items, FramesStore.CLAMP);
+  const items1 = [bound, radiusXl, radiusXl];
+  obj.bottomRadius = noop(progress, [0, 0.8, 1], items1, FramesStore.CLAMP);
   return obj;
 }
-let items3 = [tmp13, tmp14, tmp15, tmp16, tmp17, tmp18];
+let items3 = [tmp11, tmp12, tmp13, tmp14, tmp15];
 resolveCardZoomFrame.__closure = items3;
-resolveCardZoomFrame.__workletHash = 8350182652642;
-resolveCardZoomFrame.__initData = tmp12;
+resolveCardZoomFrame.__workletHash = 17441811778547;
+resolveCardZoomFrame.__initData = tmp10;
 let obj = { progress: null, enabled: false };
+function setAppChannelTransitionOrigin(id, size) {
+  let isFiniteResult = null != size;
+  if (isFiniteResult) {
+    const _Number = Number;
+    isFiniteResult = Number.isFinite(size.x);
+  }
+  if (isFiniteResult) {
+    const _Number2 = Number;
+    isFiniteResult = Number.isFinite(size.y);
+  }
+  if (isFiniteResult) {
+    const _Number3 = Number;
+    isFiniteResult = Number.isFinite(size.width);
+  }
+  if (isFiniteResult) {
+    const _Number4 = Number;
+    isFiniteResult = Number.isFinite(size.height);
+  }
+  if (isFiniteResult) {
+    isFiniteResult = size.width > 0;
+  }
+  if (isFiniteResult) {
+    isFiniteResult = size.height > 0;
+  }
+  if (isFiniteResult) {
+    const obj = { rect: size, source: "pip" };
+    const result = map.set(id, obj);
+    notifyOriginListeners(id, obj);
+  }
+}
 function getAppChannelTransitionOriginEntry(arg0) {
   value = map.get(arg0);
-  if (null == value) {
-    return null;
-  } else {
-    if ("element" !== value.source) {
-      const obj2 = { rect: null, source: null };
-      ({ rect: tmp3.rect, source: tmp3.source } = value);
-    } else {
-      const _Date = Date;
-    }
-    map.delete(arg0);
+  if (value == null) {
+    value = null;
   }
+  return value;
 }
 const ReanimatedHelperTypes = fn(7610);
 obj.progress = ReanimatedHelperTypes.createFakeSharedValue(1);
 const redux = noop.createContext(obj);
-let closure_19 = {
+let closure_18 = {
   code: "(function AppChannelTransitionTsx3(){let[zoomEnabled,progress]=this.__closure;return zoomEnabled?progress.get():1;})",
 };
-let closure_20 = {
-  code: "(function AppChannelTransitionTsx4(current,previous){let[hasSettledOpenShared,scheduleOnRN,clearAppChannelTransitionOrigin,channelId]=this.__closure;if(current>=0.99){hasSettledOpenShared.set(true);}else if(previous!=null&&previous>0&&current<=0){hasSettledOpenShared.set(false);scheduleOnRN(clearAppChannelTransitionOrigin,channelId);}})",
+let closure_19 = {
+  code: "(function AppChannelTransitionTsx4(current,previous){let[hasSettledOpenShared,scheduleOnRN,clearAppChannelTransitionOrigin,channelId]=this.__closure;if(current>=0.99){if(!hasSettledOpenShared.get()){hasSettledOpenShared.set(true);scheduleOnRN(clearAppChannelTransitionOrigin,channelId);}}else if(previous!=null&&previous>0&&current<=0){hasSettledOpenShared.set(false);scheduleOnRN(clearAppChannelTransitionOrigin,channelId);}})",
 };
-let closure_21 = {
+let closure_20 = {
   code: "(function AppChannelTransitionTsx5(){let[zoomEnabled,interpolate,progress,workletClamp]=this.__closure;if(!zoomEnabled){return{opacity:1};}return{opacity:interpolate(progress.get(),[0,0.75,1],[0,0.52,1],workletClamp)};})",
 };
+let closure_21 = {
+  code: "(function AppChannelTransitionTsx6(){let[zoomEnabled,workletRadiusXl,progress,resolveCardZoomFrame,hasSettledOpenShared,originShared,pipLayoutMetaShared,pipAvoidance,cardSizeShared,windowWidth,windowHeight,safeArea,workletRadiusLg,interpolate,workletClamp]=this.__closure;if(!zoomEnabled){return{opacity:1,borderTopLeftRadius:0,borderTopRightRadius:0,borderBottomLeftRadius:workletRadiusXl,borderBottomRightRadius:workletRadiusXl,transform:[{translateX:0},{translateY:0},{scaleX:1},{scaleY:1}]};}const p=Math.max(0,Math.min(1,progress.get()));const{start:start,topRadius:topRadius,bottomRadius:bottomRadius}=resolveCardZoomFrame({progress:p,origin:hasSettledOpenShared.get()?null:originShared.get(),pipMeta:pipLayoutMetaShared.get(),pipSpecs:pipAvoidance.get(),cardSize:cardSizeShared.get(),windowWidth:windowWidth,windowHeight:windowHeight,safeArea:safeArea,radiusXl:workletRadiusXl,radiusLg:workletRadiusLg});const invP=1-p;return{opacity:start.isPip?1:interpolate(p,[0.04,0.26],[0,1],workletClamp),borderTopLeftRadius:topRadius,borderTopRightRadius:topRadius,borderBottomLeftRadius:bottomRadius,borderBottomRightRadius:bottomRadius,transform:[{translateX:start.translateX*invP},{translateY:start.translateY*invP},{scaleX:start.scale+(1-start.scale)*p},{scaleY:start.scaleY+(1-start.scaleY)*p}]};})",
+};
 let closure_22 = {
-  code: "(function AppChannelTransitionTsx6(){let[zoomEnabled,workletRadiusXl,progress,resolveCardZoomFrame,originShared,hasSettledOpenShared,pipLayoutMetaShared,pipAvoidance,cardSizeShared,windowWidth,windowHeight,safeArea,workletRadiusLg,interpolate,workletClamp]=this.__closure;if(!zoomEnabled){return{opacity:1,borderTopLeftRadius:0,borderTopRightRadius:0,borderBottomLeftRadius:workletRadiusXl,borderBottomRightRadius:workletRadiusXl,transform:[{translateX:0},{translateY:0},{scaleX:1},{scaleY:1}]};}const p=Math.max(0,Math.min(1,progress.get()));const{start:start,topRadius:topRadius,bottomRadius:bottomRadius}=resolveCardZoomFrame({progress:p,origin:originShared.get(),pipMeta:hasSettledOpenShared.get()?pipLayoutMetaShared.get():null,pipSpecs:pipAvoidance.get(),cardSize:cardSizeShared.get(),windowWidth:windowWidth,windowHeight:windowHeight,safeArea:safeArea,radiusXl:workletRadiusXl,radiusLg:workletRadiusLg});const invP=1-p;return{opacity:start.isPip?1:interpolate(p,[0.04,0.26],[0,1],workletClamp),borderTopLeftRadius:topRadius,borderTopRightRadius:topRadius,borderBottomLeftRadius:bottomRadius,borderBottomRightRadius:bottomRadius,transform:[{translateX:start.translateX*invP},{translateY:start.translateY*invP},{scaleX:start.scale+(1-start.scale)*p},{scaleY:start.scaleY+(1-start.scaleY)*p}]};})",
+  code: "(function AppChannelTransitionTsx7(){let[zoomEnabled,workletRadiusXl,FULL_BLEED_BORDER_WIDTH,progress,resolveCardZoomFrame,hasSettledOpenShared,originShared,pipLayoutMetaShared,pipAvoidance,cardSizeShared,windowWidth,windowHeight,safeArea,workletRadiusLg]=this.__closure;if(!zoomEnabled){return{borderTopLeftRadius:0,borderTopRightRadius:0,borderBottomLeftRadius:workletRadiusXl-FULL_BLEED_BORDER_WIDTH,borderBottomRightRadius:workletRadiusXl-FULL_BLEED_BORDER_WIDTH};}const p=Math.max(0,Math.min(1,progress.get()));const{topRadius:topRadius,bottomRadius:bottomRadius}=resolveCardZoomFrame({progress:p,origin:hasSettledOpenShared.get()?null:originShared.get(),pipMeta:pipLayoutMetaShared.get(),pipSpecs:pipAvoidance.get(),cardSize:cardSizeShared.get(),windowWidth:windowWidth,windowHeight:windowHeight,safeArea:safeArea,radiusXl:workletRadiusXl,radiusLg:workletRadiusLg});const innerTopRadius=Math.max(0,topRadius-FULL_BLEED_BORDER_WIDTH);const innerBottomRadius=Math.max(0,bottomRadius-FULL_BLEED_BORDER_WIDTH);return{borderTopLeftRadius:innerTopRadius,borderTopRightRadius:innerTopRadius,borderBottomLeftRadius:innerBottomRadius,borderBottomRightRadius:innerBottomRadius};})",
 };
 let closure_23 = {
-  code: "(function AppChannelTransitionTsx7(){let[zoomEnabled,workletRadiusXl,FULL_BLEED_BORDER_WIDTH,progress,resolveCardZoomFrame,originShared,hasSettledOpenShared,pipLayoutMetaShared,pipAvoidance,cardSizeShared,windowWidth,windowHeight,safeArea,workletRadiusLg]=this.__closure;if(!zoomEnabled){return{borderTopLeftRadius:0,borderTopRightRadius:0,borderBottomLeftRadius:workletRadiusXl-FULL_BLEED_BORDER_WIDTH,borderBottomRightRadius:workletRadiusXl-FULL_BLEED_BORDER_WIDTH};}const p=Math.max(0,Math.min(1,progress.get()));const{topRadius:topRadius,bottomRadius:bottomRadius}=resolveCardZoomFrame({progress:p,origin:originShared.get(),pipMeta:hasSettledOpenShared.get()?pipLayoutMetaShared.get():null,pipSpecs:pipAvoidance.get(),cardSize:cardSizeShared.get(),windowWidth:windowWidth,windowHeight:windowHeight,safeArea:safeArea,radiusXl:workletRadiusXl,radiusLg:workletRadiusLg});const innerTopRadius=Math.max(0,topRadius-FULL_BLEED_BORDER_WIDTH);const innerBottomRadius=Math.max(0,bottomRadius-FULL_BLEED_BORDER_WIDTH);return{borderTopLeftRadius:innerTopRadius,borderTopRightRadius:innerTopRadius,borderBottomLeftRadius:innerBottomRadius,borderBottomRightRadius:innerBottomRadius};})",
-};
-let closure_24 = {
   code: "(function AppChannelTransitionTsx8(){let[zoomEnabled,progress,interpolate,workletClamp,BOTTOM_BAR_TRANSLATE_Y]=this.__closure;if(!zoomEnabled){return{opacity:1,transform:[{translateY:0}]};}const p=Math.max(0,Math.min(1,progress.get()));return{opacity:interpolate(p,[0.45,1],[0,1],workletClamp),transform:[{translateY:interpolate(p,[0.45,1],[BOTTOM_BAR_TRANSLATE_Y,0],workletClamp)}]};})",
 };
-let closure_25 = {
+let closure_24 = {
   code: "(function AppChannelTransitionTsx9(){let[zoomEnabled,progress,interpolate,workletClamp]=this.__closure;if(!zoomEnabled){return{opacity:1};}const p=Math.max(0,Math.min(1,progress.get()));return{opacity:interpolate(p,[0.6,1],[0,1],workletClamp)};})",
 };
 let size = fn(2);
@@ -297,6 +247,75 @@ export const APP_CHANNEL_ZOOM_CLOSE_CONFIG = {
   energyThreshold: 0.0001,
 };
 export { setAppChannelTransitionOrigin };
+export function captureAppChannelPipOrigin(id) {
+  value = map2.get(id);
+  let tmp2 = null;
+  if (null != value) {
+    const size = value();
+    let isFiniteResult = null != size;
+    if (isFiniteResult) {
+      const _Number = Number;
+      isFiniteResult = Number.isFinite(size.x);
+    }
+    if (isFiniteResult) {
+      const _Number2 = Number;
+      isFiniteResult = Number.isFinite(size.y);
+    }
+    if (isFiniteResult) {
+      const _Number3 = Number;
+      isFiniteResult = Number.isFinite(size.width);
+    }
+    if (isFiniteResult) {
+      const _Number4 = Number;
+      isFiniteResult = Number.isFinite(size.height);
+    }
+    if (isFiniteResult) {
+      isFiniteResult = size.width > 0;
+    }
+    if (isFiniteResult) {
+      isFiniteResult = size.height > 0;
+    }
+    let tmp8 = null;
+    if (isFiniteResult) {
+      tmp8 = size;
+    }
+    tmp2 = tmp8;
+  }
+  let flag = null != tmp2;
+  if (flag) {
+    let isFiniteResult1 = null != tmp2;
+    if (isFiniteResult1) {
+      const _Number5 = Number;
+      isFiniteResult1 = Number.isFinite(tmp2.x);
+    }
+    if (isFiniteResult1) {
+      const _Number6 = Number;
+      isFiniteResult1 = Number.isFinite(tmp2.y);
+    }
+    if (isFiniteResult1) {
+      const _Number7 = Number;
+      isFiniteResult1 = Number.isFinite(tmp2.width);
+    }
+    if (isFiniteResult1) {
+      const _Number8 = Number;
+      isFiniteResult1 = Number.isFinite(tmp2.height);
+    }
+    if (isFiniteResult1) {
+      isFiniteResult1 = tmp2.width > 0;
+    }
+    if (isFiniteResult1) {
+      isFiniteResult1 = tmp2.height > 0;
+    }
+    flag = true;
+    if (isFiniteResult1) {
+      const obj = { rect: tmp2, source: "pip" };
+      const result = map.set(id, obj);
+      notifyOriginListeners(id, obj);
+      flag = true;
+    }
+  }
+  return flag;
+}
 export { getAppChannelTransitionOriginEntry };
 export function clearAllAppChannelTransitionOrigins() {
   map.clear();
@@ -320,117 +339,112 @@ export function unregisterAppChannelPipRect(c14, getLiveRect) {
     map2.delete(c14);
   }
 }
-export function useIsGuildAppZoomChannel(channelId, showCreateThread) {
+export function useIsAppChannelPipZoom(channelId, showCreateThread) {
   _require = channelId;
   importDefault = showCreateThread;
-  items = [ChannelStore];
-  const items1 = [channelId, showCreateThread];
-  const obj = require("initialize");
-  return (
-    require("initialize").useStateFromStores(
-      items,
-      () => {
-        let tmp2 = null != closure_0;
-        if (tmp2) {
-          tmp2 = true !== closure_1;
+  isDMAppChannelOpen = require("conjureDMAppChannel").useIsDMAppChannelOpen(channelId);
+  items = [channelId];
+  let syncExternalStore = stateFromStores.useSyncExternalStore(
+    stateFromStores.useCallback((arg0) => {
+      if (null != closure_0) {
+        closure_0 = tmp;
+        closure_1 = arg0;
+        value = map1.get(tmp);
+        if (null == value) {
+          const _Set = Set;
+          set = new Set();
+          const result = map1.set(tmp, set);
+          value = set;
         }
-        if (tmp2) {
-          const channel = ChannelStore.getChannel(closure_0);
-          let type;
-          if (channel != null) {
-            type = channel.type;
+        value.add(arg0);
+        let fn = () => {
+          value = map.get(closure_0);
+          if (null != value) {
+            value.delete(fn);
+            if (0 === value.size) {
+              map.delete(closure_0);
+            }
           }
-          tmp2 = type === ChannelTypes.GUILD_APP;
-        }
-        return tmp2;
-      },
-      items1,
-    ) && !useChannelRoleSubscriptionStatusDefault(channelId).needSubscriptionToAccess
+        };
+      } else {
+        fn = () => {};
+      }
+      return fn;
+    }, items),
+    () => {
+      let hasItem = null != closure_0;
+      if (hasItem) {
+        hasItem = map.has(tmp);
+      }
+      return hasItem;
+    },
+    () => false,
   );
-}
-export function measureAppChannelTransitionOrigin(id, current) {
-  closure_0 = id;
-  value = map2.get(id);
-  let tmp2 = null;
-  if (null != value) {
-    let size = value();
-    let isFiniteResult = null != size;
-    if (isFiniteResult) {
-      let _Number = Number;
-      isFiniteResult = Number.isFinite(size.x);
-    }
-    if (isFiniteResult) {
-      let _Number2 = Number;
-      isFiniteResult = Number.isFinite(size.y);
-    }
-    if (isFiniteResult) {
-      let _Number3 = Number;
-      isFiniteResult = Number.isFinite(size.width);
-    }
-    if (isFiniteResult) {
-      let _Number4 = Number;
-      isFiniteResult = Number.isFinite(size.height);
-    }
-    if (isFiniteResult) {
-      isFiniteResult = size.width > 0;
-    }
-    if (isFiniteResult) {
-      isFiniteResult = size.height > 0;
-    }
-    let tmp8 = null;
-    if (isFiniteResult) {
-      tmp8 = size;
-    }
-    tmp2 = tmp8;
-  }
-  if (null == tmp2) {
-    if (tmp12) {
-      current.measureInWindow((x, y, width, height) => {
-        value = map2.get(closure_0);
-        let tmp3 = null;
-        if (null != value) {
-          const size = value();
-          let isFiniteResult = null != size;
-          if (isFiniteResult) {
-            const _Number = Number;
-            isFiniteResult = Number.isFinite(size.x);
+  const obj = require("conjureDMAppChannel");
+  const items1 = [ChannelStore];
+  const items2 = [channelId, showCreateThread, isDMAppChannelOpen];
+  stateFromStores = require("initialize").useStateFromStores(
+    items1,
+    () => {
+      if (null != closure_0) {
+        if (true !== closure_1) {
+          const channel = ChannelStore.getChannel(tmp);
+          let tmp5 = null != channel;
+          if (tmp5) {
+            let tmp7 = channel.type === ChannelTypes.GUILD_APP;
+            if (!tmp7) {
+              tmp7 = channel.type === tmp6.DM && isDMAppChannelOpen;
+              const tmp8 = channel.type === tmp6.DM && isDMAppChannelOpen;
+            }
+            tmp5 = tmp7;
           }
-          if (isFiniteResult) {
-            const _Number2 = Number;
-            isFiniteResult = Number.isFinite(size.y);
-          }
-          if (isFiniteResult) {
-            const _Number3 = Number;
-            isFiniteResult = Number.isFinite(size.width);
-          }
-          if (isFiniteResult) {
-            const _Number4 = Number;
-            isFiniteResult = Number.isFinite(size.height);
-          }
-          if (isFiniteResult) {
-            isFiniteResult = size.width > 0;
-          }
-          if (isFiniteResult) {
-            isFiniteResult = size.height > 0;
-          }
-          let tmp9 = null;
-          if (isFiniteResult) {
-            tmp9 = size;
-          }
-          tmp3 = tmp9;
+          return tmp5;
         }
-        if (null == tmp3) {
-          const size1 = { x, y, width, height };
-          setAppChannelTransitionOrigin(closure_0, size1, "element");
-        } else {
-          setAppChannelTransitionOrigin(closure_0, tmp3, "pip");
-        }
-      });
+      }
+      return false;
+    },
+    items2,
+  );
+  let obj2 = require("initialize");
+  const items3 = [stateFromStores, channelId];
+  if (stateFromStores) {
+    if (!syncExternalStore) {
+      syncExternalStore = obj3.useStateFromStores(
+        require("conjureAppPictureInPictureFrames").FLOATING_APP_STORES,
+        () => {
+          let tmp = !stateFromStores;
+          if (stateFromStores) {
+            tmp = null == closure_0;
+          }
+          let tmp4 = !tmp;
+          if (!tmp) {
+            tmp4 = (function hasFloatableAppFrameForChannel(arg0) {
+              allFrames = allFrames.getAllFrames();
+              for (const item10009 of allFrames) {
+                if (showCreateThread(isDMAppChannelOpen[6])(item10009.surface) === arg0) {
+                  let obj2 = channelId(isDMAppChannelOpen[7]);
+                  if (obj2.canFloat(item10009)) {
+                    obj.return();
+                    let flag = true;
+                    return true;
+                  }
+                }
+                continue;
+              }
+              return false;
+            })(closure_0);
+          }
+          return tmp4;
+        },
+        items3,
+      );
     }
-    tmp12 = null != current && typeof current.measureInWindow === "function";
-  } else {
-    setAppChannelTransitionOrigin(id, tmp2, "pip");
+    stateFromStores = syncExternalStore;
   }
+  if (stateFromStores) {
+    stateFromStores = !require("useChannelRoleSubscriptionStatus")(channelId).needSubscriptionToAccess;
+  }
+  return stateFromStores;
 }
 export { computeAppChannelZoomStart };
 export function AppChannelTransitionProvider(children) {
@@ -445,7 +459,7 @@ export function useAppChannelZoomTransitionStyles(id, arg1, frame) {
   _require = id;
   let enabled = arg1;
   importDefault = frame;
-  const context = noop.useContext(closure_17);
+  const context = noop.useContext(closure_16);
   const progress = context.progress;
   if (arg1) {
     enabled = context.enabled;
@@ -470,15 +484,15 @@ export function useAppChannelZoomTransitionStyles(id, arg1, frame) {
           }
           if (obj.canFloat(frame)) {
             const tmp7 = _undefined8(frame);
-            const pictureInPictureSize = _undefined(_undefined3[8]).getPictureInPictureSize(c3, _undefined9(tmp7));
-            const tmp4Result = _undefined(_undefined3[8]);
+            const pictureInPictureSize = _undefined(_undefined3[11]).getPictureInPictureSize(c3, _undefined9(tmp7));
+            const tmp4Result = _undefined(_undefined3[11]);
             const conjureAppPictureInPictureFrameIds = _undefined(
-              _undefined3[14],
+              _undefined3[7],
             ).getConjureAppPictureInPictureFrameIds();
             const found = conjureAppPictureInPictureFrameIds.filter((item) => item !== set.id);
             const _Set = Set;
             const _Math = Math;
-            set = new Set(found.slice(Math.max(0, found.length - (_undefined(_undefined3[14]).MAX_FLOATING_APPS - 1))));
+            set = new Set(found.slice(Math.max(0, found.length - (_undefined(_undefined3[7]).MAX_FLOATING_APPS - 1))));
             const allFrames = _undefined5.getAllFrames();
             const mapped = allFrames.map((id) => id.id);
             const found1 = mapped.filter((item) => {
@@ -501,18 +515,18 @@ export function useAppChannelZoomTransitionStyles(id, arg1, frame) {
               });
               const size = { width: null, height: null, stackOffset: null };
               ({ width: obj5.width, height: obj5.height } = pictureInPictureSize);
-              let num4 = _undefined(_undefined3[8]).getStackOffsets(mapped1)[index];
+              let num4 = _undefined(_undefined3[11]).getStackOffsets(mapped1)[index];
               if (num4 == null) {
                 num4 = 0;
               }
               size.stackOffset = num4;
               return size;
             }
-            const tmp4Result3 = _undefined(_undefined3[14]);
+            const tmp4Result3 = _undefined(_undefined3[7]);
           } else {
             return null;
           }
-          obj = _undefined(_undefined3[14]);
+          obj = _undefined(_undefined3[7]);
         }
       }
       return null;
@@ -525,18 +539,10 @@ export function useAppChannelZoomTransitionStyles(id, arg1, frame) {
   let tmp8 = null;
   if (enabled) {
     value = map.get(id);
-    if (null == value) {
-      tmp8 = null;
-    } else {
-      if ("element" !== value.source) {
-        let obj5 = { rect: null, source: null };
-        ({ rect: tmp12.rect, source: tmp12.source } = value);
-      } else {
-        let _Date = Date;
-      }
-      obj4.delete(id);
+    if (value == null) {
+      value = null;
     }
-    obj4 = map;
+    tmp8 = value;
   }
   const sharedValue = require("../../../../_runtime/metro/01662__.js").useSharedValue(tmp8);
   c6 = sharedValue;
@@ -553,38 +559,31 @@ export function useAppChannelZoomTransitionStyles(id, arg1, frame) {
   const effect = obj.useEffect(() => {
     if (c2) {
       value = map.get(c0);
-      if (null == value) {
-        let result = _undefined7.set(null);
-        const fn = (arg0) => {
-          const result = _undefined7.set(arg0);
-        };
-        closure_0 = c0;
-        let value2 = map1.get(c0);
-        if (null == value2) {
-          const _Set = Set;
-          set = new Set();
-          const result1 = map1.set(c0, set);
-          value2 = set;
-        }
-        value2.add(fn);
-        return () => {
-          value = map.get(closure_0);
-          if (null != value) {
-            value.delete(fn);
-            if (0 === value.size) {
-              map.delete(closure_0);
-            }
-          }
-        };
-      } else {
-        if ("element" !== value.source) {
-          const obj3 = { rect: null, source: null };
-          ({ rect: tmp7.rect, source: tmp7.source } = value);
-        } else {
-          const _Date = Date;
-        }
-        map.delete(c0);
+      if (value == null) {
+        value = null;
       }
+      let result = _undefined7.set(value);
+      const fn = (arg0) => {
+        const result = _undefined7.set(arg0);
+      };
+      closure_0 = c0;
+      let value2 = map1.get(c0);
+      if (null == value2) {
+        const _Set = Set;
+        set = new Set();
+        const result1 = map1.set(c0, set);
+        value2 = set;
+      }
+      value2.add(fn);
+      return () => {
+        value = map.get(closure_0);
+        if (null != value) {
+          value.delete(fn);
+          if (0 === value.size) {
+            map.delete(closure_0);
+          }
+        }
+      };
     }
   }, items1);
   let items2 = [stateFromStores, sharedValue1];
@@ -597,10 +596,10 @@ export function useAppChannelZoomTransitionStyles(id, arg1, frame) {
     const result = _undefined9.set(size);
   }, items3);
   const tmp6Result10 = require("../../../../_runtime/metro/01662__.js");
-  const items4 = [closure_19, enabled, progress];
+  const items4 = [closure_18, enabled, progress];
   _require = undefined;
   importDefault = undefined;
-  [tmp22, tmp23, tmp24] = items4;
+  [tmp18, tmp19, tmp20] = items4;
   class AppChannelTransitionTsx3 {
     constructor() {
       num = 1;
@@ -611,28 +610,28 @@ export function useAppChannelZoomTransitionStyles(id, arg1, frame) {
       return num;
     }
   }
-  const items5 = [tmp23, tmp24];
+  const items5 = [tmp19, tmp20];
   AppChannelTransitionTsx3.__closure = items5;
   AppChannelTransitionTsx3.__workletHash = 16843403146934;
-  AppChannelTransitionTsx3.__initData = tmp22;
-  const items6 = [
-    closure_20,
-    sharedValue2,
-    require("../../../../_runtime/metro/01715__.js").scheduleOnRN,
-    clearAppChannelTransitionOrigin,
-    id,
-  ];
+  AppChannelTransitionTsx3.__initData = tmp18;
+  const items6 = [closure_19, sharedValue2, require("../../../../_runtime/metro/01715__.js").scheduleOnRN, c14, id];
   _require = undefined;
   importDefault = undefined;
   dependencyMap = undefined;
   noop = undefined;
-  [tmp25, tmp26, tmp27, tmp28, tmp29] = items6;
+  [tmp21, tmp22, tmp23, tmp24, tmp25] = items6;
   class AppChannelTransitionTsx4 {
     constructor(arg0, arg1) {
       if (id >= 0.99) {
-        tmp10 = closure_0;
-        flag2 = true;
-        result = closure_0.set(true);
+        obj = closure_0;
+        if (!closure_0.get()) {
+          flag2 = true;
+          result = obj.set(true);
+          tmp11 = closure_1;
+          tmp12 = closure_2;
+          tmp13 = closure_3;
+          tmp14 = closure_1(closure_2, closure_3);
+        }
       } else {
         tmp = arg1;
         tmp2 = null;
@@ -658,10 +657,10 @@ export function useAppChannelZoomTransitionStyles(id, arg1, frame) {
       return;
     }
   }
-  const items7 = [tmp26, tmp27, tmp28, tmp29];
+  const items7 = [tmp22, tmp23, tmp24, tmp25];
   AppChannelTransitionTsx4.__closure = items7;
-  AppChannelTransitionTsx4.__workletHash = 4798657236354;
-  AppChannelTransitionTsx4.__initData = tmp25;
+  AppChannelTransitionTsx4.__workletHash = 8906720142414;
+  AppChannelTransitionTsx4.__initData = tmp21;
   const animatedReaction = require("../../../../_runtime/metro/01662__.js").useAnimatedReaction(
     AppChannelTransitionTsx3,
     AppChannelTransitionTsx4,
@@ -679,12 +678,12 @@ export function useAppChannelZoomTransitionStyles(id, arg1, frame) {
   const xl = tmp2(575).radii.xl;
   const lg = tmp2(575).radii.lg;
   const tmp6Result11 = require("../../../../_runtime/metro/01662__.js");
-  const items9 = [closure_21, enabled, require("../../../../_runtime/metro/01662__.js").interpolate, progress, CLAMP];
+  const items9 = [closure_20, enabled, require("../../../../_runtime/metro/01662__.js").interpolate, progress, CLAMP];
   _require = undefined;
   importDefault = undefined;
   dependencyMap = undefined;
   noop = undefined;
-  [tmp32, tmp33, tmp34, tmp35, tmp36] = items9;
+  [tmp28, tmp29, tmp30, tmp31, tmp32] = items9;
   class AppChannelTransitionTsx5 {
     constructor() {
       if (closure_0) {
@@ -700,20 +699,20 @@ export function useAppChannelZoomTransitionStyles(id, arg1, frame) {
       return obj;
     }
   }
-  const items10 = [tmp33, tmp34, tmp35, tmp36];
+  const items10 = [tmp29, tmp30, tmp31, tmp32];
   AppChannelTransitionTsx5.__closure = items10;
   AppChannelTransitionTsx5.__workletHash = 7458362179685;
-  AppChannelTransitionTsx5.__initData = tmp32;
+  AppChannelTransitionTsx5.__initData = tmp28;
   const animatedStyle = require("../../../../_runtime/metro/01662__.js").useAnimatedStyle(AppChannelTransitionTsx5);
   const tmp6Result12 = require("../../../../_runtime/metro/01662__.js");
   const items11 = [
-    closure_22,
+    closure_21,
     enabled,
     xl,
     progress,
     resolveCardZoomFrame,
-    sharedValue,
     sharedValue2,
+    sharedValue,
     sharedValue1,
     tmp5,
     sharedValue3,
@@ -739,7 +738,7 @@ export function useAppChannelZoomTransitionStyles(id, arg1, frame) {
   c12 = undefined;
   c13 = undefined;
   c14 = undefined;
-  [tmp39, tmp40, tmp41, tmp42, tmp43, tmp44, tmp45, tmp46, tmp47, tmp48, tmp49, tmp50, tmp51, tmp52, tmp53, tmp54] =
+  [tmp35, tmp36, tmp37, tmp38, tmp39, tmp40, tmp41, tmp42, tmp43, tmp44, tmp45, tmp46, tmp47, tmp48, tmp49, tmp50] =
     items11;
   class AppChannelTransitionTsx6 {
     constructor() {
@@ -766,14 +765,14 @@ export function useAppChannelZoomTransitionStyles(id, arg1, frame) {
         obj1.progress = bound;
         tmp6 = closure_4;
         tmp5 = closure_3;
-        obj1.origin = closure_4.get();
-        tmp7 = closure_5;
         value = null;
-        if (closure_5.get()) {
-          tmp9 = closure_6;
-          value = closure_6.get();
+        if (!closure_4.get()) {
+          tmp8 = closure_5;
+          value = closure_5.get();
         }
-        obj1.pipMeta = value;
+        obj1.origin = value;
+        tmp9 = closure_6;
+        obj1.pipMeta = closure_6.get();
         tmp10 = closure_7;
         obj1.pipSpecs = closure_7.get();
         tmp11 = closure_8;
@@ -849,6 +848,10 @@ export function useAppChannelZoomTransitionStyles(id, arg1, frame) {
     }
   }
   const items12 = [
+    tmp36,
+    tmp37,
+    tmp38,
+    tmp39,
     tmp40,
     tmp41,
     tmp42,
@@ -860,25 +863,21 @@ export function useAppChannelZoomTransitionStyles(id, arg1, frame) {
     tmp48,
     tmp49,
     tmp50,
-    tmp51,
-    tmp52,
-    tmp53,
-    tmp54,
   ];
   AppChannelTransitionTsx6.__closure = items12;
-  AppChannelTransitionTsx6.__workletHash = 3982250180292;
-  AppChannelTransitionTsx6.__initData = tmp39;
+  AppChannelTransitionTsx6.__workletHash = 16441996887236;
+  AppChannelTransitionTsx6.__initData = tmp35;
   const animatedStyle1 = require("../../../../_runtime/metro/01662__.js").useAnimatedStyle(AppChannelTransitionTsx6);
   const tmp6Result13 = require("../../../../_runtime/metro/01662__.js");
   const items13 = [
-    closure_23,
+    closure_22,
     enabled,
     xl,
     1,
     progress,
     resolveCardZoomFrame,
-    sharedValue,
     sharedValue2,
+    sharedValue,
     sharedValue1,
     tmp5,
     sharedValue3,
@@ -901,7 +900,7 @@ export function useAppChannelZoomTransitionStyles(id, arg1, frame) {
   c11 = undefined;
   c12 = undefined;
   c13 = undefined;
-  [tmp56, tmp57, tmp58, tmp59, tmp60, tmp61, tmp62, tmp63, tmp64, tmp65, tmp66, tmp67, tmp68, tmp69, tmp70] = items13;
+  [tmp52, tmp53, tmp54, tmp55, tmp56, tmp57, tmp58, tmp59, tmp60, tmp61, tmp62, tmp63, tmp64, tmp65, tmp66] = items13;
   class AppChannelTransitionTsx7 {
     constructor() {
       if (closure_0) {
@@ -926,14 +925,14 @@ export function useAppChannelZoomTransitionStyles(id, arg1, frame) {
         obj1.progress = Math.max(0, Math.min(1, closure_3.get()));
         tmp6 = closure_5;
         tmp5 = closure_4;
-        obj1.origin = closure_5.get();
-        tmp7 = closure_6;
         value = null;
-        if (closure_6.get()) {
-          tmp9 = closure_7;
-          value = closure_7.get();
+        if (!closure_5.get()) {
+          tmp8 = closure_6;
+          value = closure_6.get();
         }
-        obj1.pipMeta = value;
+        obj1.origin = value;
+        tmp9 = closure_7;
+        obj1.pipMeta = closure_7.get();
         tmp10 = closure_8;
         obj1.pipSpecs = closure_8.get();
         tmp11 = closure_9;
@@ -980,14 +979,14 @@ export function useAppChannelZoomTransitionStyles(id, arg1, frame) {
       }
     }
   }
-  const items14 = [tmp57, tmp58, tmp59, tmp60, tmp61, tmp62, tmp63, tmp64, tmp65, tmp66, tmp67, tmp68, tmp69, tmp70];
+  const items14 = [tmp53, tmp54, tmp55, tmp56, tmp57, tmp58, tmp59, tmp60, tmp61, tmp62, tmp63, tmp64, tmp65, tmp66];
   AppChannelTransitionTsx7.__closure = items14;
-  AppChannelTransitionTsx7.__workletHash = 13206388088248;
-  AppChannelTransitionTsx7.__initData = tmp56;
+  AppChannelTransitionTsx7.__workletHash = 11184987003704;
+  AppChannelTransitionTsx7.__initData = tmp52;
   const animatedStyle2 = require("../../../../_runtime/metro/01662__.js").useAnimatedStyle(AppChannelTransitionTsx7);
   const tmp6Result14 = require("../../../../_runtime/metro/01662__.js");
   const items15 = [
-    closure_24,
+    closure_23,
     enabled,
     progress,
     require("../../../../_runtime/metro/01662__.js").interpolate,
@@ -999,7 +998,7 @@ export function useAppChannelZoomTransitionStyles(id, arg1, frame) {
   dependencyMap = undefined;
   noop = undefined;
   c4 = undefined;
-  [tmp72, tmp73, tmp74, tmp75, tmp76, tmp77] = items15;
+  [tmp68, tmp69, tmp70, tmp71, tmp72, tmp73] = items15;
   class AppChannelTransitionTsx8 {
     constructor() {
       if (closure_0) {
@@ -1038,18 +1037,18 @@ export function useAppChannelZoomTransitionStyles(id, arg1, frame) {
       }
     }
   }
-  const items16 = [tmp73, tmp74, tmp75, tmp76, tmp77];
+  const items16 = [tmp69, tmp70, tmp71, tmp72, tmp73];
   AppChannelTransitionTsx8.__closure = items16;
   AppChannelTransitionTsx8.__workletHash = 1535220976585;
-  AppChannelTransitionTsx8.__initData = tmp72;
+  AppChannelTransitionTsx8.__initData = tmp68;
   const animatedStyle3 = require("../../../../_runtime/metro/01662__.js").useAnimatedStyle(AppChannelTransitionTsx8);
   const tmp6Result15 = require("../../../../_runtime/metro/01662__.js");
-  const items17 = [closure_25, enabled, progress, require("../../../../_runtime/metro/01662__.js").interpolate, CLAMP];
+  const items17 = [closure_24, enabled, progress, require("../../../../_runtime/metro/01662__.js").interpolate, CLAMP];
   _require = undefined;
   importDefault = undefined;
   dependencyMap = undefined;
   noop = undefined;
-  [tmp79, tmp80, tmp81, tmp82, tmp83] = items17;
+  [tmp75, tmp76, tmp77, tmp78, tmp79] = items17;
   class AppChannelTransitionTsx9 {
     constructor() {
       if (closure_0) {
@@ -1069,10 +1068,10 @@ export function useAppChannelZoomTransitionStyles(id, arg1, frame) {
       }
     }
   }
-  const items18 = [tmp80, tmp81, tmp82, tmp83];
+  const items18 = [tmp76, tmp77, tmp78, tmp79];
   AppChannelTransitionTsx9.__closure = items18;
   AppChannelTransitionTsx9.__workletHash = 451949630856;
-  AppChannelTransitionTsx9.__initData = tmp79;
+  AppChannelTransitionTsx9.__initData = tmp75;
   const tmp6Result16 = require("../../../../_runtime/metro/01662__.js");
   return {
     zoomEnabled: enabled,

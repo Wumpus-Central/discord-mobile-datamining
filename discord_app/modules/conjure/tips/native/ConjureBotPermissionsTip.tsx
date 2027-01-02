@@ -34,7 +34,7 @@ function BotPermissionsHint(allowableBotPermissions) {
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         } else {
           try {
@@ -147,7 +147,7 @@ function BotPermissionsHint(allowableBotPermissions) {
 }
 const jsx = fn(21).jsx;
 let obj = {};
-const merged = Object.assign(fn(19755).CONJURE_BOT_PERMISSIONS_TIP_BASE);
+const merged = Object.assign(fn(19767).CONJURE_BOT_PERMISSIONS_TIP_BASE);
 obj.render = function render(arg0, context) {
   context = context.context;
   const obj = {

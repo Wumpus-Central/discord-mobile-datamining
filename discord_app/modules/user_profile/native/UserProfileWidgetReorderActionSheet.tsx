@@ -25,14 +25,14 @@ function CompactGameWidgetContent(userId) {
   let memo = noop.useMemo(() => WidgetUtils.getUniqueWidgetGames(widget), items);
   if (0 === memo.length) {
     const obj2 = { widgetType: widget.type };
-    let tmp10 = closure_7(widget(15623), obj2);
+    let tmp10 = closure_7(widget(15627), obj2);
   } else {
     tmp10 = null;
     if (userId.isMeasured) {
       let tmp3 = widget;
       let obj = dependencyMap;
       if (widgetShowsGameDetails(widget.type)) {
-        tmp3 = tmp3(15592);
+        tmp3 = tmp3(15596);
         obj = { userId, game: null, coverWidth: null, compact: true, disableInteraction: true };
         memo = memo[0];
         obj.game = memo;
@@ -48,8 +48,8 @@ function CompactGameWidgetContent(userId) {
           },
           disableInteraction: true,
         };
-        tmp2Result = closure_7(tmp3(15626), obj3);
-        const tmp3Result = tmp3(15626);
+        tmp2Result = closure_7(tmp3(15630), obj3);
+        const tmp3Result = tmp3(15630);
       }
     }
   }
@@ -101,7 +101,7 @@ function CompactApplicationWidget(widget) {
       compact: true,
       disableInteraction: true,
     };
-    const tmpResult = tmp(15631);
+    const tmpResult = tmp(15635);
     obj4.resolveFieldValue = tmp(11104).bindResolveFieldValue(resolutionContext);
     obj4.numberFormat = tmp6;
     let renderTopLayoutResult = tmpResult.renderTopLayout(obj4);
@@ -252,12 +252,12 @@ export default function UserProfileWidgetReorderActionSheet(returnFocusRef) {
   items = [AuthenticationStore];
   const currentUserId = widgets(504).useStateFromStores(items, () => id.getId());
   const obj = widgets(504);
-  widgets = widgets(15657).useBoardWidgets(currentUserId);
+  widgets = widgets(15661).useBoardWidgets(currentUserId);
   const items1 = [widgets];
   const widgetKeys = noop.useMemo(() => widgets.map((getUniqueKey) => getUniqueKey.getUniqueKey()), items1);
-  const obj2 = widgets(15657);
+  const obj2 = widgets(15661);
   return closure_7(
-    widgets(15619).useIsMobileWidgetManaDragAndDropEnabled("UserProfileWidgetReorderActionSheet")
+    widgets(15623).useIsMobileWidgetManaDragAndDropEnabled("UserProfileWidgetReorderActionSheet")
       ? ManaDragAndDropWidgetReorderActionSheet
       : CustomDragAndDropWidgetReorderActionSheet,
     { currentUserId, widgets, widgetKeys, returnFocusRef: returnFocusRef.returnFocusRef },

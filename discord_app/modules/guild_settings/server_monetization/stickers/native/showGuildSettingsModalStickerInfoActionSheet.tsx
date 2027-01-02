@@ -11,7 +11,7 @@ const result = size.fileFinishedImporting(
 export function showGuildSettingsModalStickerInfoActionSheet(arg0) {
   ({ guildId, stickerId } = arg0);
   ActionSheetActionCreatorsDefault.openLazy(
-    asyncRequireImpl(21082, dependencyMap.paths),
+    asyncRequireImpl(21095, dependencyMap.paths),
     GuildSettingsModalStickerInfoActionSheet,
     {
       guildId,

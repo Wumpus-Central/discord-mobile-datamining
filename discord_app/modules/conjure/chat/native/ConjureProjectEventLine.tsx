@@ -63,8 +63,8 @@ export default function ConjureProjectEventLine(projectId) {
     canSend = false;
   }
   const tmp = closure_10();
-  const tmp4 = askId(19796)(projectId, event, renderMention);
-  const tmp5 = askId(19761)(projectId, event, askId);
+  const tmp4 = askId(19808)(projectId, event, renderMention);
+  const tmp5 = askId(19773)(projectId, event, askId);
   items = [ConjureManagedCopyStore];
   const items1 = [projectId];
   const items2 = [askId, projectId];
@@ -75,7 +75,7 @@ export default function ConjureProjectEventLine(projectId) {
   );
   if ("voice_channel_pin" === event.type) {
     const obj2 = { projectId };
-    return closure_7(tmp2(19798), obj2);
+    return closure_7(tmp2(19810), obj2);
   } else if ("upstream_update_notice" === event.type) {
     const obj3 = { variant: "body-md/normal", color: "text-default", children: tmp4 };
     const items3 = [closure_7(tmp6(5926).Text, obj3), ,];
@@ -102,8 +102,8 @@ export default function ConjureProjectEventLine(projectId) {
       if (!tmp9) {
         tmp9 = stateFromStores;
       }
-      let remixedEventBullets = tmp6(19796).getRemixedEventBullets(tmp9, event.conversion);
-      const tmp6Result = tmp6(19796);
+      let remixedEventBullets = tmp6(19808).getRemixedEventBullets(tmp9, event.conversion);
+      const tmp6Result = tmp6(19808);
     } else {
       remixedEventBullets = [];
     }
@@ -128,7 +128,7 @@ export default function ConjureProjectEventLine(projectId) {
           askId,
           onInputFocusChange: projectId.onInputFocusChange,
         };
-        tmp14Result = tmp14(tmp2(19800), obj11);
+        tmp14Result = tmp14(tmp2(19812), obj11);
       }
       const obj12 = { children: null };
       items5[1] = tmp14Result;

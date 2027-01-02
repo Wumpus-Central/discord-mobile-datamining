@@ -31,8 +31,8 @@ export default function _default(subblock) {
   dependencyMap = subblock(8941).useCollectiblesAnalyticsContext();
   const assetUrl = subblock.assetUrl;
   let obj2 = subblock(8941);
-  closure_3 = subblock(9765).useIsInImprovedMobileShopLoading();
-  const obj3 = subblock(9765);
+  closure_3 = subblock(9766).useIsInImprovedMobileShopLoading();
+  const obj3 = subblock(9766);
   items = [closure_3];
   const stateFromStores = subblock(504).useStateFromStores(items, () =>
     CollectiblesCategoryStore.getCategoryByStoreListingId(subblock.categoryStoreListingId),
@@ -52,14 +52,14 @@ export default function _default(subblock) {
     date = new Date(unpublishedAt);
   }
   let obj6 = {
-    onChange: subblock(18639).useTrackProductCardImpression(
+    onChange: subblock(18644).useTrackProductCardImpression(
       subblock.categoryStoreListingId,
       "mobile_home",
       "featured_block",
     ).handleCardVisibilityChange,
     children: null,
   };
-  let obj5 = subblock(18639);
+  let obj5 = subblock(18644);
   const obj7 = {
     accessibilityRole: "button",
     accessibilityLabel: null,

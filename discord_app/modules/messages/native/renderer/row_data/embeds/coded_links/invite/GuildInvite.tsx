@@ -17,11 +17,11 @@ import RowGeneratorStyleSheet from "../../../../RowGeneratorStyleSheet.tsx";
 import getEmbedThemeColorsDefault from "../../getEmbedThemeColors.tsx";
 import renderer_EmbedUtils from "../../../../EmbedUtils.tsx";
 import GuildBadgeImageSource from "../../../../../../../guild_badge/native/GuildBadgeImageSource.tsx";
-import _modDef13095 from "../../../../../../../../../_runtime/metro/13095__.js";
-import _modDef13096 from "../../../../../../../../../_runtime/metro/13096__.js";
+import _modDef13106 from "../../../../../../../../../_runtime/metro/13106__.js";
+import _modDef13107 from "../../../../../../../../../_runtime/metro/13107__.js";
 import CodedLinksConstants from "../CodedLinksConstants.tsx";
 import InviteErrorUtils from "../../../../../../../../utils/InviteErrorUtils.tsx";
-import _modDef14400 from "../../../../../../../../../_runtime/metro/14400__.js";
+import _modDef14404 from "../../../../../../../../../_runtime/metro/14404__.js";
 import GuestUtilsDefault from "../../../../../../../guests/GuestUtils.tsx";
 import getChannelAndRecipientsFromInviteDefault from "getChannelAndRecipientsFromInvite.tsx";
 import getHeaderTextForInvite from "../../../../../../getHeaderTextForInvite.tsx";
@@ -95,9 +95,9 @@ export function createExpiredGuildInvite(author, arg1, theme) {
   obj.titleText = intl5.string(tmp6(1114).t["Jhx/ud"]);
   const tmp6Result = tmp6(8593);
   if (tmp6Result2.isThemeDark(theme)) {
-    let tmpResult2 = _modDef13095;
+    let tmpResult2 = _modDef13106;
   } else {
-    tmpResult2 = _modDef13096;
+    tmpResult2 = _modDef13107;
   }
   obj.thumbnailUrl = Image.resolveAssetSource(tmpResult2).uri;
   ({ thumbnailBackgroundColor: obj.thumbnailBackgroundColor, subtitleColor: obj.subtitleColor } = tmp3.colors);
@@ -150,7 +150,7 @@ export function createDisabledGuildInvite(invite, theme) {
   obj2.helpCenterArticleURL = HelpdeskUtilsDefault.getArticleURL(constants.INVITE_DISABLED);
   obj2.guildIcon = tmp11;
   const tmpResult = HelpdeskUtilsDefault;
-  obj2.thumbnailUrl = renderer_EmbedUtils.getAssetUriForEmbed(_modDef14400);
+  obj2.thumbnailUrl = renderer_EmbedUtils.getAssetUriForEmbed(_modDef14404);
   let tmp17;
   if (null == tmp11) {
     let tmp18;
@@ -208,9 +208,9 @@ export function createErroredGuildInvite(code, arg1, theme) {
   obj3.titleText = title;
   const tmp5Result = RowGeneratorStyleSheet;
   if (tmp5Result2.isThemeDark(theme)) {
-    let tmpResult = _modDef13095;
+    let tmpResult = _modDef13106;
   } else {
-    tmpResult = _modDef13096;
+    tmpResult = _modDef13107;
   }
   obj3.thumbnailUrl = Image.resolveAssetSource(tmpResult).uri;
   ({ thumbnailBackgroundColor: obj2.thumbnailBackgroundColor, subtitleColor: obj2.subtitleColor } = colors);

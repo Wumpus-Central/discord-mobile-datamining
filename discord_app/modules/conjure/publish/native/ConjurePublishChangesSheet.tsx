@@ -52,12 +52,12 @@ const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
 let obj = {};
-const merged = Object.assign(fn(13072).INCLUDE_ICONS);
+const merged = Object.assign(fn(13083).INCLUDE_ICONS);
 obj.name = fn(9064).TagIcon;
 obj.description = fn(6139).CircleInformationIcon;
 obj.icon = fn(6978).ImageIcon;
-obj.cover = fn(18206).ImageTextIcon;
-obj.permission = fn(11387).ShieldIcon;
+obj.cover = fn(18211).ImageTextIcon;
+obj.permission = fn(11384).ShieldIcon;
 let items = [
   {
     group: "added",
@@ -157,7 +157,7 @@ export default function ConjurePublishChangesSheet(projectId) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -194,7 +194,7 @@ export default function ConjurePublishChangesSheet(projectId) {
           return obj;
         }
         v3 = 3;
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       } catch (tmp13) {
         v3 = tmp;
         throw tmp13;

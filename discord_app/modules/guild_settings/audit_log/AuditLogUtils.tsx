@@ -241,7 +241,7 @@ function transformAvailableForumTagChange(newValue) {
   }
   return newValue;
 }
-const AuditLogChange = fn(21025).AuditLogChange;
+const AuditLogChange = fn(21038).AuditLogChange;
 const Constants = fn(1071);
 const AuditLogActions = Constants.AuditLogActions;
 const AuditLogChangeKeys = Constants.AuditLogChangeKeys;
@@ -261,7 +261,7 @@ const AuditLogTargetTypes = Constants.AuditLogTargetTypes;
   AuditLogActionTypes: closure_29,
 } = Constants);
 const ChannelFlags = fn(5256).ChannelFlags;
-const AutomodTriggerType = fn(13237).AutomodTriggerType;
+const AutomodTriggerType = fn(13248).AutomodTriggerType;
 const GuildOnboardingMode = fn(7636).GuildOnboardingMode;
 const GuildScheduledEventsConstants = fn(5255);
 ({

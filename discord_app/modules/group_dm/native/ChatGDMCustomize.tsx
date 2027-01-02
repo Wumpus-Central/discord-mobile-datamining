@@ -157,7 +157,7 @@ export default noop.memo(function ChatGDMCustomize(channelId) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {

@@ -21,7 +21,7 @@ export default function EmptyState(showsGenericMessage) {
     flag = false;
   }
   const tmp = closure_5();
-  const logAppLauncherEmptyStateView = flag(13707).useLogAppLauncherEmptyStateView(
+  const logAppLauncherEmptyStateView = flag(13714).useLogAppLauncherEmptyStateView(
     flag(11229).AppLauncherEmptyStateType.SEARCH_EMPTY,
     showsGenericMessage.query,
   );

@@ -19,7 +19,7 @@ import ConjurePublishStatusStore from "ConjurePublishStatusStore.tsx";
 
 const require = globalThis.__r;
 
-const useConjureViewPlacementDefault = tmp(19704);
+const useConjureViewPlacementDefault = tmp(19716);
 require = fn;
 let isProjectOwner = fn(5552).isProjectOwner;
 const Constants = fn(1071);
@@ -66,7 +66,7 @@ export default function useConjurePublishReview(id, arg1) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -92,7 +92,7 @@ export default function useConjurePublishReview(id, arg1) {
             closure_129_3 = undefined;
             c5 = 1;
             c6 = 1;
-            return { value: "formatToPlainString", done: true };
+            return { value: "Set", done: true };
           }
         } else {
           if (1 === tmp9) {
@@ -368,7 +368,7 @@ export default function useConjurePublishReview(id, arg1) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -419,7 +419,7 @@ export default function useConjurePublishReview(id, arg1) {
                   currentUser(false);
                 }
                 c5 = 3;
-                return { value: "JSON", done: null };
+                return { value: "Icon", done: null };
               } else {
                 if (null == closure_128_0) {
                   _undefined(true);
@@ -434,7 +434,7 @@ export default function useConjurePublishReview(id, arg1) {
               currentUser(false);
             }
             c5 = 3;
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         } catch (tmp46) {
           closure_2 = tmp46;

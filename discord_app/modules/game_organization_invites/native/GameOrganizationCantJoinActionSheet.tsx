@@ -12,7 +12,7 @@ require = fn;
 function hideSheet() {
   ActionSheetActionCreatorsDefault.hideActionSheet(hasOwnProperty);
 }
-const GameOrganizationInviteConstants = fn(12160);
+const GameOrganizationInviteConstants = fn(12171);
 ({
   GAME_ORGANIZATION_CANT_JOIN_ACTION_SHEET_KEY: hasOwnProperty,
   GameOrganizationCantJoinReasons: closure_6,
@@ -90,7 +90,7 @@ export default function GameOrganizationCantJoinActionSheet(reason) {
       obj7.onPress = hideSheet;
     }
     obj3.actions = jsx(tmp12(5940).Button, obj7);
-    return jsx(tmp12(11008).PromoSheet, {
+    return jsx(tmp12(11009).PromoSheet, {
       header: jsx(tmp12(7818).BottomSheetTitleHeader, { title: null }),
       title: null,
       description: null,

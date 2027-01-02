@@ -39,7 +39,7 @@ let closure_9 = async function _demoteMainSlotFrame(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "Icon", done: null };
     }
   } else {
     try {
@@ -70,7 +70,7 @@ let closure_9 = async function _demoteMainSlotFrame(arg0) {
       } else {
         const result = value.demoteStoppedMainSlotConjureFrame(closure_129_0);
         c3 = 3;
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } catch (tmp12) {
       c3 = tmp;
@@ -99,7 +99,7 @@ let closure_11 = async function _handleFrameLaunchStart(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "Icon", done: null };
     }
   } else {
     try {
@@ -121,7 +121,7 @@ let closure_11 = async function _handleFrameLaunchStart(arg0) {
           ({ applicationId: closure_129_0, frameId: closure_129_1, surface: closure_129_2 } = closure_0);
           c3 = 1;
           c4 = 1;
-          return { value: "formatToPlainString", done: true };
+          return { value: "Set", done: true };
         }
       } else {
         if (1 === tmp5) {

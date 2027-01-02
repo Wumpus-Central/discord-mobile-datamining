@@ -65,12 +65,12 @@ export default function getTagProperties(arg0) {
         tagAccessibilityLabel: null,
         tagVerified: flag,
         tagTextColor: "y",
-        tagBackgroundColor: "unicodeVersion",
+        tagBackgroundColor: "id",
         tagType: SYSTEM_DM_TAG_SYSTEM_TYPE,
         tagIconUrl: tmp5,
         opTagText: stringResult2,
-        opTagTextColor: "<string:1479299331>",
-        opTagBackgroundColor: "<string:1090588929>",
+        opTagTextColor: -2007914361,
+        opTagBackgroundColor: -527871576,
       };
       ({ opTagTextColor: obj3.opTagTextColor, opTagBackgroundColor: obj3.opTagBackgroundColor } = colors);
       return obj2;

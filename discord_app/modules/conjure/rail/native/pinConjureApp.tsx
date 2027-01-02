@@ -33,7 +33,7 @@ let closure_7 = async function _openConjureEditorScreen(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "Icon", done: null };
     }
   } else {
     try {
@@ -64,7 +64,7 @@ let closure_7 = async function _openConjureEditorScreen(arg0) {
       } else {
         value.default(closure_129_0, { entryPoint: "app_channel" });
         c3 = 3;
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } catch (tmp12) {
       c3 = tmp;
@@ -89,7 +89,7 @@ let closure_8 = async function _openConjurePinnedAppNative(arg0, arg1) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -138,7 +138,7 @@ let closure_8 = async function _openConjurePinnedAppNative(arg0, arg1) {
             throw value;
           } else if (arg0 !== 2) {
             c6 = 3;
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           } else {
             c6 = 3;
             const obj6 = { value, done: true };

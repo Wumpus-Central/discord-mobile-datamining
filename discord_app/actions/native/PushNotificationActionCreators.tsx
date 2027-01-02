@@ -38,7 +38,7 @@ let closure_17 = async function _getOrRefreshPushSyncToken(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -114,7 +114,7 @@ let closure_17 = async function _getOrRefreshPushSyncToken(arg0) {
 };
 const Constants = fn(1071);
 ({ DEVICE_TOKEN: metroImportDefault, DEVICE_VOIP_TOKEN: closure_8, Endpoints: closure_9 } = Constants);
-const MAX_PUSH_SYNC_ACCOUNTS = fn(14033).MAX_PUSH_SYNC_ACCOUNTS;
+const MAX_PUSH_SYNC_ACCOUNTS = fn(14040).MAX_PUSH_SYNC_ACCOUNTS;
 const PushNotificationConstants = fn(6078);
 ({
   BUNDLE_ID: closure_11,
@@ -240,8 +240,8 @@ export default {
       } else if (arg0 !== 2) {
         closure_128_2 = value;
         if (closure_128_2.body.invalid_push_sync_tokens.length > 0) {
-          const result = v2(14036).invalidatePushSyncTokens(closure_128_2.body.invalid_push_sync_tokens);
-          v2(14036);
+          const result = v2(14043).invalidatePushSyncTokens(closure_128_2.body.invalid_push_sync_tokens);
+          v2(14043);
         }
       }
       return value;

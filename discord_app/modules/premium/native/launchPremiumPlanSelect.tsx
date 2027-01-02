@@ -70,8 +70,8 @@ export function launchPremiumPlanSelect(isBoostPurchaseFlow) {
       onPaymentDismiss,
     };
     const obj3 = flag2(5974);
-    obj3.pushLazy(asyncRequireImpl(10453, dependencyMap.paths), obj4, PremiumModal.PREMIUM_KEY);
-    const tmp7 = asyncRequireImpl(10453, dependencyMap.paths);
+    obj3.pushLazy(asyncRequireImpl(10454, dependencyMap.paths), obj4, PremiumModal.PREMIUM_KEY);
+    const tmp7 = asyncRequireImpl(10454, dependencyMap.paths);
   }
   let result = UserSettingsUtils.trackUserSettingsPaneViewed({ destinationPane: PREMIUM_PLAN_SELECT });
 }

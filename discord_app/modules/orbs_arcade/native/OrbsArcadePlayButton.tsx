@@ -60,7 +60,7 @@ function OrbsArcadePaidPlayLabel(count) {
   );
 }
 const View = fn(17).View;
-const QuestHomeSection = fn(9930).QuestHomeSection;
+const QuestHomeSection = fn(9931).QuestHomeSection;
 const jsx = fn(21).jsx;
 const createStyles = fn(5398);
 let closure_9 = createStyles.createStyles({
@@ -137,7 +137,7 @@ export default function OrbsArcadePlayButton(game) {
       text: null,
       loading: null,
       disabled: true,
-      onPress: "t",
+      onPress: "isArray",
     };
     const kind = str.kind;
     if ("enrollmentClosed" === kind) {

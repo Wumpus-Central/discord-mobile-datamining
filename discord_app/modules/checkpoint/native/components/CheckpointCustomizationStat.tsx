@@ -10,8 +10,8 @@ import ChatIcon from "../../../../design/components/Icon/native/redesign/generat
 import GameControllerIcon from "../../../../design/components/Icon/native/redesign/generated/GameControllerIcon.tsx";
 import CalendarIcon from "../../../../design/components/Icon/native/redesign/generated/CalendarIcon.tsx";
 import ServerIcon from "../../../../design/components/Icon/native/redesign/generated/ServerIcon.tsx";
-import EmojiSlightlySmilingFaceIcon from "../../../../design/components/Icon/native/redesign/generated/EmojiSlightlySmilingFaceIcon.tsx";
 import MicrophoneIcon from "../../../../design/components/Icon/native/redesign/generated/MicrophoneIcon.tsx";
+import EmojiSlightlySmilingFaceIcon from "../../../../design/components/Icon/native/redesign/generated/EmojiSlightlySmilingFaceIcon.tsx";
 import CheckpointStatNumberDefault from "CheckpointStatNumber.tsx";
 import CheckpointTextDefault from "CheckpointText.tsx";
 import CheckpointNumberUtils from "../CheckpointNumberUtils.tsx";

@@ -186,7 +186,7 @@ export default function CollectiblesShopGiftModal(skuId) {
   );
   const obj = skuId(504);
   const items2 = [];
-  const obj2 = skuId(9775);
+  const obj2 = skuId(9776);
   const obj3 = { needsCategory: false, seedCategoryStore: true, shouldFetchProduct: null == stateFromStores };
   const tmp5 = skuId1;
   const tmp6 = skuId1(7835);
@@ -228,8 +228,8 @@ export default function CollectiblesShopGiftModal(skuId) {
       const obj6 = { onDismiss: onGiftModalDismiss, title: null };
       const intl = tmp2(1114).intl;
       obj6.title = intl.string(tmp2(1114).t["JCFN/y"]);
-      tmp15Result = jsx(tmp5(10775), { onDismiss: onGiftModalDismiss, title: null });
-      const tmp5Result = tmp5(10775);
+      tmp15Result = jsx(tmp5(10776), { onDismiss: onGiftModalDismiss, title: null });
+      const tmp5Result = tmp5(10776);
     }
     tmp2Result = tmp2(2196);
   }

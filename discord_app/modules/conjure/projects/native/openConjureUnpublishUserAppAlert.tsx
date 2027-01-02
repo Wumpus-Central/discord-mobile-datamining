@@ -21,7 +21,7 @@ function ConjureUnpublishUserAppAlert(project) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -56,7 +56,7 @@ function ConjureUnpublishUserAppAlert(project) {
           obj7.text = intl2.formatToPlainString(tmp5(4499).b8LN7N, obj8);
           tmp5(6117).open("CONJURE_USER_APP_UNPUBLISHED", obj7);
           c3 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         } else {
           const intl = tmp2(1114).intl;
           closure_128_0 = intl.string(tmp5(4499)["rE/0SD"]);

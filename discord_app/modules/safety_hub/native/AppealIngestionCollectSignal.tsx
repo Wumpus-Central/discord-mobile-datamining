@@ -75,7 +75,7 @@ export default function AppealIngestionCollectSignal(isDsaEligible) {
         },
       };
       ActionSheetActionCreatorsDefault.openLazy(
-        asyncRequireImpl(13270, dependencyMap.paths),
+        asyncRequireImpl(13281, dependencyMap.paths),
         "AppealIngestionFreeTextAppealReasonActionSheet",
         obj3,
       );
@@ -85,14 +85,14 @@ export default function AppealIngestionCollectSignal(isDsaEligible) {
   }
   const tmp = closure_8();
   const formRow = tmp;
-  dependencyMap = isDsaEligible(13254).useSafetyHubAppealSignal();
+  dependencyMap = isDsaEligible(13265).useSafetyHubAppealSignal();
   const intl = isDsaEligible(1114).intl;
-  let obj = isDsaEligible(13254);
+  let obj = isDsaEligible(13265);
   const intl2 = isDsaEligible(1114).intl;
   const stringResult = intl.string(isDsaEligible(1114).t["C5q+pW"]);
   let obj2 = { children: null };
   items = [
-    closure_6(isDsaEligible(13259).AppealIngestionModalHeader, {
+    closure_6(isDsaEligible(13270).AppealIngestionModalHeader, {
       headerText: stringResult,
       subHeaderText: intl2.string(isDsaEligible(1114).t.VEcRhw),
     }),
@@ -123,5 +123,5 @@ export default function AppealIngestionCollectSignal(isDsaEligible) {
   obj3.children = closure_7(isDsaEligible(8421).Form, obj4);
   items[1] = closure_6(handleAppealSignalSelect, obj3);
   obj2.children = items;
-  return closure_7(isDsaEligible(13259).AppealIngestionModalScreen, obj2);
+  return closure_7(isDsaEligible(13270).AppealIngestionModalScreen, obj2);
 }

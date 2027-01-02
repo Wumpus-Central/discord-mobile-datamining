@@ -12,7 +12,7 @@ function getUploadPayload(self) {
     filename: self.filename,
     file_size: self.currentSize,
     id: applyDefault.uniqueId(),
-    original_content_type: "isArray",
+    original_content_type: "t",
   };
   return obj;
 }

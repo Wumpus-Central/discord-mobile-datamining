@@ -7,7 +7,7 @@ import noop from "../../../../../_runtime/metro/00019__.js";
 
 require = fn;
 const View = fn(17).View;
-let closure_5 = fn(11606).NOTIFICATION_PREVIEW_LINE_CLAMP;
+let closure_5 = fn(11617).NOTIFICATION_PREVIEW_LINE_CLAMP;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
 const createStyles = fn(5398);
@@ -44,11 +44,11 @@ export default noop.memo(function StageSpeakInviteNotification(notification) {
     stringResult = intl.string(channel(1114).t["/YzI63"]);
   }
   dependencyMap = stringResult;
-  const tmp6 = guild(12219)();
+  const tmp6 = guild(12230)();
   noop = tmp6;
-  isVoicePanelOpen = channel(12220).useIsVoicePanelOpen(channel.id);
-  let obj = channel(12220);
-  handleDismissNotification = channel(11649).useInAppNotificationContext().handleDismissNotification;
+  isVoicePanelOpen = channel(12231).useIsVoicePanelOpen(channel.id);
+  let obj = channel(12231);
+  handleDismissNotification = channel(11660).useInAppNotificationContext().handleDismissNotification;
   ref = noop.useRef(false);
   items = [handleDismissNotification];
   callback = noop.useCallback((arg0) => {
@@ -81,8 +81,8 @@ export default noop.memo(function StageSpeakInviteNotification(notification) {
   }, items3);
   const obj3 = { icon: null, header: null, rightAccessory: null, children: null, onPress: null, notification: null };
   const obj4 = { style: tmp.iconContainer, children: null };
-  const obj2 = channel(11649);
-  obj4.children = ref(channel(12222).HandRequestSpeakIcon, { size: "md", color: guild(575).colors.WHITE });
+  const obj2 = channel(11660);
+  obj4.children = ref(channel(12233).HandRequestSpeakIcon, { size: "md", color: guild(575).colors.WHITE });
   obj3.icon = ref(isVoicePanelOpen, obj4);
   obj3.header = memo;
   const obj6 = { direction: "horizontal", spacing: guild(575).space.PX_8, style: tmp.actions, children: null };
@@ -130,5 +130,5 @@ export default noop.memo(function StageSpeakInviteNotification(notification) {
     callback("notification_clicked");
   };
   obj3.notification = notification;
-  return ref(channel(11659).NotificationPressable, obj3);
+  return ref(channel(11670).NotificationPressable, obj3);
 });

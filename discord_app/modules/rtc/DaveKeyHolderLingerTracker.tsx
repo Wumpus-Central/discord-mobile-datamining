@@ -92,11 +92,11 @@ prototype["rosterChanged"] = function rosterChanged(keyHolders, installedUsers, 
       detail.readdedAfterRemoval = true;
       const _Object = Object;
       const merged = Object.assign(detail.detail, {
-        commit_ms: "constructor",
-        commit_callback_ms: "Error",
-        ready_ms: "AnalyticEvents",
-        execute_received_ms: "httpServerLocation",
-        execute_answered_ms: "borderRadius",
+        commit_ms: "t",
+        commit_callback_ms: "id",
+        ready_ms: "assign",
+        execute_received_ms: "width",
+        execute_answered_ms: "Icon",
       });
     }
   });

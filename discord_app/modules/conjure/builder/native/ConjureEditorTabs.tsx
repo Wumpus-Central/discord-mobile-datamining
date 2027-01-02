@@ -226,10 +226,10 @@ export default function ConjureEditorTabs(targets) {
     const previewTargetKeyResult = targets(8012).previewTargetKey(item);
     closure_1 = previewTargetKeyResult;
     const obj = targets(8012);
-    const obj2 = targets(19667);
+    const obj2 = targets(19676);
     items = [closure_4.tab];
     let tabActive = tmp4;
-    const previewTabIconResult = targets(19667).previewTabIcon(item);
+    const previewTabIconResult = targets(19676).previewTabIcon(item);
     if (previewTargetKeyResult === c5) {
       tabActive = closure_4.tabActive;
     }

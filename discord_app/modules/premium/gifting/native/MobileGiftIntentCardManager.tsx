@@ -29,9 +29,9 @@ prototype["maybeSendCard"] = function maybeSendCard(id, found) {
           if (
             self.trySendGiftingPromptSystemMessage(id, constants2.FRIEND_ANNIVERSARY, found, constants.SEND_MESSAGE)
           ) {
-            const result = tmp(10700).logMessageGiftIntentShown(found);
+            const result = tmp(10701).logMessageGiftIntentShown(found);
             const userAffinity = self.getUserAffinity(found);
-            const tmpResult = tmp(10700);
+            const tmpResult = tmp(10701);
             const obj = {
               name: tmp(1267).ImpressionNames.GIFT_INTENT_UNREAD_NOTIFICATION,
               type: tmp(1267).ImpressionTypes.VIEW,

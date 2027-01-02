@@ -34,7 +34,7 @@ function CreatorLine(creator) {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         } else {
           try {
@@ -63,7 +63,7 @@ function CreatorLine(creator) {
             } else {
               value.default({ surface: "profile_widget", guildId: null });
               v3 = 3;
-              return { value: "JSON", done: null };
+              return { value: "Icon", done: null };
             }
           } catch (tmp8) {
             v3 = tmp;
@@ -102,7 +102,7 @@ function CreatorLine(creator) {
   );
   const tmpResult4 = creator(8646);
   const tmp11 = guildId(11360)(null, "AvailableWidgetFooter");
-  dependencyMap = creator(9927).useIsConjureMobileEnabled(tmp11, "AvailableWidgetFooter");
+  dependencyMap = creator(9928).useIsConjureMobileEnabled(tmp11, "AvailableWidgetFooter");
   const intl = tmp(1114).intl;
   let obj2 = {
     conjureHook(children, arg1) {

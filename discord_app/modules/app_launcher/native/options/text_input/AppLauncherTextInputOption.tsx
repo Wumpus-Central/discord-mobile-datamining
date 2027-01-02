@@ -141,7 +141,7 @@ export default function AppLauncherTextInputOption(initialValue) {
     returnKeyType: true,
     multiline: null,
     keyboardType: null,
-    onPressIn: "kv.delete_generation",
+    onPressIn: "getAuthorizationStatus",
   };
   const items4 = [inputStyles.text, tmp.stringOptionInput];
   obj6.style = items4;

@@ -19,7 +19,7 @@ let closure_6 = async function _resetCampaignDismissibleContent(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "Icon", done: null };
     }
   } else {
     try {
@@ -52,7 +52,7 @@ let closure_6 = async function _resetCampaignDismissibleContent(arg0) {
       } else {
         const result = closure_129_0(closure_129_1[5]).overrideDCFLastDCDismissed(null);
         c3 = 3;
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } catch (tmp13) {
       c3 = tmp;
@@ -91,7 +91,7 @@ export default function useCampaignDismissibleContent(arg0, arg1) {
           let obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -128,7 +128,7 @@ export default function useCampaignDismissibleContent(arg0, arg1) {
                     const obj2 = { value, done: true };
                     return obj2;
                   } else {
-                    return { value: "JSON", done: null };
+                    return { value: "Icon", done: null };
                   }
                 } else {
                   try {
@@ -143,7 +143,7 @@ export default function useCampaignDismissibleContent(arg0, arg1) {
                         return obj3;
                       } else if (dependencyMap !== ref.current) {
                         c1 = 3;
-                        const obj4 = { value: { v: "diversity" }, done: true };
+                        const obj4 = { value: { v: "DARK" }, done: true };
                         return obj4;
                       } else if (next.some((content) => content.content === closure_0)) {
                         c2 = 1;
@@ -172,7 +172,7 @@ export default function useCampaignDismissibleContent(arg0, arg1) {
                       return obj;
                     }
                     c1 = 3;
-                    return { value: "JSON", done: null };
+                    return { value: "Icon", done: null };
                   } catch (tmp6) {
                     c1 = tmp;
                     throw tmp6;
@@ -304,7 +304,7 @@ export default function useCampaignDismissibleContent(arg0, arg1) {
             closure_136_2(false);
           }
           c12 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         } catch (tmp83) {
           closure_10 = tmp83;
           if (tmp5 === c9) {

@@ -244,7 +244,8 @@ export default noop.memo(function StandaloneChannelScreen(guildId) {
   let onBackPress;
   let stateFromStores;
   c14 = undefined;
-  const tmp = closure_15();
+  let minimizeAppChannel;
+  const tmp = minimizeAppChannel();
   closure_6 = tmp;
   const navigation = guildId(isNavigationScreen[22]).useNavigation();
   let obj = guildId(isNavigationScreen[22]);
@@ -464,64 +465,67 @@ export default noop.memo(function StandaloneChannelScreen(guildId) {
                 }
                 if (tmp20) {
                   if (!result) {
-                    let container = memo;
-                    const fn = () => conjureDMAppChannel.closeDMAppChannel(stateFromStores.id);
-                    if (tmp38) {
-                      container = memo;
-                      if (!isChatBesideChannelList) {
-                        container = tmp.container;
-                      }
-                    }
-                    const obj13 = { style: container, children: null };
-                    let tmp43 = null;
-                    if (tmp36) {
-                      tmp43 = null;
-                      if (!tmp38) {
-                        const obj14 = { framed: null != tmp29 };
-                        tmp43 = onBackPress(tmp6(tmp3[40]), obj14);
-                      }
-                    }
-                    const items9 = [tmp43, ,];
-                    let renderHeaderResult = null;
-                    if (!tmp38) {
-                      const obj15 = { hideBottomBorder: tmp37, appChannelGradient: tmp36 };
-                      renderHeaderResult = renderHeader(obj15);
-                    }
-                    items9[1] = renderHeaderResult;
-                    if (tmp36) {
-                      let container2 = tmp.container;
-                    } else {
-                      container2 = contentContainer;
-                    }
-                    const obj16 = { style: container2, children: null };
-                    const obj17 = {
-                      channel: stateFromStores,
-                      headerVisible: !tmp38,
-                      isActive,
-                      useBottomNavBar: tmp38,
-                      minimizeAppChannel: fn,
-                      isNavigationScreen,
-                      screenIndex,
-                    };
-                    obj16.children = onBackPress(tmp6(tmp3[41]), obj17);
-                    items9[2] = onBackPress(showCreateThread, obj16);
-                    obj13.children = items9;
-                    return stateFromStores(showCreateThread, obj13);
+                    minimizeAppChannel = () => conjureDMAppChannel.closeDMAppChannel(stateFromStores.id);
                   }
+                  let container = memo;
+                  if (tmp38) {
+                    container = memo;
+                    if (!isChatBesideChannelList) {
+                      container = tmp.container;
+                    }
+                  }
+                  const obj13 = {
+                    style: container,
+                    onAccessibilityEscape() {
+                      if (fn != null) {
+                        tmp();
+                      }
+                    },
+                    children: null,
+                  };
+                  let tmp43 = null;
+                  if (tmp36) {
+                    tmp43 = null;
+                    if (!tmp38) {
+                      const obj14 = { framed: null != tmp29 };
+                      tmp43 = onBackPress(tmp6(tmp3[40]), obj14);
+                    }
+                  }
+                  const items9 = [tmp43, ,];
+                  let renderHeaderResult = null;
+                  if (!tmp38) {
+                    const obj15 = { hideBottomBorder: tmp37, appChannelGradient: tmp36 };
+                    renderHeaderResult = renderHeader(obj15);
+                  }
+                  items9[1] = renderHeaderResult;
+                  if (tmp36) {
+                    let container2 = tmp.container;
+                  } else {
+                    container2 = contentContainer;
+                  }
+                  const obj16 = { style: container2, children: null };
+                  const obj17 = {
+                    channel: stateFromStores,
+                    headerVisible: !tmp38,
+                    isActive,
+                    useBottomNavBar: tmp38,
+                    minimizeAppChannel,
+                    isNavigationScreen,
+                    screenIndex,
+                  };
+                  obj16.children = onBackPress(tmp6(tmp3[41]), obj17);
+                  items9[2] = onBackPress(showCreateThread, obj16);
+                  obj13.children = items9;
+                  return stateFromStores(showCreateThread, obj13);
                 }
                 if (result) {
-                  let fn2 = () => {
-                    conjureDMAppChannel.closeDMAppChannel(stateFromStores.id);
-                    callback();
-                  };
-                }
-                if (stateFromStores.type === tmp22.GUILD_APP) {
                   if (tmp15) {
                     if (isNavigationScreen) {
-                      fn2 = onBackPress;
+                      const tmp40 = onBackPress;
                     }
                   }
                 }
+                minimizeAppChannel = tmp40;
               }
             }
             const obj18 = { children: null };

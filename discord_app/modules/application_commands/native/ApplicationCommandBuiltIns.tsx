@@ -71,8 +71,8 @@ obj.execute = function execute(arg0, channel) {
         MessageActionCreatorsDefault.sendBotMessage(channel.id, intl.string(require("util").t["YOsuT/"]));
       }
     };
-    const result = channel(10179).openLeaveGroupDMConfirmationAlert(obj6);
-    const tmp4Result = channel(10179);
+    const result = channel(10180).openLeaveGroupDMConfirmationAlert(obj6);
+    const tmp4Result = channel(10180);
   }
 };
 const items = [obj];

@@ -2,11 +2,13 @@
 import initializeDefault from "../../../../discord_common/js/packages/flux/index.tsx";
 import discord_common_shallowEqual from "../../../../discord_common/js/packages/shallow-equal/shallowEqual.tsx";
 import DispatcherDefault from "../../../Dispatcher.tsx";
+import ConjurePublishStatusStore from "ConjurePublishStatusStore.tsx";
 import conjureViewsStatus from "../views/conjureViewsStatus.tsx";
+import size from "../../../../_runtime/metro/00002__.js";
 
-require = fn;
+const samePreviewBot = ConjurePublishStatusStore.samePreviewBot;
 let obj = { statuses: [] };
-let closure_3 = obj;
+let closure_4 = obj;
 const PersistedStore = initializeDefault.PersistedStore;
 class ConjureLastPublishStatusStore extends PersistedStore {}
 const prototype = ConjureLastPublishStatusStore.prototype;
@@ -15,14 +17,14 @@ prototype["initialize"] = function initialize(arg0) {
   if (arg0 == null) {
     tmp = obj;
   }
-  closure_3 = tmp;
+  closure_4 = tmp;
 };
 prototype["getState"] = function getState() {
-  return closure_3;
+  return closure_4;
 };
 prototype["getPublishStatus"] = function getPublishStatus(arg0) {
   closure_0 = arg0;
-  const statuses = closure_3.statuses;
+  const statuses = closure_4.statuses;
   const found = statuses.find((projectId) => projectId.projectId === closure_0);
   let status;
   if (found != null) {
@@ -50,11 +52,15 @@ const conjureLastPublishStatusStore = new ConjureLastPublishStatusStore(Dispatch
     if (views === undefined) {
       views = null;
     }
-    const statuses = closure_3.statuses;
+    let previewBot = projectId.previewBot;
+    if (previewBot === undefined) {
+      previewBot = null;
+    }
+    const statuses = closure_4.statuses;
     const findIndexResult = statuses.findIndex((projectId) => projectId.projectId === projectId);
     let status;
     if (findIndexResult >= 0) {
-      status = closure_3.statuses[findIndexResult].status;
+      status = closure_4.statuses[findIndexResult].status;
     }
     let result = null != status && status.publishState === publishState && status.surface === surface;
     if (result) {
@@ -82,15 +88,22 @@ const conjureLastPublishStatusStore = new ConjureLastPublishStatusStore(Dispatch
       result = conjureViewsStatus.sameConjureViewsStatus(views1, views);
     }
     if (result) {
-      if (findIndexResult === closure_3.statuses.length - 1) {
+      let previewBot1 = status.previewBot;
+      if (previewBot1 == null) {
+        previewBot1 = null;
+      }
+      result = samePreviewBot(previewBot1, previewBot);
+    }
+    if (result) {
+      if (findIndexResult === closure_4.statuses.length - 1) {
         return false;
       }
     }
     if (!result) {
-      const obj3 = { publishState, surface, previewAppChannels, newUiUnpublished, safetyHold: flag, views };
+      const obj3 = { publishState, surface, previewAppChannels, newUiUnpublished, safetyHold: flag, views, previewBot };
       status = obj3;
     }
-    const statuses1 = closure_3.statuses;
+    const statuses1 = closure_4.statuses;
     const obj4 = { statuses: null };
     items = [];
     items[
@@ -100,25 +113,24 @@ const conjureLastPublishStatusStore = new ConjureLastPublishStatusStore(Dispatch
       )
     ] = { projectId, status };
     obj4.statuses = items.slice(-20);
-    closure_3 = obj4;
+    closure_4 = obj4;
   },
   CONJURE_PROJECT_DELETE_SUCCESS: function handleProjectDeleteSuccess(projectId) {
     projectId = projectId.projectId;
-    const statuses = closure_3.statuses;
+    const statuses = closure_4.statuses;
     if (statuses.some((projectId) => projectId.projectId === projectId)) {
       obj = { statuses: null };
-      const statuses1 = closure_3.statuses;
+      const statuses1 = closure_4.statuses;
       obj.statuses = statuses1.filter((projectId) => projectId.projectId !== projectId);
-      closure_3 = obj;
+      closure_4 = obj;
     } else {
       return false;
     }
   },
   LOGOUT: function handleLogout() {
-    closure_3 = obj;
+    closure_4 = obj;
   },
 });
-const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/publish/ConjureLastPublishStatusStore.tsx");
 
 export default conjureLastPublishStatusStore;

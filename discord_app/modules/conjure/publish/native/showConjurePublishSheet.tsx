@@ -26,7 +26,7 @@ let closure_11 = async function _showConjurePublishSheet(arg0) {
       obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "Icon", done: null };
     }
   } else {
     try {
@@ -56,7 +56,7 @@ let closure_11 = async function _showConjurePublishSheet(arg0) {
           closure_132_6 = undefined;
           c8 = 1;
           c9 = 1;
-          return { value: "formatToPlainString", done: true };
+          return { value: "Set", done: true };
         }
       } else if (1 === tmp8) {
         if (arg0 === 1) {

@@ -8,7 +8,7 @@ const result = size.fileFinishedImporting("modules/favorites/native/modal/openFa
 
 export default function openFavoritesGuildChannelSortModal() {
   ModalActionCreatorsDefault.pushLazy(
-    asyncRequireImpl(18997, dependencyMap.paths),
+    asyncRequireImpl(19002, dependencyMap.paths),
     undefined,
     FavoritesGuildChannelSortModal,
   );

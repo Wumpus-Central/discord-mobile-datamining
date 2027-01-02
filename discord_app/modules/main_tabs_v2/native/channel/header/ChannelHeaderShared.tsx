@@ -10,7 +10,7 @@ import utils_ChannelUtils from "../../../../../utils/native/ChannelUtils.tsx";
 import Pressables from "../../../../../design/void/Pressables/native/Pressables.tsx";
 import GroupDMAvatarDefault from "../../../../group_dm/native/GroupDMAvatar.tsx";
 import UsernameWithEffectsDefault from "../../../../display_name_styles/native/UsernameWithEffects.tsx";
-import _modDef12475 from "../../../../../../_runtime/metro/12475__.js";
+import _modDef12486 from "../../../../../../_runtime/metro/12486__.js";
 import GuildActionSheetMemberCount from "../../../../guild_action_sheet/native/components/GuildActionSheetMemberCount.tsx";
 import AppChannelIconDefault from "../../../../app_channels/native/AppChannelIcon.tsx";
 import _slicedToArray from "../../../../../../_runtime/metro/00032__.js";
@@ -56,7 +56,7 @@ function TitleWrapper(headerAccessibilityLabel) {
 function ChannelTitleArrow() {
   const tmp = closure_11();
   return React5(native.Icon, {
-    source: _modDef12475,
+    source: _modDef12486,
     size: native.Icon.Sizes.REFRESH_SMALL_16,
     style: closure_11().arrowIcon,
   });
@@ -139,8 +139,8 @@ function UserAvatar(user) {
     status: "done",
     isMobileOnline: true,
     isVROnline: null,
-    style: "body-sm/medium",
-    autoStatusCutout: 1.5,
+    style: "secondary",
+    autoStatusCutout: true,
   };
   let tmp3 = null;
   if (!user.isSystemUser()) {

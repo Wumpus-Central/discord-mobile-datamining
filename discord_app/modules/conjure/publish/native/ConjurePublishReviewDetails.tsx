@@ -263,7 +263,7 @@ function ContentRow(isNew) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, Fragment: closure_6, jsxs: metroImportDefault } = jsxProd);
-let obj = { screen_capture: fn(9787).ScreenIcon, connect_user_to_voice: fn(6992).VoiceNormalIcon };
+let obj = { screen_capture: fn(9788).ScreenIcon, connect_user_to_voice: fn(6992).VoiceNormalIcon };
 const createStyles = fn(5398);
 let obj3 = {
   section: { gap: nativeDefault.space.PX_4 },

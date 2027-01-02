@@ -207,7 +207,7 @@ function FriendAnniversary() {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -305,7 +305,7 @@ function FriendAnniversary() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -736,7 +736,7 @@ function TrialOfferSheetExample() {
           markAsDismissed() {},
         };
         ActionSheetActionCreatorsDefault.openLazy(
-          asyncRequireImpl(18454, dependencyMap.paths),
+          asyncRequireImpl(18459, dependencyMap.paths),
           "PremiumTrialOfferActionSheet",
           obj2,
         );
@@ -757,7 +757,7 @@ function TrialOfferSheetExample() {
           markAsDismissed() {},
         };
         ActionSheetActionCreatorsDefault.openLazy(
-          asyncRequireImpl(18454, dependencyMap.paths),
+          asyncRequireImpl(18459, dependencyMap.paths),
           "PremiumTrialOfferActionSheet",
           obj2,
         );

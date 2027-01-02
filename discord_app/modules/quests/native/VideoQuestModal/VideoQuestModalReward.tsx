@@ -26,14 +26,14 @@ export default noop.memo(function VideoQuestModalReward(style) {
     str = size;
   }
   ({ withRewardTileAnimation, onTextBlockLayout } = style);
-  quest = quest(17835).useVideoQuestModalContext().quest;
-  const obj = quest(17835);
+  quest = quest(17840).useVideoQuestModalContext().quest;
+  const obj = quest(17840);
   items = [quest.id];
-  const questTaskDetails = quest(9932).useQuestTaskDetails(quest);
+  const questTaskDetails = quest(9933).useQuestTaskDetails(quest);
   const callback = noop.useCallback(() => {
     const result = QuestUtils.openRewardDetailsBottomSheet({ questId: quest.id });
   }, items);
-  const obj2 = quest(9932);
+  const obj2 = quest(9933);
   const obj3 = {
     justify: "center",
     align: "center",

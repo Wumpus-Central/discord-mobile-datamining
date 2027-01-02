@@ -7,7 +7,7 @@ import ConjureSubagentMark from "ConjureSubagentMark.tsx";
 import _slicedToArray from "../../../../../_runtime/metro/00032__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
-const ConjureNativeStepImagesDefault = tmp5(19858);
+const ConjureNativeStepImagesDefault = tmp5(19870);
 require = fn;
 function TurnStatusLine(epoch) {
   ({ projectId: require, tree, turnActive } = epoch);
@@ -304,15 +304,15 @@ const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
 const createStyles = fn(5398);
 let obj2 = {
-  activityBox: { marginLeft: -fn(19774).RAIL_INDENT },
+  activityBox: { marginLeft: -fn(19786).RAIL_INDENT },
   activityDetail: null,
   stepDetail: null,
   stepLine: null,
   stepCommand: null,
 };
-let obj3 = { marginLeft: -fn(19774).RAIL_INDENT };
-obj2.activityDetail = { paddingLeft: fn(19774).RAIL_INDENT };
-let obj4 = { paddingLeft: fn(19774).RAIL_INDENT };
+let obj3 = { marginLeft: -fn(19786).RAIL_INDENT };
+obj2.activityDetail = { paddingLeft: fn(19786).RAIL_INDENT };
+let obj4 = { paddingLeft: fn(19786).RAIL_INDENT };
 obj2.stepDetail = {
   marginTop: nativeDefault.space.PX_4,
   paddingLeft: nativeDefault.space.PX_12,

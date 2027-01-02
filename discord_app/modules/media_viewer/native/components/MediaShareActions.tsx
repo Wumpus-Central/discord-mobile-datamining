@@ -121,7 +121,7 @@ function useMediaShareActions(source) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -235,7 +235,7 @@ function useMediaShareActions(source) {
             message: stateFromStores,
             source: "media-viewer",
             initialSelectedDestinations: "t",
-            forwardOptions: "System Messages",
+            forwardOptions: "Role Select",
           };
           const obj4 = { onlyAttachmentIds: null };
           items = [attachmentId];
@@ -248,7 +248,7 @@ function useMediaShareActions(source) {
           message: stateFromStores,
           source: "media-viewer",
           initialSelectedDestinations: "t",
-          forwardOptions: "System Messages",
+          forwardOptions: "Role Select",
         };
         const obj7 = { onlyEmbedIndices: null };
         const items1 = [source.mediaIndex];
@@ -279,7 +279,7 @@ function useMediaShareActions(source) {
       const obj2 = { messageId: null, channelId: null, attachmentId: null };
       ({ messageId: obj3.messageId, channelId: obj3.channelId } = source);
       obj2.attachmentId = attachmentId;
-      ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(12796, dependencyMap.paths), closure_12, obj2);
+      ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(12807, dependencyMap.paths), closure_12, obj2);
       const tmpResult = ActionSheetActionCreatorsDefault;
     }
     tmp5 = null != attachmentId && null != source.channelId && null != source.messageId;

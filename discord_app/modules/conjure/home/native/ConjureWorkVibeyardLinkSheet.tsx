@@ -80,7 +80,7 @@ class ConjureWorkVibeyardLinkSheet {
             const obj5 = { value, done: true };
             return obj5;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         } else {
           try {

@@ -16,7 +16,7 @@ let closure_4 = {
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/main_tabs_v2/native/panels/useMainTabsChannelScreenStyles.tsx");
 
-export function useMainTabsChannelScreenStyles(isDragging, translateX, maxWidth, arg3) {
+export function useMainTabsChannelScreenStyles(isDragging, derivedValue1, maxWidth, arg3) {
   let obj = arg3;
   if (arg3 == null) {
     obj = {};
@@ -32,7 +32,7 @@ export function useMainTabsChannelScreenStyles(isDragging, translateX, maxWidth,
   items = [
     _undefined2,
     freezeValue,
-    translateX,
+    derivedValue1,
     tmp,
     maxWidth,
     isCompletelyCovered,

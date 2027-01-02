@@ -2,7 +2,7 @@
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 let size = {
-  id: "fileFinishedImporting",
+  id: "fileBytes",
   mode: "AnalyticEvents",
   width: false,
   height: null,

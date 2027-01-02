@@ -119,7 +119,7 @@ export default function ConjureContextualComposerSheet(target) {
   const tmp13 = require("useConjureContextualComposerTarget")(target, "ConjureContextualComposerSheet");
   setTarget = tmp13.setTarget;
   ({ target: target2, guilds, canChangeTarget } = tmp13);
-  const tmp4Result2 = setTarget(ref[11]);
+  const tmp4Result3 = setTarget(ref[11]);
   [tmp15, c1] = noop.useState(null);
   ref = noop.useRef(null);
   const tmp14 = _slicedToArray(noop.useState(null), 2);
@@ -233,10 +233,11 @@ export default function ConjureContextualComposerSheet(target) {
     onChangeTarget: null,
     targetPlaceholder: null,
     onTargetRequired: null,
-    composePrompt: null,
     onCreated: null,
     onFocusChange: null,
     placeholder: null,
+    initialPrompt: null,
+    clearable: true,
     ref: null,
   };
   let tmp30;
@@ -254,13 +255,14 @@ export default function ConjureContextualComposerSheet(target) {
   const intl5 = tmp4(tmp3[14]).intl;
   obj19.targetPlaceholder = intl5.string(require("../../intl/ConjureUntranslated.messages.js").BRveuj);
   obj19.onTargetRequired = callback3;
-  obj19.composePrompt = conjureContextualComposerConfig.composePrompt;
   obj19.onCreated = callback1;
   obj19.onFocusChange = tmp19;
   const intl6 = tmp4(tmp3[14]).intl;
   obj19.placeholder = intl6.string(conjureContextualComposerConfig.placeholder);
+  const tmp2Result = require("ConjureHomePromptComposer");
+  obj19.initialPrompt = setTarget(ref[11]).getConjureContextualComposerPrefill(target.surface);
   obj19.ref = ref;
-  items8[1] = closure_6(require("ConjureHomePromptComposer"), obj19);
+  items8[1] = closure_6(tmp2Result, obj19);
   obj16.children = items8;
   items7[2] = closure_7(View, obj16);
   obj4.children = items7;

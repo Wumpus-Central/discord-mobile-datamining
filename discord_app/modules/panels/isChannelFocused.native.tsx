@@ -140,8 +140,8 @@ function getFocusedChannelId() {
     }
   }
 }
-let closure_5 = fn(9311).isAppChannelInlineChatOpen;
-const CHANNEL_PREFIX = fn(11598).CHANNEL_PREFIX;
+const isAppChannelChatPanelOpen = fn(9311).isAppChannelChatPanelOpen;
+const CHANNEL_PREFIX = fn(11609).CHANNEL_PREFIX;
 let c10 = null;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/panels/isChannelFocused.native.tsx");
@@ -183,7 +183,7 @@ export function isChannelFocusedForReadStateAck(channelId, arg1) {
     if (state.isVoicePanelFullscreen()) {
       return false;
     } else if (hasSecondaryViewChatDefault(channelId)) {
-      if (closure_5(channelId)) {
+      if (isAppChannelChatPanelOpen(channelId)) {
         if (getFocusedChannelId() === channelId) {
           return true;
         }

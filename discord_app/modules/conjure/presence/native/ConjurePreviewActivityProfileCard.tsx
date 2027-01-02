@@ -348,7 +348,7 @@ function ConjurePreviewActivityProfileCardContent(projectId) {
             if (!tmp9) {
               const obj30 = { variant: "body-xs/normal", color: "text-muted", style: tmp.hint, children: null };
               const intl3 = tmp3(onClose[20]).intl;
-              obj30.children = intl3.string(previewApplicationId(onClose[22]).WWGzqz);
+              obj30.children = intl3.string(previewApplicationId(onClose[22]).y6yM5N);
               tmp25Result15 = closure_10(tmp3(onClose[25]).Text, obj30);
             }
             const obj31 = { children: null };

@@ -42,7 +42,7 @@ let closure_7 = async function _setUserStatus() {
       const obj2 = { statusLabel: humanizeStatusResult };
       return intl3.formatToPlainString(value(1114).t.dO2aLi, obj2);
     } else {
-      const statusExpiryParts = value(11603).getStatusExpiryParts(arg1);
+      const statusExpiryParts = value(11614).getStatusExpiryParts(arg1);
       const timeString = statusExpiryParts.timeString;
       if ("today" === statusExpiryParts.kind) {
         const intl2 = value(1114).intl;
@@ -80,7 +80,7 @@ let closure_7 = async function _setUserStatus() {
     closure_130_1(closure_130_2[10]).track(closure_130_6.USER_STATUS_UPDATED, closure_129_7);
     closure_130_1(closure_130_2[10]);
   }
-  await "JSON";
+  await "Icon";
   closure_1 = tmp2;
   ({
     nextStatus: closure_129_0,
@@ -93,7 +93,7 @@ let closure_7 = async function _setUserStatus() {
     disableTracking = false;
   }
   closure_129_4 = disableTracking;
-  return "formatToPlainString";
+  return "Set";
 };
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const size = fn(2);

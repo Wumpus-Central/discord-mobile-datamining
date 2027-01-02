@@ -235,7 +235,7 @@ export default function QuestServerBlock(profile) {
   dependencyMap = undefined;
   items = [profile];
   const memo = noop.useMemo(() => GuildRecordUtils.fromGuildProfile(profile), items);
-  const QuestJoinServerBannerExperiment = profile(17869).QuestJoinServerBannerExperiment;
+  const QuestJoinServerBannerExperiment = profile(17874).QuestJoinServerBannerExperiment;
   const showBanner = QuestJoinServerBannerExperiment.useConfig({
     location: "quest_join_server_mobile_sheet",
   }).showBanner;
@@ -360,7 +360,7 @@ export default function QuestServerBlock(profile) {
     };
     const items6 = [closure_10(tmp2(5926).Text, obj22)];
     const obj23 = { guild: memo, style: tmp7.badge };
-    items6[1] = closure_10(tmp8(9591), obj23);
+    items6[1] = closure_10(tmp8(9592), obj23);
     obj21.children = items6;
     items5[1] = closure_11(closure_6, obj21);
     let tmp29Result = "" !== profile.description;

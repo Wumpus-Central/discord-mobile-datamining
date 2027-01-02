@@ -29,7 +29,7 @@ export default function createConjureProjectFromPrompt(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -94,7 +94,7 @@ export default function createConjureProjectFromPrompt(arg0) {
         }
         c4(closure_129_0, closure_130_0, closure_129_1, tmp28);
         c5 = 3;
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       } catch (tmp37) {
         if (tmp5 === c3) {
           c5 = tmp3;

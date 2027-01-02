@@ -48,7 +48,7 @@ export default function EditGuildEventRecurrenceModal(guildEvent) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -106,13 +106,13 @@ export default function EditGuildEventRecurrenceModal(guildEvent) {
   const tmp3 = useEventExceptionDefault(recurrenceId, guildEvent.id);
   dependencyMap = tmp3;
   const tmp2 = useSafeAreaInsetsDefault();
-  const baseScheduleForRecurrence = guildEvent(9343).getBaseScheduleForRecurrence(recurrenceId, guildEvent);
-  let obj = guildEvent(9343);
-  const scheduleForRecurrenceWithException = guildEvent(9343).getScheduleForRecurrenceWithException(
+  const baseScheduleForRecurrence = guildEvent(9344).getBaseScheduleForRecurrence(recurrenceId, guildEvent);
+  let obj = guildEvent(9344);
+  const scheduleForRecurrenceWithException = guildEvent(9344).getScheduleForRecurrenceWithException(
     baseScheduleForRecurrence,
     tmp3,
   );
-  let obj2 = guildEvent(9343);
+  let obj2 = guildEvent(9344);
   [c5, c6] = noop.useState(scheduleForRecurrenceWithException);
   [first, closure_8] = noop.useState(null);
   const tmp9 = _slicedToArray(

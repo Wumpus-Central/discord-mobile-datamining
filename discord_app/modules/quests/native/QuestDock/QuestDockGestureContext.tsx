@@ -5,7 +5,7 @@ import QuestDockStore from "QuestDockStore.tsx";
 
 const require = fn;
 const QuestDockMode = fn(6272).QuestDockMode;
-const height = fn(12297).QUEST_DOCK_COLLAPSED_HEIGHT;
+const height = fn(12308).QUEST_DOCK_COLLAPSED_HEIGHT;
 const jsx = fn(21).jsx;
 const obj = {
   questDockWrapperSpecs: null,
@@ -36,7 +36,7 @@ ReanimatedHelperTypes = fn(7610);
 obj.minExpandedContentHeight = ReanimatedHelperTypes.createFakeSharedValue(0);
 ReanimatedHelperTypes = fn(7610);
 obj.contentScrollOffset = ReanimatedHelperTypes.createFakeSharedValue(null);
-obj.panGestureRef = { current: "diversity" };
+obj.panGestureRef = { current: "DARK" };
 const context = noop.createContext(obj);
 let size = fn(2);
 let result = size.fileFinishedImporting("modules/quests/native/QuestDock/QuestDockGestureContext.tsx");

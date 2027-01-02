@@ -15,7 +15,7 @@ const Constants = fn(1071);
 ({ AnalyticEvents: closure_4, UserSettingsSections: hasOwnProperty, VerticalGradient: closure_6 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, Fragment: closure_8, jsxs: closure_9 } = jsxProd);
-const result = 0.75 * fn(9732).COLLECTIBLES_SHOP_CARD_WIDTH;
+const result = 0.75 * fn(9733).COLLECTIBLES_SHOP_CARD_WIDTH;
 const createStyles = fn(5398);
 let obj2 = {
   heroBannerContainer: null,
@@ -94,7 +94,7 @@ export default function HeroBlockHeader(heroBlock) {
   const isOrbsExclusive = category.isOrbsExclusive;
   const token1 = heroBlock(5917).useToken(category(575).colors.BACKGROUND_BASE_LOWEST);
   const obj6 = heroBlock(5917);
-  let isEligibleForQuests = heroBlock(9924).getIsEligibleForQuests();
+  let isEligibleForQuests = heroBlock(9925).getIsEligibleForQuests();
   let heroBannerUrl = heroBlock.mobileHeroUrl;
   if (heroBannerUrl == null) {
     heroBannerUrl = heroBlock.heroBannerUrl;
@@ -245,11 +245,11 @@ export default function HeroBlockHeader(heroBlock) {
     return closure_9(closure_8, obj50);
   } else {
     if (tmpResult.isThemeDark(tmp4)) {
-      let tmp3Result = tmp3(18633);
+      let tmp3Result = tmp3(18638);
     } else {
-      tmp3Result = tmp3(18634);
+      tmp3Result = tmp3(18639);
     }
     tmpResult = tmp(5405);
   }
-  const obj7 = heroBlock(9924);
+  const obj7 = heroBlock(9925);
 }

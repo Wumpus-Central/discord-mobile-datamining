@@ -2087,7 +2087,7 @@ export default {
       query: channelTypes.query,
       guildId: channel.getGuildId(),
       limit: "DARK",
-      fuzzy: "JSON",
+      fuzzy: "Icon",
       filter(type) {
         let hasItem = null == channelTypes;
         if (!hasItem) {
@@ -2096,7 +2096,7 @@ export default {
         return hasItem;
       },
       type,
-      allowEmptyQueries: "Lithuanian",
+      allowEmptyQueries: null,
     };
     obj.channels = this.queryChannels(obj2).map((record) => record.record);
     return obj;
@@ -2274,7 +2274,7 @@ export default {
                   closure_2_5.push(obj);
                 }
               }
-              obj2 = flag(11857);
+              obj2 = flag(11868);
             }
           });
         });

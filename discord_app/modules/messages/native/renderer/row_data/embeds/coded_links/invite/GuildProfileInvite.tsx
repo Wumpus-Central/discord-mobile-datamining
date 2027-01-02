@@ -13,7 +13,7 @@ import _slicedToArray from "../../../../../../../../../_runtime/metro/00032__.js
 import LocaleStore from "../../../../../../../user_settings/LocaleStore.tsx";
 
 require = fn;
-const CodedLinkExtendedType = fn(13636).CodedLinkExtendedType;
+const CodedLinkExtendedType = fn(13645).CodedLinkExtendedType;
 const GuildFeatures = fn(1071).GuildFeatures;
 const InviteTypes = fn(6038).InviteTypes;
 const size = fn(2);
@@ -34,14 +34,14 @@ export function createGuildProfileInvite(invite, theme) {
     const tmp4Result = tmp4(5271);
   }
   const tmp7 = id(5405).isThemeDark(theme) ? unsafe_rawColors.PRIMARY_660 : unsafe_rawColors.PRIMARY_160;
-  let profilePrimaryColor = id(9586).getProfilePrimaryColor(guildProfileFromInvite);
-  const tmp4Result10 = id(9586);
+  let profilePrimaryColor = id(9587).getProfilePrimaryColor(guildProfileFromInvite);
+  const tmp4Result10 = id(9587);
   if (profilePrimaryColor == null) {
     profilePrimaryColor = tmp7;
   }
-  const tmp4Result11 = id(9584);
+  const tmp4Result11 = id(9585);
   let memberCount;
-  [tmp11, tmp12] = id(9584).getBackgroundForProfile(theme, profilePrimaryColor);
+  [tmp11, tmp12] = id(9585).getBackgroundForProfile(theme, profilePrimaryColor);
   if (guildProfileFromInvite != null) {
     memberCount = guildProfileFromInvite.memberCount;
   }
@@ -126,32 +126,32 @@ export function createGuildProfileInvite(invite, theme) {
   }
   let guildProfileCTAType = null;
   if (null != guildProfileFromInvite) {
-    guildProfileCTAType = tmp4(13047).getGuildProfileCTAType(guildProfileFromInvite, invite.code);
-    const tmp4Result13 = tmp4(13047);
+    guildProfileCTAType = tmp4(13058).getGuildProfileCTAType(guildProfileFromInvite, invite.code);
+    const tmp4Result13 = tmp4(13058);
   }
-  if (id(13047).CTATypes.IS_MEMBER === guildProfileCTAType) {
+  if (id(13058).CTATypes.IS_MEMBER === guildProfileCTAType) {
     const intl7 = tmp4(1114).intl;
     let stringResult = intl7.string(tmp4(1114).t.IRoQXr);
-  } else if (tmp4(13047).CTATypes.HAS_APPLICATION === guildProfileCTAType) {
+  } else if (tmp4(13058).CTATypes.HAS_APPLICATION === guildProfileCTAType) {
     const intl6 = tmp4(1114).intl;
     stringResult = intl6.string(tmp4(1114).t["4yfIDk"]);
-  } else if (tmp4(13047).CTATypes.APPLY_TO_JOIN === guildProfileCTAType) {
+  } else if (tmp4(13058).CTATypes.APPLY_TO_JOIN === guildProfileCTAType) {
     const intl5 = tmp4(1114).intl;
     stringResult = intl5.string(tmp4(1114).t["7XdMW2"]);
-  } else if (tmp4(13047).CTATypes.ACCEPT_ROLES === guildProfileCTAType) {
+  } else if (tmp4(13058).CTATypes.ACCEPT_ROLES === guildProfileCTAType) {
     const intl4 = tmp4(1114).intl;
     stringResult = intl4.string(tmp4(1114).t.MMlhsr);
   } else {
-    if (tmp4(13047).CTATypes.LURK_DISCOVERABLE !== guildProfileCTAType) {
-      const JOIN_VIA_INVITE = tmp4(13047).CTATypes.JOIN_VIA_INVITE;
+    if (tmp4(13058).CTATypes.LURK_DISCOVERABLE !== guildProfileCTAType) {
+      const JOIN_VIA_INVITE = tmp4(13058).CTATypes.JOIN_VIA_INVITE;
     }
     const intl3 = tmp4(1114).intl;
     stringResult = intl3.string(tmp4(1114).t.XpeFYr);
   }
   let guildBadgeImageSource;
   if (null != fromGuildProfileResult) {
-    guildBadgeImageSource = tmp4(9595).getGuildBadgeImageSource(fromGuildProfileResult, theme);
-    const tmp4Result14 = tmp4(9595);
+    guildBadgeImageSource = tmp4(9596).getGuildBadgeImageSource(fromGuildProfileResult, theme);
+    const tmp4Result14 = tmp4(9596);
   }
   let found;
   if (guildProfileFromInvite != null) {
@@ -250,7 +250,7 @@ export function createGuildProfileInvite(invite, theme) {
   }
   obj9.type = GUILD;
   obj9.inviteSplash = tmp20;
-  const tmp10 = _slicedToArray(id(9584).getBackgroundForProfile(theme, profilePrimaryColor), 2);
+  const tmp10 = _slicedToArray(id(9585).getBackgroundForProfile(theme, profilePrimaryColor), 2);
   obj9.bannerColor = id(8593).processColorOrThrow(tmp11);
   const tmp4Result16 = id(8593);
   obj9.bannerColorSecondary = id(8593).processColorOrThrow(tmp12);

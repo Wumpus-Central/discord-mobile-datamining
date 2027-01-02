@@ -1,17 +1,17 @@
 // discord_app/modules/hexagon_campaign/native/HexagonCampaignLegalLogoImage.tsx
 import FastImageDefault from "../../../components_native/common/FastImage.tsx";
 import assetHelpers from "../../../design/components/mana-assets/native/assetHelpers.native.tsx";
-import _modDef18021 from "../../../../discord_assets/assets/quests/hexagon_campaign/hexagon_campaign_legal_logo-2x.png.js";
-import _modDef18022 from "../../../../discord_assets/assets/quests/hexagon_campaign/hexagon_campaign_legal_logo-3x.png.js";
+import _modDef18026 from "../../../../discord_assets/assets/quests/hexagon_campaign/hexagon_campaign_legal_logo-2x.png.js";
+import _modDef18027 from "../../../../discord_assets/assets/quests/hexagon_campaign/hexagon_campaign_legal_logo-3x.png.js";
 import noop from "../../../../_runtime/metro/00019__.js";
 
 require = fn;
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef18021 }, 3: null };
-const obj2 = { uri: _modDef18021 };
-obj[2] = { uri: _modDef18021 };
-const obj3 = { uri: _modDef18021 };
-obj[3] = { uri: _modDef18022 };
+let obj = { 1: null, 2: { uri: _modDef18026 }, 3: null };
+const obj2 = { uri: _modDef18026 };
+obj[2] = { uri: _modDef18026 };
+const obj3 = { uri: _modDef18026 };
+obj[3] = { uri: _modDef18027 };
 let closure_5 = { width: 32, height: 32 };
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/hexagon_campaign/native/HexagonCampaignLegalLogoImage.tsx");

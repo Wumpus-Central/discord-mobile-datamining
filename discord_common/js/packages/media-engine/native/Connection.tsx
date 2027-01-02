@@ -1024,7 +1024,7 @@ prototype["getStats"] = function getStats() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -2020,7 +2020,7 @@ prototype["setStreamParameters"] = function setStreamParameters(arg0) {
         const _Error = Error;
         const error = new Error("Invalid rid");
         iter(error);
-        return { v: "diversity" };
+        return { v: "DARK" };
       } else {
         items = [];
         if (!_modDef1415(self.videoStreamParameters[findIndexResult], closure_1[findIndexResult])) {

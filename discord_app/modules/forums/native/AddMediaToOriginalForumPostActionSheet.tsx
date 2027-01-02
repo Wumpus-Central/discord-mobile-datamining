@@ -23,7 +23,7 @@ let closure_16 = async function _upload2(arg0) {
       let obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "Icon", done: null };
     }
   } else {
     try {
@@ -59,7 +59,7 @@ let closure_16 = async function _upload2(arg0) {
           closure_132_10 = undefined;
           c8 = 1;
           c9 = 1;
-          return { value: "formatToPlainString", done: true };
+          return { value: "Set", done: true };
         }
       } else if (1 === tmp9) {
         if (arg0 === 1) {
@@ -90,7 +90,7 @@ let closure_16 = async function _upload2(arg0) {
                 guildId: id.id,
                 analyticsLocations,
               };
-              closure_1(10189)(obj4);
+              closure_1(10190)(obj4);
               const obj3 = closure_1(5835);
             }
             const obj2 = closure_0(6772);
@@ -101,8 +101,8 @@ let closure_16 = async function _upload2(arg0) {
           });
           closure_132_5.on("complete", () => {
             dependencyMap(false);
-            closure_1(10185).clearAll(closure_1_0, ChannelMessage.ChannelMessage);
-            const obj = closure_1(10185);
+            closure_1(10186).clearAll(closure_1_0, ChannelMessage.ChannelMessage);
+            const obj = closure_1(10186);
             closure_1(5835).hideActionSheet();
           });
           const messages = closure_133_10.getMessages(closure_132_0);

@@ -69,7 +69,7 @@ export default noop.memo(function ExpressionButton(active) {
   obj4.children = jsx(native.Icon, {
     size: token1,
     style: tmp7.expressionButtonIconTint,
-    source: importDefault(showKeyboardIcon ? 12106 : 9726),
+    source: importDefault(showKeyboardIcon ? 12117 : 9727),
   });
   return jsx(Pressables.PressableOpacity, {
     ref: noop.useRef(null),

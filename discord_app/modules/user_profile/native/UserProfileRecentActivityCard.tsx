@@ -359,7 +359,7 @@ export default function UserProfileRecentActivityCard(style) {
           const obj7 = { title: entry.extra.activity_name };
           obj8 = obj7;
         } else {
-          obj8 = { title: "diversity" };
+          obj8 = { title: "DARK" };
         }
         tmpResult6 = ContentInventoryTypes;
       }

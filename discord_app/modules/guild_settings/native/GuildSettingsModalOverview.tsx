@@ -156,12 +156,12 @@ class GuildSettingsModalOverview extends PureComponent {
         }
         GuildSettingsActionCreatorsDefault.updateGuild({ systemChannelId: id });
         if (((null != systemChannel) !== null) != id) {
-          const result = applyArgumentsResult(20976).trackServerHubToggleSetting(
+          const result = applyArgumentsResult(20989).trackServerHubToggleSetting(
             guild.id,
-            applyArgumentsResult(20976).ServerHubSettingType.ALL_SYSTEM_MESSAGES,
+            applyArgumentsResult(20989).ServerHubSettingType.ALL_SYSTEM_MESSAGES,
             tmp,
           );
-          const obj2 = applyArgumentsResult(20976);
+          const obj2 = applyArgumentsResult(20989);
         }
       };
       if (systemChannel == null) {
@@ -465,13 +465,13 @@ prototype["renderSystemMessageSettings"] = function renderSystemMessageSettings(
     const tmpResult14 = tmp(1410);
   }
   const tmpResult = tmp(8674);
-  let result1 = tmp(20778).isPastVcActivityMessagesEnabled(guild.id, "GuildSettingsModalOverview");
+  let result1 = tmp(20791).isPastVcActivityMessagesEnabled(guild.id, "GuildSettingsModalOverview");
   if (!result1) {
     result1 = tmp(1410).hasFlag(guild.systemChannelFlags, constants6.SUPPRESS_VOICE_SESSION_NOTIFICATIONS);
     const tmpResult16 = tmp(1410);
   }
-  const tmpResult15 = tmp(20778);
-  let guildSpaceExperimentEnabled = tmp(10861).getGuildSpaceExperimentEnabled(guild.id, "GuildSettingsModalOverview");
+  const tmpResult15 = tmp(20791);
+  let guildSpaceExperimentEnabled = tmp(10862).getGuildSpaceExperimentEnabled(guild.id, "GuildSettingsModalOverview");
   const obj2 = { title: null, description: null, hasIcons: false, children: null };
   const intl2 = tmp(1114).intl;
   obj2.title = intl2.string(tmp(1114).t.DP39VH);
@@ -488,7 +488,7 @@ prototype["renderSystemMessageSettings"] = function renderSystemMessageSettings(
   const intl5 = tmp(1114).intl;
   obj4.label = intl5.string(tmp(1114).t["+f0bXQ"]);
   obj4.disabled = !canManage;
-  const tmpResult17 = tmp(10861);
+  const tmpResult17 = tmp(10862);
   obj4.value = !tmp(1410).hasFlag(guild.systemChannelFlags, constants6.SUPPRESS_JOIN_NOTIFICATIONS);
   obj4.onValueChange = self.handleSystemJoinMessages;
   items[1] = nativeID(tmp(7880).TableSwitchRow, obj4);

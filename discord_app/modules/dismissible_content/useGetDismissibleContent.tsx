@@ -128,8 +128,8 @@ function useScopedDismissibleContentSelection(items1, groupName, deduplicateImpr
     found2 = null;
   }
   if (null != found2) {
-    let dismissibleContentShowing = tmp(9920).getDismissibleContentShowing(found2);
-    const tmpResult = tmp(9920);
+    let dismissibleContentShowing = tmp(9921).getDismissibleContentShowing(found2);
+    const tmpResult = tmp(9921);
   } else {
     dismissibleContentShowing = closure_12;
   }
@@ -150,7 +150,7 @@ function useScopedDismissibleContentSelection(items1, groupName, deduplicateImpr
     if (tmpResult7.isGuildScopedDismissibleContent(found2)) {
       guildId = found2.scope.guildId;
     }
-    tmpResult7 = tmp(9920);
+    tmpResult7 = tmp(9921);
   }
   let content;
   if (found2 != null) {

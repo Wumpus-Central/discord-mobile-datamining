@@ -10,7 +10,7 @@ const require = globalThis.__r;
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ AccessibilityInfo: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
-const QuestDockConstants = fn(12297);
+const QuestDockConstants = fn(12308);
 const QUEST_DOCK_MODE_CHANGE_PHYSICS_CLAMPED = QuestDockConstants.QUEST_DOCK_MODE_CHANGE_PHYSICS_CLAMPED;
 ({
   QUEST_DOCK_CONTENT_BORDER_RADII: closure_8,
@@ -465,7 +465,7 @@ export default noop.memo(function QuestDockBackgroundBlurHeader(withPressableDis
     obj5.children = intl2.string(tmp(1114).t.o6FLcF);
     const items17 = [closure_11(tmp(5926).Text, obj5)];
     const obj6 = { color: tmp7(575).colors.INTERACTIVE_TEXT_ACTIVE, style: tmp67.actionDisclosuresIcon };
-    items17[1] = closure_11(tmp(10664).CircleQuestionIcon, obj6);
+    items17[1] = closure_11(tmp(10665).CircleQuestionIcon, obj6);
     obj4.children = items17;
     obj3.children = closure_13(closure_12, obj4);
     let tmp68Result = closure_11(tmp(7032).PressableOpacity, obj3);
@@ -494,7 +494,7 @@ export default noop.memo(function QuestDockBackgroundBlurHeader(withPressableDis
         opacityAnimatedStyle: animatedStyle6,
         layoutAnimation: questDockHeaderLayoutAnimation,
       };
-      let tmp71Result = tmp71(tmp7(17913), obj10);
+      let tmp71Result = tmp71(tmp7(17918), obj10);
     }
     const items20 = [tmp71Result, ,];
     let tmp71Result2 = children;
@@ -532,7 +532,7 @@ export default noop.memo(function QuestDockBackgroundBlurHeader(withPressableDis
       let tmp74Result = !flag2;
       if (!flag2) {
         const obj17 = { children: null };
-        const items26 = [tmp68Result, tmp71(tmp7(17915), {})];
+        const items26 = [tmp68Result, tmp71(tmp7(17920), {})];
         obj17.children = items26;
         tmp74Result = closure_13(closure_12, obj17);
       }
@@ -570,7 +570,7 @@ export default noop.memo(function QuestDockBackgroundBlurHeader(withPressableDis
       items29[1] = obj21;
     }
   }
-  tmp71Result = tmp71(tmp7(17873), {
+  tmp71Result = tmp71(tmp7(17878), {
     layoutAnimatedStyle: animatedStyle5,
     opacityAnimatedStyle: animatedStyle6,
     layoutAnimation: questDockHeaderLayoutAnimation,

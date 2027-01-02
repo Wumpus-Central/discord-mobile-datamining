@@ -6,7 +6,7 @@ import noop from "../../../../_runtime/metro/00019__.js";
 
 const require = fn;
 const View = fn(17).View;
-const getIconById = fn(10299).getIconById;
+const getIconById = fn(10300).getIconById;
 const jsx = fn(21).jsx;
 const createStyles = fn(5398);
 let obj2 = {

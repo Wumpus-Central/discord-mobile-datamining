@@ -10,7 +10,7 @@ import ConjureSharedProjectStore from "../../share/ConjureSharedProjectStore.tsx
 
 require = fn;
 function openSheet(applicationId, guildId, ticket, channelId) {
-  ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(13054, dependencyMap.paths), ConjureAppProfileSheet, {
+  ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(13065, dependencyMap.paths), ConjureAppProfileSheet, {
     applicationId,
     guildId,
     channelId,
@@ -28,7 +28,7 @@ let closure_10 = async function _openLiveOrSheet(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "Icon", done: null };
     }
   } else {
     try {
@@ -77,7 +77,7 @@ let closure_10 = async function _openLiveOrSheet(arg0) {
           closure_136_9(closure_135_1.id, closure_135_2, closure_135_3, closure_135_4);
         }
         c10 = 3;
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } catch (tmp25) {
       c10 = tmp;
@@ -122,7 +122,7 @@ export default function openConjureAppProfileSheet(applicationId, guildId, ticke
       }
     }
   }
-  ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(13054, dependencyMap.paths), ConjureAppProfileSheet, {
+  ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(13065, dependencyMap.paths), ConjureAppProfileSheet, {
     applicationId,
     guildId,
     channelId,

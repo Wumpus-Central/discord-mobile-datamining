@@ -21,8 +21,8 @@ export default noop.memo(function RedesignSettingsReactionsChoiceScreen() {
   }, items);
   const node = noop.useMemo(() => {
     const obj2 = { sections: null };
-    const obj = stackNavigation(12539);
-    items = [stackNavigation(18766).buildReactionsChoiceSettingsSection()];
+    const obj = stackNavigation(12550);
+    items = [stackNavigation(18771).buildReactionsChoiceSettingsSection()];
     obj2.sections = items;
     return obj.createList(obj2);
   }, []);

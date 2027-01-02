@@ -93,10 +93,10 @@ function EligibleUserProfileDismissibleUpsells(navigateToShop) {
   let onPress;
   closure_12 = undefined;
   colors = undefined;
-  const dismissOnNavigation = navigateToPremium(16561).useConfig({
+  const dismissOnNavigation = navigateToPremium(16566).useConfig({
     location: "UserProfileDismissibleUpsells",
   }).dismissOnNavigation;
-  let obj = navigateToPremium(16561);
+  let obj = navigateToPremium(16566);
   let tmp = navigateToPremium;
   items = [shouldAutoDismissRef, didDismissRef];
   const stateFromStores = navigateToShop(504).useStateFromStores(items, () =>
@@ -235,8 +235,8 @@ function EligibleUserProfileDismissibleUpsells(navigateToShop) {
         const tmp17Result4 = onPress(dismissOnNavigation, obj9);
       }
     };
-    tmp8 = onPress(tmp(12099), obj4);
-    const tmpResult = tmp(12099);
+    tmp8 = onPress(tmp(12110), obj4);
+    const tmpResult = tmp(12110);
   }
   return tmp8;
 }

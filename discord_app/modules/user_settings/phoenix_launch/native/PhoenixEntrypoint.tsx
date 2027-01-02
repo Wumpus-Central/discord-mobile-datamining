@@ -41,7 +41,7 @@ let closure_7 = async function _getIsPhoenixEntrypointVisible(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "Icon", done: null };
     }
   } else {
     try {
@@ -67,7 +67,7 @@ let closure_7 = async function _getIsPhoenixEntrypointVisible(arg0) {
           closure_131_2 = undefined;
           c5 = 1;
           c6 = 1;
-          return { value: "formatToPlainString", done: true };
+          return { value: "Set", done: true };
         }
       } else if (1 === tmp5) {
         if (arg0 === 1) {

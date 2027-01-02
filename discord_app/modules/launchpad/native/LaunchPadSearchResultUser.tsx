@@ -115,8 +115,8 @@ function UserResult(user) {
     isMobileOnline,
     isVROnline,
     status: null,
-    streaming: "7f4cc710cf1265a21412c62043f0d718",
-    style: "ro.messages.7f4cc710cf1265a21412c62043f0d718.compiled.messages",
+    streaming: "2533b1115f71d05b5b824eb37e148fb4",
+    style: "nl.messages.2533b1115f71d05b5b824eb37e148fb4.compiled.messages",
     size: "jsona",
     animate: "ConjureAppPictureInPicture",
     typing: null,
@@ -170,7 +170,7 @@ function UserResult(user) {
         muted: flag,
         layout: tmp6(9308).ChannelListLayoutTypes.COMPACT,
       };
-      tmp14Result = closure_13(tmp6(11625).ChannelRowPreview, obj9);
+      tmp14Result = closure_13(tmp6(11636).ChannelRowPreview, obj9);
     }
   }
   const obj10 = { children: null };
@@ -202,7 +202,7 @@ function UserResultWithChannel(arg0) {
   const obj4 = {};
   const merged = Object.assign(arg0);
   obj4.channel = channel;
-  obj4.lastMessage = channel(18063)(channel, { unread });
+  obj4.lastMessage = channel(18068)(channel, { unread });
   obj4.unread = unread;
   obj4.mentionCount = mentionCount;
   obj4.muted = stateFromStores;

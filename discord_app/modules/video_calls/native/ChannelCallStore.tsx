@@ -13,7 +13,7 @@ import apply from "../../../../_runtime/00012_apply.js";
 const require = globalThis.__r;
 
 require = fn;
-const ChannelCallConstants = fn(10123);
+const ChannelCallConstants = fn(10124);
 ({ VoiceCallOverlayType, VoiceChatDrawerState } = ChannelCallConstants);
 const ParticipantTypes = fn(5593).ParticipantTypes;
 const timeout = new fn(5246).Timeout();
@@ -27,9 +27,9 @@ let obj = {
 let obj2 = {};
 let size = {
   x: "t",
-  y: "Symbol",
+  y: "formatToPlainString",
   width: "Array",
-  height: "JSON",
+  height: "Icon",
   screenOrientation: fn(9173).OrientationType.PORTRAIT,
   hasUserInteractedSinceOrientationChange: true,
   isInitialized: null,
@@ -38,9 +38,9 @@ let size = {
 obj2[VoiceCallOverlayType.VOICE_CONTROLS_TOGGLE_BUTTON] = size;
 const size1 = {
   x: "t",
-  y: "Symbol",
+  y: "formatToPlainString",
   width: "Array",
-  height: "JSON",
+  height: "Icon",
   screenOrientation: fn(9173).OrientationType.PORTRAIT,
   hasUserInteractedSinceOrientationChange: true,
   isInitialized: null,

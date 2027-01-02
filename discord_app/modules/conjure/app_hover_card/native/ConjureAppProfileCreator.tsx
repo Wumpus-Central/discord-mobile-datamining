@@ -284,7 +284,7 @@ export default function ConjureAppProfileCreator(surface) {
     tmp6 = flag2;
   }
   surface(11360)(introGuildId, ConjureAppProfileCreator, tmp6);
-  introGuildId(9927);
+  introGuildId(9928);
   if (null == creator) {
     if (flag2) {
       const intl = tmp8(1114).intl;

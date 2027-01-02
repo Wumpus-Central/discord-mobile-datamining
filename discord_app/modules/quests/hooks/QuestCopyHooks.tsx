@@ -659,8 +659,8 @@ export function usePrimaryCtaCopy(arg0) {
     PLAY = constants.PLAY;
     obj = QuestTaskUtils;
   }, items);
-  const questTaskDetails = quest(9932).useQuestTaskDetails(quest);
-  let obj = quest(9932);
+  const questTaskDetails = quest(9933).useQuestTaskDetails(quest);
+  let obj = quest(9933);
   if (obj2.hasAchievementInPlatformTask(quest)) {
     const intl7 = quest(1114).intl;
     return intl7.string(quest(1114).t.bnuYkB);
@@ -692,7 +692,7 @@ export function usePrimaryCtaCopy(arg0) {
           const t2 = quest(1114).t;
           return intl5.string(shortText ? t2.E4kW5O : t2["Ie9++s"]);
         }
-        tmp2Result = quest(9944);
+        tmp2Result = quest(9945);
       }
     }
     const intl4 = quest(1114).intl;
@@ -701,7 +701,7 @@ export function usePrimaryCtaCopy(arg0) {
     const intl3 = quest(1114).intl;
     return intl3.string(quest(1114).t.l7E81v);
   } else if (constants3.WATCH_VIDEO === memo) {
-    return quest(10104).getVideoQuestWatchCtaText(questTaskDetails);
+    return quest(10105).getVideoQuestWatchCtaText(questTaskDetails);
   } else if (constants3.IN_GAME === memo) {
     if (tmp2Result4.canLaunchActivity(quest)) {
       const features = quest.config.features;
@@ -729,7 +729,7 @@ export function usePrimaryCtaCopy(arg0) {
     const intl = quest(1114).intl;
     return intl.string(quest(1114).t.l7E81v);
   }
-  obj2 = quest(9946);
+  obj2 = quest(9947);
 }
 export function getRewardCodeRedemptionInstructions(arg0) {
   ({ quest, rewardCode } = arg0);
@@ -791,7 +791,7 @@ export function useModalCtaConfig(quest) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -822,16 +822,16 @@ export function useModalCtaConfig(quest) {
           const obj = { value, done: true };
           return obj;
         } else {
-          const obj6 = { content: closure_128_1, ctaContent: tmp4(9949).QuestContentCTA.OPEN_GAME_LINK, impressionId: null, sourceQuestContent: null };
+          const obj6 = { content: closure_128_1, ctaContent: tmp4(9950).QuestContentCTA.OPEN_GAME_LINK, impressionId: null, sourceQuestContent: null };
           let tmp5;
           if (closure_128_3 != null) {
             tmp5 = closure_128_3();
           }
           obj6.impressionId = tmp5;
           obj6.sourceQuestContent = closure_128_4;
-          tmp4(10075).openGameLinkDirectly(closure_128_0, obj6);
+          tmp4(10076).openGameLinkDirectly(closure_128_0, obj6);
           dependencyMap = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } catch (tmp11) {
         dependencyMap = tmp;
@@ -873,7 +873,7 @@ export function useModalCtaConfig(quest) {
       obj3 = QuestTaskUtils;
     }
   }, items);
-  obj.ctaText = quest(10058).getExternalCtaLabel(quest);
+  obj.ctaText = quest(10059).getExternalCtaLabel(quest);
   obj.onClickCta = function defaultOnClickCta() {
     const self = this;
     const apply = closure_5.apply;

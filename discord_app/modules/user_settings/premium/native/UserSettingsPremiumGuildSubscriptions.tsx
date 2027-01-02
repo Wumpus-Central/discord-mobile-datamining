@@ -180,8 +180,8 @@ export default function ConnectedUserSettingsPremiumGuildSubscriptions(route) {
   const tmp3 = flag(8570)({ forceFetch: true });
   isInReverseTrial = require("ReverseTrialUtils").useIsInReverseTrial();
   const tmpResult = require("ReverseTrialUtils");
-  fpDurationText = flag(14691)(endsAt, tmp(14691).CountDownMessageTypes.LONG_TIME_LEFT);
-  const tmp4 = flag(14691);
+  fpDurationText = flag(14695)(endsAt, tmp(14695).CountDownMessageTypes.LONG_TIME_LEFT);
+  const tmp4 = flag(14695);
   items = [GuildBoostSlotStore, BillingInfoStore, SubscriptionPlanStore, UserStore];
   const stateFromStoresObject = require("initialize").useStateFromStoresObject(items, () => {
     const obj = {

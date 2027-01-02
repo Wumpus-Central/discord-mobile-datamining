@@ -134,7 +134,7 @@ export default function ConversationListScreen() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -182,7 +182,7 @@ export default function ConversationListScreen() {
           c2 = 0;
           if (ref.current !== current) {
             c4 = 3;
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           } else {
             current.fail(closure_129_1);
             closure_1_5(true);
@@ -206,7 +206,7 @@ export default function ConversationListScreen() {
           closure_1_5(false);
         }
         c4 = 3;
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       } catch (tmp34) {
         if (tmp4 === c2) {
           c4 = tmp2;

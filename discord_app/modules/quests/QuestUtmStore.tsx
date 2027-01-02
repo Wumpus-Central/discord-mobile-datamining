@@ -6,9 +6,9 @@ let obj = module_560.create((arg0) => {
   state = arg0;
   obj = {
     utmSourceCurrent: "DARK",
-    utmMediumCurrent: "body",
-    utmCampaignCurrent: "getGuild",
-    utmContentCurrent: "gap",
+    utmMediumCurrent: "applicationId",
+    utmCampaignCurrent: "tag",
+    utmContentCurrent: "useState",
     setUtmCurrentContext(utmSourceCurrent) {
       return state({ utmSourceCurrent: utmSourceCurrent.utmSourceCurrent, utmMediumCurrent: utmSourceCurrent.utmMediumCurrent, utmCampaignCurrent: utmSourceCurrent.utmCampaignCurrent, utmContentCurrent: utmSourceCurrent.utmContentCurrent });
     },

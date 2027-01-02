@@ -27,7 +27,7 @@ export default function DeleteEventAlert(eventException) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -42,7 +42,7 @@ export default function DeleteEventAlert(eventException) {
             return obj4;
           } else {
             closure_0 = tmp4;
-            const obj8 = v1(9355);
+            const obj8 = v1(9356);
             if (GuildScheduledEventStore) {
               v1 = 2;
               dependencyMap = 1;
@@ -78,7 +78,7 @@ export default function DeleteEventAlert(eventException) {
           }
           v1(5835).hideActionSheet();
           dependencyMap = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } catch (tmp16) {
         dependencyMap = tmp;

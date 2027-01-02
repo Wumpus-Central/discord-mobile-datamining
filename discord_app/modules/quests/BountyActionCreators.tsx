@@ -34,7 +34,7 @@ let closure_14 = async function _fetchBountiesAndDispatch(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "Icon", done: null };
     }
   } else {
     try {
@@ -68,7 +68,7 @@ let closure_14 = async function _fetchBountiesAndDispatch(arg0) {
           closure_130_9 = undefined;
           c6 = 1;
           c7 = 1;
-          return { value: "formatToPlainString", done: true };
+          return { value: "Set", done: true };
         }
       } else if (1 === tmp7) {
         if (arg0 === 1) {
@@ -225,7 +225,7 @@ let closure_15 = async function _fetchQuestHomeBounties(arg0) {
             closure_131_3(async () => {
               await tmp2(6238).getSession();
               closure_128_0 = value;
-              const orRefreshAdSession = tmp2(9941).getOrRefreshAdSession();
+              const orRefreshAdSession = tmp2(9942).getOrRefreshAdSession();
               const HTTP = tmp2(1289).HTTP;
               const request = {
                 url: constants.QUESTS_GET_DECISIONS,
@@ -260,7 +260,7 @@ let closure_15 = async function _fetchQuestHomeBounties(arg0) {
     c5 = 3;
     return { value, done: true };
   }
-  await "JSON";
+  await "Icon";
   closure_2 = tmp2;
   closure_130_0 = closure_0;
   let flag = closure_1;
@@ -268,7 +268,7 @@ let closure_15 = async function _fetchQuestHomeBounties(arg0) {
     flag = false;
   }
   closure_130_1 = flag;
-  return "formatToPlainString";
+  return "Set";
 };
 let closure_16 = async function _fetchBountyPreview(arg0) {
   if (1 === tmp5) {
@@ -318,7 +318,7 @@ let closure_16 = async function _fetchBountyPreview(arg0) {
     c6 = 3;
     return { value, done: true };
   }
-  await "JSON";
+  await "Icon";
   closure_3 = tmp2;
   closure_131_0 = closure_0;
   closure_131_1 = closure_1;
@@ -327,7 +327,7 @@ let closure_16 = async function _fetchBountyPreview(arg0) {
     flag = false;
   }
   closure_131_2 = flag;
-  return "formatToPlainString";
+  return "Set";
 };
 let closure_17 = async function _fetchQuestBarCreativePreview(arg0) {
   if (c9 === 2) {
@@ -340,7 +340,7 @@ let closure_17 = async function _fetchQuestBarCreativePreview(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "Icon", done: null };
     }
   } else {
     try {
@@ -635,7 +635,7 @@ let closure_18 = async function _claimBountyReward() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -767,7 +767,7 @@ let closure_19 = async function _dismissAdContent(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "Icon", done: null };
     }
   } else {
     try {
@@ -936,7 +936,7 @@ let closure_20 = async function _resetCreativePreviewDeliveryState(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -981,7 +981,7 @@ let closure_20 = async function _resetCreativePreviewDeliveryState(arg0) {
           const obj7 = { type: "ADS_CREATIVE_PREVIEW_DELIVERY_STATE_RESET", adCreativeId: closure_130_0 };
           closure_131_1(closure_131_2[9]).dispatch(obj7);
           c5 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } catch (tmp13) {
         c5 = tmp;
@@ -1004,7 +1004,7 @@ let closure_21 = async function _resetPreviewDeliveryStateLookback() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -1042,7 +1042,7 @@ let closure_21 = async function _resetPreviewDeliveryStateLookback() {
         } else {
           closure_129_1(closure_129_2[9]).dispatch({ type: "ADS_PREVIEW_DELIVERY_STATE_LOOKBACK_RESET" });
           c3 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } catch (tmp14) {
         c3 = tmp;

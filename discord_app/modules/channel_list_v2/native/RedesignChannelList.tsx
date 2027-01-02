@@ -39,43 +39,52 @@ function GuildChannelsList(shouldRender) {
   const merged = Object.assign(shouldRender, Object.assign({ shouldRender: 0 }));
   let found1;
   dependencyMap = undefined;
-  const found = found1(19132)(merged.guild).filter(merged(19041).isMobileGuildActionRow);
-  const hasItem = found.includes(ChannelListGuildActionRow.GUILD_CONJURE);
-  merged(9927);
+  const found = found1(19155)(merged.guild).filter(merged(19046).isMobileGuildActionRow);
+  let hasItem = found.includes(ChannelListGuildActionRow.GUILD_CONJURE);
+  const arr = found1(19155)(merged.guild);
+  const tmp4 = merged;
+  const isConjureMobileEnabled = merged(9928).useIsConjureMobileEnabled(hasItem, "RedesignChannelList");
   found1 = found;
   if (hasItem) {
     found1 = found;
-    if (!tmp7) {
+    if (!isConjureMobileEnabled) {
       found1 = found.filter((item) => item !== constants.GUILD_CONJURE);
     }
   }
-  const arr = found1(19132)(merged.guild);
-  const tmp4 = merged;
+  const obj = merged(9928);
+  if (hasItem) {
+    hasItem = isConjureMobileEnabled;
+  }
+  const tmp2Result = found1(19158);
+  ({ projects, openProjectId } = found1(19158)(merged.guild.id, hasItem));
+  const tmp2ResultResult = found1(19158)(merged.guild.id, hasItem);
   ({
     rows: c2,
     gameClaimMarkAsDismissed,
     applicationAccountLinkMarkAsDismissed,
     startApplicationAccountLinkAuthorization,
     accountLinkApplication,
-  } = found1(19135)(merged.guild));
-  const tmp9 = found1(19135)(merged.guild);
+  } = found1(19160)(merged.guild));
+  const tmp10 = found1(19160)(merged.guild);
   items = [ChannelListStore];
   const stateFromStoresObject = tmp4(504).useStateFromStoresObject(items, () =>
     ChannelListStore.getGuild(merged.guild.id, { guildActionRows: found1, channelNoticeRows }),
   );
-  let tmp13 = null;
+  let tmp14 = null;
   if (shouldRender.shouldRender) {
-    const obj = {};
+    const obj2 = {};
     const merged1 = Object.assign(merged);
-    obj.guildChannels = tmp11;
-    obj.guildChannelsVersion = tmp12;
-    obj.gameClaimMarkAsDismissed = gameClaimMarkAsDismissed;
-    obj.applicationAccountLinkMarkAsDismissed = applicationAccountLinkMarkAsDismissed;
-    obj.startApplicationAccountLinkAuthorization = startApplicationAccountLinkAuthorization;
-    obj.accountLinkApplication = accountLinkApplication;
-    tmp13 = closure_16(closure_19, obj);
+    obj2.guildChannels = tmp12;
+    obj2.guildChannelsVersion = tmp13;
+    obj2.gameClaimMarkAsDismissed = gameClaimMarkAsDismissed;
+    obj2.applicationAccountLinkMarkAsDismissed = applicationAccountLinkMarkAsDismissed;
+    obj2.startApplicationAccountLinkAuthorization = startApplicationAccountLinkAuthorization;
+    obj2.accountLinkApplication = accountLinkApplication;
+    obj2.conjureProjects = projects;
+    obj2.openConjureProjectId = openProjectId;
+    tmp14 = closure_16(closure_19, obj2);
   }
-  return tmp13;
+  return tmp14;
 }
 function ChannelsWrapper(selectedGuildId) {
   selectedGuildId = selectedGuildId.selectedGuildId;
@@ -101,7 +110,7 @@ function ChannelsWrapper(selectedGuildId) {
           obj5.guild = stateFromStores;
           obj5.selectedChannelId = selectedChannelId;
           obj5.selectedVoiceChannelId = stateFromStores1;
-          return closure_16(tmp2(19191).default, obj5);
+          return closure_16(tmp2(19216).default, obj5);
         } else {
           if (tmp2Result2.shouldNSFWGateGuild(selectedGuildId)) {
             const obj6 = { style: merged.style, guildId: selectedGuildId };
@@ -127,7 +136,7 @@ function ChannelsWrapper(selectedGuildId) {
 const View = fn(17).View;
 const Constants = fn(1071);
 ({ EMPTY_NUX_SERVER: closure_12, MOBILE_GUILD_UPSELL_LIST: map1, WATERWHEELS: closure_14 } = Constants);
-const ChannelListGuildActionRow = fn(10000).ChannelListGuildActionRow;
+const ChannelListGuildActionRow = fn(10001).ChannelListGuildActionRow;
 const jsxProd = fn(21);
 ({ jsx: closure_16, jsxs: closure_17, Fragment: closure_18 } = jsxProd);
 const memoResult = noop.memo(function ChannelList(gameClaimMarkAsDismissed) {
@@ -140,15 +149,20 @@ const memoResult = noop.memo(function ChannelList(gameClaimMarkAsDismissed) {
   const startApplicationAccountLinkAuthorization = gameClaimMarkAsDismissed.startApplicationAccountLinkAuthorization;
   const accountLinkApplication = gameClaimMarkAsDismissed.accountLinkApplication;
   const favoritesSuggestionsNoticeHeight = gameClaimMarkAsDismissed.favoritesSuggestionsNoticeHeight;
+  const conjureProjects = gameClaimMarkAsDismissed.conjureProjects;
+  let openConjureProjectId = gameClaimMarkAsDismissed.openConjureProjectId;
   ({ contentInset, style } = gameClaimMarkAsDismissed);
+  if (openConjureProjectId === undefined) {
+    openConjureProjectId = null;
+  }
   const categoryStyles = gameClaimMarkAsDismissed(guildChannels[16]).useCategoryStyles();
-  const tmp5 = guild(guildChannels[17])(guild);
-  const bannerHeight = tmp5.bannerHeight;
-  const bannerWidth = tmp5.bannerWidth;
-  const headerHeight = tmp5.headerHeight;
-  const fontScale = tmp5.fontScale;
-  const listViewportHeight = tmp5.listViewportHeight;
-  ({ listTop, listBottom, listPaddingBottom } = tmp5);
+  const tmp6 = guild(guildChannels[17])(guild);
+  const bannerHeight = tmp6.bannerHeight;
+  const bannerWidth = tmp6.bannerWidth;
+  const headerHeight = tmp6.headerHeight;
+  const fontScale = tmp6.fontScale;
+  const listViewportHeight = tmp6.listViewportHeight;
+  ({ listTop, listBottom, listPaddingBottom } = tmp6);
   const ref = selectedVoiceChannelId.useRef(null);
   let obj = gameClaimMarkAsDismissed(guildChannels[16]);
   const config = guild(guildChannels[18]).useConfig({ location: "Channel List" });
@@ -159,8 +173,8 @@ const memoResult = noop.memo(function ChannelList(gameClaimMarkAsDismissed) {
   }, items);
   const sections = guildChannels.getSections(false);
   const id = guild.id;
-  let obj2 = guild(guildChannels[18]);
-  let obj3 = gameClaimMarkAsDismissed(guildChannels[20]);
+  let obj3 = guild(guildChannels[18]);
+  const obj4 = gameClaimMarkAsDismissed(guildChannels[20]);
   const externalScrollEventHandler = gameClaimMarkAsDismissed(guildChannels[20]).useExternalScrollEventHandler({ id });
   const isHomeDrawerEnabled = gameClaimMarkAsDismissed(guildChannels[21]).useIsHomeDrawerEnabled();
   const items1 = [guildChannels, guild, headerHeight];
@@ -185,29 +199,29 @@ const memoResult = noop.memo(function ChannelList(gameClaimMarkAsDismissed) {
   const callback3 = selectedVoiceChannelId.useCallback(() => {
     const result = gameClaimMarkAsDismissed(guildChannels[24]).logChannelListEndReached();
   }, []);
-  const obj4 = gameClaimMarkAsDismissed(guildChannels[21]);
+  const obj5 = gameClaimMarkAsDismissed(guildChannels[21]);
   const recentlyActiveChannelsEnabled = gameClaimMarkAsDismissed(guildChannels[25]).useRecentlyActiveChannelsEnabled();
-  const obj5 = gameClaimMarkAsDismissed(guildChannels[25]);
-  const items3 = [bannerWidth];
+  const obj6 = gameClaimMarkAsDismissed(guildChannels[25]);
+  const items3 = [categoryStyles];
   const items4 = [guild.id];
   const stateFromStores = gameClaimMarkAsDismissed(guildChannels[26]).useStateFromStores(
     items3,
     () => SortedVoiceStateStore.getVoiceStates(guild.id),
     items4,
   );
-  const obj6 = gameClaimMarkAsDismissed(guildChannels[26]);
+  const obj7 = gameClaimMarkAsDismissed(guildChannels[26]);
   const optInEnabledForGuild = gameClaimMarkAsDismissed(guildChannels[27]).useOptInEnabledForGuild(guild.id);
-  const obj7 = gameClaimMarkAsDismissed(guildChannels[27]);
+  const obj8 = gameClaimMarkAsDismissed(guildChannels[27]);
   const guildLiveChannelNoticeInfo = gameClaimMarkAsDismissed(guildChannels[28]).useGuildLiveChannelNoticeInfo(
     guild.id,
   );
-  const obj8 = gameClaimMarkAsDismissed(guildChannels[28]);
+  const obj9 = gameClaimMarkAsDismissed(guildChannels[28]);
   const scaledLiveChannelNoticeHeight = gameClaimMarkAsDismissed(guildChannels[29]).getScaledLiveChannelNoticeHeight(
     fontScale,
     guildLiveChannelNoticeInfo,
   );
   closure_129_0 = ref;
-  const obj9 = gameClaimMarkAsDismissed(guildChannels[29]);
+  const obj10 = gameClaimMarkAsDismissed(guildChannels[29]);
   const navigation = gameClaimMarkAsDismissed(guildChannels[12]).useNavigation();
   closure_129_1 = navigation;
   const items5 = [navigation, ref];
@@ -277,6 +291,13 @@ const memoResult = noop.memo(function ChannelList(gameClaimMarkAsDismissed) {
     }
     return tmp7;
   }, items6);
+  let num;
+  if (conjureProjects != null) {
+    num = conjureProjects.length;
+  }
+  if (num == null) {
+    num = 0;
+  }
   const items7 = [
     guildChannels,
     fontScale,
@@ -284,6 +305,7 @@ const memoResult = noop.memo(function ChannelList(gameClaimMarkAsDismissed) {
     scaledLiveChannelNoticeHeight,
     favoritesSuggestionsNoticeHeight,
     listViewportHeight,
+    num,
   ];
   const items8 = [
     guildChannels,
@@ -293,8 +315,10 @@ const memoResult = noop.memo(function ChannelList(gameClaimMarkAsDismissed) {
     applicationAccountLinkMarkAsDismissed,
     startApplicationAccountLinkAuthorization,
     accountLinkApplication,
+    conjureProjects,
+    openConjureProjectId,
   ];
-  const callback5 = selectedVoiceChannelId.useCallback((section, row) => {
+  const callback5 = obj2.useCallback((section, row) => {
     const channelListItemSize = renderRedesignChannelListItem.getChannelListItemSize({
       guildChannels,
       section,
@@ -304,11 +328,12 @@ const memoResult = noop.memo(function ChannelList(gameClaimMarkAsDismissed) {
       liveChannelNoticeHeight: scaledLiveChannelNoticeHeight,
       favoritesSuggestionsNoticeHeight,
       listViewportHeight,
+      conjureProjectCount: num,
     });
     return roundToNearestPixelDefault(channelListItemSize);
   }, items7);
   const items9 = [guildChannels, fontScale, callback4];
-  const callback6 = selectedVoiceChannelId.useCallback((section, row) => {
+  const callback6 = obj2.useCallback((section, row) => {
     const obj = {
       children: renderRedesignChannelListItem.renderChannelListItem({
         guildChannels,
@@ -320,12 +345,14 @@ const memoResult = noop.memo(function ChannelList(gameClaimMarkAsDismissed) {
         applicationAccountLinkMarkAsDismissed,
         startApplicationAccountLinkAuthorization,
         accountLinkApplication,
+        conjureProjects,
+        openConjureProjectId,
       }),
     };
     return closure_2_16(View, obj);
   }, items8);
   const items10 = [guildChannels, recentlyActiveChannelsEnabled, callback4, categoryStyles];
-  const callback7 = selectedVoiceChannelId.useCallback((section) => {
+  const callback7 = obj2.useCallback((section) => {
     const channelListSectionHeaderSize = renderRedesignChannelListItem.getChannelListSectionHeaderSize(
       guildChannels,
       section,
@@ -335,7 +362,7 @@ const memoResult = noop.memo(function ChannelList(gameClaimMarkAsDismissed) {
     return roundToNearestPixelDefault(channelListSectionHeaderSize);
   }, items9);
   const items11 = [guildChannels, optInEnabledForGuild, stateFromStores, selectedChannelId, selectedVoiceChannelId];
-  const callback8 = selectedVoiceChannelId.useCallback(
+  const callback8 = obj2.useCallback(
     (section) =>
       closure_2_16(View, {
         children: renderRedesignChannelListItem.renderChannelListSectionHeader(
@@ -349,7 +376,7 @@ const memoResult = noop.memo(function ChannelList(gameClaimMarkAsDismissed) {
     items10,
   );
   const items12 = [guildChannels, optInEnabledForGuild, stateFromStores, selectedChannelId, selectedVoiceChannelId];
-  const callback9 = selectedVoiceChannelId.useCallback((section) => {
+  const callback9 = obj2.useCallback((section) => {
     const result = renderRedesignChannelListItem.calculateVoiceSummary({
       guildChannels,
       section,
@@ -374,7 +401,7 @@ const memoResult = noop.memo(function ChannelList(gameClaimMarkAsDismissed) {
     return roundToNearestPixelDefault(channelListSectionFooterSize);
   }, items11);
   const items13 = [sections];
-  const callback10 = selectedVoiceChannelId.useCallback((section) => {
+  const callback10 = obj2.useCallback((section) => {
     const result = renderRedesignChannelListItem.calculateVoiceSummary({
       guildChannels,
       section,
@@ -396,16 +423,16 @@ const memoResult = noop.memo(function ChannelList(gameClaimMarkAsDismissed) {
     });
   }, items12);
   const items14 = [guildChannels];
-  const memo = selectedVoiceChannelId.useMemo(() => 0 === sections.reduce((acc, item) => acc + item, 0), items13);
-  const callback11 = selectedVoiceChannelId.useCallback(
+  const memo = obj2.useMemo(() => 0 === sections.reduce((acc, item) => acc + item, 0), items13);
+  const callback11 = obj2.useCallback(
     (arg0, arg1, arg2) => renderRedesignChannelListItem.getFastListRecyclerKey(guildChannels, arg0, arg1, arg2),
     items14,
   );
-  const context = selectedVoiceChannelId.useContext(guild(guildChannels[33]));
-  const obj10 = gameClaimMarkAsDismissed(guildChannels[12]);
+  const context = obj2.useContext(tmp5(tmp3[33]));
+  const obj11 = gameClaimMarkAsDismissed(guildChannels[12]);
   const youBarTotalHeight = gameClaimMarkAsDismissed(guildChannels[34]).useYouBarTotalHeight(16);
-  const obj11 = gameClaimMarkAsDismissed(guildChannels[34]);
-  const obj13 = {
+  const tmp2Result = gameClaimMarkAsDismissed(guildChannels[34]);
+  const obj12 = {
     endReachedThreshold: listBottom + listPaddingBottom,
     getItemSize: callback5,
     getRecyclerKey: callback11,
@@ -429,9 +456,9 @@ const memoResult = noop.memo(function ChannelList(gameClaimMarkAsDismissed) {
     waitFor: null,
   };
   const youBarTotalHeight1 = gameClaimMarkAsDismissed(guildChannels[34]).useYouBarTotalHeight(-16);
-  const obj12 = gameClaimMarkAsDismissed(guildChannels[34]);
+  const tmp2Result4 = gameClaimMarkAsDismissed(guildChannels[34]);
   let row;
-  if (!obj14.isGameCommunityServerPreview(id)) {
+  if (!tmp2Result5.isGameCommunityServerPreview(id)) {
     const first = selectedChannelId(guildChannels.getSectionRowsFromChannel(selectedChannelId), 1)[0];
     if (null != first) {
       if (null != first.row) {
@@ -443,10 +470,10 @@ const memoResult = noop.memo(function ChannelList(gameClaimMarkAsDismissed) {
       }
     }
   }
-  obj13.initialScrollItem = row;
-  obj14 = gameClaimMarkAsDismissed(guildChannels[15]);
+  obj12.initialScrollItem = row;
+  tmp2Result5 = gameClaimMarkAsDismissed(guildChannels[15]);
   let section;
-  if (!tmpResult.isGameCommunityServerPreview(id)) {
+  if (!tmp2Result6.isGameCommunityServerPreview(id)) {
     const first1 = selectedChannelId(guildChannels.getSectionRowsFromChannel(selectedChannelId), 1)[0];
     if (null != first1) {
       if (null != first1.row) {
@@ -458,47 +485,47 @@ const memoResult = noop.memo(function ChannelList(gameClaimMarkAsDismissed) {
       }
     }
   }
-  obj13.initialScrollSection = section;
-  obj13.insetEnd = youBarTotalHeight;
-  obj13.listViewportHeight = listViewportHeight;
-  obj13.onEndReached = callback3;
-  let tmp41;
+  obj12.initialScrollSection = section;
+  obj12.insetEnd = youBarTotalHeight;
+  obj12.listViewportHeight = listViewportHeight;
+  obj12.onEndReached = callback3;
+  let tmp42;
   if (isHomeDrawerEnabled) {
-    tmp41 = callback;
+    tmp42 = callback;
   }
-  obj13.onScroll = tmp41;
-  obj13.onScrollWorklet = externalScrollEventHandler;
-  obj13.renderAccessory = callback1;
-  obj13.renderHeader = callback2;
-  obj13.renderItem = callback6;
-  obj13.renderSectionFooter = callback10;
-  obj13.renderSectionHeader = callback8;
-  obj13.scrollIndicatorInsetBottom = youBarTotalHeight1;
-  obj13.sections = sections;
-  obj13.waitFor = context;
-  const obj15 = { profile: null, children: null };
-  tmpResult = gameClaimMarkAsDismissed(guildChannels[15]);
-  obj15.profile = gameClaimMarkAsDismissed(guildChannels[35]).Profiles.Channels;
-  const obj16 = { style, contentInset, children: null };
-  const tmp44 = recentlyActiveChannelsEnabled;
-  const tmp4Result = guild(guildChannels[35]);
-  const items15 = [sections(guild(guildChannels[38]), { guild })];
+  obj12.onScroll = tmp42;
+  obj12.onScrollWorklet = externalScrollEventHandler;
+  obj12.renderAccessory = callback1;
+  obj12.renderHeader = callback2;
+  obj12.renderItem = callback6;
+  obj12.renderSectionFooter = callback10;
+  obj12.renderSectionHeader = callback8;
+  obj12.scrollIndicatorInsetBottom = youBarTotalHeight1;
+  obj12.sections = sections;
+  obj12.waitFor = context;
+  const obj13 = { profile: null, children: null };
+  tmp2Result6 = gameClaimMarkAsDismissed(guildChannels[15]);
+  obj13.profile = gameClaimMarkAsDismissed(guildChannels[35]).Profiles.Channels;
+  const obj14 = { style, contentInset, children: null };
+  const tmp45 = ref;
+  const tmp5Result = guild(guildChannels[35]);
+  const items15 = [listViewportHeight(guild(guildChannels[38]), { guild })];
   if (memo) {
-    const obj17 = { guild };
-    let tmp42Result = tmp42(tmp4(tmp2[39]), obj17);
+    const obj15 = { guild };
+    let tmp43Result = tmp43(tmp5(tmp3[39]), obj15);
   } else {
-    const obj18 = { ref, drawDistanceMode: config.drawDistance };
-    const merged = Object.assign(obj13);
-    tmp42Result = tmp42(tmp4("legend" === list ? tmp2[40] : tmp2[41]), obj18, guild.id);
-    const tmp4Result4 = tmp4("legend" === list ? tmp2[40] : tmp2[41]);
+    const obj16 = { ref, drawDistanceMode: config.drawDistance };
+    const merged = Object.assign(obj12);
+    tmp43Result = tmp43(tmp5("legend" === list ? tmp3[40] : tmp3[41]), obj16, guild.id);
+    const tmp5Result4 = tmp5("legend" === list ? tmp3[40] : tmp3[41]);
   }
-  const tmp4Result3 = guild(guildChannels[37]);
-  items15[1] = tmp42Result;
-  obj16.children = items15;
-  obj15.children = sections(gameClaimMarkAsDismissed(guildChannels[36]).LayerScope, {
-    children: tmp44(guild(guildChannels[37]), obj16),
+  const tmp5Result3 = guild(guildChannels[37]);
+  items15[1] = tmp43Result;
+  obj14.children = items15;
+  obj13.children = listViewportHeight(gameClaimMarkAsDismissed(guildChannels[36]).LayerScope, {
+    children: tmp45(guild(guildChannels[37]), obj14),
   });
-  return sections(tmp4Result, obj15);
+  return listViewportHeight(tmp5Result, obj13);
 });
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/channel_list_v2/native/RedesignChannelList.tsx");

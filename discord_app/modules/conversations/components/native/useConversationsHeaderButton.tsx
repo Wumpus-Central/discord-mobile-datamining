@@ -52,7 +52,7 @@ export function useConversationsHeaderButton(channel) {
         const obj4 = { value, done: true };
         return obj4;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -96,7 +96,7 @@ export function useConversationsHeaderButton(channel) {
             ref = 0;
             if (ref.current !== current) {
               c4 = 3;
-              return { value: "JSON", done: null };
+              return { value: "Icon", done: null };
             } else {
               current.fail(closure_129_1);
             }
@@ -114,7 +114,7 @@ export function useConversationsHeaderButton(channel) {
           }
           ref = 0;
           c4 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
         c4 = 3;
       } catch (tmp30) {

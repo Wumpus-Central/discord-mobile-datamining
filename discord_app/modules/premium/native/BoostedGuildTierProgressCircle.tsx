@@ -6,9 +6,9 @@ import GuildBoostingUtils from "../../../utils/GuildBoostingUtils.tsx";
 import useGuildPowerupsBoostCountDefault from "../powerups/hooks/useGuildPowerupsBoostCount.tsx";
 import ProgressCircleDefault from "components/ProgressCircle.tsx";
 import Tier048Px from "../../../design/components/Illustration/native/redesign/generated/Tier048Px.tsx";
-import _modDef14761 from "../../../../_runtime/metro/14761__.js";
-import _modDef14762 from "../../../../_runtime/metro/14762__.js";
-import _modDef14763 from "../../../../_runtime/metro/14763__.js";
+import _modDef14765 from "../../../../_runtime/metro/14765__.js";
+import _modDef14766 from "../../../../_runtime/metro/14766__.js";
+import _modDef14767 from "../../../../_runtime/metro/14767__.js";
 import noop from "../../../../_runtime/metro/00019__.js";
 
 require = fn;
@@ -75,11 +75,11 @@ export default function BoostedGuildTierProgressCircle(arg0) {
       if (guild.premiumTier !== constants.NONE) {
         const premiumTier = guild.premiumTier;
         if (constants.TIER_1 === premiumTier) {
-          let tmp2Result4 = _modDef14761;
+          let tmp2Result4 = _modDef14765;
         } else if (constants.TIER_2 === premiumTier) {
-          tmp2Result4 = _modDef14762;
+          tmp2Result4 = _modDef14766;
         } else if (constants.TIER_3 === premiumTier) {
-          tmp2Result4 = _modDef14763;
+          tmp2Result4 = _modDef14767;
         }
       }
       const obj5 = {
