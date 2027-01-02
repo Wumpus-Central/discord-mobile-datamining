@@ -84,10 +84,10 @@ function pnpm_decayTs3(arg0, arg1) {
       callback,
       velocity: null,
       initialVelocity: 0,
-      current: "fileBytes",
+      current: "exports",
       lastTimestamp: null,
-      startTimestamp: true,
-      reduceMotion: "/assets/images/platforms"
+      startTimestamp: "horizontal",
+      reduceMotion: 4
     };
     let num = obj.velocity;
     if (num == null) {

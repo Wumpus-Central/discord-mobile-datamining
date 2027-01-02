@@ -28,9 +28,9 @@ export function tanstackRouterBrowserTracingIntegration(arg0) {
   closure_3 = undefined === instrumentNavigation || instrumentNavigation;
   let obj4 = {};
   const merged1 = Object.assign(result);
-  obj4.afterAllSetup = function afterAllSetup(f128650) {
-    let obj3 = f128650;
-    _undefined.afterAllSetup(f128650);
+  obj4.afterAllSetup = function afterAllSetup(f128777) {
+    let obj3 = f128777;
+    _undefined.afterAllSetup(f128777);
     const _location = obj3(_undefined[0]).WINDOW.location;
     if (closure_2) {
       if (_location) {
@@ -70,7 +70,7 @@ export function tanstackRouterBrowserTracingIntegration(arg0) {
         }
         const merged = Object.assign(tmp9);
         obj.attributes = obj2;
-        obj = tmp2(_undefined[0]).startBrowserTracingPageLoadSpan(f128650, obj);
+        obj = tmp2(_undefined[0]).startBrowserTracingPageLoadSpan(f128777, obj);
         const tmp2Result = tmp2(_undefined[0]);
       }
     }

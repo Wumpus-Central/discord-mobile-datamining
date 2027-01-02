@@ -1,7 +1,7 @@
 // === Module 16670: ? ===
 
 // Module 16670
-import _mod16669 from "module_16669" /* 16669 */;
+import _mod16660 from "module_16660" /* 16660 */;
 
 
-export default (arg0, arg1, arg2) => _mod16669(arg1, arg0, arg2);
+export default (arg0, arg1) => new _mod16660(arg0, arg1).major;

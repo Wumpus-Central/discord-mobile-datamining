@@ -625,7 +625,7 @@ if (self2) {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         } else {
           try {
@@ -653,7 +653,7 @@ if (self2) {
               return obj;
             } else {
               c0 = 3;
-              return { value: "JSON", done: null };
+              return { value: "Icon", done: null };
             }
           } catch (tmp5) {
             c0 = tmp;

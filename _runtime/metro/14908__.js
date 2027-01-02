@@ -4,4 +4,4 @@
 import registerAsset from "module_1120" /* 1120 */;
 
 
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/images/native/icons", width: 24, height: 24, scales: [2, 3], hash: "c798cdd6cfa2489cf860b2f5f03c8c4f", name: "ic_mic_muted_24px", type: "png" });
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/images/vc_effects/min/premium", scales: [1], hash: "36c8026692f0100ddc2eec99f22f90e0", name: "FrameEffect09_4", type: "lottiejson" });

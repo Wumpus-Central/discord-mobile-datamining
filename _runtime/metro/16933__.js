@@ -1,14 +1,7 @@
 // === Module 16933: ? ===
 
 // Module 16933
-import _mod16906 from "module_16906" /* 16906 */;
+import _mod16934 from "module_16934" /* 16934 */;
 
 
-export default (arg0) => {
-  if (_mod16906(arg0)) {
-    return arg0;
-  } else {
-    const tmp5 = new TypeError(String(arg0) + " is not an object");
-    throw tmp5;
-  }
-};
+export default (arg0) => _mod16934(arg0.length);

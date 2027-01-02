@@ -65,7 +65,7 @@ export (enabled) => {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -102,7 +102,7 @@ export (enabled) => {
           return obj;
         } else {
           v3 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } catch (tmp14) {
         v3 = tmp;
@@ -212,7 +212,7 @@ export (enabled) => {
     }
   }, items13);
   const obj10 = { value: tmp11, children: null };
-  const obj11 = { ref: tmp3, enabled: first, navigationBarTranslucent: null, statusBarTranslucent: null, preserveEdgeToEdge: null, style: null, onKeyboardMoveReanimated: null, onKeyboardMoveStart: "y", onKeyboardMove: false, onKeyboardMoveInteractive: false, onKeyboardMoveEnd: "never", onFocusedInputLayoutChangedReanimated: "never", children: false };
+  const obj11 = { ref: tmp3, enabled: first, navigationBarTranslucent: null, statusBarTranslucent: null, preserveEdgeToEdge: null, style: null, onKeyboardMoveReanimated: null, onKeyboardMoveStart: "y", onKeyboardMove: "header", onKeyboardMoveInteractive: true, onKeyboardMoveEnd: null, onFocusedInputLayoutChangedReanimated: null, children: "nl-BE" };
   let tmp34 = closure_12;
   let tmp35 = closure_12;
   if (!closure_12) {

@@ -1,9 +1,14 @@
 // === Module 16948: ? ===
 
 // Module 16948
-import _mod17 from "module_17" /* 17 */;
-import setupURLPolyfill_mod from "setupURLPolyfill" /* 16949 */;
+import _mod16886 from "module_16886" /* 16886 */;
+import all from "module_16912" /* 16912 */;
 
-const Platform = _mod17.Platform;
-let setupURLPolyfill = setupURLPolyfill_mod;
-setupURLPolyfill = setupURLPolyfill.setupURLPolyfill();
+let _moduleResult = all(_mod16886.WeakMap);
+if (_moduleResult) {
+  const _String = String;
+  _moduleResult = /native code/.test(String(_mod16886.WeakMap));
+  const obj = /native code/;
+}
+
+export default _moduleResult;

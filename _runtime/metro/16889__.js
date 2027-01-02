@@ -1,17 +1,11 @@
 // === Module 16889: ? ===
 
 // Module 16889
-import _mod16885 from "module_16885" /* 16885 */;
+import _mod16890 from "module_16890" /* 16890 */;
 
 
-export default !_mod16885(() => {
-  const fn = () => {
-
-  };
-  const bindResult = fn.bind();
-  let hasOwnPropertyResult = typeof bindResult !== "function";
-  if (typeof bindResult === "function") {
-    hasOwnPropertyResult = bindResult.hasOwnProperty("prototype");
+export default !_mod16890(() => 7 !== Object.defineProperty({}, 1, {
+  get() {
+    return 7;
   }
-  return hasOwnPropertyResult;
-});
+})[1]);
