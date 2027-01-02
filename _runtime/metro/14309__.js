@@ -3,11 +3,11 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/images/native/icons/empty_channel",
-  width: 32,
-  height: 32,
-  scales: [2, 3],
-  hash: "9a47d778a0b93e08af7ca2a5a0e14da1",
-  name: "add_friend_32px",
+  httpServerLocation: "/assets/modules/directory_channels/native/images",
+  width: 375,
+  height: 300,
+  scales: [2],
+  hash: "cc0004bc01bddb2622b6268f4b07d912",
+  name: "hub_header",
   type: "png",
 });

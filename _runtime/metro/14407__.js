@@ -3,11 +3,11 @@ import registerAsset from "01120__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/hub/native/images",
-  width: 48,
-  height: 48,
-  scales: [2, 3],
-  hash: "86784427552781db486093aa5270f6fc",
-  name: "conversation",
+  httpServerLocation: "/assets/modules/accept_invite/native",
+  width: 64,
+  height: 138,
+  scales: [1],
+  hash: "511a8e21d6d572dd0d4f72335e9c3119",
+  name: "invite-bg-placeholder",
   type: "png",
 });

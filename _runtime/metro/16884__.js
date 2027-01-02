@@ -1,12 +1,7 @@
 // _runtime/metro/16884__.js
-import _mod16885 from "16885__.js";
+import _mod16950 from "16950__.js";
+import 16885__ from "16885__.js";
 
-export default !_mod16885(
-  () =>
-    7 !==
-    Object.defineProperty({}, 1, {
-      get() {
-        return 7;
-      },
-    })[1],
-);
+const obj = { target: "Object", stat: true, arity: 2, forced: null };
+obj.forced = Object.assign !== _mod16950;
+module_16885(obj, { assign: _mod16950 });

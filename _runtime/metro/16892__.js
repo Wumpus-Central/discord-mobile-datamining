@@ -1,3 +1,19 @@
 // _runtime/metro/16892__.js
+import _mod16890 from "16890__.js";
+import _mod16893 from "16893__.js";
+import _mod16895 from "16895__.js";
 
-export default (arg0) => null == arg0;
+let fn = Object;
+let closure_3 = _mod16893("".split);
+if (_mod16890(() => !Object("z").propertyIsEnumerable(0))) {
+  fn = (arg0) => {
+    if ("String" === _mod16895(arg0)) {
+      let tmp2 = closure_3(arg0, "");
+    } else {
+      tmp2 = Object(arg0);
+    }
+    return tmp2;
+  };
+}
+
+export default fn;

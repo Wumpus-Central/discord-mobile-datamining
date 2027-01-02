@@ -1,7 +1,12 @@
 // _runtime/metro/16948__.js
-import _mod17 from "00017__.js";
-import setupURLPolyfill_mod from "../16949_setupURLPolyfill.js";
+import _mod16886 from "16886__.js";
+import all from "16912__.js";
 
-const Platform = _mod17.Platform;
-let setupURLPolyfill = setupURLPolyfill_mod;
-setupURLPolyfill = setupURLPolyfill.setupURLPolyfill();
+let _moduleResult = all(_mod16886.WeakMap);
+if (_moduleResult) {
+  const _String = String;
+  _moduleResult = /native code/.test(String(_mod16886.WeakMap));
+  const obj = /native code/;
+}
+
+export default _moduleResult;

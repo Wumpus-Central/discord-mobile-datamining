@@ -1,4 +1,7 @@
 // _runtime/metro/16679__.js
-import _mod16669 from "16669__.js";
+import _mod16677 from "16677__.js";
 
-export default (arg0, arg1, arg2) => _mod16669(arg0, arg1, arg2) >= 0;
+export default (arr, arg1) => {
+  closure_0 = arg1;
+  return arr.sort((arg0, arg1) => _mod16677(arg1, arg0, closure_0));
+};

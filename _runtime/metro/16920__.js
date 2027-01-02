@@ -1,42 +1,36 @@
 // _runtime/metro/16920__.js
-import _mod16885 from "16885__.js";
-import _mod16907 from "16907__.js";
+import _mod16911 from "16911__.js";
+import _mod16912 from "16912__.js";
+import _mod16919 from "16919__.js";
 
-const re2 = /#|\.prototype\./;
-function isForced(arg0, arg1) {
-  if (typeof fn === "function") {
-    const _String = String;
-    const str3 = String(arg0).replace(re2, ".");
-    const tmp5 = tmp[str3.toLowerCase(str3)];
-    let tmp7 = tmp5 === P;
-    if (!tmp7) {
-      if (tmp5 === N) {
-        tmp7 = tmp9;
-      } else {
-        let tmp11Result = dependencyMap;
-        if (_mod16907(arg1)) {
-          tmp11Result = _mod16885;
-          let tmp11ResultResult = tmp11Result(arg1);
-        } else {
-          tmp11ResultResult = arg1;
-        }
+export default (arg0, arg1) => {
+  if ("string" === arg1) {
+    const toString = arg0.toString;
+    if (_mod16912(toString)) {
+      const tmp4 = _mod16919(toString, arg0);
+      if (!tmpResult(tmp4)) {
+        return tmp4;
       }
+      tmpResult = _mod16911;
     }
-    return tmp7;
-  } else {
-    throw new TypeError("Trying to call a non-function");
   }
-}
-const normalize = (arg0) => {
-  const str = String(arg0);
-  return String(arg0).replace(re2, ".").toLowerCase();
+  const valueOf = arg0.valueOf;
+  if (_mod16912(valueOf)) {
+    const tmp8 = _mod16919(valueOf, arg0);
+    if (!tmp5Result(tmp8)) {
+      return tmp8;
+    }
+    tmp5Result = _mod16911;
+  }
+  if ("string" !== arg1) {
+    const toString2 = arg0.toString;
+    if (_mod16912(toString2)) {
+      const tmp10 = _mod16919(toString2, arg0);
+      if (!tmp5Result2(tmp10)) {
+        return tmp10;
+      }
+      tmp5Result2 = _mod16911;
+    }
+  }
+  throw new TypeError("Can't convert object to primitive value");
 };
-isForced.normalize = normalize;
-const data = {};
-isForced.data = data;
-isForced.NATIVE = "N";
-const N = "N";
-isForced.POLYFILL = "P";
-const P = "P";
-
-export default isForced;

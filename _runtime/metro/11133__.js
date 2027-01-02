@@ -1001,7 +1001,7 @@ if (self2) {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         } else {
           try {
@@ -1117,7 +1117,7 @@ if (self2) {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         } else {
           try {
@@ -1156,7 +1156,7 @@ if (self2) {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         } else {
           try {
@@ -1895,7 +1895,7 @@ if (self2) {
           },
       strip() {
             const util = closure_0(11115).util;
-            return this.clone(util.mergeDefs(this._zod.def, { catchall: "diversity" }));
+            return this.clone(util.mergeDefs(this._zod.def, { catchall: "DARK" }));
           },
       extend(arg0) {
             const util = closure_0(11115).util;

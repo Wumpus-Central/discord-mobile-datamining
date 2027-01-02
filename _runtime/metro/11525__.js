@@ -7,7 +7,7 @@ export default registerAsset.registerAsset({
   width: 24,
   height: 24,
   scales: [2, 3],
-  hash: "efd2f6e96d574d8c2d560cd22ba2302a",
-  name: "ChevronSmallUpIcon",
+  hash: "a223df53550492950018c2a994e89fed",
+  name: "FiltersHorizontalIcon",
   type: "png",
 });

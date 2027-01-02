@@ -22,9 +22,9 @@ export function callDispose(current) {
           try {
             let _Object = Object;
             let definePropertyResult = Object.defineProperty(arg0, key10006, {
-              value: "formatToPlainString",
+              value: "Set",
               enumerable: true,
-              configurable: "/assets/.cache/intl/bW9kdWxlcy9kaXNjb3JkX2xhYnMvZmVlZGJhY2s=",
+              configurable: "/assets/.cache/intl/bW9kdWxlcy9xdWFsdHJpY3M=",
             });
             continue;
           } catch (err) {

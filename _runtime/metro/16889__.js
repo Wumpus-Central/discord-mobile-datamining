@@ -1,12 +1,12 @@
 // _runtime/metro/16889__.js
-import _mod16885 from "16885__.js";
+import _mod16890 from "16890__.js";
 
-export default !_mod16885(() => {
-  const fn = () => {};
-  const bindResult = fn.bind();
-  let hasOwnPropertyResult = typeof bindResult !== "function";
-  if (typeof bindResult === "function") {
-    hasOwnPropertyResult = bindResult.hasOwnProperty("prototype");
-  }
-  return hasOwnPropertyResult;
-});
+export default !_mod16890(
+  () =>
+    7 !==
+    Object.defineProperty({}, 1, {
+      get() {
+        return 7;
+      },
+    })[1],
+);

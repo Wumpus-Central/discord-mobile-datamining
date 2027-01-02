@@ -57,8 +57,8 @@ class StackView {
     obj1 = {
       routes: [],
       previousState: "Array",
-      openingRouteKeys: "BULK_ACK",
-      closingRouteKeys: null,
+      openingRouteKeys: "author_type",
+      closingRouteKeys: "BULK_ACK",
       replacingRouteKeys: null,
       descriptors: null,
     };

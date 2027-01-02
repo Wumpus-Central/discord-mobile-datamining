@@ -4,10 +4,10 @@ import registerAsset from "01120__.js";
 export default registerAsset.registerAsset({
   __packager_asset: true,
   httpServerLocation: "/assets/images/native/premium/guild_boosting",
-  width: 420,
-  height: 112,
+  width: 16,
+  height: 16,
   scales: [2, 3],
-  hash: "6ec93cf66479cf125196683f1a810cdc",
-  name: "subscription_placeholder_pattern_light",
+  hash: "3b34529117c1d3db6d78cba92e0c94bb",
+  name: "member_list_badge_16px",
   type: "png",
 });

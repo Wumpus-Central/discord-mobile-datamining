@@ -1,10 +1,14 @@
 // _runtime/metro/16904__.js
-import _mod16888 from "16888__.js";
-import _mod16905 from "16905__.js";
+import prop_mod from "16905__.js";
 
-let closure_2 = _mod16888({}.hasOwnProperty);
+let prop = prop_mod;
+if (prop) {
+  const _Symbol = Symbol;
+  prop = !Symbol.sham;
+}
+if (prop) {
+  const _Symbol2 = Symbol;
+  prop = typeof Symbol.iterator === "symbol";
+}
 
-export default Object.hasOwn ||
-  function hasOwn(arg0, arg1) {
-    return closure_2(_mod16905(arg0), arg1);
-  };
+export default prop;

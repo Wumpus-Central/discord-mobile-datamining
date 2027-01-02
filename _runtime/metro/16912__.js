@@ -1,12 +1,19 @@
 // _runtime/metro/16912__.js
-import _mod16907 from "16907__.js";
-import _mod16913 from "16913__.js";
-
-export default (arg0) => {
-  if (_mod16907(arg0)) {
-    return arg0;
-  } else {
-    const tmp6 = new TypeError(_mod16913(arg0) + " is not a function");
-    throw tmp6;
+let all = typeof document === "object";
+if (typeof document === "object") {
+  const _document = document;
+  all = document.all;
+}
+if (undefined === all) {
+  if (undefined !== all) {
+    let fn = (fn) => {
+      let tmp = typeof fn === "function";
+      if (typeof fn !== "function") {
+        tmp = fn === all;
+      }
+      return tmp;
+    };
   }
-};
+  module.exports = fn;
+}
+fn = (fn) => typeof fn === "function";

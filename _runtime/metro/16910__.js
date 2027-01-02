@@ -1,4 +1,4 @@
 // _runtime/metro/16910__.js
-import _mod16888 from "16888__.js";
+import _mod16896 from "16896__.js";
 
-export default _mod16888({}.isPrototypeOf);
+export default (arg0) => Object(_mod16896(arg0));
