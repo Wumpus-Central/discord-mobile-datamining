@@ -1,6 +1,6 @@
-// === Module 12777: handleContentLinking ===
+// === Module 12788: handleContentLinking ===
 
-// Module 12777 (handleContentLinking)
+// Module 12788 (handleContentLinking)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 const require = fn;
@@ -15,7 +15,7 @@ let closure_7 = async function _handleContentLinking(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "Icon", done: null };
     }
   } else {
     try {
@@ -47,7 +47,7 @@ let closure_7 = async function _handleContentLinking(arg0) {
           closure_129_12 = undefined;
           c3 = 1;
           c4 = 1;
-          return { value: "formatToPlainString", done: true };
+          return { value: "Set", done: true };
         }
       } else {
         if (1 === tmp5) {
@@ -134,7 +134,7 @@ let closure_7 = async function _handleContentLinking(arg0) {
             }
           }
           c4 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
         if (safe) {
           const obj10 = { navigationReplace: closure_129_8, openChannel: true, skipMessageFetch, isAppStartupNavigation: closure_129_12 };

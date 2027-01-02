@@ -1,10 +1,10 @@
-// === Module 10767: SocialLayerStorefrontBadges ===
+// === Module 10768: SocialLayerStorefrontBadges ===
 
-// Module 10767 (SocialLayerStorefrontBadges)
+// Module 10768 (SocialLayerStorefrontBadges)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import Text_Text from "Text/Text" /* 5926 */;
-import ClydeIcon from "ClydeIcon" /* 10768 */;
+import ClydeIcon from "ClydeIcon" /* 10769 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

@@ -1,19 +1,19 @@
-// === Module 20134: AutocompleteScreen ===
+// === Module 20147: AutocompleteScreen ===
 
-// Module 20134 (AutocompleteScreen)
+// Module 20147 (AutocompleteScreen)
 import UserUtilsDefault from "UserUtils" /* 5599 */;
 import useChannelName from "useChannelName" /* 6023 */;
-import SearchPlatformUtilsDefault from "SearchPlatformUtils" /* 12614 */;
-import TrackingDefault from "Tracking" /* 12636 */;
-import SearchPlatformActionCreatorsDefault from "SearchPlatformActionCreators" /* 12645 */;
-import AutocompleteScreenUtils from "AutocompleteScreenUtils" /* 20136 */;
+import SearchPlatformUtilsDefault from "SearchPlatformUtils" /* 12625 */;
+import TrackingDefault from "Tracking" /* 12647 */;
+import SearchPlatformActionCreatorsDefault from "SearchPlatformActionCreators" /* 12656 */;
+import AutocompleteScreenUtils from "AutocompleteScreenUtils" /* 20149 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
 import UserStore from "UserStore" /* 1392 */;
-import SearchAutocompleteStore from "SearchAutocompleteStore" /* 20135 */;
-import SearchQueryStore from "SearchQueryStore" /* 12629 */;
+import SearchAutocompleteStore from "SearchAutocompleteStore" /* 20148 */;
+import SearchQueryStore from "SearchQueryStore" /* 12640 */;
 
 require = fn;
 const SearchConstants = fn(9307);

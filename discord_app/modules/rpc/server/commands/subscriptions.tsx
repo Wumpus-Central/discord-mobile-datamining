@@ -1,6 +1,6 @@
-// === Module 17070: subscriptions ===
+// === Module 17075: subscriptions ===
 
-// Module 17070 (subscriptions)
+// Module 17075 (subscriptions)
 import applyDefault from "apply" /* 12 */;
 import RPCErrorDefault from "RPCError" /* 7965 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
@@ -39,7 +39,7 @@ export default {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         } else {
           try {

@@ -1,6 +1,6 @@
-// === Module 11373: ConjureContextualComposerShowcase ===
+// === Module 11370: ConjureContextualComposerShowcase ===
 
-// Module 11373 (ConjureContextualComposerShowcase)
+// Module 11370 (ConjureContextualComposerShowcase)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import AvatarUtils from "AvatarUtils" /* 1419 */;
@@ -8,10 +8,10 @@ import _modDef4499 from "module_4499" /* 4499 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import FastImageDefault from "FastImage" /* 6122 */;
 import CheckmarkSmallIcon from "CheckmarkSmallIcon" /* 7802 */;
-import ConjurePlanBotPreviewDefault from "ConjurePlanBotPreview" /* 11374 */;
-import ConjurePlanAutomodExamplesDefault from "ConjurePlanAutomodExamples" /* 11385 */;
-import _modDef11391 from "module_11391" /* 11391 */;
-import _modDef11392 from "module_11392" /* 11392 */;
+import ConjurePlanBotPreviewDefault from "ConjurePlanBotPreview" /* 11371 */;
+import ConjurePlanAutomodExamplesDefault from "ConjurePlanAutomodExamples" /* 11382 */;
+import _modDef11388 from "module_11388" /* 11388 */;
+import _modDef11389 from "module_11389" /* 11389 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -205,7 +205,7 @@ function SurfaceMockup(surface) {
           return closure_6(BotPreviewMockup, {});
         } else if ("voice_channel" === surface) {
           const obj43 = { style: tmp.voiceScene, accessible: false, accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants", children: null };
-          const obj44 = { source: _modDef11391, style: StyleSheet.absoluteFill, resizeMode: "cover" };
+          const obj44 = { source: _modDef11388, style: StyleSheet.absoluteFill, resizeMode: "cover" };
           const items20 = [closure_6(FastImageDefault, obj44), , ];
           const obj45 = { style: tmp.voiceRoomHud, children: null };
           const obj46 = { style: tmp.voiceHudPill, children: null };
@@ -239,7 +239,7 @@ function SurfaceMockup(surface) {
           return closure_7(View, obj43);
         } else if ("overlay" === surface) {
           const obj49 = { style: tmp.overlayScene, accessible: false, accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants", children: null };
-          const obj50 = { source: _modDef11392, style: StyleSheet.absoluteFill, resizeMode: "cover" };
+          const obj50 = { source: _modDef11389, style: StyleSheet.absoluteFill, resizeMode: "cover" };
           const items22 = [closure_6(FastImageDefault, obj50), , ];
           const obj51 = { style: tmp.overlayScrim };
           items22[1] = closure_6(View, obj51);

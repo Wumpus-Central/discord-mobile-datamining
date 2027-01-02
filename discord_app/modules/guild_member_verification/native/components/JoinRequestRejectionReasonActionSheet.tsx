@@ -1,6 +1,6 @@
-// === Module 14273: JoinRequestRejectionReasonActionSheet ===
+// === Module 14280: JoinRequestRejectionReasonActionSheet ===
 
-// Module 14273 (JoinRequestRejectionReasonActionSheet)
+// Module 14280 (JoinRequestRejectionReasonActionSheet)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -43,7 +43,7 @@ class JoinRequestRejectionReasonActionSheet {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {

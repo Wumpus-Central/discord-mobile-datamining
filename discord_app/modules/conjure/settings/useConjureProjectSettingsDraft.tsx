@@ -372,7 +372,7 @@ export default function useConjureProjectSettingsDraft(arg0, arg1) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -510,7 +510,7 @@ export default function useConjureProjectSettingsDraft(arg0, arg1) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -622,7 +622,7 @@ export default function useConjureProjectSettingsDraft(arg0, arg1) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {

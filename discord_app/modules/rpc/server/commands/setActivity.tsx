@@ -1,11 +1,11 @@
-// === Module 17061: setActivity ===
+// === Module 17066: setActivity ===
 
-// Module 17061 (setActivity)
+// Module 17066 (setActivity)
 import _slicedToArray from "module_32" /* 32 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
-import ConjureBuilderPreviewStore from "ConjureBuilderPreviewStore" /* 12300 */;
+import ConjureBuilderPreviewStore from "ConjureBuilderPreviewStore" /* 12311 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
 
 const require = fn;
@@ -20,7 +20,7 @@ let closure_15 = ["1402418171662569542"];
 let items = [, , ];
 ({ IPC: arr[0], WEBSOCKET: arr[1], POST_MESSAGE: arr[2] } = TransportTypes);
 let obj = {};
-const CONTEXT_MENU_ICON_NAMES = fn(17020);
+const CONTEXT_MENU_ICON_NAMES = fn(17025);
 let obj3 = { scope: null, handler: null };
 let obj4 = {};
 let items1 = [fn(6043).OAuth2Scopes.RPC, fn(6043).OAuth2Scopes.RPC_ACTIVITIES_WRITE, RPC_LOCAL_SCOPE, RPC_EMBEDDED_APP_SCOPE];
@@ -41,7 +41,7 @@ obj3.handler = function handler(isSocketConnected) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       while (true) {
@@ -90,7 +90,7 @@ obj3.handler = function handler(isSocketConnected) {
             }
             let result = null;
             if (tmp41) {
-              let tmp300Result = tmp300(12303);
+              let tmp300Result = tmp300(12314);
               result = tmp300Result.validateEmbeddedAppFrameOnAnySurface(user);
             }
             if (closure_1_16.includes(user.transport)) {
@@ -115,7 +115,7 @@ obj3.handler = function handler(isSocketConnected) {
               if (result == null) {
                 result1 = null;
                 if (user.transport === PRIVATE.POST_MESSAGE) {
-                  let tmp300Result4 = tmp300(12303);
+                  let tmp300Result4 = tmp300(12314);
                   result1 = tmp300Result4.tryValidateEmbeddedAppFrame(user);
                 }
               }
@@ -183,7 +183,7 @@ obj3.handler = function handler(isSocketConnected) {
                 c19 = 3;
               } else {
                 let obj7 = {};
-                let tmp305 = result1(17056)(tmp69);
+                let tmp305 = result1(17061)(tmp69);
                 if (null != tmp305) {
                   obj7.channel_id = tmp305;
                 }
@@ -230,7 +230,7 @@ obj3.handler = function handler(isSocketConnected) {
                 if (obj10.party != null) {
                   delete tmp8[tmp6];
                 }
-                let tmp300Result5 = tmp300(12951);
+                let tmp300Result5 = tmp300(12962);
                 let isFrameAppResult = null != application;
                 if (isFrameAppResult) {
                   let tmp300Result6 = tmp300(11226);

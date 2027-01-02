@@ -1,6 +1,6 @@
-// === Module 19657: conjureProjectActions ===
+// === Module 19095: conjureProjectActions ===
 
-// Module 19657 (conjureProjectActions)
+// Module 19095 (conjureProjectActions)
 import util from "util" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 6117 */;
@@ -8,7 +8,7 @@ import CopyIcon from "CopyIcon" /* 6135 */;
 import ClipboardUtils from "ClipboardUtils" /* 7869 */;
 import ConjureActionCreators from "ConjureActionCreators" /* 7990 */;
 import conjureRemoveApp from "conjureRemoveApp" /* 11186 */;
-import openConjureRemoveAppAlertDefault from "openConjureRemoveAppAlert" /* 19658 */;
+import openConjureRemoveAppAlertDefault from "openConjureRemoveAppAlert" /* 19096 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 8006 */;
 
@@ -26,7 +26,7 @@ let closure_8 = async function _importIntoProject(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "Icon", done: null };
     }
   } else {
     try {

@@ -1,10 +1,10 @@
-// === Module 13975: GuildDirectoryRow ===
+// === Module 13982: GuildDirectoryRow ===
 
-// Module 13975 (GuildDirectoryRow)
+// Module 13982 (GuildDirectoryRow)
 import nativeDefault from "native" /* 575 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;
 import GuildIconDefault from "GuildIcon" /* 6874 */;
-import GuildDirectoryMoreMenuDefault from "GuildDirectoryMoreMenu" /* 13953 */;
+import GuildDirectoryMoreMenuDefault from "GuildDirectoryMoreMenu" /* 13960 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -43,7 +43,7 @@ export default noop.memo(function GuildDirectoryRow(entry) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -113,7 +113,7 @@ export default noop.memo(function GuildDirectoryRow(entry) {
                 closure_129_3(false);
               }
               c5 = 3;
-              return { value: "JSON", done: null };
+              return { value: "Icon", done: null };
             } else {
               let guildId;
               if (channel2 != null) {
@@ -130,7 +130,7 @@ export default noop.memo(function GuildDirectoryRow(entry) {
             closure_129_3(false);
           }
           c5 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } catch (tmp67) {
         if (tmp5 === c3) {

@@ -1,6 +1,6 @@
-// === Module 10634: useAvatarDecorationPreviewSizes ===
+// === Module 10635: useAvatarDecorationPreviewSizes ===
 
-// Module 10634 (useAvatarDecorationPreviewSizes)
+// Module 10635 (useAvatarDecorationPreviewSizes)
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1503 */;
 import AvatarDecorationSampleV2 from "AvatarDecorationSampleV2" /* 9029 */;
 import size from "module_2" /* 2 */;

@@ -1,6 +1,6 @@
-// === Module 15393: MediaViewer ===
+// === Module 15397: MediaViewer ===
 
-// Module 15393 (MediaViewer)
+// Module 15397 (MediaViewer)
 import _mod1662 from "module_1662" /* 1662 */;
 import _mod1715 from "module_1715" /* 1715 */;
 import useBackPressHandlerDefault from "useBackPressHandler" /* 5920 */;
@@ -10,12 +10,12 @@ import AnalyticsLocationDefault from "AnalyticsLocation" /* 7862 */;
 import useVideoControls from "useVideoControls" /* 9107 */;
 import MediaViewerDimensionsContext from "MediaViewerDimensionsContext" /* 9138 */;
 import DeviceOrientation from "DeviceOrientation" /* 9173 */;
-import StatusBarDefault from "StatusBar" /* 10137 */;
-import HomeIndicatorDefault from "HomeIndicator" /* 10139 */;
-import MediaViewerEntranceJankExperiment from "MediaViewerEntranceJankExperiment" /* 15378 */;
-import useMediaViewerClosePositionDefault from "useMediaViewerClosePosition" /* 15394 */;
-import useMediaViewerPanGesture from "useMediaViewerPanGesture" /* 15396 */;
-import MediaViewerPagerDefault from "MediaViewerPager" /* 15397 */;
+import StatusBarDefault from "StatusBar" /* 10138 */;
+import HomeIndicatorDefault from "HomeIndicator" /* 10140 */;
+import MediaViewerEntranceJankExperiment from "MediaViewerEntranceJankExperiment" /* 15382 */;
+import useMediaViewerClosePositionDefault from "useMediaViewerClosePosition" /* 15398 */;
+import useMediaViewerPanGesture from "useMediaViewerPanGesture" /* 15400 */;
+import MediaViewerPagerDefault from "MediaViewerPager" /* 15401 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

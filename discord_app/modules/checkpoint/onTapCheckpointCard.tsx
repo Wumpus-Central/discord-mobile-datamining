@@ -1,6 +1,6 @@
-// === Module 13316: onTapCheckpointCard ===
+// === Module 13327: onTapCheckpointCard ===
 
-// Module 13316 (onTapCheckpointCard)
+// Module 13327 (onTapCheckpointCard)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 
@@ -30,10 +30,10 @@ let closure_4 = async function _onTapCheckpointCard(arg0) {
     c4 = 3;
     return { value, done: true };
   }
-  await "JSON";
+  await "Icon";
   closure_1 = tmp2;
   ({ message: closure_129_0, authorId: closure_129_1 } = closure_0);
-  return "formatToPlainString";
+  return "Set";
 };
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/checkpoint/onTapCheckpointCard.tsx");

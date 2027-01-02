@@ -1,6 +1,6 @@
-// === Module 17869: QuestJoinServerBannerExperiment ===
+// === Module 17874: QuestJoinServerBannerExperiment ===
 
-// Module 17869 (QuestJoinServerBannerExperiment)
+// Module 17874 (QuestJoinServerBannerExperiment)
 import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 

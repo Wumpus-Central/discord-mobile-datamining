@@ -1,15 +1,15 @@
-// === Module 20752: AppIconPremiumManager ===
+// === Module 20765: AppIconPremiumManager ===
 
-// Module 20752 (AppIconPremiumManager)
+// Module 20765 (AppIconPremiumManager)
 import LoggerDefault from "Logger" /* 3 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import HexagonCampaignPersistedStore from "HexagonCampaignPersistedStore" /* 16979 */;
+import HexagonCampaignPersistedStore from "HexagonCampaignPersistedStore" /* 16984 */;
 import UserStore from "UserStore" /* 1392 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7786 */;
 
 let require = fn;
-const getIconById = fn(10299).getIconById;
+const getIconById = fn(10300).getIconById;
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const HexagonCampaignPerk = fn(5423).HexagonCampaignPerk;
 let closure_9 = new LoggerDefault("AppIconPremiumManager");
@@ -53,7 +53,7 @@ prototype["validateAndResetIfNeeded"] = function validateAndResetIfNeeded() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -120,7 +120,7 @@ prototype["validateAndResetIfNeeded"] = function validateAndResetIfNeeded() {
                   id = closure_132_2.id;
                 } else {
                   c7 = 3;
-                  return { value: "JSON", done: null };
+                  return { value: "Icon", done: null };
                 }
                 obj3 = _self(_undefined2[13]);
               }
@@ -166,7 +166,7 @@ prototype["validateAndResetIfNeeded"] = function validateAndResetIfNeeded() {
             obj11 = _self(_undefined2[11]);
           }
           c7 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } catch (tmp89) {
         c7 = tmp;

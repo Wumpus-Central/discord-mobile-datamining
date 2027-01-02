@@ -1,6 +1,6 @@
-// === Module 17322: useProfileFrameSections ===
+// === Module 17327: useProfileFrameSections ===
 
-// Module 17322 (useProfileFrameSections)
+// Module 17327 (useProfileFrameSections)
 import util from "util" /* 1114 */;
 import CollectiblesUtils from "CollectiblesUtils" /* 8535 */;
 import _slicedToArray from "module_32" /* 32 */;

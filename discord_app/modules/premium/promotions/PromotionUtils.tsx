@@ -1,16 +1,16 @@
-// === Module 9894: PromotionUtils ===
+// === Module 9895: PromotionUtils ===
 
-// Module 9894 (PromotionUtils)
+// Module 9895 (PromotionUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import FlagUtils from "FlagUtils" /* 1410 */;
 import dismissible_content from "dismissible_content" /* 5234 */;
 import DismissibleContentUtils from "DismissibleContentUtils" /* 5235 */;
-import constants from "constants" /* 9881 */;
+import constants from "constants" /* 9882 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
-import PromotionRecord from "PromotionRecord" /* 9832 */;
-import PromotionsStore from "PromotionsStore" /* 9831 */;
+import PromotionRecord from "PromotionRecord" /* 9833 */;
+import PromotionsStore from "PromotionsStore" /* 9832 */;
 
 require = fn;
 function claimedOutboundPromotionCodeFromServer(code) {
@@ -27,7 +27,7 @@ let closure_12 = async function _claimOutboundPromotion(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "Icon", done: null };
     }
   } else {
     try {
@@ -53,7 +53,7 @@ let closure_12 = async function _claimOutboundPromotion(arg0) {
           closure_131_6 = undefined;
           c5 = 1;
           c6 = 1;
-          return { value: "formatToPlainString", done: true };
+          return { value: "Set", done: true };
         }
       } else if (1 === tmp5) {
         if (arg0 === 1) {

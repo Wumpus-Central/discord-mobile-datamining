@@ -7,11 +7,11 @@ import CollectiblesItemType from "CollectiblesItemType" /* 2121 */;
 import LinearGradientDefault from "LinearGradient" /* 5953 */;
 import useCurrentUser from "useCurrentUser" /* 8925 */;
 import ProfileEffectUserPreviewDefault from "ProfileEffectUserPreview" /* 9071 */;
-import ProfileFrameUserPreviewDefault from "ProfileFrameUserPreview" /* 10667 */;
-import AvatarDecorationProductPreviewDefault from "AvatarDecorationProductPreview" /* 15435 */;
-import NameplateProductPreviewDefault from "NameplateProductPreview" /* 15436 */;
-import FractionalNitroPreview from "FractionalNitroPreview" /* 15437 */;
-import OrbBadgePreview from "OrbBadgePreview" /* 15440 */;
+import ProfileFrameUserPreviewDefault from "ProfileFrameUserPreview" /* 10668 */;
+import AvatarDecorationProductPreviewDefault from "AvatarDecorationProductPreview" /* 15439 */;
+import NameplateProductPreviewDefault from "NameplateProductPreview" /* 15440 */;
+import FractionalNitroPreview from "FractionalNitroPreview" /* 15441 */;
+import OrbBadgePreview from "OrbBadgePreview" /* 15444 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

@@ -1,6 +1,6 @@
-// === Module 19001: ChannelReorderActions ===
+// === Module 19006: ChannelReorderActions ===
 
-// Module 19001 (ChannelReorderActions)
+// Module 19006 (ChannelReorderActions)
 import util from "util" /* 1114 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
 import _modDef5109 from "module_5109" /* 5109 */;
@@ -73,6 +73,6 @@ export function openChannelReorderActionSheet(arg0) {
   ({ name, title, returnRef, onClose } = arg0);
   if (0 !== options.length) {
     const obj2 = { sheetKey: key, name, title, options, returnRef, onClose };
-    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(19002, dependencyMap.paths), key, obj2);
+    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(19007, dependencyMap.paths), key, obj2);
   }
 }

@@ -1,6 +1,6 @@
-// === Module 21118: IntegrationPermissionStore ===
+// === Module 21131: IntegrationPermissionStore ===
 
-// Module 21118 (IntegrationPermissionStore)
+// Module 21131 (IntegrationPermissionStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8484 */;

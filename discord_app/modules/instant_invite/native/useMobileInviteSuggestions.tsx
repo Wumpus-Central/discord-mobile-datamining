@@ -1,12 +1,12 @@
-// === Module 10939: useMobileInviteSuggestions ===
+// === Module 10940: useMobileInviteSuggestions ===
 
-// Module 10939 (useMobileInviteSuggestions)
+// Module 10940 (useMobileInviteSuggestions)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
 import GuildStore from "GuildStore" /* 5262 */;
-import InviteSuggestionsStore from "InviteSuggestionsStore" /* 10940 */;
+import InviteSuggestionsStore from "InviteSuggestionsStore" /* 10941 */;
 import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5596 */;
 
 const require = globalThis.__r;

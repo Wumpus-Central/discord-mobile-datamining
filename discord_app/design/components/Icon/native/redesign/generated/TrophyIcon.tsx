@@ -1,6 +1,6 @@
-// === Module 9648: TrophyIcon ===
+// === Module 9649: TrophyIcon ===
 
-// Module 9648 (TrophyIcon)
+// Module 9649 (TrophyIcon)
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage from "BaseIconImage" /* 6121 */;
 import _mod8841 from "module_8841" /* 8841 */;

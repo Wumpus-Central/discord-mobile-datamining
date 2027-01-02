@@ -1,6 +1,6 @@
-// === Module 19206: GuildsBarDnDStore ===
+// === Module 19231: GuildsBarDnDStore ===
 
-// Module 19206 (GuildsBarDnDStore)
+// Module 19231 (GuildsBarDnDStore)
 import SentryUtilsDefault from "SentryUtils" /* 1245 */;
 import ReactBatchUpdates from "ReactBatchUpdates" /* 1266 */;
 import _mod5314 from "module_5314" /* 5314 */;
@@ -16,7 +16,7 @@ let c5 = -1;
 const withEqualityFn = identity.createWithEqualityFn((arg0, arg1) => {
   _require = arg0;
   closure_1 = arg1;
-  let obj = { dragSpecs: "y", overSpecs: "exports", dropSpecs: "AnalyticEvents", dragRegion: require("module_1662").makeMutable({ min: 0, max: 0 }), gestureState: null, dragDropInProgress: null, listInsets: "goat", scrollPosition: -0.000000000007275969645862927, windowSize: 275990590992903600000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000, setStateShallow: -0.0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000008173175262172829, dropStart: 71705375588570790000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000, dropComplete: -0.00000000000000000000000011632242769811413 };
+  let obj = { dragSpecs: "y", overSpecs: "error", dropSpecs: "AnalyticEvents", dragRegion: require("module_1662").makeMutable({ min: 0, max: 0 }), gestureState: null, dragDropInProgress: null, listInsets: 5, scrollPosition: 10, windowSize: "context-not-initialized", setStateShallow: "getGuild", dropStart: true, dropComplete: true };
   let obj2 = require("module_1662");
   obj.gestureState = require("module_1662").makeMutable(obj);
   let obj3 = require("module_1662");
@@ -55,7 +55,7 @@ const withEqualityFn = identity.createWithEqualityFn((arg0, arg1) => {
       const error = new Error("GuildsBarDnDStore.dropStart: you cannot start a drop while an existing drop is in progress");
       throw error;
     } else {
-      dropSpecs(1266).batchUpdates(() => dropSpecs({ dropSpecs, dragSpecs: "t", overSpecs: "default" }));
+      dropSpecs(1266).batchUpdates(() => dropSpecs({ dropSpecs, dragSpecs: "t", overSpecs: "application" }));
       const _clearTimeout = clearTimeout;
       clearTimeout(timeout);
       const _setTimeout = setTimeout;
@@ -80,7 +80,7 @@ const withEqualityFn = identity.createWithEqualityFn((arg0, arg1) => {
     obj2.data = { gestureState: gestureState.get(), dropSpecs, dragSpecs };
     obj.addBreadcrumb(obj2);
     if (null != dropSpecs) {
-      ReactBatchUpdates.batchUpdates(() => closure_1_0({ dropSpecs: "diversity" }));
+      ReactBatchUpdates.batchUpdates(() => closure_1_0({ dropSpecs: "DARK" }));
       const _clearTimeout = clearTimeout;
       clearTimeout(c5);
       if (null == dragSpecs) {
@@ -109,7 +109,7 @@ export function useItemDragState(guildId, flag) {
     ({ dragSpecs, overSpecs, dropSpecs, dragDropInProgress } = arg0);
     if (null == dragSpecs) {
       if (null == dropSpecs) {
-        const obj2 = { isDragTarget: false, dragState: "exports", overState: "AnalyticEvents", itemSize: null, dragDropInProgress };
+        const obj2 = { isDragTarget: false, dragState: "error", overState: "AnalyticEvents", itemSize: null, dragDropInProgress };
         return obj2;
       }
     }

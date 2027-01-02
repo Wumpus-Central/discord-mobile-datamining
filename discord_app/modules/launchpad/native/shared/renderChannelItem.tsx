@@ -1,16 +1,16 @@
-// === Module 20048: renderChannelItem ===
+// === Module 20061: renderChannelItem ===
 
-// Module 20048 (renderChannelItem)
+// Module 20061 (renderChannelItem)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import useChannelName from "useChannelName" /* 6023 */;
 import GuildIconDefault from "GuildIcon" /* 6874 */;
 import NotificationCenterUtils from "NotificationCenterUtils" /* 9293 */;
-import getChannelA11yLabelDefault from "getChannelA11yLabel" /* 9459 */;
-import GroupDMAvatarDefault from "GroupDMAvatar" /* 10257 */;
-import getLayoutStylesDefault from "getLayoutStyles" /* 20049 */;
-import renderChannelWrapperDefault from "renderChannelWrapper" /* 20050 */;
-import renderChannelContentDefault from "renderChannelContent" /* 20052 */;
+import getChannelA11yLabelDefault from "getChannelA11yLabel" /* 9460 */;
+import GroupDMAvatarDefault from "GroupDMAvatar" /* 10258 */;
+import getLayoutStylesDefault from "getLayoutStyles" /* 20062 */;
+import renderChannelWrapperDefault from "renderChannelWrapper" /* 20063 */;
+import renderChannelContentDefault from "renderChannelContent" /* 20065 */;
 import noop from "module_19" /* 19 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
@@ -26,7 +26,7 @@ function LaunchpadChannelIcon(channel) {
   const obj3 = { style: tmp.guildBadgeIcon, children: null };
   const stateFromStores = channel(504).useStateFromStores(items, () => GuildStore.getGuild(channel.guild_id));
   obj3.children = closure_8(GuildIconDefault, { guild: stateFromStores, size: tmp2.icon.guildBadgeIconSize });
-  const items1 = [closure_8(View, obj3), closure_8(channel(13858).ChannelIcon, { channel, size: "sm", wrapperSize: 32 })];
+  const items1 = [closure_8(View, obj3), closure_8(channel(13865).ChannelIcon, { channel, size: "sm", wrapperSize: 32 })];
   obj2.children = items1;
   return closure_10(closure_9, obj2);
 }

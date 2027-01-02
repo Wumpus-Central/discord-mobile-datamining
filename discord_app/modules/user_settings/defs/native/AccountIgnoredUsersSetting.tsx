@@ -1,12 +1,12 @@
-// === Module 17473: AccountIgnoredUsersSetting ===
+// === Module 17478: AccountIgnoredUsersSetting ===
 
-// Module 17473 (AccountIgnoredUsersSetting)
+// Module 17478 (AccountIgnoredUsersSetting)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1114 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
 
 require = fn;
-const SettingBuilders = fn(12539);
+const SettingBuilders = fn(12550);
 const route = SettingBuilders.createRoute({
   IconComponent: fn(7150).EyeSlashIcon,
   useTitle() {

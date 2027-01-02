@@ -1,6 +1,6 @@
-// === Module 19227: HomeDrawerShared ===
+// === Module 19252: HomeDrawerShared ===
 
-// Module 19227 (HomeDrawerShared)
+// Module 19252 (HomeDrawerShared)
 import noop from "module_19" /* 19 */;
 
 const View = fn(17).View;

@@ -1,11 +1,11 @@
-// === Module 15317: GuildRoleSubscriptionsChannelHeader ===
+// === Module 15321: GuildRoleSubscriptionsChannelHeader ===
 
-// Module 15317 (GuildRoleSubscriptionsChannelHeader)
+// Module 15321 (GuildRoleSubscriptionsChannelHeader)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
 import Text_Text from "Text/Text" /* 5926 */;
-import _modDef14460 from "module_14460" /* 14460 */;
+import _modDef14464 from "module_14464" /* 14464 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -21,7 +21,7 @@ const result = size.fileFinishedImporting("modules/guild_role_subscriptions/nati
 
 export default noop.memo(function GuildRoleSubscriptionsChannelHeader() {
   const obj = { style: closure_6().header, children: null };
-  items = [React4(native.Icon, { source: _modDef14460, size: native.Icon.Sizes.MEDIUM, disableColor: true }), ];
+  items = [React4(native.Icon, { source: _modDef14464, size: native.Icon.Sizes.MEDIUM, disableColor: true }), ];
   const obj3 = { variant: "heading-lg/semibold", color: "interactive-text-active", children: null };
   const intl = util.intl;
   obj3.children = intl.string(util.t["KzCF/6"]);

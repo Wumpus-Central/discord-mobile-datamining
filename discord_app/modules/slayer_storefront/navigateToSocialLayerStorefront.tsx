@@ -1,9 +1,9 @@
-// === Module 10626: navigateToSocialLayerStorefront ===
+// === Module 10627: navigateToSocialLayerStorefront ===
 
-// Module 10626 (navigateToSocialLayerStorefront)
+// Module 10627 (navigateToSocialLayerStorefront)
 import router_utils from "router_utils" /* 1100 */;
 import SlayerStorefrontUtils from "SlayerStorefrontUtils" /* 7922 */;
-import SocialLayerStorefrontActionCreators from "SocialLayerStorefrontActionCreators" /* 10627 */;
+import SocialLayerStorefrontActionCreators from "SocialLayerStorefrontActionCreators" /* 10628 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import SocialLayerStorefrontStore from "SocialLayerStorefrontStore" /* 7924 */;
@@ -30,7 +30,7 @@ let closure_9 = async function _navigateToSocialLayerStorefrontWithGuildPreview(
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "Icon", done: null };
     }
   } else {
     try {
@@ -56,7 +56,7 @@ let closure_9 = async function _navigateToSocialLayerStorefrontWithGuildPreview(
           let guild3;
           c3 = 1;
           c4 = 1;
-          return { value: "formatToPlainString", done: true };
+          return { value: "Set", done: true };
         }
       } else {
         if (1 === tmp5) {
@@ -109,7 +109,7 @@ let closure_9 = async function _navigateToSocialLayerStorefrontWithGuildPreview(
               }
             } else {
               c4 = 3;
-              return { value: "JSON", done: null };
+              return { value: "Icon", done: null };
             }
           }
         } else if (2 === tmp5) {

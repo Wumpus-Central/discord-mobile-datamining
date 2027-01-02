@@ -1,6 +1,6 @@
-// === Module 21505: openSafetyFlow ===
+// === Module 21518: openSafetyFlow ===
 
-// Module 21505 (openSafetyFlow)
+// Module 21518 (openSafetyFlow)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import UserRequiredActionStore from "UserRequiredActionStore" /* 5244 */;
 
@@ -16,7 +16,7 @@ let closure_6 = async function _openSafetyFlow() {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "Icon", done: null };
     }
   } else {
     try {
@@ -43,7 +43,7 @@ let closure_6 = async function _openSafetyFlow() {
           closure_130_3 = undefined;
           c6 = 1;
           c7 = 1;
-          return { value: "formatToPlainString", done: true };
+          return { value: "Set", done: true };
         }
       } else {
         if (1 === tmp7) {
@@ -99,7 +99,7 @@ let closure_6 = async function _openSafetyFlow() {
             } else {
               c5 = 0;
               c7 = 3;
-              return { value: "JSON", done: null };
+              return { value: "Icon", done: null };
             }
           } else if (arg0 === 1) {
             c7 = 3;
@@ -133,7 +133,7 @@ let closure_6 = async function _openSafetyFlow() {
           }
           c5 = 0;
           c7 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
         c7 = 3;
       }

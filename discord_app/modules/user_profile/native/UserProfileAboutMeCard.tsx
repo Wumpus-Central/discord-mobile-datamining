@@ -1,6 +1,6 @@
-// === Module 15430: UserProfileAboutMeCard ===
+// === Module 15434: UserProfileAboutMeCard ===
 
-// Module 15430 (UserProfileAboutMeCard)
+// Module 15434 (UserProfileAboutMeCard)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
@@ -13,9 +13,9 @@ import GuildIconDefault from "GuildIcon" /* 6874 */;
 import UserProfileCardDefault from "UserProfileCard" /* 7887 */;
 import MaskedLinkUtils from "MaskedLinkUtils" /* 8155 */;
 import UserProfileAnalyticsContext from "UserProfileAnalyticsContext" /* 9094 */;
-import BioTextDefault from "BioText" /* 15431 */;
-import useFriendsSinceDate from "useFriendsSinceDate" /* 15432 */;
-import UserProfileAboutMeCardCommandDefault from "UserProfileAboutMeCardCommand" /* 15434 */;
+import BioTextDefault from "BioText" /* 15435 */;
+import useFriendsSinceDate from "useFriendsSinceDate" /* 15436 */;
+import UserProfileAboutMeCardCommandDefault from "UserProfileAboutMeCardCommand" /* 15438 */;
 import noop from "module_19" /* 19 */;
 import LocaleStore from "LocaleStore" /* 2199 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
@@ -141,7 +141,7 @@ function MemberJoinDates(userId) {
   const obj8 = { style: null, children: null };
   const items4 = [tmp.memberJoinDates, { columnGap }];
   obj8.style = items4;
-  const obj9 = { themeType, icon: closure_11(userId(10768).ClydeIcon, { size: "xs" }), accessibilityLabel: null, children: null };
+  const obj9 = { themeType, icon: closure_11(userId(10769).ClydeIcon, { size: "xs" }), accessibilityLabel: null, children: null };
   const intl2 = tmp4(1114).intl;
   obj9.accessibilityLabel = intl2.formatToPlainString(userId(1114).t["9t7w53"], { date: createdAtDate });
   obj9.children = createdAtDate;

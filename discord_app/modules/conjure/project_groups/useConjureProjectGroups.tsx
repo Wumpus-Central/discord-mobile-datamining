@@ -1,6 +1,6 @@
-// === Module 11551: useConjureProjectGroups ===
+// === Module 11562: useConjureProjectGroups ===
 
-// Module 11551 (useConjureProjectGroups)
+// Module 11562 (useConjureProjectGroups)
 import noop from "module_19" /* 19 */;
 import SortedGuildStore from "SortedGuildStore" /* 6263 */;
 import UserStore from "UserStore" /* 1392 */;
@@ -29,12 +29,12 @@ export default function useConjureProjectGroups(arg0) {
     const obj4 = { project: id, turnStartedAt: null, finishedAt: null };
     let conjureTurnStartedAtResult = null;
     if (null != findOpenTurnResult) {
-      conjureTurnStartedAtResult = closure_1_0(11553).conjureTurnStartedAt(findOpenTurnResult);
-      const tmpResult = closure_1_0(11553);
+      conjureTurnStartedAtResult = closure_1_0(11564).conjureTurnStartedAt(findOpenTurnResult);
+      const tmpResult = closure_1_0(11564);
     }
     obj4.turnStartedAt = conjureTurnStartedAtResult;
     obj4.finishedAt = messages.getFinishedAt(id.id);
-    return closure_1_0(11552).conjureProjectActivityAt(obj4);
+    return closure_1_0(11563).conjureProjectActivityAt(obj4);
   }), items1);
   let obj2 = require("initialize");
   const items2 = [stateFromStoresArray1];
@@ -83,11 +83,11 @@ export function useConjureProjectActivityTimes(conjureProjectsByActivity) {
     const obj4 = { project: id, turnStartedAt: null, finishedAt: null };
     let conjureTurnStartedAtResult = null;
     if (null != findOpenTurnResult) {
-      conjureTurnStartedAtResult = closure_1_0(11553).conjureTurnStartedAt(findOpenTurnResult);
-      const tmpResult = closure_1_0(11553);
+      conjureTurnStartedAtResult = closure_1_0(11564).conjureTurnStartedAt(findOpenTurnResult);
+      const tmpResult = closure_1_0(11564);
     }
     obj4.turnStartedAt = conjureTurnStartedAtResult;
     obj4.finishedAt = messages.getFinishedAt(id.id);
-    return closure_1_0(11552).conjureProjectActivityAt(obj4);
+    return closure_1_0(11563).conjureProjectActivityAt(obj4);
   }), items1);
 }

@@ -1,6 +1,6 @@
-// === Module 17818: ? ===
+// === Module 17823: ? ===
 
-// Module 17818
+// Module 17823
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/ChestLogoSpotIllustration-1x.png.js");

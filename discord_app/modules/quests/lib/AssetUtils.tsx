@@ -1,17 +1,17 @@
-// === Module 10048: AssetUtils ===
+// === Module 10049: AssetUtils ===
 
-// Module 10048 (AssetUtils)
+// Module 10049 (AssetUtils)
 import URLUtilsDefault from "URLUtils" /* 1384 */;
 import getDevicePixelRatioDefault from "getDevicePixelRatio" /* 2031 */;
 import FirstPartyQuestTaskTypes2 from "FirstPartyQuestTaskTypes" /* 6280 */;
-import QuestRewardTypes from "QuestRewardTypes" /* 9904 */;
-import _modDef10049 from "module_10049" /* 10049 */;
+import QuestRewardTypes from "QuestRewardTypes" /* 9905 */;
 import _modDef10050 from "module_10050" /* 10050 */;
 import _modDef10051 from "module_10051" /* 10051 */;
 import _modDef10052 from "module_10052" /* 10052 */;
-import QuestRewardUtils from "QuestRewardUtils" /* 10053 */;
-import _modDef10060 from "module_10060" /* 10060 */;
+import _modDef10053 from "module_10053" /* 10053 */;
+import QuestRewardUtils from "QuestRewardUtils" /* 10054 */;
 import _modDef10061 from "module_10061" /* 10061 */;
+import _modDef10062 from "module_10062" /* 10062 */;
 import QuestConstants from "QuestConstants" /* 6272 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
@@ -193,7 +193,7 @@ let obj2 = { VIDEO: "video", VIDEO_LOW_RES: "videoLowRes", VIDEO_HLS: "videoHls"
 let obj3 = { VIDEO: "url", THUMBNAIL: "thumbnail", CAPTION: "caption", TRANSCRIPT: "transcript" };
 let obj4 = { TIER_1: 1, [1]: "TIER_1", TIER_2: 2, [2]: "TIER_2", TIER_3: 3, [3]: "TIER_3", TIER_4: 4, [4]: "TIER_4" };
 let closure_11 = { [QuestAssetType.VIDEO_PLAYER_VIDEO]: { variant: obj2.VIDEO, property: obj3.VIDEO }, [QuestAssetType.VIDEO_PLAYER_VIDEO_LOW_RES]: { variant: obj2.VIDEO_LOW_RES, property: obj3.VIDEO }, [QuestAssetType.VIDEO_PLAYER_VIDEO_HLS]: { variant: obj2.VIDEO_HLS, property: obj3.VIDEO }, [QuestAssetType.VIDEO_PLAYER_THUMBNAIL]: { variant: obj2.VIDEO, property: obj3.THUMBNAIL }, [QuestAssetType.VIDEO_PLAYER_CAPTION]: { variant: obj2.VIDEO, property: obj3.CAPTION }, [QuestAssetType.VIDEO_PLAYER_TRANSCRIPT]: { variant: obj2.VIDEO, property: obj3.TRANSCRIPT } };
-const obj11 = { [TIER_1]: _modDef10049, [TIER_2]: _modDef10050, [TIER_3]: _modDef10051, [TIER_4]: _modDef10052 };
+const obj11 = { [TIER_1]: _modDef10050, [TIER_2]: _modDef10051, [TIER_3]: _modDef10052, [TIER_4]: _modDef10053 };
 ({ TIER_1, TIER_2, TIER_3, TIER_4 } = obj4);
 let result = size.fileFinishedImporting("modules/quests/lib/AssetUtils.tsx");
 
@@ -248,10 +248,10 @@ export function getQuestAsset(quest, GAME_TILE, DARK, arg3, arg4) {
         const obj3 = { url: tmp29, mimetype: "video/webm", isAnimated: true };
         let obj5 = obj3;
       } else if (arg3) {
-        const obj4 = { url: _modDef10060, mimetype: "video/mp4", isAnimated: true };
+        const obj4 = { url: _modDef10061, mimetype: "video/mp4", isAnimated: true };
         obj5 = obj4;
       } else {
-        obj5 = { url: _modDef10061, mimetype: "video/webm", isAnimated: true };
+        obj5 = { url: _modDef10062, mimetype: "video/webm", isAnimated: true };
       }
       return obj5;
     } else {

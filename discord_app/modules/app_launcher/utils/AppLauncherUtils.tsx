@@ -14,7 +14,7 @@ import getPlatformDefault from "getPlatform" /* 11230 */;
 import ApplicationInstallUtils from "ApplicationInstallUtils" /* 11244 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ApplicationCommandIndexStore from "ApplicationCommandIndexStore" /* 10168 */;
+import ApplicationCommandIndexStore from "ApplicationCommandIndexStore" /* 10169 */;
 import ApplicationRecord from "ApplicationRecord" /* 2151 */;
 import AppLauncherStore from "AppLauncherStore" /* 11228 */;
 
@@ -169,7 +169,7 @@ export function executeAppLauncherCommand(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -237,7 +237,7 @@ export function executeAppLauncherCommand(arg0) {
           }
           maxSizeCallback = 0;
           commandOrigin = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } catch (tmp39) {
         commandTargetId = tmp39;

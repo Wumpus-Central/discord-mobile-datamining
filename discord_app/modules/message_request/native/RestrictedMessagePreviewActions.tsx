@@ -1,14 +1,14 @@
-// === Module 20323: RestrictedMessagePreviewActions ===
+// === Module 20336: RestrictedMessagePreviewActions ===
 
-// Module 20323 (RestrictedMessagePreviewActions)
+// Module 20336 (RestrictedMessagePreviewActions)
 import nativeDefault from "native" /* 575 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
 import UserUtilsDefault from "UserUtils" /* 5599 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
 import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 8195 */;
 import ReportModals from "ReportModals" /* 8493 */;
-import PeopleUtilsDefault from "PeopleUtils" /* 10825 */;
-import UserProfileAlertUtils from "UserProfileAlertUtils" /* 14257 */;
+import PeopleUtilsDefault from "PeopleUtils" /* 10826 */;
+import UserProfileAlertUtils from "UserProfileAlertUtils" /* 14264 */;
 import noop from "module_19" /* 19 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
 
@@ -16,7 +16,7 @@ require = fn;
 const View = fn(17).View;
 const Constants = fn(1071);
 ({ AnalyticsPages: closure_6, RelationshipTypes: metroImportDefault } = Constants);
-let closure_8 = fn(12420).BLOCK_CONFIRMATION_ACTION_SHEET_KEY;
+let closure_8 = fn(12431).BLOCK_CONFIRMATION_ACTION_SHEET_KEY;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
 const createStyles = fn(5398);
@@ -65,7 +65,7 @@ export default function RestrictedMessagePreviewActions(channel) {
   }, items5);
   const items7 = [user.id];
   const callback4 = noop.useCallback(() => {
-    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(12421, dependencyMap.paths), closure_8, { userId: user.id, channelId: channel.id });
+    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(12432, dependencyMap.paths), closure_8, { userId: user.id, channelId: channel.id });
   }, items6);
   const items8 = [message, channel.id];
   const callback5 = noop.useCallback(() => {
@@ -136,7 +136,7 @@ export default function RestrictedMessagePreviewActions(channel) {
     tmp18 = null;
     formatResult = null;
   } else if (constants2.PENDING_OUTGOING === stateFromStores) {
-    const obj11 = { size: "sm", variant: "active", text: null, disabled: true, onPress: "isArray" };
+    const obj11 = { size: "sm", variant: "active", text: null, disabled: true, onPress: "y" };
     const intl3 = tmp2(tmp3[20]).intl;
     obj11.text = intl3.string(tmp2(tmp3[20]).t.xMH6vD);
     tmp19 = closure_9(tmp2(tmp3[19]).Button, obj11);

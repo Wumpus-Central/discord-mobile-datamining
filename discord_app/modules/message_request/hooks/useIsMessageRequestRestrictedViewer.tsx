@@ -1,6 +1,6 @@
-// === Module 14075: useIsMessageRequestRestrictedViewer ===
+// === Module 14082: useIsMessageRequestRestrictedViewer ===
 
-// Module 14075 (useIsMessageRequestRestrictedViewer)
+// Module 14082 (useIsMessageRequestRestrictedViewer)
 import AgeVerificationUtils from "AgeVerificationUtils" /* 6053 */;
 import SettingsDefaultFeature from "SettingsDefaultFeature" /* 8511 */;
 import size from "module_2" /* 2 */;

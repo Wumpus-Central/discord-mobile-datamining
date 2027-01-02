@@ -1,6 +1,6 @@
-// === Module 11720: MentionGuardUtils ===
+// === Module 11731: MentionGuardUtils ===
 
-// Module 11720 (MentionGuardUtils)
+// Module 11731 (MentionGuardUtils)
 import _modDef38 from "module_38" /* 38 */;
 import MessageParserDefault from "MessageParser" /* 8829 */;
 import _slicedToArray from "module_32" /* 32 */;

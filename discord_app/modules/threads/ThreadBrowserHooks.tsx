@@ -1,10 +1,10 @@
-// === Module 14443: ThreadBrowserHooks ===
+// === Module 14447: ThreadBrowserHooks ===
 
-// Module 14443 (ThreadBrowserHooks)
+// Module 14447 (ThreadBrowserHooks)
 import applyDefault from "apply" /* 12 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
 import ThreadActionCreatorsDefault from "ThreadActionCreators" /* 8447 */;
-import ForumActionCreatorsDefault from "ForumActionCreators" /* 9320 */;
+import ForumActionCreatorsDefault from "ForumActionCreators" /* 9321 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
@@ -17,7 +17,7 @@ import JoinedThreadsStore from "JoinedThreadsStore" /* 5332 */;
 const require = globalThis.__r;
 
 require = fn;
-let closure_5 = fn(14444).useShouldShowResolvedFlagsForChannel;
+let closure_5 = fn(14448).useShouldShowResolvedFlagsForChannel;
 const Permissions = fn(1082).Permissions;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/threads/ThreadBrowserHooks.tsx");

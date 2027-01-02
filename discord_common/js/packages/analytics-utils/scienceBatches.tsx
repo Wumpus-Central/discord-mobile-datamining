@@ -63,7 +63,7 @@ let closure_3 = async function _submitScienceEventGroups(arg0, arg1, arg2) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       while (true) {
@@ -119,7 +119,7 @@ let closure_3 = async function _submitScienceEventGroups(arg0, arg1, arg2) {
         }
         if (closure_3 === undefined) {
           c9 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         } else {
           c8 = 1;
           closure_133_2 = tmp15;

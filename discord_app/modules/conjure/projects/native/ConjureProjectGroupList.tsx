@@ -1,6 +1,6 @@
-// === Module 15221: ConjureProjectGroupList ===
+// === Module 15225: ConjureProjectGroupList ===
 
-// Module 15221 (ConjureProjectGroupList)
+// Module 15225 (ConjureProjectGroupList)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import KeyboardManagerUtils from "KeyboardManagerUtils" /* 2027 */;
@@ -8,17 +8,17 @@ import _modDef4499 from "module_4499" /* 4499 */;
 import conjureServerProject from "conjureServerProject" /* 5554 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
 import Text_Text from "Text/Text" /* 5926 */;
+import ClockIcon from "ClockIcon" /* 6144 */;
 import ActivityIndicator_ActivityIndicator from "ActivityIndicator/ActivityIndicator" /* 6868 */;
 import GuildIcon from "GuildIcon" /* 6874 */;
 import ChevronSmallRightIcon from "ChevronSmallRightIcon" /* 7889 */;
-import native from "native" /* 9365 */;
-import openConjureHomeScreenDefault from "openConjureHomeScreen" /* 11047 */;
-import MagicWandIcon from "MagicWandIcon" /* 11172 */;
+import native from "native" /* 9366 */;
+import openConjureHomeScreenDefault from "openConjureHomeScreen" /* 11048 */;
 import openConjureProject from "openConjureProject" /* 11291 */;
-import ChevronSmallDownIcon2 from "ChevronSmallDownIcon" /* 11376 */;
-import ConjureProjectGroupsTypes from "ConjureProjectGroupsTypes" /* 15225 */;
-import useConjureProjectGroupState from "useConjureProjectGroupState" /* 15226 */;
-import useConjureActiveProjectGroupsDefault from "useConjureActiveProjectGroups" /* 15229 */;
+import ChevronSmallDownIcon2 from "ChevronSmallDownIcon" /* 11373 */;
+import ConjureProjectGroupsTypes from "ConjureProjectGroupsTypes" /* 15229 */;
+import useConjureProjectGroupState from "useConjureProjectGroupState" /* 15230 */;
+import useConjureActiveProjectGroupsDefault from "useConjureActiveProjectGroups" /* 15233 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import GuildStore from "GuildStore" /* 5262 */;
@@ -106,7 +106,7 @@ function ActiveProjectsGroup(projects) {
   const obj2 = { style: tmp.groupHeader, children: null };
   const obj3 = { style: tmp.groupTitle, accessibilityRole: "header", children: null };
   const stringResult = intl.string(_modDef4499.iKycVJ);
-  items = [closure_1_11(MagicWandIcon.MagicWandIcon, { size: "xs", color: nativeDefault.colors.ICON_MUTED }), closure_1_11(Text_Text.Text, { variant: "body-sm/medium", color: "text-subtle", lineClamp: 1, style: tmp.groupName, children: stringResult })];
+  items = [closure_1_11(ClockIcon.ClockIcon, { size: "xs", color: nativeDefault.colors.ICON_MUTED }), closure_1_11(Text_Text.Text, { variant: "body-sm/medium", color: "text-subtle", lineClamp: 1, style: tmp.groupName, children: stringResult })];
   obj3.children = items;
   obj2.children = application_id(timestampProducer, obj3);
   const items1 = [closure_1_11(timestampProducer, obj2), closure_1_11(ProjectRows, { projects: projects.projects, showScope: true })];
@@ -296,9 +296,9 @@ let closure_18 = noop.memo(function ProjectRow(project) {
     flag = false;
   }
   let tmp = closure_15();
-  const conjureHomeProjectState = project(15208).useConjureHomeProjectState(project.id);
-  let stringResult3 = guild_id(15222)(project.id);
-  let obj = project(15208);
+  const conjureHomeProjectState = project(15212).useConjureHomeProjectState(project.id);
+  let stringResult3 = guild_id(15226)(project.id);
+  let obj = project(15212);
   items = [ConjurePublishStatusStore];
   const items1 = [project.id];
   const stateFromStores = project(504).useStateFromStores(items, () => {
@@ -333,11 +333,11 @@ let closure_18 = noop.memo(function ProjectRow(project) {
   if (null != owner_user_id) {
     messageAuthorUser = tmp2Result.useMessageAuthorUser(owner_user_id);
   }
-  tmp2Result = project(11028);
+  tmp2Result = project(11029);
   const name = project(5599).useName(messageAuthorUser);
   const tmp2Result7 = project(5599);
-  let result = project(15208).conjureHomeProjectShowsDraft(conjureHomeProjectState, stateFromStores);
-  const tmp2Result8 = project(15208);
+  let result = project(15212).conjureHomeProjectShowsDraft(conjureHomeProjectState, stateFromStores);
+  const tmp2Result8 = project(15212);
   let conjureProjectShareTargetDetails = null;
   if (flag) {
     conjureProjectShareTargetDetails = tmp2Result9.useConjureProjectShareTargetDetails(project);
@@ -350,14 +350,14 @@ let closure_18 = noop.memo(function ProjectRow(project) {
   if ("deleting" !== conjureHomeProjectState) {
     tmp16 = "unread" === conjureHomeProjectState;
   }
-  tmp2Result9 = project(15224);
-  let result1 = project(15208).conjureProjectActivityTimeLabel(project, "abbreviated");
+  tmp2Result9 = project(15228);
+  let result1 = project(15212).conjureProjectActivityTimeLabel(project, "abbreviated");
   let stringResult = null;
   if (result) {
     const intl = tmp2(1114).intl;
     stringResult = intl.string(tmp5(4499).CSAaT0);
   }
-  const tmp2Result10 = project(15208);
+  const tmp2Result10 = project(15212);
   if (tmp2Result11.isConjureProjectWithoutServer(project)) {
     const intl3 = tmp2(1114).intl;
     let stringResult1 = intl3.string(tmp5(4499).poYQxw);
@@ -549,7 +549,7 @@ let closure_18 = noop.memo(function ProjectRow(project) {
     }
     items11[2] = tmp51Result3;
     obj18.children = items11;
-    const items13 = [closure_12(tmp2(9365).AnimatedPressableHighlight, obj18), ];
+    const items13 = [closure_12(tmp2(9366).AnimatedPressableHighlight, obj18), ];
     let tmp51Result4 = null;
     if (tmp16) {
       const obj26 = { style: tmp.unreadPill, pointerEvents: "none", accessibilityElementsHidden: true, importantForAccessibility: "no" };
@@ -561,7 +561,7 @@ let closure_18 = noop.memo(function ProjectRow(project) {
     return closure_12(closure_6, obj27);
   }
   tmp28Result6 = closure_11(SubLabelText, { children: stringResult2 });
-  tmp2Result11 = project(15224);
+  tmp2Result11 = project(15228);
 });
 size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/projects/native/ConjureProjectGroupList.tsx");
@@ -627,7 +627,7 @@ export default function ConjureProjectGroupList(query) {
   const items2 = [tmp16, , , ];
   let tmp19 = null;
   if (personal.length > 0) {
-    const obj11 = { groupKey: tmp5(15225).CONJURE_PERSONAL_GROUP_KEY, title: null, icon: null, projects: null, forceExpanded: null };
+    const obj11 = { groupKey: tmp5(15229).CONJURE_PERSONAL_GROUP_KEY, title: null, icon: null, projects: null, forceExpanded: null };
     const intl5 = tmp5(1114).intl;
     obj11.title = intl5.string(_modDef4499.w9wAEy);
     const obj12 = { size: "xs", color: nativeDefault.colors.ICON_MUTED };
@@ -639,7 +639,7 @@ export default function ConjureProjectGroupList(query) {
   items2[1] = tmp19;
   let tmp22 = null;
   if (collaborating.length > 0) {
-    const obj13 = { groupKey: tmp5(15225).CONJURE_COLLABORATING_GROUP_KEY, title: null, icon: null, projects: null, forceExpanded: null };
+    const obj13 = { groupKey: tmp5(15229).CONJURE_COLLABORATING_GROUP_KEY, title: null, icon: null, projects: null, forceExpanded: null };
     const intl6 = tmp5(1114).intl;
     obj13.title = intl6.string(_modDef4499.dOfCq0);
     const obj14 = { size: "xs", color: nativeDefault.colors.ICON_MUTED };

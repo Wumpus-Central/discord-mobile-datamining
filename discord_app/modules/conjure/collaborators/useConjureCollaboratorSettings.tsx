@@ -1,6 +1,6 @@
-// === Module 19694: useConjureCollaboratorSettings ===
+// === Module 19704: useConjureCollaboratorSettings ===
 
-// Module 19694 (useConjureCollaboratorSettings)
+// Module 19704 (useConjureCollaboratorSettings)
 import ConjureProjectTypes from "ConjureProjectTypes" /* 5553 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
@@ -35,7 +35,7 @@ let closure_10 = async function _saveRoleChange(arg0) {
       const obj4 = { value, done: true };
       return obj4;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "Icon", done: null };
     }
   } else {
     try {
@@ -61,7 +61,7 @@ let closure_10 = async function _saveRoleChange(arg0) {
           closure_134_6 = undefined;
           c8 = 1;
           c9 = 1;
-          return { value: "formatToPlainString", done: true };
+          return { value: "Set", done: true };
         }
       } else {
         if (1 === tmp5) {
@@ -239,7 +239,7 @@ export default function useConjureCollaboratorSettings(arg0, guildId) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -284,7 +284,7 @@ export default function useConjureCollaboratorSettings(arg0, guildId) {
             set.delete(closure_0);
             callback(false);
             c4 = 3;
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         } catch (tmp35) {
           closure_2 = tmp35;
@@ -341,7 +341,7 @@ export default function useConjureCollaboratorSettings(arg0, guildId) {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         } else {
           try {

@@ -1,6 +1,6 @@
-// === Module 15794: SubscribeModalConfirmation ===
+// === Module 15798: SubscribeModalConfirmation ===
 
-// Module 15794 (SubscribeModalConfirmation)
+// Module 15798 (SubscribeModalConfirmation)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
@@ -9,12 +9,12 @@ import Text_Text from "Text/Text" /* 5926 */;
 import components_Button_Button from "components/Button/Button" /* 5940 */;
 import FastImageDefault from "FastImage" /* 6122 */;
 import GuildBoostingUtils from "GuildBoostingUtils" /* 8688 */;
-import _modDef15795 from "module_15795" /* 15795 */;
-import _modDef15796 from "module_15796" /* 15796 */;
-import PremiumGuildPreviewDefault from "PremiumGuildPreview" /* 15797 */;
+import _modDef15799 from "module_15799" /* 15799 */;
+import _modDef15800 from "module_15800" /* 15800 */;
+import PremiumGuildPreviewDefault from "PremiumGuildPreview" /* 15801 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import AppliedGuildBoostStore from "AppliedGuildBoostStore" /* 14197 */;
+import AppliedGuildBoostStore from "AppliedGuildBoostStore" /* 14204 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import GuildBoostSlotStore from "GuildBoostSlotStore" /* 8689 */;
 import SubscriptionStore from "SubscriptionStore" /* 2188 */;
@@ -33,7 +33,7 @@ function PendingCancellationWarning(slots) {
     tmp5 = null;
     if (null != stateFromStores) {
       const obj2 = { style: tmp.pendingCancellation, children: null };
-      const obj3 = { style: tmp.pendingCancellationIcon, source: _modDef15795 };
+      const obj3 = { style: tmp.pendingCancellationIcon, source: _modDef15799 };
       const items1 = [closure_1_17(FastImageDefault, obj3), ];
       const obj4 = { style: tmp.pendingCancellationMessage, variant: "body-sm/medium", children: null };
       const intl = util.intl;
@@ -51,7 +51,7 @@ function SubscribeConfirmation(arg0) {
   ({ guild, isModifyingSubscription } = arg0);
   const tmp = closure_20();
   const obj = { children: null };
-  const obj2 = { style: tmp.subscribeImage, source: _modDef15796 };
+  const obj2 = { style: tmp.subscribeImage, source: _modDef15800 };
   items = [closure_1_17(FastImageDefault, obj2), , , , , ];
   const obj3 = { style: tmp.header, variant: "heading-lg/semibold", color: "mobile-text-heading-primary", children: null };
   const intl = util.intl;
@@ -84,8 +84,8 @@ function TransferConfirmation(previousGuildSubscriptionSlots) {
   const onPremiumGuildSubscribe = previousGuildSubscriptionSlots.onPremiumGuildSubscribe;
   ({ guild, isModifyingSubscription } = previousGuildSubscriptionSlots);
   const tmp = closure_20();
-  const guildSubscriptionRemovalSource = prop(15806).useGuildSubscriptionRemovalSource();
-  const obj = prop(15806);
+  const guildSubscriptionRemovalSource = prop(15810).useGuildSubscriptionRemovalSource();
+  const obj = prop(15810);
   items = [GuildStore];
   const stateFromStores = prop(504).useStateFromStores(items, () => {
     const found = prop.find((premiumGuildSubscription) => null != premiumGuildSubscription.premiumGuildSubscription);
@@ -120,7 +120,7 @@ function TransferConfirmation(previousGuildSubscriptionSlots) {
     obj10.children = intl3.format(tmp2(1114).t["5zQYEz"], { guildCount: 1 });
     const items2 = [closure_17(tmp2(5926).Text, obj10), , , ];
     const obj11 = { style: tmp.guildPreview, guild: stateFromStores };
-    items2[1] = closure_17(onPremiumGuildSubscribe(15797), obj11);
+    items2[1] = closure_17(onPremiumGuildSubscribe(15801), obj11);
     const obj12 = { style: tmp.previewHeader, variant: "body-sm/medium", color: "text-default", children: null };
     const intl4 = tmp2(1114).intl;
     const obj13 = { slotCount: prop.length };
@@ -134,7 +134,7 @@ function TransferConfirmation(previousGuildSubscriptionSlots) {
     obj14.end = tmp2(1091).HorizontalGradient.END;
     obj14.colors = Gradients.PREMIUM_GUILD;
     const obj15 = { guild };
-    obj14.children = closure_17(onPremiumGuildSubscribe(15797), obj15);
+    obj14.children = closure_17(onPremiumGuildSubscribe(15801), obj15);
     items2[3] = closure_17(onPremiumGuildSubscribe(5953), obj14);
     obj9.children = items2;
     items1[3] = closure_18(closure_6, obj9);
@@ -196,7 +196,7 @@ export default function SubscribeModalConfirmation(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {

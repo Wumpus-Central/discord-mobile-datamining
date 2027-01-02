@@ -1,6 +1,6 @@
-// === Module 14606: BadgeSocialComparison ===
+// === Module 14610: BadgeSocialComparison ===
 
-// Module 14606 (BadgeSocialComparison)
+// Module 14610 (BadgeSocialComparison)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import _modDef1662 from "module_1662" /* 1662 */;
@@ -8,9 +8,9 @@ import StringUtils from "StringUtils" /* 2162 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import FastImageDefault from "FastImage" /* 6122 */;
 import BadgeId from "BadgeId" /* 8981 */;
-import BadgeArtImageDefault from "BadgeArtImage" /* 14580 */;
-import BadgeUtils from "BadgeUtils" /* 14581 */;
-import BadgeUnit from "BadgeUnit" /* 14607 */;
+import BadgeArtImageDefault from "BadgeArtImage" /* 14584 */;
+import BadgeUtils from "BadgeUtils" /* 14585 */;
+import BadgeUnit from "BadgeUnit" /* 14611 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1392 */;
 import BadgeDirectoryStore from "BadgeDirectoryStore" /* 9096 */;

@@ -1,6 +1,6 @@
-// === Module 21057: EmojiRecord ===
+// === Module 21070: EmojiRecord ===
 
-// Module 21057 (EmojiRecord)
+// Module 21070 (EmojiRecord)
 import Record from "Record" /* 1412 */;
 import UserRecord from "UserRecord" /* 1411 */;
 

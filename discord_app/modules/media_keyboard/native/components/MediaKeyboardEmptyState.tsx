@@ -1,6 +1,6 @@
-// === Module 11456: MediaKeyboardEmptyState ===
+// === Module 11453: MediaKeyboardEmptyState ===
 
-// Module 11456 (MediaKeyboardEmptyState)
+// Module 11453 (MediaKeyboardEmptyState)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import _mod1662 from "module_1662" /* 1662 */;
@@ -8,10 +8,10 @@ import Text_Text from "Text/Text" /* 5926 */;
 import components_Button_Button from "components/Button/Button" /* 5940 */;
 import FastImageDefault from "FastImage" /* 6122 */;
 import BottomSheetModal from "BottomSheetModal" /* 7162 */;
-import SettingsIcon from "SettingsIcon" /* 10949 */;
-import CameraIcon from "CameraIcon" /* 11449 */;
-import _modDef11457 from "module_11457" /* 11457 */;
-import _modDef11458 from "module_11458" /* 11458 */;
+import SettingsIcon from "SettingsIcon" /* 10950 */;
+import CameraIcon from "CameraIcon" /* 11446 */;
+import _modDef11454 from "module_11454" /* 11454 */;
+import _modDef11455 from "module_11455" /* 11455 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -117,7 +117,7 @@ export function getMediaEmptyStateComponentOrNull(photosEmpty) {
           const intl3 = util.intl;
           obj2.actionLabel = intl3.string(util.t.JuXTi6);
           obj2.actionPress = tmp2;
-          obj2.imageSource = _modDef11457;
+          obj2.imageSource = _modDef11454;
           const intl4 = util.intl;
           obj2.label = intl4.string(util.t["5g7NcN"]);
           return hasOwnProperty(MediaKeyboardEmptyState, obj2);
@@ -126,7 +126,7 @@ export function getMediaEmptyStateComponentOrNull(photosEmpty) {
           const intl = util.intl;
           obj.actionLabel = intl.string(util.t.tpoWUd);
           obj.actionPress = tmp;
-          obj.imageSource = _modDef11458;
+          obj.imageSource = _modDef11455;
           const intl2 = util.intl;
           obj.label = intl2.string(util.t.YOvRBZ);
           return hasOwnProperty(MediaKeyboardEmptyState, obj);
@@ -138,7 +138,7 @@ export function getMediaEmptyStateComponentOrNull(photosEmpty) {
   const intl5 = util.intl;
   obj3.actionLabel = intl5.string(util.t["457oeG"]);
   obj3.actionPress = photosEmpty.onPressPrivacySettings;
-  obj3.imageSource = _modDef11457;
+  obj3.imageSource = _modDef11454;
   const intl6 = util.intl;
   obj3.label = intl6.string(util.t["8p9jGu"]);
   return hasOwnProperty(MediaKeyboardEmptyState, obj3);

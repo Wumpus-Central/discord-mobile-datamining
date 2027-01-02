@@ -1,6 +1,6 @@
-// === Module 12313: isConjureAppChannelFrame ===
+// === Module 12324: isConjureAppChannelFrame ===
 
-// Module 12313 (isConjureAppChannelFrame)
+// Module 12324 (isConjureAppChannelFrame)
 import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5581 */;
 import isConjureApplicationDefault from "isConjureApplication" /* 5583 */;
 import conjurePreviewSurface from "conjurePreviewSurface" /* 8010 */;

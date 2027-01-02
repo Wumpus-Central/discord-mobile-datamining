@@ -1,6 +1,6 @@
-// === Module 19890: clarification/ConjureImageOptions ===
+// === Module 19902: clarification/ConjureImageOptions ===
 
-// Module 19890 (clarification/ConjureImageOptions)
+// Module 19902 (clarification/ConjureImageOptions)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
@@ -16,7 +16,7 @@ import IconButton from "IconButton" /* 8274 */;
 import openMediaModal from "openMediaModal" /* 9104 */;
 import useConjureAttachmentImage from "useConjureAttachmentImage" /* 11214 */;
 import MaximizeIcon2 from "MaximizeIcon" /* 11313 */;
-import ConjureImageOptions from "ConjureImageOptions" /* 19888 */;
+import ConjureImageOptions from "ConjureImageOptions" /* 19900 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -401,7 +401,7 @@ export default function ConjureImageOptions(projectId) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -420,7 +420,7 @@ export default function ConjureImageOptions(projectId) {
             closure_128_1 = undefined;
             dependencyMap = 1;
             c3 = 1;
-            const obj5 = { value: tmp2(11399).pickConjurePhotos("photo", 1), done: false };
+            const obj5 = { value: tmp2(11396).pickConjurePhotos("photo", 1), done: false };
             return obj5;
           }
         } else if (arg0 === 1) {
@@ -434,11 +434,11 @@ export default function ConjureImageOptions(projectId) {
           closure_128_0 = value;
           closure_128_1 = own(closure_128_0, 1)[0];
           if (null != closure_128_1) {
-            closure_129_4.onUpload(tmp2(11399).uploadConjurePickedFile(closure_129_0, closure_128_1));
-            const obj = tmp2(11399);
+            closure_129_4.onUpload(tmp2(11396).uploadConjurePickedFile(closure_129_0, closure_128_1));
+            const obj = tmp2(11396);
           }
           c3 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } catch (tmp16) {
         c3 = tmp;

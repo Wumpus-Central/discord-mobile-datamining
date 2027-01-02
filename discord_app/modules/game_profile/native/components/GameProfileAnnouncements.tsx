@@ -1,21 +1,21 @@
-// === Module 9717: GameProfileAnnouncements ===
+// === Module 9718: GameProfileAnnouncements ===
 
-// Module 9717 (GameProfileAnnouncements)
+// Module 9718 (GameProfileAnnouncements)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import DateUtils from "DateUtils" /* 5223 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import FastImageDefault from "FastImage" /* 6122 */;
 import useIsWindowLargeDefault from "useIsWindowLarge" /* 7492 */;
-import GameProfileActionCreatorsDefault from "GameProfileActionCreators" /* 9605 */;
-import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9610 */;
-import GameProfileSkeleton from "GameProfileSkeleton" /* 9709 */;
-import GameProfileSkeletonCardRowDefault from "GameProfileSkeletonCardRow" /* 9718 */;
-import AnnouncementMessageUtils from "AnnouncementMessageUtils" /* 9719 */;
-import ImageWithPlaceholder from "ImageWithPlaceholder" /* 9722 */;
-import AnnouncementMarkupDefault from "AnnouncementMarkup" /* 9724 */;
-import ReactionIcon from "ReactionIcon" /* 9725 */;
-import navigateToGameAnnouncementDefault from "navigateToGameAnnouncement" /* 9730 */;
+import GameProfileActionCreatorsDefault from "GameProfileActionCreators" /* 9606 */;
+import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9611 */;
+import GameProfileSkeleton from "GameProfileSkeleton" /* 9710 */;
+import GameProfileSkeletonCardRowDefault from "GameProfileSkeletonCardRow" /* 9719 */;
+import AnnouncementMessageUtils from "AnnouncementMessageUtils" /* 9720 */;
+import ImageWithPlaceholder from "ImageWithPlaceholder" /* 9723 */;
+import AnnouncementMarkupDefault from "AnnouncementMarkup" /* 9725 */;
+import ReactionIcon from "ReactionIcon" /* 9726 */;
+import navigateToGameAnnouncementDefault from "navigateToGameAnnouncement" /* 9731 */;
 import noop from "module_19" /* 19 */;
 
 const GameProfileSkeletonDefault = GameProfileSkeleton;
@@ -325,7 +325,7 @@ function PollAnnouncementCard(message) {
     const _Date = Date;
     const date = new Date(message.timestamp);
     obj9.createdAt = date;
-    obj9.expiryLabel = message(9719).getPollExpiryLabel(poll);
+    obj9.expiryLabel = message(9720).getPollExpiryLabel(poll);
     obj8.children = intl2.format(message(1114).t.t0FTsH, obj9);
     obj7.children = closure_7(message(5926).Text, obj8);
     items[2] = closure_7(closure_4, obj7);
@@ -336,7 +336,7 @@ function PollAnnouncementCard(message) {
 }
 get_ActivityIndicator = fn(17);
 ({ View: closure_4, Pressable: hasOwnProperty } = get_ActivityIndicator);
-const MAX_VISIBLE_ANNOUNCEMENTS = fn(9640).MAX_VISIBLE_ANNOUNCEMENTS;
+const MAX_VISIBLE_ANNOUNCEMENTS = fn(9641).MAX_VISIBLE_ANNOUNCEMENTS;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
 const createStyles = fn(5398);

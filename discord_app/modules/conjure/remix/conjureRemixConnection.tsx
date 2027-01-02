@@ -1,6 +1,6 @@
-// === Module 11025: conjureRemixConnection ===
+// === Module 11026: conjureRemixConnection ===
 
-// Module 11025 (conjureRemixConnection)
+// Module 11026 (conjureRemixConnection)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import conjureProjectSockets from "conjureProjectSockets" /* 8002 */;
 import ConjureWorkerTickets from "ConjureWorkerTickets" /* 8003 */;
@@ -19,7 +19,7 @@ let closure_5 = async function _acceptRemix(arg0) {
       let obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "Icon", done: null };
     }
   } else {
     try {
@@ -52,7 +52,7 @@ let closure_5 = async function _acceptRemix(arg0) {
           closure_131_9 = undefined;
           c6 = 1;
           c7 = 1;
-          return { value: "formatToPlainString", done: true };
+          return { value: "Set", done: true };
         }
       } else if (1 === tmp6) {
         if (arg0 === 1) {
@@ -119,7 +119,7 @@ let closure_5 = async function _acceptRemix(arg0) {
                           const obj2 = { value, done: true };
                           return obj2;
                         } else {
-                          return { value: "JSON", done: null };
+                          return { value: "Icon", done: null };
                         }
                       } else {
                         try {

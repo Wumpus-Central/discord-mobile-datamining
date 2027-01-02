@@ -5,7 +5,7 @@ import LoggerDefault from "Logger" /* 3 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import configure from "configure" /* 1487 */;
 import RTCBandwidthMonitor from "RTCBandwidthMonitor" /* 5813 */;
-import NativeTTIManagerModuleDefault from "NativeTTIManagerModule" /* 10029 */;
+import NativeTTIManagerModuleDefault from "NativeTTIManagerModule" /* 10030 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import GatewayConnectionStore from "GatewayConnectionStore" /* 5981 */;
 import AnalyticsTrackingStore from "stores/AnalyticsTrackingStore" /* 6237 */;
@@ -25,7 +25,7 @@ let closure_19 = async function _initializeNetworkInformation() {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "Icon", done: null };
     }
   } else {
     try {
@@ -55,7 +55,7 @@ let closure_19 = async function _initializeNetworkInformation() {
       } else {
         _require(value);
         c2 = 3;
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } catch (tmp10) {
       c2 = tmp;
@@ -165,7 +165,7 @@ class EventTracker {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -288,7 +288,7 @@ prototype["writeExistingEventStorage"] = function writeExistingEventStorage() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -356,7 +356,7 @@ prototype["track"] = function track() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {

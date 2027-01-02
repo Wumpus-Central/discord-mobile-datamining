@@ -1,7 +1,7 @@
-// === Module 17582: ChangeSpendingLimitFormState ===
+// === Module 17587: ChangeSpendingLimitFormState ===
 
-// Module 17582 (ChangeSpendingLimitFormState)
-import SpendingLimitUtils from "SpendingLimitUtils" /* 17490 */;
+// Module 17587 (ChangeSpendingLimitFormState)
+import SpendingLimitUtils from "SpendingLimitUtils" /* 17495 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -123,7 +123,7 @@ export function useChangeSpendingLimitFormState(teenId, closeChangeSpendingLimit
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -156,7 +156,7 @@ export function useChangeSpendingLimitFormState(teenId, closeChangeSpendingLimit
               }
             }
             c4 = 3;
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         } else if (1 === tmp7) {
           c3 = 0;

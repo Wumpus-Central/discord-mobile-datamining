@@ -1,6 +1,6 @@
-// === Module 13687: DraftCommandUtils ===
+// === Module 13694: DraftCommandUtils ===
 
-// Module 13687 (DraftCommandUtils)
+// Module 13694 (DraftCommandUtils)
 import ChannelAutocompleteConstants from "ChannelAutocompleteConstants" /* 6897 */;
 import DraftCommand from "DraftCommand" /* 8451 */;
 import ApplicationCommandQueryApiAll from "ApplicationCommandQueryApi" /* 11238 */;

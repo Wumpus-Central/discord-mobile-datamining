@@ -1,6 +1,6 @@
-// === Module 9364: GuildEventModalComponents ===
+// === Module 9365: GuildEventModalComponents ===
 
-// Module 9364 (GuildEventModalComponents)
+// Module 9365 (GuildEventModalComponents)
 import util from "util" /* 1114 */;
 import KeyboardManagerUtilsAll from "KeyboardManagerUtils" /* 2027 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
@@ -12,11 +12,11 @@ import TableRadioRow from "TableRadioRow" /* 7115 */;
 import TextInput from "TextInput" /* 7136 */;
 import TextArea from "TextArea" /* 7621 */;
 import _modDef8440 from "module_8440" /* 8440 */;
-import ScheduleUtils from "ScheduleUtils" /* 9343 */;
-import useGuildsUserCanStartStageIn from "useGuildsUserCanStartStageIn" /* 9377 */;
-import _modDef9378 from "module_9378" /* 9378 */;
+import ScheduleUtils from "ScheduleUtils" /* 9344 */;
+import useGuildsUserCanStartStageIn from "useGuildsUserCanStartStageIn" /* 9378 */;
 import _modDef9379 from "module_9379" /* 9379 */;
-import LocationIcon from "LocationIcon" /* 9380 */;
+import _modDef9380 from "module_9380" /* 9380 */;
+import LocationIcon from "LocationIcon" /* 9381 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -68,7 +68,7 @@ export function GuildEventRecurrence(startDate) {
   const tmp = closure_13();
   items = [recurrenceRule, startDate];
   dependencyMap = recurrenceOptions.useMemo(() => ScheduleUtils.recurrenceRuleToOption(startDate, recurrenceRule), items);
-  recurrenceOptions = startDate(9343).getRecurrenceOptions(startDate);
+  recurrenceOptions = startDate(9344).getRecurrenceOptions(startDate);
   const found = recurrenceOptions.find((value) => value.value === closure_3);
   let label;
   if (found != null) {
@@ -94,7 +94,7 @@ export function GuildEventRecurrence(startDate) {
         recurrenceRule(closure_3[12]).hideActionSheet();
       };
       obj3.selectedItem = selectedItem;
-      obj2.openLazy(asyncRequireImpl(9375, dependencyMap.paths), "SelectRecurrenceOption", obj3);
+      obj2.openLazy(asyncRequireImpl(9376, dependencyMap.paths), "SelectRecurrenceOption", obj3);
     },
     text: null,
     value: null,
@@ -106,11 +106,11 @@ export function GuildEventRecurrence(startDate) {
   const intl2 = tmp2(1114).intl;
   obj5.text = intl2.string(startDate(1114).t["59TVxL"]);
   obj5.value = label;
-  obj5.icon = recurrenceRule(9376);
+  obj5.icon = recurrenceRule(9377);
   const intl3 = tmp2(1114).intl;
   obj5.accessibilityLabel = intl3.string(startDate(1114).t["59TVxL"]);
   obj5.accessibilityHint = label;
-  items1[1] = closure_11(startDate(9365).InputButton, obj5);
+  items1[1] = closure_11(startDate(9366).InputButton, obj5);
   obj2.children = items1;
   return closure_12(View, obj2);
 }
@@ -124,7 +124,7 @@ export function GuildEventEntityTypeSelection(arg0) {
   obj2.value = constants.VOICE;
   const intl2 = util.intl;
   obj2.description = intl2.string(util.t["EV//4f"]);
-  obj2.icon = _modDef9378;
+  obj2.icon = _modDef9379;
   obj2.IconComponent = VoiceNormalIcon.VoiceNormalIcon;
   obj2.disabled = disabled;
   items = [obj2, ];
@@ -134,7 +134,7 @@ export function GuildEventEntityTypeSelection(arg0) {
   obj3.value = constants.EXTERNAL;
   const intl4 = util.intl;
   obj3.description = intl4.string(util.t.DYxrHm);
-  obj3.icon = _modDef9379;
+  obj3.icon = _modDef9380;
   obj3.IconComponent = LocationIcon.LocationIcon;
   obj3.disabled = disabled;
   items[1] = obj3;
@@ -210,7 +210,7 @@ export function GuildEventDatetime(dateLabel) {
   const obj4 = { style: tmp5.dateInput, children: null };
   items = [closure_11(time(5926).Text, { style: tmp5.formHeader, variant: "body-sm/semibold", color: "text-subtle", children: dateLabel }), ];
   time = "date";
-  items[1] = closure_11(time(9365).InputButton, {
+  items[1] = closure_11(time(9366).InputButton, {
     text: dateLabel,
     value: date.format("MMM Do YYYY"),
     () => {
@@ -299,7 +299,7 @@ export function GuildEventDatetime(dateLabel) {
   };
   const obj8 = { style: tmp5.formHeader, variant: "body-sm/semibold", color: "text-subtle", children: timeLabel };
   time = "time";
-  items2[1] = closure_11(time(9365).InputButton, {
+  items2[1] = closure_11(time(9366).InputButton, {
     text: timeLabel,
     value: date.format("LT"),
     () => {

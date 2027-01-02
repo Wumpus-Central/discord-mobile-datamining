@@ -1,6 +1,6 @@
-// === Module 20903: ParticipantFocusManager ===
+// === Module 20916: ParticipantFocusManager ===
 
-// Module 20903 (ParticipantFocusManager)
+// Module 20916 (ParticipantFocusManager)
 import RTCConnectionStore from "RTCConnectionStore" /* 5595 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5578 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7786 */;

@@ -1,25 +1,25 @@
-// === Module 18795: RegistrationStepsUtils ===
+// === Module 18800: RegistrationStepsUtils ===
 
-// Module 18795 (RegistrationStepsUtils)
+// Module 18800 (RegistrationStepsUtils)
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1267 */;
 import Link from "Link" /* 1510 */;
 import LoginDefault from "Login" /* 7489 */;
-import WelcomeDefault from "Welcome" /* 18798 */;
-import RegistrationUtils from "RegistrationUtils" /* 18803 */;
-import RegisterIdentity from "RegisterIdentity" /* 18804 */;
-import auth_register from "auth/register" /* 18806 */;
-import RegisterDisplayNameDefault from "RegisterDisplayName" /* 18815 */;
-import RegisterAccountInformationDefault from "RegisterAccountInformation" /* 18816 */;
-import components_VerifyPhoneDefault from "components/VerifyPhone" /* 18822 */;
-import components_MFADefault from "components/MFA" /* 18824 */;
-import AccountDisabledOrDeletionScheduledDefault from "AccountDisabledOrDeletionScheduled" /* 18825 */;
-import ExternalLinkDefault from "ExternalLink" /* 18829 */;
-import RegisterAgeGateDefault from "RegisterAgeGate" /* 18830 */;
-import AgeGateUnderageDefault from "AgeGateUnderage" /* 18836 */;
-import CompanionRemoteAuth from "CompanionRemoteAuth" /* 18837 */;
+import WelcomeDefault from "Welcome" /* 18803 */;
+import RegistrationUtils from "RegistrationUtils" /* 18808 */;
+import RegisterIdentity from "RegisterIdentity" /* 18809 */;
+import auth_register from "auth/register" /* 18811 */;
+import RegisterDisplayNameDefault from "RegisterDisplayName" /* 18820 */;
+import RegisterAccountInformationDefault from "RegisterAccountInformation" /* 18821 */;
+import components_VerifyPhoneDefault from "components/VerifyPhone" /* 18827 */;
+import components_MFADefault from "components/MFA" /* 18829 */;
+import AccountDisabledOrDeletionScheduledDefault from "AccountDisabledOrDeletionScheduled" /* 18830 */;
+import ExternalLinkDefault from "ExternalLink" /* 18834 */;
+import RegisterAgeGateDefault from "RegisterAgeGate" /* 18835 */;
+import AgeGateUnderageDefault from "AgeGateUnderage" /* 18841 */;
+import CompanionRemoteAuth from "CompanionRemoteAuth" /* 18842 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import UniqueUsernamesStore from "UniqueUsernamesStore" /* 17369 */;
+import UniqueUsernamesStore from "UniqueUsernamesStore" /* 17374 */;
 
 require = fn;
 function headerTitle() {
@@ -44,7 +44,7 @@ let closure_19 = async function _handleNextOrSubmitRegistration(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "Icon", done: null };
     }
   } else {
     try {
@@ -81,7 +81,7 @@ let closure_19 = async function _handleNextOrSubmitRegistration(arg0) {
         return obj;
       }
       c3 = 3;
-      return { value: "JSON", done: null };
+      return { value: "Icon", done: null };
     } catch (tmp12) {
       c3 = tmp;
       throw tmp12;
@@ -135,7 +135,7 @@ let closure_21 = async function _handleRegistrationSubmit(arg0) {
       closure_132_0(closure_132_2[28]);
     } else {
       c8 = 3;
-      return { value: "JSON", done: null };
+      return { value: "Icon", done: null };
     }
   } else if (arg0 === 1) {
     c8 = 3;
@@ -149,9 +149,9 @@ let closure_21 = async function _handleRegistrationSubmit(arg0) {
   return value;
 };
 const usePromoEmailConsentStore = fn(6076).usePromoEmailConsentStore;
-const RegistrationUIStore = fn(18796);
+const RegistrationUIStore = fn(18801);
 ({ setRegistrationErrors: closure_6, setSubmitting: metroImportDefault, useRegistrationUIStore: closure_8, clearRegistrationErrorMessage: closure_9 } = RegistrationUIStore);
-const RegistrationConstants = fn(18797);
+const RegistrationConstants = fn(18802);
 ({ authStateToRegisterTransitionStep: closure_10, RegisterTransitionSteps: closure_11, RegistrationSteps: closure_12, RegistrationTransitionActionTypes: map1 } = RegistrationConstants);
 const AuthStates = fn(1071).AuthStates;
 const jsx = fn(21).jsx;

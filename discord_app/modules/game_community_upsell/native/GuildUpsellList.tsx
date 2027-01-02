@@ -1,12 +1,12 @@
-// === Module 19150: GuildUpsellList ===
+// === Module 19175: GuildUpsellList ===
 
-// Module 19150 (GuildUpsellList)
+// Module 19175 (GuildUpsellList)
 import nativeDefault from "native" /* 575 */;
-import GameCommunityMultiGuildUpsellCardDefault from "GameCommunityMultiGuildUpsellCard" /* 19151 */;
+import GameCommunityMultiGuildUpsellCardDefault from "GameCommunityMultiGuildUpsellCard" /* 19176 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import MobileGameCommunitiesStore from "MobileGameCommunitiesStore" /* 18379 */;
+import MobileGameCommunitiesStore from "MobileGameCommunitiesStore" /* 18384 */;
 
 const require = fn;
 const View = fn(17).View;
@@ -139,7 +139,7 @@ export function GuildUpsellList(numColumns) {
         }
       });
     }
-    await "JSON";
+    await "Icon";
     closure_128_7(false);
   }), items1);
   const effect = first.useEffect(() => {

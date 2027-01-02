@@ -1,6 +1,6 @@
-// === Module 19416: openSoundboardSoundPreviewActionSheet ===
+// === Module 19441: openSoundboardSoundPreviewActionSheet ===
 
-// Module 19416 (openSoundboardSoundPreviewActionSheet)
+// Module 19441 (openSoundboardSoundPreviewActionSheet)
 import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
 import size from "module_2" /* 2 */;
@@ -8,5 +8,5 @@ import size from "module_2" /* 2 */;
 const result = size.fileFinishedImporting("modules/soundboard/native/utils/openSoundboardSoundPreviewActionSheet.tsx");
 
 export default function openSoundboardSoundPreviewActionSheet(channel, sound, analyticsSource) {
-  ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(19417, dependencyMap.paths), "SoundboardSoundPreviewActionSheet", { channel, sound, analyticsSource }, "stack");
+  ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(19442, dependencyMap.paths), "SoundboardSoundPreviewActionSheet", { channel, sound, analyticsSource }, "stack");
 };

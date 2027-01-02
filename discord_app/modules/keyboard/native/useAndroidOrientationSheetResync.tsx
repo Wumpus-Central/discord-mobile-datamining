@@ -1,6 +1,6 @@
-// === Module 13739: useAndroidOrientationSheetResync ===
+// === Module 13746: useAndroidOrientationSheetResync ===
 
-// Module 13739 (useAndroidOrientationSheetResync)
+// Module 13746 (useAndroidOrientationSheetResync)
 import noop from "module_19" /* 19 */;
 
 const require = fn;

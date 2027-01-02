@@ -1,6 +1,6 @@
-// === Module 21467: BasicGuildActionCreators ===
+// === Module 21480: BasicGuildActionCreators ===
 
-// Module 21467 (BasicGuildActionCreators)
+// Module 21480 (BasicGuildActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
@@ -23,7 +23,7 @@ let closure_8 = async function _fetchBasicGuild() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {

@@ -1,6 +1,6 @@
-// === Module 13178: installApplicationOnDemandIfNeeded ===
+// === Module 13189: installApplicationOnDemandIfNeeded ===
 
-// Module 13178 (installApplicationOnDemandIfNeeded)
+// Module 13189 (installApplicationOnDemandIfNeeded)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ApplicationRecord from "ApplicationRecord" /* 2151 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
@@ -17,7 +17,7 @@ let closure_6 = async function _installApplicationOnDemandIfNeeded(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "Icon", done: null };
     }
   } else {
     try {
@@ -44,7 +44,7 @@ let closure_6 = async function _installApplicationOnDemandIfNeeded(arg0) {
           closure_129_7 = undefined;
           c3 = 1;
           c4 = 1;
-          return { value: "formatToPlainString", done: true };
+          return { value: "Set", done: true };
         }
       } else {
         if (1 === tmp5) {
@@ -106,7 +106,7 @@ let closure_6 = async function _installApplicationOnDemandIfNeeded(arg0) {
           const clientId = arg0;
           closure_1_0(5992).dismissKeyboard();
           let obj = closure_1_0(5992);
-          closure_1_0(13101).openOAuth2Modal({
+          closure_1_0(13112).openOAuth2Modal({
             clientId,
             integrationType,
             scopes,

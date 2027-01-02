@@ -1,9 +1,9 @@
-// === Module 13647: useRowManager ===
+// === Module 13656: useRowManager ===
 
-// Module 13647 (useRowManager)
+// Module 13656 (useRowManager)
 import Client from "Client" /* 6725 */;
-import NativeChatUtilsDefault from "NativeChatUtils" /* 12154 */;
-import createChannelStreamDefault from "createChannelStream" /* 13648 */;
+import NativeChatUtilsDefault from "NativeChatUtils" /* 12165 */;
+import createChannelStreamDefault from "createChannelStream" /* 13657 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

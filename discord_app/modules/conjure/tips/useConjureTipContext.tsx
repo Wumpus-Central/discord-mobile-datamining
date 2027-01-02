@@ -1,13 +1,13 @@
-// === Module 19759: useConjureTipContext ===
+// === Module 19771: useConjureTipContext ===
 
-// Module 19759 (useConjureTipContext)
+// Module 19771 (useConjureTipContext)
 import conjureBotPermissions from "conjureBotPermissions" /* 7993 */;
 import ConjurePublishTypes from "ConjurePublishTypes" /* 11061 */;
 import useConjurePublishActionDefault from "useConjurePublishAction" /* 11090 */;
-import useConjurePublishUpdateDefault from "useConjurePublishUpdate" /* 19720 */;
-import conjureTipDismissals from "conjureTipDismissals" /* 19756 */;
-import conjureTipImpressions from "conjureTipImpressions" /* 19758 */;
-import conjureTipTurn from "conjureTipTurn" /* 19760 */;
+import useConjurePublishUpdateDefault from "useConjurePublishUpdate" /* 19732 */;
+import conjureTipDismissals from "conjureTipDismissals" /* 19768 */;
+import conjureTipImpressions from "conjureTipImpressions" /* 19770 */;
+import conjureTipTurn from "conjureTipTurn" /* 19772 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1392 */;
@@ -18,7 +18,7 @@ import ConjureSettingsStore from "ConjureSettingsStore" /* 8067 */;
 
 const require = globalThis.__r;
 
-const useConjureRemixSettingsRequestDefault = tmp(19761);
+const useConjureRemixSettingsRequestDefault = tmp(19773);
 require = fn;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/tips/useConjureTipContext.tsx");
@@ -40,8 +40,8 @@ export default function useConjureTipContext(projectId, arr, draftHasText, onAsk
   const atResult = arr.at(-1);
   let entryActivityAtResult = null;
   if (null != atResult) {
-    entryActivityAtResult = tmp5(19760).entryActivityAt(atResult);
-    const tmp5Result = tmp5(19760);
+    entryActivityAtResult = tmp5(19772).entryActivityAt(atResult);
+    const tmp5Result = tmp5(19772);
   }
   let obj = require("initialize");
   const conjureChatVisitOpenedAt = require("conjurePublishEvalVisit").useConjureChatVisitOpenedAt(projectId);
@@ -154,7 +154,7 @@ export default function useConjureTipContext(projectId, arr, draftHasText, onAsk
     if (!tmp5Result27.hasOpenAsk(newestSettledTurnResult)) {
       tmp23 = newestSettledTurnResult;
     }
-    tmp5Result27 = tmp5(19760);
+    tmp5Result27 = tmp5(19772);
   }
   let tmp24 = null;
   if (null != newestSettledTurnResult) {
@@ -165,7 +165,7 @@ export default function useConjureTipContext(projectId, arr, draftHasText, onAsk
         tmp24 = newestSettledTurnResult;
       }
     }
-    tmp5Result28 = tmp5(19760);
+    tmp5Result28 = tmp5(19772);
   }
   let type;
   if (atResult != null) {
@@ -211,8 +211,8 @@ export default function useConjureTipContext(projectId, arr, draftHasText, onAsk
   if (!hasRunningTurnResult) {
     let hasOpenAskResult = null != newestSettledTurnResult;
     if (hasOpenAskResult) {
-      hasOpenAskResult = tmp5(19760).hasOpenAsk(newestSettledTurnResult);
-      const tmp5Result32 = tmp5(19760);
+      hasOpenAskResult = tmp5(19772).hasOpenAsk(newestSettledTurnResult);
+      const tmp5Result32 = tmp5(19772);
     }
     hasRunningTurnResult = hasOpenAskResult;
   }

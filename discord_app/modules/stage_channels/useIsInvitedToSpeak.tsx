@@ -1,6 +1,6 @@
-// === Module 12219: useIsInvitedToSpeak ===
+// === Module 12230: useIsInvitedToSpeak ===
 
-// Module 12219 (useIsInvitedToSpeak)
+// Module 12230 (useIsInvitedToSpeak)
 import initialize from "initialize" /* 504 */;
 import useAudienceRequestToSpeakState from "useAudienceRequestToSpeakState" /* 6016 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;

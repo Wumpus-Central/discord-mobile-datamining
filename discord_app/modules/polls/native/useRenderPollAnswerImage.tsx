@@ -1,6 +1,6 @@
-// === Module 13877: useRenderPollAnswerImage ===
+// === Module 13884: useRenderPollAnswerImage ===
 
-// Module 13877 (useRenderPollAnswerImage)
+// Module 13884 (useRenderPollAnswerImage)
 import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;
 import EmojiTypes from "EmojiTypes" /* 5347 */;
 import FastImageDefault from "FastImage" /* 6122 */;

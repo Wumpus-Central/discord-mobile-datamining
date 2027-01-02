@@ -1,6 +1,6 @@
-// === Module 9569: useDisplayNameFontsAvailable ===
+// === Module 9570: useDisplayNameFontsAvailable ===
 
-// Module 9569 (useDisplayNameFontsAvailable)
+// Module 9570 (useDisplayNameFontsAvailable)
 import NativeOnDemandResourceModuleDefault from "NativeOnDemandResourceModule" /* 1151 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
@@ -31,7 +31,7 @@ let closure_12 = async function _load() {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "Icon", done: null };
     }
   } else {
     try {

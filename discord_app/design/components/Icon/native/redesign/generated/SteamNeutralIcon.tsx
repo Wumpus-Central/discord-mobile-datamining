@@ -1,9 +1,9 @@
-// === Module 9618: SteamNeutralIcon ===
+// === Module 9619: SteamNeutralIcon ===
 
-// Module 9618 (SteamNeutralIcon)
+// Module 9619 (SteamNeutralIcon)
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage from "BaseIconImage" /* 6121 */;
-import _mod9619 from "module_9619" /* 9619 */;
+import _mod9620 from "module_9620" /* 9620 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function SteamNeutralIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod9619, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod9620, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

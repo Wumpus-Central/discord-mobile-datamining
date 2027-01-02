@@ -1,13 +1,13 @@
-// === Module 9828: GameProfileFloatingNav ===
+// === Module 9829: GameProfileFloatingNav ===
 
-// Module 9828 (GameProfileFloatingNav)
+// Module 9829 (GameProfileFloatingNav)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
 import Text_Text from "Text/Text" /* 5926 */;
-import native from "native" /* 9365 */;
-import YouBannerDecorations from "YouBannerDecorations" /* 9829 */;
-import YouScreenNavIconMeasurer from "YouScreenNavIconMeasurer" /* 15212 */;
+import native from "native" /* 9366 */;
+import YouBannerDecorations from "YouBannerDecorations" /* 9830 */;
+import YouScreenNavIconMeasurer from "YouScreenNavIconMeasurer" /* 15216 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -108,11 +108,11 @@ function FloatingNav(navigation) {
   GameProfileFloatingNavTsx1.__workletHash = 15050593289877;
   GameProfileFloatingNavTsx1.__initData = tmp11;
   if (isGameProfileCommunitiesMobileEnabled) {
-    let obj3 = { tab: tmp4(9635).GameProfileNavTab.OVERVIEW, IconComponent: tmp4(8099).GameControllerIcon, label: null };
+    let obj3 = { tab: tmp4(9636).GameProfileNavTab.OVERVIEW, IconComponent: tmp4(8099).GameControllerIcon, label: null };
     const intl = tmp4(1114).intl;
     obj3.label = intl.string(tmp4(1114).t.qHmbyh);
     const items3 = [obj3, ];
-    let obj4 = { tab: tmp4(9635).GameProfileNavTab.COMMUNITIES, IconComponent: tmp4(6980).GroupIcon, label: null };
+    let obj4 = { tab: tmp4(9636).GameProfileNavTab.COMMUNITIES, IconComponent: tmp4(6980).GroupIcon, label: null };
     const intl2 = tmp4(1114).intl;
     obj4.label = intl2.string(tmp4(1114).t["3xFZEo"]);
     items3[1] = obj4;
@@ -120,7 +120,7 @@ function FloatingNav(navigation) {
     const obj6 = { colors: memo, style: tmp3.scrim, pointerEvents: "none" };
     const items4 = [closure_7(tmp(5953), obj6), ];
     const obj7 = { style: tmp3.pill, accessibilityRole: "tablist", children: null };
-    const obj8 = { style: tmp3.pillBlur, pointerEvents: "none", children: closure_7(tmp4(9365).BackgroundBlurFill, {}) };
+    const obj8 = { style: tmp3.pillBlur, pointerEvents: "none", children: closure_7(tmp4(9366).BackgroundBlurFill, {}) };
     const items5 = [closure_7(closure_5, obj8), ];
     const obj9 = { style: tmp3.pillRow, children: null };
     const obj10 = { style: null, pointerEvents: "none" };
@@ -145,7 +145,7 @@ function FloatingNav(navigation) {
           }, tab);
         })
     };
-    items7[1] = closure_7(tmp4(15212).YouScreenNavIconMeasurer, obj11);
+    items7[1] = closure_7(tmp4(15216).YouScreenNavIconMeasurer, obj11);
     obj9.children = items7;
     items5[1] = closure_8(closure_5, obj9);
     obj7.children = items5;

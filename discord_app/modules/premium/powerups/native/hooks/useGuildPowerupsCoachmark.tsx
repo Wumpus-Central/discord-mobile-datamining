@@ -1,12 +1,12 @@
-// === Module 19022: useGuildPowerupsCoachmark ===
+// === Module 19027: useGuildPowerupsCoachmark ===
 
-// Module 19022 (useGuildPowerupsCoachmark)
+// Module 19027 (useGuildPowerupsCoachmark)
 import nativeDefault from "native" /* 575 */;
-import useGetGuildPowerupBannerImage from "useGetGuildPowerupBannerImage" /* 14154 */;
-import GuildPowerupsBoostGemDefault from "GuildPowerupsBoostGem" /* 14155 */;
-import GuildPowerupsImageDefault from "GuildPowerupsImage" /* 14157 */;
-import _modDef19024 from "module_19024" /* 19024 */;
-import _modDef19025 from "module_19025" /* 19025 */;
+import useGetGuildPowerupBannerImage from "useGetGuildPowerupBannerImage" /* 14161 */;
+import GuildPowerupsBoostGemDefault from "GuildPowerupsBoostGem" /* 14162 */;
+import GuildPowerupsImageDefault from "GuildPowerupsImage" /* 14164 */;
+import _modDef19029 from "module_19029" /* 19029 */;
+import _modDef19030 from "module_19030" /* 19030 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 import GuildStore from "GuildStore" /* 5262 */;
@@ -163,7 +163,7 @@ export default function useGuildPowerupsCoachmark(targetRef, arg1, type) {
           obj9.visible = true;
           obj9.renderImgComponent = function renderImgComponent() {
             if (powerups.length > 1) {
-              let str = _modDef19024;
+              let str = _modDef19029;
             } else {
               str = useGetGuildPowerupBannerImage.getGuildPowerupBannerImage(powerups[0], stateFromStores1, true);
               if (str == null) {
@@ -224,7 +224,7 @@ export default function useGuildPowerupsCoachmark(targetRef, arg1, type) {
           obj12.renderImgComponent = function renderImgComponent() {
             guildPowerupBannerImage = useGetGuildPowerupBannerImage.getGuildPowerupBannerImage(found1, stateFromStores1, true);
             if (guildPowerupBannerImage == null) {
-              guildPowerupBannerImage = _modDef19025;
+              guildPowerupBannerImage = _modDef19030;
             }
             const obj2 = { imageUrl: guildPowerupBannerImage, isAnimated: !stateFromStores1, style: null };
             items = [, ];

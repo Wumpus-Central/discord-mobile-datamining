@@ -1,6 +1,6 @@
-// === Module 16582: EditWishlistActionSheet ===
+// === Module 16587: EditWishlistActionSheet ===
 
-// Module 16582 (EditWishlistActionSheet)
+// Module 16587 (EditWishlistActionSheet)
 import Discord from "Discord" /* 0 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
@@ -8,9 +8,9 @@ import DragHandle from "DragHandle" /* 7027 */;
 import LegacyBaseButton from "LegacyBaseButton" /* 7190 */;
 import WishlistActionCreatorsDefault from "WishlistActionCreators" /* 8994 */;
 import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 9095 */;
-import WishlistItemCardDefault from "WishlistItemCard" /* 14542 */;
-import WishlistUtils from "WishlistUtils" /* 16488 */;
-import WishlistVisibility2 from "WishlistVisibility" /* 16552 */;
+import WishlistItemCardDefault from "WishlistItemCard" /* 14546 */;
+import WishlistUtils from "WishlistUtils" /* 16492 */;
+import WishlistVisibility2 from "WishlistVisibility" /* 16557 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;

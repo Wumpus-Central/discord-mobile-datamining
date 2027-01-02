@@ -1,6 +1,6 @@
-// === Module 15474: CollectiblesProductOptionTile ===
+// === Module 15478: CollectiblesProductOptionTile ===
 
-// Module 15474 (CollectiblesProductOptionTile)
+// Module 15478 (CollectiblesProductOptionTile)
 import initialize from "initialize" /* 504 */;
 import PremiumUtilsDefault from "PremiumUtils" /* 2183 */;
 import CollectiblesUtils from "CollectiblesUtils" /* 8535 */;

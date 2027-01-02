@@ -1,6 +1,6 @@
-// === Module 14665: ? ===
+// === Module 14669: ? ===
 
-// Module 14665
+// Module 14669
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/FistBumpSpotIllustration-1x.png.js");

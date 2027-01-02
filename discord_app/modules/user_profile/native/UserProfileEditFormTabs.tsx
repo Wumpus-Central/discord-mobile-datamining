@@ -1,19 +1,19 @@
-// === Module 17328: UserProfileEditFormTabs ===
+// === Module 17333: UserProfileEditFormTabs ===
 
-// Module 17328 (UserProfileEditFormTabs)
+// Module 17333 (UserProfileEditFormTabs)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import UserProfileGameWidgetTypes from "UserProfileGameWidgetTypes" /* 8044 */;
 import UserProfileSharedStylesDefault from "UserProfileSharedStyles" /* 9075 */;
-import UserProfileWidgetsBoardDefault from "UserProfileWidgetsBoard" /* 15572 */;
-import UserProfileWidgetsEmptyStateDefault from "UserProfileWidgetsEmptyState" /* 16526 */;
-import UserProfileWidgetEditingHeaderDefault from "UserProfileWidgetEditingHeader" /* 17248 */;
-import UserProfileClipsWidgetNotice from "UserProfileClipsWidgetNotice" /* 17250 */;
-import UserProfileStickyTabsDefault from "UserProfileStickyTabs" /* 17252 */;
-import UserProfileEditFormMainPageContextDefault from "UserProfileEditFormMainPageContext" /* 17327 */;
+import UserProfileWidgetsBoardDefault from "UserProfileWidgetsBoard" /* 15576 */;
+import UserProfileWidgetsEmptyStateDefault from "UserProfileWidgetsEmptyState" /* 16530 */;
+import UserProfileWidgetEditingHeaderDefault from "UserProfileWidgetEditingHeader" /* 17253 */;
+import UserProfileClipsWidgetNotice from "UserProfileClipsWidgetNotice" /* 17255 */;
+import UserProfileStickyTabsDefault from "UserProfileStickyTabs" /* 17257 */;
+import UserProfileEditFormMainPageContextDefault from "UserProfileEditFormMainPageContext" /* 17332 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ProfileCustomizationNavigationStore from "ProfileCustomizationNavigationStore" /* 10646 */;
+import ProfileCustomizationNavigationStore from "ProfileCustomizationNavigationStore" /* 10647 */;
 
 const require = globalThis.__r;
 const UserProfileClipsWidgetNoticeDefault = UserProfileClipsWidgetNotice;
@@ -56,7 +56,7 @@ export default noop.memo(function UserProfileEditFormTabs(userId) {
   }
   const tmp5 = _slicedToArray(first.useState(num), 2);
   first = tmp5[0];
-  arr = tmp2(15579)(userId);
+  arr = tmp2(15583)(userId);
   closure_6 = tmp7;
   items = [arr];
   const memo = first.useMemo(() => arr.filter(UserProfileGameWidgetTypes.isGameWidget), items);

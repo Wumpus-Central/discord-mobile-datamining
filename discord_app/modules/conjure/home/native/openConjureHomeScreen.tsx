@@ -1,13 +1,13 @@
-// === Module 11047: openConjureHomeScreen ===
+// === Module 11048: openConjureHomeScreen ===
 
-// Module 11047 (openConjureHomeScreen)
+// Module 11048 (openConjureHomeScreen)
 import KeyboardManagerUtils from "KeyboardManagerUtils" /* 2027 */;
 import ChannelConstants from "ChannelConstants" /* 5256 */;
 import RootNavigationRef from "RootNavigationRef" /* 5544 */;
 import ConjureGuildExperiment from "ConjureGuildExperiment" /* 5791 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
 import PostConnectionCallbackStore from "PostConnectionCallbackStore" /* 5979 */;
-import ConjureMobileExperiment from "ConjureMobileExperiment" /* 9927 */;
+import ConjureMobileExperiment from "ConjureMobileExperiment" /* 9928 */;
 import size from "module_2" /* 2 */;
 
 function openConjureHomeScreen(projectId, arg1) {

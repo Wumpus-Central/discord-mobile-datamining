@@ -1,6 +1,6 @@
-// === Module 12679: OptInChannelsUtils ===
+// === Module 12690: OptInChannelsUtils ===
 
-// Module 12679 (OptInChannelsUtils)
+// Module 12690 (OptInChannelsUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import router_utils from "router_utils" /* 1100 */;
 import util from "util" /* 1114 */;
@@ -8,8 +8,8 @@ import _modDef2178 from "module_2178" /* 2178 */;
 import useChannelName from "useChannelName" /* 6023 */;
 import fuzzysearchDefault from "fuzzysearch" /* 6798 */;
 import ReadStateActionCreators from "ReadStateActionCreators" /* 7778 */;
-import ChannelListState from "ChannelListState" /* 9994 */;
-import RecentChannelsActionCreators from "RecentChannelsActionCreators" /* 12680 */;
+import ChannelListState from "ChannelListState" /* 9995 */;
+import RecentChannelsActionCreators from "RecentChannelsActionCreators" /* 12691 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildCategoryStore from "GuildCategoryStore" /* 7779 */;
@@ -27,7 +27,7 @@ const Constants = fn(1071);
 ({ Routes: closure_9, ChannelTypes: closure_10 } = Constants);
 const ChannelConstants = fn(5256);
 ({ ChannelFlags: closure_11, StaticChannelRoute: closure_12 } = ChannelConstants);
-const ChannelListGuildActionRow = fn(10000).ChannelListGuildActionRow;
+const ChannelListGuildActionRow = fn(10001).ChannelListGuildActionRow;
 const ReadStateTypes = fn(6267).ReadStateTypes;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/opt_in_channels/OptInChannelsUtils.tsx");

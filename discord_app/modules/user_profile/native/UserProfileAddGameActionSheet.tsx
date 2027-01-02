@@ -1,6 +1,6 @@
-// === Module 15578: UserProfileAddGameActionSheet ===
+// === Module 15582: UserProfileAddGameActionSheet ===
 
-// Module 15578 (UserProfileAddGameActionSheet)
+// Module 15582 (UserProfileAddGameActionSheet)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import getGameMediaRefURLDefault from "getGameMediaRefURL" /* 2161 */;
@@ -12,14 +12,14 @@ import TableRow from "TableRow" /* 7023 */;
 import UserProfileGameWidgetTypes from "UserProfileGameWidgetTypes" /* 8044 */;
 import UnknownGameIcon from "UnknownGameIcon" /* 8391 */;
 import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 9095 */;
-import _mod9883 from "module_9883" /* 9883 */;
-import WidgetUtils from "WidgetUtils" /* 11035 */;
-import GamePlatformBadgeRowDefault from "GamePlatformBadgeRow" /* 13998 */;
-import openUserProfileAddGameActionSheet from "openUserProfileAddGameActionSheet" /* 15577 */;
+import _mod9884 from "module_9884" /* 9884 */;
+import WidgetUtils from "WidgetUtils" /* 11036 */;
+import GamePlatformBadgeRowDefault from "GamePlatformBadgeRow" /* 14005 */;
+import openUserProfileAddGameActionSheet from "openUserProfileAddGameActionSheet" /* 15581 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import WidgetStore from "WidgetStore" /* 11034 */;
+import WidgetStore from "WidgetStore" /* 11035 */;
 
 require = fn;
 const View = fn(17).View;
@@ -255,7 +255,7 @@ export default function UserProfileAddGameActionSheet(widgetType) {
     if (!closure_4) {
       if ("" !== normalizeResult.trim()) {
         const obj2 = { keys: ["label"] };
-        let length = _mod9883.matchSorter(memo1, normalizeResult, obj2).length;
+        let length = _mod9884.matchSorter(memo1, normalizeResult, obj2).length;
       }
       return length;
     }

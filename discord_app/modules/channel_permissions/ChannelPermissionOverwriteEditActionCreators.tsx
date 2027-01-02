@@ -1,13 +1,13 @@
-// === Module 20255: ChannelPermissionOverwriteEditActionCreators ===
+// === Module 20268: ChannelPermissionOverwriteEditActionCreators ===
 
-// Module 20255 (ChannelPermissionOverwriteEditActionCreators)
+// Module 20268 (ChannelPermissionOverwriteEditActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import util from "util" /* 1114 */;
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 6117 */;
-import ChannelPermissionOverwriteEditUtils from "ChannelPermissionOverwriteEditUtils" /* 20251 */;
+import ChannelPermissionOverwriteEditUtils from "ChannelPermissionOverwriteEditUtils" /* 20264 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
-import ChannelPermissionOverwriteEditStore from "ChannelPermissionOverwriteEditStore" /* 20250 */;
+import ChannelPermissionOverwriteEditStore from "ChannelPermissionOverwriteEditStore" /* 20263 */;
 
 require = fn;
 function dispatchEditFailure(channelId, overwriteId, mutations) {
@@ -30,7 +30,7 @@ let closure_11 = async function _runEditValidation(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "Icon", done: null };
     }
   } else {
     try {
@@ -92,7 +92,7 @@ let closure_11 = async function _runEditValidation(arg0) {
               closure_133_12(closure_132_0, closure_132_1);
               c6 = 0;
               c8 = 3;
-              return { value: "JSON", done: null };
+              return { value: "Icon", done: null };
             }
           } else if (arg0 === 1) {
             c8 = 3;
@@ -150,7 +150,7 @@ let closure_13 = async function _runEditDrain(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "Icon", done: null };
     }
   } else {
     try {
@@ -252,7 +252,7 @@ let closure_13 = async function _runEditDrain(arg0) {
             closure_132_12(closure_131_0, closure_131_1);
           }
           c8 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
         c6 = 0;
         closure_132_8.delete(closure_131_2);
@@ -293,7 +293,7 @@ let closure_14 = async function _drainPendingEdits(arg0) {
       let obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "Icon", done: null };
     }
   } else {
     try {
@@ -322,7 +322,7 @@ let closure_14 = async function _drainPendingEdits(arg0) {
                 const obj2 = { value, done: true };
                 return obj2;
               } else {
-                return { value: "JSON", done: null };
+                return { value: "Icon", done: null };
               }
             } else {
               try {
@@ -344,7 +344,7 @@ let closure_14 = async function _drainPendingEdits(arg0) {
                     const readyEdits = c5.getReadyEdits(closure_2_0, closure_2_1);
                     if (0 === readyEdits.length) {
                       c7 = 3;
-                      const obj4 = { value: { v: "diversity" }, done: true };
+                      const obj4 = { value: { v: "DARK" }, done: true };
                       return obj4;
                     } else {
                       const mapped = readyEdits.map((editId) => ({ flagKey: String(editId.flag), editId: editId.editId }));
@@ -352,8 +352,8 @@ let closure_14 = async function _drainPendingEdits(arg0) {
                       const channel = tmp50.getChannel(closure_2_0);
                       let channelPermissionOverwrite;
                       if (null != channel) {
-                        channelPermissionOverwrite = closure_0(20251).getChannelPermissionOverwrite(channel, closure_2_1);
-                        const obj10 = closure_0(20251);
+                        channelPermissionOverwrite = closure_0(20264).getChannelPermissionOverwrite(channel, closure_2_1);
+                        const obj10 = closure_0(20264);
                       }
                       if (null == channelPermissionOverwrite) {
                         c6 = 1;
@@ -365,7 +365,7 @@ let closure_14 = async function _drainPendingEdits(arg0) {
                         while (closure_0 !== undefined) {
                           c5 = 1;
                           ({ flag, value } = nextResult);
-                          let obj11 = closure_0(20251);
+                          let obj11 = closure_0(20264);
                           channelPermissionOverwrite = obj11.applyChannelPermissionOverwriteEdit(channelPermissionOverwrite, flag, value);
                           c5 = 0;
                           continue;
@@ -389,7 +389,7 @@ let closure_14 = async function _drainPendingEdits(arg0) {
                     return obj7;
                   } else {
                     c7 = 3;
-                    const obj8 = { value: { v: "diversity" }, done: true };
+                    const obj8 = { value: { v: "DARK" }, done: true };
                     return obj8;
                   }
                 } else if (2 === tmp8) {
@@ -435,7 +435,7 @@ let closure_14 = async function _drainPendingEdits(arg0) {
                     return obj14;
                   } else {
                     c7 = 3;
-                    return { value: "JSON", done: null };
+                    return { value: "Icon", done: null };
                   }
                 } else if (arg0 === 1) {
                   c7 = 3;
@@ -555,7 +555,7 @@ let closure_14 = async function _drainPendingEdits(arg0) {
     }
   }
 };
-let closure_6 = fn(20250).getChannelPermissionOverwriteResourceKey;
+let closure_6 = fn(20263).getChannelPermissionOverwriteResourceKey;
 let closure_7 = 0;
 const set = new Set();
 const size = fn(2);

@@ -1,9 +1,9 @@
-// === Module 10550: UndoPendingPlanChangeButton ===
+// === Module 10551: UndoPendingPlanChangeButton ===
 
-// Module 10550 (UndoPendingPlanChangeButton)
+// Module 10551 (UndoPendingPlanChangeButton)
 import nativeDefault from "native" /* 575 */;
 import v1 from "v1" /* 1273 */;
-import BillingActionCreators from "BillingActionCreators" /* 10461 */;
+import BillingActionCreators from "BillingActionCreators" /* 10462 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
@@ -82,7 +82,7 @@ export default function UndoPendingPlanChangeButton(subscription) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -133,7 +133,7 @@ export default function UndoPendingPlanChangeButton(subscription) {
           c3 = 0;
           closure_128_1(false);
           c4 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } catch (tmp22) {
         closure_2 = tmp22;
@@ -149,7 +149,7 @@ export default function UndoPendingPlanChangeButton(subscription) {
   const tmp = closure_9();
   [tmp3, c1] = noop.useState(false);
   const tmp2 = _slicedToArray(noop.useState(false), 2);
-  const appleSubscriptionOwnership = subscription(10545).useAppleSubscriptionOwnership(subscription);
+  const appleSubscriptionOwnership = subscription(10546).useAppleSubscriptionOwnership(subscription);
   if (subscription.isACOM) {
     if (null != subscription.renewalMutations) {
       if (subscription.isOnPlatformMatchingExternalPaymentGateway) {

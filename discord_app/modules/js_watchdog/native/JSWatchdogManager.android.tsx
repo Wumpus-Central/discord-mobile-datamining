@@ -1,10 +1,10 @@
-// === Module 20866: JSWatchdogManager ===
+// === Module 20879: JSWatchdogManager ===
 
-// Module 20866 (JSWatchdogManager)
+// Module 20879 (JSWatchdogManager)
 import LoggerDefault from "Logger" /* 3 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import TTIAnalyticsUtils from "TTIAnalyticsUtils" /* 9956 */;
+import TTIAnalyticsUtils from "TTIAnalyticsUtils" /* 9957 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7786 */;
 
@@ -66,7 +66,7 @@ prototype["ping"] = function ping() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -206,7 +206,7 @@ prototype["startWatchdog"] = function startWatchdog() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -224,7 +224,7 @@ prototype["startWatchdog"] = function startWatchdog() {
             closure_128_0 = undefined;
             closure_128_1 = undefined;
             if (null == self._timeoutId) {
-              if (null != tmp2(20867)) {
+              if (null != tmp2(20880)) {
                 dependencyMap = 1;
                 c3 = 1;
                 const obj4 = { value: self.getCurrentSessionId(), done: false };
@@ -244,7 +244,7 @@ prototype["startWatchdog"] = function startWatchdog() {
               closure_129_0._enabled = true;
               if (closure_129_0._pingCompleted) {
                 let checkForStallReportResult;
-                const obj = tmp2(20867);
+                const obj = tmp2(20880);
                 if (obj != null) {
                   checkForStallReportResult = obj.checkForStallReport();
                 }
@@ -302,7 +302,7 @@ prototype["getCurrentSessionId"] = function getCurrentSessionId() {
         const obj4 = { value, done: true };
         return obj4;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -323,7 +323,7 @@ prototype["getCurrentSessionId"] = function getCurrentSessionId() {
                 const uuid = closure_129_0._cachedSession.uuid;
                 c3 = 3;
               }
-              obj2 = tmp2(9942);
+              obj2 = tmp2(9943);
             }
             dependencyMap = 1;
             c3 = 1;

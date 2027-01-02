@@ -1,6 +1,6 @@
-// === Module 10008: Channels ===
+// === Module 10009: Channels ===
 
-// Module 10008 (Channels)
+// Module 10009 (Channels)
 import ChannelRecord from "ChannelRecord" /* 5253 */;
 import DatabaseDaosDefault from "DatabaseDaos" /* 5277 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;

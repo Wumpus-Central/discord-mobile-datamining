@@ -2,7 +2,7 @@
 
 // Module 11174 (EditIcon)
 import nativeDefault from "native" /* 575 */;
-import PencilIcon from "PencilIcon" /* 10250 */;
+import PencilIcon from "PencilIcon" /* 10251 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

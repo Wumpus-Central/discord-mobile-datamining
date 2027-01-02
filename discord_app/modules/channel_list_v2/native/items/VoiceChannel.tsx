@@ -1,14 +1,14 @@
-// === Module 19101: VoiceChannel ===
+// === Module 19124: VoiceChannel ===
 
-// Module 19101 (VoiceChannel)
+// Module 19124 (VoiceChannel)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import getChannelA11yLabelDefault from "getChannelA11yLabel" /* 9459 */;
-import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10881 */;
-import useEmbeddedAppsForChannelDefault from "useEmbeddedAppsForChannel" /* 13716 */;
+import getChannelA11yLabelDefault from "getChannelA11yLabel" /* 9460 */;
+import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10882 */;
+import useEmbeddedAppsForChannelDefault from "useEmbeddedAppsForChannel" /* 13723 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import CollapsedVoiceChannelStore from "CollapsedVoiceChannelStore" /* 9993 */;
+import CollapsedVoiceChannelStore from "CollapsedVoiceChannelStore" /* 9994 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
 import ReadStateStore from "ReadStateStore" /* 5577 */;
 import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6266 */;
@@ -33,7 +33,7 @@ let closure_19 = async function _handleVoiceChannelPress(arg0) {
     }
     await require("asyncRequireImpl")(paths[15], paths.paths);
     value.openGuildVoiceModal(closure_129_0, "Channel List");
-    await "JSON";
+    await "Icon";
     return value.openMemberVerificationModal(closure_129_1);
   })();
 };

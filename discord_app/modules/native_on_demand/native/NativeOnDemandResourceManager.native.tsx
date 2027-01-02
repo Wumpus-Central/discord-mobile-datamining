@@ -1,6 +1,6 @@
-// === Module 20883: NativeOnDemandResourceManager ===
+// === Module 20896: NativeOnDemandResourceManager ===
 
-// Module 20883 (NativeOnDemandResourceManager)
+// Module 20896 (NativeOnDemandResourceManager)
 import AudioActionCreatorsDefault from "AudioActionCreators" /* 5753 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import MediaEngineStore from "MediaEngineStore" /* 2140 */;
@@ -41,7 +41,7 @@ const prototype = function NativeOnDemandResourceManager() {
         const obj7 = { value, done: true };
         return obj7;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {

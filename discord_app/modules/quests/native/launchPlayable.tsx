@@ -1,13 +1,13 @@
-// === Module 17937: launchPlayable ===
+// === Module 17942: launchPlayable ===
 
-// Module 17937 (launchPlayable)
+// Module 17942 (launchPlayable)
 import LoggerDefault from "Logger" /* 3 */;
 import RootNavigationRef from "RootNavigationRef" /* 5544 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
 import FramesStore from "FramesStore" /* 5579 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import PlayableStore from "PlayableStore" /* 12344 */;
+import PlayableStore from "PlayableStore" /* 12355 */;
 
 require = fn;
 let closure_12 = async function _launchPlayable(arg0, arg1, arg2) {
@@ -28,7 +28,7 @@ let closure_12 = async function _launchPlayable(arg0, arg1, arg2) {
         let obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -66,7 +66,7 @@ let closure_12 = async function _launchPlayable(arg0, arg1, arg2) {
                     const obj2 = { value, done: true };
                     return obj2;
                   } else {
-                    return { value: "JSON", done: null };
+                    return { value: "Icon", done: null };
                   }
                 } else {
                   try {
@@ -143,14 +143,14 @@ let closure_12 = async function _launchPlayable(arg0, arg1, arg2) {
                           closure_0(8040).leaveFrame(frame.id);
                           const obj5 = closure_0(8040);
                         }
-                        closure_129_5.id = closure_0(17938).recordPlayableLaunch(closure_129_0, closure_129_2);
-                        const obj6 = closure_0(17938);
+                        closure_129_5.id = closure_0(17943).recordPlayableLaunch(closure_129_0, closure_129_2);
+                        const obj6 = closure_0(17943);
                         const obj13 = { applicationId: closure_129_0.applicationId, surface, analyticsContext: null };
                         const obj14 = { isStart: true, analyticsLocations: closure_129_1 };
                         obj13.analyticsContext = obj14;
-                        closure_128_1 = tmp3(10110).launchFrame(obj13);
-                        const obj7 = tmp3(10110);
-                        tmp3(10110).demoteMainFrame(closure_1_9(closure_129_0.applicationId, surface));
+                        closure_128_1 = tmp3(10111).launchFrame(obj13);
+                        const obj7 = tmp3(10111);
+                        tmp3(10111).demoteMainFrame(closure_1_9(closure_129_0.applicationId, surface));
                         dependencyMap = 1;
                         c3 = 3;
                         c4 = 1;
@@ -161,7 +161,7 @@ let closure_12 = async function _launchPlayable(arg0, arg1, arg2) {
                         const error = new Error("Application cannot launch a contextless frame");
                         throw error;
                       }
-                      obj4 = closure_0(12378);
+                      obj4 = closure_0(12389);
                     }
                   } catch (tmp69) {
                     if (tmp4 === dependencyMap) {
@@ -188,8 +188,8 @@ let closure_12 = async function _launchPlayable(arg0, arg1, arg2) {
                 isPendingLaunchResult = c7.isPendingLaunch(closure_1_5.id);
               }
               if (isPendingLaunchResult) {
-                const result = closure_0(17938).completePlayableLaunch(closure_1_5.id, { success: false });
-                const obj = closure_0(17938);
+                const result = closure_0(17943).completePlayableLaunch(closure_1_5.id, { success: false });
+                const obj = closure_0(17943);
               }
               closure_1_5.id = null;
               let tmp7 = null != c6;
@@ -288,7 +288,7 @@ let closure_12 = async function _launchPlayable(arg0, arg1, arg2) {
             closure_131_10();
             closure_132_11 = false;
             c8 = 3;
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           } else {
             closure_132_10.error("Playable launch failed", closure_131_11);
             closure_131_10();
@@ -362,7 +362,7 @@ let closure_12 = async function _launchPlayable(arg0, arg1, arg2) {
         closure_131_10();
         closure_132_11 = false;
         c8 = 3;
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       } catch (tmp86) {
         closure_5 = tmp86;
         if (tmp5 === c6) {

@@ -1,9 +1,9 @@
-// === Module 11498: BrowserPlusIcon ===
+// === Module 11502: BrowserPlusIcon ===
 
-// Module 11498 (BrowserPlusIcon)
+// Module 11502 (BrowserPlusIcon)
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage from "BaseIconImage" /* 6121 */;
-import _mod11499 from "module_11499" /* 11499 */;
+import _mod11503 from "module_11503" /* 11503 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function BrowserPlusIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod11499, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod11503, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

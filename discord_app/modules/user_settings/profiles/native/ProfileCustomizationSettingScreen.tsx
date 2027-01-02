@@ -1,17 +1,17 @@
-// === Module 17294: ProfileCustomizationSettingScreen ===
+// === Module 17299: ProfileCustomizationSettingScreen ===
 
-// Module 17294 (ProfileCustomizationSettingScreen)
+// Module 17299 (ProfileCustomizationSettingScreen)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5786 */;
-import GuildIdentityActionCreators from "GuildIdentityActionCreators" /* 10647 */;
-import UserSettingsEditUserProfileDefault from "UserSettingsEditUserProfile" /* 17295 */;
-import UserSettingsEditGuildProfileDefault from "UserSettingsEditGuildProfile" /* 17332 */;
+import GuildIdentityActionCreators from "GuildIdentityActionCreators" /* 10648 */;
+import UserSettingsEditUserProfileDefault from "UserSettingsEditUserProfile" /* 17300 */;
+import UserSettingsEditGuildProfileDefault from "UserSettingsEditGuildProfile" /* 17337 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import noop from "module_19" /* 19 */;
-import ProfileCustomizationNavigationStore from "ProfileCustomizationNavigationStore" /* 10646 */;
+import ProfileCustomizationNavigationStore from "ProfileCustomizationNavigationStore" /* 10647 */;
 import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8900 */;
-import WidgetStore from "WidgetStore" /* 11034 */;
+import WidgetStore from "WidgetStore" /* 11035 */;
 
 const require = globalThis.__r;
 

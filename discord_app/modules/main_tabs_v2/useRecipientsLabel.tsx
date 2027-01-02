@@ -1,6 +1,6 @@
-// === Module 10879: useRecipientsLabel ===
+// === Module 10880: useRecipientsLabel ===
 
-// Module 10879 (useRecipientsLabel)
+// Module 10880 (useRecipientsLabel)
 import util from "util" /* 1114 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
 import noop from "module_19" /* 19 */;

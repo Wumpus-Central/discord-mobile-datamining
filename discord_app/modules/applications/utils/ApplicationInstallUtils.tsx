@@ -3,7 +3,7 @@
 // Module 11244 (ApplicationInstallUtils)
 import isConjureApplicationDefault from "isConjureApplication" /* 5583 */;
 import ApplicationIntegrationType from "ApplicationIntegrationType" /* 8072 */;
-import ApplicationCommandIndexStore from "ApplicationCommandIndexStore" /* 10168 */;
+import ApplicationCommandIndexStore from "ApplicationCommandIndexStore" /* 10169 */;
 
 require = fn;
 const BuiltInSectionId = fn(6896).BuiltInSectionId;

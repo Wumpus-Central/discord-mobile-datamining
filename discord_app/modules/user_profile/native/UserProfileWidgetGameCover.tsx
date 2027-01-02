@@ -1,12 +1,12 @@
-// === Module 15594: UserProfileWidgetGameCover ===
+// === Module 15598: UserProfileWidgetGameCover ===
 
-// Module 15594 (UserProfileWidgetGameCover)
+// Module 15598 (UserProfileWidgetGameCover)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import useGameNameAndCoverImageDefault from "useGameNameAndCoverImage" /* 15593 */;
-import GameCoverImageDefault from "GameCoverImage" /* 15595 */;
-import UserProfileWidgetRemoveGameButtonDefault from "UserProfileWidgetRemoveGameButton" /* 15596 */;
-import useWidgetGamePressDefault from "useWidgetGamePress" /* 15597 */;
+import useGameNameAndCoverImageDefault from "useGameNameAndCoverImage" /* 15597 */;
+import GameCoverImageDefault from "GameCoverImage" /* 15599 */;
+import UserProfileWidgetRemoveGameButtonDefault from "UserProfileWidgetRemoveGameButton" /* 15600 */;
+import useWidgetGamePressDefault from "useWidgetGamePress" /* 15601 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

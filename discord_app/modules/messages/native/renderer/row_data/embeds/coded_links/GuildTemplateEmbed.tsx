@@ -1,6 +1,6 @@
-// === Module 15527: GuildTemplateEmbed ===
+// === Module 15531: GuildTemplateEmbed ===
 
-// Module 15527 (GuildTemplateEmbed)
+// Module 15531 (GuildTemplateEmbed)
 import _mod17 from "module_17" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
@@ -8,9 +8,9 @@ import Constants from "Constants" /* 6038 */;
 import GuildTemplatesConstants from "GuildTemplatesConstants" /* 6233 */;
 import RowGeneratorStyleSheet from "RowGeneratorStyleSheet" /* 8593 */;
 import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 8619 */;
-import _modDef13095 from "module_13095" /* 13095 */;
-import _modDef13096 from "module_13096" /* 13096 */;
-import _modDef15528 from "module_15528" /* 15528 */;
+import _modDef13106 from "module_13106" /* 13106 */;
+import _modDef13107 from "module_13107" /* 13107 */;
+import _modDef15532 from "module_15532" /* 15532 */;
 import GuildTemplateStore from "GuildTemplateStore" /* 6232 */;
 import size from "module_2" /* 2 */;
 
@@ -42,9 +42,9 @@ export function createGuildTemplateEmbed(code, theme) {
     const intl2 = util.intl;
     obj.titleText = intl2.string(util.t.A6MwXE);
     if (obj3.isThemeDark(theme)) {
-      let tmpResult = _modDef13095;
+      let tmpResult = _modDef13106;
     } else {
-      tmpResult = _modDef13096;
+      tmpResult = _modDef13107;
     }
     obj.thumbnailUrl = Image.resolveAssetSource(tmpResult).uri;
     obj.thumbnailBackgroundColor = colors.thumbnailBackgroundColor;
@@ -63,7 +63,7 @@ export function createGuildTemplateEmbed(code, theme) {
     obj10.titleColor = colors.titleColor;
     obj10.subtitle = formatToPlainStringResult;
     obj10.subtitleColor = colors.subtitleColor;
-    obj10.thumbnailUrl = Image.resolveAssetSource(_modDef15528).uri;
+    obj10.thumbnailUrl = Image.resolveAssetSource(_modDef15532).uri;
     ({ acceptLabelGreenColor: obj6.acceptLabelColor, acceptLabelGreenBackgroundColor: obj6.acceptLabelBackgroundColor } = colors);
     const intl6 = util.intl;
     obj10.acceptLabelText = intl6.string(util.t["a3Gl+e"]);

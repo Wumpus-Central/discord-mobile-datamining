@@ -1,6 +1,6 @@
-// === Module 15331: ConjureAppChannelSheet ===
+// === Module 15335: ConjureAppChannelSheet ===
 
-// Module 15331 (ConjureAppChannelSheet)
+// Module 15335 (ConjureAppChannelSheet)
 import nativeDefault from "native" /* 575 */;
 import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5835 */;
 import Stack_Stack from "Stack/Stack" /* 5925 */;
@@ -11,18 +11,18 @@ import TableRowGroup from "TableRowGroup" /* 7114 */;
 import conjureDMAppChannel from "conjureDMAppChannel" /* 7908 */;
 import ChannelSettingsActionCreatorsDefault from "ChannelSettingsActionCreators" /* 8445 */;
 import openChannelSecondaryViewChatDefault from "openChannelSecondaryViewChat" /* 9310 */;
-import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10927 */;
-import ConjureRemixSheet from "ConjureRemixSheet" /* 11022 */;
-import pinConjureApp from "pinConjureApp" /* 11044 */;
-import openConjureHomeScreenDefault from "openConjureHomeScreen" /* 11047 */;
+import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10928 */;
+import ConjureRemixSheet from "ConjureRemixSheet" /* 11023 */;
+import pinConjureApp from "pinConjureApp" /* 11045 */;
+import openConjureHomeScreenDefault from "openConjureHomeScreen" /* 11048 */;
 import ConjureSettingsSheet from "ConjureSettingsSheet" /* 11074 */;
 import openConjureContextualComposerDefault from "openConjureContextualComposer" /* 11361 */;
-import AppChannelIconDefault from "AppChannelIcon" /* 12477 */;
-import openConjureAppChannelSheet from "openConjureAppChannelSheet" /* 15329 */;
-import AnimatedPressableOpacityDefault from "AnimatedPressableOpacity" /* 15332 */;
-import ConjureSurfaceOrderSheet from "ConjureSurfaceOrderSheet" /* 15334 */;
+import AppChannelIconDefault from "AppChannelIcon" /* 12488 */;
+import openConjureAppChannelSheet from "openConjureAppChannelSheet" /* 15333 */;
+import AnimatedPressableOpacityDefault from "AnimatedPressableOpacity" /* 15336 */;
+import ConjureSurfaceOrderSheet from "ConjureSurfaceOrderSheet" /* 15338 */;
 import noop from "module_19" /* 19 */;
-import ChannelMemberCountStore from "ChannelMemberCountStore" /* 15328 */;
+import ChannelMemberCountStore from "ChannelMemberCountStore" /* 15332 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
 import ConjurePinnedAppsStore from "ConjurePinnedAppsStore" /* 7995 */;

@@ -30,7 +30,12 @@ function getPreviewTargetLabel(view) {
     return intl2.string(_modDef4499["2940LX"]);
   } else if ("bot" === mode) {
     const intl = util.intl;
-    return intl.string(_modDef4499.tjpaGN);
+    if (true === view.commandsOnly) {
+      let tjpaGN = _modDef4499["77MiS4"];
+    } else {
+      tjpaGN = _modDef4499.tjpaGN;
+    }
+    return intl.string(tjpaGN);
   }
 }
 const size = fn(2);
@@ -46,6 +51,7 @@ export function previewTargets(modes, frameSurfaceOptions) {
   if (views1 === undefined) {
     items1 = [];
   }
+  let commandsOnlyBot = arg4;
   return modes.flatMap((mode) => {
     if ("frame" === mode) {
       if (items1.length > 0) {
@@ -66,6 +72,17 @@ export function previewTargets(modes, frameSurfaceOptions) {
         const obj = { mode, surface };
       });
     } else {
+      if ("bot" === mode) {
+        commandsOnlyBot = undefined;
+        if (commandsOnlyBot != null) {
+          commandsOnlyBot = commandsOnlyBot.commandsOnlyBot;
+        }
+        if (true === commandsOnlyBot) {
+          const obj2 = { mode, commandsOnly: true };
+          items = [obj2];
+          mapped = items;
+        }
+      }
       let obj = { mode };
       mapped = [obj];
     }
@@ -283,7 +300,12 @@ export { getPreviewTargetLabel };
 export function getPreviewTabLabel(mode, previewTargetKeyResult) {
   if ("bot" === mode.mode) {
     const intl = util.intl;
-    return intl.string(_modDef4499.gThNz6);
+    if (true === mode.commandsOnly) {
+      let gThNz6 = _modDef4499["77MiS4"];
+    } else {
+      gThNz6 = _modDef4499.gThNz6;
+    }
+    return intl.string(gThNz6);
   } else {
     if ("frame" === mode.mode) {
       if (null != mode.view) {

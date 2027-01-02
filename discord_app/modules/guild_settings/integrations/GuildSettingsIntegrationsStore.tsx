@@ -1,12 +1,12 @@
-// === Module 21113: GuildSettingsIntegrationsStore ===
+// === Module 21126: GuildSettingsIntegrationsStore ===
 
-// Module 21113 (GuildSettingsIntegrationsStore)
+// Module 21126 (GuildSettingsIntegrationsStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import WebhooksActionCreatorsDefault from "WebhooksActionCreators" /* 20261 */;
+import WebhooksActionCreatorsDefault from "WebhooksActionCreators" /* 20274 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
-import WebhooksStore from "WebhooksStore" /* 20260 */;
-import GuildSettingsStore from "GuildSettingsStore" /* 9449 */;
+import WebhooksStore from "WebhooksStore" /* 20273 */;
+import GuildSettingsStore from "GuildSettingsStore" /* 9450 */;
 import apply from "apply" /* 12 */;
 
 function handleSetSection(section) {

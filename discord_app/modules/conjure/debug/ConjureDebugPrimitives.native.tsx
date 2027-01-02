@@ -1,7 +1,7 @@
-// === Module 19975: debug/ConjureDebugPrimitives ===
+// === Module 19987: debug/ConjureDebugPrimitives ===
 
-// Module 19975 (debug/ConjureDebugPrimitives)
-import ConjureDebugPrimitives from "ConjureDebugPrimitives" /* 19973 */;
+// Module 19987 (debug/ConjureDebugPrimitives)
+import ConjureDebugPrimitives from "ConjureDebugPrimitives" /* 19985 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/debug/ConjureDebugPrimitives.native.tsx");

@@ -1,6 +1,6 @@
-// === Module 17785: OrbsArcadeNativeConstants ===
+// === Module 17790: OrbsArcadeNativeConstants ===
 
-// Module 17785 (OrbsArcadeNativeConstants)
+// Module 17790 (OrbsArcadeNativeConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/orbs_arcade/native/OrbsArcadeNativeConstants.tsx");

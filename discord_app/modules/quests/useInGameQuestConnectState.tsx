@@ -1,6 +1,6 @@
-// === Module 15190: useInGameQuestConnectState ===
+// === Module 15194: useInGameQuestConnectState ===
 
-// Module 15190 (useInGameQuestConnectState)
+// Module 15194 (useInGameQuestConnectState)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/quests/useInGameQuestConnectState.tsx");

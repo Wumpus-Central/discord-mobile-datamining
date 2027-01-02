@@ -1,7 +1,7 @@
-// === Module 9552: useSecureFramesPairwiseFingerprint ===
+// === Module 9553: useSecureFramesPairwiseFingerprint ===
 
-// Module 9552 (useSecureFramesPairwiseFingerprint)
-import SecureFramesBoundPairwiseFingerprint from "SecureFramesBoundPairwiseFingerprint" /* 9553 */;
+// Module 9553 (useSecureFramesPairwiseFingerprint)
+import SecureFramesBoundPairwiseFingerprint from "SecureFramesBoundPairwiseFingerprint" /* 9554 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;

@@ -1,10 +1,10 @@
-// === Module 16579: ProfileReadStateActionCreators ===
+// === Module 16584: ProfileReadStateActionCreators ===
 
-// Module 16579 (ProfileReadStateActionCreators)
+// Module 16584 (ProfileReadStateActionCreators)
 import LoggerDefault from "Logger" /* 3 */;
 import ProfileReadStateUtils from "ProfileReadStateUtils" /* 8050 */;
 import ProfileReadStateSection from "ProfileReadStateSection" /* 8051 */;
-import ProfileWidgetReadStateExperiment from "ProfileWidgetReadStateExperiment" /* 16550 */;
+import ProfileWidgetReadStateExperiment from "ProfileWidgetReadStateExperiment" /* 16555 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import WishlistStore from "WishlistStore" /* 8987 */;
 import UserStore from "UserStore" /* 1392 */;
@@ -53,7 +53,7 @@ let closure_11 = async function _ackProfileSection(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "Icon", done: null };
     }
   } else {
     try {
@@ -172,7 +172,7 @@ let closure_12 = async function _sendAck(arg0) {
       if (id !== closure_132_1) {
         c7 = 0;
         c9 = 3;
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       } else {
         const obj8 = { type: "PROFILE_READ_STATE_ACK", ownerId: closure_132_0, ackedAt: null };
         const result = closure_133_0(closure_133_2[7]).parseProfileReadState(closure_132_3.body);

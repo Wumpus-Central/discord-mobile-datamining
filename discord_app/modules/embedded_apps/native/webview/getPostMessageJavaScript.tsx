@@ -1,6 +1,6 @@
-// === Module 14924: getPostMessageJavaScript ===
+// === Module 14928: getPostMessageJavaScript ===
 
-// Module 14924 (getPostMessageJavaScript)
+// Module 14928 (getPostMessageJavaScript)
 import EmbeddedAppConstants from "EmbeddedAppConstants" /* 8071 */;
 import size from "module_2" /* 2 */;
 

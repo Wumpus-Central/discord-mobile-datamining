@@ -1,6 +1,6 @@
-// === Module 12748: ExecutedApplicationCommandPopout ===
+// === Module 12759: ExecutedApplicationCommandPopout ===
 
-// Module 12748 (ExecutedApplicationCommandPopout)
+// Module 12759 (ExecutedApplicationCommandPopout)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
 import utils_AvatarUtils from "utils/AvatarUtils" /* 1421 */;
@@ -15,7 +15,7 @@ import ToastUtils from "ToastUtils" /* 6116 */;
 import FastImageDefault from "FastImage" /* 6122 */;
 import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8486 */;
 import InteractionActionCreatorsAll from "InteractionActionCreators" /* 8867 */;
-import NativeCommandClipboardModuleDefault from "NativeCommandClipboardModule" /* 12749 */;
+import NativeCommandClipboardModuleDefault from "NativeCommandClipboardModule" /* 12760 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
@@ -24,7 +24,7 @@ import GuildStore from "GuildStore" /* 5262 */;
 import MessageStore from "MessageStore" /* 6334 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
 import UserStore from "UserStore" /* 1392 */;
-import ApplicationCommandIndexStore from "ApplicationCommandIndexStore" /* 10168 */;
+import ApplicationCommandIndexStore from "ApplicationCommandIndexStore" /* 10169 */;
 
 require = fn;
 function getCommandOptionComponents(option) {

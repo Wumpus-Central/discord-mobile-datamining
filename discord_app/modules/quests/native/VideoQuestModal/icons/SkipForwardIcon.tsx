@@ -1,6 +1,6 @@
-// === Module 17731: SkipForwardIcon ===
+// === Module 17736: SkipForwardIcon ===
 
-// Module 17731 (SkipForwardIcon)
+// Module 17736 (SkipForwardIcon)
 import inlineStyles from "inlineStyles" /* 8277 */;
 import noop from "module_19" /* 19 */;
 

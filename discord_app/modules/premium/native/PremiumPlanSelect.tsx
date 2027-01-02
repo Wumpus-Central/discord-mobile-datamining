@@ -1,6 +1,6 @@
-// === Module 14794: PremiumPlanSelect ===
+// === Module 14798: PremiumPlanSelect ===
 
-// Module 14794 (PremiumPlanSelect)
+// Module 14798 (PremiumPlanSelect)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
@@ -16,18 +16,18 @@ import actions_BillingActionCreators from "actions/BillingActionCreators" /* 615
 import SubscriptionPlanActionCreators from "SubscriptionPlanActionCreators" /* 7917 */;
 import ProductIds from "ProductIds" /* 8794 */;
 import NitroWheelIcon from "NitroWheelIcon" /* 8917 */;
-import PremiumBundledPlansUtils from "PremiumBundledPlansUtils" /* 10348 */;
-import PremiumAnalyticsUtils from "PremiumAnalyticsUtils" /* 10493 */;
-import PaymentFlowStartedTriggerPoint from "PaymentFlowStartedTriggerPoint" /* 10508 */;
-import openPremiumPlanWhatYouLoseActionSheetDefault from "openPremiumPlanWhatYouLoseActionSheet" /* 10526 */;
-import PremiumPlanWhatYouLoseActionSheet from "PremiumPlanWhatYouLoseActionSheet" /* 10527 */;
-import TreasureChestBannerSpotIllustration from "TreasureChestBannerSpotIllustration" /* 14796 */;
-import _modDef14800 from "module_14800" /* 14800 */;
-import _modDef14801 from "module_14801" /* 14801 */;
-import _modDef14802 from "module_14802" /* 14802 */;
-import _modDef14803 from "module_14803" /* 14803 */;
+import PremiumBundledPlansUtils from "PremiumBundledPlansUtils" /* 10349 */;
+import PremiumAnalyticsUtils from "PremiumAnalyticsUtils" /* 10494 */;
+import PaymentFlowStartedTriggerPoint from "PaymentFlowStartedTriggerPoint" /* 10509 */;
+import openPremiumPlanWhatYouLoseActionSheetDefault from "openPremiumPlanWhatYouLoseActionSheet" /* 10527 */;
+import PremiumPlanWhatYouLoseActionSheet from "PremiumPlanWhatYouLoseActionSheet" /* 10528 */;
+import TreasureChestBannerSpotIllustration from "TreasureChestBannerSpotIllustration" /* 14800 */;
 import _modDef14804 from "module_14804" /* 14804 */;
 import _modDef14805 from "module_14805" /* 14805 */;
+import _modDef14806 from "module_14806" /* 14806 */;
+import _modDef14807 from "module_14807" /* 14807 */;
+import _modDef14808 from "module_14808" /* 14808 */;
+import _modDef14809 from "module_14809" /* 14809 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -181,21 +181,21 @@ function PlanRow(plan) {
     tmp20 = 0 !== plan.numPremiumGuild;
   }
   if (null == plan.premiumTier) {
-    let tmp7Result = require("module_14800");
+    let tmp7Result = require("module_14804");
   } else if (0 !== plan.numPremiumGuild) {
     if (plan.premiumTier === closure_19.TIER_1) {
-      tmp7Result = require("module_14804");
+      tmp7Result = require("module_14808");
     } else {
-      tmp7Result = require("module_14805");
+      tmp7Result = require("module_14809");
     }
   } else {
     const premiumTier = plan.premiumTier;
     if (closure_19.TIER_0 === premiumTier) {
-      tmp7Result = require("module_14801");
+      tmp7Result = require("module_14805");
     } else if (closure_19.TIER_1 === premiumTier) {
-      tmp7Result = require("module_14802");
+      tmp7Result = require("module_14806");
     } else if (closure_19.TIER_2 === premiumTier) {
-      tmp7Result = require("module_14803");
+      tmp7Result = require("module_14807");
     }
   }
   const intl2 = tmp5(subscription[22]).intl;
@@ -420,7 +420,7 @@ function PlanSection(showBoostOnlyLabels) {
                   importer() {
                               return shouldShowModernBoostFlow(recommendedBoostCount[51])(recommendedBoostCount[50], recommendedBoostCount.paths).then((result) => {
                                 closure_0 = result.default;
-                                return /* F150816 */ function() { ... };
+                                return /* F150970 */ function() { ... };
                               });
                             },
                   hideActionSheet: true,
@@ -679,7 +679,7 @@ function PlanSections(showCurrentPlan) {
 get_ActivityIndicator = fn(17);
 ({ View: closure_6, ScrollView: metroImportDefault } = get_ActivityIndicator);
 let useNativeCheckoutStore = fn(6190).useNativeCheckoutStore;
-const PremiumPlanSelectStore = fn(14795);
+const PremiumPlanSelectStore = fn(14799);
 ({ setIsPurchasing: map1, usePremiumPlanSelectStore: closure_14 } = PremiumPlanSelectStore);
 const PremiumConstants = fn(1394);
 ({ GUILD_BOOST_COST_FOR_PREMIUM_USER_DISCOUNT_PERCENT: closure_15, NUM_FREE_GUILD_BOOSTS_WITH_PREMIUM: closure_16, PRICE_PLACEHOLDER: closure_17, PremiumSubscriptionSKUs: closure_18, PremiumTypes: closure_19, SubscriptionIntervalTypes: closure_20, SubscriptionPlans: closure_21 } = PremiumConstants);
@@ -727,7 +727,7 @@ obj2.nitroBannerText = { textAlign: "center" };
 let obj8 = { alignItems: "center", paddingTop: nativeDefault.space.PX_16, paddingHorizontal: USER_SETTINGS_CONTAINER_HORIZONTAL_PADDING };
 obj2.recommendedText = { color: nativeDefault.unsafe_rawColors.GUILD_BOOSTING_PINK };
 let closure_33 = createStyles.createStyles(obj2);
-let closure_36 = { [_modDef14803]: "imgWumpusNitro", [_modDef14805]: "imgWumpusNitroBoost", [_modDef14802]: "imgWumpusNitroClassic", [_modDef14804]: "imgWumpusNitroClassicBoost", [_modDef14801]: "imgWumpusNitroTier0", [_modDef14800]: "imgBoost" };
+let closure_36 = { [_modDef14807]: "imgWumpusNitro", [_modDef14809]: "imgWumpusNitroBoost", [_modDef14806]: "imgWumpusNitroClassic", [_modDef14808]: "imgWumpusNitroClassicBoost", [_modDef14805]: "imgWumpusNitroTier0", [_modDef14804]: "imgBoost" };
 let items = [
   {
     id: "premium",
@@ -869,7 +869,7 @@ function PremiumPlanSelect(isBoostPurchaseFlow) {
           let obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -981,7 +981,7 @@ function PremiumPlanSelect(isBoostPurchaseFlow) {
                 const obj2 = { tags: { source: "showPremiumActivatedAlert.nullSubscription" } };
                 const result = premiumTypeSubscription(5214).captureBillingException(error, obj2);
                 const obj4 = premiumTypeSubscription(5214);
-                closure_1(5974).popWithKey(premiumTypeSubscription(10453).PREMIUM_KEY);
+                closure_1(5974).popWithKey(premiumTypeSubscription(10454).PREMIUM_KEY);
                 if (navigation.canGoBack()) {
                   navigation.goBack();
                 }
@@ -989,7 +989,7 @@ function PremiumPlanSelect(isBoostPurchaseFlow) {
               } else {
                 const obj3 = {
                   importer() {
-                        return premiumTypeSubscription(basePurchaseFlowAnalyticsFields[51])(basePurchaseFlowAnalyticsFields[58], basePurchaseFlowAnalyticsFields.paths).then(/* F151143 */ function() { ... });
+                        return premiumTypeSubscription(basePurchaseFlowAnalyticsFields[51])(basePurchaseFlowAnalyticsFields[58], basePurchaseFlowAnalyticsFields.paths).then(/* F151296 */ function() { ... });
                       },
                   isDismissable: false
                 };

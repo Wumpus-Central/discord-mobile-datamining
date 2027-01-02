@@ -1,9 +1,9 @@
-// === Module 20156: getGamePlatform ===
+// === Module 20169: getGamePlatform ===
 
-// Module 20156 (getGamePlatform)
+// Module 20169 (getGamePlatform)
 import ActivityTypes from "ActivityTypes" /* 5788 */;
 import ActivityGamePlatforms2 from "ActivityGamePlatforms" /* 8111 */;
-import isOnXboxDefault from "isOnXbox" /* 16355 */;
+import isOnXboxDefault from "isOnXbox" /* 16359 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/activities/utils/getGamePlatform.tsx");

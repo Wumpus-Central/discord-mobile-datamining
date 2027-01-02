@@ -1,8 +1,8 @@
-// === Module 12434: useHelpLineVisibility ===
+// === Module 12445: useHelpLineVisibility ===
 
-// Module 12434 (useHelpLineVisibility)
+// Module 12445 (useHelpLineVisibility)
 import useIsInAdultAgeGroupDefault from "useIsInAdultAgeGroup" /* 8580 */;
-import MessageRequestActionCreators from "MessageRequestActionCreators" /* 11569 */;
+import MessageRequestActionCreators from "MessageRequestActionCreators" /* 11580 */;
 import noop from "module_19" /* 19 */;
 import LocaleStore from "LocaleStore" /* 2199 */;
 import FamilyCenterStore from "FamilyCenterStore" /* 8517 */;

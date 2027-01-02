@@ -1,6 +1,6 @@
-// === Module 16347: AutoUpdateStore ===
+// === Module 16351: AutoUpdateStore ===
 
-// Module 16347 (AutoUpdateStore)
+// Module 16351 (AutoUpdateStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 

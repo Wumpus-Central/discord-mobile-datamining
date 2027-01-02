@@ -1,19 +1,19 @@
-// === Module 20013: SearchFilterUtils ===
+// === Module 20026: SearchFilterUtils ===
 
-// Module 20013 (SearchFilterUtils)
+// Module 20026 (SearchFilterUtils)
 import util from "util" /* 1114 */;
 import AtIcon from "AtIcon" /* 6981 */;
 import TrackingConstants from "TrackingConstants" /* 9306 */;
-import CalendarIcon from "CalendarIcon" /* 9475 */;
-import AttachmentIcon from "AttachmentIcon" /* 10263 */;
-import CalendarPlusIcon from "CalendarPlusIcon" /* 10266 */;
+import CalendarIcon from "CalendarIcon" /* 9476 */;
+import AttachmentIcon from "AttachmentIcon" /* 10264 */;
+import CalendarPlusIcon from "CalendarPlusIcon" /* 10267 */;
 import UserIcon from "UserIcon" /* 11284 */;
-import SearchPlatformUtils from "SearchPlatformUtils" /* 12614 */;
-import SearchTokens from "SearchTokens" /* 12623 */;
-import SearchPlatformActionCreatorsDefault from "SearchPlatformActionCreators" /* 12645 */;
-import RobotIcon from "RobotIcon" /* 12830 */;
-import ChannelListMagnifyingGlassIcon from "ChannelListMagnifyingGlassIcon" /* 16607 */;
-import CalendarMinusIcon from "CalendarMinusIcon" /* 20014 */;
+import SearchPlatformUtils from "SearchPlatformUtils" /* 12625 */;
+import SearchTokens from "SearchTokens" /* 12634 */;
+import SearchPlatformActionCreatorsDefault from "SearchPlatformActionCreators" /* 12656 */;
+import RobotIcon from "RobotIcon" /* 12841 */;
+import ChannelListMagnifyingGlassIcon from "ChannelListMagnifyingGlassIcon" /* 16612 */;
+import CalendarMinusIcon from "CalendarMinusIcon" /* 20027 */;
 import SearchConstants from "SearchConstants" /* 9307 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
@@ -213,7 +213,7 @@ export function getSearchTokenPressHandler(_undefined, token, CONTEXT_MENU) {
 export function getSearchFilterSuggestions(textInputValue) {
   closure_0 = textInputValue;
   items = [];
-  const keys = Object.keys(items(12623));
+  const keys = Object.keys(items(12634));
   const item = keys.forEach((token) => {
     if (obj.isSearchFilterTokenType(token)) {
       const plainText = SearchTokensDefault[token].plainText;

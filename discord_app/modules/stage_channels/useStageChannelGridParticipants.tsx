@@ -1,6 +1,6 @@
-// === Module 15013: useStageChannelGridParticipants ===
+// === Module 15017: useStageChannelGridParticipants ===
 
-// Module 15013 (useStageChannelGridParticipants)
+// Module 15017 (useStageChannelGridParticipants)
 import apply from "apply" /* 12 */;
 import StageChannelParticipants from "StageChannelParticipants" /* 6250 */;
 import StageChannelParticipantStoreHooks from "StageChannelParticipantStoreHooks" /* 6256 */;
@@ -240,7 +240,7 @@ export function useThrottledStageAudience(id) {
   }, items2);
   const obj = stageParticipantsCount(504);
   stageParticipantsCount = undefined;
-  const obj2 = stageParticipantsCount(15014);
+  const obj2 = stageParticipantsCount(15018);
   stageParticipantsCount = stageParticipantsCount(6256).useStageParticipantsCount(id, stageParticipantsCount(6250).StageChannelParticipantNamedIndex.AUDIENCE);
   const tmp4 = _slicedToArray(noop.useState(false), 2);
   dependencyMap = tmp4[1];

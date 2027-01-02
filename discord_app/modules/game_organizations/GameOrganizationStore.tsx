@@ -1,9 +1,9 @@
-// === Module 16070: GameOrganizationStore ===
+// === Module 16074: GameOrganizationStore ===
 
-// Module 16070 (GameOrganizationStore)
+// Module 16074 (GameOrganizationStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import GameOrganizationModels from "GameOrganizationModels" /* 12161 */;
+import GameOrganizationModels from "GameOrganizationModels" /* 12172 */;
 
 require = fn;
 function handleGameOrganizationFetchSuccess(gameOrganization) {

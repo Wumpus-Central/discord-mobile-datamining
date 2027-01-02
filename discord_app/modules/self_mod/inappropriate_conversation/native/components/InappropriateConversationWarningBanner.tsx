@@ -1,10 +1,10 @@
-// === Module 12428: InappropriateConversationWarningBanner ===
+// === Module 12439: InappropriateConversationWarningBanner ===
 
-// Module 12428 (InappropriateConversationWarningBanner)
+// Module 12439 (InappropriateConversationWarningBanner)
 import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5834 */;
-import SafetyWarningUtils from "SafetyWarningUtils" /* 12403 */;
-import ChannelSafetyWarningsActionCreators from "ChannelSafetyWarningsActionCreators" /* 12404 */;
-import SafetyToolsActionCreators from "SafetyToolsActionCreators" /* 12432 */;
+import SafetyWarningUtils from "SafetyWarningUtils" /* 12414 */;
+import ChannelSafetyWarningsActionCreators from "ChannelSafetyWarningsActionCreators" /* 12415 */;
+import SafetyToolsActionCreators from "SafetyToolsActionCreators" /* 12443 */;
 import noop from "module_19" /* 19 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
 
@@ -70,9 +70,9 @@ class InappropriateConversationWarningBanner {
               obj.warningId = warningId;
               obj.warningType = closure_3_5.INAPPROPRIATE_CONVERSATION_TIER_2;
               obj.senderId = senderId;
-              obj.analyticsBlockContext = closure_3_0(12403).CtaEventTypes.USER_BANNER_BLOCK_CONFIRM;
-              obj.analyticsBlockAndReportContext = closure_3_0(12403).CtaEventTypes.USER_BANNER_BLOCK_AND_REPORT_CONFIRM;
-              obj.analyticsCancelContext = closure_3_0(12403).CtaEventTypes.USER_BANNER_BLOCK_CANCEL;
+              obj.analyticsBlockContext = closure_3_0(12414).CtaEventTypes.USER_BANNER_BLOCK_CONFIRM;
+              obj.analyticsBlockAndReportContext = closure_3_0(12414).CtaEventTypes.USER_BANNER_BLOCK_AND_REPORT_CONFIRM;
+              obj.analyticsCancelContext = closure_3_0(12414).CtaEventTypes.USER_BANNER_BLOCK_CANCEL;
               obj.onDismiss = onDismiss;
               return closure_3_6(closure_0, obj);
             };
@@ -114,7 +114,7 @@ class InappropriateConversationWarningBanner {
     return tmp9(tmp10, obj1);
   }
 }
-const SafetyWarningTypes = fn(10883).SafetyWarningTypes;
+const SafetyWarningTypes = fn(10884).SafetyWarningTypes;
 const jsx = fn(21).jsx;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/self_mod/inappropriate_conversation/native/components/InappropriateConversationWarningBanner.tsx");

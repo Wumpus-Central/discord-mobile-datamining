@@ -1,6 +1,6 @@
-// === Module 19273: GuildsBarWaterwheelsButton ===
+// === Module 19298: GuildsBarWaterwheelsButton ===
 
-// Module 19273 (GuildsBarWaterwheelsButton)
+// Module 19298 (GuildsBarWaterwheelsButton)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
@@ -8,12 +8,12 @@ import _modDef2773 from "module_2773" /* 2773 */;
 import useToken from "useToken" /* 5917 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7862 */;
-import CompassIcon from "CompassIcon" /* 11389 */;
-import WaterwheelsDiscoverNavigation from "WaterwheelsDiscoverNavigation" /* 15893 */;
-import GuildsBarAnimatedItemWrapper from "GuildsBarAnimatedItemWrapper" /* 19215 */;
-import HomeDrawerShared from "HomeDrawerShared" /* 19227 */;
-import trackNavButtonClickedDefault from "trackNavButtonClicked" /* 19230 */;
-import GuildsBarSeparatorDefault from "GuildsBarSeparator" /* 19266 */;
+import CompassIcon from "CompassIcon" /* 11386 */;
+import WaterwheelsDiscoverNavigation from "WaterwheelsDiscoverNavigation" /* 15897 */;
+import GuildsBarAnimatedItemWrapper from "GuildsBarAnimatedItemWrapper" /* 19240 */;
+import HomeDrawerShared from "HomeDrawerShared" /* 19252 */;
+import trackNavButtonClickedDefault from "trackNavButtonClicked" /* 19255 */;
+import GuildsBarSeparatorDefault from "GuildsBarSeparator" /* 19291 */;
 import noop from "module_19" /* 19 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5768 */;
 
@@ -53,7 +53,7 @@ export default noop.memo(function GuildsBarWaterwheelsButton() {
   const obj4 = { style: tmp.stretch, children: null };
   const memo = noop.useMemo(() => ({ onPress }), []);
   const items1 = [metroImportDefault(GuildsBarSeparatorDefault, {}), ];
-  const obj5 = { selected: stateFromStores, circle: false, unread: false, styles: guildsBarAnimatedWrapperStyles, overState: "Array", config: memo, label: null, expandedChildren: false, children: null };
+  const obj5 = { selected: stateFromStores, circle: false, unread: false, styles: guildsBarAnimatedWrapperStyles, overState: "Array", config: memo, label: true, expandedChildren: true, children: true };
   const intl = util.intl;
   obj5.label = intl.string(_modDef2773.zFl2A4);
   obj5.expandedChildren = metroImportDefault(GuildsBarWaterwheelsExpandedChildren, {});

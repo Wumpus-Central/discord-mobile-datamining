@@ -1,8 +1,8 @@
-// === Module 20086: SuggestedSearchList ===
+// === Module 20099: SuggestedSearchList ===
 
-// Module 20086 (SuggestedSearchList)
+// Module 20099 (SuggestedSearchList)
 import nativeDefault from "native" /* 575 */;
-import SuggestedSearchRowDefault from "SuggestedSearchRow" /* 20087 */;
+import SuggestedSearchRowDefault from "SuggestedSearchRow" /* 20100 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;

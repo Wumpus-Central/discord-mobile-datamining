@@ -1,11 +1,11 @@
-// === Module 18970: ThreadChannel ===
+// === Module 18975: ThreadChannel ===
 
-// Module 18970 (ThreadChannel)
+// Module 18975 (ThreadChannel)
 import nativeDefault from "native" /* 575 */;
 import transitionToChannel from "transitionToChannel" /* 5966 */;
 import inlineStyles from "inlineStyles" /* 8277 */;
-import showLongPressForumPostActionSheetDefault from "showLongPressForumPostActionSheet" /* 11693 */;
-import showThreadLongPressActionSheetDefault from "showThreadLongPressActionSheet" /* 18971 */;
+import showLongPressForumPostActionSheetDefault from "showLongPressForumPostActionSheet" /* 11704 */;
+import showThreadLongPressActionSheetDefault from "showThreadLongPressActionSheet" /* 18976 */;
 import noop from "module_19" /* 19 */;
 import JoinedThreadsStore from "JoinedThreadsStore" /* 5332 */;
 import ChannelStore from "ChannelStore" /* 5250 */;

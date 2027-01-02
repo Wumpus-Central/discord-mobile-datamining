@@ -1,11 +1,11 @@
-// === Module 19276: GuildsBarTopFade ===
+// === Module 19301: GuildsBarTopFade ===
 
-// Module 19276 (GuildsBarTopFade)
+// Module 19301 (GuildsBarTopFade)
 import nativeDefault from "native" /* 575 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
 import _modDef1662 from "module_1662" /* 1662 */;
 import LinearGradientDefault from "LinearGradient" /* 5953 */;
-import useAppFrameDefault from "useAppFrame" /* 12714 */;
+import useAppFrameDefault from "useAppFrame" /* 12725 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

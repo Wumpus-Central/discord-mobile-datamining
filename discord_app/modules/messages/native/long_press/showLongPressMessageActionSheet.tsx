@@ -1,6 +1,6 @@
-// === Module 12778: showLongPressMessageActionSheet ===
+// === Module 12789: showLongPressMessageActionSheet ===
 
-// Module 12778 (showLongPressMessageActionSheet)
+// Module 12789 (showLongPressMessageActionSheet)
 import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
 import size from "module_2" /* 2 */;
@@ -10,5 +10,5 @@ const result = size.fileFinishedImporting("modules/messages/native/long_press/sh
 
 export const ACTION_SHEET_KEY = "MessageLongPressActionSheet";
 export function showLongPressMessageActionSheet(arg0) {
-  ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(12779, dependencyMap.paths), MessageLongPressActionSheet, arg0);
+  ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(12790, dependencyMap.paths), MessageLongPressActionSheet, arg0);
 }

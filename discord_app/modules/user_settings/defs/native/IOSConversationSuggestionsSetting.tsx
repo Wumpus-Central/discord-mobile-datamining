@@ -1,6 +1,6 @@
-// === Module 17519: IOSConversationSuggestionsSetting ===
+// === Module 17524: IOSConversationSuggestionsSetting ===
 
-// Module 17519 (IOSConversationSuggestionsSetting)
+// Module 17524 (IOSConversationSuggestionsSetting)
 import LoggerDefault from "Logger" /* 3 */;
 import util from "util" /* 1114 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
@@ -11,7 +11,7 @@ require = fn;
 const identity = fn(1261);
 let closure_4 = identity.createWithEqualityFn(() => ({ isEnabled: true }));
 fn(17).NativeModules.IntentsHandler;
-const SettingBuilders = fn(12539);
+const SettingBuilders = fn(12550);
 const toggle = SettingBuilders.createToggle({
   useTitle() {
     const intl = util.intl;

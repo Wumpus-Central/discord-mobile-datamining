@@ -1,14 +1,14 @@
-// === Module 11393: ConjureHomePromptComposer ===
+// === Module 11390: ConjureHomePromptComposer ===
 
-// Module 11393 (ConjureHomePromptComposer)
+// Module 11390 (ConjureHomePromptComposer)
 import nativeDefault from "native" /* 575 */;
 import mergeProps from "mergeProps" /* 5534 */;
 import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5835 */;
 import ConjureEffortPicker from "ConjureEffortPicker" /* 11337 */;
 import ConjureLandingModelChoices from "ConjureLandingModelChoices" /* 11342 */;
 import conjureTarget from "conjureTarget" /* 11357 */;
-import useConjureProjects from "useConjureProjects" /* 11371 */;
-import pickAndImportConjureProject from "pickAndImportConjureProject" /* 11404 */;
+import useConjureProjects from "useConjureProjects" /* 11368 */;
+import pickAndImportConjureProject from "pickAndImportConjureProject" /* 11401 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -32,14 +32,18 @@ export default function ConjureHomePromptComposer(target) {
   _require = target;
   ({ guilds, onTargetRequired } = target);
   ({ modelSettings, onChangeModelSettings, onCreated } = target);
-  let flag = target.disabled;
-  ({ onChangeTarget, targetPlaceholder, composePrompt, placeholder } = target);
+  let flag = target.clearable;
+  ({ onChangeTarget, targetPlaceholder, placeholder, initialPrompt } = target);
   if (flag === undefined) {
     flag = false;
   }
-  let flag2 = target.composerReady;
+  let flag2 = target.disabled;
   if (flag2 === undefined) {
-    flag2 = true;
+    flag2 = false;
+  }
+  let flag3 = target.composerReady;
+  if (flag3 === undefined) {
+    flag3 = true;
   }
   let focusRequest = target.focusRequest;
   if (focusRequest === undefined) {
@@ -92,7 +96,7 @@ export default function ConjureHomePromptComposer(target) {
     return clearResult;
   }, []);
   const callback2 = obj.useCallback((arg0, arg1, arg2) => {
-    flag = null != ref.current;
+    let flag = null != ref.current;
     if (flag) {
       const current = tmp.current;
       current.restore(arg0, arg1, arg2);
@@ -124,7 +128,7 @@ export default function ConjureHomePromptComposer(target) {
     }
   }
   target = tmp18;
-  const tmp20 = onTargetRequired(onCreated[14])({ guildId: tmp18, modelSettings: tmp6, composePrompt, onCreated, onResetComposer: callback1, onRestoreComposer: callback2, composerReady: flag2 });
+  const tmp20 = onTargetRequired(onCreated[14])({ guildId: tmp18, modelSettings: tmp6, onCreated, onResetComposer: callback1, onRestoreComposer: callback2, composerReady: flag3 });
   sending = tmp20.sending;
   handleSend = tmp20.handleSend;
   const items2 = [handleSend, onTargetRequired, target];
@@ -139,7 +143,7 @@ export default function ConjureHomePromptComposer(target) {
     }
     return resolved;
   }, items2);
-  _require = flag(function*(arg0) {
+  _require = flag2(function*(arg0) {
     if (c6 === 2) {
       c6 = 3;
       throw new TypeError("Generator functions may not be called on executing generators");
@@ -150,7 +154,7 @@ export default function ConjureHomePromptComposer(target) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -208,7 +212,7 @@ export default function ConjureHomePromptComposer(target) {
           return obj5;
         } else {
           closure_129_0 = value;
-          flag = null != closure_129_0;
+          let flag = null != closure_129_0;
           if (flag) {
             flag = true;
             if (ref2.current) {
@@ -235,7 +239,7 @@ export default function ConjureHomePromptComposer(target) {
       }
     }
   });
-  const items3 = [flag, onCreated, onTargetRequired, sending, target];
+  const items3 = [flag2, onCreated, onTargetRequired, sending, target];
   callback5 = obj.useCallback(function() {
     const self = this;
     const apply = closure_0.apply;
@@ -257,7 +261,7 @@ export default function ConjureHomePromptComposer(target) {
     tmp25 = first;
   }
   if (!tmp25) {
-    tmp25 = flag;
+    tmp25 = flag2;
   }
   const items6 = [first, onSendingChange, sending];
   const effect1 = obj.useEffect(() => {
@@ -276,7 +280,7 @@ export default function ConjureHomePromptComposer(target) {
   if (!someResult) {
     someResult = guilds.some((id) => id.id === closure_0);
   }
-  let obj2 = { projectId: null, canSend: true, running: false, onImport: null, onImportHeldFile: null, onSendFiles: null, sending: null, focusRequest: null, onFocusChange: null, ref: null, placeholder: null, stackedAccessory: null };
+  let obj2 = { projectId: null, canSend: true, running: false, onImport: null, onImportHeldFile: null, onSendFiles: null, sending: null, focusRequest: null, onFocusChange: null, ref: null, placeholder: null, initialPrompt: null, clearable: null, stackedAccessory: null };
   const tmp5 = onSendingChange(ref.useState(null), 2);
   obj2.projectId = require("ConjureHomeTypes").CONJURE_HOME_DRAFT_KEY;
   obj2.onImport = callback6;
@@ -287,6 +291,8 @@ export default function ConjureHomePromptComposer(target) {
   obj2.onFocusChange = target.onFocusChange;
   obj2.ref = memo;
   obj2.placeholder = placeholder;
+  obj2.initialPrompt = initialPrompt;
+  obj2.clearable = flag;
   let obj3 = { style: tmp2.composerAccessory, children: null };
   if (someResult) {
     let obj4 = { target, guilds, onChange: onChangeTarget, placeholder: targetPlaceholder };

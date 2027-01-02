@@ -1,6 +1,6 @@
-// === Module 12150: MessagePreviewReactions ===
+// === Module 12161: MessagePreviewReactions ===
 
-// Module 12150 (MessagePreviewReactions)
+// Module 12161 (MessagePreviewReactions)
 import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7835 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7862 */;
 import noop from "module_19" /* 19 */;
@@ -29,9 +29,9 @@ export default function MessagePreviewReactions(messageId) {
   const obj2 = { value: useAnalyticsLocationsDefault(AnalyticsLocationDefault.MESSAGE_PREVIEW_REACTIONS).analyticsLocations, children: null };
   if (stateFromStores.length > 0) {
     const obj3 = { channelId, messageId, emoji, reactions: stateFromStores };
-    let tmp4Result = jsx(tmp(12134).MessageReactionsContent, { channelId, messageId, emoji, reactions: stateFromStores });
+    let tmp4Result = jsx(tmp(12145).MessageReactionsContent, { channelId, messageId, emoji, reactions: stateFromStores });
   } else {
-    tmp4Result = jsx(tmp(12134).MessageReactionsEmpty, {});
+    tmp4Result = jsx(tmp(12145).MessageReactionsEmpty, {});
   }
   obj2.children = tmp4Result;
   return jsx(messageId(7835).AnalyticsLocationProvider, { value: useAnalyticsLocationsDefault(AnalyticsLocationDefault.MESSAGE_PREVIEW_REACTIONS).analyticsLocations, children: null });

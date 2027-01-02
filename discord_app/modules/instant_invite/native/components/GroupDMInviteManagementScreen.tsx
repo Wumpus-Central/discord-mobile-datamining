@@ -1,12 +1,12 @@
-// === Module 10909: GroupDMInviteManagementScreen ===
+// === Module 10910: GroupDMInviteManagementScreen ===
 
-// Module 10909 (GroupDMInviteManagementScreen)
+// Module 10910 (GroupDMInviteManagementScreen)
 import applyDefault from "apply" /* 12 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1267 */;
 import NavigatorHeader from "NavigatorHeader" /* 7051 */;
-import InstantInviteDefault from "InstantInvite" /* 10910 */;
+import InstantInviteDefault from "InstantInvite" /* 10911 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -32,7 +32,7 @@ function GroupDMInviteManagement(channelId) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -74,7 +74,7 @@ function GroupDMInviteManagement(channelId) {
             v1(closure_128_0);
             v3(false);
             v3 = 3;
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         } catch (tmp13) {
           v3 = tmp;
@@ -113,12 +113,12 @@ function GroupDMInviteManagement(channelId) {
   if (tmp3[0]) {
     let tmp12 = jsx(channelId(7575).SceneLoadingIndicator, {});
   } else if (0 === first.length) {
-    let obj2 = { lightSource: tmp4(10997), darkSource: tmp4(10998), title: null, body: null };
+    let obj2 = { lightSource: tmp4(10998), darkSource: tmp4(10999), title: null, body: null };
     const intl = channelId(1114).intl;
     obj2.title = intl.string(channelId(1114).t["+nLJkZ"]);
     const intl2 = channelId(1114).intl;
     obj2.body = intl2.string(channelId(1114).t.F53CAc);
-    tmp12 = jsx(channelId(1189).EmptyState, { lightSource: tmp4(10997), darkSource: tmp4(10998), title: null, body: null });
+    tmp12 = jsx(channelId(1189).EmptyState, { lightSource: tmp4(10998), darkSource: tmp4(10999), title: null, body: null });
   } else {
     let obj = { contentContainerStyle: tmp.listContent, data: memo, keyExtractor: callback, renderItem: tmp9 };
     tmp12 = jsx(channelId(7793).FlashList, { contentContainerStyle: tmp.listContent, data: memo, keyExtractor: callback, renderItem: tmp9 });

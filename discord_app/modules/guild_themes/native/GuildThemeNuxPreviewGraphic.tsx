@@ -1,8 +1,8 @@
-// === Module 19015: GuildThemeNuxPreviewGraphic ===
+// === Module 19020: GuildThemeNuxPreviewGraphic ===
 
-// Module 19015 (GuildThemeNuxPreviewGraphic)
+// Module 19020 (GuildThemeNuxPreviewGraphic)
 import nativeDefault from "native" /* 575 */;
-import GuildThemePreviewArtDefault from "GuildThemePreviewArt" /* 19016 */;
+import GuildThemePreviewArtDefault from "GuildThemePreviewArt" /* 19021 */;
 import noop from "module_19" /* 19 */;
 
 const View = fn(17).View;

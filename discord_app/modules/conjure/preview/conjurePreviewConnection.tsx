@@ -9,7 +9,7 @@ import prefetchConjurePreviewFrame from "prefetchConjurePreviewFrame" /* 8005 */
 import UserApplicationIdentityActionCreatorsDefault from "UserApplicationIdentityActionCreators" /* 8031 */;
 import conjurePreviewControlLease from "conjurePreviewControlLease" /* 8039 */;
 import ConjurePlatformUtilsDefault from "ConjurePlatformUtils" /* 8070 */;
-import ConjurePreviewActionCreators from "ConjurePreviewActionCreators" /* 11049 */;
+import ConjurePreviewActionCreators from "ConjurePreviewActionCreators" /* 11050 */;
 import ConjurePublishActionCreators from "ConjurePublishActionCreators" /* 11068 */;
 import conjurePreviewClaims from "conjurePreviewClaims" /* 11155 */;
 import conjureChatConnection from "conjureChatConnection" /* 11156 */;
@@ -31,7 +31,7 @@ let closure_6 = async function _refetchWidgetData() {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "Icon", done: null };
     }
   } else {
     try {
@@ -121,7 +121,7 @@ let closure_12 = async function _uploadOverlayBackground(arg0) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -154,7 +154,7 @@ let closure_12 = async function _uploadOverlayBackground(arg0) {
           closure_130_0 = value;
           if (closure_130_0.ok) {
             c4 = 3;
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           } else {
             const _Error = Error;
             const _HermesInternal = HermesInternal;
@@ -180,7 +180,7 @@ let closure_13 = async function _resetOverlayBackground(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "Icon", done: null };
     }
   } else {
     try {
@@ -212,7 +212,7 @@ let closure_13 = async function _resetOverlayBackground(arg0) {
         closure_129_0 = value;
         if (closure_129_0.ok) {
           c3 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         } else {
           const _Error = Error;
           const _HermesInternal = HermesInternal;

@@ -1,6 +1,6 @@
-// === Module 14041: conjureSuggestedActions ===
+// === Module 14048: conjureSuggestedActions ===
 
-// Module 14041 (conjureSuggestedActions)
+// Module 14048 (conjureSuggestedActions)
 import Server from "Server" /* 2126 */;
 import interactions_InteractionTypes from "interactions/InteractionTypes" /* 6344 */;
 import _slicedToArray from "module_32" /* 32 */;
@@ -10,7 +10,7 @@ import InteractionStore from "InteractionStore" /* 8609 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import DraftStore from "DraftStore" /* 8450 */;
 import MessageStore from "MessageStore" /* 6334 */;
-import TypingStore from "TypingStore" /* 13165 */;
+import TypingStore from "TypingStore" /* 13176 */;
 import UserStore from "UserStore" /* 1392 */;
 
 const require = globalThis.__r;

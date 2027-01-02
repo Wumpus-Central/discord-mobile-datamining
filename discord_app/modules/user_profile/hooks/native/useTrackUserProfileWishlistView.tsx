@@ -1,6 +1,6 @@
-// === Module 16581: useTrackUserProfileWishlistView ===
+// === Module 16586: useTrackUserProfileWishlistView ===
 
-// Module 16581 (useTrackUserProfileWishlistView)
+// Module 16586 (useTrackUserProfileWishlistView)
 import noop from "module_19" /* 19 */;
 import WishlistStore from "WishlistStore" /* 8987 */;
 import size from "module_2" /* 2 */;

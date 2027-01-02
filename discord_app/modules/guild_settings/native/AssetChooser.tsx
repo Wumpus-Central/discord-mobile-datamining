@@ -1,13 +1,13 @@
-// === Module 20979: AssetChooser ===
+// === Module 20992: AssetChooser ===
 
-// Module 20979 (AssetChooser)
+// Module 20992 (AssetChooser)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
 import FastImageDefault from "FastImage" /* 6122 */;
 import Pressables from "Pressables" /* 7032 */;
-import AssetChooserGradientImage from "AssetChooserGradientImage" /* 20980 */;
-import _modDef20983 from "module_20983" /* 20983 */;
+import AssetChooserGradientImage from "AssetChooserGradientImage" /* 20993 */;
+import _modDef20996 from "module_20996" /* 20996 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 
@@ -48,7 +48,7 @@ class AssetChooser extends PureComponent {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -95,7 +95,7 @@ class AssetChooser extends PureComponent {
               }
             }
             c3 = 3;
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         } catch (tmp17) {
           c3 = tmp;
@@ -146,7 +146,7 @@ prototype["render"] = function render() {
   let tmp5Result3 = null;
   if (!disabled) {
     const obj5 = { style: tmp.uploadIconWrapper, children: null };
-    const obj6 = { style: tmp.uploadIcon, source: _modDef20983 };
+    const obj6 = { style: tmp.uploadIcon, source: _modDef20996 };
     obj5.children = metroImportDefault(FastImageDefault, obj6);
     tmp5Result3 = metroImportDefault(React4, obj5);
   }

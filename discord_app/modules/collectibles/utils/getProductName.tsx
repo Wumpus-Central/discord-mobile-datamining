@@ -1,6 +1,6 @@
-// === Module 9764: getProductName ===
+// === Module 9765: getProductName ===
 
-// Module 9764 (getProductName)
+// Module 9765 (getProductName)
 import util from "util" /* 1114 */;
 import CollectiblesItemType from "CollectiblesItemType" /* 2121 */;
 import CollectiblesProductUtils from "CollectiblesProductUtils" /* 8534 */;

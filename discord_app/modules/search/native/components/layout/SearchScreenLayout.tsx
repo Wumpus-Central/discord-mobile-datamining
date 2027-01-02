@@ -1,12 +1,12 @@
-// === Module 20018: SearchScreenLayout ===
+// === Module 20031: SearchScreenLayout ===
 
-// Module 20018 (SearchScreenLayout)
-import AppFreezerDefault from "AppFreezer" /* 19548 */;
-import useSearchMessageResultsVisibilityDefault from "useSearchMessageResultsVisibility" /* 20019 */;
-import SearchTabsLayoutDefault from "SearchTabsLayout" /* 20021 */;
-import AutocompleteScreenDefault from "AutocompleteScreen" /* 20134 */;
+// Module 20031 (SearchScreenLayout)
+import AppFreezerDefault from "AppFreezer" /* 19573 */;
+import useSearchMessageResultsVisibilityDefault from "useSearchMessageResultsVisibility" /* 20032 */;
+import SearchTabsLayoutDefault from "SearchTabsLayout" /* 20034 */;
+import AutocompleteScreenDefault from "AutocompleteScreen" /* 20147 */;
 import noop from "module_19" /* 19 */;
-import SearchQueryStore from "SearchQueryStore" /* 12629 */;
+import SearchQueryStore from "SearchQueryStore" /* 12640 */;
 
 const require = fn;
 function SearchFreezeContainer(visible) {

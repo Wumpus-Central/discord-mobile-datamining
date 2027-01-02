@@ -1,17 +1,17 @@
-// === Module 11608: GuildAntiRaidHooks ===
+// === Module 11619: GuildAntiRaidHooks ===
 
-// Module 11608 (GuildAntiRaidHooks)
+// Module 11619 (GuildAntiRaidHooks)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
 import PermissionUtilsAll from "PermissionUtils" /* 5335 */;
 import GuildAntiRaidUtils from "GuildAntiRaidUtils" /* 8712 */;
-import GuildAntiRaidPermissionsUtils from "GuildAntiRaidPermissionsUtils" /* 11609 */;
+import GuildAntiRaidPermissionsUtils from "GuildAntiRaidPermissionsUtils" /* 11620 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5768 */;
 import UserStore from "UserStore" /* 1392 */;
-import GuildIncidentsStore from "GuildIncidentsStore" /* 11588 */;
+import GuildIncidentsStore from "GuildIncidentsStore" /* 11599 */;
 
 const require = globalThis.__r;
 

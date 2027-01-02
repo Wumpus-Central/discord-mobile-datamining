@@ -1,6 +1,6 @@
-// === Module 13210: GuildDisableCommunication ===
+// === Module 13221: GuildDisableCommunication ===
 
-// Module 13210 (GuildDisableCommunication)
+// Module 13221 (GuildDisableCommunication)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
@@ -11,7 +11,7 @@ import TableRadioGroup from "TableRadioGroup" /* 7112 */;
 import TableRadioRow from "TableRadioRow" /* 7115 */;
 import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7519 */;
 import TextArea from "TextArea" /* 7621 */;
-import useSafeAreaAvoidingInputsDefault from "useSafeAreaAvoidingInputs" /* 11469 */;
+import useSafeAreaAvoidingInputsDefault from "useSafeAreaAvoidingInputs" /* 11466 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -103,7 +103,7 @@ export default noop.memo(function GuildDisableCommunication(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -121,7 +121,7 @@ export default noop.memo(function GuildDisableCommunication(arg0) {
           } else {
             timestampProducer(true);
             c3 = 1;
-            const obj7 = tmp3(13211);
+            const obj7 = tmp3(13222);
             dependencyMap = 2;
             c4 = 1;
             const obj5 = { value: obj7.setCommunicationDisabledDuration(guild_id, id.id, items[asyncGeneratorStep].value, ref.current), done: false };

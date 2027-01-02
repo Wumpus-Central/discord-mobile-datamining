@@ -1,6 +1,6 @@
-// === Module 20868: LoginRequiredActionManager ===
+// === Module 20881: LoginRequiredActionManager ===
 
-// Module 20868 (LoginRequiredActionManager)
+// Module 20881 (LoginRequiredActionManager)
 import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 6075 */;
 import UserStore from "UserStore" /* 1392 */;
 import LoginRequiredActionStore from "LoginRequiredActionStore" /* 5243 */;

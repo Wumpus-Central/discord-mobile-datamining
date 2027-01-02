@@ -1,13 +1,13 @@
-// === Module 14671: ProgressWheel ===
+// === Module 14675: ProgressWheel ===
 
-// Module 14671 (ProgressWheel)
+// Module 14675 (ProgressWheel)
 import nativeDefault from "native" /* 575 */;
 import useToken from "useToken" /* 5917 */;
 import FastImageDefault from "FastImage" /* 6122 */;
 import inlineStyles from "inlineStyles" /* 8277 */;
-import useReferralProgramBannerDetails from "useReferralProgramBannerDetails" /* 14654 */;
-import _modDef14672 from "module_14672" /* 14672 */;
-import _modDef14673 from "module_14673" /* 14673 */;
+import useReferralProgramBannerDetails from "useReferralProgramBannerDetails" /* 14658 */;
+import _modDef14676 from "module_14676" /* 14676 */;
+import _modDef14677 from "module_14677" /* 14677 */;
 import noop from "module_19" /* 19 */;
 
 const inlineStylesDefault = inlineStyles;
@@ -31,7 +31,7 @@ export default function ProgressWheel(arg0) {
   const token1 = useToken.useToken(nativeDefault.colors.BACKGROUND_SURFACE_HIGH);
   let tmp9 = nReferralsSent === useReferralProgramBannerDetails.MAX_REFERRALS_SENT;
   if (tmp9) {
-    const obj4 = { source: _modDef14672, style: tmp.glowImage };
+    const obj4 = { source: _modDef14676, style: tmp.glowImage };
     tmp9 = React4(FastImageDefault, obj4);
     const tmp4Result = FastImageDefault;
   }
@@ -43,7 +43,7 @@ export default function ProgressWheel(arg0) {
   const obj5 = { cx: 80, cy: 80, r: 77, stroke: "#53ac66", strokeWidth: 6, fill: "transparent", strokeDasharray, strokeDashoffset: strokeDasharray * (1 - 33.3 * nReferralsSent / 100), strokeLinecap: "round", rotation: -90, origin: "80, 80" };
   const tmp4Result3 = inlineStylesDefault;
   if (altImage == null) {
-    altImage = _modDef14673;
+    altImage = _modDef14677;
   }
   items[2] = React4(FastImageDefault, { source: { uri: altImage }, style: tmp.progressCircleImage });
   obj3.children = items;

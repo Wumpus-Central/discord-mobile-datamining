@@ -1,10 +1,10 @@
-// === Module 21012: useGuildBotApplications ===
+// === Module 21025: useGuildBotApplications ===
 
-// Module 21012 (useGuildBotApplications)
+// Module 21025 (useGuildBotApplications)
 import GlobalUtils from "GlobalUtils" /* 1258 */;
-import GuildSettingsFetchActionCreators from "GuildSettingsFetchActionCreators" /* 9454 */;
+import GuildSettingsFetchActionCreators from "GuildSettingsFetchActionCreators" /* 9455 */;
 import noop from "module_19" /* 19 */;
-import GuildSettingsStore from "GuildSettingsStore" /* 9449 */;
+import GuildSettingsStore from "GuildSettingsStore" /* 9450 */;
 
 const require = globalThis.__r;
 

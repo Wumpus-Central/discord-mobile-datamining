@@ -1,16 +1,16 @@
-// === Module 18211: ImageDescriptionsSetting ===
+// === Module 18216: ImageDescriptionsSetting ===
 
-// Module 18211 (ImageDescriptionsSetting)
+// Module 18216 (ImageDescriptionsSetting)
 import util from "util" /* 1114 */;
 import UserSettings from "UserSettings" /* 5226 */;
-import UserSettingsText from "UserSettingsText" /* 18212 */;
+import UserSettingsText from "UserSettingsText" /* 18217 */;
 import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1196 */;
 
 require = fn;
 function onImageDescriptionSettingValueChange(viewImageDescriptions) {
   UserSettingsText.setImageDescriptions({ videoUploadQuality: UnsyncedUserSettingsStore.videoUploadQuality, viewImageDescriptions, lowQualityImageMode: UnsyncedUserSettingsStore.lowQualityImageMode, dataSavingMode: UnsyncedUserSettingsStore.dataSavingMode });
 }
-const SettingBuilders = fn(12539);
+const SettingBuilders = fn(12550);
 const toggle = SettingBuilders.createToggle({
   useTitle() {
     const intl = util.intl;

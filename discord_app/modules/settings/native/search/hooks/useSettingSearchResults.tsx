@@ -1,14 +1,14 @@
-// === Module 17358: useSettingSearchResults ===
+// === Module 17363: useSettingSearchResults ===
 
-// Module 17358 (useSettingSearchResults)
+// Module 17363 (useSettingSearchResults)
 import debounceDefault from "debounce" /* 551 */;
-import SettingRendererUtils from "SettingRendererUtils" /* 17352 */;
-import UserSettingSearchManagerDefault from "UserSettingSearchManager" /* 17359 */;
+import SettingRendererUtils from "SettingRendererUtils" /* 17357 */;
+import UserSettingSearchManagerDefault from "UserSettingSearchManager" /* 17364 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import LocaleStore from "LocaleStore" /* 2199 */;
-import UserSettingSearchStore from "UserSettingSearchStore" /* 17350 */;
-import SettingBlocklistStore from "SettingBlocklistStore" /* 17160 */;
+import UserSettingSearchStore from "UserSettingSearchStore" /* 17355 */;
+import SettingBlocklistStore from "SettingBlocklistStore" /* 17165 */;
 
 require = fn;
 let closure_8 = [];
@@ -35,10 +35,10 @@ export function useSettingSearchResults() {
     scoredSearchResults = scoredSearchResults.getScoredSearchResults(arg0);
     const found = scoredSearchResults.filter((setting) => {
       setting = setting.setting;
-      const isBlockedResult = scoredSearchResults(17353).isBlocked(setting, closure_0);
+      const isBlockedResult = scoredSearchResults(17358).isBlocked(setting, closure_0);
       let tmp3 = !isBlockedResult;
       if (!isBlockedResult) {
-        tmp3 = !stateFromStores(17161).SETTING_RENDERER_CONFIG[setting].unsearchable;
+        tmp3 = !stateFromStores(17166).SETTING_RENDERER_CONFIG[setting].unsearchable;
       }
       return tmp3;
     });

@@ -1,10 +1,10 @@
-// === Module 21326: AvatarRoseExample ===
+// === Module 21339: AvatarRoseExample ===
 
-// Module 21326 (AvatarRoseExample)
+// Module 21339 (AvatarRoseExample)
 import assetHelpers from "assetHelpers" /* 7123 */;
-import _modDef21327 from "module_21327" /* 21327 */;
-import _modDef21328 from "module_21328" /* 21328 */;
-import _modDef21329 from "module_21329" /* 21329 */;
+import _modDef21340 from "module_21340" /* 21340 */;
+import _modDef21341 from "module_21341" /* 21341 */;
+import _modDef21342 from "module_21342" /* 21342 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -39,11 +39,11 @@ class AvatarRoseExample {
   }
 }
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef21327 }, 3: null };
-let obj2 = { uri: _modDef21327 };
-obj[2] = { uri: _modDef21328 };
-const obj3 = { uri: _modDef21328 };
-obj[3] = { uri: _modDef21329 };
+let obj = { 1: null, 2: { uri: _modDef21340 }, 3: null };
+let obj2 = { uri: _modDef21340 };
+obj[2] = { uri: _modDef21341 };
+const obj3 = { uri: _modDef21341 };
+obj[3] = { uri: _modDef21342 };
 AvatarRoseExample.asset = { kind: "illustration", width: 100, height: 100 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/AvatarRoseExample.native.tsx");

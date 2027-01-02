@@ -1,6 +1,6 @@
-// === Module 12310: frameRunsInBackground ===
+// === Module 12321: frameRunsInBackground ===
 
-// Module 12310 (frameRunsInBackground)
+// Module 12321 (frameRunsInBackground)
 import FramesConstants from "FramesConstants" /* 5580 */;
 import size from "module_2" /* 2 */;
 

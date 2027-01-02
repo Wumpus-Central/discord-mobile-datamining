@@ -1,6 +1,6 @@
-// === Module 17046: invites ===
+// === Module 17051: invites ===
 
-// Module 17046 (invites)
+// Module 17051 (invites)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5249 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
@@ -10,7 +10,7 @@ const InstantInviteSources = fn(1071).InstantInviteSources;
 const Constants = fn(1082);
 ({ RPCCommands, RPCErrors: closure_6 } = Constants);
 let obj = {};
-const CONTEXT_MENU_ICON_NAMES = fn(17020);
+const CONTEXT_MENU_ICON_NAMES = fn(17025);
 let obj3 = { scope: null, handler: null };
 let obj4 = {};
 const items = [fn(6043).OAuth2Scopes.DM_CHANNELS_MESSAGES_WRITE, fn(6043).OAuth2Scopes.ACTIVITIES_INVITES_WRITE];
@@ -30,7 +30,7 @@ obj3.handler = function handler(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -83,11 +83,11 @@ obj3.handler = function handler(arg0) {
                   obj11.inviteAnalyticsMetadata = obj12;
                   dependencyMap = 2;
                   connectedActivityLocation = 1;
-                  const obj13 = { value: tmp3(10167).sendEmbeddedActivityInviteUser(obj11), done: false };
+                  const obj13 = { value: tmp3(10168).sendEmbeddedActivityInviteUser(obj11), done: false };
                   return obj13;
                 }
-                channel = tmp3(17047).validateOpenInviteDialog(tmp68).channel;
-                const obj5 = tmp3(17047);
+                channel = tmp3(17052).validateOpenInviteDialog(tmp68).channel;
+                const obj5 = tmp3(17052);
               }
             }
           }
@@ -107,7 +107,7 @@ obj3.handler = function handler(arg0) {
         } else {
           c2 = 0;
           connectedActivityLocation = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } catch (tmp61) {
         if (tmp4 === c2) {

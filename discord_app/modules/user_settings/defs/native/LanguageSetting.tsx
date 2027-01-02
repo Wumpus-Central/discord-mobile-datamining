@@ -1,18 +1,18 @@
-// === Module 18171: LanguageSetting ===
+// === Module 18176: LanguageSetting ===
 
-// Module 18171 (LanguageSetting)
+// Module 18176 (LanguageSetting)
 import util from "util" /* 1114 */;
 import LocaleStore from "LocaleStore" /* 2199 */;
 
 require = fn;
-const SettingBuilders = fn(12539);
+const SettingBuilders = fn(12550);
 const route = SettingBuilders.createRoute({
   useTitle() {
     const intl = util.intl;
     return intl.string(util.t.IHMsPn);
   },
   parent: null,
-  IconComponent: fn(9825).LanguageIcon,
+  IconComponent: fn(9826).LanguageIcon,
   useTrailing: function useLanguageSettingTrailing() {
     items = [LocaleStore];
     _require = require("initialize").useStateFromStores(items, () => locale.locale);

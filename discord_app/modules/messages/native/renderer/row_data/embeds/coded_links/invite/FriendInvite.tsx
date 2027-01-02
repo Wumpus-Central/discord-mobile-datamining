@@ -1,6 +1,6 @@
-// === Module 15520: FriendInvite ===
+// === Module 15524: FriendInvite ===
 
-// Module 15520 (FriendInvite)
+// Module 15524 (FriendInvite)
 import _mod17 from "module_17" /* 17 */;
 import util from "util" /* 1114 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;

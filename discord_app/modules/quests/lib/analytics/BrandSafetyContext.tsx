@@ -1,8 +1,8 @@
-// === Module 10038: BrandSafetyContext ===
+// === Module 10039: BrandSafetyContext ===
 
-// Module 10038 (BrandSafetyContext)
+// Module 10039 (BrandSafetyContext)
 import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;
-import SidebarVisibilityMethodStore from "SidebarVisibilityMethodStore" /* 9936 */;
+import SidebarVisibilityMethodStore from "SidebarVisibilityMethodStore" /* 9937 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;

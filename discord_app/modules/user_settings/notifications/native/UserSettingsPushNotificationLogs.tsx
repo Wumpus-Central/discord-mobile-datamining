@@ -1,6 +1,6 @@
-// === Module 18327: UserSettingsPushNotificationLogs ===
+// === Module 18332: UserSettingsPushNotificationLogs ===
 
-// Module 18327 (UserSettingsPushNotificationLogs)
+// Module 18332 (UserSettingsPushNotificationLogs)
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
@@ -50,7 +50,7 @@ export default function UserSettingsPushNotificationLogs() {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -83,7 +83,7 @@ export default function UserSettingsPushNotificationLogs() {
             closure_128_0 = value;
             v1(closure_128_0);
             c3 = 3;
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         } catch (tmp13) {
           c3 = tmp;
@@ -155,7 +155,7 @@ export default function UserSettingsPushNotificationLogs() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -172,7 +172,7 @@ export default function UserSettingsPushNotificationLogs() {
             closure_128_0 = undefined;
             dependencyMap = 1;
             c3 = 1;
-            const obj4 = { value: tmp5(11677)(), done: false };
+            const obj4 = { value: tmp5(11688)(), done: false };
             return obj4;
           }
         } else if (arg0 === 1) {
@@ -184,10 +184,10 @@ export default function UserSettingsPushNotificationLogs() {
           return obj5;
         } else {
           closure_128_0 = value;
-          const obj6 = { message: tmp5(11679)(closure_128_0, false) };
+          const obj6 = { message: tmp5(11690)(closure_128_0, false) };
           tmp2(9210).showShareActionSheet(obj6, "push-notification-logs");
           c3 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } catch (tmp16) {
         c3 = tmp;
@@ -195,7 +195,7 @@ export default function UserSettingsPushNotificationLogs() {
       }
     }
   });
-  obj3.children = closure_7(defaultValue(13091).ShareIcon, {});
+  obj3.children = closure_7(defaultValue(13102).ShareIcon, {});
   items1[1] = closure_7(defaultValue(7032).PressableOpacity, obj3);
   obj2.children = items1;
   let items2 = [closure_8(View, obj2), ];

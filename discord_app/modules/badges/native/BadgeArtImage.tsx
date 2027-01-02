@@ -1,6 +1,6 @@
-// === Module 14580: BadgeArtImage ===
+// === Module 14584: BadgeArtImage ===
 
-// Module 14580 (BadgeArtImage)
+// Module 14584 (BadgeArtImage)
 import DurationsDefault from "Durations" /* 1088 */;
 import TimeUtils from "TimeUtils" /* 5607 */;
 import FastImageDefault from "FastImage" /* 6122 */;
@@ -53,7 +53,7 @@ function SvgArt(url) {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         } else {
           try {

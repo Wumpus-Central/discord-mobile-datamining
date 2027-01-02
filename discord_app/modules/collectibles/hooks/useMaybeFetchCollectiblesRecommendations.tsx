@@ -1,8 +1,8 @@
-// === Module 17184: useMaybeFetchCollectiblesRecommendations ===
+// === Module 17189: useMaybeFetchCollectiblesRecommendations ===
 
-// Module 17184 (useMaybeFetchCollectiblesRecommendations)
+// Module 17189 (useMaybeFetchCollectiblesRecommendations)
 import _mod19 from "module_19" /* 19 */;
-import CollectiblesRecommendationActionCreators from "CollectiblesRecommendationActionCreators" /* 17185 */;
+import CollectiblesRecommendationActionCreators from "CollectiblesRecommendationActionCreators" /* 17190 */;
 import UserStore from "UserStore" /* 1392 */;
 import CollectiblesRecommendationStore from "CollectiblesRecommendationStore" /* 8897 */;
 import size from "module_2" /* 2 */;

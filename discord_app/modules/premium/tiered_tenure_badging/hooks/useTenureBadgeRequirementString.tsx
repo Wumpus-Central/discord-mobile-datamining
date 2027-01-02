@@ -1,10 +1,10 @@
-// === Module 14651: useTenureBadgeRequirementString ===
+// === Module 14655: useTenureBadgeRequirementString ===
 
-// Module 14651 (useTenureBadgeRequirementString)
+// Module 14655 (useTenureBadgeRequirementString)
 import util from "util" /* 1114 */;
 import PremiumConstants from "PremiumConstants" /* 1394 */;
 import TieredTenureBadgeUtils from "TieredTenureBadgeUtils" /* 8048 */;
-import useTenureBadging from "useTenureBadging" /* 14621 */;
+import useTenureBadging from "useTenureBadging" /* 14625 */;
 import size from "module_2" /* 2 */;
 
 const TieredTenureBadge = PremiumConstants.TieredTenureBadge;

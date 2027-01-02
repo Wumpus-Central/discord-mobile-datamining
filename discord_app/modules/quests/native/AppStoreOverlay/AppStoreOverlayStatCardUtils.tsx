@@ -1,6 +1,6 @@
-// === Module 10084: AppStoreOverlayStatCardUtils ===
+// === Module 10085: AppStoreOverlayStatCardUtils ===
 
-// Module 10084 (AppStoreOverlayStatCardUtils)
+// Module 10085 (AppStoreOverlayStatCardUtils)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/quests/native/AppStoreOverlay/AppStoreOverlayStatCardUtils.tsx");

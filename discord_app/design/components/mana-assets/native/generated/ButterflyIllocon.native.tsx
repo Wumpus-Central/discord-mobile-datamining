@@ -1,11 +1,11 @@
-// === Module 19836: ButterflyIllocon ===
+// === Module 19848: ButterflyIllocon ===
 
-// Module 19836 (ButterflyIllocon)
+// Module 19848 (ButterflyIllocon)
 import FastImageDefault from "FastImage" /* 6122 */;
 import assetHelpers from "assetHelpers" /* 7123 */;
-import _modDef19837 from "module_19837" /* 19837 */;
-import _modDef19838 from "module_19838" /* 19838 */;
-import _modDef19839 from "module_19839" /* 19839 */;
+import _modDef19849 from "module_19849" /* 19849 */;
+import _modDef19850 from "module_19850" /* 19850 */;
+import _modDef19851 from "module_19851" /* 19851 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -35,11 +35,11 @@ class ButterflyIllocon {
   }
 }
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef19837 }, 3: null };
-const obj2 = { uri: _modDef19837 };
-obj[2] = { uri: _modDef19838 };
-const obj3 = { uri: _modDef19838 };
-obj[3] = { uri: _modDef19839 };
+let obj = { 1: null, 2: { uri: _modDef19849 }, 3: null };
+const obj2 = { uri: _modDef19849 };
+obj[2] = { uri: _modDef19850 };
+const obj3 = { uri: _modDef19850 };
+obj[3] = { uri: _modDef19851 };
 ButterflyIllocon.asset = { kind: "illocon", width: 64, height: 64 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/ButterflyIllocon.native.tsx");

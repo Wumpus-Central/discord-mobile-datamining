@@ -1,11 +1,11 @@
-// === Module 19364: VoicePanelDockDragHandle ===
+// === Module 19389: VoicePanelDockDragHandle ===
 
-// Module 19364 (VoicePanelDockDragHandle)
+// Module 19389 (VoicePanelDockDragHandle)
 import nativeDefault from "native" /* 575 */;
 import _modDef1662 from "module_1662" /* 1662 */;
 import noop from "module_19" /* 19 */;
 
-const VoicePanelDockConstants = fn(12285);
+const VoicePanelDockConstants = fn(12296);
 ({ DOCK_DRAG_HANDLE_TOP, DOCK_DRAG_HANDLE_WIDTH } = VoicePanelDockConstants);
 const jsx = fn(21).jsx;
 const createStyles = fn(5398);

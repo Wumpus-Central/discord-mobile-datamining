@@ -1,7 +1,7 @@
-// === Module 9955: getDeviceMetadata ===
+// === Module 9956: getDeviceMetadata ===
 
-// Module 9955 (getDeviceMetadata)
-import TTIAnalyticsUtils from "TTIAnalyticsUtils" /* 9956 */;
+// Module 9956 (getDeviceMetadata)
+import TTIAnalyticsUtils from "TTIAnalyticsUtils" /* 9957 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/device/getDeviceMetadata.native.tsx");

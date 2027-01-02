@@ -1,11 +1,11 @@
-// === Module 12301: conjurePinnedUseModeFrame ===
+// === Module 12312: conjurePinnedUseModeFrame ===
 
-// Module 12301 (conjurePinnedUseModeFrame)
+// Module 12312 (conjurePinnedUseModeFrame)
 import isConjureApplicationDefault from "isConjureApplication" /* 5583 */;
 import conjurePreviewSurface from "conjurePreviewSurface" /* 8010 */;
 import conjureAgentNeedsPreview from "conjureAgentNeedsPreview" /* 8038 */;
 import noop from "module_19" /* 19 */;
-import ConjureBuilderPreviewStore from "ConjureBuilderPreviewStore" /* 12300 */;
+import ConjureBuilderPreviewStore from "ConjureBuilderPreviewStore" /* 12311 */;
 
 require = fn;
 function emit() {

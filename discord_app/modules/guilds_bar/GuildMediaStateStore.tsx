@@ -1,13 +1,13 @@
-// === Module 16294: GuildMediaStateStore ===
+// === Module 16298: GuildMediaStateStore ===
 
-// Module 16294 (GuildMediaStateStore)
+// Module 16298 (GuildMediaStateStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import initializeDefault from "initialize" /* 504 */;
 import discord_common_shallowEqualDefault from "discord_common/shallowEqual" /* 558 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ChannelTypes from "ChannelTypes" /* 1092 */;
 import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 5320 */;
-import BlockedUserUtils from "BlockedUserUtils" /* 16295 */;
+import BlockedUserUtils from "BlockedUserUtils" /* 16299 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5249 */;
 import GuildScheduledEventStore from "GuildScheduledEventStore" /* 6037 */;
 import StageInstanceStore from "StageInstanceStore" /* 5254 */;
@@ -270,7 +270,7 @@ function computeGuildMediaState(id) {
           });
         }
         let obj4 = { audio: flag2, video: flag, screenshare: someResult, liveStage: someResult1, activeEvent: null, activity: null, isCurrentUserConnected: false };
-        let tmp29Result2 = tmp29(9340);
+        let tmp29Result2 = tmp29(9341);
         obj4.activeEvent = null != tmp29Result2.getGuildActiveEvent(arg0);
         obj4.activity = someResult2;
         return obj4;

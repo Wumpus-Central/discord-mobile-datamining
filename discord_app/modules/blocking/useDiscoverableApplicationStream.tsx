@@ -1,6 +1,6 @@
-// === Module 10832: useDiscoverableApplicationStream ===
+// === Module 10833: useDiscoverableApplicationStream ===
 
-// Module 10832 (useDiscoverableApplicationStream)
+// Module 10833 (useDiscoverableApplicationStream)
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5987 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
 

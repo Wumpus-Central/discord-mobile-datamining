@@ -1,9 +1,9 @@
-// === Module 13943: GuildDirectorySearchStore ===
+// === Module 13950: GuildDirectorySearchStore ===
 
-// Module 13943 (GuildDirectorySearchStore)
+// Module 13950 (GuildDirectorySearchStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import GuildDirectoryUtils from "GuildDirectoryUtils" /* 13944 */;
+import GuildDirectoryUtils from "GuildDirectoryUtils" /* 13951 */;
 
 require = fn;
 let closure_2 = [];
@@ -63,7 +63,7 @@ const guildDirectorySearchStore = new GuildDirectorySearchStore(DispatcherDefaul
     });
     const obj2 = {};
     const merged1 = Object.assign(dependencyMap2[channelId]);
-    const obj3 = { results: items(13944).orderByTotalMemberCount(items), lastSearchedAt: Date.now() };
+    const obj3 = { results: items(13951).orderByTotalMemberCount(items), lastSearchedAt: Date.now() };
     obj2[query.query] = obj3;
     dependencyMap2[channelId] = obj2;
   },

@@ -1,7 +1,7 @@
-// === Module 10113: leaveCurrentEmbeddedActivity ===
+// === Module 10114: leaveCurrentEmbeddedActivity ===
 
-// Module 10113 (leaveCurrentEmbeddedActivity)
-import leaveEmbeddedActivity from "leaveEmbeddedActivity" /* 10114 */;
+// Module 10114 (leaveCurrentEmbeddedActivity)
+import leaveEmbeddedActivity from "leaveEmbeddedActivity" /* 10115 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5249 */;
 
 require = fn;

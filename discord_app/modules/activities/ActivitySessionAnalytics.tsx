@@ -1,6 +1,6 @@
-// === Module 17030: ActivitySessionAnalytics ===
+// === Module 17035: ActivitySessionAnalytics ===
 
-// Module 17030 (ActivitySessionAnalytics)
+// Module 17035 (ActivitySessionAnalytics)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import v1 from "v1" /* 1273 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
@@ -8,21 +8,21 @@ import ThermalUtilsDefault from "ThermalUtils" /* 5819 */;
 import MonitoringAgentDefault from "MonitoringAgent" /* 6162 */;
 import MetricEvents from "MetricEvents" /* 6167 */;
 import ApplicationFlagUtils from "ApplicationFlagUtils" /* 7909 */;
-import QuestMatchingUtils from "QuestMatchingUtils" /* 10106 */;
-import activityLaunchErrorUtils from "activityLaunchErrorUtils" /* 10115 */;
-import CommandPermissionContext from "CommandPermissionContext" /* 10173 */;
+import QuestMatchingUtils from "QuestMatchingUtils" /* 10107 */;
+import activityLaunchErrorUtils from "activityLaunchErrorUtils" /* 10116 */;
+import CommandPermissionContext from "CommandPermissionContext" /* 10174 */;
 import getPlatformDefault from "getPlatform" /* 11230 */;
 import getShelfItemDataDefault from "getShelfItemData" /* 11248 */;
 import EmbeddedActivityLocationKind from "EmbeddedActivityLocationKind" /* 11251 */;
-import pendingFrameLaunch from "pendingFrameLaunch" /* 14850 */;
+import pendingFrameLaunch from "pendingFrameLaunch" /* 14854 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5578 */;
-import QuestStore from "QuestStore" /* 9899 */;
+import QuestStore from "QuestStore" /* 9900 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import RTCConnectionStore from "RTCConnectionStore" /* 5595 */;
 import UserStore from "UserStore" /* 1392 */;
-import ActivityShelfStore from "ActivityShelfStore" /* 17031 */;
+import ActivityShelfStore from "ActivityShelfStore" /* 17036 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5249 */;
 
 require = fn;
@@ -106,7 +106,7 @@ let closure_18 = async function _trackFrameSessionStartFailed(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "Icon", done: null };
     }
   } else {
     try {

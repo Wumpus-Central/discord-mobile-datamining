@@ -1,21 +1,21 @@
-// === Module 9937: captureAdUserAction ===
+// === Module 9938: captureAdUserAction ===
 
-// Module 9937 (captureAdUserAction)
+// Module 9938 (captureAdUserAction)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import v1 from "v1" /* 1273 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import AdCreativeType from "AdCreativeType" /* 6279 */;
-import getQuestLogger from "getQuestLogger" /* 9907 */;
-import AnalyticsActions from "AnalyticsActions" /* 9938 */;
-import QuestDataUtils from "QuestDataUtils" /* 9943 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 9949 */;
-import AdDataUtils from "AdDataUtils" /* 9950 */;
-import getDeviceMetadataDefault from "getDeviceMetadata" /* 9955 */;
-import QuestHomeSearchSession from "QuestHomeSearchSession" /* 10037 */;
-import BrandSafetyContext from "BrandSafetyContext" /* 10038 */;
-import captureAdUserActionTypes from "captureAdUserActionTypes" /* 10039 */;
+import getQuestLogger from "getQuestLogger" /* 9908 */;
+import AnalyticsActions from "AnalyticsActions" /* 9939 */;
+import QuestDataUtils from "QuestDataUtils" /* 9944 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 9950 */;
+import AdDataUtils from "AdDataUtils" /* 9951 */;
+import getDeviceMetadataDefault from "getDeviceMetadata" /* 9956 */;
+import QuestHomeSearchSession from "QuestHomeSearchSession" /* 10038 */;
+import BrandSafetyContext from "BrandSafetyContext" /* 10039 */;
+import captureAdUserActionTypes from "captureAdUserActionTypes" /* 10040 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import QuestStore from "QuestStore" /* 9899 */;
+import QuestStore from "QuestStore" /* 9900 */;
 
 require = fn;
 function emitClickEventWithCreative() {
@@ -39,7 +39,7 @@ let closure_7 = async function _emitClickEventWithCreative(arg0) {
       const obj5 = { value, done: true };
       return obj5;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "Icon", done: null };
     }
   } else {
     try {
@@ -164,7 +164,7 @@ let closure_8 = async function _handleClickInternalAction(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -212,7 +212,7 @@ let closure_8 = async function _handleClickInternalAction(arg0) {
           return obj;
         }
         c3 = 3;
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       } catch (tmp9) {
         c3 = tmp;
         throw tmp9;
@@ -231,7 +231,7 @@ let closure_9 = async function _handleClickExternalAdvertiserCtaAction(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "Icon", done: null };
     }
   } else {
     try {
@@ -259,7 +259,7 @@ let closure_9 = async function _handleClickExternalAdvertiserCtaAction(arg0) {
         return obj;
       } else {
         c1 = 3;
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } catch (tmp7) {
       c1 = tmp;
@@ -352,7 +352,7 @@ let closure_11 = async function _handleViewInternalSurfaceImpressionAction(arg0)
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {

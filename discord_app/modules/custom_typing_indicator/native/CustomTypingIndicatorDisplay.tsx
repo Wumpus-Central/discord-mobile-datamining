@@ -1,10 +1,10 @@
-// === Module 13675: CustomTypingIndicatorDisplay ===
+// === Module 13682: CustomTypingIndicatorDisplay ===
 
-// Module 13675 (CustomTypingIndicatorDisplay)
+// Module 13682 (CustomTypingIndicatorDisplay)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import CustomTypingIndicatorUtils from "CustomTypingIndicatorUtils" /* 13662 */;
-import CustomTypingIndicatorGlyphDefault from "CustomTypingIndicatorGlyph" /* 13676 */;
+import CustomTypingIndicatorUtils from "CustomTypingIndicatorUtils" /* 13669 */;
+import CustomTypingIndicatorGlyphDefault from "CustomTypingIndicatorGlyph" /* 13683 */;
 import noop from "module_19" /* 19 */;
 
 const Stack_Stack = tmp3(5925);

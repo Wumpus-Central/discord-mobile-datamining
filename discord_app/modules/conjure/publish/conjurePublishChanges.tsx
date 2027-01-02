@@ -1,6 +1,6 @@
-// === Module 19702: conjurePublishChanges ===
+// === Module 19714: conjurePublishChanges ===
 
-// Module 19702 (conjurePublishChanges)
+// Module 19714 (conjurePublishChanges)
 import util from "util" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import ConjureProjectTypes from "ConjureProjectTypes" /* 5553 */;
@@ -519,7 +519,7 @@ let closure_22 = async function _loadApplication(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "Icon", done: null };
     }
   } else {
     try {
@@ -622,7 +622,7 @@ let closure_25 = async function _hydrateConjurePublishApplications(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "Icon", done: null };
     }
   } else {
     try {
@@ -659,7 +659,7 @@ let closure_25 = async function _hydrateConjurePublishApplications(arg0) {
         return obj;
       }
       c1 = 3;
-      return { value: "JSON", done: null };
+      return { value: "Icon", done: null };
     } catch (tmp10) {
       c1 = tmp;
       throw tmp10;
@@ -873,7 +873,7 @@ export function useConjurePublishChanges(projectId) {
   const stateFromStoresObject = require("initialize").useStateFromStoresObject(items, () => {
     let obj = readConjurePublishChangesInput(closure_0);
     if (obj == null) {
-      obj = { project: null, status: null, liveApplication: null, previewApplication: null, pendingBotPermissions: null, liveCoverImage: "t", previewCoverImage: "unicodeVersion", removedBotPermissions: true };
+      obj = { project: null, status: null, liveApplication: null, previewApplication: null, pendingBotPermissions: null, liveCoverImage: "t", previewCoverImage: "application", removedBotPermissions: "UNRESOLVED_GUILD_TEMPLATE" };
     }
     return obj;
   }, items1);

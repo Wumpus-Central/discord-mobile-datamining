@@ -1,6 +1,6 @@
-// === Module 18102: DisplayNameStylesEditPreview ===
+// === Module 18107: DisplayNameStylesEditPreview ===
 
-// Module 18102 (DisplayNameStylesEditPreview)
+// Module 18107 (DisplayNameStylesEditPreview)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
@@ -10,11 +10,11 @@ import DateUtils from "DateUtils" /* 5223 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import RecentAvatarUtils from "RecentAvatarUtils" /* 9080 */;
 import profile_customization_ProfileCustomizationUtils from "profile_customization/ProfileCustomizationUtils" /* 9083 */;
-import useAvatarDecoration from "useAvatarDecoration" /* 10136 */;
-import usePendingAvatarSettingsDefault from "usePendingAvatarSettings" /* 10669 */;
-import UsernameWithEffectsDefault from "UsernameWithEffects" /* 10670 */;
-import types from "types" /* 10671 */;
-import useMaxDisplayNameLineHeight from "useMaxDisplayNameLineHeight" /* 15419 */;
+import useAvatarDecoration from "useAvatarDecoration" /* 10137 */;
+import usePendingAvatarSettingsDefault from "usePendingAvatarSettings" /* 10670 */;
+import UsernameWithEffectsDefault from "UsernameWithEffects" /* 10671 */;
+import types from "types" /* 10672 */;
+import useMaxDisplayNameLineHeight from "useMaxDisplayNameLineHeight" /* 15423 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8900 */;

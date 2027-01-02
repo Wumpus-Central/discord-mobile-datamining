@@ -1,6 +1,6 @@
-// === Module 15379: showMediaMessagePreviewActionSheet ===
+// === Module 15383: showMediaMessagePreviewActionSheet ===
 
-// Module 15379 (showMediaMessagePreviewActionSheet)
+// Module 15383 (showMediaMessagePreviewActionSheet)
 import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
@@ -18,7 +18,7 @@ export default function showMediaMessagePreviewActionSheet(message) {
       const user = UserStore.getUser(message.author.id);
       if (null != user) {
         const obj2 = { channel, message, user, closeMediaModal: message.closeMediaModal };
-        ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(15380, dependencyMap.paths), "MediaMessagePreviewActionSheet", obj2);
+        ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(15384, dependencyMap.paths), "MediaMessagePreviewActionSheet", obj2);
       }
     }
   }

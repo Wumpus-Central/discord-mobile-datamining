@@ -1,6 +1,6 @@
-// === Module 12619: SmartSearchTypes ===
+// === Module 12630: SmartSearchTypes ===
 
-// Module 12619 (SmartSearchTypes)
+// Module 12630 (SmartSearchTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/intelligence_layer/search/SmartSearchTypes.tsx");

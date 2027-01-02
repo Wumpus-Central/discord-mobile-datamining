@@ -1,6 +1,6 @@
-// === Module 13053: openConjureAppProfileSheet ===
+// === Module 13064: openConjureAppProfileSheet ===
 
-// Module 13053 (openConjureAppProfileSheet)
+// Module 13064 (openConjureAppProfileSheet)
 import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
 import utils_FunctionUtils from "utils/FunctionUtils" /* 5490 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
@@ -8,11 +8,11 @@ import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
-import ConjureSharedProjectStore from "ConjureSharedProjectStore" /* 12584 */;
+import ConjureSharedProjectStore from "ConjureSharedProjectStore" /* 12595 */;
 
 require = fn;
 function openSheet(applicationId, guildId, ticket, channelId) {
-  ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(13054, dependencyMap.paths), ConjureAppProfileSheet, { applicationId, guildId, channelId, ticket });
+  ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(13065, dependencyMap.paths), ConjureAppProfileSheet, { applicationId, guildId, channelId, ticket });
 }
 let closure_10 = async function _openLiveOrSheet(arg0) {
   if (c10 === 2) {
@@ -25,7 +25,7 @@ let closure_10 = async function _openLiveOrSheet(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "Icon", done: null };
     }
   } else {
     try {
@@ -74,7 +74,7 @@ let closure_10 = async function _openLiveOrSheet(arg0) {
           closure_136_9(closure_135_1.id, closure_135_2, closure_135_3, closure_135_4);
         }
         c10 = 3;
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } catch (tmp25) {
       c10 = tmp;
@@ -117,7 +117,7 @@ export default function openConjureAppProfileSheet(applicationId, guildId, ticke
       }
     }
   }
-  ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(13054, dependencyMap.paths), ConjureAppProfileSheet, { applicationId, guildId, channelId, ticket });
+  ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(13065, dependencyMap.paths), ConjureAppProfileSheet, { applicationId, guildId, channelId, ticket });
   const obj3 = { applicationId, guildId, channelId, ticket };
 };
 export const CONJURE_APP_PROFILE_SHEET_KEY = "ConjureAppProfileSheet";

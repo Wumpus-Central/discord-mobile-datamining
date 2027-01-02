@@ -1,6 +1,6 @@
-// === Module 16236: mute ===
+// === Module 16240: mute ===
 
-// Module 16236 (mute)
+// Module 16240 (mute)
 import _mod1199 from "module_1199" /* 1199 */;
 import timestamp from "timestamp" /* 1228 */;
 import wrappers from "wrappers" /* 1229 */;

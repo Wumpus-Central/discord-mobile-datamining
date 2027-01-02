@@ -1,6 +1,6 @@
-// === Module 9460: guildEventDetailsParser ===
+// === Module 9461: guildEventDetailsParser ===
 
-// Module 9460 (guildEventDetailsParser)
+// Module 9461 (guildEventDetailsParser)
 import MarkupUtils from "MarkupUtils" /* 6890 */;
 
 const size = fn(2);

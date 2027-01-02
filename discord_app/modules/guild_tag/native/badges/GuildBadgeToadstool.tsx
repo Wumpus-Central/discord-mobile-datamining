@@ -1,8 +1,8 @@
-// === Module 16028: GuildBadgeToadstool ===
+// === Module 16032: GuildBadgeToadstool ===
 
-// Module 16028 (GuildBadgeToadstool)
+// Module 16032 (GuildBadgeToadstool)
 import inlineStyles from "inlineStyles" /* 8277 */;
-import GuildBadgeUtils from "GuildBadgeUtils" /* 16024 */;
+import GuildBadgeUtils from "GuildBadgeUtils" /* 16028 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

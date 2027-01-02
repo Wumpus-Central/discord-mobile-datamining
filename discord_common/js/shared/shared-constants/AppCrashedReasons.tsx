@@ -1,6 +1,6 @@
-// === Module 16719: AppCrashedReasons ===
+// === Module 16724: AppCrashedReasons ===
 
-// Module 16719 (AppCrashedReasons)
+// Module 16724 (AppCrashedReasons)
 import size from "module_2" /* 2 */;
 
 const obj = { ALL: new Set(["socket_crashed", "unhandled_js_error", "unhandled_native_error"]) };

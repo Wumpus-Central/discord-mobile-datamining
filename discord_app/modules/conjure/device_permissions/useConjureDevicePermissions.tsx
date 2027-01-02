@@ -1,6 +1,6 @@
-// === Module 15301: useConjureDevicePermissions ===
+// === Module 15305: useConjureDevicePermissions ===
 
-// Module 15301 (useConjureDevicePermissions)
+// Module 15305 (useConjureDevicePermissions)
 import conjureDevicePermissions from "conjureDevicePermissions" /* 11059 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
 import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 8006 */;

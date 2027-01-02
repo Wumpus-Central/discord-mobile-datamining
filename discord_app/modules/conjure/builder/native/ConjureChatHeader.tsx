@@ -1,11 +1,11 @@
-// === Module 19634: ConjureChatHeader ===
+// === Module 19659: ConjureChatHeader ===
 
-// Module 19634 (ConjureChatHeader)
+// Module 19659 (ConjureChatHeader)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
 import ArrowLargeLeftIcon from "ArrowLargeLeftIcon" /* 7055 */;
-import AnimatedPressableOpacityDefault from "AnimatedPressableOpacity" /* 15332 */;
+import AnimatedPressableOpacityDefault from "AnimatedPressableOpacity" /* 15336 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

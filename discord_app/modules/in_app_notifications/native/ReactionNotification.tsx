@@ -1,6 +1,6 @@
-// === Module 11689: ReactionNotification ===
+// === Module 11700: ReactionNotification ===
 
-// Module 11689 (ReactionNotification)
+// Module 11700 (ReactionNotification)
 import apply from "apply" /* 12 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
@@ -13,13 +13,13 @@ import ModalActionCreatorsDefault from "ModalActionCreators" /* 5974 */;
 import isForwardMessageDefault from "isForwardMessage" /* 6794 */;
 import GuildIcon from "GuildIcon" /* 6874 */;
 import EmojiDefault from "Emoji" /* 7799 */;
-import GroupDMAvatarDefault from "GroupDMAvatar" /* 10257 */;
-import InAppNotificationUtils from "InAppNotificationUtils" /* 11605 */;
-import InAppNotificationActionCreatorsDefault from "InAppNotificationActionCreators" /* 11607 */;
-import useTruncatedGradientColorsDefault from "useTruncatedGradientColors" /* 11624 */;
-import ChannelRowPreview from "ChannelRowPreview" /* 11625 */;
-import usePreviewableMedia from "usePreviewableMedia" /* 11644 */;
-import ForumPostReactionButton from "ForumPostReactionButton" /* 11690 */;
+import GroupDMAvatarDefault from "GroupDMAvatar" /* 10258 */;
+import InAppNotificationUtils from "InAppNotificationUtils" /* 11616 */;
+import InAppNotificationActionCreatorsDefault from "InAppNotificationActionCreators" /* 11618 */;
+import useTruncatedGradientColorsDefault from "useTruncatedGradientColors" /* 11635 */;
+import ChannelRowPreview from "ChannelRowPreview" /* 11636 */;
+import usePreviewableMedia from "usePreviewableMedia" /* 11655 */;
+import ForumPostReactionButton from "ForumPostReactionButton" /* 11701 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 
@@ -69,7 +69,7 @@ function ReactionNotificationBodyWrapper(arg0) {
   noop = tmp4;
   const AnimateEmoji = message(5226).AnimateEmoji;
   const setting = AnimateEmoji.useSetting();
-  const previewableMedia = message(11644).usePreviewableMedia(message);
+  const previewableMedia = message(11655).usePreviewableMedia(message);
   items = [setting, reaction, , , ];
   ({ imageEmoji: arr[2], textEmoji: arr[3], italic: arr[4] } = tmp4);
   const emojiHook = noop.useCallback(() => {
@@ -208,9 +208,9 @@ function ReactionNotificationBodyWrapper(arg0) {
     return { text, secondaryText: null };
   }, items1);
   ({ secondaryText, text } = memo);
-  let obj = message(11644);
-  const hasPreviewableMedia = message(11605).useHasPreviewableMedia(message);
-  let obj2 = message(11605);
+  let obj = message(11655);
+  const hasPreviewableMedia = message(11616).useHasPreviewableMedia(message);
+  let obj2 = message(11616);
   if (hasPreviewableMedia) {
     message = obj3.useGetInitialMessagePreview({ message });
   }
@@ -237,7 +237,7 @@ function ReactionNotificationBodyWrapper(arg0) {
     let obj9 = { text, secondaryText, hasMessageContent: tmp3, messagePreview: message };
     return closure_10(ReactionNotificationBody, obj9);
   }
-  obj3 = message(11648);
+  obj3 = message(11659);
 }
 function ReactorNotificationIcon(notification) {
   ({ user, guild, channel } = notification.notification);
@@ -264,7 +264,7 @@ function ReactorNotificationIcon(notification) {
   tmp = closure_13();
 }
 const View = fn(17).View;
-const InAppNotificationConstants = fn(11606);
+const InAppNotificationConstants = fn(11617);
 ({ IN_APP_NOTIFICATION_MAX_HEIGHT: closure_6, NOTIFICATION_PREVIEW_LINE_CLAMP: metroImportDefault } = InAppNotificationConstants);
 const Constants = fn(1071);
 ({ ChannelTypes: closure_8, MessageEmbedTypes: closure_9 } = Constants);
@@ -384,7 +384,7 @@ export default function ReactionNotification(notification) {
     transitionToChannel.transitionToMessage(channel.id, message.id, { navigationReplace: true });
     InAppNotificationActionCreatorsDefault.clearNotification();
   }, items3);
-  const callback1 = obj2.useCallback(() => ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(11650, dependencyMap.paths), { channelId: id }, "in-app-notification-settings-modal"), items4);
+  const callback1 = obj2.useCallback(() => ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(11661, dependencyMap.paths), { channelId: id }, "in-app-notification-settings-modal"), items4);
   let obj4 = { icon: closure_10(ReactorNotificationIcon, { notification, isMilestone: result }), accessoryLabelNode: tmp13Result, header: memo1, onPress: callback, onSettingsPress: callback1, notification, rightAccessory: closure_10(notification(guild[34]).MediaPreviewRightAccessory, { message }), children: null };
   const tmp3Result2 = notification(guild[27]);
   obj4.children = closure_10(id1, { style: tmp.container, children: closure_10(ReactionNotificationBodyWrapper, { message, reaction: notification.reaction, reactionCount: memo, renderAnnouncementText: tmp6, isMilestone: result }) });

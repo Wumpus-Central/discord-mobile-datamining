@@ -1,6 +1,6 @@
-// === Module 21150: GuildSettingsConstants ===
+// === Module 21163: GuildSettingsConstants ===
 
-// Module 21150 (GuildSettingsConstants)
+// Module 21163 (GuildSettingsConstants)
 import util from "util" /* 1114 */;
 import size from "module_2" /* 2 */;
 

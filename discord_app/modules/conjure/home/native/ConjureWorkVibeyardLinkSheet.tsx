@@ -1,6 +1,6 @@
-// === Module 19948: ConjureWorkVibeyardLinkSheet ===
+// === Module 19960: ConjureWorkVibeyardLinkSheet ===
 
-// Module 19948 (ConjureWorkVibeyardLinkSheet)
+// Module 19960 (ConjureWorkVibeyardLinkSheet)
 import nativeDefault from "native" /* 575 */;
 import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5835 */;
 import toastUtils from "toastUtils" /* 6118 */;
@@ -78,7 +78,7 @@ class ConjureWorkVibeyardLinkSheet {
           const obj5 = { value, done: true };
           return obj5;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {

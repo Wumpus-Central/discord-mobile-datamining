@@ -204,7 +204,7 @@ let closure_0 = asyncGeneratorStepDefault((arg0, arg1, arg2) => {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -233,7 +233,7 @@ let closure_0 = asyncGeneratorStepDefault((arg0, arg1, arg2) => {
             closure_132_5 = undefined;
             c6 = 1;
             c7 = 1;
-            return { value: "formatToPlainString", done: true };
+            return { value: "Set", done: true };
           }
         } else if (arg0 === 1) {
           c7 = 3;

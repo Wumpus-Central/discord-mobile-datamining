@@ -1,14 +1,14 @@
-// === Module 11395: conjurePendingNativeCreate ===
+// === Module 11392: conjurePendingNativeCreate ===
 
-// Module 11395 (conjurePendingNativeCreate)
-import createNonce from "createNonce" /* 11026 */;
-import ConjureHomeTypes from "ConjureHomeTypes" /* 11397 */;
-import ConjureChatActionCreators from "ConjureChatActionCreators" /* 11398 */;
-import createConjureProjectFromPromptDefault from "createConjureProjectFromPrompt" /* 11401 */;
+// Module 11392 (conjurePendingNativeCreate)
+import createNonce from "createNonce" /* 11027 */;
+import ConjureHomeTypes from "ConjureHomeTypes" /* 11394 */;
+import ConjureChatActionCreators from "ConjureChatActionCreators" /* 11395 */;
+import createConjureProjectFromPromptDefault from "createConjureProjectFromPrompt" /* 11398 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1392 */;
-import ConjureComposerDraftStore from "ConjureComposerDraftStore" /* 11396 */;
+import ConjureComposerDraftStore from "ConjureComposerDraftStore" /* 11393 */;
 import Dispatcher from "Dispatcher" /* 572 */;
 
 require = fn;
@@ -79,7 +79,7 @@ let closure_20 = async function _runCreate(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "Icon", done: null };
     }
   } else {
     while (true) {
@@ -136,7 +136,7 @@ let closure_20 = async function _runCreate(arg0) {
           closure_131_8 = UserStore;
           if (closure_132_13 !== closure_131_0.logoutsAtStart) {
             c8 = 3;
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           } else {
             let obj12 = closure_132_0(closure_132_2[9]);
             closure_131_7 = obj12.describeConjurePromptCreateFailure(closure_131_8);
@@ -149,7 +149,7 @@ let closure_20 = async function _runCreate(arg0) {
               let openResult = obj7.open("CONJURE_HOME_CREATE_FAILED", obj8);
               let tmp83 = closure_132_14();
               c8 = 3;
-              return { value: "JSON", done: null };
+              return { value: "Icon", done: null };
             } else {
               let obj9 = {};
               let merged = Object.assign(closure_131_0.snapshot);
@@ -223,7 +223,7 @@ let closure_20 = async function _runCreate(arg0) {
         }
         c6 = 0;
         c8 = 3;
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     }
   }
@@ -262,7 +262,7 @@ export function startPendingNativeCreate(arg0) {
   ({ prompt: _prompt, draftPrompt } = arg0);
   let obj2;
   ({ guildId, modelSettings, files } = arg0);
-  const nonce = obj2(11026).createNonce();
+  const nonce = obj2(11027).createNonce();
   const combined = "" + obj2(7988).PENDING_CREATE_PREFIX + nonce;
   const timestamp = Date.now();
   const trimmed = _prompt.trim();
@@ -302,7 +302,7 @@ export function startPendingNativeCreate(arg0) {
     cleanupTimer: null
   };
   const result = map.set(combined, obj2);
-  let obj = obj2(11026);
+  let obj = obj2(11027);
   const obj4 = { type: "CONJURE_CHAT_MESSAGE_APPEND", projectId: combined, content: trimmed, id: closure_7(nonce), userId: null, timestamp: null };
   const currentUser = UserStore.getCurrentUser();
   let id;

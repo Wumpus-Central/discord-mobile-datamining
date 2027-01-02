@@ -1,6 +1,6 @@
-// === Module 20340: waitForPlayableOpenTransition ===
+// === Module 20353: waitForPlayableOpenTransition ===
 
-// Module 20340 (waitForPlayableOpenTransition)
+// Module 20353 (waitForPlayableOpenTransition)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/quests/native/waitForPlayableOpenTransition.tsx");

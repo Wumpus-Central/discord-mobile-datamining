@@ -1,8 +1,7 @@
-// === Module 11367: ConjureCustomWidget ===
+// === Module 16541: ConjureCustomWidget ===
 
-// Module 11367 (ConjureCustomWidget)
+// Module 16541 (ConjureCustomWidget)
 import ConjureUtils from "ConjureUtils" /* 7906 */;
-import conjureLinkEmbeds from "conjureLinkEmbeds" /* 11368 */;
 import GuildStore from "GuildStore" /* 5262 */;
 
 const require = globalThis.__r;
@@ -11,7 +10,6 @@ require = fn;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/custom_widget/ConjureCustomWidget.tsx");
 
-export const CONJURE_CUSTOM_WIDGET_PROMPT_MAX_LENGTH = 2000;
 export function useCanConjureCustomWidget(ConjureCustomWidgetAddOption, arg1) {
   _require = ConjureCustomWidgetAddOption;
   let flag = arg1;
@@ -27,13 +25,4 @@ export function useCanConjureCustomWidget(ConjureCustomWidgetAddOption, arg1) {
     }
     return result;
   }, items1);
-}
-export function composeConjureCustomWidgetPrompt(arr) {
-  items = ["Build a profile widget for my Discord profile."];
-  const arraySpreadResult = HermesBuiltin.arraySpread(conjureLinkEmbeds.conjureLinkUrls(arr).length > 0 ? ["Read the data from the public source below \u2014 it must be reachable without a login."] : [], 1);
-  items[arraySpreadResult] = "Recommend which fields the widget should show and ask me to confirm or edit them before you build.";
-  const sum = arraySpreadResult + 1;
-  items[sum] = "";
-  items[sum + 1] = arr;
-  return items.join("\n");
 }

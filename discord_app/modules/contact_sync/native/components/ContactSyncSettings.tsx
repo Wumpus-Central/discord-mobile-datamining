@@ -1,10 +1,10 @@
-// === Module 17514: ContactSyncSettings ===
+// === Module 17519: ContactSyncSettings ===
 
-// Module 17514 (ContactSyncSettings)
+// Module 17519 (ContactSyncSettings)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import ContactSyncModalActionCreators from "ContactSyncModalActionCreators" /* 14310 */;
-import ContactSyncUtils from "ContactSyncUtils" /* 14314 */;
-import ContactSyncActionCreatorsDefault from "ContactSyncActionCreators" /* 14318 */;
+import ContactSyncModalActionCreators from "ContactSyncModalActionCreators" /* 14314 */;
+import ContactSyncUtils from "ContactSyncUtils" /* 14318 */;
+import ContactSyncActionCreatorsDefault from "ContactSyncActionCreators" /* 14322 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1392 */;
@@ -31,7 +31,7 @@ let closure_14 = async function _syncContacts(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "Icon", done: null };
     }
   } else {
     try {
@@ -136,7 +136,7 @@ let closure_16 = async function _updateFriendSync(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "Icon", done: null };
     }
   } else {
     try {
@@ -210,7 +210,7 @@ let closure_16 = async function _updateFriendSync(arg0) {
     }
   }
 };
-const ContactSyncPersistedStore = fn(14313);
+const ContactSyncPersistedStore = fn(14317);
 ({ deleteStoredContacts: hasOwnProperty, setStoredContacts: closure_6 } = ContactSyncPersistedStore);
 const Constants = fn(1071);
 ({ AnalyticEvents: metroImportDefault, FriendDiscoveryFlags: closure_8, AnalyticsSections: closure_9 } = Constants);
@@ -220,8 +220,8 @@ const size = fn(2);
 let result = size.fileFinishedImporting("modules/contact_sync/native/components/ContactSyncSettings.tsx");
 
 export default function ContactSyncSettings() {
-  contactSyncAccount = contactSyncAccount(14314).useContactSyncAccount();
-  let obj = contactSyncAccount(14314);
+  contactSyncAccount = contactSyncAccount(14318).useContactSyncAccount();
+  let obj = contactSyncAccount(14318);
   items = [UserStore];
   const stateFromStores = contactSyncAccount(504).useStateFromStores(items, () => currentUser.getCurrentUser());
   let phone;
@@ -233,10 +233,10 @@ export default function ContactSyncSettings() {
     isStaffResult = stateFromStores.isStaff();
   }
   let obj2 = contactSyncAccount(504);
-  const tmpResult = contactSyncAccount(14314);
+  const tmpResult = contactSyncAccount(14318);
   const FriendDiscoverySettings = tmp(5226).FriendDiscoverySettings;
   const setting = FriendDiscoverySettings.useSetting();
-  const isContactSyncEnabledResult = contactSyncAccount(14314).isContactSyncEnabled(contactSyncAccount);
+  const isContactSyncEnabledResult = contactSyncAccount(14318).isContactSyncEnabled(contactSyncAccount);
   const hasFlagResult = contactSyncAccount(1410).hasFlag(setting, constants2.FIND_BY_PHONE);
   dependencyMap = hasFlagResult;
   const tmpResult3 = contactSyncAccount(1410);
@@ -247,7 +247,7 @@ export default function ContactSyncSettings() {
   let tmp10Result = null;
   if (isStaffResult) {
     const obj4 = { children: null };
-    const obj5 = { label: "STAFF ONLY - Find your friends deletion", value: true, onValueChange: tmp(14314).adminDeleteContactSync };
+    const obj5 = { label: "STAFF ONLY - Find your friends deletion", value: true, onValueChange: tmp(14318).adminDeleteContactSync };
     const items1 = [closure_10(tmp(8421).FormSwitchRow, obj5), closure_10(tmp(8421).FormDivider, {})];
     obj4.children = items1;
     tmp10Result = closure_12(closure_11, obj4);
@@ -292,7 +292,7 @@ export default function ContactSyncSettings() {
   const obj11 = { children: null };
   const intl4 = tmp(1114).intl;
   const hasFlagResult1 = contactSyncAccount(1410).hasFlag(setting, constants2.FIND_BY_EMAIL);
-  obj11.children = intl4.format(contactSyncAccount(1114).t.BoR0dO, { onClick: contactSyncAccount(14314).handleOpenLearnMoreLink });
+  obj11.children = intl4.format(contactSyncAccount(1114).t.BoR0dO, { onClick: contactSyncAccount(14318).handleOpenLearnMoreLink });
   items4[1] = closure_10(contactSyncAccount(8421).FormHint, obj11);
   const obj13 = { children: null };
   const intl5 = tmp(1114).intl;

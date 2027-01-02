@@ -1,12 +1,12 @@
-// === Module 11611: playInAppMessageSound ===
+// === Module 11622: playInAppMessageSound ===
 
-// Module 11611 (playInAppMessageSound)
+// Module 11622 (playInAppMessageSound)
 import MetaQuestUtils from "MetaQuestUtils" /* 1634 */;
-import SoundUtils from "SoundUtils" /* 11613 */;
-import NotificationSettingsStore from "NotificationSettingsStore" /* 11589 */;
+import SoundUtils from "SoundUtils" /* 11624 */;
+import NotificationSettingsStore from "NotificationSettingsStore" /* 11600 */;
 
 require = fn;
-let closure_3 = fn(11612).isInAppMessageSoundsEnabled;
+let closure_3 = fn(11623).isInAppMessageSoundsEnabled;
 const InAppNotificationTypes = fn(1071).InAppNotificationTypes;
 const message1 = "message1";
 let timestamp = 0;

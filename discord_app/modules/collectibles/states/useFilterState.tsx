@@ -1,6 +1,6 @@
-// === Module 18661: useFilterState ===
+// === Module 18666: useFilterState ===
 
-// Module 18661 (useFilterState)
+// Module 18666 (useFilterState)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 
@@ -408,7 +408,7 @@ export function useFilterStateSubscription(arg0) {
             obj3 = { value, done: true };
             return obj3;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         } else {
           try {
@@ -538,7 +538,7 @@ export function useFilterStateSubscription(arg0) {
               obj3 = { value, done: true };
               return obj3;
             } else {
-              return { value: "JSON", done: null };
+              return { value: "Icon", done: null };
             }
           } else {
             try {

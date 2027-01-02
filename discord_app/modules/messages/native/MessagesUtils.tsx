@@ -1,6 +1,6 @@
-// === Module 12111: messages/MessagesUtils ===
+// === Module 12122: messages/MessagesUtils ===
 
-// Module 12111 (messages/MessagesUtils)
+// Module 12122 (messages/MessagesUtils)
 import TTITrackerDefault from "TTITracker" /* 9 */;
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import applyDefault from "apply" /* 12 */;
@@ -36,12 +36,12 @@ import ReactionActionCreators from "ReactionActionCreators" /* 8630 */;
 import MessageReactionsTypes from "MessageReactionsTypes" /* 8631 */;
 import PopularMusicSystemMessageTypes from "PopularMusicSystemMessageTypes" /* 8635 */;
 import ExplicitMediaRedactionModels from "ExplicitMediaRedactionModels" /* 8851 */;
-import QuestActionCreators from "QuestActionCreators" /* 9935 */;
-import reactions_ReactionUtils from "reactions/ReactionUtils" /* 12112 */;
-import computeScrollData from "computeScrollData" /* 12153 */;
-import NativeChatUtilsDefault from "NativeChatUtils" /* 12154 */;
-import MediaPlaybackFacts from "MediaPlaybackFacts" /* 12157 */;
-import MessageImpressionAnalyticsHelpers from "MessageImpressionAnalyticsHelpers" /* 12158 */;
+import QuestActionCreators from "QuestActionCreators" /* 9936 */;
+import reactions_ReactionUtils from "reactions/ReactionUtils" /* 12123 */;
+import computeScrollData from "computeScrollData" /* 12164 */;
+import NativeChatUtilsDefault from "NativeChatUtils" /* 12165 */;
+import MediaPlaybackFacts from "MediaPlaybackFacts" /* 12168 */;
+import MessageImpressionAnalyticsHelpers from "MessageImpressionAnalyticsHelpers" /* 12169 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ReferencedMessageStore from "ReferencedMessageStore" /* 8612 */;
@@ -122,7 +122,7 @@ let closure_24 = async function _handleTapNavBar(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "Icon", done: null };
     }
   } else {
     try {
@@ -157,7 +157,7 @@ let closure_24 = async function _handleTapNavBar(arg0) {
                 const findMessageIndexResult = findMessageIndex(SnowflakeUtilsDefault.castChannelIdAsMessageId(channel.id));
                 if (null == findMessageIndexResult) {
                   c3 = 3;
-                  return { value: "JSON", done: null };
+                  return { value: "Icon", done: null };
                 } else {
                   const obj8 = { animated: !useReducedMotion };
                   NativeChatUtilsDefault.scrollTo(chatRef.current, findMessageIndexResult, obj8);
@@ -211,7 +211,7 @@ function parseVoiceStateChannelIdSummary(prop) {
   }
   return map;
 }
-let closure_5 = fn(10141).updateShouldShowJumpToPresentButton;
+let closure_5 = fn(10142).updateShouldShowJumpToPresentButton;
 const RowGeneratorConstants = fn(8590);
 ({ RowType: closure_15, Changeset: closure_16 } = RowGeneratorConstants);
 const Constants = fn(1071);

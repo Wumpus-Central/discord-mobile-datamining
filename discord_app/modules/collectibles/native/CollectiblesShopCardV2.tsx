@@ -1,6 +1,6 @@
-// === Module 9732: CollectiblesShopCardV2 ===
+// === Module 9733: CollectiblesShopCardV2 ===
 
-// Module 9732 (CollectiblesShopCardV2)
+// Module 9733 (CollectiblesShopCardV2)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import v1 from "v1" /* 1273 */;

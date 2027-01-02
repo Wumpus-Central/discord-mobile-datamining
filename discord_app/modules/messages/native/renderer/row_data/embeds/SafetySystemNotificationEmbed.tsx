@@ -1,12 +1,12 @@
-// === Module 15566: SafetySystemNotificationEmbed ===
+// === Module 15570: SafetySystemNotificationEmbed ===
 
-// Module 15566 (SafetySystemNotificationEmbed)
+// Module 15570 (SafetySystemNotificationEmbed)
 import _mod17 from "module_17" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import SafetyHubUtils from "SafetyHubUtils" /* 8213 */;
 import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8621 */;
-import SafetyWarningAgeUtils from "SafetyWarningAgeUtils" /* 15564 */;
-import SafetyWarningAgeTextExperiment from "SafetyWarningAgeTextExperiment" /* 15565 */;
+import SafetyWarningAgeUtils from "SafetyWarningAgeUtils" /* 15568 */;
+import SafetyWarningAgeTextExperiment from "SafetyWarningAgeTextExperiment" /* 15569 */;
 import size from "module_2" /* 2 */;
 
 const Image = _mod17.Image;

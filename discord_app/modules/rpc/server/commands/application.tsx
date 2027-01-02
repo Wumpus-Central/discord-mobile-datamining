@@ -1,15 +1,15 @@
-// === Module 17028: application ===
+// === Module 17033: application ===
 
-// Module 17028 (application)
+// Module 17033 (application)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;
 import ApplicationFlagUtils from "ApplicationFlagUtils" /* 7909 */;
 import RPCErrorDefault from "RPCError" /* 7965 */;
-import TestModeUtils from "TestModeUtils" /* 10511 */;
-import RPCHelpers from "RPCHelpers" /* 12305 */;
-import createRpcJoiSchemaObjectDefault from "createRpcJoiSchemaObject" /* 14934 */;
-import getCurrentEmbeddedActivityChannelDefault from "getCurrentEmbeddedActivityChannel" /* 17029 */;
-import ActivitySessionAnalytics from "ActivitySessionAnalytics" /* 17030 */;
+import TestModeUtils from "TestModeUtils" /* 10512 */;
+import RPCHelpers from "RPCHelpers" /* 12316 */;
+import createRpcJoiSchemaObjectDefault from "createRpcJoiSchemaObject" /* 14938 */;
+import getCurrentEmbeddedActivityChannelDefault from "getCurrentEmbeddedActivityChannel" /* 17034 */;
+import ActivitySessionAnalytics from "ActivitySessionAnalytics" /* 17035 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
 
 require = fn;

@@ -1,6 +1,6 @@
-// === Module 17868: QuestServerBlock ===
+// === Module 17873: QuestServerBlock ===
 
-// Module 17868 (QuestServerBlock)
+// Module 17873 (QuestServerBlock)
 import nativeDefault from "native" /* 575 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;
 import GuildRecordUtils from "GuildRecordUtils" /* 5271 */;
@@ -11,8 +11,8 @@ import useThemeDefault from "useTheme" /* 6215 */;
 import inlineStyles from "inlineStyles" /* 8277 */;
 import tinycolorDefault from "tinycolor" /* 8533 */;
 import useAvatarColorDefault from "useAvatarColor" /* 8882 */;
-import GuildProfileView from "GuildProfileView" /* 9584 */;
-import guild_profile_GuildProfileUtils from "guild_profile/GuildProfileUtils" /* 9586 */;
+import GuildProfileView from "GuildProfileView" /* 9585 */;
+import guild_profile_GuildProfileUtils from "guild_profile/GuildProfileUtils" /* 9587 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1392 */;
@@ -124,7 +124,7 @@ export default function QuestServerBlock(profile) {
   dependencyMap = undefined;
   items = [profile];
   const memo = noop.useMemo(() => GuildRecordUtils.fromGuildProfile(profile), items);
-  const QuestJoinServerBannerExperiment = profile(17869).QuestJoinServerBannerExperiment;
+  const QuestJoinServerBannerExperiment = profile(17874).QuestJoinServerBannerExperiment;
   const showBanner = QuestJoinServerBannerExperiment.useConfig({ location: "quest_join_server_mobile_sheet" }).showBanner;
   let guildDiscoverySplashURL = null;
   if (showBanner) {
@@ -223,7 +223,7 @@ export default function QuestServerBlock(profile) {
     const obj22 = { variant: "heading-lg/semibold", color: "text-strong", lineClamp: 2, style: tmp7.name, children: profile.name };
     const items6 = [closure_10(tmp2(5926).Text, obj22), ];
     const obj23 = { guild: memo, style: tmp7.badge };
-    items6[1] = closure_10(tmp8(9591), obj23);
+    items6[1] = closure_10(tmp8(9592), obj23);
     obj21.children = items6;
     items5[1] = closure_11(closure_6, obj21);
     let tmp29Result = "" !== profile.description;

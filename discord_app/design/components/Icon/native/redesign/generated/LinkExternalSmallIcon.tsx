@@ -1,9 +1,9 @@
-// === Module 13185: LinkExternalSmallIcon ===
+// === Module 13196: LinkExternalSmallIcon ===
 
-// Module 13185 (LinkExternalSmallIcon)
+// Module 13196 (LinkExternalSmallIcon)
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage from "BaseIconImage" /* 6121 */;
-import _mod13186 from "module_13186" /* 13186 */;
+import _mod13197 from "module_13197" /* 13197 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function LinkExternalSmallIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod13186, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod13197, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

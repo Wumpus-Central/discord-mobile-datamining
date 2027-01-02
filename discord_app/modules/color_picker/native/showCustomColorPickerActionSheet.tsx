@@ -1,6 +1,6 @@
-// === Module 13188: showCustomColorPickerActionSheet ===
+// === Module 13199: showCustomColorPickerActionSheet ===
 
-// Module 13188 (showCustomColorPickerActionSheet)
+// Module 13199 (showCustomColorPickerActionSheet)
 import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
 import size from "module_2" /* 2 */;
@@ -9,6 +9,6 @@ const CustomColorPicker = "CustomColorPicker";
 const result = size.fileFinishedImporting("modules/color_picker/native/showCustomColorPickerActionSheet.tsx");
 
 export default function showCustomColorPickerActionSheet(arg0, stack) {
-  ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(13189, dependencyMap.paths), CustomColorPicker, arg0, stack);
+  ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(13200, dependencyMap.paths), CustomColorPicker, arg0, stack);
 };
 export const CUSTOM_COLOR_PICKER_KEY = "CustomColorPicker";

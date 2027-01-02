@@ -1,6 +1,6 @@
-// === Module 12805: PollVotesActionSheet ===
+// === Module 12816: PollVotesActionSheet ===
 
-// Module 12805 (PollVotesActionSheet)
+// Module 12816 (PollVotesActionSheet)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;
@@ -14,9 +14,9 @@ import MarkupUtilsDefault from "MarkupUtils" /* 6890 */;
 import EmojiDefault from "Emoji" /* 7799 */;
 import PollsUtils from "PollsUtils" /* 8628 */;
 import PollTextUtils from "PollTextUtils" /* 8740 */;
-import chat_formatPollMessageChatData from "chat/formatPollMessageChatData" /* 12806 */;
-import _modDef12813 from "module_12813" /* 12813 */;
-import _modDef12814 from "module_12814" /* 12814 */;
+import chat_formatPollMessageChatData from "chat/formatPollMessageChatData" /* 12817 */;
+import _modDef12824 from "module_12824" /* 12824 */;
+import _modDef12825 from "module_12825" /* 12825 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
@@ -152,7 +152,7 @@ function PollVotesHeader(message) {
           const obj = { value, done: true };
           return obj;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -243,7 +243,7 @@ function PollVotesHeader(message) {
               }
               closure_129_6.current = true;
               v3 = 3;
-              return { value: "JSON", done: null };
+              return { value: "Icon", done: null };
             }
           }
           const current2 = closure_129_4.current;
@@ -396,9 +396,9 @@ function NoResults() {
   const tmp4 = useThemeDefault();
   const tmp8 = FastImageDefault;
   if (obj3.isThemeDark(tmp4)) {
-    let tmp2Result = _modDef12813;
+    let tmp2Result = _modDef12824;
   } else {
-    tmp2Result = _modDef12814;
+    tmp2Result = _modDef12825;
   }
   obj2.source = tmp2Result;
   items = [state(tmp8, obj2), , ];

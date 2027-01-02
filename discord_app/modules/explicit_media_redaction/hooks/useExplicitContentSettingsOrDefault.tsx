@@ -1,6 +1,6 @@
-// === Module 17496: useExplicitContentSettingsOrDefault ===
+// === Module 17501: useExplicitContentSettingsOrDefault ===
 
-// Module 17496 (useExplicitContentSettingsOrDefault)
+// Module 17501 (useExplicitContentSettingsOrDefault)
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import SensitiveMediaExplicitRedactionSettingsUtils from "SensitiveMediaExplicitRedactionSettingsUtils" /* 8510 */;
 import SensitiveMediaGoreRedactionSettingsUtils from "SensitiveMediaGoreRedactionSettingsUtils" /* 8514 */;

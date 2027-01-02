@@ -1,9 +1,9 @@
-// === Module 18297: UploadDebugLogsSetting ===
+// === Module 18302: UploadDebugLogsSetting ===
 
-// Module 18297 (UploadDebugLogsSetting)
+// Module 18302 (UploadDebugLogsSetting)
 import util from "util" /* 1114 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
-import DebugUploadManager from "DebugUploadManager" /* 11675 */;
+import DebugUploadManager from "DebugUploadManager" /* 11686 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
@@ -18,7 +18,7 @@ let closure_8 = async function _handleUploadDebugLogSettingPress() {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "Icon", done: null };
     }
   } else {
     try {
@@ -111,7 +111,7 @@ const DebugLogCategory = fn(1071).DebugLogCategory;
 const jsx = fn(21).jsx;
 const module_560 = fn(560);
 let closure_7 = module_560.create(() => ({ isDisabled: false, isUploading: false }));
-const SettingBuilders = fn(12539);
+const SettingBuilders = fn(12550);
 const pressable = SettingBuilders.createPressable({
   useTitle() {
     const intl = util.intl;

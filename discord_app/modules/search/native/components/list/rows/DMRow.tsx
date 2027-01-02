@@ -1,14 +1,14 @@
-// === Module 20037: DMRow ===
+// === Module 20050: DMRow ===
 
-// Module 20037 (DMRow)
+// Module 20050 (DMRow)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
 import UserUtils from "UserUtils" /* 5599 */;
 import Text_Text from "Text/Text" /* 5926 */;
-import _modDef9433 from "module_9433" /* 9433 */;
-import BotTagDefault from "BotTag" /* 9498 */;
-import ActivityStatusDefault from "ActivityStatus" /* 10830 */;
-import _modDef14751 from "module_14751" /* 14751 */;
+import _modDef9434 from "module_9434" /* 9434 */;
+import BotTagDefault from "BotTag" /* 9499 */;
+import ActivityStatusDefault from "ActivityStatus" /* 10831 */;
+import _modDef14755 from "module_14755" /* 14755 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -91,7 +91,7 @@ export default noop.memo(function DMRow(user) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -130,7 +130,7 @@ export default noop.memo(function DMRow(user) {
           c3 = 0;
           closure_128_8(false);
           c4 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } catch (tmp23) {
         closure_2 = tmp23;
@@ -163,7 +163,7 @@ export default noop.memo(function DMRow(user) {
       let tmp4Result = isOwner;
       if (isOwner) {
         const obj4 = { style: title.tag, children: null };
-        const obj5 = { size: native.Icon.Sizes.REFRESH_SMALL_16, source: _modDef9433, disableColor: true };
+        const obj5 = { size: native.Icon.Sizes.REFRESH_SMALL_16, source: _modDef9434, disableColor: true };
         obj4.children = state(native.Icon, obj5);
         tmp4Result = state(timestampProducer, obj4);
       }
@@ -171,7 +171,7 @@ export default noop.memo(function DMRow(user) {
       let tmp4Result3 = null != premiumSince;
       if (tmp4Result3) {
         const obj6 = { style: title.tag, children: null };
-        const obj7 = { size: native.Icon.Sizes.REFRESH_SMALL_16, source: _modDef14751, disableColor: true };
+        const obj7 = { size: native.Icon.Sizes.REFRESH_SMALL_16, source: _modDef14755, disableColor: true };
         obj6.children = state(native.Icon, obj7);
         tmp4Result3 = state(timestampProducer, obj6);
       }

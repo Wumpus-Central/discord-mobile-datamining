@@ -1,6 +1,6 @@
-// === Module 10687: InvalidGooglePlayPurchase ===
+// === Module 10688: InvalidGooglePlayPurchase ===
 
-// Module 10687 (InvalidGooglePlayPurchase)
+// Module 10688 (InvalidGooglePlayPurchase)
 import BillingError from "BillingError" /* 6081 */;
 
 const prototype = function InvalidGooglePlayPurchase() {

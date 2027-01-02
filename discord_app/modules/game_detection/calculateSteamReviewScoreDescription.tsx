@@ -1,6 +1,6 @@
-// === Module 9661: calculateSteamReviewScoreDescription ===
+// === Module 9662: calculateSteamReviewScoreDescription ===
 
-// Module 9661 (calculateSteamReviewScoreDescription)
+// Module 9662 (calculateSteamReviewScoreDescription)
 import GameDetectionTypes from "GameDetectionTypes" /* 2171 */;
 import size from "module_2" /* 2 */;
 

@@ -1,10 +1,10 @@
-// === Module 12317: FramePoolManager ===
+// === Module 12328: FramePoolManager ===
 
-// Module 12317 (FramePoolManager)
+// Module 12328 (FramePoolManager)
 import leaveFrame from "leaveFrame" /* 8040 */;
-import AbstractFramePoolManager2 from "AbstractFramePoolManager" /* 12318 */;
-import FrameStackLevel from "FrameStackLevel" /* 12319 */;
-import FramePoolActionCreators from "FramePoolActionCreators" /* 12320 */;
+import AbstractFramePoolManager2 from "AbstractFramePoolManager" /* 12329 */;
+import FrameStackLevel from "FrameStackLevel" /* 12330 */;
+import FramePoolActionCreators from "FramePoolActionCreators" /* 12331 */;
 
 require = fn;
 class FramePoolManager extends tmp4 {
@@ -80,9 +80,9 @@ function destroyFrame(id) {
   leaveFrame.leaveFrame(id);
 }
 prototype["destroyFrame"] = destroyFrame;
-const destroyFrame1 = new destroyFrame({ maxBackgrounded: 1, timeoutMs: fn(12318).FRAME_POOL_BACKGROUND_TIMEOUT_MS }, tmp2, tmp, "destroyFrame", FramePoolManager, destroyFrame, new.target, globalThis);
+const destroyFrame1 = new destroyFrame({ maxBackgrounded: 1, timeoutMs: fn(12329).FRAME_POOL_BACKGROUND_TIMEOUT_MS }, tmp2, tmp, "destroyFrame", FramePoolManager, destroyFrame, new.target, globalThis);
 destroyFrame1.poolNodeTag = 0;
-let obj = { maxBackgrounded: 1, timeoutMs: fn(12318).FRAME_POOL_BACKGROUND_TIMEOUT_MS };
+let obj = { maxBackgrounded: 1, timeoutMs: fn(12329).FRAME_POOL_BACKGROUND_TIMEOUT_MS };
 destroyFrame1.loadedWebViewKeys = new Map();
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/frames/native/FramePoolManager.tsx");

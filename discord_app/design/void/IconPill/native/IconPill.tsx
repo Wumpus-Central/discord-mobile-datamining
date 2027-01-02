@@ -1,6 +1,6 @@
-// === Module 16731: IconPill ===
+// === Module 16736: IconPill ===
 
-// Module 16731 (IconPill)
+// Module 16736 (IconPill)
 import nativeDefault from "native" /* 575 */;
 import IconDefault from "Icon" /* 5942 */;
 import LegacyText_LegacyTextDefault from "LegacyText/LegacyText" /* 8438 */;

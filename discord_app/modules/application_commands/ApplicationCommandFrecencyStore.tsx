@@ -1,6 +1,6 @@
-// === Module 10170: ApplicationCommandFrecencyStore ===
+// === Module 10171: ApplicationCommandFrecencyStore ===
 
-// Module 10170 (ApplicationCommandFrecencyStore)
+// Module 10171 (ApplicationCommandFrecencyStore)
 import applyDefault from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;

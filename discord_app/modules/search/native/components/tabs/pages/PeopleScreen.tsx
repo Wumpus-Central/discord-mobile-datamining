@@ -1,12 +1,12 @@
-// === Module 20093: PeopleScreen ===
+// === Module 20106: PeopleScreen ===
 
-// Module 20093 (PeopleScreen)
-import TrackingDefault from "Tracking" /* 12636 */;
+// Module 20106 (PeopleScreen)
+import TrackingDefault from "Tracking" /* 12647 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import SearchPeopleTabStore from "SearchPeopleTabStore" /* 12649 */;
-import SearchQueryStore from "SearchQueryStore" /* 12629 */;
+import SearchPeopleTabStore from "SearchPeopleTabStore" /* 12660 */;
+import SearchQueryStore from "SearchQueryStore" /* 12640 */;
 
 const require = globalThis.__r;
 
@@ -69,7 +69,7 @@ export default noop.memo(function PeopleScreen(searchContext) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -106,7 +106,7 @@ export default noop.memo(function PeopleScreen(searchContext) {
             const result = closure_1(stateFromStores[13]).trackSearchResultClicked(obj7);
             onPressDMItem(closure_130_0, closure_130_2);
             c5 = 3;
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         } catch (tmp10) {
           c5 = tmp;

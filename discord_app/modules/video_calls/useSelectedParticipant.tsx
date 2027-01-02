@@ -1,6 +1,6 @@
-// === Module 10125: useSelectedParticipant ===
+// === Module 10126: useSelectedParticipant ===
 
-// Module 10125 (useSelectedParticipant)
+// Module 10126 (useSelectedParticipant)
 import ChannelRTCStore from "ChannelRTCStore" /* 5578 */;
 
 const require = globalThis.__r;

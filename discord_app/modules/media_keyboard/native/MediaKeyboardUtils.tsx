@@ -1,6 +1,6 @@
-// === Module 11430: MediaKeyboardUtils ===
+// === Module 11427: MediaKeyboardUtils ===
 
-// Module 11430 (MediaKeyboardUtils)
+// Module 11427 (MediaKeyboardUtils)
 import applyDefault from "apply" /* 12 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
@@ -11,9 +11,9 @@ import UploadPlatform from "UploadPlatform" /* 6736 */;
 import uploader_UploadUtils from "uploader/UploadUtils" /* 6745 */;
 import utils_UploadUtils from "utils/UploadUtils" /* 6747 */;
 import NativePermissionUtilsDefault from "NativePermissionUtils" /* 6755 */;
-import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 10185 */;
-import showMediaKeyboardActionSheet from "showMediaKeyboardActionSheet" /* 11431 */;
-import navigateToThreadCreation from "navigateToThreadCreation" /* 11459 */;
+import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 10186 */;
+import showMediaKeyboardActionSheet from "showMediaKeyboardActionSheet" /* 11428 */;
+import navigateToThreadCreation from "navigateToThreadCreation" /* 11456 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1196 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
@@ -37,10 +37,10 @@ let closure_21 = async function _handleLimitedPickerDialog() {
   closure_129_0();
   await closure_130_0(closure_130_2[19]).presentLimitedLibraryPicker();
   closure_129_1();
-  await "JSON";
+  await "Icon";
   closure_1 = tmp2;
   ({ onDismissKeyboard: closure_129_0, onRestoreKeyboard: closure_129_1 } = closure_0);
-  return "formatToPlainString";
+  return "Set";
 };
 function handleAttachFile() {
   const self = this;
@@ -63,7 +63,7 @@ let closure_23 = async function _handleAttachFile(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "Icon", done: null };
     }
   } else {
     try {
@@ -90,7 +90,7 @@ let closure_23 = async function _handleAttachFile(arg0) {
           closure_129_7 = undefined;
           c3 = 1;
           c4 = 1;
-          return { value: "formatToPlainString", done: true };
+          return { value: "Set", done: true };
         }
       } else if (1 === tmp5) {
         if (arg0 === 1) {
@@ -404,8 +404,8 @@ function handleViewAllDialog(arg0) {
                         tmp2 = someResult;
                       }
                       if (!tmp2) {
-                        c1(10185).remove(found.id, origin.id, ChannelMessage.ChannelMessage);
-                        const obj = c1(10185);
+                        c1(10186).remove(found.id, origin.id, ChannelMessage.ChannelMessage);
+                        const obj = c1(10186);
                       }
                     });
                   }
@@ -760,13 +760,13 @@ function showSimpleMediaKeyboard(channel) {
                             const assets = didCancel.assets;
                             let someResult;
                             if (assets != null) {
-                              someResult = assets.some(/* F149816 */ function() { ... });
+                              someResult = assets.some(/* F149965 */ function() { ... });
                             }
                             tmp2 = someResult;
                           }
                           if (!tmp2) {
-                            c1(10185).remove(found.id, origin.id, ChannelMessage.ChannelMessage);
-                            const obj = c1(10185);
+                            c1(10186).remove(found.id, origin.id, ChannelMessage.ChannelMessage);
+                            const obj = c1(10186);
                           }
                         });
                       }
@@ -1134,13 +1134,13 @@ function showSimpleMediaKeyboard(channel) {
                             const assets = didCancel.assets;
                             let someResult;
                             if (assets != null) {
-                              someResult = assets.some(/* F149816 */ function() { ... });
+                              someResult = assets.some(/* F149965 */ function() { ... });
                             }
                             tmp2 = someResult;
                           }
                           if (!tmp2) {
-                            c1(10185).remove(found.id, origin.id, ChannelMessage.ChannelMessage);
-                            const obj = c1(10185);
+                            c1(10186).remove(found.id, origin.id, ChannelMessage.ChannelMessage);
+                            const obj = c1(10186);
                           }
                         });
                       }

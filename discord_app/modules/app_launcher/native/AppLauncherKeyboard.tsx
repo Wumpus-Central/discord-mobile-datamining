@@ -1,6 +1,6 @@
-// === Module 13691: AppLauncherKeyboard ===
+// === Module 13698: AppLauncherKeyboard ===
 
-// Module 13691 (AppLauncherKeyboard)
+// Module 13698 (AppLauncherKeyboard)
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import KeyboardUIStore from "KeyboardUIStore" /* 1507 */;
@@ -10,12 +10,12 @@ import native from "native" /* 5431 */;
 import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5786 */;
 import setAccessibilityFocus from "setAccessibilityFocus" /* 5919 */;
 import BottomSheetModal from "BottomSheetModal" /* 7162 */;
-import useKeyboardActionSheetHeightDefault from "useKeyboardActionSheetHeight" /* 12381 */;
-import useAppLauncherOnboardingContentDefault from "useAppLauncherOnboardingContent" /* 13693 */;
-import completeAppLauncherOnboardingDefault from "completeAppLauncherOnboarding" /* 13702 */;
-import AppLauncherOnboardingLayerDefault from "AppLauncherOnboardingLayer" /* 13703 */;
-import PortalKeyboardBottomSheetDefault from "PortalKeyboardBottomSheet" /* 13737 */;
-import AppLauncherNavigatorDefault from "AppLauncherNavigator" /* 13740 */;
+import useKeyboardActionSheetHeightDefault from "useKeyboardActionSheetHeight" /* 12392 */;
+import useAppLauncherOnboardingContentDefault from "useAppLauncherOnboardingContent" /* 13700 */;
+import completeAppLauncherOnboardingDefault from "completeAppLauncherOnboarding" /* 13709 */;
+import AppLauncherOnboardingLayerDefault from "AppLauncherOnboardingLayer" /* 13710 */;
+import PortalKeyboardBottomSheetDefault from "PortalKeyboardBottomSheet" /* 13744 */;
+import AppLauncherNavigatorDefault from "AppLauncherNavigator" /* 13747 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -24,7 +24,7 @@ require = fn;
 const View = fn(17).View;
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const ContentDismissActionType = fn(5245).ContentDismissActionType;
-const KEYBOARD_ANIMATION_CONFIG = fn(13692).KEYBOARD_ANIMATION_CONFIG;
+const KEYBOARD_ANIMATION_CONFIG = fn(13699).KEYBOARD_ANIMATION_CONFIG;
 const jsxProd = fn(21);
 ({ jsx: closure_8, Fragment: closure_9, jsxs: closure_10 } = jsxProd);
 const createStyles = fn(5398);
@@ -160,11 +160,11 @@ export default noop.memo(function AppLauncherKeyboard(context) {
         let trackWithMetadata = require;
         let APP_LAUNCHER_EXPANDED = dependencyMap;
         if (arg2 === BottomSheetModal.ANIMATION_SOURCE.KEYBOARD) {
-          let current = trackWithMetadata(12927).AppLauncherBottomSheetExpandReason.KEYBOARD;
+          let current = trackWithMetadata(12938).AppLauncherBottomSheetExpandReason.KEYBOARD;
         } else if (arg2 === trackWithMetadata(7162).ANIMATION_SOURCE.GESTURE) {
-          current = trackWithMetadata(12927).AppLauncherBottomSheetExpandReason.GESTURE;
+          current = trackWithMetadata(12938).AppLauncherBottomSheetExpandReason.GESTURE;
         } else if (arg2 !== trackWithMetadata(7162).ANIMATION_SOURCE.USER) {
-          current = trackWithMetadata(12927).AppLauncherBottomSheetExpandReason.OTHER;
+          current = trackWithMetadata(12938).AppLauncherBottomSheetExpandReason.OTHER;
         } else {
           current = ref1.current;
         }

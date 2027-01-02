@@ -1,6 +1,6 @@
-// === Module 21319: ? ===
+// === Module 21332: ? ===
 
-// Module 21319
+// Module 21332
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/AnnouncementMegaphoneSpotIllustration-2x.png.js");

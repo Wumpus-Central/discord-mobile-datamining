@@ -1,13 +1,13 @@
-// === Module 18158: YouBarNameplateAccessibilitySetting ===
+// === Module 18163: YouBarNameplateAccessibilitySetting ===
 
-// Module 18158 (YouBarNameplateAccessibilitySetting)
+// Module 18163 (YouBarNameplateAccessibilitySetting)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1114 */;
-import AccessibilityActionCreators from "AccessibilityActionCreators" /* 16989 */;
+import AccessibilityActionCreators from "AccessibilityActionCreators" /* 16994 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 
 require = fn;
-const SettingBuilders = fn(12539);
+const SettingBuilders = fn(12550);
 const toggle = SettingBuilders.createToggle({
   useTitle() {
     const intl = util.intl;

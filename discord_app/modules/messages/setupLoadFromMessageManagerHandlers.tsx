@@ -1,6 +1,6 @@
-// === Module 20875: setupLoadFromMessageManagerHandlers ===
+// === Module 20888: setupLoadFromMessageManagerHandlers ===
 
-// Module 20875 (setupLoadFromMessageManagerHandlers)
+// Module 20888 (setupLoadFromMessageManagerHandlers)
 import DurationsDefault from "Durations" /* 1088 */;
 import ChannelSectionStore from "ChannelSectionStore" /* 8479 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;

@@ -1,6 +1,6 @@
-// === Module 9578: GameActivityIcon ===
+// === Module 9579: GameActivityIcon ===
 
-// Module 9578 (GameActivityIcon)
+// Module 9579 (GameActivityIcon)
 import nativeDefault from "native" /* 575 */;
 import AvatarUtils from "AvatarUtils" /* 1419 */;
 import shared from "shared" /* 5405 */;

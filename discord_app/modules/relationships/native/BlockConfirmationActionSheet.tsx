@@ -1,6 +1,6 @@
-// === Module 12421: BlockConfirmationActionSheet ===
+// === Module 12432: BlockConfirmationActionSheet ===
 
-// Module 12421 (BlockConfirmationActionSheet)
+// Module 12432 (BlockConfirmationActionSheet)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
@@ -14,7 +14,7 @@ import TableRowGroup from "TableRowGroup" /* 7114 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7862 */;
 import UserActionCreators from "UserActionCreators" /* 8052 */;
 import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 8195 */;
-import _modDef12422 from "module_12422" /* 12422 */;
+import _modDef12433 from "module_12433" /* 12433 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -34,7 +34,7 @@ function BlockedInformationTable() {
 }
 const View = fn(17).View;
 const UserRemediationAction = fn(8196).UserRemediationAction;
-const RestrictionConfirmationConstants = fn(12420);
+const RestrictionConfirmationConstants = fn(12431);
 ({ BLOCK_CONFIRMATION_ACTION_SHEET_KEY: closure_11, IGNORE_CONFIRMATION_ACTION_SHEET_KEY: closure_12, RESTRICTION_CONFIRMATION_ACTION_SHEET_HEIGHT: map1 } = RestrictionConfirmationConstants);
 const Constants = fn(1071);
 ({ HelpdeskArticles: closure_14, AnalyticEvents: closure_15, RelationshipTypes: closure_16 } = Constants);
@@ -61,7 +61,7 @@ let closure_20 = createStyles.createStyles(obj);
 let obj8 = { textAlign: "center", marginTop: nativeDefault.space.PX_12, paddingBottom: nativeDefault.space.PX_4 };
 let items = [
   {
-    icon: _modDef12422,
+    icon: _modDef12433,
     text() {
       const intl = util.intl;
       return intl.string(util.t.fjFJFV);
@@ -79,7 +79,7 @@ let items = [
 
 ];
 let obj9 = {
-  icon: _modDef12422,
+  icon: _modDef12433,
   text() {
     const intl = util.intl;
     return intl.string(util.t.fjFJFV);
@@ -94,7 +94,7 @@ let obj9 = {
   }
 };
 items[1] = {
-  icon: _modDef12422,
+  icon: _modDef12433,
   text() {
     const intl = util.intl;
     return intl.string(util.t.QCrmqS);
@@ -109,7 +109,7 @@ items[1] = {
   }
 };
 let obj10 = {
-  icon: _modDef12422,
+  icon: _modDef12433,
   text() {
     const intl = util.intl;
     return intl.string(util.t.QCrmqS);
@@ -166,7 +166,7 @@ export default noop.memo(function BlockConfirmationActionSheet(userId) {
   items = [channelId(7862).IGNORE_CONFIRMATION_ACTION_SHEET];
   const tmp4 = channelId(7835);
   [tmp6, c5] = noop.useState(false);
-  closure_6 = channelId(10905)();
+  closure_6 = channelId(10906)();
   const tmp5 = _slicedToArray(noop.useState(false), 2);
   const items1 = [UserStore];
   const items2 = [userId];
@@ -219,7 +219,7 @@ export default noop.memo(function BlockConfirmationActionSheet(userId) {
     const obj9 = { guildId: "t", user: stateFromStores, animate: null, size: tmp7(1189).AvatarSizes.XLARGE, style: tmp.avatar };
     const items8 = [closure_18(tmp7(1189).Avatar, obj9), ];
     const obj10 = { style: tmp.avatarIconContainer, children: null };
-    const obj11 = { size: tmp7(1189).Icon.Sizes.MEDIUM, source: tmp2(12423) };
+    const obj11 = { size: tmp7(1189).Icon.Sizes.MEDIUM, source: tmp2(12434) };
     obj10.children = closure_18(tmp7(1189).Icon, obj11);
     items8[1] = closure_18(closure_6, obj10);
     obj8.children = items8;
@@ -256,7 +256,7 @@ export default noop.memo(function BlockConfirmationActionSheet(userId) {
         AnalyticsUtilsDefault.track(constants.USER_REMEDIATION_ACTION, { action: UserRemediationAction.GOTO_IGNORE, location: "user-profile-context-menu" });
         const obj2 = { action: UserRemediationAction.GOTO_IGNORE, location: "user-profile-context-menu" };
         const obj3 = ActionSheetActionCreatorsDefault;
-        const tmp2 = asyncRequireImpl(12424, dependencyMap.paths);
+        const tmp2 = asyncRequireImpl(12435, dependencyMap.paths);
         obj3.openLazy(tmp2, application_id, { userId, channelId, onBlock, onSuccess, onIgnore, impressionName: discord_common_AnalyticsUtils.ImpressionNames.IGNORE_USER_CONFIRMATION }, "replaceTopSheet");
       };
       obj17.children = closure_18(tmp7(7023).TableRow, obj18);
@@ -287,7 +287,7 @@ export default noop.memo(function BlockConfirmationActionSheet(userId) {
             const obj4 = { value, done: true };
             return obj4;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         } else {
           try {
@@ -325,7 +325,7 @@ export default noop.memo(function BlockConfirmationActionSheet(userId) {
             }
             v1(5835).hideActionSheet(closure_1_11);
             dependencyMap = 3;
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           } catch (tmp24) {
             dependencyMap = tmp;
             throw tmp24;

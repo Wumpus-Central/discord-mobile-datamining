@@ -1,6 +1,6 @@
-// === Module 14187: GuildPowerupsSectionHeader ===
+// === Module 14194: GuildPowerupsSectionHeader ===
 
-// Module 14187 (GuildPowerupsSectionHeader)
+// Module 14194 (GuildPowerupsSectionHeader)
 import _mod17 from "module_17" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5926 */;

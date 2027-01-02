@@ -1,11 +1,11 @@
-// === Module 15420: useTieredTenureBadgeClickHandler ===
+// === Module 15424: useTieredTenureBadgeClickHandler ===
 
-// Module 15420 (useTieredTenureBadgeClickHandler)
+// Module 15424 (useTieredTenureBadgeClickHandler)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
 import openUserSettings from "openUserSettings" /* 8442 */;
-import TieredTenureBadgeActionSheet from "TieredTenureBadgeActionSheet" /* 15422 */;
+import TieredTenureBadgeActionSheet from "TieredTenureBadgeActionSheet" /* 15426 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1392 */;
 
@@ -58,7 +58,7 @@ export function useTieredTenureBadgeClickHandler(id, userId, themeType) {
         openUserSettings.openUserSettings(obj2);
       } else {
         const obj = ActionSheetActionCreatorsDefault;
-        const tmp4 = asyncRequireImpl(15422, dependencyMap.paths);
+        const tmp4 = asyncRequireImpl(15426, dependencyMap.paths);
         const obj4 = { userId };
         obj.openLazy(tmp4, TieredTenureBadgeActionSheet.TIERED_TENURE_BADGE_ACTION_SHEET_KEY, obj4, "stack");
       }

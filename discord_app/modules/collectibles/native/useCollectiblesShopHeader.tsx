@@ -1,6 +1,6 @@
-// === Module 18656: useCollectiblesShopHeader ===
+// === Module 18661: useCollectiblesShopHeader ===
 
-// Module 18656 (useCollectiblesShopHeader)
+// Module 18661 (useCollectiblesShopHeader)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
@@ -9,8 +9,8 @@ import ModalActionCreatorsDefault from "ModalActionCreators" /* 5974 */;
 import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5978 */;
 import CheckmarkSmallIcon3 from "CheckmarkSmallIcon" /* 7802 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7862 */;
-import ShopIcon from "ShopIcon" /* 13799 */;
-import CollectiblesShopSearchActionCreatorsDefault from "CollectiblesShopSearchActionCreators" /* 18658 */;
+import ShopIcon from "ShopIcon" /* 13806 */;
+import CollectiblesShopSearchActionCreatorsDefault from "CollectiblesShopSearchActionCreators" /* 18663 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1392 */;
 

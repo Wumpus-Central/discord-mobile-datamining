@@ -1,12 +1,12 @@
-// === Module 14339: NUFActionCreators ===
+// === Module 14343: NUFActionCreators ===
 
-// Module 14339 (NUFActionCreators)
+// Module 14343 (NUFActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5974 */;
-import ContactSyncUtils from "ContactSyncUtils" /* 14314 */;
-import ContactSyncActionCreatorsDefault from "ContactSyncActionCreators" /* 14318 */;
-import HubEmailConnectionModalActionCreatorsDefault from "HubEmailConnectionModalActionCreators" /* 14424 */;
-import nuf_NUFActionCreators from "nuf/NUFActionCreators" /* 14427 */;
+import ContactSyncUtils from "ContactSyncUtils" /* 14318 */;
+import ContactSyncActionCreatorsDefault from "ContactSyncActionCreators" /* 14322 */;
+import HubEmailConnectionModalActionCreatorsDefault from "HubEmailConnectionModalActionCreators" /* 14428 */;
+import nuf_NUFActionCreators from "nuf/NUFActionCreators" /* 14431 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7642 */;
 import UserStore from "UserStore" /* 1392 */;
@@ -28,7 +28,7 @@ let closure_13 = async function _startContactSyncForDiscoverability() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -86,7 +86,7 @@ let closure_13 = async function _startContactSyncForDiscoverability() {
           return obj;
         } else {
           c3 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } catch (tmp25) {
         c3 = tmp;
@@ -95,9 +95,9 @@ let closure_13 = async function _startContactSyncForDiscoverability() {
     }
   })();
 };
-const ContactSyncModalStore = fn(14311);
+const ContactSyncModalStore = fn(14315);
 ({ setAllowEmail: closure_4, setAllowSync: hasOwnProperty, setName: closure_6, useContactSyncModalStore: metroImportDefault } = ContactSyncModalStore);
-let closure_10 = fn(14340).NUF_DISCOVERABILITY_MODAL_KEY;
+let closure_10 = fn(14344).NUF_DISCOVERABILITY_MODAL_KEY;
 const PlatformTypes = fn(1071).PlatformTypes;
 let closure_12 = fn(7518).IN_APP_GUILD_TEMPLATES_MODAL_KEY;
 const size = fn(2);

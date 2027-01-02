@@ -1,14 +1,14 @@
-// === Module 11809: EmojiPickerCategories ===
+// === Module 11820: EmojiPickerCategories ===
 
-// Module 11809 (EmojiPickerCategories)
+// Module 11820 (EmojiPickerCategories)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import HapticUtils from "HapticUtils" /* 5837 */;
 import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5838 */;
 import FastestListDefault from "FastestList" /* 7592 */;
-import EmojiPickerCategoriesItemDefault from "EmojiPickerCategoriesItem" /* 11810 */;
-import useExpressionPickerCategoriesPlaceholderConfigDefault from "useExpressionPickerCategoriesPlaceholderConfig" /* 11824 */;
-import ExpressionPickerCategoriesDefault from "ExpressionPickerCategories" /* 11825 */;
+import EmojiPickerCategoriesItemDefault from "EmojiPickerCategoriesItem" /* 11821 */;
+import useExpressionPickerCategoriesPlaceholderConfigDefault from "useExpressionPickerCategoriesPlaceholderConfig" /* 11835 */;
+import ExpressionPickerCategoriesDefault from "ExpressionPickerCategories" /* 11836 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -321,7 +321,7 @@ export default noop.memo(function EmojiPickerCategories(bottomSheetRef) {
   let tmp37Result = null;
   if (null != firstUnicodeCategory) {
     const obj7 = { blockRef: sharedValue, category: firstUnicodeCategory, categoryIndex: firstUnicodeCategoryIndex, onPress: callback4, style: tmp.item };
-    tmp37Result = tmp37(tmp34(11826), obj7);
+    tmp37Result = tmp37(tmp34(11837), obj7);
   }
   items18[1] = tmp37Result;
   let tmp37Result2 = null;
@@ -329,7 +329,7 @@ export default noop.memo(function EmojiPickerCategories(bottomSheetRef) {
     const obj8 = { style: null, iconStyle: null, onBackspace: null };
     ({ item: obj10.style, keyboardItem: obj10.iconStyle } = tmp);
     obj8.onBackspace = onBackspace;
-    tmp37Result2 = tmp37(tmp34(11827), obj8);
+    tmp37Result2 = tmp37(tmp34(11838), obj8);
   }
   items18[2] = tmp37Result2;
   obj4.children = ref(ref, { children: items18 });

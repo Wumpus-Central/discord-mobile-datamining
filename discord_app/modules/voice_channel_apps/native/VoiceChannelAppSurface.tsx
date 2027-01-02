@@ -1,8 +1,8 @@
-// === Module 20618: VoiceChannelAppSurface ===
+// === Module 20631: VoiceChannelAppSurface ===
 
-// Module 20618 (VoiceChannelAppSurface)
+// Module 20631 (VoiceChannelAppSurface)
 import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5581 */;
-import getInlineFramePresentationDefault from "getInlineFramePresentation" /* 19672 */;
+import getInlineFramePresentationDefault from "getInlineFramePresentation" /* 19681 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

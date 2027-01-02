@@ -4,13 +4,13 @@
 import GlobalUtils from "GlobalUtils" /* 1258 */;
 import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8484 */;
 import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8486 */;
-import ApplicationCommandQueryTypes from "ApplicationCommandQueryTypes" /* 10174 */;
-import ApplicationCommandBuiltIns from "ApplicationCommandBuiltIns" /* 10176 */;
+import ApplicationCommandQueryTypes from "ApplicationCommandQueryTypes" /* 10175 */;
+import ApplicationCommandBuiltIns from "ApplicationCommandBuiltIns" /* 10177 */;
 import CommandPermissionUtils from "CommandPermissionUtils" /* 11239 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import GuildStore from "GuildStore" /* 5262 */;
-import ApplicationCommandIndexStore_mod from "ApplicationCommandIndexStore" /* 10168 */;
+import ApplicationCommandIndexStore_mod from "ApplicationCommandIndexStore" /* 10169 */;
 
 const require = globalThis.__r;
 const CommandPermissionUtilsAll = CommandPermissionUtils;
@@ -175,7 +175,7 @@ function useCommandsForApplication(isUserInstalled, arg1, arg2) {
     return obj;
   }, items);
 }
-let ApplicationCommandIndexStore = fn(10168);
+let ApplicationCommandIndexStore = fn(10169);
 ({ useContextIndexState: closure_6, useDiscoveryState: metroImportDefault, useQueryState: closure_8, useUserIndexState: closure_9 } = ApplicationCommandIndexStore);
 let ApplicationCommandIndexStore = ApplicationCommandIndexStore_mod;
 const BuiltInSectionId = fn(6896).BuiltInSectionId;
@@ -188,7 +188,7 @@ let result = size.fileFinishedImporting("modules/application_commands/Applicatio
 export function getCachedCommand(type, commandId, applicationId) {
   closure_0 = applicationId;
   if (null == commandId) {
-    return { application: "exports", command: "AnalyticEvents", section: "AnalyticEvents" };
+    return { application: "t", command: "application", section: "Error" };
   } else {
     const userState = ApplicationCommandIndexStore.getUserState();
     const result2 = userState.result;
@@ -235,7 +235,7 @@ export function getCachedCommand(type, commandId, applicationId) {
         }
       }
     }
-    return { application: "exports", command: "AnalyticEvents", section: "AnalyticEvents" };
+    return { application: "t", command: "application", section: "Error" };
   }
 }
 export function getCachedApplicationSection(type, CHAT, applicationId) {
@@ -540,7 +540,7 @@ export function useCommand(arg0, commandId) {
         }
       }
     }
-    return { command: "fileFinishedImporting", application: "AnalyticEvents" };
+    return { command: "t", application: "Set" };
   }, items);
 }
 export { useCommandsForApplication };

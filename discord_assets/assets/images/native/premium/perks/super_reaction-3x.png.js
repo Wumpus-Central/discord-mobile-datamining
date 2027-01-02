@@ -1,6 +1,6 @@
-// === Module 10616: ? ===
+// === Module 10617: ? ===
 
-// Module 10616
+// Module 10617
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/images/native/premium/perks/super_reaction-3x.png.js");

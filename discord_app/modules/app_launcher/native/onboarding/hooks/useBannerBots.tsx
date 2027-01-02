@@ -1,9 +1,9 @@
-// === Module 13724: useBannerBots ===
+// === Module 13731: useBannerBots ===
 
-// Module 13724 (useBannerBots)
+// Module 13731 (useBannerBots)
 import noop from "module_19" /* 19 */;
 import GuildStore from "GuildStore" /* 5262 */;
-import AppLauncherOnboardingStore from "AppLauncherOnboardingStore" /* 13701 */;
+import AppLauncherOnboardingStore from "AppLauncherOnboardingStore" /* 13708 */;
 
 const require = fn;
 const size = fn(2);
@@ -13,7 +13,7 @@ export function useBannerBots(context) {
   context = context.context;
   let first1;
   let obj = (function useAppsMap(context) {
-    const apps = first1(13725).useApplicationsInContext({ context: context.context, onlyWithCommands: true, includeBuiltIn: false, includeEmbeddedApps: false, includeNonEmbeddedApps: true }).apps;
+    const apps = first1(13732).useApplicationsInContext({ context: context.context, onlyWithCommands: true, includeBuiltIn: false, includeEmbeddedApps: false, includeNonEmbeddedApps: true }).apps;
     items = [apps];
     return React.useMemo(() => {
       const map = new Map();
@@ -24,11 +24,11 @@ export function useBannerBots(context) {
       return map;
     }, items);
   })({ context });
-  let apps = first1(13725).useApplicationsInContext({ context, onlyWithCommands: true, includeBuiltIn: false, includeEmbeddedApps: false, includeNonEmbeddedApps: true }).apps;
-  let obj2 = first1(13725);
+  let apps = first1(13732).useApplicationsInContext({ context, onlyWithCommands: true, includeBuiltIn: false, includeEmbeddedApps: false, includeNonEmbeddedApps: true }).apps;
+  let obj2 = first1(13732);
   const tmp2 = first1;
   const obj3 = (function useCommandsMap(context) {
-    const commands = first1(13725).useApplicationCommandsInContext({ context: context.context, includeBuiltIn: false }).commands;
+    const commands = first1(13732).useApplicationCommandsInContext({ context: context.context, includeBuiltIn: false }).commands;
     items = [commands];
     return React.useMemo(() => {
       const map = new Map();
@@ -54,15 +54,15 @@ export function useBannerBots(context) {
         return guild.getGuild(guild_id);
       })
     };
-    return context(10175).useTopCommands(obj2);
+    return context(10176).useTopCommands(obj2);
   })({ context });
   let channel = context.channel;
   let guild_id;
   if (channel != null) {
     guild_id = channel.guild_id;
   }
-  const activityApplications = first1(13694).useActivityApplications({ guildId: guild_id, fetchesShelf: true });
-  const obj4 = first1(13694);
+  const activityApplications = first1(13701).useActivityApplications({ guildId: guild_id, fetchesShelf: true });
+  const obj4 = first1(13701);
   items = [AppLauncherOnboardingStore];
   const stateFromStores = tmp2(504).useStateFromStores(items, () => recentApplicationCommandMetadata.getRecentApplicationCommandMetadata());
   value = null;

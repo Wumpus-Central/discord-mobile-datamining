@@ -1,14 +1,14 @@
-// === Module 13953: GuildDirectoryMoreMenu ===
+// === Module 13960: GuildDirectoryMoreMenu ===
 
-// Module 13953 (GuildDirectoryMoreMenu)
+// Module 13960 (GuildDirectoryMoreMenu)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
 import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5834 */;
 import ReportModals from "ReportModals" /* 8493 */;
-import useCanManageGuildDirectoryEntryDefault from "useCanManageGuildDirectoryEntry" /* 13947 */;
-import GuildDirectoryEditDescriptionModalActionCreatorsDefault from "GuildDirectoryEditDescriptionModalActionCreators" /* 13954 */;
-import GuildDirectoryActionCreatorsAll from "GuildDirectoryActionCreators" /* 13956 */;
+import useCanManageGuildDirectoryEntryDefault from "useCanManageGuildDirectoryEntry" /* 13954 */;
+import GuildDirectoryEditDescriptionModalActionCreatorsDefault from "GuildDirectoryEditDescriptionModalActionCreators" /* 13961 */;
+import GuildDirectoryActionCreatorsAll from "GuildDirectoryActionCreators" /* 13963 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -25,7 +25,7 @@ export default function GuildDirectoryMoreMenu(entry) {
     let obj = { label: null, IconComponent: null, action: null };
     let intl = entry(1114).intl;
     obj.label = intl.string(entry(1114).t.XnuOvN);
-    obj.IconComponent = entry(10250).PencilIcon;
+    obj.IconComponent = entry(10251).PencilIcon;
     obj.action = function handleEdit() {
       GuildDirectoryEditDescriptionModalActionCreatorsDefault.open({ entry });
     };
@@ -61,7 +61,7 @@ export default function GuildDirectoryMoreMenu(entry) {
     const obj3 = { label: null, IconComponent: null, variant: "destructive", action: null };
     let intl3 = entry(1114).intl;
     obj3.label = intl3.string(entry(1114).t.Aen9eh);
-    obj3.IconComponent = entry(11822).FlagIcon;
+    obj3.IconComponent = entry(11833).FlagIcon;
     obj3.action = function handleReport() {
       const result = ReportModals.showReportModalForGuildDirectoryEntry(entry);
     };
@@ -83,7 +83,7 @@ export default function GuildDirectoryMoreMenu(entry) {
           return jsx(entry(8274).IconButton, { ref: ref.ref });
         }
     };
-    tmp9 = jsx(entry(10251).ContextMenu, {
+    tmp9 = jsx(entry(10252).ContextMenu, {
       items,
       children(ref) {
           const merged = Object.assign(ref, Object.assign({ ref: 0 }));

@@ -1,6 +1,6 @@
-// === Module 19077: joinConjurePreviewActivity ===
+// === Module 19082: joinConjurePreviewActivity ===
 
-// Module 19077 (joinConjurePreviewActivity)
+// Module 19082 (joinConjurePreviewActivity)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import FramesConstants from "FramesConstants" /* 5580 */;
 import conjurePreviewSurface from "conjurePreviewSurface" /* 8010 */;

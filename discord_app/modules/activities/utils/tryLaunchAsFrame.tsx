@@ -2,7 +2,7 @@
 
 // Module 11269 (tryLaunchAsFrame)
 import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5581 */;
-import FramesActionCreatorsDefault from "FramesActionCreators" /* 10110 */;
+import FramesActionCreatorsDefault from "FramesActionCreators" /* 10111 */;
 import getFrameSurfaces from "getFrameSurfaces" /* 11226 */;
 import openFrameInAppChannelDefault from "openFrameInAppChannel" /* 11270 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;

@@ -1,9 +1,9 @@
-// === Module 19951: ConjureAddToServerScene ===
+// === Module 19963: ConjureAddToServerScene ===
 
-// Module 19951 (ConjureAddToServerScene)
+// Module 19963 (ConjureAddToServerScene)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
-import ConjureChatHeader from "ConjureChatHeader" /* 19634 */;
+import ConjureChatHeader from "ConjureChatHeader" /* 19659 */;
 import noop from "module_19" /* 19 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
 
@@ -266,7 +266,7 @@ export default function ConjureAddToServerScene(projectId) {
   const stateFromStores = projectId(504).useStateFromStores(items, () => ConjureProjectStore.getProject(projectId), items1);
   const obj3 = { guildId, platform: null };
   const obj2 = projectId(504);
-  obj3.platform = projectId(19635).CONJURE_NATIVE_PUBLISH_PLATFORM;
+  obj3.platform = projectId(19660).CONJURE_NATIVE_PUBLISH_PLATFORM;
   const tmp3Result = navigation(11090)(projectId, obj3);
   dependencyMap = tmp5;
   const items2 = [navigation, null == stateFromStores || null == tmp3Result];

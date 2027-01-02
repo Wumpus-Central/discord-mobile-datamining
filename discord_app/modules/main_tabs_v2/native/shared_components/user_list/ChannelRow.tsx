@@ -1,6 +1,6 @@
-// === Module 10880: ChannelRow ===
+// === Module 10881: ChannelRow ===
 
-// Module 10880 (ChannelRow)
+// Module 10881 (ChannelRow)
 import nativeDefault from "native" /* 575 */;
 import _modDef2178 from "module_2178" /* 2178 */;
 import DateUtils from "DateUtils" /* 5223 */;
@@ -9,9 +9,9 @@ import Text_Text from "Text/Text" /* 5926 */;
 import useChannelName from "useChannelName" /* 6023 */;
 import TextIcon2 from "TextIcon" /* 6971 */;
 import ForumIcon from "ForumIcon" /* 6979 */;
-import getChannelA11yLabelDefault from "getChannelA11yLabel" /* 9459 */;
-import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10881 */;
-import GuildIconWithChannelType from "GuildIconWithChannelType" /* 14469 */;
+import getChannelA11yLabelDefault from "getChannelA11yLabel" /* 9460 */;
+import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10882 */;
+import GuildIconWithChannelType from "GuildIconWithChannelType" /* 14473 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildStore from "GuildStore" /* 5262 */;

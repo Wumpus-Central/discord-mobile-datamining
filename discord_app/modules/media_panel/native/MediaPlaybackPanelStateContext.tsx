@@ -1,17 +1,17 @@
-// === Module 20699: MediaPlaybackPanelStateContext ===
+// === Module 20712: MediaPlaybackPanelStateContext ===
 
-// Module 20699 (MediaPlaybackPanelStateContext)
+// Module 20712 (MediaPlaybackPanelStateContext)
 import noop from "module_19" /* 19 */;
 
 const obj = { mode: null, setMode: null, morphablePanelMode: null, wrapperDimensions: null, useReducedMotion: null, pipState: null, pipAvoidanceSpecs: null, dismissToPipGestureRef: null, dismissPanel: null, scrollPosition: null, canShowPIP: null, lockScrolling: null, wrapperOffset: null };
 let ReanimatedHelperTypes = fn(7610);
-obj.mode = ReanimatedHelperTypes.createFakeSharedValue(fn(17120).MediaPlaybackPanelModes.PIP);
+obj.mode = ReanimatedHelperTypes.createFakeSharedValue(fn(17125).MediaPlaybackPanelModes.PIP);
 obj.setMode = function setMode() {
   const error = new Error("MediaPlaybackPanelModes.Provider.setMode: not called within a context provider");
   throw error;
 };
 ReanimatedHelperTypes = fn(7610);
-obj.morphablePanelMode = ReanimatedHelperTypes.createFakeSharedValue(fn(12263).MorphablePanelModes.PIP);
+obj.morphablePanelMode = ReanimatedHelperTypes.createFakeSharedValue(fn(12274).MorphablePanelModes.PIP);
 ReanimatedHelperTypes = fn(7610);
 obj.wrapperDimensions = ReanimatedHelperTypes.createFakeSharedValue({ width: 0, height: 0 });
 ReanimatedHelperTypes = fn(7610);
@@ -20,7 +20,7 @@ ReanimatedHelperTypes = fn(7610);
 obj.pipState = ReanimatedHelperTypes.createFakeSharedValue({ x: -1, y: -1 });
 ReanimatedHelperTypes = fn(7610);
 obj.pipAvoidanceSpecs = ReanimatedHelperTypes.createFakeSharedValue({ top: 0, bottom: 0 });
-obj.dismissToPipGestureRef = { current: "diversity" };
+obj.dismissToPipGestureRef = { current: "DARK" };
 obj.dismissPanel = function dismissPanel() {
   const error = new Error("VoicePanelContextType.Provider.dismissDrawer: not called within a context provider");
   throw error;

@@ -1,6 +1,6 @@
-// === Module 20533: EventBannerStore ===
+// === Module 20546: EventBannerStore ===
 
-// Module 20533 (EventBannerStore)
+// Module 20546 (EventBannerStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5255 */;

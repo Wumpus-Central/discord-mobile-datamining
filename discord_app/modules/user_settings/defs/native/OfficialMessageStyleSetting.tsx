@@ -1,9 +1,9 @@
-// === Module 18078: OfficialMessageStyleSetting ===
+// === Module 18083: OfficialMessageStyleSetting ===
 
-// Module 18078 (OfficialMessageStyleSetting)
+// Module 18083 (OfficialMessageStyleSetting)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1114 */;
-import AccessibilityActionCreators from "AccessibilityActionCreators" /* 16989 */;
+import AccessibilityActionCreators from "AccessibilityActionCreators" /* 16994 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 
@@ -36,7 +36,7 @@ function useOfficialMessageStyleSettingOptions() {
     return items;
   }, []);
 }
-const SettingBuilders = fn(12539);
+const SettingBuilders = fn(12550);
 const radio = SettingBuilders.createRadio({
   useTitle() {
     const intl = util.intl;

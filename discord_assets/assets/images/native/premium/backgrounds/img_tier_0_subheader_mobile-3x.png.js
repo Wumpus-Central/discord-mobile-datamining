@@ -1,6 +1,6 @@
-// === Module 10405: ? ===
+// === Module 10406: ? ===
 
-// Module 10405
+// Module 10406
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/images/native/premium/backgrounds/img_tier_0_subheader_mobile-3x.png.js");

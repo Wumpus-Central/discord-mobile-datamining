@@ -1,6 +1,6 @@
-// === Module 12704: UserProfileSection ===
+// === Module 12715: UserProfileSection ===
 
-// Module 12704 (UserProfileSection)
+// Module 12715 (UserProfileSection)
 import nativeDefault from "native" /* 575 */;
 import ColorUtils from "ColorUtils" /* 5395 */;
 import native from "native" /* 5431 */;

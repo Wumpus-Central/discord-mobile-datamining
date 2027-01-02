@@ -1,7 +1,7 @@
-// === Module 15347: useShareChatInputActions ===
+// === Module 15351: useShareChatInputActions ===
 
-// Module 15347 (useShareChatInputActions)
-import openEmojiPickerActionSheet from "openEmojiPickerActionSheet" /* 12124 */;
+// Module 15351 (useShareChatInputActions)
+import openEmojiPickerActionSheet from "openEmojiPickerActionSheet" /* 12135 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

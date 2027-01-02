@@ -1,6 +1,6 @@
-// === Module 10701: useSelectPremiumGift ===
+// === Module 10702: useSelectPremiumGift ===
 
-// Module 10701 (useSelectPremiumGift)
+// Module 10702 (useSelectPremiumGift)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 
@@ -36,7 +36,7 @@ export function useSelectPremiumGift(PremiumGiftPlanSelect) {
       closure_129_0 = value;
       v2(closure_129_0);
       navigation.navigate(navigation(recipientUserId[9]).PremiumGiftScreens.CUSTOMIZATION);
-      yield "JSON";
+      yield "Icon";
       c3 = 0;
       const obj7 = { title: null, body: null };
       const intl = navigation(recipientUserId[8]).intl;

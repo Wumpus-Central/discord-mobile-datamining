@@ -1,6 +1,6 @@
-// === Module 13816: AppLauncherCommandViewScreen ===
+// === Module 13823: AppLauncherCommandViewScreen ===
 
-// Module 13816 (AppLauncherCommandViewScreen)
+// Module 13823 (AppLauncherCommandViewScreen)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
@@ -19,29 +19,29 @@ import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8484 */;
 import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8486 */;
 import AppLauncherUtils from "AppLauncherUtils" /* 11227 */;
 import AppLauncherTypes from "AppLauncherTypes" /* 11229 */;
-import MediaKeyboardUtils from "MediaKeyboardUtils" /* 11430 */;
-import showMediaKeyboardActionSheet from "showMediaKeyboardActionSheet" /* 11431 */;
-import useKeyboardActionSheetHeightDefault from "useKeyboardActionSheetHeight" /* 12381 */;
-import AppLauncherContext from "AppLauncherContext" /* 12927 */;
-import ApplicationCommandOptionValueParser from "ApplicationCommandOptionValueParser" /* 13141 */;
-import AppLauncherNativeUtils from "AppLauncherNativeUtils" /* 13707 */;
-import AppLauncherCommandViewHeader from "AppLauncherCommandViewHeader" /* 13821 */;
-import ApplicationCommandValidationUtils from "ApplicationCommandValidationUtils" /* 13823 */;
-import useLatchDefault from "useLatch" /* 13826 */;
-import CommandOptionViewDefault from "CommandOptionView" /* 13827 */;
+import MediaKeyboardUtils from "MediaKeyboardUtils" /* 11427 */;
+import showMediaKeyboardActionSheet from "showMediaKeyboardActionSheet" /* 11428 */;
+import useKeyboardActionSheetHeightDefault from "useKeyboardActionSheetHeight" /* 12392 */;
+import AppLauncherContext from "AppLauncherContext" /* 12938 */;
+import ApplicationCommandOptionValueParser from "ApplicationCommandOptionValueParser" /* 13152 */;
+import AppLauncherNativeUtils from "AppLauncherNativeUtils" /* 13714 */;
+import AppLauncherCommandViewHeader from "AppLauncherCommandViewHeader" /* 13828 */;
+import ApplicationCommandValidationUtils from "ApplicationCommandValidationUtils" /* 13830 */;
+import useLatchDefault from "useLatch" /* 13833 */;
+import CommandOptionViewDefault from "CommandOptionView" /* 13834 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 import GuildRoleStore from "GuildRoleStore" /* 5305 */;
-import "module_13772";
-import metadata_mod from "module_13773" /* 13773 */;
-import "module_13774";
-import metadata_mod from "module_13775" /* 13775 */;
-import "module_13817";
-import metadata_mod from "module_13818" /* 13818 */;
-import "module_13819";
-import metadata_mod from "module_13820" /* 13820 */;
+import "module_13779";
+import metadata_mod from "module_13780" /* 13780 */;
+import "module_13781";
+import metadata_mod from "module_13782" /* 13782 */;
+import "module_13824";
+import metadata_mod from "module_13825" /* 13825 */;
+import "module_13826";
+import metadata_mod from "module_13827" /* 13827 */;
 import module_1662 from "module_1662" /* 1662 */;
 
 require = fn;
@@ -582,7 +582,7 @@ function AppLauncherCommandViewInner(command) {
         result1.then(() => {
           const result = c0(5837).triggerHapticFeedback(c0(5837).HapticFeedbackTypes.IMPACT_MEDIUM);
           const timerId = setTimeout(() => {
-            closure_1_8.current = command(12927).AppLauncherKeyboardCloseReason.COMMAND;
+            closure_1_8.current = command(12938).AppLauncherKeyboardCloseReason.COMMAND;
             const current = ref.current;
             if (current != null) {
               current.closeCustomKeyboard();
@@ -598,7 +598,7 @@ function AppLauncherCommandViewInner(command) {
         const nextPromise = result1.then(() => {
           const result = c0(5837).triggerHapticFeedback(c0(5837).HapticFeedbackTypes.IMPACT_MEDIUM);
           const timerId = setTimeout(() => {
-            closure_1_8.current = command(12927).AppLauncherKeyboardCloseReason.COMMAND;
+            closure_1_8.current = command(12938).AppLauncherKeyboardCloseReason.COMMAND;
             const current = ref.current;
             if (current != null) {
               current.closeCustomKeyboard();
@@ -625,7 +625,7 @@ function AppLauncherCommandViewInner(command) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -641,7 +641,7 @@ function AppLauncherCommandViewInner(command) {
           } else if (c2) {
             if (null == tmp2) {
               c2 = 3;
-              return { value: "JSON", done: null };
+              return { value: "Icon", done: null };
             } else {
               const obj4 = { applicationId: tmp2.applicationId, channel: channel.channel, commandIntegrationTypes: tmp2.integration_types, appLauncherContext: null };
               const obj6 = { entrypoint, location: analyticsLocation, sectionName };
@@ -661,11 +661,11 @@ function AppLauncherCommandViewInner(command) {
           return obj;
         } else if (!value.isAuthorized) {
           c2 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
         closure_128_49();
         c2 = 3;
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       } catch (tmp11) {
         c2 = tmp;
         throw tmp11;
@@ -1141,9 +1141,9 @@ function AppLauncherCommandViewInner(command) {
             })
       };
       items21[1] = tmp80(tmp79, obj16);
-      const obj17 = { layout: tmp3(13828).LayoutAnimation, collapsable: false, children: null };
+      const obj17 = { layout: tmp3(13835).LayoutAnimation, collapsable: false, children: null };
       const obj18 = { style: tmp.optionalOptionList, options: tmp20, onSelectOption: callback9 };
-      obj17.children = tmp80(tmp31(13859), obj18);
+      obj17.children = tmp80(tmp31(13866), obj18);
       items21[2] = tmp80(tmp31(1662).View, obj17);
       obj14.children = items21;
       tmp77Result = tmp77(tmp78, obj14);
@@ -1378,7 +1378,7 @@ function NoPermsState(command) {
 }
 get_ActivityIndicator = fn(17);
 ({ View: metroImportDefault, ActivityIndicator: closure_8, ScrollView: closure_9 } = get_ActivityIndicator);
-const ApplicationCommandIndexStore = fn(10168);
+const ApplicationCommandIndexStore = fn(10169);
 ({ useContextIndexState: closure_11, useUserIndexState: closure_12 } = ApplicationCommandIndexStore);
 const AppLauncherNativeConstants = fn(1508);
 ({ AppLauncherOptionAutoFocusType: closure_14, useAppLauncherNavigation: closure_15, DEFAULT_CONTENT_PADDING } = AppLauncherNativeConstants);
@@ -1411,7 +1411,7 @@ const LinearGradient = module_1662.createAnimatedComponent(LinearGradientDefault
 const createStyles = fn(5398);
 let obj9 = { container: { height: "100%", backgroundColor: nativeDefault.colors.MOBILE_KEYBOARD_PANEL_BACKGROUND }, optionsContainer: null, requiredOptionsContainer: null, optionalOptionsContainer: null, optionalOptionsChild: null, optionalOptionsFirstChild: null, optionalOptionsLastChild: null, footerContainer: null, submitButton: null, optionalOptionsSectionTitle: null, optionalOptionList: null, noRequiredOptionsCalloutContainer: null, noOptionCalloutContainer: null, emptyState: null, emptyStateImage: null, emptyStateContainer: null, failureStateButtonWrapper: null, failureStateButtonPill: null, commandNameContainer: null, linearGradient: null };
 let obj11 = { height: "100%", backgroundColor: nativeDefault.colors.MOBILE_KEYBOARD_PANEL_BACKGROUND };
-obj9.optionsContainer = { paddingTop: fn(13821).EXPANDED_HEADER_TOTAL_CONSUMED_SPACE_IN_PARENT + nativeDefault.space.PX_4, paddingHorizontal: DEFAULT_CONTENT_PADDING, paddingBottom: DEFAULT_CONTENT_PADDING, backgroundColor: nativeDefault.colors.MOBILE_KEYBOARD_PANEL_BACKGROUND };
+obj9.optionsContainer = { paddingTop: fn(13828).EXPANDED_HEADER_TOTAL_CONSUMED_SPACE_IN_PARENT + nativeDefault.space.PX_4, paddingHorizontal: DEFAULT_CONTENT_PADDING, paddingBottom: DEFAULT_CONTENT_PADDING, backgroundColor: nativeDefault.colors.MOBILE_KEYBOARD_PANEL_BACKGROUND };
 obj9.requiredOptionsContainer = { marginTop: 24, gap: 24 };
 obj9.optionalOptionsContainer = {};
 obj9.optionalOptionsChild = { marginBottom: 24 };
@@ -1421,16 +1421,16 @@ obj9.footerContainer = { position: "absolute", left: 0, bottom: 0, right: 0, pad
 obj9.submitButton = { flex: 1, overflow: "hidden" };
 obj9.optionalOptionsSectionTitle = { marginTop: 36 };
 obj9.optionalOptionList = { marginTop: 12 };
-let obj12 = { paddingTop: fn(13821).EXPANDED_HEADER_TOTAL_CONSUMED_SPACE_IN_PARENT + nativeDefault.space.PX_4, paddingHorizontal: DEFAULT_CONTENT_PADDING, paddingBottom: DEFAULT_CONTENT_PADDING, backgroundColor: nativeDefault.colors.MOBILE_KEYBOARD_PANEL_BACKGROUND };
+let obj12 = { paddingTop: fn(13828).EXPANDED_HEADER_TOTAL_CONSUMED_SPACE_IN_PARENT + nativeDefault.space.PX_4, paddingHorizontal: DEFAULT_CONTENT_PADDING, paddingBottom: DEFAULT_CONTENT_PADDING, backgroundColor: nativeDefault.colors.MOBILE_KEYBOARD_PANEL_BACKGROUND };
 obj9.noRequiredOptionsCalloutContainer = { paddingVertical: 16, paddingHorizontal: 12, backgroundColor: nativeDefault.colors.BACKGROUND_APP_LAUNCHER_CARD_DEFAULT, marginTop: 24, borderRadius: nativeDefault.radii.lg };
 let obj13 = { paddingVertical: 16, paddingHorizontal: 12, backgroundColor: nativeDefault.colors.BACKGROUND_APP_LAUNCHER_CARD_DEFAULT, marginTop: 24, borderRadius: nativeDefault.radii.lg };
 obj9.noOptionCalloutContainer = { padding: 16, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST, marginTop: 24, borderRadius: nativeDefault.radii.lg };
 obj9.emptyState = { backgroundColor: "transparent", justifyContent: "flex-start", paddingTop: 30 };
 obj9.emptyStateImage = { width: 128, height: 128 };
 let obj14 = { padding: 16, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST, marginTop: 24, borderRadius: nativeDefault.radii.lg };
-obj9.emptyStateContainer = { paddingTop: fn(13821).EXPANDED_HEADER_TOTAL_CONSUMED_SPACE_IN_PARENT + nativeDefault.space.PX_4, flex: 1 };
+obj9.emptyStateContainer = { paddingTop: fn(13828).EXPANDED_HEADER_TOTAL_CONSUMED_SPACE_IN_PARENT + nativeDefault.space.PX_4, flex: 1 };
 obj9.failureStateButtonWrapper = { marginTop: 24, alignSelf: "center" };
-let obj15 = { paddingTop: fn(13821).EXPANDED_HEADER_TOTAL_CONSUMED_SPACE_IN_PARENT + nativeDefault.space.PX_4, flex: 1 };
+let obj15 = { paddingTop: fn(13828).EXPANDED_HEADER_TOTAL_CONSUMED_SPACE_IN_PARENT + nativeDefault.space.PX_4, flex: 1 };
 obj9.failureStateButtonPill = { borderRadius: nativeDefault.radii.xxl, paddingHorizontal: 12, paddingVertical: 8 };
 obj9.commandNameContainer = { alignItems: "center", justifyContent: "center", textAlign: "center" };
 let obj16 = { borderRadius: nativeDefault.radii.xxl, paddingHorizontal: 12, paddingVertical: 8 };

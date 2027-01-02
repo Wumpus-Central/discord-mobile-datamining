@@ -1,10 +1,10 @@
-// === Module 14915: handlePressJoinActivity ===
+// === Module 14919: handlePressJoinActivity ===
 
-// Module 14915 (handlePressJoinActivity)
+// Module 14919 (handlePressJoinActivity)
 import util from "util" /* 1114 */;
 import AlertActionCreatorsDefault from "AlertActionCreators" /* 5833 */;
-import showActivitiesInvalidPermissionsAlert from "showActivitiesInvalidPermissionsAlert" /* 14852 */;
-import getEmbeddedActivityJoinability from "getEmbeddedActivityJoinability" /* 14913 */;
+import showActivitiesInvalidPermissionsAlert from "showActivitiesInvalidPermissionsAlert" /* 14856 */;
+import getEmbeddedActivityJoinability from "getEmbeddedActivityJoinability" /* 14917 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ApplicationRecord from "ApplicationRecord" /* 2151 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
@@ -129,7 +129,7 @@ let closure_12 = async function _maybeJoinEmbeddedActivity(arg0) {
       closure_130_1(closure_130_2[8]);
     }
   }
-  await "JSON";
+  await "Icon";
   closure_1 = tmp2;
   ({ channelId: closure_129_0, applicationId: closure_129_1, launchId: closure_129_2, inputApplication: closure_129_3, analyticsLocations: closure_129_4, launchingComponentId: closure_129_5, sectionName: closure_129_6, inviterUserId: closure_129_7 } = closure_0);
   closure_129_13 = function _handleCanJoin() {
@@ -145,7 +145,7 @@ let closure_12 = async function _maybeJoinEmbeddedActivity(arg0) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -174,7 +174,7 @@ let closure_12 = async function _maybeJoinEmbeddedActivity(arg0) {
             return obj;
           }
           c0 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         } catch (tmp13) {
           c0 = tmp;
           throw tmp13;
@@ -190,7 +190,7 @@ let closure_12 = async function _maybeJoinEmbeddedActivity(arg0) {
     }
     return applyArgumentsResult;
   };
-  return "formatToPlainString";
+  return "Set";
 };
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/activities/handlePressJoinActivity.tsx");

@@ -1,6 +1,6 @@
-// === Module 14040: BotSuggestedActionsBar ===
+// === Module 14047: BotSuggestedActionsBar ===
 
-// Module 14040 (BotSuggestedActionsBar)
+// Module 14047 (BotSuggestedActionsBar)
 import nativeDefault from "native" /* 575 */;
 import _mod1662 from "module_1662" /* 1662 */;
 import _modDef4499 from "module_4499" /* 4499 */;
@@ -365,8 +365,8 @@ export default function BotSuggestedActionsBar(suppressed) {
   }
   let latestBotSuggestedActions;
   const tmp = closure_9();
-  latestBotSuggestedActions = latestBotSuggestedActions(14041).useLatestBotSuggestedActions(suppressed.channel, { suppressed: flag });
-  let obj = latestBotSuggestedActions(14041);
+  latestBotSuggestedActions = latestBotSuggestedActions(14048).useLatestBotSuggestedActions(suppressed.channel, { suppressed: flag });
+  let obj = latestBotSuggestedActions(14048);
   items = [AccessibilityStore];
   importDefault = latestBotSuggestedActions(504).useStateFromStores(items, () => useReducedMotion.useReducedMotion);
   let tmp5 = null;

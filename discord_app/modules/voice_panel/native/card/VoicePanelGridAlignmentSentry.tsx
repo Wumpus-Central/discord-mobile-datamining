@@ -1,7 +1,7 @@
-// === Module 20587: VoicePanelGridAlignmentSentry ===
+// === Module 20600: VoicePanelGridAlignmentSentry ===
 
-// Module 20587 (VoicePanelGridAlignmentSentry)
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 12261 */;
+// Module 20600 (VoicePanelGridAlignmentSentry)
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 12272 */;
 import _toArray from "_toArray" /* 717 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
@@ -12,7 +12,7 @@ import RTCConnectionStore from "RTCConnectionStore" /* 5595 */;
 const require = globalThis.__r;
 
 const require = fn;
-const VoicePanelModes = fn(12262).VoicePanelModes;
+const VoicePanelModes = fn(12273).VoicePanelModes;
 const ParticipantTypes = fn(5593).ParticipantTypes;
 const map = new Map();
 let c12 = false;
@@ -133,7 +133,7 @@ export function useVoicePanelGridAlignmentSentry(chunkedParticipants) {
           let obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -198,7 +198,7 @@ export function useVoicePanelGridAlignmentSentry(chunkedParticipants) {
                                             if (null == closure_0) {
                                               return fn(null);
                                             } else {
-                                              obj.measureInWindow(/* F151165 */ function() { ... });
+                                              obj.measureInWindow(/* F151318 */ function() { ... });
                                             }
                                             obj = closure_0;
                                           });

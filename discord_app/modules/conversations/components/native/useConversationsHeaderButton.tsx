@@ -1,12 +1,12 @@
-// === Module 15293: useConversationsHeaderButton ===
+// === Module 15297: useConversationsHeaderButton ===
 
-// Module 15293 (useConversationsHeaderButton)
+// Module 15297 (useConversationsHeaderButton)
 import util from "util" /* 1114 */;
-import ConversationsActionCreators from "ConversationsActionCreators" /* 12707 */;
-import PaperIcon from "PaperIcon" /* 15294 */;
+import ConversationsActionCreators from "ConversationsActionCreators" /* 12718 */;
+import PaperIcon from "PaperIcon" /* 15298 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import ChannelConversationsStore from "ChannelConversationsStore" /* 12708 */;
+import ChannelConversationsStore from "ChannelConversationsStore" /* 12719 */;
 
 const require = globalThis.__r;
 
@@ -47,7 +47,7 @@ export function useConversationsHeaderButton(channel) {
         const obj4 = { value, done: true };
         return obj4;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -82,7 +82,7 @@ export function useConversationsHeaderButton(channel) {
             ref = 0;
             if (ref.current !== current) {
               c4 = 3;
-              return { value: "JSON", done: null };
+              return { value: "Icon", done: null };
             } else {
               current.fail(closure_129_1);
             }
@@ -100,7 +100,7 @@ export function useConversationsHeaderButton(channel) {
           }
           ref = 0;
           c4 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
         c4 = 3;
       } catch (tmp30) {

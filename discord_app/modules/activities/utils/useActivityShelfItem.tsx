@@ -1,19 +1,19 @@
-// === Module 13713: useActivityShelfItem ===
+// === Module 13720: useActivityShelfItem ===
 
-// Module 13713 (useActivityShelfItem)
+// Module 13720 (useActivityShelfItem)
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import Server from "Server" /* 2126 */;
 import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 5320 */;
 import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7835 */;
 import useGetOrFetchApplications from "useGetOrFetchApplications" /* 7841 */;
 import ApplicationFlagUtils from "ApplicationFlagUtils" /* 7909 */;
-import leaveEmbeddedActivity from "leaveEmbeddedActivity" /* 10114 */;
+import leaveEmbeddedActivity from "leaveEmbeddedActivity" /* 10115 */;
 import getPlatformDefault from "getPlatform" /* 11230 */;
-import useEmbeddedActivityBackgroundDefault from "useEmbeddedActivityBackground" /* 13714 */;
-import getPreviewVideoAssetUrlDefault from "getPreviewVideoAssetUrl" /* 13715 */;
-import useEmbeddedAppsForChannelDefault from "useEmbeddedAppsForChannel" /* 13716 */;
-import useCurrentEmbeddedActivityDefault from "useCurrentEmbeddedActivity" /* 13717 */;
-import useCurrentEmbeddedApplicationDefault from "useCurrentEmbeddedApplication" /* 13718 */;
+import useEmbeddedActivityBackgroundDefault from "useEmbeddedActivityBackground" /* 13721 */;
+import getPreviewVideoAssetUrlDefault from "getPreviewVideoAssetUrl" /* 13722 */;
+import useEmbeddedAppsForChannelDefault from "useEmbeddedAppsForChannel" /* 13723 */;
+import useCurrentEmbeddedActivityDefault from "useCurrentEmbeddedActivity" /* 13724 */;
+import useCurrentEmbeddedApplicationDefault from "useCurrentEmbeddedApplication" /* 13725 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5249 */;
 
@@ -97,7 +97,7 @@ function useOnActivityItemSelected(arg0) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -147,7 +147,7 @@ function useOnActivityItemSelected(arg0) {
               }
             }
             dependencyMap = 3;
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         } catch (tmp22) {
           dependencyMap = tmp;
@@ -167,7 +167,7 @@ function useOnActivityItemSelected(arg0) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -230,7 +230,7 @@ function useOnActivityItemSelected(arg0) {
             return obj;
           }
           dependencyMap = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         } catch (tmp24) {
           dependencyMap = tmp;
           throw tmp24;

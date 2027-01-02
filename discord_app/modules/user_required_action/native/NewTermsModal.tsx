@@ -1,6 +1,6 @@
-// === Module 20961: NewTermsModal ===
+// === Module 20974: NewTermsModal ===
 
-// Module 20961 (NewTermsModal)
+// Module 20974 (NewTermsModal)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
@@ -69,7 +69,7 @@ export default function NewTermsModal() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -101,7 +101,7 @@ export default function NewTermsModal() {
           closure_128_0 = value;
           closure_129_1(closure_128_0);
           c3 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } catch (tmp15) {
         c3 = tmp;
@@ -179,15 +179,15 @@ export default function NewTermsModal() {
     const obj41 = { top };
     items3[1] = obj41;
     obj21.style = items3;
-    obj21.source = tmp2(9491);
+    obj21.source = tmp2(9492);
     obj21.color = tmp.navbarRight.tintColor;
     obj21.onPress = handleMoreActions;
     const intl9 = tmp6(1114).intl;
     obj21.accessibilityLabel = intl9.string(tmp6(1114).t["UKOtz+"]);
-    items2[2] = closure_12(tmp2(13253), obj21);
+    items2[2] = closure_12(tmp2(13264), obj21);
     obj3.children = items2;
     tmp10 = closure_13(closure_6, obj3);
-    const tmp2Result = tmp2(13253);
+    const tmp2Result = tmp2(13264);
   }
   return tmp10;
 };

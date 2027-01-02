@@ -1,6 +1,6 @@
-// === Module 9445: AddMembersBody ===
+// === Module 9446: AddMembersBody ===
 
-// Module 9445 (AddMembersBody)
+// Module 9446 (AddMembersBody)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import PermissionUtilsAll from "PermissionUtils" /* 5335 */;
@@ -8,7 +8,7 @@ import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5407 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import RegexUtilsDefault from "RegexUtils" /* 5973 */;
 import GuildUtilsDefault from "GuildUtils" /* 6800 */;
-import ChannelPermissionsUtilsAll from "ChannelPermissionsUtils" /* 9402 */;
+import ChannelPermissionsUtilsAll from "ChannelPermissionsUtils" /* 9403 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -189,7 +189,7 @@ export default function AddMembersBody(pendingAdditions) {
       return first(dependencyMap, items.map(_toPropertyKey));
     });
   };
-  obj9.children = closure_16(pendingAdditions(9435), obj10);
+  obj9.children = closure_16(pendingAdditions(9436), obj10);
   const items5 = [closure_16(closure_7, obj9), , , ];
   let tmp27Result = null;
   if (null != inputDesc) {
@@ -212,7 +212,7 @@ export default function AddMembersBody(pendingAdditions) {
     if (0 === items2.length) {
       if (0 === membersRows.length) {
         const obj15 = { children: null };
-        const obj16 = { Illustration: guild(9440).NoResultsAlt, style: null, bodyStyle: null, body: null };
+        const obj16 = { Illustration: guild(9441).NoResultsAlt, style: null, bodyStyle: null, body: null };
         ({ emptyState: obj21.style, emptyStateText: obj21.bodyStyle } = tmp3);
         const intl5 = guild(1114).intl;
         const obj17 = { query: str };
@@ -227,7 +227,7 @@ export default function AddMembersBody(pendingAdditions) {
     }
   }
   const obj19 = { contentContainerStyle: null, renderItem: null, renderSectionHeader: null, sections: null, keyboardShouldPersistTaps: "always" };
-  const tmp4Result = pendingAdditions(9435);
+  const tmp4Result = pendingAdditions(9436);
   obj19.contentContainerStyle = { paddingHorizontal: pendingAdditions(575).space.PX_16, paddingBottom: pendingAdditions(575).space.PX_16 + pendingAdditions(7519)(obj).insets.bottom };
   obj19.renderItem = function renderItem(item) {
     item = item.item;

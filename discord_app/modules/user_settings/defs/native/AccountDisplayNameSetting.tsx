@@ -1,12 +1,12 @@
-// === Module 17372: AccountDisplayNameSetting ===
+// === Module 17377: AccountDisplayNameSetting ===
 
-// Module 17372 (AccountDisplayNameSetting)
+// Module 17377 (AccountDisplayNameSetting)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1114 */;
 import UserStore from "UserStore" /* 1392 */;
 
 require = fn;
-const SettingBuilders = fn(12539);
+const SettingBuilders = fn(12550);
 const route = SettingBuilders.createRoute({
   useTitle() {
     const intl = util.intl;

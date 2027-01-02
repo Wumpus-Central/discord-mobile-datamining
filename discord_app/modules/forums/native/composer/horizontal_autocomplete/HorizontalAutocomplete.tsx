@@ -1,6 +1,6 @@
-// === Module 12098: HorizontalAutocomplete ===
+// === Module 12109: HorizontalAutocomplete ===
 
-// Module 12098 (HorizontalAutocomplete)
+// Module 12109 (HorizontalAutocomplete)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;

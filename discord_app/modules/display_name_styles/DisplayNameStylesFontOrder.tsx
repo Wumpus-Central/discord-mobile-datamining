@@ -1,6 +1,6 @@
-// === Module 18082: DisplayNameStylesFontOrder ===
+// === Module 18087: DisplayNameStylesFontOrder ===
 
-// Module 18082 (DisplayNameStylesFontOrder)
+// Module 18087 (DisplayNameStylesFontOrder)
 import noop from "module_19" /* 19 */;
 
 const require = fn;

@@ -1,20 +1,20 @@
-// === Module 18790: MainNavigator ===
+// === Module 18795: MainNavigator ===
 
-// Module 18790 (MainNavigator)
+// Module 18795 (MainNavigator)
 import PlatformUtils2 from "PlatformUtils" /* 1383 */;
 import KeyboardUIStore from "KeyboardUIStore" /* 1507 */;
 import KeyboardTypes from "KeyboardTypes" /* 1635 */;
 import ChatInputUtils from "ChatInputUtils" /* 5992 */;
-import getNavigationModalPresentationDefault from "getNavigationModalPresentation" /* 10903 */;
-import StartupProfiler from "StartupProfiler" /* 12591 */;
-import GlobalStatusIndicatorDefault from "GlobalStatusIndicator" /* 14980 */;
-import createAccessibleNativeStackNavigatorDefault from "createAccessibleNativeStackNavigator" /* 16162 */;
-import createChatPanelNativeStackNavigatorDefault from "createChatPanelNativeStackNavigator" /* 18792 */;
-import AutoAnalytics from "AutoAnalytics" /* 20150 */;
-import VisualEffectViewTargetDefault from "VisualEffectViewTarget" /* 20202 */;
-import LaunchPadContainerDefault from "LaunchPadContainer" /* 20435 */;
-import ParentalConsentWarningBannerDefault from "ParentalConsentWarningBanner" /* 20466 */;
-import AppComponents from "AppComponents" /* 20468 */;
+import getNavigationModalPresentationDefault from "getNavigationModalPresentation" /* 10904 */;
+import StartupProfiler from "StartupProfiler" /* 12602 */;
+import GlobalStatusIndicatorDefault from "GlobalStatusIndicator" /* 14984 */;
+import createAccessibleNativeStackNavigatorDefault from "createAccessibleNativeStackNavigator" /* 16166 */;
+import createChatPanelNativeStackNavigatorDefault from "createChatPanelNativeStackNavigator" /* 18797 */;
+import AutoAnalytics from "AutoAnalytics" /* 20163 */;
+import VisualEffectViewTargetDefault from "VisualEffectViewTarget" /* 20215 */;
+import LaunchPadContainerDefault from "LaunchPadContainer" /* 20448 */;
+import ParentalConsentWarningBannerDefault from "ParentalConsentWarningBanner" /* 20479 */;
+import AppComponents from "AppComponents" /* 20481 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
@@ -86,7 +86,7 @@ function getOrbsArcadeGameComponent() {
   return require("OrbsArcadeGameScreen").default;
 }
 const View = fn(17).View;
-let closure_7 = fn(18791).StackNavigationAnimationSettings;
+let closure_7 = fn(18796).StackNavigationAnimationSettings;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_8, DrawerSourceTypes: closure_9 } = Constants);
 const jsxProd = fn(21);
@@ -272,7 +272,7 @@ export default noop.memo(function StackNavigator() {
         name: "conversations",
         getComponent: getConversationsComponent,
         options() {
-          return stateFromStores(10903)();
+          return stateFromStores(10904)();
         }
       }),
     ,
@@ -289,20 +289,18 @@ export default noop.memo(function StackNavigator() {
     ,
 
     ];
-    const obj8 = {
-      name: "channel-secondary-view-chat",
-      getComponent: getChannelSecondaryViewChatComponent,
-      options() {
-        return stateFromStores(10903)();
-      },
-      listeners: { beforeRemove: resetChatKeyboard }
-    };
+    const obj8 = { name: "channel-secondary-view-chat", getComponent: getChannelSecondaryViewChatComponent, options: null, listeners: null };
+    const obj9 = {};
+    let merged = Object.assign(animation2);
+    obj9.gestureEnabled = true;
+    obj8.options = obj9;
+    obj8.listeners = { beforeRemove: resetChatKeyboard };
     items1[3] = refs(closure_16.Screen, obj8);
     items1[4] = refs(closure_16.Screen, { name: "auth", getComponent: getAuthComponent, options });
-    const obj11 = { name: "account-standing", getComponent: getAccountStanding, options: null };
-    let merged = Object.assign(options);
-    obj11.options = { presentation: "fullScreenModal", gestureEnabled: false };
-    items1[5] = refs(closure_16.Screen, obj11);
+    const obj12 = { name: "account-standing", getComponent: getAccountStanding, options: null };
+    let merged1 = Object.assign(options);
+    obj12.options = { presentation: "fullScreenModal", gestureEnabled: false };
+    items1[5] = refs(closure_16.Screen, obj12);
     items1[6] = refs(closure_16.Screen, { name: "playable-game", getComponent: getPlayableGameComponent, options: { presentation: "fullScreenModal", animation: "slide_from_bottom", gestureEnabled: false, orientation: "portrait" } });
     items1[7] = refs(closure_16.Screen, { name: "orbs-arcade-game", getComponent: getOrbsArcadeGameComponent, options: { presentation: "fullScreenModal", animation: "slide_from_bottom", gestureEnabled: false, orientation: "portrait" } });
     items1[8] = refs(closure_16.Screen, {
@@ -338,7 +336,7 @@ export default noop.memo(function StackNavigator() {
       },
       getComponent: getYouComponent
     });
-    const obj16 = {
+    const obj17 = {
       name: "friends",
       options(route) {
         route = route.route;
@@ -354,7 +352,7 @@ export default noop.memo(function StackNavigator() {
           str = "modal";
         }
         const obj = {};
-        const merged = Object.assign(stateFromStores(10903)({ presentation: str }));
+        const merged = Object.assign(stateFromStores(10904)({ presentation: str }));
         const params3 = route.params;
         let presentation;
         if (params3 != null) {
@@ -369,11 +367,12 @@ export default noop.memo(function StackNavigator() {
       listeners: null,
       getComponent: null
     };
-    const obj10 = { name: "auth", getComponent: getAuthComponent, options };
-    const obj12 = { presentation: "fullScreenModal", gestureEnabled: false };
-    const obj13 = { name: "playable-game", getComponent: getPlayableGameComponent, options: { presentation: "fullScreenModal", animation: "slide_from_bottom", gestureEnabled: false, orientation: "portrait" } };
-    const obj14 = { name: "orbs-arcade-game", getComponent: getOrbsArcadeGameComponent, options: { presentation: "fullScreenModal", animation: "slide_from_bottom", gestureEnabled: false, orientation: "portrait" } };
-    const obj15 = {
+    const obj10 = { beforeRemove: resetChatKeyboard };
+    const obj11 = { name: "auth", getComponent: getAuthComponent, options };
+    const obj13 = { presentation: "fullScreenModal", gestureEnabled: false };
+    const obj14 = { name: "playable-game", getComponent: getPlayableGameComponent, options: { presentation: "fullScreenModal", animation: "slide_from_bottom", gestureEnabled: false, orientation: "portrait" } };
+    const obj15 = { name: "orbs-arcade-game", getComponent: getOrbsArcadeGameComponent, options: { presentation: "fullScreenModal", animation: "slide_from_bottom", gestureEnabled: false, orientation: "portrait" } };
+    const obj16 = {
       name: "you",
       options() {
         const tmp2 = stateFromStores(first[46]);
@@ -486,10 +485,9 @@ export default noop.memo(function StackNavigator() {
       name: "conversations",
       getComponent: getConversationsComponent,
       options() {
-        return stateFromStores(10903)();
+        return stateFromStores(10904)();
       }
     };
-    const obj9 = { beforeRemove: resetChatKeyboard };
     const tmp2Result = StartupProfilerDefault;
     let fn;
     if (!tmp5Result.isAndroid()) {
@@ -498,16 +496,16 @@ export default noop.memo(function StackNavigator() {
         const timerId = setTimeout(() => closure_1_3(animation2.animation), closure_2_7.duration);
       };
     }
-    const obj17 = { children: null };
     const obj18 = { children: null };
     const obj19 = { children: null };
-    obj16.listeners = { beforeRemove: fn };
-    obj16.getComponent = getFriendsNavigatorComponent;
-    items1[9] = refs(closure_16.Screen, obj16);
+    const obj20 = { children: null };
+    obj17.listeners = { beforeRemove: fn };
+    obj17.getComponent = getFriendsNavigatorComponent;
+    items1[9] = refs(closure_16.Screen, obj17);
     items1[10] = refs(closure_16.Screen, {
       name: "settings",
       options() {
-        const tmp2 = stateFromStores(10903);
+        const tmp2 = stateFromStores(10904);
         let obj2;
         if (obj.isIpadOS()) {
           if (!tmp3Result.isDuo()) {
@@ -527,13 +525,13 @@ export default noop.memo(function StackNavigator() {
       name: "sidebar",
       getComponent: getChannelDetailsComponent,
       options() {
-        return stateFromStores(10903)({ lockOrientation: false });
+        return stateFromStores(10904)({ lockOrientation: false });
       }
     });
-    const obj20 = {
+    const obj21 = {
       name: "settings",
       options() {
-        const tmp2 = stateFromStores(10903);
+        const tmp2 = stateFromStores(10904);
         let obj2;
         if (obj.isIpadOS()) {
           if (!tmp3Result.isDuo()) {
@@ -549,24 +547,24 @@ export default noop.memo(function StackNavigator() {
       },
       getComponent: getSettingsComponent
     };
-    const obj21 = {
+    const obj22 = {
       name: "sidebar",
       getComponent: getChannelDetailsComponent,
       options() {
-        return stateFromStores(10903)({ lockOrientation: false });
+        return stateFromStores(10904)({ lockOrientation: false });
       }
     };
     tmp5Result = PlatformUtils2;
     items1[12] = refs(closure_16.Screen, { name: "message-requests", options: getNavigationModalPresentationDefault(), getComponent: getMessageRequestsComponent });
-    const obj22 = { name: "message-requests", options: getNavigationModalPresentationDefault(), getComponent: getMessageRequestsComponent };
+    const obj23 = { name: "message-requests", options: getNavigationModalPresentationDefault(), getComponent: getMessageRequestsComponent };
     items1[13] = refs(closure_16.Screen, { name: "context-menu-commands", options: getNavigationModalPresentationDefault(), getComponent: getContextMenuCommandNavigatorComponent });
-    const obj24 = { name: "conjure", options: null, getComponent: null };
-    const obj25 = {};
-    let merged1 = Object.assign(animation2);
-    obj25.gestureEnabled = true;
-    obj24.options = obj25;
-    obj24.getComponent = getConjureHomeComponent;
-    items1[14] = refs(closure_16.Screen, obj24);
+    const obj25 = { name: "conjure", options: null, getComponent: null };
+    const obj26 = {};
+    const merged2 = Object.assign(animation2);
+    obj26.gestureEnabled = true;
+    obj25.options = obj26;
+    obj25.getComponent = getConjureHomeComponent;
+    items1[14] = refs(closure_16.Screen, obj25);
     items1[15] = refs(closure_16.Screen, {
       name: "modal",
       getId(params) {
@@ -588,7 +586,7 @@ export default noop.memo(function StackNavigator() {
           }
           str2 = str3;
         }
-        const merged = Object.assign(stateFromStores(10903)({ presentation: str2 }));
+        const merged = Object.assign(stateFromStores(10904)({ presentation: str2 }));
         return obj;
       },
       getComponent: getModalComponent
@@ -596,10 +594,10 @@ export default noop.memo(function StackNavigator() {
     obj4.children = items1;
     obj3.children = closure_2_11(closure_16.Navigator, obj4);
     items[1] = refs(tmp2Result, obj3);
-    obj19.children = items;
-    obj18.children = closure_2_11(tmp10, obj19);
-    obj17.children = refs(tmp9, obj18);
-    const items2 = [refs(tmp8, obj17), AppComponents.APP_EXTRA_COMPONENTS, AppComponents.APP_EXTRA_COMPONENTS_NEVER_FREEZE, AppComponents.APP_EXTRA_COMPONENTS_EXTERNAL_PIP];
+    obj20.children = items;
+    obj19.children = closure_2_11(tmp10, obj20);
+    obj18.children = refs(tmp9, obj19);
+    const items2 = [refs(tmp8, obj18), AppComponents.APP_EXTRA_COMPONENTS, AppComponents.APP_EXTRA_COMPONENTS_NEVER_FREEZE, AppComponents.APP_EXTRA_COMPONENTS_EXTERNAL_PIP];
     obj2.children = items2;
     obj.children = closure_2_11(tmp7, obj2);
     return refs(tmp4, obj);

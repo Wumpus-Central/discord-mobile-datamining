@@ -1,12 +1,12 @@
-// === Module 15450: ProductDetailsActionSheetVariants ===
+// === Module 15454: ProductDetailsActionSheetVariants ===
 
-// Module 15450 (ProductDetailsActionSheetVariants)
+// Module 15454 (ProductDetailsActionSheetVariants)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import Pressables from "Pressables" /* 7032 */;
 import CheckmarkSmallIcon from "CheckmarkSmallIcon" /* 7802 */;
 import useProductPurchaseState from "useProductPurchaseState" /* 9061 */;
-import useIsVariantColorLightDefault from "useIsVariantColorLight" /* 9767 */;
+import useIsVariantColorLightDefault from "useIsVariantColorLight" /* 9768 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

@@ -1,6 +1,6 @@
-// === Module 10177: DiceRollConstants ===
+// === Module 10178: DiceRollConstants ===
 
-// Module 10177 (DiceRollConstants)
+// Module 10178 (DiceRollConstants)
 import size from "module_2" /* 2 */;
 
 const items = [4, 6, 8, 10, 12, 20];

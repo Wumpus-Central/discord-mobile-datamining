@@ -1,6 +1,6 @@
-// === Module 11673: BugReportUtils ===
+// === Module 11684: BugReportUtils ===
 
-// Module 11673 (BugReportUtils)
+// Module 11684 (BugReportUtils)
 import LoggerDefault from "Logger" /* 3 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
@@ -33,7 +33,7 @@ let closure_6 = async function _getAttachments(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       while (true) {

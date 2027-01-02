@@ -1,9 +1,9 @@
-// === Module 16490: UserProfileGameFriendActionSheet ===
+// === Module 16494: UserProfileGameFriendActionSheet ===
 
-// Module 16490 (UserProfileGameFriendActionSheet)
+// Module 16494 (UserProfileGameFriendActionSheet)
 import nativeDefault from "native" /* 575 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
-import UserProfileAlertUtils from "UserProfileAlertUtils" /* 14257 */;
+import UserProfileAlertUtils from "UserProfileAlertUtils" /* 14264 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -87,7 +87,7 @@ export default function UserProfileGameFriendActionSheet(user) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {

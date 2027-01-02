@@ -1,6 +1,6 @@
-// === Module 18486: DesignTogglesActions ===
+// === Module 18491: DesignTogglesActions ===
 
-// Module 18486 (DesignTogglesActions)
+// Module 18491 (DesignTogglesActions)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DesignTogglesStore from "DesignTogglesStore" /* 7054 */;
 

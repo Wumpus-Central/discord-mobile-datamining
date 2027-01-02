@@ -1,10 +1,10 @@
-// === Module 15083: ChannelCallMicButton ===
+// === Module 15087: ChannelCallMicButton ===
 
-// Module 15083 (ChannelCallMicButton)
+// Module 15087 (ChannelCallMicButton)
 import nativeDefault from "native" /* 575 */;
-import CallBarActionAll from "CallBarAction" /* 10153 */;
-import useMuteStatesDefault from "useMuteStates" /* 14063 */;
-import VoicePanelRiveMicButton from "VoicePanelRiveMicButton" /* 15084 */;
+import CallBarActionAll from "CallBarAction" /* 10154 */;
+import useMuteStatesDefault from "useMuteStates" /* 14070 */;
+import VoicePanelRiveMicButton from "VoicePanelRiveMicButton" /* 15088 */;
 import noop from "module_19" /* 19 */;
 import GameConsoleStore from "GameConsoleStore" /* 5589 */;
 
@@ -24,7 +24,7 @@ export function ChannelCallMicButton(disableTint) {
   items = [GameConsoleStore];
   const stateFromStores = mute(504).useStateFromStores(items, () => null != awaitingRemoteSessionInfo.getAwaitingRemoteSessionInfo());
   const obj = mute(504);
-  const muteHandler = mute(14062).createMuteHandler(tmp3, stateFromStores);
+  const muteHandler = mute(14069).createMuteHandler(tmp3, stateFromStores);
   mute = muteHandler.mute;
   const items1 = [mute];
   const memo = noop.useMemo(() => jsx(VoicePanelRiveMicButton.VoicePanelRiveMicButton, { muted: mute }), items1);
@@ -32,7 +32,7 @@ export function ChannelCallMicButton(disableTint) {
   const intl = mute(1114).intl;
   obj3.accessibilityLabel = intl.string(mute(1114).t.B3zz0G);
   obj3.onPress = muteHandler.onPress;
-  obj3.source = importDefault(mute ? 15085 : 15086);
+  obj3.source = importDefault(mute ? 15089 : 15090);
   if (!flag) {
     flag = mute;
   }

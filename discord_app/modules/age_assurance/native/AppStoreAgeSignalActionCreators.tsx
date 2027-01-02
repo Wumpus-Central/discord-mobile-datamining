@@ -29,7 +29,7 @@ let closure_6 = async function _requestAgeSignalChallenge() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -85,7 +85,7 @@ let closure_6 = async function _requestAgeSignalChallenge() {
             }
           }
           c4 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } catch (tmp12) {
         c4 = tmp;
@@ -121,7 +121,7 @@ let closure_8 = async function _submitAgeSignal(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "Icon", done: null };
     }
   } else {
     try {
@@ -149,7 +149,7 @@ let closure_8 = async function _submitAgeSignal(arg0) {
           closure_133_3 = closure_3;
           c7 = 1;
           c8 = 1;
-          return { value: "formatToPlainString", done: true };
+          return { value: "Set", done: true };
         }
       } else if (1 === tmp5) {
         if (arg0 === 1) {

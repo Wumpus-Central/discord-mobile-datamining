@@ -1,6 +1,6 @@
-// === Module 12431: useLastChannelMessage ===
+// === Module 12442: useLastChannelMessage ===
 
-// Module 12431 (useLastChannelMessage)
+// Module 12442 (useLastChannelMessage)
 import MessageStore from "MessageStore" /* 6334 */;
 
 const require = globalThis.__r;

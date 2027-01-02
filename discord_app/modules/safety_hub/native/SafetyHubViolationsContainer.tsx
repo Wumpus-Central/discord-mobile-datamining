@@ -1,6 +1,6 @@
-// === Module 17409: SafetyHubViolationsContainer ===
+// === Module 17414: SafetyHubViolationsContainer ===
 
-// Module 17409 (SafetyHubViolationsContainer)
+// Module 17414 (SafetyHubViolationsContainer)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
@@ -10,10 +10,10 @@ import ModalActionCreatorsDefault from "ModalActionCreators" /* 5974 */;
 import SafetyHubUtils from "SafetyHubUtils" /* 8213 */;
 import SafetyHubModels from "SafetyHubModels" /* 8215 */;
 import WarningIcon from "WarningIcon" /* 8272 */;
-import ChevronSmallDownIcon2 from "ChevronSmallDownIcon" /* 11376 */;
-import ChevronSmallUpIcon from "ChevronSmallUpIcon" /* 11524 */;
-import TouchableHitBoxDefault from "TouchableHitBox" /* 13253 */;
-import useSafetyHubClassifications from "useSafetyHubClassifications" /* 13254 */;
+import ChevronSmallDownIcon2 from "ChevronSmallDownIcon" /* 11373 */;
+import ChevronSmallUpIcon from "ChevronSmallUpIcon" /* 11530 */;
+import TouchableHitBoxDefault from "TouchableHitBox" /* 13264 */;
+import useSafetyHubClassifications from "useSafetyHubClassifications" /* 13265 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import SafetyHubStore from "SafetyHubStore" /* 8240 */;
@@ -161,7 +161,7 @@ function ClassificationDetail(classification) {
   let obj4 = {
     accessibilityRole: "button",
     onPress() {
-      ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(13251, dependencyMap.paths), { classificationId: id, source: React5.StandingTab });
+      ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(13262, dependencyMap.paths), { classificationId: id, source: React5.StandingTab });
     },
     children: null
   };

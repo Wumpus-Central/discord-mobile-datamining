@@ -1,6 +1,6 @@
-// === Module 19682: MediaKeyboard ===
+// === Module 19691: MediaKeyboard ===
 
-// Module 19682 (MediaKeyboard)
+// Module 19691 (MediaKeyboard)
 import util from "util" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import ChatInputUtils from "ChatInputUtils" /* 5992 */;
@@ -8,14 +8,14 @@ import Upload from "Upload" /* 6735 */;
 import ThreadIcon from "ThreadIcon" /* 6964 */;
 import ImageIcon from "ImageIcon" /* 6978 */;
 import AppsIcon from "AppsIcon" /* 6997 */;
-import AttachmentIcon from "AttachmentIcon" /* 10263 */;
-import MediaKeyboardUtils from "MediaKeyboardUtils" /* 11430 */;
-import PollsIcon from "PollsIcon" /* 11433 */;
-import MediaKeyboardBottomSheetHeaderSimpleDefault from "MediaKeyboardBottomSheetHeaderSimple" /* 11435 */;
-import MediaKeyboardBottomSheetActionsDefault from "MediaKeyboardBottomSheetActions" /* 11437 */;
-import PollCreationModalActionCreators from "PollCreationModalActionCreators" /* 13862 */;
-import MediaKeyboardAccessoriesContainerDefault from "MediaKeyboardAccessoriesContainer" /* 19685 */;
-import MediaKeyboardFloatingSendDefault from "MediaKeyboardFloatingSend" /* 19686 */;
+import AttachmentIcon from "AttachmentIcon" /* 10264 */;
+import MediaKeyboardUtils from "MediaKeyboardUtils" /* 11427 */;
+import PollsIcon from "PollsIcon" /* 11430 */;
+import MediaKeyboardBottomSheetHeaderSimpleDefault from "MediaKeyboardBottomSheetHeaderSimple" /* 11432 */;
+import MediaKeyboardBottomSheetActionsDefault from "MediaKeyboardBottomSheetActions" /* 11434 */;
+import PollCreationModalActionCreators from "PollCreationModalActionCreators" /* 13869 */;
+import MediaKeyboardAccessoriesContainerDefault from "MediaKeyboardAccessoriesContainer" /* 19694 */;
+import MediaKeyboardFloatingSendDefault from "MediaKeyboardFloatingSend" /* 19695 */;
 import noop from "module_19" /* 19 */;
 import UploadAttachmentStore from "UploadAttachmentStore" /* 8457 */;
 
@@ -26,7 +26,7 @@ const MediaKeyboardConstants = fn(1633);
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_8, ChatInputComponentViewedTypes: closure_9 } = Constants);
 const AppLauncherRouteName = fn(1508).AppLauncherRouteName;
-const KEYBOARD_ANIMATION_CONFIG = fn(13692).KEYBOARD_ANIMATION_CONFIG;
+const KEYBOARD_ANIMATION_CONFIG = fn(13699).KEYBOARD_ANIMATION_CONFIG;
 const jsxProd = fn(21);
 ({ jsx: closure_12, jsxs: map1 } = jsxProd);
 const size = fn(2);

@@ -1,6 +1,6 @@
-// === Module 19701: publishConjureChanges ===
+// === Module 19713: publishConjureChanges ===
 
-// Module 19701 (publishConjureChanges)
+// Module 19713 (publishConjureChanges)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ConjurePendingViewPlacementStore from "ConjurePendingViewPlacementStore" /* 11159 */;
 
@@ -33,7 +33,7 @@ let closure_8 = async function _publishConjureChanges(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "Icon", done: null };
     }
   } else {
     try {
@@ -64,7 +64,7 @@ let closure_8 = async function _publishConjureChanges(arg0) {
           closure_137_10 = undefined;
           c13 = 1;
           c14 = 1;
-          return { value: "formatToPlainString", done: true };
+          return { value: "Set", done: true };
         }
       } else {
         if (1 === tmp9) {

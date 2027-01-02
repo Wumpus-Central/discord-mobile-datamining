@@ -1,13 +1,13 @@
-// === Module 9361: EditGuildEventModalNavbar ===
+// === Module 9362: EditGuildEventModalNavbar ===
 
-// Module 9361 (EditGuildEventModalNavbar)
+// Module 9362 (EditGuildEventModalNavbar)
 import util from "util" /* 1114 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import common_SafeAreaView from "common/SafeAreaView" /* 7791 */;
 import HeaderActionButton from "HeaderActionButton" /* 8094 */;
 import _modDef8095 from "module_8095" /* 8095 */;
-import EditGuildEventUtils from "EditGuildEventUtils" /* 9356 */;
+import EditGuildEventUtils from "EditGuildEventUtils" /* 9357 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

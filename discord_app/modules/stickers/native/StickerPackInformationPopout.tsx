@@ -1,6 +1,6 @@
-// === Module 11869: StickerPackInformationPopout ===
+// === Module 11880: StickerPackInformationPopout ===
 
-// Module 11869 (StickerPackInformationPopout)
+// Module 11880 (StickerPackInformationPopout)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import Text_Text from "Text/Text" /* 5926 */;

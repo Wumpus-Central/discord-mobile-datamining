@@ -1,6 +1,6 @@
-// === Module 16517: useAddableWidgets ===
+// === Module 16521: useAddableWidgets ===
 
-// Module 16517 (useAddableWidgets)
+// Module 16521 (useAddableWidgets)
 import ApplicationWidgetConfigActions from "ApplicationWidgetConfigActions" /* 8030 */;
 import applicationWidgetSurfaces from "applicationWidgetSurfaces" /* 11102 */;
 import ApplicationWidgetConfigSurface from "ApplicationWidgetConfigSurface" /* 11103 */;
@@ -84,7 +84,7 @@ export default function useAddableWidgets() {
     set = new Set(found.map((applicationId) => applicationId.applicationId));
     set1 = new Set(set1.map((type) => type.type));
     let found1 = WIDGET_SORT_ORDER.filter((item) => {
-      const ADDABLE_WIDGET_TYPES = set(16519).ADDABLE_WIDGET_TYPES;
+      const ADDABLE_WIDGET_TYPES = set(16523).ADDABLE_WIDGET_TYPES;
       return ADDABLE_WIDGET_TYPES.has(item);
     });
     return found1.flatMap((type) => {

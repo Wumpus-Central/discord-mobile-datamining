@@ -1,6 +1,6 @@
-// === Module 14271: useGetJoinRequestAndGuildForInterviewChannel ===
+// === Module 14278: useGetJoinRequestAndGuildForInterviewChannel ===
 
-// Module 14271 (useGetJoinRequestAndGuildForInterviewChannel)
+// Module 14278 (useGetJoinRequestAndGuildForInterviewChannel)
 import initialize from "initialize" /* 504 */;
 import GuildJoinRequestActionCreatorsDefault from "GuildJoinRequestActionCreators" /* 6821 */;
 import _slicedToArray from "module_32" /* 32 */;

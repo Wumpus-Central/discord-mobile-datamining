@@ -1,13 +1,13 @@
-// === Module 17321: EditProfileFrameActionSheet ===
+// === Module 17326: EditProfileFrameActionSheet ===
 
-// Module 17321 (EditProfileFrameActionSheet)
+// Module 17326 (EditProfileFrameActionSheet)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7862 */;
 import UserProfileSettingsActionCreators from "UserProfileSettingsActionCreators" /* 8903 */;
 import useShopProductItems from "useShopProductItems" /* 8907 */;
 import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8996 */;
-import EditProfileFrameSection from "EditProfileFrameSection" /* 17323 */;
+import EditProfileFrameSection from "EditProfileFrameSection" /* 17328 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 8539 */;
@@ -130,7 +130,7 @@ function ProfileFrameSectionPreview(arg0) {
     }
     return tmp3;
   }, items);
-  const items1 = [closure_9(purchase(10667), { user, guildId, profileFrame: memo, maxWidth: 280 }), ];
+  const items1 = [closure_9(purchase(10668), { user, guildId, profileFrame: memo, maxWidth: 280 }), ];
   const obj2 = { style: tmp.previewGradient, start: { x: 0, y: 0.6 }, end: { x: 0, y: 1 }, colors: null };
   const items2 = ["" + tmp.previewGradient.color + "00", tmp.previewGradient.color];
   obj2.colors = items2;

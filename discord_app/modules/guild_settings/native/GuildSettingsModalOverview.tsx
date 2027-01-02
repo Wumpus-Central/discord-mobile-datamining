@@ -1,6 +1,6 @@
-// === Module 20975: GuildSettingsModalOverview ===
+// === Module 20988: GuildSettingsModalOverview ===
 
-// Module 20975 (GuildSettingsModalOverview)
+// Module 20988 (GuildSettingsModalOverview)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import FlagUtils from "FlagUtils" /* 1410 */;
@@ -22,17 +22,17 @@ import TextArea from "TextArea" /* 7621 */;
 import TableSwitchRow from "TableSwitchRow" /* 7880 */;
 import HeaderActionButton from "HeaderActionButton" /* 8094 */;
 import Form from "Form" /* 8421 */;
-import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9448 */;
-import openChannelPickerDefault from "openChannelPicker" /* 12233 */;
-import ChannelSummariesExperiment from "ChannelSummariesExperiment" /* 12278 */;
-import AssetChooserDefault from "AssetChooser" /* 20979 */;
+import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9449 */;
+import openChannelPickerDefault from "openChannelPicker" /* 12244 */;
+import ChannelSummariesExperiment from "ChannelSummariesExperiment" /* 12289 */;
+import AssetChooserDefault from "AssetChooser" /* 20992 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildMemberCountStore from "GuildMemberCountStore" /* 5767 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
 import UserStore from "UserStore" /* 1392 */;
-import GuildSettingsStore from "GuildSettingsStore" /* 9449 */;
+import GuildSettingsStore from "GuildSettingsStore" /* 9450 */;
 
 require = fn;
 let closure_3 = fn(5268).isGuildOwnerWithRequiredMfaLevel;
@@ -138,8 +138,8 @@ class GuildSettingsModalOverview extends PureComponent {
         }
         GuildSettingsActionCreatorsDefault.updateGuild({ systemChannelId: id });
         if (null != systemChannel !== null != id) {
-          const result = applyArgumentsResult(20976).trackServerHubToggleSetting(guild.id, applyArgumentsResult(20976).ServerHubSettingType.ALL_SYSTEM_MESSAGES, tmp);
-          const obj2 = applyArgumentsResult(20976);
+          const result = applyArgumentsResult(20989).trackServerHubToggleSetting(guild.id, applyArgumentsResult(20989).ServerHubSettingType.ALL_SYSTEM_MESSAGES, tmp);
+          const obj2 = applyArgumentsResult(20989);
         }
       };
       if (systemChannel == null) {
@@ -372,13 +372,13 @@ prototype["renderSystemMessageSettings"] = function renderSystemMessageSettings(
     const tmpResult14 = tmp(1410);
   }
   const tmpResult = tmp(8674);
-  let result1 = tmp(20778).isPastVcActivityMessagesEnabled(guild.id, "GuildSettingsModalOverview");
+  let result1 = tmp(20791).isPastVcActivityMessagesEnabled(guild.id, "GuildSettingsModalOverview");
   if (!result1) {
     result1 = tmp(1410).hasFlag(guild.systemChannelFlags, constants6.SUPPRESS_VOICE_SESSION_NOTIFICATIONS);
     const tmpResult16 = tmp(1410);
   }
-  const tmpResult15 = tmp(20778);
-  let guildSpaceExperimentEnabled = tmp(10861).getGuildSpaceExperimentEnabled(guild.id, "GuildSettingsModalOverview");
+  const tmpResult15 = tmp(20791);
+  let guildSpaceExperimentEnabled = tmp(10862).getGuildSpaceExperimentEnabled(guild.id, "GuildSettingsModalOverview");
   const obj2 = { title: null, description: null, hasIcons: false, children: null };
   const intl2 = tmp(1114).intl;
   obj2.title = intl2.string(tmp(1114).t.DP39VH);
@@ -395,7 +395,7 @@ prototype["renderSystemMessageSettings"] = function renderSystemMessageSettings(
   const intl5 = tmp(1114).intl;
   obj4.label = intl5.string(tmp(1114).t["+f0bXQ"]);
   obj4.disabled = !canManage;
-  const tmpResult17 = tmp(10861);
+  const tmpResult17 = tmp(10862);
   obj4.value = !tmp(1410).hasFlag(guild.systemChannelFlags, constants6.SUPPRESS_JOIN_NOTIFICATIONS);
   obj4.onValueChange = self.handleSystemJoinMessages;
   items[1] = nativeID(tmp(7880).TableSwitchRow, obj4);

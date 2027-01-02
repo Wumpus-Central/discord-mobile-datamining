@@ -1,8 +1,8 @@
-// === Module 14139: useGuildPowerupNewPerkMarketingVersion ===
+// === Module 14146: useGuildPowerupNewPerkMarketingVersion ===
 
-// Module 14139 (useGuildPowerupNewPerkMarketingVersion)
+// Module 14146 (useGuildPowerupNewPerkMarketingVersion)
 import Powerups from "Powerups" /* 8618 */;
-import GuildSettingsServerTagUtils from "GuildSettingsServerTagUtils" /* 9451 */;
+import GuildSettingsServerTagUtils from "GuildSettingsServerTagUtils" /* 9452 */;
 import noop from "module_19" /* 19 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import PermissionStore from "PermissionStore" /* 5330 */;

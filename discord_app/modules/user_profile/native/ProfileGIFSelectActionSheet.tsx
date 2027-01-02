@@ -1,12 +1,12 @@
-// === Module 17173: ProfileGIFSelectActionSheet ===
+// === Module 17178: ProfileGIFSelectActionSheet ===
 
-// Module 17173 (ProfileGIFSelectActionSheet)
+// Module 17178 (ProfileGIFSelectActionSheet)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7818 */;
 import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7819 */;
 import NitroWheelIcon from "NitroWheelIcon" /* 8917 */;
-import GIFPickerDefault from "GIFPicker" /* 11830 */;
+import GIFPickerDefault from "GIFPicker" /* 11841 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
@@ -36,7 +36,7 @@ export default function ProfileGIFSelectActionSheet(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {

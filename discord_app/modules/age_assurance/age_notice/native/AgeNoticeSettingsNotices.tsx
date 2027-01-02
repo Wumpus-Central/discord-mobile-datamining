@@ -1,6 +1,6 @@
-// === Module 17485: AgeNoticeSettingsNotices ===
+// === Module 17490: AgeNoticeSettingsNotices ===
 
-// Module 17485 (AgeNoticeSettingsNotices)
+// Module 17490 (AgeNoticeSettingsNotices)
 import nativeDefault from "native" /* 575 */;
 import _modDef3751 from "module_3751" /* 3751 */;
 import AgeVerificationUtils from "AgeVerificationUtils" /* 6053 */;
@@ -9,11 +9,11 @@ import RegionalFeatureConfigUtils from "RegionalFeatureConfigUtils" /* 6066 */;
 import AgeNoticeExperiment from "AgeNoticeExperiment" /* 6073 */;
 import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8208 */;
 import useUserIsTeen from "useUserIsTeen" /* 8515 */;
-import SafetySettingsUtils from "SafetySettingsUtils" /* 17347 */;
-import useAgeGroupPresentation from "useAgeGroupPresentation" /* 17376 */;
-import handleOpenUnconfirmedAgeGroupSupportArticle from "handleOpenUnconfirmedAgeGroupSupportArticle" /* 17388 */;
-import useProfilePrivacyLock from "useProfilePrivacyLock" /* 17486 */;
-import useParentalControlSettings from "useParentalControlSettings" /* 17487 */;
+import SafetySettingsUtils from "SafetySettingsUtils" /* 17352 */;
+import useAgeGroupPresentation from "useAgeGroupPresentation" /* 17381 */;
+import handleOpenUnconfirmedAgeGroupSupportArticle from "handleOpenUnconfirmedAgeGroupSupportArticle" /* 17393 */;
+import useProfilePrivacyLock from "useProfilePrivacyLock" /* 17491 */;
+import useParentalControlSettings from "useParentalControlSettings" /* 17492 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1392 */;
 

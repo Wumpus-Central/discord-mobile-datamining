@@ -1,6 +1,6 @@
-// === Module 13731: ApplicationDirectoryCollectionsStore ===
+// === Module 13738: ApplicationDirectoryCollectionsStore ===
 
-// Module 13731 (ApplicationDirectoryCollectionsStore)
+// Module 13738 (ApplicationDirectoryCollectionsStore)
 import applyDefault from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;

@@ -1,16 +1,16 @@
-// === Module 20370: GiftingPromotionCoachmark ===
+// === Module 20383: GiftingPromotionCoachmark ===
 
-// Module 20370 (GiftingPromotionCoachmark)
+// Module 20383 (GiftingPromotionCoachmark)
 import nativeDefault from "native" /* 575 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
 import usePreviousDefault from "usePrevious" /* 6067 */;
 import LinkingDefault from "Linking" /* 6114 */;
 import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7835 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7862 */;
-import utils_openGiftModal from "utils/openGiftModal" /* 10678 */;
+import utils_openGiftModal from "utils/openGiftModal" /* 10679 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
-import PromotionsStore from "PromotionsStore" /* 9831 */;
+import PromotionsStore from "PromotionsStore" /* 9832 */;
 
 require = fn;
 const View = fn(17).View;
@@ -48,10 +48,10 @@ export default function GiftingPromotionCoachmarkActionSheet(arg0) {
   if (coachmarkComponent != null) {
     asset = coachmarkComponent.asset;
   }
-  const themeAndReducedMotionAwareAssetUrl = markAsDismissed(10709).useThemeAndReducedMotionAwareAssetUrl(asset);
-  const GiftPromotionReminderExperiment = markAsDismissed(10699).GiftPromotionReminderExperiment;
+  const themeAndReducedMotionAwareAssetUrl = markAsDismissed(10710).useThemeAndReducedMotionAwareAssetUrl(asset);
+  const GiftPromotionReminderExperiment = markAsDismissed(10700).GiftPromotionReminderExperiment;
   let enabled = GiftPromotionReminderExperiment.useConfig({ location: "GiftingPromotionCoachmarkActionSheet" }).enabled;
-  let obj2 = markAsDismissed(10709);
+  let obj2 = markAsDismissed(10710);
   const items1 = [url];
   const stateFromStores1 = markAsDismissed(504).useStateFromStores(items1, () => url.getGiftPromotion());
   const tmp2Result = markAsDismissed(504);
@@ -59,7 +59,7 @@ export default function GiftingPromotionCoachmarkActionSheet(arg0) {
   if (stateFromStores1 != null) {
     endDate = stateFromStores1.endDate;
   }
-  const tickingFormattedLimitedOfferTimeLeft = markAsDismissed(10710).useTickingFormattedLimitedOfferTimeLeft(endDate);
+  const tickingFormattedLimitedOfferTimeLeft = markAsDismissed(10711).useTickingFormattedLimitedOfferTimeLeft(endDate);
   importDefault = tmp10;
   const tmp12 = usePreviousDefault(null != stateFromStores1);
   dependencyMap = tmp12;
@@ -82,7 +82,7 @@ export default function GiftingPromotionCoachmarkActionSheet(arg0) {
       markAsDismissed(ContentDismissActionType.AUTO_DISMISS);
     }
   }, items2);
-  const tmp2Result3 = markAsDismissed(10710);
+  const tmp2Result3 = markAsDismissed(10711);
   analyticsLocations = useAnalyticsLocationsDefault(AnalyticsLocationDefault.GIFTING_PROMOTION_COACHMARK).analyticsLocations;
   const items3 = [analyticsLocations, markAsDismissed];
   const callback = noop.useCallback(() => {
@@ -97,7 +97,7 @@ export default function GiftingPromotionCoachmarkActionSheet(arg0) {
       helpArticle = coachmarkComponent.helpArticle;
     }
   }
-  const helpArticleLinkProps = markAsDismissed(14619).getHelpArticleLinkProps(helpArticle, "");
+  const helpArticleLinkProps = markAsDismissed(14623).getHelpArticleLinkProps(helpArticle, "");
   url = undefined;
   if (helpArticleLinkProps != null) {
     url = helpArticleLinkProps.url;
@@ -128,7 +128,7 @@ export default function GiftingPromotionCoachmarkActionSheet(arg0) {
     }
     if (enabled) {
       const obj7 = { text: tickingFormattedLimitedOfferTimeLeft, style: tmp.countdownBadge };
-      enabled = closure_11(tmp11(10712), obj7);
+      enabled = closure_11(tmp11(10713), obj7);
     }
     items4[1] = enabled;
     const obj8 = { style: tmp.textContainer, children: null };
@@ -151,7 +151,7 @@ export default function GiftingPromotionCoachmarkActionSheet(arg0) {
     items4[2] = closure_13(closure_4, obj8);
     const obj13 = { grow: true, icon: null, text: null, onPress: null };
     const obj14 = { size: "sm", color: tmp11(575).colors.WHITE };
-    obj13.icon = closure_11(markAsDismissed(13296).GiftIcon, obj14);
+    obj13.icon = closure_11(markAsDismissed(13307).GiftIcon, obj14);
     const intl = markAsDismissed(1114).intl;
     obj13.text = intl.string(markAsDismissed(1114).t.Ve9Ge6);
     obj13.onPress = callback;

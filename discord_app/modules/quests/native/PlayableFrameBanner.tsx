@@ -1,16 +1,16 @@
-// === Module 20339: PlayableFrameBanner ===
+// === Module 20352: PlayableFrameBanner ===
 
-// Module 20339 (PlayableFrameBanner)
+// Module 20352 (PlayableFrameBanner)
 import LoggerDefault from "Logger" /* 3 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import nativeDefault from "native" /* 575 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1109 */;
 import QuestTypes from "QuestTypes" /* 6275 */;
-import PlayableTypes from "PlayableTypes" /* 10062 */;
+import PlayableTypes from "PlayableTypes" /* 10063 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import PlayableStore from "PlayableStore" /* 12344 */;
+import PlayableStore from "PlayableStore" /* 12355 */;
 
 const require = globalThis.__r;
 
@@ -89,7 +89,7 @@ export default function PlayableFrameBanner(frameId) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {

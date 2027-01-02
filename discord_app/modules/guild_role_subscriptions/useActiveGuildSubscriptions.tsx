@@ -1,13 +1,13 @@
-// === Module 17949: useActiveGuildSubscriptions ===
+// === Module 17954: useActiveGuildSubscriptions ===
 
-// Module 17949 (useActiveGuildSubscriptions)
+// Module 17954 (useActiveGuildSubscriptions)
 import actions_BillingActionCreatorsAll from "actions/BillingActionCreators" /* 6157 */;
-import useUserRoleSubscriptionRelationshipDefault from "useUserRoleSubscriptionRelationship" /* 17944 */;
+import useUserRoleSubscriptionRelationshipDefault from "useUserRoleSubscriptionRelationship" /* 17949 */;
 import noop from "module_19" /* 19 */;
 import SubscriptionStore from "SubscriptionStore" /* 2188 */;
 
 const require = fn;
-const constants = fn(17943).UserGuildRoleSubscriptionRelationship;
+const constants = fn(17948).UserGuildRoleSubscriptionRelationship;
 let closure_7 = [];
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/guild_role_subscriptions/useActiveGuildSubscriptions.tsx");

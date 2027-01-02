@@ -1,8 +1,8 @@
-// === Module 17888: QuestEmbedPreview ===
+// === Module 17893: QuestEmbedPreview ===
 
-// Module 17888 (QuestEmbedPreview)
+// Module 17893 (QuestEmbedPreview)
 import CodedLink from "CodedLink" /* 6028 */;
-import QuestCopyUtils from "QuestCopyUtils" /* 10058 */;
+import QuestCopyUtils from "QuestCopyUtils" /* 10059 */;
 import noop from "module_19" /* 19 */;
 import MessageRecord from "MessageRecord" /* 5341 */;
 import UserStore from "UserStore" /* 1392 */;
@@ -51,9 +51,9 @@ export function QuestEmbedPreview(questId) {
     const intl = tmp2(1114).intl;
     obj2.title = intl.string(tmp2(1114).t["habP/M"]);
     let obj3 = { rowGenerator: memo, message: memo1, horizontalOffset: 0, pointerEvents: "none" };
-    obj2.children = jsx(stateFromStores(10259), { rowGenerator: memo, message: memo1, horizontalOffset: 0, pointerEvents: "none" });
-    tmp6 = jsx(stateFromStores(17887), { title: null, children: null });
-    const tmp9 = stateFromStores(17887);
+    obj2.children = jsx(stateFromStores(10260), { rowGenerator: memo, message: memo1, horizontalOffset: 0, pointerEvents: "none" });
+    tmp6 = jsx(stateFromStores(17892), { title: null, children: null });
+    const tmp9 = stateFromStores(17892);
   }
   return tmp6;
 }

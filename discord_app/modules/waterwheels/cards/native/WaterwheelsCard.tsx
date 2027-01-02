@@ -1,14 +1,14 @@
-// === Module 19170: WaterwheelsCard ===
+// === Module 19195: WaterwheelsCard ===
 
-// Module 19170 (WaterwheelsCard)
+// Module 19195 (WaterwheelsCard)
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import FastImageDefault from "FastImage" /* 6122 */;
 import WaterwheelsCardTypes from "WaterwheelsCardTypes" /* 9192 */;
-import entry_data_ErrorBoundary from "entry_data/ErrorBoundary" /* 19171 */;
+import entry_data_ErrorBoundary from "entry_data/ErrorBoundary" /* 19196 */;
 import noop from "module_19" /* 19 */;
 import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7642 */;
-import PushNotificationPermissionStore from "PushNotificationPermissionStore" /* 14024 */;
+import PushNotificationPermissionStore from "PushNotificationPermissionStore" /* 14031 */;
 
 const require = globalThis.__r;
 
@@ -120,7 +120,7 @@ function WaterwheelsCardContent(card) {
       if (type === tmp2(9192).WaterwheelsActionType.OPEN_CONNECTION) {
         const obj12 = { style: tmp.card, children: null };
         const obj13 = { post: layout, action, onAction: handleAction };
-        obj12.children = closure_10(onAction(19164), obj13);
+        obj12.children = closure_10(onAction(19189), obj13);
         let tmp26Result = closure_10(closure_5, obj12);
       } else {
         const obj14 = { style: tmp.card, children: null };

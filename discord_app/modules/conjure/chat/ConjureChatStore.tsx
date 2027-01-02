@@ -286,7 +286,7 @@ function recordThinkingTransition(projectId) {
       }
       let tmp18 = null != tmp13;
       if (tmp18) {
-        let someResult = "" !== tmp13.content.trim() || null != tmp13.proposal || null != tmp13.clarification || null != tmp13.intake;
+        let someResult = "" !== tmp13.content.trim() || null != tmp13.proposal || null != tmp13.clarification;
         if (!someResult) {
           const steps = tmp13.steps;
           someResult = steps.some((kind) => {

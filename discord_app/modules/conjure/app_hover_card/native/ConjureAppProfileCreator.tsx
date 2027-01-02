@@ -6,7 +6,7 @@ import _modDef4499 from "module_4499" /* 4499 */;
 import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5978 */;
 import useDisplayNameStylesDefault from "useDisplayNameStyles" /* 6713 */;
 import openConjureContextualComposerDefault from "openConjureContextualComposer" /* 11361 */;
-import conjureContextualComposerSurface from "conjureContextualComposerSurface" /* 11559 */;
+import conjureContextualComposerSurface from "conjureContextualComposerSurface" /* 11570 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
@@ -212,7 +212,7 @@ export default function ConjureAppProfileCreator(surface) {
     tmp6 = flag2;
   }
   surface(11360)(introGuildId, ConjureAppProfileCreator, tmp6);
-  introGuildId(9927);
+  introGuildId(9928);
   if (null == creator) {
     if (flag2) {
       const intl = tmp8(1114).intl;

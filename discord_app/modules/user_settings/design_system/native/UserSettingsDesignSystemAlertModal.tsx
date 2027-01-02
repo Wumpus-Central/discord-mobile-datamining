@@ -1,6 +1,6 @@
-// === Module 18549: UserSettingsDesignSystemAlertModal ===
+// === Module 18554: UserSettingsDesignSystemAlertModal ===
 
-// Module 18549 (UserSettingsDesignSystemAlertModal)
+// Module 18554 (UserSettingsDesignSystemAlertModal)
 import useAlertStore from "useAlertStore" /* 5848 */;
 import AlertModal from "AlertModal" /* 5852 */;
 import components_Button_Button from "components/Button/Button" /* 5940 */;
@@ -20,7 +20,7 @@ function DemoModal() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -49,7 +49,7 @@ function DemoModal() {
           return obj;
         } else {
           c0 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } catch (tmp10) {
         c0 = tmp;

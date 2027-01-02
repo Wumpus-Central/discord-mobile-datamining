@@ -1,6 +1,6 @@
-// === Module 11891: HorizontalAutocompleteWrapper ===
+// === Module 11902: HorizontalAutocompleteWrapper ===
 
-// Module 11891 (HorizontalAutocompleteWrapper)
+// Module 11902 (HorizontalAutocompleteWrapper)
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;

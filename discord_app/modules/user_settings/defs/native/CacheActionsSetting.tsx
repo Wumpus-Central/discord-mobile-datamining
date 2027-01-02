@@ -1,6 +1,6 @@
-// === Module 18328: CacheActionsSetting ===
+// === Module 18333: CacheActionsSetting ===
 
-// Module 18328 (CacheActionsSetting)
+// Module 18333 (CacheActionsSetting)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1114 */;
 import UserSettings from "UserSettings" /* 5226 */;
@@ -14,11 +14,11 @@ import TableRowGroup from "TableRowGroup" /* 7114 */;
 import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7818 */;
 import ActionSheet from "ActionSheet" /* 7877 */;
 import FileIcon from "FileIcon" /* 11212 */;
-import FileUpIcon from "FileUpIcon" /* 11496 */;
-import CacheActionsDiskUsageSection from "CacheActionsDiskUsageSection" /* 18329 */;
-import DiskUsageManagerDefault from "DiskUsageManager" /* 18330 */;
-import CacheActionCreators from "CacheActionCreators" /* 18333 */;
-import FileWarningIcon from "FileWarningIcon" /* 18334 */;
+import FileUpIcon from "FileUpIcon" /* 11500 */;
+import CacheActionsDiskUsageSection from "CacheActionsDiskUsageSection" /* 18334 */;
+import DiskUsageManagerDefault from "DiskUsageManager" /* 18335 */;
+import CacheActionCreators from "CacheActionCreators" /* 18338 */;
+import FileWarningIcon from "FileWarningIcon" /* 18339 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import GatewayConnectionStore from "GatewayConnectionStore" /* 5981 */;
@@ -62,7 +62,7 @@ function CacheActionsActionSheet() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -93,7 +93,7 @@ function CacheActionsActionSheet() {
           const intl = closure_128_0(closure_128_2[8]).intl;
           closure_128_10(intl.string(closure_128_0(closure_128_2[8]).t.GgUIfl));
           c2 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } catch (tmp15) {
         c2 = tmp;
@@ -136,7 +136,7 @@ function CacheActionsActionSheet() {
         const obj5 = { value, done: true };
         return obj5;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -169,7 +169,7 @@ function CacheActionsActionSheet() {
           const intl = closure_128_0(closure_128_2[8]).intl;
           closure_128_10(intl.string(closure_128_0(closure_128_2[8]).t["23xR5w"]));
           c2 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } catch (tmp21) {
         c2 = tmp;
@@ -193,14 +193,14 @@ const useState = fn(19).useState;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
 CacheActionsActionSheet = "CacheActionsActionSheet";
-const SettingBuilders = fn(12539);
+const SettingBuilders = fn(12550);
 const pressable = SettingBuilders.createPressable({
   useTitle: function useCacheActionsTitle() {
     const intl = util.intl;
     return intl.string(util.t.ZVZVwR);
   },
   parent: null,
-  IconComponent: fn(18334).FileWarningIcon,
+  IconComponent: fn(18339).FileWarningIcon,
   onPress: function handleCacheActionsPress() {
     ActionSheetActionCreatorsDefault.openLazy(Promise.resolve({ default: CacheActionsActionSheet }), CacheActionsActionSheet);
   },

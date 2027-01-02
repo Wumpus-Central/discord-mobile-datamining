@@ -1,8 +1,8 @@
-// === Module 12552: useUserProfileMutuals ===
+// === Module 12563: useUserProfileMutuals ===
 
-// Module 12552 (useUserProfileMutuals)
+// Module 12563 (useUserProfileMutuals)
 import apply from "apply" /* 12 */;
-import usePrevValueDefault from "usePrevValue" /* 9489 */;
+import usePrevValueDefault from "usePrevValue" /* 9490 */;
 import _slicedToArray from "module_32" /* 32 */;
 import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8817 */;
 import SortedGuildStore from "SortedGuildStore" /* 6263 */;

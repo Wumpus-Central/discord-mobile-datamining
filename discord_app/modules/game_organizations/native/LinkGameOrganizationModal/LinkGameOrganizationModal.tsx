@@ -1,9 +1,9 @@
-// === Module 21200: LinkGameOrganizationModal ===
+// === Module 21213: LinkGameOrganizationModal ===
 
-// Module 21200 (LinkGameOrganizationModal)
+// Module 21213 (LinkGameOrganizationModal)
 import NavigatorHeader from "NavigatorHeader" /* 7051 */;
-import NoLinkableGameOrganizationsScreenDefault from "NoLinkableGameOrganizationsScreen" /* 21202 */;
-import getInitialChannelLinkChoicesDefault from "getInitialChannelLinkChoices" /* 21205 */;
+import NoLinkableGameOrganizationsScreenDefault from "NoLinkableGameOrganizationsScreen" /* 21215 */;
+import getInitialChannelLinkChoicesDefault from "getInitialChannelLinkChoices" /* 21218 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -25,7 +25,7 @@ function NoLinkableGameOrganizationsModal(game) {
     obj[constants.NO_ORGANIZATIONS] = obj2;
     return obj;
   }, items);
-  return jsx(game(12850).Modal, { screens: navigatorScreens, initialRouteName: constants.NO_ORGANIZATIONS });
+  return jsx(game(12861).Modal, { screens: navigatorScreens, initialRouteName: constants.NO_ORGANIZATIONS });
 }
 function LinkGameOrganizationStepModal(game) {
   game = game.game;
@@ -105,8 +105,8 @@ function LinkGameOrganizationStepModal(game) {
   obj3.headerBackTitle = intl.string(game(gameOrganizations[16]).t["13/7kX"]);
   return callback(game(gameOrganizations[14]).StepModal, obj3);
 }
-const LinkGameOrganizationStep = fn(21198).LinkGameOrganizationStep;
-const LinkGameOrganizationModalConstants = fn(21201);
+const LinkGameOrganizationStep = fn(21211).LinkGameOrganizationStep;
+const LinkGameOrganizationModalConstants = fn(21214);
 ({ LinkGameOrganizationScenes: closure_6, closeLinkGameOrganizationModal: metroImportDefault } = LinkGameOrganizationModalConstants);
 const jsx = fn(21).jsx;
 const size = fn(2);

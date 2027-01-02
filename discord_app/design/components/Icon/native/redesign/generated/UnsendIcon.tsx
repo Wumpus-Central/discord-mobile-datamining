@@ -1,9 +1,9 @@
-// === Module 12365: UnsendIcon ===
+// === Module 12376: UnsendIcon ===
 
-// Module 12365 (UnsendIcon)
+// Module 12376 (UnsendIcon)
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage from "BaseIconImage" /* 6121 */;
-import _mod12366 from "module_12366" /* 12366 */;
+import _mod12377 from "module_12377" /* 12377 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function UnsendIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod12366, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod12377, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

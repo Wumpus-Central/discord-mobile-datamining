@@ -1,6 +1,6 @@
-// === Module 17274: ? ===
+// === Module 17279: ? ===
 
-// Module 17274
+// Module 17279
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/premium/upsells/profiles/headers/neon_space_header.png.js");

@@ -1,6 +1,6 @@
-// === Module 15689: VoicePanelSpoilerAlert ===
+// === Module 15693: VoicePanelSpoilerAlert ===
 
-// Module 15689 (VoicePanelSpoilerAlert)
+// Module 15693 (VoicePanelSpoilerAlert)
 import util from "util" /* 1114 */;
 import AlertModal from "AlertModal" /* 5852 */;
 import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6240 */;

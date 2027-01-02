@@ -1,6 +1,6 @@
-// === Module 19700: useConjureStartPublish ===
+// === Module 19712: useConjureStartPublish ===
 
-// Module 19700 (useConjureStartPublish)
+// Module 19712 (useConjureStartPublish)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import ConjureManagedCopyStore from "ConjureManagedCopyStore" /* 8062 */;
@@ -58,7 +58,7 @@ let closure_10 = async function _startConjurePublish() {
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {

@@ -1,6 +1,6 @@
-// === Module 19542: ICYMIServerRecommendationRow ===
+// === Module 19567: ICYMIServerRecommendationRow ===
 
-// Module 19542 (ICYMIServerRecommendationRow)
+// Module 19567 (ICYMIServerRecommendationRow)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
@@ -11,7 +11,7 @@ import FastImageDefault from "FastImage" /* 6122 */;
 import GuildIconDefault from "GuildIcon" /* 6874 */;
 import FastestListDefault from "FastestList" /* 7592 */;
 import ClipViewDefault from "ClipView" /* 9032 */;
-import ICYMIShared from "ICYMIShared" /* 19518 */;
+import ICYMIShared from "ICYMIShared" /* 19543 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
@@ -78,7 +78,7 @@ function FeaturedServer(guild) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -135,7 +135,7 @@ function FeaturedServer(guild) {
                   const obj2 = { value, done: true };
                   return obj2;
                 } else {
-                  return { value: "JSON", done: null };
+                  return { value: "Icon", done: null };
                 }
               } else {
                 try {
@@ -179,7 +179,7 @@ function FeaturedServer(guild) {
                   } else {
                     const recommendedGuilds = v2(9188).getRecommendedGuilds();
                     dependencyMap = 3;
-                    return { value: "JSON", done: null };
+                    return { value: "Icon", done: null };
                   }
                 } catch (tmp14) {
                   dependencyMap = tmp;
@@ -214,7 +214,7 @@ function FeaturedServer(guild) {
         } else {
           closure_129_1(false);
           c3 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } catch (tmp36) {
         c3 = tmp;
@@ -267,7 +267,7 @@ const Constants = fn(1071);
 ({ AnalyticsObjects: closure_10, AnalyticsPages: closure_11, AnalyticsSections: closure_12, GuildFeatures: map1 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_14, jsxs: closure_15, Fragment: closure_16 } = jsxProd);
-const createICYMIStyles = fn(19479);
+const createICYMIStyles = fn(19504);
 let closure_17 = createICYMIStyles.createICYMIStyles((marginHorizontal) => {
   const obj = { container: { marginVertical: nativeDefault.space.PX_24 }, title: null, subtitle: null, featuredServerInnerContainer: null, buttonContainer: null, featuredServerTitle: null, guildIcon: null, bannerImage: null, emptyBanner: null, featuredServerContainer: null };
   const obj2 = { marginVertical: nativeDefault.space.PX_24 };

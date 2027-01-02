@@ -1,9 +1,9 @@
-// === Module 21024: GuildSettingsAuditLogStore ===
+// === Module 21037: GuildSettingsAuditLogStore ===
 
-// Module 21024 (GuildSettingsAuditLogStore)
+// Module 21037 (GuildSettingsAuditLogStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import AuditLogRecord from "AuditLogRecord" /* 21025 */;
+import AuditLogRecord from "AuditLogRecord" /* 21038 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
 import GuildRoleStore from "GuildRoleStore" /* 5305 */;
 import GuildStore from "GuildStore" /* 5262 */;
@@ -11,7 +11,7 @@ import BigFlagUtils from "BigFlagUtils" /* 1083 */;
 
 const require = globalThis.__r;
 
-const AuditLogChange = fn(21025).AuditLogChange;
+const AuditLogChange = fn(21038).AuditLogChange;
 let closure_4 = fn(5253).isGuildSelectableChannelType;
 const hasAnyPermission = fn(5306).hasAnyPermission;
 const Constants = fn(1071);

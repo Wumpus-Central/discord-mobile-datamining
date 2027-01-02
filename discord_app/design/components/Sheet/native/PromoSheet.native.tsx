@@ -1,6 +1,6 @@
-// === Module 11008: PromoSheet ===
+// === Module 11009: PromoSheet ===
 
-// Module 11008 (PromoSheet)
+// Module 11009 (PromoSheet)
 import nativeDefault from "native" /* 575 */;
 import LinearGradientDefault from "LinearGradient" /* 5953 */;
 import useMeasuredLayoutDefault from "useMeasuredLayout" /* 9067 */;
@@ -90,7 +90,7 @@ export function PromoSheet(actions) {
     const obj7 = {};
     const merged1 = Object.assign(graphic);
     obj7.style = tmp8Result.graphic;
-    let tmp11Result = closure_7(gradientColor(11009).Graphic, obj7);
+    let tmp11Result = closure_7(gradientColor(11010).Graphic, obj7);
   } else {
     tmp11Result = null;
     if (null != illustration) {

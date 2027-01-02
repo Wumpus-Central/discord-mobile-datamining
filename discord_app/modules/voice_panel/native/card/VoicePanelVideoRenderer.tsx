@@ -1,14 +1,14 @@
-// === Module 20580: VoicePanelVideoRenderer ===
+// === Module 20593: VoicePanelVideoRenderer ===
 
-// Module 20580 (VoicePanelVideoRenderer)
+// Module 20593 (VoicePanelVideoRenderer)
 import _mod1715 from "module_1715" /* 1715 */;
 import spring_spring from "spring/spring" /* 5937 */;
 import LegacyBaseButton from "LegacyBaseButton" /* 7190 */;
-import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 11513 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 12261 */;
-import useVideoSpinnerTimerDefault from "useVideoSpinnerTimer" /* 14868 */;
-import DCDVideoRendererDefault from "DCDVideoRenderer" /* 14875 */;
-import VideoActionCreators from "VideoActionCreators" /* 20483 */;
+import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 11517 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 12272 */;
+import useVideoSpinnerTimerDefault from "useVideoSpinnerTimer" /* 14872 */;
+import DCDVideoRendererDefault from "DCDVideoRenderer" /* 14879 */;
+import VideoActionCreators from "VideoActionCreators" /* 20496 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import module_1662 from "module_1662" /* 1662 */;
@@ -17,12 +17,12 @@ const require = globalThis.__r;
 
 require = fn;
 let PixelRatio = fn(17).PixelRatio;
-const VoicePanelConstants = fn(12262);
+const VoicePanelConstants = fn(12273);
 let VoicePanelModes = VoicePanelConstants.VoicePanelModes;
 const MODE_CHANGE_PHYSICS = VoicePanelConstants.MODE_CHANGE_PHYSICS;
-const VoicePanelControlsModes = fn(12260).VoicePanelControlsModes;
-let VoicePanelPIPModes = fn(20486).VoicePanelPIPModes;
-const SCALE_PHYSICS = fn(12263).SCALE_PHYSICS;
+const VoicePanelControlsModes = fn(12271).VoicePanelControlsModes;
+let VoicePanelPIPModes = fn(20499).VoicePanelPIPModes;
+const SCALE_PHYSICS = fn(12274).SCALE_PHYSICS;
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12 } = jsxProd);
 const DCDVideoRenderer = module_1662.createAnimatedComponent(DCDVideoRendererDefault);
@@ -175,7 +175,7 @@ export default noop.memo(function VideoRenderer(id) {
       _undefined4(c0);
     }
   });
-  const onReady = tmp5(14870)({ streamId, userId, loading: tmp13, videoSpinnerContext, paused: flag3, streamKey }).onReady;
+  const onReady = tmp5(14874)({ streamId, userId, loading: tmp13, videoSpinnerContext, paused: flag3, streamKey }).onReady;
   c11 = onReady;
   useVideoSpinnerTimerDefault({ location: "VideoRenderer", videoSpinnerContext, userId, streamId, loading: tmp13 });
   items = [onReady];
@@ -304,7 +304,7 @@ export default noop.memo(function VideoRenderer(id) {
   closure_130_19 = undefined;
   closure_130_20 = undefined;
   closure_130_21 = undefined;
-  const context1 = obj2.useContext(tmp5(12261));
+  const context1 = obj2.useContext(tmp5(12272));
   ({ windowDimensions: windowDimensions2, dismissToPIPGestureRef } = context1);
   closure_130_4 = dismissToPIPGestureRef;
   const setFocused = context1.setFocused;
@@ -1591,7 +1591,7 @@ export default noop.memo(function VideoRenderer(id) {
   const items74 = [c11(module_1662.View, obj9), ];
   if (tmp13) {
     const obj11 = { animate: true, style: tmp.spinner };
-    let tmp208Result = tmp208(tmp5(14872), obj11);
+    let tmp208Result = tmp208(tmp5(14876), obj11);
   } else {
     const obj12 = { style: animatedStyle1, layout: callback7, pointerEvents: "none" };
     tmp208Result = tmp208(tmp5(1662).View, obj12);

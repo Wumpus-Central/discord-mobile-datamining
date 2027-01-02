@@ -1,6 +1,6 @@
-// === Module 18893: useRelativeTimestamp ===
+// === Module 18898: useRelativeTimestamp ===
 
-// Module 18893 (useRelativeTimestamp)
+// Module 18898 (useRelativeTimestamp)
 import NotificationCenterUtils from "NotificationCenterUtils" /* 9293 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;

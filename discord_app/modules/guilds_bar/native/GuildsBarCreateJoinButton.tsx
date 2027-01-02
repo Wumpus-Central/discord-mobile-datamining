@@ -1,12 +1,12 @@
-// === Module 19274: GuildsBarCreateJoinButton ===
+// === Module 19299: GuildsBarCreateJoinButton ===
 
-// Module 19274 (GuildsBarCreateJoinButton)
+// Module 19299 (GuildsBarCreateJoinButton)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import CirclePlusIcon from "CirclePlusIcon" /* 12655 */;
-import GuildsBarAnimatedItemWrapper from "GuildsBarAnimatedItemWrapper" /* 19215 */;
-import HomeDrawerAddServerRow from "HomeDrawerAddServerRow" /* 19275 */;
+import CirclePlusIcon from "CirclePlusIcon" /* 12666 */;
+import GuildsBarAnimatedItemWrapper from "GuildsBarAnimatedItemWrapper" /* 19240 */;
+import HomeDrawerAddServerRow from "HomeDrawerAddServerRow" /* 19300 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5768 */;
@@ -25,7 +25,7 @@ let closure_14 = async function _handleCreateJoinGuildPress() {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "Icon", done: null };
     }
   } else {
     try {
@@ -114,8 +114,8 @@ export default noop.memo(function GuildsBarCreateJoinButton() {
   const memo = noop.useMemo(() => ({
     onPress() {
       const obj = { location: closure_1_1(7862).GUILDS_LIST, button: "add_server" };
-      closure_1_1(19230)(obj);
-      const tmp3 = closure_1_1(19230);
+      closure_1_1(19255)(obj);
+      const tmp3 = closure_1_1(19255);
       if (obj2.isAtGuildCapAndNonPremium()) {
         (function handleCreateJoinGuildPress() {
           const self = this;
@@ -128,17 +128,17 @@ export default noop.memo(function GuildsBarCreateJoinButton() {
           return applyArgumentsResult;
         })();
       } else {
-        closure_1_1(15894)(closure_1_8);
+        closure_1_1(15898)(closure_1_8);
       }
       obj2 = closure_1_0(7892);
     }
   }), []);
-  const obj4 = { selected: stateFromStores, circle: false, unread: false, styles: guildsBarAnimatedWrapperStyles, overState: "Array", config: memo, label: null, expandedChildren: false, children: null };
+  const obj4 = { selected: stateFromStores, circle: false, unread: false, styles: guildsBarAnimatedWrapperStyles, overState: "Array", config: memo, label: true, expandedChildren: true, children: true };
   const intl = util.intl;
   obj4.label = intl.string(util.t.l5WIbf);
   obj4.expandedChildren = jsx(HomeDrawerAddServerRow.HomeDrawerAddServerRowExpandedChildren, {});
   colors = nativeDefault.colors;
   obj4.children = jsx(CirclePlusIcon.CirclePlusIcon, { size: "md", color: stateFromStores ? colors.WHITE : colors.MOBILE_GUILDBAR_ICON_DEFAULT });
-  obj3.children = jsx(GuildsBarAnimatedItemWrapperDefault, { selected: stateFromStores, circle: false, unread: false, styles: guildsBarAnimatedWrapperStyles, overState: "Array", config: memo, label: null, expandedChildren: false, children: null });
+  obj3.children = jsx(GuildsBarAnimatedItemWrapperDefault, { selected: stateFromStores, circle: false, unread: false, styles: guildsBarAnimatedWrapperStyles, overState: "Array", config: memo, label: true, expandedChildren: true, children: true });
   return <View style={tmp.stretch}>{null}</View>;
 });

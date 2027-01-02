@@ -1,12 +1,12 @@
-// === Module 16420: AddOrOpenAppButton ===
+// === Module 16424: AddOrOpenAppButton ===
 
-// Module 16420 (AddOrOpenAppButton)
+// Module 16424 (AddOrOpenAppButton)
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
 import ToastUtils from "ToastUtils" /* 6116 */;
 import ClipboardUtils from "ClipboardUtils" /* 7869 */;
-import ApplicationUtils from "ApplicationUtils" /* 13101 */;
-import getApplicationInstallURL from "getApplicationInstallURL" /* 13792 */;
-import useIsAppDMDefault from "useIsAppDM" /* 13806 */;
+import ApplicationUtils from "ApplicationUtils" /* 13112 */;
+import getApplicationInstallURL from "getApplicationInstallURL" /* 13799 */;
+import useIsAppDMDefault from "useIsAppDM" /* 13813 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -27,7 +27,7 @@ function AddAppButton(application) {
   const customInstallUrl = application.customInstallUrl;
   if (null != customInstallUrl) {
     if (!obj2.isDiscordUrl(customInstallUrl)) {
-      let PlusSmallIcon = application(13185).LinkExternalSmallIcon;
+      let PlusSmallIcon = application(13196).LinkExternalSmallIcon;
       let tmp6 = application;
     }
     const items1 = [application];
@@ -56,7 +56,7 @@ function AddAppButton(application) {
     obj3.icon = <PlusSmallIcon size="sm" color={guildId(575).colors.WHITE} />;
     return jsx(tmp6(5940).Button, { text: null, onPress: null, onLongPress: null, accessibilityActions: null, onAccessibilityAction: null, icon: null });
   }
-  PlusSmallIcon = application(9768).PlusSmallIcon;
+  PlusSmallIcon = application(9769).PlusSmallIcon;
   tmp6 = application;
 }
 function OpenAppButton(profileApplication) {
@@ -77,7 +77,7 @@ function OpenAppButton(profileApplication) {
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -183,7 +183,7 @@ function OpenAppButton(profileApplication) {
   obj.onPress = callback;
   return jsx(profileApplication(channel[17]).Button, { text: null, loading: null, onPress: null });
 }
-const getSection = fn(10168).getSection;
+const getSection = fn(10169).getSection;
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const AppLauncherRouteName = fn(1508).AppLauncherRouteName;
 const jsx = fn(21).jsx;

@@ -1,12 +1,12 @@
-// === Module 21086: SoundboardRecordSoundActionSheet ===
+// === Module 21099: SoundboardRecordSoundActionSheet ===
 
-// Module 21086 (SoundboardRecordSoundActionSheet)
+// Module 21099 (SoundboardRecordSoundActionSheet)
 import nativeDefault from "native" /* 575 */;
 import _mod1715 from "module_1715" /* 1715 */;
 import ToastUtils from "ToastUtils" /* 6116 */;
 import LegacyBaseButton from "LegacyBaseButton" /* 7190 */;
-import VoiceMessageUtils from "VoiceMessageUtils" /* 13906 */;
-import SoundboardRecordingSessionDefault from "SoundboardRecordingSession" /* 21094 */;
+import VoiceMessageUtils from "VoiceMessageUtils" /* 13913 */;
+import SoundboardRecordingSessionDefault from "SoundboardRecordingSession" /* 21107 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
@@ -16,7 +16,7 @@ require = fn;
 get_ActivityIndicator = fn(17);
 ({ AppState: closure_6, View: metroImportDefault } = get_ActivityIndicator);
 const NativePermissionTypes = fn(6748).NativePermissionTypes;
-const VoiceMessageConstants = fn(13659);
+const VoiceMessageConstants = fn(11493);
 ({ VOICE_RECORDING_MAX_DB: closure_10, WAVEFORM_WAVE_MAX_VALUE: closure_11 } = VoiceMessageConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_12, jsxs: map1 } = jsxProd);
@@ -117,7 +117,7 @@ export default function SoundboardRecordSoundActionSheet(guildId) {
               const obj2 = { value, done: true };
               return obj2;
             } else {
-              return { value: "JSON", done: null };
+              return { value: "Icon", done: null };
             }
           } else {
             try {
@@ -164,7 +164,7 @@ export default function SoundboardRecordSoundActionSheet(guildId) {
               } else {
                 c3 = 0;
                 c5 = 3;
-                return { value: "JSON", done: null };
+                return { value: "Icon", done: null };
               }
             } catch (tmp15) {
               closure_2 = tmp15;
@@ -184,8 +184,8 @@ export default function SoundboardRecordSoundActionSheet(guildId) {
           mediaEngine.removeListener(guildId(5624).MediaEngineEvent.VoiceActivity, c0);
           c0 = null;
         }
-        closure_0 = guildId(13906).generateBase64EncodedWaveform(arg0);
-        const obj2 = guildId(13906);
+        closure_0 = guildId(13913).generateBase64EncodedWaveform(arg0);
+        const obj2 = guildId(13913);
         return new Promise((waveform) => {
           const timeout = setTimeout(() => waveform({ uri: "", durationSecs: 0, waveform }), 5000);
           mediaEngine = mediaEngine.getMediaEngine();
@@ -213,7 +213,7 @@ export default function SoundboardRecordSoundActionSheet(guildId) {
               const obj2 = { value, done: true };
               return obj2;
             } else {
-              return { value: "JSON", done: null };
+              return { value: "Icon", done: null };
             }
           } else {
             try {
@@ -260,7 +260,7 @@ export default function SoundboardRecordSoundActionSheet(guildId) {
               } else {
                 c3 = 0;
                 c5 = 3;
-                return { value: "JSON", done: null };
+                return { value: "Icon", done: null };
               }
             } catch (tmp15) {
               closure_2 = tmp15;
@@ -280,8 +280,8 @@ export default function SoundboardRecordSoundActionSheet(guildId) {
           mediaEngine.removeListener(guildId(5624).MediaEngineEvent.VoiceActivity, c0);
           c0 = null;
         }
-        closure_0 = guildId(13906).generateBase64EncodedWaveform(arg0);
-        const obj2 = guildId(13906);
+        closure_0 = guildId(13913).generateBase64EncodedWaveform(arg0);
+        const obj2 = guildId(13913);
         return new Promise((waveform) => {
           const timeout = setTimeout(() => waveform({ uri: "", durationSecs: 0, waveform }), 5000);
           mediaEngine = mediaEngine.getMediaEngine();
@@ -400,7 +400,7 @@ export default function SoundboardRecordSoundActionSheet(guildId) {
   const stringResult = intl.string("idle" !== tmp5 ? t.hHBkuG : t["/VJ/Sp"]);
   let obj2 = guildId(1662);
   let first1 = tmp23;
-  ({ accessibilityActions, onAccessibilityAction } = analyticsSource(9439)(() => {
+  ({ accessibilityActions, onAccessibilityAction } = analyticsSource(9440)(() => {
     if ("idle" === first.status) {
       first.start();
     } else {
@@ -417,7 +417,7 @@ export default function SoundboardRecordSoundActionSheet(guildId) {
   obj3.header = release(guildId(7818).BottomSheetTitleHeader, obj4);
   let tmp26Result = null;
   if ("idle" !== tmp5) {
-    tmp26Result = tmp26(tmp2(14285), { wakeLockKey: "SoundboardRecordSoundActionSheet" });
+    tmp26Result = tmp26(tmp2(11558), { wakeLockKey: "SoundboardRecordSoundActionSheet" });
   }
   const items6 = [tmp26Result, ];
   let obj5 = { style: tmp.body, children: null };
@@ -425,7 +425,7 @@ export default function SoundboardRecordSoundActionSheet(guildId) {
   const obj7 = { style: tmp.pill, children: null };
   if ("idle" !== tmp5) {
     const obj8 = { isRecording: tmp23, initialAnimation: sharedValue, recording: null, leftAccessory: null };
-    const obj9 = { waveform: tmp6[0], durationMillis: tmp7[0], maxDurationMillis: 1000 * tmp9(21094).MAX_RECORDING_SECONDS };
+    const obj9 = { waveform: tmp6[0], durationMillis: tmp7[0], maxDurationMillis: 1000 * tmp9(21107).MAX_RECORDING_SECONDS };
     obj8.recording = obj9;
     const obj10 = { style: tmp.trashButton, children: null };
     const obj11 = { icon: tmp2(6143), variant: null, size: "sm", maxFontSizeMultiplier: 2, accessibilityLabel: null, onPress: null };
@@ -441,13 +441,13 @@ export default function SoundboardRecordSoundActionSheet(guildId) {
     };
     obj10.children = tmp26(tmp9(8274).IconButton, obj11);
     obj8.leftAccessory = tmp26(tmp28, obj10);
-    let tmp26Result2 = tmp26(tmp2(14287), obj8);
-    const tmp2Result = tmp2(14287);
+    let tmp26Result2 = tmp26(tmp2(11556), obj8);
+    const tmp2Result = tmp2(11556);
   } else {
     const obj12 = { style: tmp.idlePill, children: null };
     const obj13 = { variant: "body-md/medium", color: "text-muted", children: null };
     const intl3 = tmp9(1114).intl;
-    const obj14 = { maxSeconds: tmp9(21094).MAX_RECORDING_SECONDS };
+    const obj14 = { maxSeconds: tmp9(21107).MAX_RECORDING_SECONDS };
     obj13.children = intl3.formatToPlainString(tmp9(1114).t.TYmU48, obj14);
     obj12.children = tmp26(tmp9(5926).Text, obj13);
     tmp26Result2 = tmp26(tmp28, obj12);
@@ -456,7 +456,7 @@ export default function SoundboardRecordSoundActionSheet(guildId) {
   const items7 = [release(sharedValue1, obj7), ];
   const obj15 = { gesture: memo, children: null };
   const obj16 = { style: tmp.recordButton, children: null };
-  const obj17 = { icon: analyticsSource(13345), variant: null, size: "lg", accessibilityLabel: null, accessibilityActions: null, onAccessibilityAction: null, onPress: null };
+  const obj17 = { icon: analyticsSource(11523), variant: null, size: "lg", accessibilityLabel: null, accessibilityActions: null, onAccessibilityAction: null, onPress: null };
   let str2 = "primary";
   if (first1) {
     str2 = "secondary";

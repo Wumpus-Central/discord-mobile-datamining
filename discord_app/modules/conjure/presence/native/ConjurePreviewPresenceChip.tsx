@@ -1,26 +1,24 @@
-// === Module 19664: ConjurePreviewPresenceChip ===
+// === Module 19103: ConjurePreviewPresenceChip ===
 
-// Module 19664 (ConjurePreviewPresenceChip)
+// Module 19103 (ConjurePreviewPresenceChip)
 import nativeDefault from "native" /* 575 */;
 import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5978 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;
 const View = fn(17).View;
+const StatusTypes = fn(1071).StatusTypes;
 const jsxProd = fn(21);
-({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
+({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
 const createStyles = fn(5398);
-const obj2 = { row: { alignItems: "center", paddingHorizontal: nativeDefault.space.PX_16, paddingVertical: nativeDefault.space.PX_4 }, rowInSheet: { alignItems: "flex-start" }, chip: null, chipInline: null, avatarWrap: null, dot: null, label: null };
+let obj2 = { row: { alignItems: "center", paddingHorizontal: nativeDefault.space.PX_16, paddingVertical: nativeDefault.space.PX_4 }, rowInSheet: { alignItems: "flex-start" }, chip: null, chipInline: null, label: null };
 let obj3 = { alignItems: "center", paddingHorizontal: nativeDefault.space.PX_16, paddingVertical: nativeDefault.space.PX_4 };
 obj2.chip = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_6, maxWidth: "100%", minHeight: nativeDefault.space.PX_32, paddingStart: nativeDefault.space.PX_6, paddingEnd: nativeDefault.space.PX_12, paddingVertical: nativeDefault.space.PX_4, borderRadius: nativeDefault.radii.round, backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGHEST, borderWidth: 1, borderColor: nativeDefault.colors.BORDER_SUBTLE };
 let obj4 = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_6, maxWidth: "100%", minHeight: nativeDefault.space.PX_32, paddingStart: nativeDefault.space.PX_6, paddingEnd: nativeDefault.space.PX_12, paddingVertical: nativeDefault.space.PX_4, borderRadius: nativeDefault.radii.round, backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGHEST, borderWidth: 1, borderColor: nativeDefault.colors.BORDER_SUBTLE };
 obj2.chipInline = { flexShrink: 1, maxWidth: "50%", minHeight: nativeDefault.space.PX_40 };
-obj2.avatarWrap = { position: "relative" };
-let size = { position: "absolute", right: nativeDefault.space.PX_0, bottom: nativeDefault.space.PX_0, width: nativeDefault.space.PX_8, height: nativeDefault.space.PX_8, borderRadius: nativeDefault.radii.round, borderWidth: 2, borderColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGHEST, backgroundColor: nativeDefault.colors.BACKGROUND_FEEDBACK_POSITIVE };
-obj2.dot = size;
 obj2.label = { flexShrink: 1 };
-let closure_7 = createStyles.createStyles(obj2);
-size = fn(2);
+let closure_8 = createStyles.createStyles(obj2);
+const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/presence/native/ConjurePreviewPresenceChip.tsx");
 
 export default function ConjurePreviewPresenceChip(project) {
@@ -38,8 +36,8 @@ export default function ConjurePreviewPresenceChip(project) {
   const onBeforeOpen = project.onBeforeOpen;
   currentUser = undefined;
   localActivity = undefined;
-  let obj = closure_7();
-  const conjurePreviewPresences = project(previewFrameId[5]).useConjurePreviewPresences(project.id, previewApplicationId);
+  let obj = closure_8();
+  const conjurePreviewPresences = project(previewFrameId[6]).useConjurePreviewPresences(project.id, previewApplicationId);
   ({ currentUser, localActivity, collaborators } = conjurePreviewPresences);
   closure_4 = tmp4;
   if (!(null != localActivity && null != currentUser)) {
@@ -61,11 +59,18 @@ export default function ConjurePreviewPresenceChip(project) {
     }
     localActivity = activity;
   }
+  const obj2 = project(previewFrameId[6]);
+  let id;
+  if (currentUser != null) {
+    id = currentUser.id;
+  }
+  const conjurePreviewTargetStatus = project(previewFrameId[6]).useConjurePreviewTargetStatus(id, tmp4, project.guild_id);
+  ({ status, streaming, isMobileOnline, isVROnline } = conjurePreviewTargetStatus);
   items = [null != localActivity && null != currentUser, onBeforeOpen, previewApplicationId, previewFrameId, project.id, localActivity, currentUser];
   if (null != currentUser) {
     if (null != localActivity) {
-      const text = previewApplicationId(tmp2[8])(localActivity).text;
-      tmp(tmp2[5]);
+      const text = previewApplicationId(tmp2[9])(localActivity).text;
+      tmp(tmp2[6]);
       if (tmp4) {
         let str2 = "";
         if (null != text) {
@@ -76,49 +81,55 @@ export default function ConjurePreviewPresenceChip(project) {
           }
         }
         const _HermesInternal2 = HermesInternal;
-        let combined = "" + str2 + tmp24;
+        let combined = "" + str2 + tmp29;
       } else {
-        const intl = tmp(tmp2[9]).intl;
-        const obj3 = { name: tmp(tmp2[11]).getName(currentUser) };
-        combined = intl.formatToPlainString(tmp22(tmp2[10])["N+hGq1"], obj3);
-        const tmpResult2 = tmp(tmp2[11]);
+        const intl = tmp(tmp2[10]).intl;
+        const obj3 = { name: tmp(tmp2[12]).getName(currentUser) };
+        combined = intl.formatToPlainString(tmp27(tmp2[11])["N+hGq1"], obj3);
+        const tmpResult5 = tmp(tmp2[12]);
       }
-      const intl2 = tmp(tmp2[9]).intl;
-      const obj4 = { summary: combined };
+      let STREAMING = status;
+      if (streaming) {
+        STREAMING = currentUser.STREAMING;
+      }
+      const obj4 = { isMobile: isMobileOnline, isVR: isVROnline };
+      const humanizeStatusResult = tmp(tmp2[12]).humanizeStatus(STREAMING, obj4);
+      const intl2 = tmp(tmp2[10]).intl;
+      const obj5 = { summary: combined };
+      const formatToPlainStringResult = intl2.formatToPlainString(previewApplicationId(tmp2[11]).kVsMwh, obj5);
+      let combined1 = formatToPlainStringResult;
+      if (null != humanizeStatusResult) {
+        const _HermesInternal3 = HermesInternal;
+        combined1 = "" + formatToPlainStringResult + ", " + humanizeStatusResult;
+      }
       const items1 = [obj.chip, ];
       let chipInline = flag;
-      const formatToPlainStringResult = intl2.formatToPlainString(previewApplicationId(tmp2[10]).kVsMwh, obj4);
+      const tmpResult6 = tmp(tmp2[12]);
       if (flag) {
         chipInline = obj.chipInline;
       }
-      const obj5 = { style: null, onPress: null, accessibilityRole: "button", accessibilityLabel: null, children: null };
+      const obj6 = { style: null, onPress: null, accessibilityRole: "button", accessibilityLabel: null, children: null };
       items1[1] = chipInline;
-      obj5.style = items1;
-      obj5.onPress = tmp9;
-      obj5.accessibilityLabel = formatToPlainStringResult;
-      const obj6 = { style: obj.avatarWrap, children: null };
-      const obj7 = { size: tmp(tmp2[13]).AvatarSizes.XXSMALL, user: currentUser, guildId: project.guild_id, animate: false };
-      const items2 = [currentUser(tmp(tmp2[13]).Avatar, obj7), ];
-      const obj8 = { style: obj.dot };
-      items2[1] = currentUser(closure_4, obj8);
+      obj6.style = items1;
+      obj6.onPress = tmp11;
+      obj6.accessibilityLabel = combined1;
+      const obj7 = { size: tmp(tmp2[14]).AvatarSizes.XXSMALL, user: currentUser, guildId: project.guild_id, status, streaming, isMobileOnline, isVROnline, autoStatusCutout: true, animate: false };
+      const items2 = [localActivity(tmp(tmp2[14]).Avatar, obj7), ];
+      const obj8 = { variant: "body-xs/semibold", color: "text-default", lineClamp: 1, maxFontSizeMultiplier: 2, style: obj.label, children: combined };
+      items2[1] = localActivity(tmp(tmp2[15]).Text, obj8);
       obj6.children = items2;
-      const items3 = [localActivity(closure_4, obj6), ];
-      const obj9 = { variant: "body-xs/semibold", color: "text-default", lineClamp: 1, maxFontSizeMultiplier: 2, style: obj.label, children: combined };
-      items3[1] = currentUser(tmp(tmp2[14]).Text, obj9);
-      obj5.children = items3;
-      const tmp14Result = localActivity(previewApplicationId(tmp2[12]), obj5);
+      const tmp20Result = closure_7(previewApplicationId(tmp2[13]), obj6);
       if (flag) {
-        return tmp14Result;
+        return tmp20Result;
       } else {
         obj = { style: null, children: null };
         obj.style = flag2 ? obj.rowInSheet : obj.row;
-        obj.children = tmp14Result;
-        tmp17(tmp16, obj);
-        const tmp20 = flag2 ? obj.rowInSheet : obj.row;
+        obj.children = tmp20Result;
+        tmp22(closure_4, obj);
+        const tmp25 = flag2 ? obj.rowInSheet : obj.row;
       }
-      tmp16 = closure_4;
-      tmp17 = currentUser;
-      const tmp22Result = previewApplicationId(tmp2[12]);
+      tmp22 = localActivity;
+      const tmp27Result = previewApplicationId(tmp2[13]);
     }
   }
   return null;

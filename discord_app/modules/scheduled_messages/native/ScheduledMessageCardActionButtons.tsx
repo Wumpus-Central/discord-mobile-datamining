@@ -1,12 +1,12 @@
-// === Module 10249: ScheduledMessageCardActionButtons ===
+// === Module 10250: ScheduledMessageCardActionButtons ===
 
-// Module 10249 (ScheduledMessageCardActionButtons)
+// Module 10250 (ScheduledMessageCardActionButtons)
 import _mod17 from "module_17" /* 17 */;
 import jsxProd from "jsxProd" /* 21 */;
 import util from "util" /* 1114 */;
 import _modDef8089 from "module_8089" /* 8089 */;
 import IconButton from "IconButton" /* 8274 */;
-import ScheduledMessagesUtils from "ScheduledMessagesUtils" /* 10242 */;
+import ScheduledMessagesUtils from "ScheduledMessagesUtils" /* 10243 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -19,7 +19,7 @@ export default function ScheduledMessageCardActionButtons(isPendingRemoval) {
   isPendingRemoval = isPendingRemoval.isPendingRemoval;
   let obj = {};
   let merged = Object.assign(Object.assign(isPendingRemoval, Object.assign({ menuItems: 0, isPendingRemoval: 0 })));
-  obj.children = jsx(isPendingRemoval(10251).ContextMenu, {
+  obj.children = jsx(isPendingRemoval(10252).ContextMenu, {
     items: isPendingRemoval.menuItems,
     keyboardShouldPersistTaps: "handled",
     triggerOnTap: true,

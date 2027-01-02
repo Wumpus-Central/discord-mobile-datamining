@@ -1,6 +1,6 @@
-// === Module 13584: CheckpointEmphasis ===
+// === Module 13593: CheckpointEmphasis ===
 
-// Module 13584 (CheckpointEmphasis)
+// Module 13593 (CheckpointEmphasis)
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import useFontScale from "useFontScale" /* 5947 */;

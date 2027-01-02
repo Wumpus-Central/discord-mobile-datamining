@@ -1,6 +1,6 @@
-// === Module 12369: QuestDisclosureModalInner ===
+// === Module 12380: QuestDisclosureModalInner ===
 
-// Module 12369 (QuestDisclosureModalInner)
+// Module 12380 (QuestDisclosureModalInner)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import Text_Text from "Text/Text" /* 5926 */;
@@ -38,14 +38,14 @@ export default function QuestDisclosureModalInner(isTargetedDisclosure) {
   const setting = DropsOptedOut.useSetting();
   let obj = { icon: null, text: null };
   if (setting) {
-    obj.icon = closure_6(tmp2(10999).ServerIcon, { size: "xs" });
+    obj.icon = closure_6(tmp2(11000).ServerIcon, { size: "xs" });
     const intl4 = tmp2(1114).intl;
     obj.text = intl4.string(tmp2(1114).t["2bL0wT"]);
     items = [obj];
     let tmp6 = closure_6;
     items1 = items;
   } else {
-    obj.icon = closure_6(tmp2(9422).GlobeEarthIcon, { size: "xs" });
+    obj.icon = closure_6(tmp2(9423).GlobeEarthIcon, { size: "xs" });
     const intl = tmp2(1114).intl;
     obj.text = intl.string(tmp2(1114).t.xQSdPv);
     items1 = [obj, , ];

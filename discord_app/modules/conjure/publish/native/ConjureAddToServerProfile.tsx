@@ -1,6 +1,6 @@
-// === Module 19714: ConjureAddToServerProfile ===
+// === Module 19726: ConjureAddToServerProfile ===
 
-// Module 19714 (ConjureAddToServerProfile)
+// Module 19726 (ConjureAddToServerProfile)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import Text_Text from "Text/Text" /* 5926 */;
@@ -190,7 +190,7 @@ export default function ConjureAddToServerProfile(onConjure) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {

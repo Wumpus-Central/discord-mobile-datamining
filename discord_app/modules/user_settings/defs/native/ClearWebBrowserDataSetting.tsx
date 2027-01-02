@@ -1,6 +1,6 @@
-// === Module 18229: ClearWebBrowserDataSetting ===
+// === Module 18234: ClearWebBrowserDataSetting ===
 
-// Module 18229 (ClearWebBrowserDataSetting)
+// Module 18234 (ClearWebBrowserDataSetting)
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import util from "util" /* 1114 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
@@ -8,7 +8,7 @@ import BrowserManager from "BrowserManager" /* 6146 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
-const SettingBuilders = fn(12539);
+const SettingBuilders = fn(12550);
 const pressable = SettingBuilders.createPressable({
   useTitle() {
     const intl = util.intl;
@@ -35,7 +35,7 @@ const pressable = SettingBuilders.createPressable({
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -67,7 +67,7 @@ const pressable = SettingBuilders.createPressable({
             obj7.text = intl.string(tmp4(1114).t["zaEQz+"]);
             v1(6117).open("web-browser-data-cleared", obj7);
             dependencyMap = 3;
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         } catch (tmp7) {
           dependencyMap = tmp;

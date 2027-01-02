@@ -1,6 +1,6 @@
-// === Module 11048: conjurePinnedAppUnread ===
+// === Module 11049: conjurePinnedAppUnread ===
 
-// Module 11048 (conjurePinnedAppUnread)
+// Module 11049 (conjurePinnedAppUnread)
 import conjureAppInServer from "conjureAppInServer" /* 8041 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
 import ChannelStore from "ChannelStore" /* 5250 */;

@@ -1,6 +1,6 @@
-// === Module 18439: ClipboardCopyInput ===
+// === Module 18444: ClipboardCopyInput ===
 
-// Module 18439 (ClipboardCopyInput)
+// Module 18444 (ClipboardCopyInput)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import AppStateStore from "AppStateStore" /* 2127 */;
@@ -44,7 +44,7 @@ export default function ClipboardCopyInput(arg0) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -113,7 +113,7 @@ export default function ClipboardCopyInput(arg0) {
               }
             }
             v3 = 3;
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         } catch (tmp31) {
           v3 = tmp;

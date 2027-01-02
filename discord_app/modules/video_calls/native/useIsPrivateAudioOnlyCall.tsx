@@ -1,6 +1,6 @@
-// === Module 10124: useIsPrivateAudioOnlyCall ===
+// === Module 10125: useIsPrivateAudioOnlyCall ===
 
-// Module 10124 (useIsPrivateAudioOnlyCall)
+// Module 10125 (useIsPrivateAudioOnlyCall)
 import _slicedToArray from "module_32" /* 32 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5249 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5578 */;

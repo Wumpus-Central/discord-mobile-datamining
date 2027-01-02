@@ -1,6 +1,6 @@
-// === Module 9794: useGameProfilePlatforms ===
+// === Module 9795: useGameProfilePlatforms ===
 
-// Module 9794 (useGameProfilePlatforms)
+// Module 9795 (useGameProfilePlatforms)
 import util from "util" /* 1114 */;
 import PlatformType from "PlatformType" /* 9005 */;
 import noop from "module_19" /* 19 */;

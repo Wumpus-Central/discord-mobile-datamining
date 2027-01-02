@@ -1,15 +1,15 @@
-// === Module 17705: BountiesScrollVideoItem ===
+// === Module 17710: BountiesScrollVideoItem ===
 
-// Module 17705 (BountiesScrollVideoItem)
+// Module 17710 (BountiesScrollVideoItem)
 import QuestContent from "QuestContent" /* 6277 */;
 import AdCreativeType from "AdCreativeType" /* 6279 */;
-import QuestContentImpressionTracker from "QuestContentImpressionTracker" /* 15191 */;
-import AdsVideoTypes from "AdsVideoTypes" /* 17706 */;
+import QuestContentImpressionTracker from "QuestContentImpressionTracker" /* 15195 */;
+import AdsVideoTypes from "AdsVideoTypes" /* 17711 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import VirtualCurrencyStore from "VirtualCurrencyStore" /* 9755 */;
-import BountyStore from "BountyStore" /* 9934 */;
+import VirtualCurrencyStore from "VirtualCurrencyStore" /* 9756 */;
+import BountyStore from "BountyStore" /* 9935 */;
 
 require = fn;
 function BountiesScrollVideoItemInner(bounty) {
@@ -124,7 +124,7 @@ function BountiesScrollVideoItemInner(bounty) {
         const obj4 = { value, done: true };
         return obj4;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -179,7 +179,7 @@ function BountiesScrollVideoItemInner(bounty) {
             });
           }
           c5 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } catch (tmp27) {
         if (tmp4 === c3) {
@@ -310,7 +310,7 @@ export function BountiesScrollVideoItem(bounty) {
   if (flag4 === undefined) {
     flag4 = false;
   }
-  return flag3(bounty(15191).BillableAdPlacementImpressionTrackerNative, {
+  return flag3(bounty(15195).BillableAdPlacementImpressionTrackerNative, {
     adContentId: bounty.id,
     adCreativeType: bounty(6279).AdCreativeType.BOUNTY,
     questContent: bounty(6277).QuestContent.VIDEO_MODAL_MOBILE,

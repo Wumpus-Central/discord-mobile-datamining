@@ -17,8 +17,8 @@ import autocompleter_sortByMatchScoreDefault from "autocompleter/sortByMatchScor
 import GuildUtilsDefault from "GuildUtils" /* 6800 */;
 import isSoundValidDefault from "isSoundValid" /* 6910 */;
 import OnboardingHomeUtils from "OnboardingHomeUtils" /* 7938 */;
-import useGuildOnboardingAvailable from "useGuildOnboardingAvailable" /* 12669 */;
-import compareChannelsByScoreAndPositionDefault from "compareChannelsByScoreAndPosition" /* 15755 */;
+import useGuildOnboardingAvailable from "useGuildOnboardingAvailable" /* 12680 */;
+import compareChannelsByScoreAndPositionDefault from "compareChannelsByScoreAndPosition" /* 15759 */;
 import _slicedToArray from "module_32" /* 32 */;
 import EmojiStore from "EmojiStore" /* 6284 */;
 import SoundboardStore from "SoundboardStore" /* 5594 */;
@@ -1952,7 +1952,7 @@ export default {
       query: channelTypes.query,
       guildId: channel.getGuildId(),
       limit: "DARK",
-      fuzzy: "JSON",
+      fuzzy: "Icon",
       filter(type) {
         let hasItem = null == channelTypes;
         if (!hasItem) {
@@ -1961,7 +1961,7 @@ export default {
         return hasItem;
       },
       type,
-      allowEmptyQueries: "Lithuanian"
+      allowEmptyQueries: null
     };
     obj.channels = this.queryChannels(obj2).map((record) => record.record);
     return obj;
@@ -2126,7 +2126,7 @@ export default {
                   closure_2_5.push(obj);
                 }
               }
-              obj2 = flag(11857);
+              obj2 = flag(11868);
             }
           });
         });

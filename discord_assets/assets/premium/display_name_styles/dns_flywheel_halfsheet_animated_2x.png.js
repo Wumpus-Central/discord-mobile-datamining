@@ -1,6 +1,6 @@
-// === Module 20381: ? ===
+// === Module 20394: ? ===
 
-// Module 20381
+// Module 20394
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/premium/display_name_styles/dns_flywheel_halfsheet_animated_2x.png.js");

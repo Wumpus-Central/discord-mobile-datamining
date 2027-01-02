@@ -1,6 +1,6 @@
-// === Module 14195: GuildPowerupsWarning ===
+// === Module 14202: GuildPowerupsWarning ===
 
-// Module 14195 (GuildPowerupsWarning)
+// Module 14202 (GuildPowerupsWarning)
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import noop from "module_19" /* 19 */;

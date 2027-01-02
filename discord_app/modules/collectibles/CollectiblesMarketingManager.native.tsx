@@ -1,10 +1,10 @@
-// === Module 17130: CollectiblesMarketingManager ===
+// === Module 17135: CollectiblesMarketingManager ===
 
-// Module 17130 (CollectiblesMarketingManager)
+// Module 17135 (CollectiblesMarketingManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8522 */;
 import CollectiblesMarketingReleaseType2 from "CollectiblesMarketingReleaseType" /* 8577 */;
-import CollectiblesMarketingCacheExperiment from "CollectiblesMarketingCacheExperiment" /* 17131 */;
+import CollectiblesMarketingCacheExperiment from "CollectiblesMarketingCacheExperiment" /* 17136 */;
 import DevSettingsStore from "DevSettingsStore" /* 5929 */;
 import LifecycleManager from "LifecycleManager" /* 2130 */;
 

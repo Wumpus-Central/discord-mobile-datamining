@@ -1,6 +1,6 @@
-// === Module 19740: useConjureCopyBarState ===
+// === Module 19752: useConjureCopyBarState ===
 
-// Module 19740 (useConjureCopyBarState)
+// Module 19752 (useConjureCopyBarState)
 import util from "util" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import conjureManagedCopyConnection from "conjureManagedCopyConnection" /* 11178 */;

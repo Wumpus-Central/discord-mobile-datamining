@@ -1,6 +1,6 @@
-// === Module 10192: getUploaderFileSizeMetrics ===
+// === Module 10193: getUploaderFileSizeMetrics ===
 
-// Module 10192 (getUploaderFileSizeMetrics)
+// Module 10193 (getUploaderFileSizeMetrics)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/media_uploads/getUploaderFileSizeMetrics.tsx");

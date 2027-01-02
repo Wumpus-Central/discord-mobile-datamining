@@ -1,6 +1,6 @@
-// === Module 10093: useMediaModalFooterAction ===
+// === Module 10094: useMediaModalFooterAction ===
 
-// Module 10093 (useMediaModalFooterAction)
+// Module 10094 (useMediaModalFooterAction)
 import ReactBatchUpdates from "ReactBatchUpdates" /* 1266 */;
 import module_560 from "module_560" /* 560 */;
 import size from "module_2" /* 2 */;
@@ -19,5 +19,5 @@ export function setMediaModalFooterAction(footerAction) {
   });
 }
 export function clearMediaModalFooterAction() {
-  ReactBatchUpdates.batchUpdates(() => state.setState({ footerAction: "diversity" }));
+  ReactBatchUpdates.batchUpdates(() => state.setState({ footerAction: "DARK" }));
 }

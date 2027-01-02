@@ -1,6 +1,6 @@
-// === Module 14957: createEmbeddedAppFrameScript ===
+// === Module 14961: createEmbeddedAppFrameScript ===
 
-// Module 14957 (createEmbeddedAppFrameScript)
+// Module 14961 (createEmbeddedAppFrameScript)
 import EmbeddedAppConstants from "EmbeddedAppConstants" /* 8071 */;
 import size from "module_2" /* 2 */;
 

@@ -1,6 +1,6 @@
-// === Module 21155: GuildSettingsRolesStore ===
+// === Module 21168: GuildSettingsRolesStore ===
 
-// Module 21155 (GuildSettingsRolesStore)
+// Module 21168 (GuildSettingsRolesStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
@@ -11,13 +11,13 @@ import GuildRoleRecord from "GuildRoleRecord" /* 5306 */;
 import EnhancedRoleColorUtils from "EnhancedRoleColorUtils" /* 5308 */;
 import PermissionUtilsAll from "PermissionUtils" /* 5335 */;
 import useHasEnhancedRoleColors from "useHasEnhancedRoleColors" /* 6900 */;
-import DragAndDropUtilsDefault from "DragAndDropUtils" /* 14035 */;
-import GuildSettingsConstants from "GuildSettingsConstants" /* 21150 */;
-import GuildRoleConnectionsConfigurationStore from "GuildRoleConnectionsConfigurationStore" /* 21156 */;
+import DragAndDropUtilsDefault from "DragAndDropUtils" /* 14042 */;
+import GuildSettingsConstants from "GuildSettingsConstants" /* 21163 */;
+import GuildRoleConnectionsConfigurationStore from "GuildRoleConnectionsConfigurationStore" /* 21169 */;
 import GuildRoleStore from "GuildRoleStore" /* 5305 */;
-import GuildSettingsStore from "GuildSettingsStore" /* 9449 */;
+import GuildSettingsStore from "GuildSettingsStore" /* 9450 */;
 import Constants from "Constants" /* 1071 */;
-import EnhancedRoleColorConstants from "EnhancedRoleColorConstants" /* 21157 */;
+import EnhancedRoleColorConstants from "EnhancedRoleColorConstants" /* 21170 */;
 import apply from "apply" /* 12 */;
 import size from "module_2" /* 2 */;
 

@@ -1,10 +1,10 @@
-// === Module 13622: TraitOptionDetails ===
+// === Module 13631: TraitOptionDetails ===
 
-// Module 13622 (TraitOptionDetails)
+// Module 13631 (TraitOptionDetails)
 import nativeDefault from "native" /* 575 */;
 import _modDef3715 from "module_3715" /* 3715 */;
 import Text_Text from "Text/Text" /* 5926 */;
-import RarityBadgeDefault from "RarityBadge" /* 13623 */;
+import RarityBadgeDefault from "RarityBadge" /* 13632 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -24,7 +24,7 @@ function OptionDescription(option) {
               const obj = { analyticsLocations: null };
               items = [closure_1_1(7862).CHECKPOINT, closure_1_1(7862).CHECKPOINT_TRAIT];
               obj.analyticsLocations = items;
-              return closure_1_1(10452)(obj);
+              return closure_1_1(10453)(obj);
             },
             accessibilityRole: "link",
             children

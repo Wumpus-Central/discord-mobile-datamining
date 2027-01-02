@@ -1,6 +1,6 @@
-// === Module 15252: GuildProfileCTA ===
+// === Module 15256: GuildProfileCTA ===
 
-// Module 15252 (GuildProfileCTA)
+// Module 15256 (GuildProfileCTA)
 import MemberVerificationTypes from "MemberVerificationTypes" /* 5771 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
 import JoinGuildRefusedError from "JoinGuildRefusedError" /* 6805 */;
@@ -10,7 +10,7 @@ import MemberVerificationModalActionCreators from "MemberVerificationModalAction
 import InstantInviteActionCreatorsDefault from "InstantInviteActionCreators" /* 8163 */;
 import GuildDiscoveryUtils from "GuildDiscoveryUtils" /* 9204 */;
 import transitionToGuild from "transitionToGuild" /* 9205 */;
-import handleNSFWGuildInvite from "handleNSFWGuildInvite" /* 12735 */;
+import handleNSFWGuildInvite from "handleNSFWGuildInvite" /* 12746 */;
 import noop from "module_19" /* 19 */;
 import InviteStore from "InviteStore" /* 6025 */;
 

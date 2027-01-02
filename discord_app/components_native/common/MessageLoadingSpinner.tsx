@@ -1,6 +1,6 @@
-// === Module 14872: MessageLoadingSpinner ===
+// === Module 14876: MessageLoadingSpinner ===
 
-// Module 14872 (MessageLoadingSpinner)
+// Module 14876 (MessageLoadingSpinner)
 import nativeDefault from "native" /* 575 */;
 import ActivityIndicator_ActivityIndicator from "ActivityIndicator/ActivityIndicator" /* 6868 */;
 import noop from "module_19" /* 19 */;

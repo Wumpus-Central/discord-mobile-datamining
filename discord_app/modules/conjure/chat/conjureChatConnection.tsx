@@ -369,26 +369,6 @@ let obj2 = {
       DispatcherDefault.dispatch(obj2);
     }
   },
-  intake(intake, projectId) {
-    let tmp = null != intake.intake;
-    if (tmp) {
-      const questions = intake.intake.questions;
-      let num;
-      if (questions != null) {
-        num = questions.length;
-      }
-      if (num == null) {
-        num = 0;
-      }
-      tmp = num > 0;
-    }
-    if (tmp) {
-      const obj2 = { type: "CONJURE_CHAT_TURN_PATCH", projectId: projectId.projectId, turnId: intake.turn_id, patch: null };
-      obj3 = { intake: intake.intake };
-      obj2.patch = obj3;
-      DispatcherDefault.dispatch(obj2);
-    }
-  },
   usage(turn, projectId) {
     let tmp = null != turn.turn;
     if (tmp) {

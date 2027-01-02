@@ -1,6 +1,6 @@
-// === Module 13989: StaticChannelIndicator ===
+// === Module 13996: StaticChannelIndicator ===
 
-// Module 13989 (StaticChannelIndicator)
+// Module 13996 (StaticChannelIndicator)
 import jsxProd from "jsxProd" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import useToken from "useToken" /* 5917 */;

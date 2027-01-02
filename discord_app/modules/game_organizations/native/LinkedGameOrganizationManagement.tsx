@@ -1,8 +1,8 @@
-// === Module 21231: LinkedGameOrganizationManagement ===
+// === Module 21244: LinkedGameOrganizationManagement ===
 
-// Module 21231 (LinkedGameOrganizationManagement)
+// Module 21244 (LinkedGameOrganizationManagement)
 import nativeDefault from "native" /* 575 */;
-import RolePillDefault from "RolePill" /* 10995 */;
+import RolePillDefault from "RolePill" /* 10996 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -24,7 +24,7 @@ export default function LinkedGameOrganizationManagement(arg0) {
   const tmp = closure_7();
   _require = require("useNavigation").useNavigation();
   const id = guild.id;
-  const tmp5 = id(21232)(guild, gameOrganization);
+  const tmp5 = id(21245)(guild, gameOrganization);
   ({ roles, channelLinks } = tmp5);
   let tmp9Result6 = channelLinks.length > 0;
   let tmp9Result5 = roles.length > 0;
@@ -35,10 +35,10 @@ export default function LinkedGameOrganizationManagement(arg0) {
   const obj = require("useNavigation");
   if (canUnlink) {
     const obj4 = { guildId: id, gameOrganization };
-    tmp9Result = closure_5(tmp4(21234), obj4);
+    tmp9Result = closure_5(tmp4(21247), obj4);
   }
   obj3.trailing = tmp9Result;
-  items = [closure_5(id(21225), obj3), , , ];
+  items = [closure_5(id(21238), obj3), , , ];
   let tmp9Result4 = tmp9Result5;
   if (tmp9Result5) {
     const obj5 = { title: null, description: null, onPress: null, children: null };
@@ -52,11 +52,11 @@ export default function LinkedGameOrganizationManagement(arg0) {
     }
     obj5.onPress = fn;
     const obj6 = { children: null };
-    const tmp4Result = tmp4(21226);
+    const tmp4Result = tmp4(21239);
     obj6.children = roles.map((role) => hasOwnProperty(RolePillDefault, { role, guildId: id }, role.id));
-    obj5.children = closure_5(tmp4(21227), obj6);
+    obj5.children = closure_5(tmp4(21240), obj6);
     tmp9Result4 = closure_5(tmp4Result, obj5);
-    const tmp4Result3 = tmp4(21227);
+    const tmp4Result3 = tmp4(21240);
   }
   items[1] = tmp9Result4;
   if (tmp9Result5) {
@@ -79,9 +79,9 @@ export default function LinkedGameOrganizationManagement(arg0) {
     }
     obj8.onPress = fn2;
     const obj9 = { links: channelLinks };
-    obj8.children = closure_5(tmp4(21228), obj9);
-    tmp9Result6 = closure_5(tmp4(21226), obj8);
-    const tmp4Result4 = tmp4(21226);
+    obj8.children = closure_5(tmp4(21241), obj9);
+    tmp9Result6 = closure_5(tmp4(21239), obj8);
+    const tmp4Result4 = tmp4(21239);
   }
   items[3] = tmp9Result6;
   obj2.children = items;

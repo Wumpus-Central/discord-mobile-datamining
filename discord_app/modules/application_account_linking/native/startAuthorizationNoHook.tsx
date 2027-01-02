@@ -1,6 +1,6 @@
-// === Module 12955: startAuthorizationNoHook ===
+// === Module 12966: startAuthorizationNoHook ===
 
-// Module 12955 (startAuthorizationNoHook)
+// Module 12966 (startAuthorizationNoHook)
 import LinkingDefault from "Linking" /* 6114 */;
 import useAuthorizationApp from "useAuthorizationApp" /* 7840 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
@@ -17,7 +17,7 @@ let closure_5 = async function _startAuthorizationNoHook(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "Icon", done: null };
     }
   } else {
     try {

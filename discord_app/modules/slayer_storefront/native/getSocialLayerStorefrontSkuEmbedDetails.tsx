@@ -1,10 +1,10 @@
-// === Module 15533: getSocialLayerStorefrontSkuEmbedDetails ===
+// === Module 15537: getSocialLayerStorefrontSkuEmbedDetails ===
 
-// Module 15533 (getSocialLayerStorefrontSkuEmbedDetails)
+// Module 15537 (getSocialLayerStorefrontSkuEmbedDetails)
 import _mod17 from "module_17" /* 17 */;
 import util from "util" /* 1114 */;
 import SlayerStorefrontUtils from "SlayerStorefrontUtils" /* 7922 */;
-import _modDef10769 from "module_10769" /* 10769 */;
+import _modDef10770 from "module_10770" /* 10770 */;
 import size from "module_2" /* 2 */;
 
 const Image = _mod17.Image;
@@ -45,7 +45,7 @@ export function getSocialLayerStorefrontSkuEmbedDetails(value, application) {
   obj.badgeText = formatted;
   let uri;
   if (value.exclusive) {
-    uri = Image.resolveAssetSource(_modDef10769).uri;
+    uri = Image.resolveAssetSource(_modDef10770).uri;
   }
   obj.badgeIconUrl = uri;
   return obj;

@@ -1,13 +1,13 @@
-// === Module 19709: useConjurePublishReview ===
+// === Module 19721: useConjurePublishReview ===
 
-// Module 19709 (useConjurePublishReview)
+// Module 19721 (useConjurePublishReview)
 import conjureBotPermissions from "conjureBotPermissions" /* 7993 */;
 import conjureAppInServer from "conjureAppInServer" /* 8041 */;
-import ChannelPermissionsUtils from "ChannelPermissionsUtils" /* 9402 */;
+import ChannelPermissionsUtils from "ChannelPermissionsUtils" /* 9403 */;
 import useConjureAppIdentityDraftDefault from "useConjureAppIdentityDraft" /* 11081 */;
-import conjurePublishReview from "conjurePublishReview" /* 13071 */;
-import useConjurePreviewDevicePermissionsDefault from "useConjurePreviewDevicePermissions" /* 19710 */;
-import useConjurePublishRemixDefault from "useConjurePublishRemix" /* 19711 */;
+import conjurePublishReview from "conjurePublishReview" /* 13082 */;
+import useConjurePreviewDevicePermissionsDefault from "useConjurePreviewDevicePermissions" /* 19722 */;
+import useConjurePublishRemixDefault from "useConjurePublishRemix" /* 19723 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -21,7 +21,7 @@ import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 8006 */;
 
 const require = globalThis.__r;
 
-const useConjureViewPlacementDefault = tmp(19704);
+const useConjureViewPlacementDefault = tmp(19716);
 require = fn;
 let isProjectOwner = fn(5552).isProjectOwner;
 const Constants = fn(1071);
@@ -68,7 +68,7 @@ export default function useConjurePublishReview(id, arg1) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -94,7 +94,7 @@ export default function useConjurePublishReview(id, arg1) {
             closure_129_3 = undefined;
             c5 = 1;
             c6 = 1;
-            return { value: "formatToPlainString", done: true };
+            return { value: "Set", done: true };
           }
         } else {
           if (1 === tmp9) {
@@ -359,7 +359,7 @@ export default function useConjurePublishReview(id, arg1) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -410,7 +410,7 @@ export default function useConjurePublishReview(id, arg1) {
                   currentUser(false);
                 }
                 c5 = 3;
-                return { value: "JSON", done: null };
+                return { value: "Icon", done: null };
               } else {
                 if (null == closure_128_0) {
                   _undefined(true);
@@ -425,7 +425,7 @@ export default function useConjurePublishReview(id, arg1) {
               currentUser(false);
             }
             c5 = 3;
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         } catch (tmp46) {
           closure_2 = tmp46;

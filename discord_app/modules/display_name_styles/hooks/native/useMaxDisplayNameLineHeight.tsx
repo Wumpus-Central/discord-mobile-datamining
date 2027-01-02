@@ -1,12 +1,12 @@
-// === Module 15419: useMaxDisplayNameLineHeight ===
+// === Module 15423: useMaxDisplayNameLineHeight ===
 
-// Module 15419 (useMaxDisplayNameLineHeight)
+// Module 15423 (useMaxDisplayNameLineHeight)
 import GlobalUtils from "GlobalUtils" /* 1258 */;
 import utils_PlatformUtils from "utils/PlatformUtils" /* 1363 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import useFontScale from "useFontScale" /* 5947 */;
 import useScaledTextLineHeight from "useScaledTextLineHeight" /* 5964 */;
-import UsernameWithEffects from "UsernameWithEffects" /* 10670 */;
+import UsernameWithEffects from "UsernameWithEffects" /* 10671 */;
 import size from "module_2" /* 2 */;
 
 const items = [...Object.values(UsernameWithEffects.DISPLAY_NAME_FONT_LINE_HEIGHT_RATIOS)];

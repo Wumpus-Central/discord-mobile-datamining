@@ -261,7 +261,7 @@ let closure_15 = async function _preparePersonalCopyLive(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "Icon", done: null };
     }
   } else {
     try {
@@ -392,7 +392,7 @@ let closure_16 = async function _watchConversionAfterSetup(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "Icon", done: null };
     }
   } else {
     try {
@@ -487,7 +487,7 @@ export default function useConjureRemixFlow(remix) {
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -536,7 +536,7 @@ export default function useConjureRemixFlow(remix) {
             };
             c8 = 1;
             c9 = 1;
-            return { value: "formatToPlainString", done: true };
+            return { value: "Set", done: true };
           }
         } else if (1 === tmp8) {
           if (arg0 === 1) {
@@ -600,7 +600,7 @@ export default function useConjureRemixFlow(remix) {
                     let obj2 = { value, done: true };
                     return obj2;
                   } else {
-                    return { value: "JSON", done: null };
+                    return { value: "Icon", done: null };
                   }
                 } else {
                   try {
@@ -630,7 +630,7 @@ export default function useConjureRemixFlow(remix) {
                         closure_135_7 = undefined;
                         c9 = 1;
                         c10 = 1;
-                        return { value: "formatToPlainString", done: true };
+                        return { value: "Set", done: true };
                       }
                     } else {
                       if (1 === tmp5) {
@@ -674,7 +674,7 @@ export default function useConjureRemixFlow(remix) {
                                                 if (arg0 <= 0) {
                                                   let resolved = Promise.resolve();
                                                 } else {
-                                                  resolved = new Promise(/* F151160 */ function() { ... });
+                                                  resolved = new Promise(/* F151313 */ function() { ... });
                                                 }
                                                 return resolved;
                                               })(closure_135_7),

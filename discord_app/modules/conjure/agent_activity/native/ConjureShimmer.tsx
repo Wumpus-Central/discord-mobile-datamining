@@ -1,6 +1,6 @@
-// === Module 11378: ConjureShimmer ===
+// === Module 11375: ConjureShimmer ===
 
-// Module 11378 (ConjureShimmer)
+// Module 11375 (ConjureShimmer)
 import _modDef671 from "module_671" /* 671 */;
 import _mod1662 from "module_1662" /* 1662 */;
 import timing_timing from "timing/timing" /* 5952 */;

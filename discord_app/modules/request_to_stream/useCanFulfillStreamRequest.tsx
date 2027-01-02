@@ -1,6 +1,6 @@
-// === Module 12957: useCanFulfillStreamRequest ===
+// === Module 12968: useCanFulfillStreamRequest ===
 
-// Module 12957 (useCanFulfillStreamRequest)
+// Module 12968 (useCanFulfillStreamRequest)
 import ActivityTypes from "ActivityTypes" /* 5788 */;
 import RunningGameStore from "RunningGameStore" /* 2148 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5987 */;
@@ -45,18 +45,18 @@ function canFulfillStreamRequest(channel_id) {
     const tmp18 = null != obj.getCurrentUserActiveStream();
     const application = channel_id.application;
     id = undefined;
-    const videoPermission = flag(12958).getVideoPermission(channel);
+    const videoPermission = flag(12969).getVideoPermission(channel);
     if (application != null) {
       id = application.id;
     }
     tmp19(8111).ActivityGamePlatforms.DESKTOP;
-    const obj8 = flag(12958);
+    const obj8 = flag(12969);
     const tmp19Result = flag(1383);
     const ActivityGamePlatforms = tmp19(8111).ActivityGamePlatforms;
     dependencyMap = flag(1383).isAndroid() ? ActivityGamePlatforms.ANDROID : ActivityGamePlatforms.IOS;
     const isAndroidResult = flag(1383).isAndroid();
     const obj5 = { guildId: channel.guild_id, location: "canFulfillStreamRequest" };
-    const tmp5 = id(12944).getConfig(obj5).enabled && null == id;
+    const tmp5 = id(12955).getConfig(obj5).enabled && null == id;
     if (null == id) {
       if (!tmp5) {
         const items1 = [false, obj.NOT_RUNNING_GAME];

@@ -1,13 +1,13 @@
-// === Module 18660: CollectiblesShopSearch ===
+// === Module 18665: CollectiblesShopSearch ===
 
-// Module 18660 (CollectiblesShopSearch)
+// Module 18665 (CollectiblesShopSearch)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import v1 from "v1" /* 1273 */;
 import setAccessibilityFocus from "setAccessibilityFocus" /* 5919 */;
 import useInitialValueDefault from "useInitialValue" /* 6885 */;
 import CollectiblesAnalyticsContext from "CollectiblesAnalyticsContext" /* 8941 */;
-import openCollectiblesShopSearchFilterSheet from "openCollectiblesShopSearchFilterSheet" /* 18664 */;
+import openCollectiblesShopSearchFilterSheet from "openCollectiblesShopSearchFilterSheet" /* 18669 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

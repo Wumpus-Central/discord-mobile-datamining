@@ -1,6 +1,6 @@
-// === Module 11655: ChannelMuteUtils ===
+// === Module 11666: ChannelMuteUtils ===
 
-// Module 11655 (ChannelMuteUtils)
+// Module 11666 (ChannelMuteUtils)
 import _modDef2178 from "module_2178" /* 2178 */;
 import size from "module_2" /* 2 */;
 

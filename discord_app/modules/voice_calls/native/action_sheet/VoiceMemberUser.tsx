@@ -1,13 +1,13 @@
-// === Module 15278: VoiceMemberUser ===
+// === Module 15282: VoiceMemberUser ===
 
-// Module 15278 (VoiceMemberUser)
+// Module 15282 (VoiceMemberUser)
 import nativeDefault from "native" /* 575 */;
 import NavigationRouteUtils from "NavigationRouteUtils" /* 5543 */;
 import UserUtilsDefault from "UserUtils" /* 5599 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
 import CallActionCreatorsDefault from "CallActionCreators" /* 8194 */;
-import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 9326 */;
-import StreamerApplicationSelectors from "StreamerApplicationSelectors" /* 9570 */;
+import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 9327 */;
+import StreamerApplicationSelectors from "StreamerApplicationSelectors" /* 9571 */;
 import noop from "module_19" /* 19 */;
 import SoundboardStore from "SoundboardStore" /* 5594 */;
 import ThemeStore from "ThemeStore" /* 1194 */;
@@ -70,9 +70,9 @@ function StreamingUserRow(user) {
               }
             }
       };
-      obj4.children = closure_12(channel(15148), obj5);
+      obj4.children = closure_12(channel(15152), obj5);
       tmp10Result = closure_12(closure_3, obj4);
-      const tmp20 = channel(15148);
+      const tmp20 = channel(15152);
     }
     const obj6 = { children: null };
     items1[1] = tmp10Result;
@@ -176,12 +176,12 @@ let closure_17 = noop.memo(function VoiceMemberUserRow(user) {
   }
   ({ isActionSheet, onPress: dependencyMap } = user);
   const merged = Object.assign(user, Object.assign({ user: 0, name: 0, channel: 0, voiceState: 0, withStream: 0, isSpectating: 0, isActionSheet: 0, onPress: 0 }));
-  let obj = user(9515);
-  const result = obj.withLocalSelfMuteDeaf(user.voiceState, user(9515).useLocalSelfMuteDeaf());
+  let obj = user(9516);
+  const result = obj.withLocalSelfMuteDeaf(user.voiceState, user(9516).useLocalSelfMuteDeaf());
   const tmp4 = closure_15();
   const tmp5 = closure_16();
   const id = AuthenticationStore.getId();
-  const obj2 = user(9515);
+  const obj2 = user(9516);
   const obj3 = { userId: user.id };
   const tmp8 = channel(7972)({ userId: user.id });
   items = [SoundboardStore];
@@ -287,7 +287,7 @@ let closure_17 = noop.memo(function VoiceMemberUserRow(user) {
       const obj11 = { style: tmp4.row, children: null };
       let tmp21Result = null;
       if (user.isSpectating) {
-        const obj12 = { size: tmp2(1189).Icon.Sizes.REFRESH_SMALL_16, source: channel(15284), style: tmp20 };
+        const obj12 = { size: tmp2(1189).Icon.Sizes.REFRESH_SMALL_16, source: channel(15288), style: tmp20 };
         tmp21Result = closure_12(tmp2(1189).Icon, obj12);
       }
       const items4 = [tmp21Result, , , , ];
@@ -295,7 +295,7 @@ let closure_17 = noop.memo(function VoiceMemberUserRow(user) {
         items4[1] = null;
         let tmp21Result5 = null;
         if (tmp15) {
-          const obj13 = { size: tmp2(1189).Icon.Sizes.REFRESH_SMALL_16, source: channel(15281), style: tmp20 };
+          const obj13 = { size: tmp2(1189).Icon.Sizes.REFRESH_SMALL_16, source: channel(15285), style: tmp20 };
           tmp21Result5 = closure_12(tmp2(1189).Icon, obj13);
         }
         items4[2] = tmp21Result5;
@@ -311,18 +311,18 @@ let closure_17 = noop.memo(function VoiceMemberUserRow(user) {
           tmp24Result = closure_13(tmp25, obj11);
         } else {
           if (localVideoDisabled) {
-            const obj15 = { size: tmp2(1189).Icon.Sizes.REFRESH_SMALL_16, source: channel(15282), style: tmp4.voiceStatusIconMargin, disableColor: true };
+            const obj15 = { size: tmp2(1189).Icon.Sizes.REFRESH_SMALL_16, source: channel(15286), style: tmp4.voiceStatusIconMargin, disableColor: true };
             let obj16 = obj15;
           } else {
-            obj16 = { size: tmp2(1189).Icon.Sizes.REFRESH_SMALL_16, source: channel(15283), style: tmp20 };
+            obj16 = { size: tmp2(1189).Icon.Sizes.REFRESH_SMALL_16, source: channel(15287), style: tmp20 };
           }
           closure_12(tmp2(1189).Icon, obj16);
         }
       } else {
         if (tmp2Result.isThemeDark(stateFromStores1)) {
-          let tmp7Result = channel(15279);
+          let tmp7Result = channel(15283);
         } else {
-          tmp7Result = channel(15280);
+          tmp7Result = channel(15284);
         }
         const obj17 = { size: tmp2(1189).Icon.Sizes.REFRESH_SMALL_16, source: tmp7Result, style: tmp4.voiceStatusIconMargin, color: tmp20.tintColor, disableColor: localMute };
         closure_12(tmp2(1189).Icon, obj17);
@@ -356,7 +356,7 @@ let closure_17 = noop.memo(function VoiceMemberUserRow(user) {
   obj18.label = closure_12(user(8421).FormRow.Label, obj21);
   if (localVideoAutoDisabled) {
     const obj22 = { style: tmp4.autoDisabledVideo, children: null };
-    const obj23 = { source: channel(13198), size: tmp2(1189).Icon.Sizes.EXTRA_SMALL, disableColor: true };
+    const obj23 = { source: channel(13209), size: tmp2(1189).Icon.Sizes.EXTRA_SMALL, disableColor: true };
     const items7 = [closure_12(tmp2(1189).Icon, obj23), ];
     const obj24 = { variant: "body-xs/medium", color: "text-default", style: tmp4.autoDisabledVideoLabel, children: null };
     const intl3 = tmp2(1114).intl;

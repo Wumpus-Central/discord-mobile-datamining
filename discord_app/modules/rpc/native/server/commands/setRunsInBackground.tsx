@@ -1,9 +1,9 @@
-// === Module 17091: setRunsInBackground ===
+// === Module 17096: setRunsInBackground ===
 
-// Module 17091 (setRunsInBackground)
-import FramesActionCreatorsDefault from "FramesActionCreators" /* 10110 */;
-import validateConjureAppFrameDefault from "validateConjureAppFrame" /* 12302 */;
-import frameRunsInBackgroundDefault from "frameRunsInBackground" /* 12310 */;
+// Module 17096 (setRunsInBackground)
+import FramesActionCreatorsDefault from "FramesActionCreators" /* 10111 */;
+import validateConjureAppFrameDefault from "validateConjureAppFrame" /* 12313 */;
+import frameRunsInBackgroundDefault from "frameRunsInBackground" /* 12321 */;
 import FramesStore from "FramesStore" /* 5579 */;
 import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1196 */;
 
@@ -13,7 +13,7 @@ const RPCCommands = fn(1071).RPCCommands;
 const ActivityPanelModes = fn(5582).ActivityPanelModes;
 const FrameIntent = fn(5580).FrameIntent;
 const obj = {};
-const CONTEXT_MENU_ICON_NAMES = fn(17020);
+const CONTEXT_MENU_ICON_NAMES = fn(17025);
 const obj3 = {
   scope: null,
   handler(args) {

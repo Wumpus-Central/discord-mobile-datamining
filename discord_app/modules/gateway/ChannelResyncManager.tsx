@@ -1,10 +1,10 @@
-// === Module 20772: ChannelResyncManager ===
+// === Module 20785: ChannelResyncManager ===
 
-// Module 20772 (ChannelResyncManager)
+// Module 20785 (ChannelResyncManager)
 import LoggerDefault from "Logger" /* 3 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import GuildsRequiringChannelSyncDefault from "GuildsRequiringChannelSync" /* 10013 */;
+import GuildsRequiringChannelSyncDefault from "GuildsRequiringChannelSync" /* 10014 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
@@ -127,7 +127,7 @@ let closure_24 = async function _scheduleGuildResyncs(arg0) {
       let obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "Icon", done: null };
     }
   } else {
     try {
@@ -274,7 +274,7 @@ let closure_24 = async function _scheduleGuildResyncs(arg0) {
           }
         }
         c4 = 3;
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } catch (tmp9) {
       c4 = tmp;

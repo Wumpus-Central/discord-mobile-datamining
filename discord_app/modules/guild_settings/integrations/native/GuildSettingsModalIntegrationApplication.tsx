@@ -1,12 +1,12 @@
-// === Module 21112: GuildSettingsModalIntegrationApplication ===
+// === Module 21125: GuildSettingsModalIntegrationApplication ===
 
-// Module 21112 (GuildSettingsModalIntegrationApplication)
+// Module 21125 (GuildSettingsModalIntegrationApplication)
 import nativeDefault from "native" /* 575 */;
-import openGuildSettingsRemoveAppAlertDefault from "openGuildSettingsRemoveAppAlert" /* 21143 */;
+import openGuildSettingsRemoveAppAlertDefault from "openGuildSettingsRemoveAppAlert" /* 21156 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
-import GuildSettingsIntegrationsStore from "GuildSettingsIntegrationsStore" /* 21113 */;
+import GuildSettingsIntegrationsStore from "GuildSettingsIntegrationsStore" /* 21126 */;
 
 const require = fn;
 const Permissions = fn(1071).Permissions;
@@ -165,7 +165,7 @@ export default function GuildSettingsModalIntegrationApplication(applicationId) 
                 const obj2 = { value, done: true };
                 return obj2;
               } else {
-                return { value: "JSON", done: null };
+                return { value: "Icon", done: null };
               }
             } else {
               try {
@@ -197,7 +197,7 @@ export default function GuildSettingsModalIntegrationApplication(applicationId) 
                     closure_128_5.onEdit();
                   }
                   integration = 3;
-                  return { value: "JSON", done: null };
+                  return { value: "Icon", done: null };
                 }
               } catch (tmp12) {
                 integration = tmp;

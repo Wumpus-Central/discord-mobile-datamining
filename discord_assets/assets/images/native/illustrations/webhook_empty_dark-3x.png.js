@@ -1,6 +1,6 @@
-// === Module 20266: ? ===
+// === Module 20279: ? ===
 
-// Module 20266
+// Module 20279
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/images/native/illustrations/webhook_empty_dark-3x.png.js");

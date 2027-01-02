@@ -2,7 +2,7 @@
 
 // Module 11354 (publishConjureCopy)
 import ConjureActionCreators from "ConjureActionCreators" /* 7990 */;
-import openConjureDestination from "openConjureDestination" /* 11032 */;
+import openConjureDestination from "openConjureDestination" /* 11033 */;
 import conjurePreviewModes from "conjurePreviewModes" /* 11101 */;
 import pickPrimaryRemixDestination from "pickPrimaryRemixDestination" /* 11355 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
@@ -64,7 +64,7 @@ let closure_11 = async function _allowConjureRemixPermissions(arg0) {
       const obj4 = { value, done: true };
       return obj4;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "Icon", done: null };
     }
   } else {
     try {
@@ -249,7 +249,7 @@ let closure_13 = async function _publishConjureCopy(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "Icon", done: null };
     }
   } else {
     try {

@@ -1,6 +1,6 @@
-// === Module 11640: MarkupInlineChannelMentionRules ===
+// === Module 11651: MarkupInlineChannelMentionRules ===
 
-// Module 11640 (MarkupInlineChannelMentionRules)
+// Module 11651 (MarkupInlineChannelMentionRules)
 import noop from "module_19" /* 19 */;
 
 const jsxs = fn(21).jsxs;

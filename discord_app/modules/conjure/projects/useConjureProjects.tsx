@@ -1,6 +1,6 @@
-// === Module 11371: useConjureProjects ===
+// === Module 11368: useConjureProjects ===
 
-// Module 11371 (useConjureProjects)
+// Module 11368 (useConjureProjects)
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;

@@ -1,8 +1,8 @@
-// === Module 11711: ForegroundServiceManager ===
+// === Module 11722: ForegroundServiceManager ===
 
-// Module 11711 (ForegroundServiceManager)
+// Module 11722 (ForegroundServiceManager)
 import _mod17 from "module_17" /* 17 */;
-import RequestGatewaySocketAll from "RequestGatewaySocket" /* 11712 */;
+import RequestGatewaySocketAll from "RequestGatewaySocket" /* 11723 */;
 import LifecycleManager from "LifecycleManager" /* 2130 */;
 import size from "module_2" /* 2 */;
 

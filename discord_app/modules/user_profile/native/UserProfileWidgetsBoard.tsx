@@ -1,22 +1,22 @@
-// === Module 15572: UserProfileWidgetsBoard ===
+// === Module 15576: UserProfileWidgetsBoard ===
 
-// Module 15572 (UserProfileWidgetsBoard)
+// Module 15576 (UserProfileWidgetsBoard)
 import nativeDefault from "native" /* 575 */;
 import setAccessibilityFocus from "setAccessibilityFocus" /* 5919 */;
 import UserProfileApplicationWidgetTypes from "UserProfileApplicationWidgetTypes" /* 8046 */;
-import WidgetUtils from "WidgetUtils" /* 11035 */;
-import UserProfileGameWidgetConstants from "UserProfileGameWidgetConstants" /* 15573 */;
-import openUserProfileAddGameActionSheetDefault from "openUserProfileAddGameActionSheet" /* 15577 */;
-import UserProfileGameDetailsRowDefault from "UserProfileGameDetailsRow" /* 15592 */;
-import UserProfileWidgetGameCoverDefault from "UserProfileWidgetGameCover" /* 15594 */;
-import UserProfileApplicationWidgetCardDefault from "UserProfileApplicationWidgetCard" /* 15631 */;
+import WidgetUtils from "WidgetUtils" /* 11036 */;
+import UserProfileGameWidgetConstants from "UserProfileGameWidgetConstants" /* 15577 */;
+import openUserProfileAddGameActionSheetDefault from "openUserProfileAddGameActionSheet" /* 15581 */;
+import UserProfileGameDetailsRowDefault from "UserProfileGameDetailsRow" /* 15596 */;
+import UserProfileWidgetGameCoverDefault from "UserProfileWidgetGameCover" /* 15598 */;
+import UserProfileApplicationWidgetCardDefault from "UserProfileApplicationWidgetCard" /* 15635 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 function AddGameButton(ref) {
   ref = ref.ref;
   const widgetType = ref.widgetType;
-  const obj = { ref, size: "sm", variant: "secondary", icon: closure_8(ref(9768).PlusSmallIcon, { size: "sm", color: widgetType(575).colors.ICON_DEFAULT }), accessibilityLabel: null, disabled: null, onPress: null };
+  const obj = { ref, size: "sm", variant: "secondary", icon: closure_8(ref(9769).PlusSmallIcon, { size: "sm", color: widgetType(575).colors.ICON_DEFAULT }), accessibilityLabel: null, disabled: null, onPress: null };
   const intl = ref(1114).intl;
   obj.accessibilityLabel = intl.string(ref(1114).t.E3l3Zx);
   obj.disabled = ref.disabled;
@@ -47,7 +47,7 @@ let obj = { board: { gap: nativeDefault.space.PX_16 }, emptyState: null, singleG
 let obj3 = { gap: nativeDefault.space.PX_16 };
 obj.emptyState = { paddingVertical: nativeDefault.space.PX_16, textAlign: "center" };
 let obj4 = { paddingVertical: nativeDefault.space.PX_16, textAlign: "center" };
-obj.singleGameEmptyState = { flexDirection: "row", alignItems: "center", gap: fn(15573).GAME_COVER_DETAILS_GAP, paddingVertical: nativeDefault.space.PX_8 };
+obj.singleGameEmptyState = { flexDirection: "row", alignItems: "center", gap: fn(15577).GAME_COVER_DETAILS_GAP, paddingVertical: nativeDefault.space.PX_8 };
 obj.singleGameEmptyStateText = { flex: 1 };
 let closure_10 = createStyles.createStyles(obj);
 const memoResult = noop.memo(function WidgetSection(userId) {

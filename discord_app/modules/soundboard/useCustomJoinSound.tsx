@@ -1,6 +1,6 @@
-// === Module 15064: useCustomJoinSound ===
+// === Module 15068: useCustomJoinSound ===
 
-// Module 15064 (useCustomJoinSound)
+// Module 15068 (useCustomJoinSound)
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
 
 const require = globalThis.__r;

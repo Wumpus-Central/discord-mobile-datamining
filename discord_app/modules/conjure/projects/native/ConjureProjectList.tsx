@@ -1,6 +1,6 @@
-// === Module 19944: ConjureProjectList ===
+// === Module 19956: ConjureProjectList ===
 
-// Module 19944 (ConjureProjectList)
+// Module 19956 (ConjureProjectList)
 import nativeDefault from "native" /* 575 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5835 */;
@@ -11,16 +11,16 @@ import timing_timing from "timing/timing" /* 5952 */;
 import timingPresets from "timingPresets" /* 6862 */;
 import ConjureActionCreators from "ConjureActionCreators" /* 7990 */;
 import useIsUsingClientThemeDefault from "useIsUsingClientTheme" /* 9302 */;
-import ConjureRemixSheet from "ConjureRemixSheet" /* 11022 */;
+import ConjureRemixSheet from "ConjureRemixSheet" /* 11023 */;
 import useAnimatedKeyboardHeightDefault from "useAnimatedKeyboardHeight" /* 11363 */;
-import ChevronSmallDownIcon2 from "ChevronSmallDownIcon" /* 11376 */;
-import ChevronSmallUpIcon from "ChevronSmallUpIcon" /* 11524 */;
-import filterConjureProjectsByName from "filterConjureProjectsByName" /* 11557 */;
-import conjureStandaloneScenes from "conjureStandaloneScenes" /* 19632 */;
-import useConjureCollapsedProjectsDefault from "useConjureCollapsedProjects" /* 19945 */;
-import ConjureServerProjectRowDefault from "ConjureServerProjectRow" /* 19946 */;
-import useConjureServerProjectsDefault from "useConjureServerProjects" /* 19947 */;
-import ConjureWorkVibeyardLinkSheet from "ConjureWorkVibeyardLinkSheet" /* 19948 */;
+import ChevronSmallDownIcon2 from "ChevronSmallDownIcon" /* 11373 */;
+import ChevronSmallUpIcon from "ChevronSmallUpIcon" /* 11530 */;
+import filterConjureProjectsByName from "filterConjureProjectsByName" /* 11568 */;
+import conjureStandaloneScenes from "conjureStandaloneScenes" /* 19087 */;
+import useConjureCollapsedProjectsDefault from "useConjureCollapsedProjects" /* 19957 */;
+import ConjureServerProjectRowDefault from "ConjureServerProjectRow" /* 19958 */;
+import useConjureServerProjectsDefault from "useConjureServerProjects" /* 19959 */;
+import ConjureWorkVibeyardLinkSheet from "ConjureWorkVibeyardLinkSheet" /* 19960 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import GuildStore from "GuildStore" /* 5262 */;
@@ -290,8 +290,8 @@ export default function ConjureProjectList(guildId) {
   }
   let result = null != stateFromStores;
   if (result) {
-    result = tmp(19071).isConjureStaffOnlyServer(stateFromStores);
-    const tmpResult12 = tmp(19071);
+    result = tmp(19076).isConjureStaffOnlyServer(stateFromStores);
+    const tmpResult12 = tmp(19076);
   }
   const tmpResult11 = require("initialize");
   const tmpResult13 = require("conjureCreateForm");
@@ -524,7 +524,7 @@ export default function ConjureProjectList(guildId) {
       }
       const obj7 = { style: tmp8.root, children: null };
       if (tmp10) {
-        let tmp80Result = tmp80(tmp9(10820), { absolute: true, mix: true });
+        let tmp80Result = tmp80(tmp9(10821), { absolute: true, mix: true });
         let tmp83 = tmp80;
       } else {
         let str3 = "default";
@@ -532,9 +532,9 @@ export default function ConjureProjectList(guildId) {
           str3 = "work";
         }
         const obj8 = { variant: str3 };
-        tmp80Result = tmp80(tmp9(15220), obj8);
+        tmp80Result = tmp80(tmp9(15224), obj8);
         tmp83 = tmp80;
-        const tmp9Result = tmp9(15220);
+        const tmp9Result = tmp9(15224);
       }
       const items21 = [tmp80Result, , , , ];
       const obj9 = { style: null, children: null };
@@ -553,7 +553,7 @@ export default function ConjureProjectList(guildId) {
         const obj14 = { style: tmp8.workHeadingRow, accessible: true, accessibilityRole: "header", children: null };
         const obj15 = { style: tmp8.workLogo, children: null };
         const obj16 = { size: "sm", color: tmp9(575).colors.ICON_OVERLAY_LIGHT, accessible: false };
-        obj15.children = tmp83(tmp(10768).ClydeIcon, obj16);
+        obj15.children = tmp83(tmp(10769).ClydeIcon, obj16);
         const items23 = [tmp83(tmp79, obj15), ];
         const obj17 = { style: tmp8.workHeadingText, children: null };
         const obj18 = { style: tmp8.workBrandLine, children: null };
@@ -626,7 +626,7 @@ export default function ConjureProjectList(guildId) {
       items29[1] = tmp83Result11;
       obj12.children = items29;
       const items30 = [ref1(sharedValue, obj12), , , , ];
-      const obj30 = { title: tmp(19947).conjureHomeYourProjectsTitle(guildId), titleLineClamp: 1, projects: memo, onOpen: callback7, onMore: callback13, onShowLess: callback4 };
+      const obj30 = { title: tmp(19959).conjureHomeYourProjectsTitle(guildId), titleLineClamp: 1, projects: memo, onOpen: callback7, onMore: callback13, onShowLess: callback4 };
       items30[1] = tmp83(first2, obj30);
       const obj31 = { title: null, projects: null, onOpen: null, onMore: null, onShowLess: null };
       const intl9 = tmp(1114).intl;
@@ -650,10 +650,10 @@ export default function ConjureProjectList(guildId) {
           tmp95 = callback10;
         }
         obj34.onCopyPrompt = tmp95;
-        items31[1] = tmp83(tmp9(19950), obj34);
+        items31[1] = tmp83(tmp9(19962), obj34);
         obj32.children = items31;
         tmp78Result = tmp78(tmp79, obj32);
-        const tmp9Result4 = tmp9(19950);
+        const tmp9Result4 = tmp9(19962);
       }
       items30[4] = tmp78Result;
       obj10.children = items30;
@@ -668,7 +668,7 @@ export default function ConjureProjectList(guildId) {
       const items34 = [tmp8.bottomStack, animatedStyle1];
       obj36.style = items34;
       const obj37 = { scrimBase: gradientValue };
-      const items35 = [tmp83(tmp(13912).ChatInputScrimGradient, obj37), ];
+      const items35 = [tmp83(tmp(13919).ChatInputScrimGradient, obj37), ];
       const obj38 = { style: tmp21.scrimSpacer };
       items35[1] = tmp83(sharedValue, obj38);
       obj36.children = items35;
@@ -730,10 +730,10 @@ export default function ConjureProjectList(guildId) {
         const intl11 = tmp(1114).intl;
         const tmp9Result6 = tmp9(4499);
         obj44.placeholder = intl11.string(result ? tmp9Result6.KIRJEJ : tmp9Result6.EuZPev);
-        tmp83(tmp9(11393), obj44);
-        const tmp9Result5 = tmp9(11393);
+        tmp83(tmp9(11390), obj44);
+        const tmp9Result5 = tmp9(11390);
       }
-      const tmpResult20 = tmp(19947);
+      const tmpResult20 = tmp(19959);
     }
   }
   let tmp69 = tmp48;

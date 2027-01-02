@@ -1,6 +1,6 @@
-// === Module 10186: imagePreConvert ===
+// === Module 10187: imagePreConvert ===
 
-// Module 10186 (imagePreConvert)
+// Module 10187 (imagePreConvert)
 import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
 import UploadPlatform from "UploadPlatform" /* 6736 */;
 import imageFilename from "imageFilename" /* 6782 */;
@@ -46,7 +46,7 @@ let closure_5 = async function _maybePreConvertImageItem() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {

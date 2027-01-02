@@ -1,6 +1,6 @@
-// === Module 18987: RedesignGuildHeader ===
+// === Module 18992: RedesignGuildHeader ===
 
-// Module 18987 (RedesignGuildHeader)
+// Module 18992 (RedesignGuildHeader)
 import nativeDefault from "native" /* 575 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1503 */;
@@ -14,12 +14,12 @@ import ButtonConstants from "ButtonConstants" /* 5945 */;
 import useFontScale from "useFontScale" /* 5947 */;
 import useScaledTextLineHeight from "useScaledTextLineHeight" /* 5964 */;
 import useIsUsingClientThemeDefault from "useIsUsingClientTheme" /* 9302 */;
-import ThemedGradientDefault from "ThemedGradient" /* 10820 */;
-import roundToNearestPixelDefault from "roundToNearestPixel" /* 13742 */;
-import openGuildActionSheetDefault from "openGuildActionSheet" /* 16010 */;
-import useIsGameCommunityServerPreviewDefault from "useIsGameCommunityServerPreview" /* 18961 */;
-import useStickyServerHeaderSubtitleDefault from "useStickyServerHeaderSubtitle" /* 18988 */;
-import ChannelListStickyHeaderDefault from "ChannelListStickyHeader" /* 18989 */;
+import ThemedGradientDefault from "ThemedGradient" /* 10821 */;
+import roundToNearestPixelDefault from "roundToNearestPixel" /* 13749 */;
+import openGuildActionSheetDefault from "openGuildActionSheet" /* 16014 */;
+import useIsGameCommunityServerPreviewDefault from "useIsGameCommunityServerPreview" /* 18966 */;
+import useStickyServerHeaderSubtitleDefault from "useStickyServerHeaderSubtitle" /* 18993 */;
+import ChannelListStickyHeaderDefault from "ChannelListStickyHeader" /* 18994 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 import ActionSheetStore from "ActionSheetStore" /* 5836 */;
@@ -206,7 +206,7 @@ function ReanimatedGuildBanner(guild) {
     obj6.children = items9;
     const items11 = [closure_14(closure_6, obj6), ];
     if (tmp28Result) {
-      tmp28Result = closure_13(tmp(19029), {});
+      tmp28Result = closure_13(tmp(19034), {});
     }
     items11[1] = tmp28Result;
     obj5.children = items11;

@@ -1,6 +1,6 @@
-// === Module 11693: showLongPressForumPostActionSheet ===
+// === Module 11704: showLongPressForumPostActionSheet ===
 
-// Module 11693 (showLongPressForumPostActionSheet)
+// Module 11704 (showLongPressForumPostActionSheet)
 import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
 import size from "module_2" /* 2 */;
@@ -12,6 +12,6 @@ export default function showLongPressForumPostActionSheet(thread, parentChannel)
   if (arg2 === undefined) {
     hideActionSheet = ActionSheetActionCreatorsDefault.hideActionSheet;
   }
-  ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(11694, dependencyMap.paths), "ForumPostLongPressActionSheet", { thread, parentChannel, onClose: hideActionSheet });
+  ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(11705, dependencyMap.paths), "ForumPostLongPressActionSheet", { thread, parentChannel, onClose: hideActionSheet });
   const obj2 = { thread, parentChannel, onClose: hideActionSheet };
 };

@@ -1,6 +1,6 @@
-// === Module 17783: OrbsArcadeTypes ===
+// === Module 17788: OrbsArcadeTypes ===
 
-// Module 17783 (OrbsArcadeTypes)
+// Module 17788 (OrbsArcadeTypes)
 import _slicedToArray from "module_32" /* 32 */;
 
 function _rewardFromServer(type) {

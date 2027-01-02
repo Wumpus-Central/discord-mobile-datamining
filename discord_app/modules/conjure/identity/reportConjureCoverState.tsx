@@ -20,7 +20,7 @@ let closure_3 = async function _reportConjureCoverState(arg0) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -51,7 +51,7 @@ let closure_3 = async function _reportConjureCoverState(arg0) {
           return obj;
         } else {
           c2 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } catch (tmp9) {
         c2 = tmp;

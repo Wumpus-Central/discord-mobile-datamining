@@ -1,12 +1,12 @@
-// === Module 19697: ConjureEditorFooter ===
+// === Module 19707: ConjureEditorFooter ===
 
-// Module 19697 (ConjureEditorFooter)
+// Module 19707 (ConjureEditorFooter)
 import nativeDefault from "native" /* 575 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import Text_Text from "Text/Text" /* 5926 */;
-import useConjureActivityLineDefault from "useConjureActivityLine" /* 15222 */;
-import ExperimentalDirectSelectIcon from "ExperimentalDirectSelectIcon" /* 19655 */;
-import ConjureEditorIconButtonDefault from "ConjureEditorIconButton" /* 19698 */;
+import useConjureActivityLineDefault from "useConjureActivityLine" /* 15226 */;
+import ConjureEditorIconButtonDefault from "ConjureEditorIconButton" /* 19708 */;
+import ExperimentalDirectSelectIcon from "ExperimentalDirectSelectIcon" /* 19709 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import noop from "module_19" /* 19 */;
 import module_1662 from "module_1662" /* 1662 */;
@@ -27,20 +27,20 @@ const end = { x: 1, y: 0.5 };
 const createStyles = fn(5398);
 let obj = { footer: { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_8, paddingHorizontal: nativeDefault.space.PX_16, paddingVertical: nativeDefault.space.PX_4 }, prompt: null, workingTint: null, promptPress: null, promptPressWithAnnotate: null, promptText: null, statusLine: null, annotateButton: null, annotateInner: null, annotateInnerActive: null, annotateInnerPressed: null, annotateInnerDisabled: null };
 let obj2 = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_8, paddingHorizontal: nativeDefault.space.PX_16, paddingVertical: nativeDefault.space.PX_4 };
-obj.prompt = { flex: 1, minWidth: 0, flexDirection: "row", alignItems: "center", minHeight: fn(19698).CONJURE_EDITOR_BUTTON_SIZES.lg, borderWidth: fn(5945).BUTTON_BORDER_WIDTH, borderColor: nativeDefault.colors.BORDER_MUTED, borderRadius: nativeDefault.radii.lg, backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH, overflow: "hidden" };
+obj.prompt = { flex: 1, minWidth: 0, flexDirection: "row", alignItems: "center", minHeight: fn(19708).CONJURE_EDITOR_BUTTON_SIZES.lg, borderWidth: fn(5945).BUTTON_BORDER_WIDTH, borderColor: nativeDefault.colors.BORDER_MUTED, borderRadius: nativeDefault.radii.lg, backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH, overflow: "hidden" };
 const rect1 = { position: "absolute", top: -fn(5945).BUTTON_BORDER_WIDTH, bottom: -fn(5945).BUTTON_BORDER_WIDTH, left: -fn(5945).BUTTON_BORDER_WIDTH, right: -fn(5945).BUTTON_BORDER_WIDTH, opacity: 0.16 };
 obj.workingTint = rect1;
-let obj4 = { flex: 1, minWidth: 0, flexDirection: "row", alignItems: "center", minHeight: fn(19698).CONJURE_EDITOR_BUTTON_SIZES.lg, borderWidth: fn(5945).BUTTON_BORDER_WIDTH, borderColor: nativeDefault.colors.BORDER_MUTED, borderRadius: nativeDefault.radii.lg, backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH, overflow: "hidden" };
+let obj4 = { flex: 1, minWidth: 0, flexDirection: "row", alignItems: "center", minHeight: fn(19708).CONJURE_EDITOR_BUTTON_SIZES.lg, borderWidth: fn(5945).BUTTON_BORDER_WIDTH, borderColor: nativeDefault.colors.BORDER_MUTED, borderRadius: nativeDefault.radii.lg, backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH, overflow: "hidden" };
 obj.promptPress = { flex: 1, minWidth: 0, alignSelf: "stretch", flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_8, paddingLeft: nativeDefault.space.PX_12, paddingRight: nativeDefault.space.PX_12 };
 let obj5 = { flex: 1, minWidth: 0, alignSelf: "stretch", flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_8, paddingLeft: nativeDefault.space.PX_12, paddingRight: nativeDefault.space.PX_12 };
 obj.promptPressWithAnnotate = { paddingRight: nativeDefault.space.PX_4 };
 obj.promptText = { flex: 1 };
 obj.statusLine = { flex: 1, minWidth: 0, overflow: "hidden" };
 let obj6 = { paddingRight: nativeDefault.space.PX_4 };
-obj.annotateButton = { width: fn(5945).MINIMUM_HIT_AREA, minHeight: fn(19698).CONJURE_EDITOR_BUTTON_SIZES.lg - 2 * fn(5945).BUTTON_BORDER_WIDTH, alignSelf: "stretch", alignItems: "center", justifyContent: "center", flexShrink: 0 };
+obj.annotateButton = { width: fn(5945).MINIMUM_HIT_AREA, minHeight: fn(19708).CONJURE_EDITOR_BUTTON_SIZES.lg - 2 * fn(5945).BUTTON_BORDER_WIDTH, alignSelf: "stretch", alignItems: "center", justifyContent: "center", flexShrink: 0 };
 let size = { width: PX_32, height: PX_32, borderRadius: nativeDefault.radii.sm, alignItems: "center", justifyContent: "center" };
 obj.annotateInner = size;
-let obj7 = { width: fn(5945).MINIMUM_HIT_AREA, minHeight: fn(19698).CONJURE_EDITOR_BUTTON_SIZES.lg - 2 * fn(5945).BUTTON_BORDER_WIDTH, alignSelf: "stretch", alignItems: "center", justifyContent: "center", flexShrink: 0 };
+let obj7 = { width: fn(5945).MINIMUM_HIT_AREA, minHeight: fn(19708).CONJURE_EDITOR_BUTTON_SIZES.lg - 2 * fn(5945).BUTTON_BORDER_WIDTH, alignSelf: "stretch", alignItems: "center", justifyContent: "center", flexShrink: 0 };
 obj.annotateInnerActive = { backgroundColor: nativeDefault.colors.BACKGROUND_BRAND };
 obj.annotateInnerPressed = { opacity: 0.7 };
 obj.annotateInnerDisabled = { opacity: 0.4 };
@@ -121,11 +121,11 @@ export default function ConjureEditorFooter(annotateAction) {
     const obj7 = { children: null };
     const obj8 = { importantForAccessibility: "no-hide-descendants", accessibilityElementsHidden: true, children: null };
     const obj9 = { size: 20, paused };
-    obj8.children = closure_8(tmp6(15213), obj9);
+    obj8.children = closure_8(tmp6(15217), obj9);
     const items5 = [closure_8(View, obj8), ];
     const obj10 = { style: tmp3.statusLine, children: null };
     const obj11 = { renderFace: callback, live: !paused, tint: token };
-    obj10.children = closure_8(tmp6(11378), obj11);
+    obj10.children = closure_8(tmp6(11375), obj11);
     items5[1] = closure_8(View, obj10);
     obj7.children = items5;
     let tmp22Result2 = closure_10(closure_9, obj7);

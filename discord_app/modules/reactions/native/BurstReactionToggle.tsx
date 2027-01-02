@@ -1,6 +1,6 @@
-// === Module 12128: BurstReactionToggle ===
+// === Module 12139: BurstReactionToggle ===
 
-// Module 12128 (BurstReactionToggle)
+// Module 12139 (BurstReactionToggle)
 import nativeDefault from "native" /* 575 */;
 import spring_spring from "spring/spring" /* 5937 */;
 import timing_timing from "timing/timing" /* 5952 */;
@@ -40,7 +40,7 @@ export default function BurstReactionToggle(arg0) {
     tmp7 = tmp2;
   }
   const ref = noop.useRef(null);
-  importDefault = tmp7(12129)(ref);
+  importDefault = tmp7(12140)(ref);
   closure_129_0 = undefined;
   closure_129_1 = undefined;
   closure_129_2 = undefined;

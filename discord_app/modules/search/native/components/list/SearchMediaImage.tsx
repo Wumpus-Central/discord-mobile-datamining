@@ -1,13 +1,13 @@
-// === Module 20056: SearchMediaImage ===
+// === Module 20069: SearchMediaImage ===
 
-// Module 20056 (SearchMediaImage)
+// Module 20069 (SearchMediaImage)
 import ImageWarningIcon from "ImageWarningIcon" /* 6972 */;
 import ObscureMediaModels from "ObscureMediaModels" /* 8850 */;
 import MediaSourceUtil from "MediaSourceUtil" /* 9110 */;
-import CirclePlayIcon from "CirclePlayIcon" /* 9652 */;
-import generated_SpoilerIcon from "generated/SpoilerIcon" /* 11462 */;
-import AttachmentPreview from "AttachmentPreview" /* 11472 */;
-import MessageAttachmentUtils from "MessageAttachmentUtils" /* 13158 */;
+import CirclePlayIcon from "CirclePlayIcon" /* 9653 */;
+import generated_SpoilerIcon from "generated/SpoilerIcon" /* 11459 */;
+import AttachmentPreview from "AttachmentPreview" /* 11469 */;
+import MessageAttachmentUtils from "MessageAttachmentUtils" /* 13169 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
@@ -160,8 +160,8 @@ export function SearchAttachmentMediaImage(attachment) {
   const channelId = attachment.channelId;
   const merged = Object.assign(attachment, Object.assign({ attachment: 0, channelId: 0, authorId: 0 }));
   dependencyMap = undefined;
-  const enabledHarmTypesBitmaskForChannelAndAuthorId = attachment(11664).useEnabledHarmTypesBitmaskForChannelAndAuthorId(channelId, attachment.authorId);
-  const obj = attachment(11664);
+  const enabledHarmTypesBitmaskForChannelAndAuthorId = attachment(11675).useEnabledHarmTypesBitmaskForChannelAndAuthorId(channelId, attachment.authorId);
+  const obj = attachment(11675);
   let num = attachment.flags;
   if (num == null) {
     num = 0;
@@ -188,8 +188,8 @@ export function SearchEmbedMediaImage(embed) {
   embed = embed.embed;
   ({ sources: importDefault, messageId: dependencyMap, channelId } = embed);
   const merged = Object.assign(embed, Object.assign({ embed: 0, sources: 0, messageId: 0, channelId: 0, authorId: 0 }));
-  closure_3 = embed(11664).useEnabledHarmTypesBitmaskForChannelAndAuthorId(channelId, embed.authorId);
-  const obj = embed(11664);
+  closure_3 = embed(11675).useEnabledHarmTypesBitmaskForChannelAndAuthorId(channelId, embed.authorId);
+  const obj = embed(11675);
   const tmp2 = embed;
   closure_4 = embed(6097).useIsChannelSpoilerGated(ChannelStore.getChannel(channelId));
   const obj2 = embed(6097);

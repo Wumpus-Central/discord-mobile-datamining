@@ -1,10 +1,10 @@
-// === Module 19968: ConjureDebugLogsTab ===
+// === Module 19980: ConjureDebugLogsTab ===
 
-// Module 19968 (ConjureDebugLogsTab)
+// Module 19980 (ConjureDebugLogsTab)
 import nativeDefault from "native" /* 575 */;
 import _modDef4499 from "module_4499" /* 4499 */;
-import ConjureDebugJson from "ConjureDebugJson" /* 19969 */;
-import ConjureDebugLabels from "ConjureDebugLabels" /* 19970 */;
+import ConjureDebugJson from "ConjureDebugJson" /* 19981 */;
+import ConjureDebugLabels from "ConjureDebugLabels" /* 19982 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ConjureDebugLogStore from "ConjureDebugLogStore" /* 8059 */;
@@ -39,7 +39,7 @@ let closure_11 = noop.memo(function LogRow(entry) {
     str = "text-feedback-critical";
   }
   if (expanded) {
-    let ChevronSmallRightIcon = tmp3(11376).ChevronSmallDownIcon;
+    let ChevronSmallRightIcon = tmp3(11373).ChevronSmallDownIcon;
     let tmp6 = tmp3;
   } else {
     ChevronSmallRightIcon = tmp3(7889).ChevronSmallRightIcon;
@@ -47,7 +47,7 @@ let closure_11 = noop.memo(function LogRow(entry) {
   }
   const obj = { style: tmp.row, children: null };
   const obj2 = { style: tmp.rowHead, children: null };
-  let ts = tmp6(19958).formatClockTime(entry.ts);
+  let ts = tmp6(19970).formatClockTime(entry.ts);
   if (ts == null) {
     ts = entry.ts;
   }

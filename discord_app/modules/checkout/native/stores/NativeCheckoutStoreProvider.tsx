@@ -1,10 +1,10 @@
-// === Module 10762: NativeCheckoutStoreProvider ===
+// === Module 10763: NativeCheckoutStoreProvider ===
 
-// Module 10762 (NativeCheckoutStoreProvider)
+// Module 10763 (NativeCheckoutStoreProvider)
 import SentryUtilsDefault from "SentryUtils" /* 1245 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import v1 from "v1" /* 1273 */;
-import PaymentFlowStartedTriggerPoint from "PaymentFlowStartedTriggerPoint" /* 10508 */;
+import PaymentFlowStartedTriggerPoint from "PaymentFlowStartedTriggerPoint" /* 10509 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -80,8 +80,8 @@ function NativeCheckoutStoreProvider(children) {
       const obj2 = { checkoutSucceeded: tmp2, order: null };
       ({ id: obj3.id, status: obj3.status } = orderRecord);
       obj2.order = { id: null, status: null };
-      checkoutInitParameters(10763).discardDraftOrder(obj2);
-      const obj = checkoutInitParameters(10763);
+      checkoutInitParameters(10764).discardDraftOrder(obj2);
+      const obj = checkoutInitParameters(10764);
       const obj5 = { id: null, status: null };
     }
   }, items1);
@@ -165,10 +165,10 @@ export default function NativeCheckoutStoreProviderWrapper(isGift) {
       onOrderCreated(closure_129_2);
     }
     closure_1_10(false);
-    yield "JSON";
+    yield "Icon";
     isGift = tmp2;
     ({ orderLineItems: closure_129_0, subscriptionFacet: closure_129_1 } = paymentGateway);
-    return "formatToPlainString";
+    return "Set";
   });
   items = [paymentGateway, onOrderCreated, isGift, mobileStoreFront, tmp4];
   callback = obj.useCallback(function() {

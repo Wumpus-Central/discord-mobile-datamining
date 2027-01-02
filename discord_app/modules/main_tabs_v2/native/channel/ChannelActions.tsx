@@ -8,19 +8,19 @@ import RootNavigationRef from "RootNavigationRef" /* 5544 */;
 import ChatInputUtils from "ChatInputUtils" /* 5992 */;
 import VoiceNormalIcon from "VoiceNormalIcon" /* 6992 */;
 import openChannelSecondaryViewChatDefault from "openChannelSecondaryViewChat" /* 9310 */;
-import PhoneCallIcon from "PhoneCallIcon" /* 9312 */;
-import PhoneHangUpIcon from "PhoneHangUpIcon" /* 9314 */;
-import ForumActionCreatorsDefault from "ForumActionCreators" /* 9320 */;
-import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 9326 */;
-import showThreadBrowserModalDefault from "showThreadBrowserModal" /* 11580 */;
-import SwipeToMemberListUtils from "SwipeToMemberListUtils" /* 12537 */;
-import useSearchContext from "useSearchContext" /* 12613 */;
-import TrackingDefault from "Tracking" /* 12636 */;
-import GuildDirectorySearchModalActionCreatorsDefault from "GuildDirectorySearchModalActionCreators" /* 13940 */;
-import closeAndExitAppChannelDefault from "closeAndExitAppChannel" /* 14465 */;
-import IconActionButtonDefault from "IconActionButton" /* 15298 */;
-import ConversationCoachmark from "ConversationCoachmark" /* 15309 */;
-import PrivateChannelButtonsDefault from "PrivateChannelButtons" /* 15311 */;
+import PhoneCallIcon from "PhoneCallIcon" /* 9313 */;
+import PhoneHangUpIcon from "PhoneHangUpIcon" /* 9315 */;
+import ForumActionCreatorsDefault from "ForumActionCreators" /* 9321 */;
+import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 9327 */;
+import showThreadBrowserModalDefault from "showThreadBrowserModal" /* 11591 */;
+import SwipeToMemberListUtils from "SwipeToMemberListUtils" /* 12548 */;
+import useSearchContext from "useSearchContext" /* 12624 */;
+import TrackingDefault from "Tracking" /* 12647 */;
+import GuildDirectorySearchModalActionCreatorsDefault from "GuildDirectorySearchModalActionCreators" /* 13947 */;
+import closeAndExitAppChannelDefault from "closeAndExitAppChannel" /* 14469 */;
+import IconActionButtonDefault from "IconActionButton" /* 15302 */;
+import ConversationCoachmark from "ConversationCoachmark" /* 15313 */;
+import PrivateChannelButtonsDefault from "PrivateChannelButtons" /* 15315 */;
 import noop from "module_19" /* 19 */;
 import ActiveThreadsStore from "ActiveThreadsStore" /* 6331 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
@@ -423,7 +423,7 @@ export default function ChannelActions(channelId) {
   const obj3 = { style: containerStyle, children: null };
   if (obj2.useHasForumSearchQuery(channelId)) {
     const obj4 = { channelId };
-    let tmp4Result = closure_14(tmp(15310).ForumChannelCloseSearchButton, obj4);
+    let tmp4Result = closure_14(tmp(15314).ForumChannelCloseSearchButton, obj4);
   } else {
     if (!isDM) {
       if (!isMultiUserDM) {

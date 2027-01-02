@@ -1,6 +1,6 @@
-// === Module 13562: useIsCheckpointWide ===
+// === Module 13571: useIsCheckpointWide ===
 
-// Module 13562 (useIsCheckpointWide)
+// Module 13571 (useIsCheckpointWide)
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1503 */;
 import size from "module_2" /* 2 */;
 

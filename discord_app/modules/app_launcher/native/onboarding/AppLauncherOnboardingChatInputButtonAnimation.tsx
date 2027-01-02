@@ -1,6 +1,6 @@
-// === Module 13893: AppLauncherOnboardingChatInputButtonAnimation ===
+// === Module 13900: AppLauncherOnboardingChatInputButtonAnimation ===
 
-// Module 13893 (AppLauncherOnboardingChatInputButtonAnimation)
+// Module 13900 (AppLauncherOnboardingChatInputButtonAnimation)
 import Discord from "Discord" /* 0 */;
 import logAppStart from "logAppStart" /* 1 */;
 import initialize from "initialize" /* 504 */;
@@ -9,9 +9,9 @@ import _modDef1662 from "module_1662" /* 1662 */;
 import ButtonConstants from "ButtonConstants" /* 5945 */;
 import LottieAnimationViewDefault from "LottieAnimationView" /* 6809 */;
 import ClientThemesOverrides from "ClientThemesOverrides" /* 9301 */;
-import useAppLauncherOnboardingContentDefault from "useAppLauncherOnboardingContent" /* 13693 */;
-import _mod13721 from "module_13721" /* 13721 */;
-import _mod13894 from "module_13894" /* 13894 */;
+import useAppLauncherOnboardingContentDefault from "useAppLauncherOnboardingContent" /* 13700 */;
+import _mod13728 from "module_13728" /* 13728 */;
+import _mod13901 from "module_13901" /* 13901 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 
@@ -80,7 +80,7 @@ export function AppLauncherOnboardingChatInputButtonAnimation(channelId) {
   const items1 = [absoluteFill.absoluteFill, tmp.glowAnimation];
   obj4.style = items1;
   const obj5 = { collapsable: false, style: tmp.glowLottie, source: null, autoPlay: null };
-  obj5.source = _mod13894;
+  obj5.source = _mod13901;
   obj5.autoPlay = !stateFromStores;
   const items2 = [timestampProducer(LottieAnimationViewDefault, obj5), , ];
   const obj6 = { collapsable: false, style: null };
@@ -92,7 +92,7 @@ export function AppLauncherOnboardingChatInputButtonAnimation(channelId) {
   const items4 = [metroImportDefault(_modDef1662.View, obj4), ];
   const obj8 = { collapsable: false, style: tmp.trinketsLottie, source: null, autoPlay: null };
   const obj7 = { collapsable: false, style: tmp.fakeButton };
-  obj8.source = _mod13721;
+  obj8.source = _mod13728;
   obj8.autoPlay = !stateFromStores;
   items4[1] = timestampProducer(LottieAnimationViewDefault, obj8);
   obj3.children = items4;

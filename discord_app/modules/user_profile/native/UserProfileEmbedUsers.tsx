@@ -1,10 +1,10 @@
-// === Module 12548: UserProfileEmbedUsers ===
+// === Module 12559: UserProfileEmbedUsers ===
 
-// Module 12548 (UserProfileEmbedUsers)
+// Module 12559 (UserProfileEmbedUsers)
 import CodedLink from "CodedLink" /* 6028 */;
 import useDisplayProfile from "useDisplayProfile" /* 8999 */;
-import UserProfileEmbedCard from "UserProfileEmbedCard" /* 12549 */;
-import getUserProfileEmbedProfileFrame from "getUserProfileEmbedProfileFrame" /* 12555 */;
+import UserProfileEmbedCard from "UserProfileEmbedCard" /* 12560 */;
+import getUserProfileEmbedProfileFrame from "getUserProfileEmbedProfileFrame" /* 12566 */;
 import _slicedToArray from "module_32" /* 32 */;
 
 require = fn;

@@ -1,6 +1,6 @@
-// === Module 12624: SearchRecentMessageStore ===
+// === Module 12635: SearchRecentMessageStore ===
 
-// Module 12624 (SearchRecentMessageStore)
+// Module 12635 (SearchRecentMessageStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 

@@ -1,10 +1,10 @@
-// === Module 14612: PhoenixEntrypoint ===
+// === Module 14616: PhoenixEntrypoint ===
 
-// Module 14612 (PhoenixEntrypoint)
-import useIsStaffOrDeveloperSettingPredicate from "useIsStaffOrDeveloperSettingPredicate" /* 14613 */;
-import PhoenixLaunchState from "PhoenixLaunchState" /* 14614 */;
+// Module 14616 (PhoenixEntrypoint)
+import useIsStaffOrDeveloperSettingPredicate from "useIsStaffOrDeveloperSettingPredicate" /* 14617 */;
+import PhoenixLaunchState from "PhoenixLaunchState" /* 14618 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import DeveloperExperimentStore from "DeveloperExperimentStore" /* 9940 */;
+import DeveloperExperimentStore from "DeveloperExperimentStore" /* 9941 */;
 
 require = fn;
 function shouldTrackSwitchExposure(arg0, isStaffOrDeveloper) {
@@ -43,7 +43,7 @@ let closure_7 = async function _getIsPhoenixEntrypointVisible(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "Icon", done: null };
     }
   } else {
     try {
@@ -69,7 +69,7 @@ let closure_7 = async function _getIsPhoenixEntrypointVisible(arg0) {
           closure_131_2 = undefined;
           c5 = 1;
           c6 = 1;
-          return { value: "formatToPlainString", done: true };
+          return { value: "Set", done: true };
         }
       } else if (1 === tmp5) {
         if (arg0 === 1) {

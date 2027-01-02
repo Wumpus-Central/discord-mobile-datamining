@@ -1,14 +1,14 @@
-// === Module 13324: openCheckpoint ===
+// === Module 13335: openCheckpoint ===
 
-// Module 13324 (openCheckpoint)
+// Module 13335 (openCheckpoint)
 import NativeImageManagerModuleDefault from "NativeImageManagerModule" /* 2032 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5974 */;
-import CheckpointModalConstants from "CheckpointModalConstants" /* 13325 */;
-import _modDef13326 from "module_13326" /* 13326 */;
-import CheckpointActionCreators from "CheckpointActionCreators" /* 13327 */;
-import useCheckpointGuildsBarEntrypoint from "useCheckpointGuildsBarEntrypoint" /* 13328 */;
+import CheckpointModalConstants from "CheckpointModalConstants" /* 13336 */;
+import _modDef13337 from "module_13337" /* 13337 */;
+import CheckpointActionCreators from "CheckpointActionCreators" /* 13338 */;
+import useCheckpointGuildsBarEntrypoint from "useCheckpointGuildsBarEntrypoint" /* 13339 */;
 import size from "module_2" /* 2 */;
 
 const CHECKPOINT_MODAL_KEY = CheckpointModalConstants.CHECKPOINT_MODAL_KEY;
@@ -22,7 +22,7 @@ export function openCheckpoint(devtools) {
   if (obj2.isModalOpen(CHECKPOINT_MODAL_KEY)) {
     let resolved = Promise.resolve(false);
   } else {
-    const obj4 = { uri: _modDef13326 };
+    const obj4 = { uri: _modDef13337 };
     NativeImageManagerModuleDefault.preload(obj4);
     ActionSheetActionCreatorsDefault.hideAllActionSheets();
     const checkpointData = CheckpointActionCreators.fetchCheckpointData(obj);
@@ -30,7 +30,7 @@ export function openCheckpoint(devtools) {
     const result = useCheckpointGuildsBarEntrypoint.dismissCheckpointIntro(devtools);
     const tmpResult2 = useCheckpointGuildsBarEntrypoint;
     const obj6 = { source: devtools };
-    ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(13329, dependencyMap.paths), obj6, CHECKPOINT_MODAL_KEY);
+    ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(13340, dependencyMap.paths), obj6, CHECKPOINT_MODAL_KEY);
     resolved = Promise.resolve(true);
   }
   return resolved;

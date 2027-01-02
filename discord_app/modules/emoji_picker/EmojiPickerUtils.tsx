@@ -1,6 +1,6 @@
-// === Module 11748: EmojiPickerUtils ===
+// === Module 11759: EmojiPickerUtils ===
 
-// Module 11748 (EmojiPickerUtils)
+// Module 11759 (EmojiPickerUtils)
 import DurationsDefault from "Durations" /* 1088 */;
 import util from "util" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
@@ -8,8 +8,8 @@ import v1 from "v1" /* 1273 */;
 import UnicodeEmojisDefault from "UnicodeEmojis" /* 5344 */;
 import EmojiUtilsDefault from "EmojiUtils" /* 5348 */;
 import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5786 */;
-import ExpressionPickerSession from "ExpressionPickerSession" /* 11743 */;
-import ExpressionPickerGridStores from "ExpressionPickerGridStores" /* 11749 */;
+import ExpressionPickerSession from "ExpressionPickerSession" /* 11754 */;
+import ExpressionPickerGridStores from "ExpressionPickerGridStores" /* 11760 */;
 import noop from "module_19" /* 19 */;
 import EmojiStore from "EmojiStore" /* 6284 */;
 import GuildStore from "GuildStore" /* 5262 */;

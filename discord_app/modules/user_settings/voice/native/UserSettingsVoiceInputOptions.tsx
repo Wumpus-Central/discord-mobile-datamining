@@ -1,10 +1,10 @@
-// === Module 15050: UserSettingsVoiceInputOptions ===
+// === Module 15054: UserSettingsVoiceInputOptions ===
 
-// Module 15050 (UserSettingsVoiceInputOptions)
+// Module 15054 (UserSettingsVoiceInputOptions)
 import util from "util" /* 1114 */;
 import AudioActionCreatorsDefault from "AudioActionCreators" /* 5753 */;
 import showSimpleActionSheet from "showSimpleActionSheet" /* 7874 */;
-import VoiceSensitivityDefault from "VoiceSensitivity" /* 15051 */;
+import VoiceSensitivityDefault from "VoiceSensitivity" /* 15055 */;
 import noop from "module_19" /* 19 */;
 import MediaEngineStore from "MediaEngineStore" /* 2140 */;
 
@@ -95,6 +95,6 @@ export default function UserSettingsVoiceInputOptions() {
   }
   items1[1] = tmp4Result;
   obj2.children = items1;
-  return closure_8(inputMode(15044).UserSettingsTableRowGroup, obj2);
+  return closure_8(inputMode(15048).UserSettingsTableRowGroup, obj2);
 };
 export { handleInputModePress };

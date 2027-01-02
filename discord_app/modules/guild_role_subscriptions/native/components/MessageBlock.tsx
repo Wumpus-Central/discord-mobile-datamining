@@ -1,6 +1,6 @@
-// === Module 13875: MessageBlock ===
+// === Module 13882: MessageBlock ===
 
-// Module 13875 (MessageBlock)
+// Module 13882 (MessageBlock)
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import noop from "module_19" /* 19 */;

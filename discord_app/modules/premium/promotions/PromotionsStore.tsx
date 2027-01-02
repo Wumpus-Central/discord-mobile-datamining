@@ -1,20 +1,20 @@
-// === Module 9831: PromotionsStore ===
+// === Module 9832: PromotionsStore ===
 
-// Module 9831 (PromotionsStore)
+// Module 9832 (PromotionsStore)
 import applyDefault from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import MarketingSurfaceTypeUtils from "MarketingSurfaceTypeUtils" /* 9834 */;
-import MarketingSurfaceType from "MarketingSurfaceType" /* 9835 */;
-import CampaignDevToolsUtils from "CampaignDevToolsUtils" /* 9882 */;
-import selectActiveMarketingComponentDefault from "selectActiveMarketingComponent" /* 9892 */;
-import filterActiveMarketingComponentsUnprioritizedDefault from "filterActiveMarketingComponentsUnprioritized" /* 9893 */;
+import MarketingSurfaceTypeUtils from "MarketingSurfaceTypeUtils" /* 9835 */;
+import MarketingSurfaceType from "MarketingSurfaceType" /* 9836 */;
+import CampaignDevToolsUtils from "CampaignDevToolsUtils" /* 9883 */;
+import selectActiveMarketingComponentDefault from "selectActiveMarketingComponent" /* 9893 */;
+import filterActiveMarketingComponentsUnprioritizedDefault from "filterActiveMarketingComponentsUnprioritized" /* 9894 */;
 import LocaleStore from "LocaleStore" /* 2199 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
-import PromotionRecord from "PromotionRecord" /* 9832 */;
+import PromotionRecord from "PromotionRecord" /* 9833 */;
 import UserStore from "UserStore" /* 1392 */;
 import OverridePremiumTypeStore from "OverridePremiumTypeStore" /* 1393 */;
-import MarketingComponentRecord from "MarketingComponentRecord" /* 9833 */;
+import MarketingComponentRecord from "MarketingComponentRecord" /* 9834 */;
 
 require = fn;
 function createEmptyPromotionsByType() {

@@ -1,6 +1,6 @@
-// === Module 14522: CollectiblesShopGiftPurchaseSection ===
+// === Module 14526: CollectiblesShopGiftPurchaseSection ===
 
-// Module 14522 (CollectiblesShopGiftPurchaseSection)
+// Module 14526 (CollectiblesShopGiftPurchaseSection)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
@@ -176,7 +176,7 @@ export default function CollectiblesShopGiftPurchaseSection(disabled) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {

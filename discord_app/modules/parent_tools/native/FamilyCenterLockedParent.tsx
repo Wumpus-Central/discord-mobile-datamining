@@ -1,13 +1,13 @@
-// === Module 17545: FamilyCenterLockedParent ===
+// === Module 17550: FamilyCenterLockedParent ===
 
-// Module 17545 (FamilyCenterLockedParent)
+// Module 17550 (FamilyCenterLockedParent)
 import nativeDefault from "native" /* 575 */;
 import _modDef2935 from "module_2935" /* 2935 */;
 import _modDef3751 from "module_3751" /* 3751 */;
 import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 6063 */;
 import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8208 */;
-import useUserAgeGroupDefault from "useUserAgeGroup" /* 17540 */;
-import useSelectedTabDefault from "useSelectedTab" /* 17541 */;
+import useUserAgeGroupDefault from "useUserAgeGroup" /* 17545 */;
+import useSelectedTabDefault from "useSelectedTab" /* 17546 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -33,7 +33,7 @@ export default function FamilyCenterLockedParent(showDisconnect) {
   let handleTabChange;
   const tmp = closure_8();
   const tmp4 = useUserAgeGroupDefault();
-  const parentAgeLockoutCopy = handleTabChange(17546).getParentAgeLockoutCopy("teen" === tmp4);
+  const parentAgeLockoutCopy = handleTabChange(17551).getParentAgeLockoutCopy("teen" === tmp4);
   ({ title, description } = parentAgeLockoutCopy);
   handleTabChange = useSelectedTabDefault().handleTabChange;
   items = [handleTabChange];
@@ -41,7 +41,7 @@ export default function FamilyCenterLockedParent(showDisconnect) {
   const callback = noop.useCallback(() => {
     handleTabChange(FamilyCenterSubPages.REQUESTS);
   }, items);
-  const obj = handleTabChange(17546);
+  const obj = handleTabChange(17551);
   const items1 = [closure_6(handleTabChange(8272).WarningIcon, { size: "lg", color: nativeDefault.colors.ICON_FEEDBACK_WARNING }), closure_6(handleTabChange(5926).Heading, { variant: "heading-xl/semibold", color: "text-strong", style: tmp.text, children: title }), closure_6(handleTabChange(5926).Text, { variant: "body-md/normal", color: "text-default", style: tmp.text, children: description }), ];
   const obj6 = { style: tmp.actions, children: null };
   const obj7 = { variant: "primary", size: "md", grow: true, text: null, onPress: null };

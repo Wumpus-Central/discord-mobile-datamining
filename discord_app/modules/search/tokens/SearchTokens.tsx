@@ -1,15 +1,15 @@
-// === Module 12623: SearchTokens ===
+// === Module 12634: SearchTokens ===
 
-// Module 12623 (SearchTokens)
+// Module 12634 (SearchTokens)
 import applyDefault from "apply" /* 12 */;
 import util from "util" /* 1114 */;
 import _modDef2178 from "module_2178" /* 2178 */;
 import UserUtilsDefault from "UserUtils" /* 5599 */;
 import useChannelName from "useChannelName" /* 6023 */;
 import AutocompleteUtilsDefault from "AutocompleteUtils" /* 6270 */;
-import QueryTokenizer from "QueryTokenizer" /* 12620 */;
-import SearchTokensUtils from "SearchTokensUtils" /* 12627 */;
-import SearchTokenStreamerModeUtils from "SearchTokenStreamerModeUtils" /* 12628 */;
+import QueryTokenizer from "QueryTokenizer" /* 12631 */;
+import SearchTokensUtils from "SearchTokensUtils" /* 12638 */;
+import SearchTokenStreamerModeUtils from "SearchTokenStreamerModeUtils" /* 12639 */;
 import _slicedToArray from "module_32" /* 32 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildChannelStore_mod from "GuildChannelStore" /* 5329 */;
@@ -17,8 +17,8 @@ import RelationshipStore from "RelationshipStore" /* 5340 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;
 import StreamerModeStore from "StreamerModeStore" /* 5600 */;
 import UserStore from "UserStore" /* 1392 */;
-import SearchRecentMessageStore from "SearchRecentMessageStore" /* 12624 */;
-import SelectedSearchContextStore from "SelectedSearchContextStore" /* 12625 */;
+import SearchRecentMessageStore from "SearchRecentMessageStore" /* 12635 */;
+import SelectedSearchContextStore from "SelectedSearchContextStore" /* 12636 */;
 
 require = fn;
 function getShortcuts() {
@@ -284,7 +284,7 @@ function isValidChannelAutocomplete(token, items) {
         flag = flag2;
       }
     }
-    obj2 = replaced(12626);
+    obj2 = replaced(12637);
   }
   return flag;
 }

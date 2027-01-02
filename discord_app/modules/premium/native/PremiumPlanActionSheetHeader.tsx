@@ -11,9 +11,9 @@ import _modDef6211 from "module_6211" /* 6211 */;
 import _modDef6212 from "module_6212" /* 6212 */;
 import _modDef6213 from "module_6213" /* 6213 */;
 import PremiumPill from "PremiumPill" /* 6214 */;
-import PremiumImages from "PremiumImages" /* 10356 */;
-import PremiumImage from "PremiumImage" /* 10357 */;
-import _modDef10449 from "module_10449" /* 10449 */;
+import PremiumImages from "PremiumImages" /* 10357 */;
+import PremiumImage from "PremiumImage" /* 10358 */;
+import _modDef10450 from "module_10450" /* 10450 */;
 import noop from "module_19" /* 19 */;
 
 const PremiumUtilsDefault = PremiumUtils;
@@ -102,7 +102,7 @@ export default function PremiumPlanActionSheetHeader(arg0) {
     } else if (TIER_0.TIER_1 === premiumType) {
       tier1Wumpus = PremiumImages.PremiumImages.tier1Wumpus;
     } else if (TIER_0.TIER_2 === premiumType) {
-      tier1Wumpus = _modDef10449;
+      tier1Wumpus = _modDef10450;
     }
     const obj7 = { image: tier1Wumpus, style: null, resizeMode: "contain" };
     const items2 = [tmp.imgWumpus, ];

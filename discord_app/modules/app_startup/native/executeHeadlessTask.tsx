@@ -1,13 +1,13 @@
-// === Module 21579: executeHeadlessTask ===
+// === Module 21592: executeHeadlessTask ===
 
-// Module 21579 (executeHeadlessTask)
+// Module 21592 (executeHeadlessTask)
 import LoggerDefault from "Logger" /* 3 */;
 import TTITrackerDefault from "TTITracker" /* 9 */;
 import fast_connect from "fast_connect" /* 15 */;
 import SentryUtilsDefault from "SentryUtils" /* 1245 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import RequestGatewaySocketAll from "RequestGatewaySocket" /* 11712 */;
-import PauseGatewaySocketAll from "PauseGatewaySocket" /* 16221 */;
+import RequestGatewaySocketAll from "RequestGatewaySocket" /* 11723 */;
+import PauseGatewaySocketAll from "PauseGatewaySocket" /* 16225 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 
@@ -29,7 +29,7 @@ let closure_10 = async function _executeHeadlessTask() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -367,7 +367,7 @@ let closure_10 = async function _executeHeadlessTask() {
   })();
 };
 const AppState = fn(17).AppState;
-const NativeAppStartup = fn(20707);
+const NativeAppStartup = fn(20720);
 ({ initHeadlessTask: metroImportDefault, applicationReady: closure_8 } = NativeAppStartup);
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const size = fn(2);

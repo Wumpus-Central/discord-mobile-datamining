@@ -1,10 +1,10 @@
-// === Module 20977: editorUtils ===
+// === Module 20990: editorUtils ===
 
-// Module 20977 (editorUtils)
+// Module 20990 (editorUtils)
 import HTTPUtils from "HTTPUtils" /* 1289 */;
 import V6OrEarlierAPIError from "V6OrEarlierAPIError" /* 6079 */;
-import GuildSpaceTypes from "GuildSpaceTypes" /* 10860 */;
-import guildSpaceWidgetLayout from "guildSpaceWidgetLayout" /* 20978 */;
+import GuildSpaceTypes from "GuildSpaceTypes" /* 10861 */;
+import guildSpaceWidgetLayout from "guildSpaceWidgetLayout" /* 20991 */;
 import _slicedToArray from "module_32" /* 32 */;
 
 require = fn;
@@ -31,9 +31,9 @@ function createDraftWidget(type, name, locked) {
 }
 let c3 = "draft:";
 let closure_4 = 0;
-let items = [fn(10860).GuildSpaceWidgetType.LEADERBOARD, fn(10860).GuildSpaceWidgetType.WHITEBOARD];
+let items = [fn(10861).GuildSpaceWidgetType.LEADERBOARD, fn(10861).GuildSpaceWidgetType.WHITEBOARD];
 const items1 = [items, ];
-const items2 = [fn(10860).GuildSpaceWidgetType.POPULAR_GAMES];
+const items2 = [fn(10861).GuildSpaceWidgetType.POPULAR_GAMES];
 items1[1] = items2;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/guild_space/editorUtils.tsx");

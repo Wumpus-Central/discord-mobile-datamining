@@ -1,6 +1,6 @@
-// === Module 12610: getRenderedMessages ===
+// === Module 12621: getRenderedMessages ===
 
-// Module 12610 (getRenderedMessages)
+// Module 12621 (getRenderedMessages)
 import ReferencedMessageStore from "ReferencedMessageStore" /* 8612 */;
 
 const MessageTypes = fn(1071).MessageTypes;

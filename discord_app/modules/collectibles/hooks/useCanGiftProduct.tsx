@@ -1,6 +1,6 @@
-// === Module 15465: useCanGiftProduct ===
+// === Module 15469: useCanGiftProduct ===
 
-// Module 15465 (useCanGiftProduct)
+// Module 15469 (useCanGiftProduct)
 import CollectiblesItemType from "CollectiblesItemType" /* 2121 */;
 import PremiumUtilsDefault from "PremiumUtils" /* 2183 */;
 import BillingPlatformUtils from "BillingPlatformUtils" /* 2196 */;

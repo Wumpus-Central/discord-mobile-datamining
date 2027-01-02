@@ -14,7 +14,7 @@ import ImageIcon from "ImageIcon" /* 6978 */;
 import Card from "Card" /* 7025 */;
 import TextInput from "TextInput" /* 7136 */;
 import TextArea from "TextArea" /* 7621 */;
-import UploadIcon from "UploadIcon" /* 10340 */;
+import UploadIcon from "UploadIcon" /* 10341 */;
 import MagicWandIcon from "MagicWandIcon" /* 11172 */;
 import ImagePlusIcon from "ImagePlusIcon" /* 11175 */;
 import _slicedToArray from "module_32" /* 32 */;
@@ -33,7 +33,7 @@ let closure_11 = async function _pickConjureAppImage() {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "Icon", done: null };
     }
   } else {
     try {
@@ -170,7 +170,7 @@ function useConjureAppImagePicker(onChange) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -208,7 +208,7 @@ function useConjureAppImagePicker(onChange) {
         } else if (1 === tmp7) {
           c2 = 0;
           c4 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         } else if (arg0 === 1) {
           c4 = 3;
           throw value;

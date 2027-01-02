@@ -1,6 +1,6 @@
-// === Module 14749: UserSettingsPremiumGuildSubscriptions ===
+// === Module 14753: UserSettingsPremiumGuildSubscriptions ===
 
-// Module 14749 (UserSettingsPremiumGuildSubscriptions)
+// Module 14753 (UserSettingsPremiumGuildSubscriptions)
 import util from "util" /* 1114 */;
 import user from "user" /* 1405 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2198 */;
@@ -10,11 +10,11 @@ import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreat
 import UserSettingsUtils from "UserSettingsUtils" /* 7531 */;
 import SubscriptionPlanActionCreators from "SubscriptionPlanActionCreators" /* 7917 */;
 import actions_BoostingActionCreators from "actions/BoostingActionCreators" /* 8691 */;
-import GuildBoostSlotsInventoryDefault from "GuildBoostSlotsInventory" /* 14750 */;
-import BoostingUnavailablePillDefault from "BoostingUnavailablePill" /* 14764 */;
-import BoostingCountDownPillDefault from "BoostingCountDownPill" /* 14766 */;
-import TopPatternIllustration from "TopPatternIllustration" /* 14768 */;
-import GuildBoostingUpsellDefault from "GuildBoostingUpsell" /* 14775 */;
+import GuildBoostSlotsInventoryDefault from "GuildBoostSlotsInventory" /* 14754 */;
+import BoostingUnavailablePillDefault from "BoostingUnavailablePill" /* 14768 */;
+import BoostingCountDownPillDefault from "BoostingCountDownPill" /* 14770 */;
+import TopPatternIllustration from "TopPatternIllustration" /* 14772 */;
+import GuildBoostingUpsellDefault from "GuildBoostingUpsell" /* 14779 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1392 */;
 import BillingInfoStore from "BillingInfoStore" /* 2184 */;
@@ -161,8 +161,8 @@ export default function ConnectedUserSettingsPremiumGuildSubscriptions(route) {
   const tmp3 = flag(8570)({ forceFetch: true });
   isInReverseTrial = require("ReverseTrialUtils").useIsInReverseTrial();
   const tmpResult = require("ReverseTrialUtils");
-  fpDurationText = flag(14691)(endsAt, tmp(14691).CountDownMessageTypes.LONG_TIME_LEFT);
-  const tmp4 = flag(14691);
+  fpDurationText = flag(14695)(endsAt, tmp(14695).CountDownMessageTypes.LONG_TIME_LEFT);
+  const tmp4 = flag(14695);
   items = [GuildBoostSlotStore, BillingInfoStore, SubscriptionPlanStore, UserStore];
   const stateFromStoresObject = require("initialize").useStateFromStoresObject(items, () => {
     const obj = { hasFetchedSlots: GuildBoostSlotStore.hasFetched, hasSlots: Object.keys(GuildBoostSlotStore.boostSlots).length > 0, hasAvailableSlots: null, hasFetchedSubscriptionPlans: null, isFetchingSubscriptionPlans: null, isFetchingPaymentSources: null, shouldFetchSubscriptionPlans: null, fractionalState: null, isInReverseTrial: null, fpDurationText: null, premiumGroupRole: null };

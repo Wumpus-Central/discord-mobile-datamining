@@ -1,6 +1,6 @@
-// === Module 11397: ConjureHomeTypes ===
+// === Module 11394: ConjureHomeTypes ===
 
-// Module 11397 (ConjureHomeTypes)
+// Module 11394 (ConjureHomeTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/home/ConjureHomeTypes.tsx");

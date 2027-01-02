@@ -1,11 +1,11 @@
-// === Module 17314: HexagonCampaignDaysLeftBadge ===
+// === Module 17319: HexagonCampaignDaysLeftBadge ===
 
-// Module 17314 (HexagonCampaignDaysLeftBadge)
+// Module 17319 (HexagonCampaignDaysLeftBadge)
 import util from "util" /* 1114 */;
 import _modDef4883 from "module_4883" /* 4883 */;
 import ClockIcon from "ClockIcon" /* 6144 */;
 import Badge from "Badge" /* 7039 */;
-import useHexagonCampaignDaysLeft from "useHexagonCampaignDaysLeft" /* 17315 */;
+import useHexagonCampaignDaysLeft from "useHexagonCampaignDaysLeft" /* 17320 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

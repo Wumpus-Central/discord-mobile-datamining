@@ -1,11 +1,11 @@
-// === Module 21376: FormImagePicker ===
+// === Module 21389: FormImagePicker ===
 
-// Module 21376 (FormImagePicker)
+// Module 21389 (FormImagePicker)
 import nativeDefault from "native" /* 575 */;
 import ImageLoaderUtils from "ImageLoaderUtils" /* 1453 */;
 import FastImageDefault from "FastImage" /* 6122 */;
 import utils_UploadUtilsDefault from "utils/UploadUtils" /* 6747 */;
-import TouchableHitBoxDefault from "TouchableHitBox" /* 13253 */;
+import TouchableHitBoxDefault from "TouchableHitBox" /* 13264 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 
@@ -35,7 +35,7 @@ let closure_11 = async function _pickImage() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -72,7 +72,7 @@ let closure_11 = async function _pickImage() {
             closure_130_0(obj);
           }
           c4 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } catch (tmp17) {
         c4 = tmp;

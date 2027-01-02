@@ -1,6 +1,6 @@
-// === Module 11604: useFormattedMessagePreview ===
+// === Module 11615: useFormattedMessagePreview ===
 
-// Module 11604 (useFormattedMessagePreview)
+// Module 11615 (useFormattedMessagePreview)
 import apply from "apply" /* 12 */;
 import MessageTypes from "MessageTypes" /* 1087 */;
 import util from "util" /* 1114 */;

@@ -1,6 +1,6 @@
-// === Module 15213: ConjureWorkingWand ===
+// === Module 15217: ConjureWorkingWand ===
 
-// Module 15213 (ConjureWorkingWand)
+// Module 15217 (ConjureWorkingWand)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import _mod1662 from "module_1662" /* 1662 */;

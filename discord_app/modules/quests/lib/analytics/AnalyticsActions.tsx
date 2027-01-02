@@ -1,20 +1,20 @@
-// === Module 9938: AnalyticsActions ===
+// === Module 9939: AnalyticsActions ===
 
-// Module 9938 (AnalyticsActions)
+// Module 9939 (AnalyticsActions)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5786 */;
 import SessionHeartbeatScheduler from "SessionHeartbeatScheduler" /* 6238 */;
 import QuestTypes from "QuestTypes" /* 6275 */;
 import AdCreativeType from "AdCreativeType" /* 6279 */;
-import SessionAdGenerator from "SessionAdGenerator" /* 9941 */;
-import QuestDataUtils from "QuestDataUtils" /* 9943 */;
-import utils_QuestUtils from "utils/QuestUtils" /* 9944 */;
-import QuestTaskUtils from "QuestTaskUtils" /* 9946 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 9949 */;
+import SessionAdGenerator from "SessionAdGenerator" /* 9942 */;
+import QuestDataUtils from "QuestDataUtils" /* 9944 */;
+import utils_QuestUtils from "utils/QuestUtils" /* 9945 */;
+import QuestTaskUtils from "QuestTaskUtils" /* 9947 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 9950 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import DevToolsSettingsStore from "DevToolsSettingsStore" /* 9939 */;
+import DevToolsSettingsStore from "DevToolsSettingsStore" /* 9940 */;
 import DeveloperOptionsStore from "DeveloperOptionsStore" /* 1365 */;
-import QuestStore from "QuestStore" /* 9899 */;
+import QuestStore from "QuestStore" /* 9900 */;
 
 require = fn;
 function getCommonProperties(adContentId, sourceQuestContent, QUEST, shouldExtendSession) {
@@ -184,7 +184,7 @@ let closure_13 = async function _getCommonClickEventProperties(arg0) {
       const obj4 = { value, done: true };
       return obj4;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "Icon", done: null };
     }
   } else {
     try {
@@ -211,7 +211,7 @@ let closure_13 = async function _getCommonClickEventProperties(arg0) {
           closure_130_7 = undefined;
           c4 = 1;
           c5 = 1;
-          return { value: "formatToPlainString", done: true };
+          return { value: "Set", done: true };
         }
       } else if (1 === tmp5) {
         if (arg0 === 1) {
@@ -312,10 +312,10 @@ let closure_14 = async function _trackQuestContentClicked() {
   obj6.shouldExtendSession = closure_134_0(closure_134_2[7]).isBillableQuestContent(closure_135_1);
   obj6.sourceQuestContent = closure_135_8;
   set(obj6);
-  await "JSON";
+  await "Icon";
   closure_7 = tmp2;
   ({ questId: closure_135_0, questContent: closure_135_1, questContentCTA: closure_135_2, questContentPosition: closure_135_3, questContentRowIndex: closure_135_4, impressionId: closure_135_5, clickId: closure_135_6, trackGuildAndChannelMetadata: closure_135_7, sourceQuestContent: closure_135_8 } = closure_0);
-  return "formatToPlainString";
+  return "Set";
 };
 let closure_15 = async function _trackAdContentClicked() {
   dependencyMap = closure_131_11;
@@ -326,10 +326,10 @@ let closure_15 = async function _trackAdContentClicked() {
   obj5.shouldExtendSession = closure_131_0(closure_131_2[7]).isBillableQuestContent(closure_132_3);
   obj5.sourceQuestContent = closure_132_9;
   dependencyMap(obj5);
-  await "JSON";
+  await "Icon";
   closure_4 = tmp2;
   ({ adContentId: closure_132_0, relatedQuestId: closure_132_1, adCreativeType: closure_132_2, questContent: closure_132_3, questContentCTA: closure_132_4, questContentPosition: closure_132_5, questContentRowIndex: closure_132_6, impressionId: closure_132_7, trackGuildAndChannelMetadata: closure_132_8, sourceQuestContent: closure_132_9 } = closure_0);
-  return "formatToPlainString";
+  return "Set";
 };
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const items = [, , ];

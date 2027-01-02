@@ -1,15 +1,15 @@
-// === Module 9390: EditGuildEventModal ===
+// === Module 9391: EditGuildEventModal ===
 
-// Module 9390 (EditGuildEventModal)
+// Module 9391 (EditGuildEventModal)
 import nativeDefault from "native" /* 575 */;
 import KeyboardManagerUtilsAll from "KeyboardManagerUtils" /* 2027 */;
-import GuildScheduledEventsActionCreatorsDefault from "GuildScheduledEventsActionCreators" /* 9355 */;
-import EditGuildEventUtils from "EditGuildEventUtils" /* 9356 */;
-import EntityUtils from "EntityUtils" /* 9357 */;
-import useGetEventChannelsByType from "useGetEventChannelsByType" /* 9391 */;
-import EditGuildEventWhereDefault from "EditGuildEventWhere" /* 9392 */;
-import EditGuildEventDetailsDefault from "EditGuildEventDetails" /* 9456 */;
-import EditGuildEventPreviewDefault from "EditGuildEventPreview" /* 9457 */;
+import GuildScheduledEventsActionCreatorsDefault from "GuildScheduledEventsActionCreators" /* 9356 */;
+import EditGuildEventUtils from "EditGuildEventUtils" /* 9357 */;
+import EntityUtils from "EntityUtils" /* 9358 */;
+import useGetEventChannelsByType from "useGetEventChannelsByType" /* 9392 */;
+import EditGuildEventWhereDefault from "EditGuildEventWhere" /* 9393 */;
+import EditGuildEventDetailsDefault from "EditGuildEventDetails" /* 9457 */;
+import EditGuildEventPreviewDefault from "EditGuildEventPreview" /* 9458 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -47,7 +47,7 @@ export default noop.memo(function EditGuildEventModal(guild) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -75,7 +75,7 @@ export default noop.memo(function EditGuildEventModal(guild) {
           return obj;
         } else if (null == value) {
           c2 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         } else {
           if (!closure_128_5) {
             const AccessibilityAnnouncer = tmp4(5407).AccessibilityAnnouncer;

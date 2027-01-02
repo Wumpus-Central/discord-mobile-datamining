@@ -1,6 +1,6 @@
-// === Module 17680: OrbWalletCards ===
+// === Module 17685: OrbWalletCards ===
 
-// Module 17680 (OrbWalletCards)
+// Module 17685 (OrbWalletCards)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import _modDef2503 from "module_2503" /* 2503 */;
@@ -16,14 +16,14 @@ import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7835 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7862 */;
 import IconButton from "IconButton" /* 8274 */;
 import _modDef8791 from "module_8791" /* 8791 */;
-import _modDef13800 from "module_13800" /* 13800 */;
-import VirtualCurrencyAnalyticsUtil from "VirtualCurrencyAnalyticsUtil" /* 17673 */;
-import ControllerSpotIllustration from "ControllerSpotIllustration" /* 17686 */;
+import _modDef13807 from "module_13807" /* 13807 */;
+import VirtualCurrencyAnalyticsUtil from "VirtualCurrencyAnalyticsUtil" /* 17678 */;
+import ControllerSpotIllustration from "ControllerSpotIllustration" /* 17691 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import OrbChallengesStore from "OrbChallengesStore" /* 16341 */;
+import OrbChallengesStore from "OrbChallengesStore" /* 16345 */;
 import "LocalSvg";
-import LocalSvg from "LocalSvg" /* 15920 */;
+import LocalSvg from "LocalSvg" /* 15924 */;
 
 require = fn;
 function getPrimaryCardCandidates(orbBalance) {
@@ -132,7 +132,7 @@ function OrbWalletShopPrimaryCard(arg0) {
   obj.subTextDescription = intl3.string(_modDef2503.HACucK);
   const intl4 = util.intl;
   obj.buttonText = intl4.string(_modDef2503["7raRgL"]);
-  obj.buttonIcon = _modDef13800;
+  obj.buttonIcon = _modDef13807;
   obj.onCtaPress = onCtaPress;
   obj.onClose = onClose;
   return <BaseOrbWalletPrimaryCard title={null} graphic={null} graphicAccessibilityLabel={null} subTextDescription={null} buttonText={null} buttonIcon={null} buttonVariant="primary" buttonSize="sm" onCtaPress={null} onClose={null} />;
@@ -176,10 +176,10 @@ let obj7 = { flex: 1, gap: nativeDefault.space.PX_4 };
 obj4.primaryCardCloseButton = { position: "absolute", top: nativeDefault.space.PX_4, end: nativeDefault.space.PX_4 };
 let closure_16 = createStyles.createStyles(obj4);
 let size = { asset: null, width: 56, height: 37 };
-size.asset = fn(17681);
+size.asset = fn(17686);
 const graphic = <LocalSvg asset={null} width={56} height={37} />;
 const size1 = { asset: null, width: 50, height: 37 };
-size1.asset = fn(17682);
+size1.asset = fn(17687);
 const graphic2 = <LocalSvg asset={null} width={50} height={37} />;
 size = fn(2);
 let result = size.fileFinishedImporting("modules/virtual_currency/native/orb_wallet/OrbWalletCards.tsx");
@@ -187,15 +187,15 @@ let result = size.fileFinishedImporting("modules/virtual_currency/native/orb_wal
 export { OrbWalletPrimaryCardType };
 export { getPrimaryCardCandidates };
 export function useOrbWalletPrimaryCard(balance) {
-  orbWalletAnalyticsPage = orbWalletAnalyticsPage(17675).useOrbWalletAnalyticsPage();
-  let obj = orbWalletAnalyticsPage(17675);
-  const isPremiumSubscriber = orbWalletAnalyticsPage(15421).useIsPremiumSubscriber(PremiumTypes.TIER_2);
-  obj2 = orbWalletAnalyticsPage(15421);
+  orbWalletAnalyticsPage = orbWalletAnalyticsPage(17680).useOrbWalletAnalyticsPage();
+  let obj = orbWalletAnalyticsPage(17680);
+  const isPremiumSubscriber = orbWalletAnalyticsPage(15425).useIsPremiumSubscriber(PremiumTypes.TIER_2);
+  obj2 = orbWalletAnalyticsPage(15425);
   items = [OrbChallengesStore];
   const stateFromStores = orbWalletAnalyticsPage(504).useStateFromStores(items, () => OrbChallengesStore.nitroGatedOrbMultiplier);
   let obj4 = { userHasPremium: isPremiumSubscriber, orbBalance: balance, isOrbsArcadeEnabled: null, hasNitroGatedOrbMultiplier: null };
   let obj3 = orbWalletAnalyticsPage(504);
-  obj4.isOrbsArcadeEnabled = orbWalletAnalyticsPage(17683).useCanShowOrbsArcadeCard();
+  obj4.isOrbsArcadeEnabled = orbWalletAnalyticsPage(17688).useCanShowOrbsArcadeCard();
   obj4.hasNitroGatedOrbMultiplier = null != stateFromStores;
   const arr2 = getPrimaryCardCandidates(obj4);
   const first = arr2[0];
@@ -206,10 +206,10 @@ export function useOrbWalletPrimaryCard(balance) {
   if (cardType == null) {
     cardType = null;
   }
-  let obj5 = orbWalletAnalyticsPage(17683);
+  let obj5 = orbWalletAnalyticsPage(17688);
   const obj6 = { groupName: constants2.ORB_WALLET, bypassAutoDismiss: true };
-  const tmpResult = orbWalletAnalyticsPage(9917);
-  [importDefault, tmp9] = cardType1(orbWalletAnalyticsPage(9917).useSelectedDismissibleContent(arr2.map((dismissibleContent) => dismissibleContent.dismissibleContent), { groupName: constants2.ORB_WALLET, bypassAutoDismiss: true }), 2);
+  const tmpResult = orbWalletAnalyticsPage(9918);
+  [importDefault, tmp9] = cardType1(orbWalletAnalyticsPage(9918).useSelectedDismissibleContent(arr2.map((dismissibleContent) => dismissibleContent.dismissibleContent), { groupName: constants2.ORB_WALLET, bypassAutoDismiss: true }), 2);
   dependencyMap = tmp9;
   const found = arr2.find((dismissibleContent) => dismissibleContent.dismissibleContent === importDefault);
   cardType1 = undefined;
@@ -219,9 +219,9 @@ export function useOrbWalletPrimaryCard(balance) {
   if (cardType1 == null) {
     cardType1 = null;
   }
-  const tmp8 = cardType1(orbWalletAnalyticsPage(9917).useSelectedDismissibleContent(arr2.map((dismissibleContent) => dismissibleContent.dismissibleContent), { groupName: constants2.ORB_WALLET, bypassAutoDismiss: true }), 2);
+  const tmp8 = cardType1(orbWalletAnalyticsPage(9918).useSelectedDismissibleContent(arr2.map((dismissibleContent) => dismissibleContent.dismissibleContent), { groupName: constants2.ORB_WALLET, bypassAutoDismiss: true }), 2);
   const analyticsLocations = useAnalyticsLocationsDefault(AnalyticsLocationDefault.ORB_WALLET_PRIMARY_CARD).analyticsLocations;
-  const openNitroCheckoutFromOrbWallet = orbWalletAnalyticsPage(17675).useOpenNitroCheckoutFromOrbWallet(AnalyticsLocationDefault.ORB_WALLET_PRIMARY_CARD_NITRO_UPSELL_CTA);
+  const openNitroCheckoutFromOrbWallet = orbWalletAnalyticsPage(17680).useOpenNitroCheckoutFromOrbWallet(AnalyticsLocationDefault.ORB_WALLET_PRIMARY_CARD_NITRO_UPSELL_CTA);
   let ctaObject;
   if (found != null) {
     ctaObject = found.ctaObject;
@@ -235,13 +235,13 @@ export function useOrbWalletPrimaryCard(balance) {
       obj2 = { pageType: orbWalletAnalyticsPage, sectionType: AnalyticsLocationDefault.ORB_WALLET_PRIMARY_CARD, ctaObject: tmp };
       VirtualCurrencyAnalyticsUtil.trackOrbsClick(obj2);
       if (cardType1 === obj.ORBS_ARCADE) {
-        obj3 = obj3(17675);
+        obj3 = obj3(17680);
         result = obj3.navigateToOrbsArcadeFromOrbWallet();
         tmp9 = tmp9(constants.TAKE_ACTION);
       } else if (tmp13 !== tmp14.SHOP_ORBS) {
         openNitroCheckoutFromOrbWallet();
       }
-      obj = obj3(17675);
+      obj = obj3(17680);
       const obj5 = { analyticsLocations };
       const result1 = obj.navigateToShopFromOrbWallet(obj5);
     }

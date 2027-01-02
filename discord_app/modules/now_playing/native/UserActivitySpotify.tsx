@@ -1,6 +1,6 @@
-// === Module 12941: UserActivitySpotify ===
+// === Module 12952: UserActivitySpotify ===
 
-// Module 12941 (UserActivitySpotify)
+// Module 12952 (UserActivitySpotify)
 import native from "native" /* 1189 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;
 import ClientInfoUtilsAll from "ClientInfoUtils" /* 1382 */;
@@ -55,7 +55,7 @@ let closure_14 = async function _openUrl(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "Icon", done: null };
     }
   } else {
     try {
@@ -84,7 +84,7 @@ let closure_14 = async function _openUrl(arg0) {
           closure_131_3 = undefined;
           c6 = 1;
           c7 = 1;
-          return { value: "formatToPlainString", done: true };
+          return { value: "Set", done: true };
         }
       } else if (1 === tmp7) {
         if (arg0 === 1) {
@@ -346,7 +346,7 @@ export function SpotifyPlayButton(activity) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {

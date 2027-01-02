@@ -1,9 +1,9 @@
-// === Module 12571: SelectedConversationStore ===
+// === Module 12582: SelectedConversationStore ===
 
-// Module 12571 (SelectedConversationStore)
+// Module 12582 (SelectedConversationStore)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
-import ConversationConsumerStore from "ConversationConsumerStore" /* 12572 */;
+import ConversationConsumerStore from "ConversationConsumerStore" /* 12583 */;
 
 function resetState() {
   c1 = null;

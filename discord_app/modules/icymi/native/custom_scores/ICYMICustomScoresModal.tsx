@@ -1,6 +1,6 @@
-// === Module 19482: ICYMICustomScoresModal ===
+// === Module 19507: ICYMICustomScoresModal ===
 
-// Module 19482 (ICYMICustomScoresModal)
+// Module 19507 (ICYMICustomScoresModal)
 import nativeDefault from "native" /* 575 */;
 import noop from "module_19" /* 19 */;
 
@@ -9,7 +9,7 @@ const require = globalThis.__r;
 const require = fn;
 const jsxProd = fn(21);
 ({ jsx: c3, jsxs: closure_4 } = jsxProd);
-const NativeStackNavigator = fn(10893);
+const NativeStackNavigator = fn(10894);
 let closure_5 = NativeStackNavigator.createNativeStackNavigator();
 const createStyles = fn(5398);
 const obj3 = { header: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW } };
@@ -44,11 +44,11 @@ export default function ICYMICustomScoresModal() {
         const intl = closure_0(1114).intl;
         obj.title = intl.string(closure_0(1114).t.jVshKt);
         obj.headerLeft = closure_0(9285).getRenderModalCloseImage(navigation.navigation);
-        const merged = Object.assign(closure_1(10903)());
+        const merged = Object.assign(closure_1(10904)());
         return obj;
       },
       getComponent() {
-        return closure_0(19483).default;
+        return closure_0(19508).default;
       }
     }),
     closure_3(closure_5.Screen, {
@@ -58,7 +58,7 @@ export default function ICYMICustomScoresModal() {
         return obj;
       },
       getComponent() {
-        return closure_0(19484).default;
+        return closure_0(19509).default;
       }
     })
   ];

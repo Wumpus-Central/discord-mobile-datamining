@@ -1,19 +1,19 @@
-// === Module 20169: AddFriendsScreen ===
+// === Module 20182: AddFriendsScreen ===
 
-// Module 20169 (AddFriendsScreen)
+// Module 20182 (AddFriendsScreen)
 import applyDefault from "apply" /* 12 */;
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5978 */;
 import InstantInviteActionCreatorsDefault from "InstantInviteActionCreators" /* 8163 */;
-import ContactSyncModalActionCreators from "ContactSyncModalActionCreators" /* 14310 */;
-import ContactSyncUtils from "ContactSyncUtils" /* 14314 */;
-import IncomingRequestRow from "IncomingRequestRow" /* 20172 */;
-import ContactSuggestionRow from "ContactSuggestionRow" /* 20174 */;
+import ContactSyncModalActionCreators from "ContactSyncModalActionCreators" /* 14314 */;
+import ContactSyncUtils from "ContactSyncUtils" /* 14318 */;
+import IncomingRequestRow from "IncomingRequestRow" /* 20185 */;
+import ContactSuggestionRow from "ContactSuggestionRow" /* 20187 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import GameRelationshipStore from "GameRelationshipStore" /* 10019 */;
+import GameRelationshipStore from "GameRelationshipStore" /* 10020 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
 import UserStore from "UserStore" /* 1392 */;
 
@@ -43,7 +43,7 @@ let closure_23 = async function _handleShare() {
   obj8.message = intl2.formatToPlainString(closure_130_0(closure_130_2[16]).t.PJf9P9, { link: closure_130_1(closure_130_2[17])(code) });
   obj8.location = closure_130_14.ADD_FRIENDS_MODAL;
   closure_129_0(obj8);
-  await "JSON";
+  await "Icon";
   const intl = closure_130_0(closure_130_2[16]).intl;
   closure_130_0(closure_130_2[15]).presentError(intl.string(closure_130_0(closure_130_2[16]).t.R0RpRX));
   { link: closure_130_1(closure_130_2[17])(code) };
@@ -59,10 +59,10 @@ function areHydratedGameFriendRequestRowStatesEqual(arr, arg1) {
 }
 get_ActivityIndicator = fn(17);
 ({ View: closure_6, ScrollView: metroImportDefault } = get_ActivityIndicator);
-const Sections = fn(14334).Sections;
+const Sections = fn(14338).Sections;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_12, AnalyticsSections: map1, InstantInviteSources: closure_14, RelationshipTypes: closure_15 } = Constants);
-const ContactPermissions = fn(14312).ContactPermissions;
+const ContactPermissions = fn(14316).ContactPermissions;
 const jsxProd = fn(21);
 ({ jsx: closure_17, jsxs: closure_18 } = jsxProd);
 let closure_19 = { FIND_FRIENDS: 0, [0]: "FIND_FRIENDS", INCOMING_FRIEND_REQUESTS: 1, [1]: "INCOMING_FRIEND_REQUESTS", INCOMING_GAME_FRIEND_REQUESTS: 2, [2]: "INCOMING_GAME_FRIEND_REQUESTS", CONTACT_SUGGESTIONS: 3, [3]: "CONTACT_SUGGESTIONS" };

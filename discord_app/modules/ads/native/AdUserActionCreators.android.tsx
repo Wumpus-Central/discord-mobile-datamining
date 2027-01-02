@@ -1,11 +1,11 @@
-// === Module 9953: AdUserActionCreators ===
+// === Module 9954: AdUserActionCreators ===
 
-// Module 9953 (AdUserActionCreators)
+// Module 9954 (AdUserActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import NativeAdsModuleDefault from "NativeAdsModule" /* 9954 */;
+import NativeAdsModuleDefault from "NativeAdsModule" /* 9955 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import AdUserStore from "AdUserStore" /* 9951 */;
+import AdUserStore from "AdUserStore" /* 9952 */;
 
 let closure_6 = async function _fetchAdUser(arg0) {
   if (c6 === 2) {
@@ -18,7 +18,7 @@ let closure_6 = async function _fetchAdUser(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "Icon", done: null };
     }
   } else {
     try {

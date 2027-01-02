@@ -1,6 +1,6 @@
-// === Module 17027: unavailableCommand ===
+// === Module 17032: unavailableCommand ===
 
-// Module 17027 (unavailableCommand)
+// Module 17032 (unavailableCommand)
 import Constants from "Constants" /* 1071 */;
 import RPCErrorDefault from "RPCError" /* 7965 */;
 import size from "module_2" /* 2 */;

@@ -1,10 +1,10 @@
-// === Module 14991: GuildScheduledEventPrompts ===
+// === Module 14995: GuildScheduledEventPrompts ===
 
-// Module 14991 (GuildScheduledEventPrompts)
+// Module 14995 (GuildScheduledEventPrompts)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import Form from "Form" /* 8421 */;
-import GuildScheduledEventModalActionCreators from "GuildScheduledEventModalActionCreators" /* 9350 */;
+import GuildScheduledEventModalActionCreators from "GuildScheduledEventModalActionCreators" /* 9351 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -32,7 +32,7 @@ export function ScheduleEventPrompt(isLive) {
       onPress: function handleScheduleEvent() {
           const result = GuildScheduledEventModalActionCreators.openCreateOrEditGuildEventModal(closure_1_0, { channel });
         },
-      iconSource: channel(9476),
+      iconSource: channel(9477),
       iconStyle: tmp.promptIconStyle,
       completed: isLive.isLive,
       title: null,
@@ -47,7 +47,7 @@ export function ScheduleEventPrompt(isLive) {
       onPress: function handleScheduleEvent() {
           const result = GuildScheduledEventModalActionCreators.openCreateOrEditGuildEventModal(closure_1_0, { channel });
         },
-      iconSource: channel(9476),
+      iconSource: channel(9477),
       iconStyle: tmp.promptIconStyle,
       completed: isLive.isLive,
       title: null,
@@ -69,7 +69,7 @@ export function StartEventPrompt(event) {
       onPress: function handleStartEvent() {
           const result = GuildScheduledEventModalActionCreators.openStartGuildEventModal(event, recurrenceId);
         },
-      iconSource: recurrenceId(9473),
+      iconSource: recurrenceId(9474),
       iconStyle: tmp.iconStyle,
       iconContainerStyle: null,
       completed: null,
@@ -91,7 +91,7 @@ export function StartEventPrompt(event) {
       onPress: function handleStartEvent() {
           const result = GuildScheduledEventModalActionCreators.openStartGuildEventModal(event, recurrenceId);
         },
-      iconSource: recurrenceId(9473),
+      iconSource: recurrenceId(9474),
       iconStyle: tmp.iconStyle,
       iconContainerStyle: null,
       completed: null,

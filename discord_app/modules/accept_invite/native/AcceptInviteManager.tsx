@@ -1,13 +1,13 @@
-// === Module 20738: AcceptInviteManager ===
+// === Module 20751: AcceptInviteManager ===
 
-// Module 20738 (AcceptInviteManager)
+// Module 20751 (AcceptInviteManager)
 import router_utils from "router_utils" /* 1100 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5974 */;
 import InviteTypeUtils from "InviteTypeUtils" /* 6036 */;
-import DisplayedInviteActionCreators from "DisplayedInviteActionCreators" /* 9715 */;
-import FriendInviteUtils from "FriendInviteUtils" /* 20740 */;
+import DisplayedInviteActionCreators from "DisplayedInviteActionCreators" /* 9716 */;
+import FriendInviteUtils from "FriendInviteUtils" /* 20753 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
@@ -17,7 +17,7 @@ import PermissionStore from "PermissionStore" /* 5330 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7786 */;
 
 require = fn;
-const ACCEPT_INVITE_MODAL_KEY = fn(10028).ACCEPT_INVITE_MODAL_KEY;
+const ACCEPT_INVITE_MODAL_KEY = fn(10029).ACCEPT_INVITE_MODAL_KEY;
 const Constants = fn(1071);
 ({ InviteStates: closure_10, Permissions: closure_11, Routes: closure_12 } = Constants);
 const prototype = function AcceptInviteManager() {
@@ -135,7 +135,7 @@ const prototype = function AcceptInviteManager() {
         } else {
           ActionSheetActionCreatorsDefault.hideActionSheet();
           const obj4 = { code, isRegistration: applyArgumentsResult._isRegistration, deeplinkAttemptId, inviteInstanceId };
-          ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(20739, dependencyMap.paths), obj4, ACCEPT_INVITE_MODAL_KEY);
+          ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(20752, dependencyMap.paths), obj4, ACCEPT_INVITE_MODAL_KEY);
           flag = false;
         }
       }

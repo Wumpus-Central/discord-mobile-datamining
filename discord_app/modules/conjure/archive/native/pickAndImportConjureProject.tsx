@@ -1,6 +1,6 @@
-// === Module 11404: pickAndImportConjureProject ===
+// === Module 11401: pickAndImportConjureProject ===
 
-// Module 11404 (pickAndImportConjureProject)
+// Module 11401 (pickAndImportConjureProject)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 const require = fn;
@@ -25,7 +25,7 @@ let closure_5 = async function _importArchiveBlob(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "Icon", done: null };
     }
   } else {
     try {
@@ -49,7 +49,7 @@ let closure_5 = async function _importArchiveBlob(arg0) {
           closure_129_4 = undefined;
           c5 = 1;
           c6 = 1;
-          return { value: "formatToPlainString", done: true };
+          return { value: "Set", done: true };
         }
       } else if (1 === tmp8) {
         if (arg0 === 1) {
@@ -129,7 +129,7 @@ let closure_6 = async function _pickAndImportConjureProject(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "Icon", done: null };
     }
   } else {
     try {
@@ -152,7 +152,7 @@ let closure_6 = async function _pickAndImportConjureProject(arg0) {
           closure_129_3 = undefined;
           c4 = 1;
           c5 = 1;
-          return { value: "formatToPlainString", done: true };
+          return { value: "Set", done: true };
         }
       } else if (1 === tmp7) {
         if (arg0 === 1) {
@@ -216,7 +216,7 @@ let closure_7 = async function _importPickedConjureArchiveFile(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "Icon", done: null };
     }
   } else {
     try {
@@ -241,7 +241,7 @@ let closure_7 = async function _importPickedConjureArchiveFile(arg0) {
           closure_129_5 = undefined;
           c4 = 1;
           c5 = 1;
-          return { value: "formatToPlainString", done: true };
+          return { value: "Set", done: true };
         }
       } else if (1 === tmp7) {
         if (arg0 === 1) {

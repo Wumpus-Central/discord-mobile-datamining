@@ -1,17 +1,17 @@
-// === Module 21325: CreatorBenefitsSection ===
+// === Module 21338: CreatorBenefitsSection ===
 
-// Module 21325 (CreatorBenefitsSection)
+// Module 21338 (CreatorBenefitsSection)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import shared from "shared" /* 5405 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import useThemeDefault from "useTheme" /* 6215 */;
-import AvatarRoseExample from "AvatarRoseExample" /* 21326 */;
-import AvatarLokyExample from "AvatarLokyExample" /* 21330 */;
-import AvatarGraggleExample from "AvatarGraggleExample" /* 21334 */;
-import AvatarMoatmonsturrExample from "AvatarMoatmonsturrExample" /* 21338 */;
-import StarKeySpotIllustration from "StarKeySpotIllustration" /* 21342 */;
-import StarCoinsSpotIllustration from "StarCoinsSpotIllustration" /* 21346 */;
+import AvatarRoseExample from "AvatarRoseExample" /* 21339 */;
+import AvatarLokyExample from "AvatarLokyExample" /* 21343 */;
+import AvatarGraggleExample from "AvatarGraggleExample" /* 21347 */;
+import AvatarMoatmonsturrExample from "AvatarMoatmonsturrExample" /* 21351 */;
+import StarKeySpotIllustration from "StarKeySpotIllustration" /* 21355 */;
+import StarCoinsSpotIllustration from "StarCoinsSpotIllustration" /* 21359 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -101,7 +101,7 @@ function BenefitAvatar(Avatar) {
   return hasOwnProperty(View, obj);
 }
 const View = fn(17).View;
-let closure_4 = fn(17943).CREATOR_REVENUE_SHARE_PERCENTAGE;
+let closure_4 = fn(17948).CREATOR_REVENUE_SHARE_PERCENTAGE;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
 const createStyles = fn(5398);

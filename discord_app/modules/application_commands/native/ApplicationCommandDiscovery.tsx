@@ -1,6 +1,6 @@
-// === Module 14009: ApplicationCommandDiscovery ===
+// === Module 14016: ApplicationCommandDiscovery ===
 
-// Module 14009 (ApplicationCommandDiscovery)
+// Module 14016 (ApplicationCommandDiscovery)
 import applyDefault from "apply" /* 12 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
@@ -10,11 +10,11 @@ import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5407 */;
 import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5786 */;
 import useFontScale from "useFontScale" /* 5947 */;
 import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8486 */;
-import ApplicationCommandQueryTypes from "ApplicationCommandQueryTypes" /* 10174 */;
-import _modDef11888 from "module_11888" /* 11888 */;
-import ApplicationSectionHeader from "ApplicationSectionHeader" /* 14011 */;
-import ApplicationCommandDiscoveryManager from "ApplicationCommandDiscoveryManager" /* 14012 */;
-import ApplicationCommandsCategoriesDefault from "ApplicationCommandsCategories" /* 14013 */;
+import ApplicationCommandQueryTypes from "ApplicationCommandQueryTypes" /* 10175 */;
+import _modDef11899 from "module_11899" /* 11899 */;
+import ApplicationSectionHeader from "ApplicationSectionHeader" /* 14018 */;
+import ApplicationCommandDiscoveryManager from "ApplicationCommandDiscoveryManager" /* 14019 */;
+import ApplicationCommandsCategoriesDefault from "ApplicationCommandsCategories" /* 14020 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -25,8 +25,8 @@ get_ActivityIndicator = fn(17);
 ({ View: closure_6, SectionList: metroImportDefault } = get_ActivityIndicator);
 const ApplicationCommandConstants = fn(6896);
 ({ BuiltInSectionId: closure_8, DISCOVERY_COMMANDS_QUERY_LIMIT: closure_9 } = ApplicationCommandConstants);
-const ITEM_HEIGHT = fn(14010).ITEM_HEIGHT;
-const AUTOCOMPLETE_ROW_HEIGHT = fn(11725).AUTOCOMPLETE_ROW_HEIGHT;
+const ITEM_HEIGHT = fn(14017).ITEM_HEIGHT;
+const AUTOCOMPLETE_ROW_HEIGHT = fn(11736).AUTOCOMPLETE_ROW_HEIGHT;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_12, SectionListElementType: map1 } = Constants);
 const jsxProd = fn(21);
@@ -308,7 +308,7 @@ export default function ApplicationCommandDiscovery(channel) {
     const section = item.section;
     let found;
     if (item.inputType === ApplicationCommandTypes.ApplicationCommandInputType.PLACEHOLDER) {
-      return filteredSectionId(onHeightChange(14014), {});
+      return filteredSectionId(onHeightChange(14021), {});
     } else {
       found = sectionDescriptors.find((id) => id.id === item.applicationId);
       const obj = {
@@ -324,7 +324,7 @@ export default function ApplicationCommandDiscovery(channel) {
         showIcon: item.applicationId !== section.section.id,
         guildId: found.guild_id
       };
-      return filteredSectionId(onHeightChange(14015), obj);
+      return filteredSectionId(onHeightChange(14022), obj);
     }
   };
   obj9.renderSectionHeader = function renderSectionHeader(section) {
@@ -332,7 +332,7 @@ export default function ApplicationCommandDiscovery(channel) {
     const children = [gesture(ApplicationSectionHeaderDefault, { section: section.section, guildId: channel.guild_id }, section.section.id), ];
     let tmp3Result = 0 === section.data.length;
     if (tmp3Result) {
-      const obj3 = { lightSource: _modDef11888, darkSource: _modDef11888, body: null, containerStyle: null, imageStyle: null };
+      const obj3 = { lightSource: _modDef11899, darkSource: _modDef11899, body: null, containerStyle: null, imageStyle: null };
       const intl = util.intl;
       const obj5 = { applicationName: section.section.name };
       obj3.body = intl.format(util.t.WoQXT6, obj5);

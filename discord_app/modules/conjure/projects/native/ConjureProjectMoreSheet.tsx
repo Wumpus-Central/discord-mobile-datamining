@@ -1,16 +1,16 @@
-// === Module 19651: ConjureProjectMoreSheet ===
+// === Module 19090: ConjureProjectMoreSheet ===
 
-// Module 19651 (ConjureProjectMoreSheet)
+// Module 19090 (ConjureProjectMoreSheet)
 import nativeDefault from "native" /* 575 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
 import Text_Text from "Text/Text" /* 5926 */;
-import pinConjureApp from "pinConjureApp" /* 11044 */;
+import pinConjureApp from "pinConjureApp" /* 11045 */;
 import ConjureSettingsSheet from "ConjureSettingsSheet" /* 11074 */;
 import ConjureProjectIconDefault from "ConjureProjectIcon" /* 11325 */;
-import useConjureProjectPeople from "useConjureProjectPeople" /* 11493 */;
-import openConjureShareSheetDefault from "openConjureShareSheet" /* 13079 */;
-import conjureHomeProjectState from "conjureHomeProjectState" /* 15208 */;
-import showConjureMoveProjectSheetDefault from "showConjureMoveProjectSheet" /* 19659 */;
+import useConjureProjectPeople from "useConjureProjectPeople" /* 11497 */;
+import openConjureShareSheetDefault from "openConjureShareSheet" /* 13090 */;
+import conjureHomeProjectState from "conjureHomeProjectState" /* 15212 */;
+import showConjureMoveProjectSheetDefault from "showConjureMoveProjectSheet" /* 19097 */;
 import noop from "module_19" /* 19 */;
 import ConjurePinnedAppsStore from "ConjurePinnedAppsStore" /* 7995 */;
 

@@ -1,6 +1,6 @@
-// === Module 16432: UserProfileActivityBadges ===
+// === Module 16436: UserProfileActivityBadges ===
 
-// Module 16432 (UserProfileActivityBadges)
+// Module 16436 (UserProfileActivityBadges)
 import nativeDefault from "native" /* 575 */;
 import ActivityTypes from "ActivityTypes" /* 5788 */;
 import conjurePresenceActivity from "conjurePresenceActivity" /* 5789 */;
@@ -9,13 +9,13 @@ import GroupIcon from "GroupIcon" /* 6980 */;
 import AppsIcon2 from "AppsIcon" /* 6997 */;
 import GameControllerIcon from "GameControllerIcon" /* 8099 */;
 import utils from "utils" /* 8885 */;
-import isEmbeddedActivityDefault from "isEmbeddedActivity" /* 9571 */;
-import TvIcon from "TvIcon" /* 10837 */;
-import MusicIcon from "MusicIcon" /* 10842 */;
-import TopicsIcon from "TopicsIcon" /* 12936 */;
-import HourglassIcon from "HourglassIcon" /* 15653 */;
-import shouldShowActivityTimeBarDefault from "shouldShowActivityTimeBar" /* 16434 */;
-import Badges from "Badges" /* 16435 */;
+import isEmbeddedActivityDefault from "isEmbeddedActivity" /* 9572 */;
+import TvIcon from "TvIcon" /* 10838 */;
+import MusicIcon from "MusicIcon" /* 10843 */;
+import TopicsIcon from "TopicsIcon" /* 12947 */;
+import HourglassIcon from "HourglassIcon" /* 15657 */;
+import shouldShowActivityTimeBarDefault from "shouldShowActivityTimeBar" /* 16438 */;
+import Badges from "Badges" /* 16439 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

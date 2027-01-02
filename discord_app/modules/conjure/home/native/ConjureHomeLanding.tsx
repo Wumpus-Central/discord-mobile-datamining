@@ -1,17 +1,17 @@
-// === Module 19925: ConjureHomeLanding ===
+// === Module 19937: ConjureHomeLanding ===
 
-// Module 19925 (ConjureHomeLanding)
+// Module 19937 (ConjureHomeLanding)
 import nativeDefault from "native" /* 575 */;
 import Link from "Link" /* 1510 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
 import _modDef1662 from "module_1662" /* 1662 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import useAnimatedKeyboardHeightDefault from "useAnimatedKeyboardHeight" /* 11363 */;
-import ConjureHomePromptComposerDefault from "ConjureHomePromptComposer" /* 11393 */;
-import conjureStandaloneScenes from "conjureStandaloneScenes" /* 19632 */;
-import ConjureHomeCarouselDefault from "ConjureHomeCarousel" /* 19926 */;
-import ConjureHomeBackdropDefault from "ConjureHomeBackdrop" /* 19941 */;
-import ConjureHomeFeatureListDefault from "ConjureHomeFeatureList" /* 19942 */;
+import ConjureHomePromptComposerDefault from "ConjureHomePromptComposer" /* 11390 */;
+import conjureStandaloneScenes from "conjureStandaloneScenes" /* 19087 */;
+import ConjureHomeCarouselDefault from "ConjureHomeCarousel" /* 19938 */;
+import ConjureHomeBackdropDefault from "ConjureHomeBackdrop" /* 19953 */;
+import ConjureHomeFeatureListDefault from "ConjureHomeFeatureList" /* 19954 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -32,7 +32,7 @@ obj2.hero = { gap: nativeDefault.space.PX_8, paddingHorizontal: nativeDefault.sp
 obj2.badgeRow = { flexDirection: "row" };
 let obj6 = { marginBottom: null };
 const diff = nativeDefault.space.PX_48 - PX_32;
-obj6.marginBottom = diff - fn(19926).CONJURE_HOME_CAROUSEL_ROOM_BELOW;
+obj6.marginBottom = diff - fn(19938).CONJURE_HOME_CAROUSEL_ROOM_BELOW;
 obj2.carousel = obj6;
 let obj5 = { gap: nativeDefault.space.PX_8, paddingHorizontal: nativeDefault.space.PX_32 };
 obj2.showcase = { gap: nativeDefault.space.PX_16 };

@@ -1,6 +1,6 @@
-// === Module 14241: useEditableConjureProject ===
+// === Module 14248: useEditableConjureProject ===
 
-// Module 14241 (useEditableConjureProject)
+// Module 14248 (useEditableConjureProject)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import ConjureGuildExperiment from "ConjureGuildExperiment" /* 5791 */;
 import ConjureActionCreators from "ConjureActionCreators" /* 7990 */;

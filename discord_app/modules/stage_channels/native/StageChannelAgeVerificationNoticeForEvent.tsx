@@ -1,6 +1,6 @@
-// === Module 9447: StageChannelAgeVerificationNoticeForEvent ===
+// === Module 9448: StageChannelAgeVerificationNoticeForEvent ===
 
-// Module 9447 (StageChannelAgeVerificationNoticeForEvent)
+// Module 9448 (StageChannelAgeVerificationNoticeForEvent)
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import useStageSpeakingForCurrentUser from "useStageSpeakingForCurrentUser" /* 6249 */;

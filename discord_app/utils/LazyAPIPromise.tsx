@@ -1,6 +1,6 @@
-// === Module 9353: LazyAPIPromise ===
+// === Module 9354: LazyAPIPromise ===
 
-// Module 9353 (LazyAPIPromise)
+// Module 9354 (LazyAPIPromise)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -23,7 +23,7 @@ export default function useLazyAPIPromise(arg0, arg1) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {

@@ -1,9 +1,9 @@
-// === Module 19597: GuildOnboardingNewMemberActions ===
+// === Module 19622: GuildOnboardingNewMemberActions ===
 
-// Module 19597 (GuildOnboardingNewMemberActions)
+// Module 19622 (GuildOnboardingNewMemberActions)
 import nativeDefault from "native" /* 575 */;
 import FlagUtils from "FlagUtils" /* 1410 */;
-import GuildOnboardingHomeActionCreators from "GuildOnboardingHomeActionCreators" /* 13926 */;
+import GuildOnboardingHomeActionCreators from "GuildOnboardingHomeActionCreators" /* 13933 */;
 import noop from "module_19" /* 19 */;
 import EmojiStore from "EmojiStore" /* 6284 */;
 import ChannelStore from "ChannelStore" /* 5250 */;

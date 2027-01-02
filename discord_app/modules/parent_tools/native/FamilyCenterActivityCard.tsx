@@ -1,6 +1,6 @@
-// === Module 17563: FamilyCenterActivityCard ===
+// === Module 17568: FamilyCenterActivityCard ===
 
-// Module 17563 (FamilyCenterActivityCard)
+// Module 17568 (FamilyCenterActivityCard)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
@@ -10,17 +10,17 @@ import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835
 import Text_Text from "Text/Text" /* 5926 */;
 import useUserLinks from "useUserLinks" /* 8516 */;
 import FamilyCenterUtils from "FamilyCenterUtils" /* 8584 */;
-import _modDef10552 from "module_10552" /* 10552 */;
-import TouchableHitBoxDefault from "TouchableHitBox" /* 13253 */;
-import useAgeSpecificText from "useAgeSpecificText" /* 13292 */;
-import useIsParentExperienceDefault from "useIsParentExperience" /* 13293 */;
-import _modDef17564 from "module_17564" /* 17564 */;
-import FamilyCenterUsernameHeaderDefault from "FamilyCenterUsernameHeader" /* 17566 */;
-import useSelectedTeenUser from "useSelectedTeenUser" /* 17567 */;
-import FamilyCenterActivityTotalDefault from "FamilyCenterActivityTotal" /* 17569 */;
-import FamilyCenterTopActivityDefault from "FamilyCenterTopActivity" /* 17570 */;
-import FamilyCenterActivitySectionDefault from "FamilyCenterActivitySection" /* 17573 */;
-import FamilyCenterSettingsControlsDefault from "FamilyCenterSettingsControls" /* 17580 */;
+import _modDef10553 from "module_10553" /* 10553 */;
+import TouchableHitBoxDefault from "TouchableHitBox" /* 13264 */;
+import useAgeSpecificText from "useAgeSpecificText" /* 13303 */;
+import useIsParentExperienceDefault from "useIsParentExperience" /* 13304 */;
+import _modDef17569 from "module_17569" /* 17569 */;
+import FamilyCenterUsernameHeaderDefault from "FamilyCenterUsernameHeader" /* 17571 */;
+import useSelectedTeenUser from "useSelectedTeenUser" /* 17572 */;
+import FamilyCenterActivityTotalDefault from "FamilyCenterActivityTotal" /* 17574 */;
+import FamilyCenterTopActivityDefault from "FamilyCenterTopActivity" /* 17575 */;
+import FamilyCenterActivitySectionDefault from "FamilyCenterActivitySection" /* 17578 */;
+import FamilyCenterSettingsControlsDefault from "FamilyCenterSettingsControls" /* 17585 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -45,7 +45,7 @@ function FamilyCenterActivityCardPrefaceText() {
   let tmp14 = null;
   const ageSpecificText1 = obj6.useAgeSpecificText(intl3.string(_modDef2935.n6LOrh), intl4.string(_modDef2935.JNLpDZ));
   if (!tmp4) {
-    const obj8 = { color: tmp.icon.color, source: _modDef17564, style: tmp.icon };
+    const obj8 = { color: tmp.icon.color, source: _modDef17569, style: tmp.icon };
     tmp14 = React5(native.Icon, obj8);
   }
   items = [tmp14, , ];
@@ -69,7 +69,7 @@ function FamilyCenterActivityCardPrefaceText() {
   };
   const stringResult = intl3.string(_modDef2935.n6LOrh);
   const tmp2Result = TouchableHitBoxDefault;
-  obj10.children = React5(native.Icon, { color: tmp.icon.color, source: _modDef10552, size: native.Icon.Sizes.EXTRA_SMALL, style: tmp.icon });
+  obj10.children = React5(native.Icon, { color: tmp.icon.color, source: _modDef10553, size: native.Icon.Sizes.EXTRA_SMALL, style: tmp.icon });
   items[2] = React5(tmp2Result, obj10);
   obj7.children = items;
   return React6(View, obj7);
@@ -181,8 +181,8 @@ class FamilyCenterActivityCardAccountSelect {
             });
           };
           obj2.selectedItem = tmp.id;
-          obj.openLazy(asyncRequireImpl(9375, dependencyMap.paths), FamilyCenterTeenAccountSelect, obj2);
-          const tmp5 = asyncRequireImpl(9375, dependencyMap.paths);
+          obj.openLazy(asyncRequireImpl(9376, dependencyMap.paths), FamilyCenterTeenAccountSelect, obj2);
+          const tmp5 = asyncRequireImpl(9376, dependencyMap.paths);
         }
       };
       tmp12 = closure_15;
@@ -242,7 +242,7 @@ const memoResult = noop.memo((arg0) => {
   }
   const obj = { style: tmp.header, children: null };
   const obj2 = { style: tmp.avatarContainer, children: null };
-  const obj3 = { avatarStyle: tmp.avatar, user, guildId: "JSON", disablePlaceholder: null, avatarDecoration: user.avatarDecoration, size: NORMAL };
+  const obj3 = { avatarStyle: tmp.avatar, user, guildId: "Icon", disablePlaceholder: null, avatarDecoration: user.avatarDecoration, size: NORMAL };
   obj2.children = React5(tmp4(1189).Avatar, obj3);
   items = [React5(View, obj2), ];
   const items1 = [tmp.userHeader, ];

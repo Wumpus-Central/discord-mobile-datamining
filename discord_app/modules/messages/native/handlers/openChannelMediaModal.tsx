@@ -1,9 +1,9 @@
-// === Module 12612: openChannelMediaModal ===
+// === Module 12623: openChannelMediaModal ===
 
-// Module 12612 (openChannelMediaModal)
+// Module 12623 (openChannelMediaModal)
 import useMediaViewerSources from "useMediaViewerSources" /* 9105 */;
-import SearchActionCreatorsDefault from "SearchActionCreators" /* 12658 */;
-import SearchTabsFetchManagerDefault from "SearchTabsFetchManager" /* 12659 */;
+import SearchActionCreatorsDefault from "SearchActionCreators" /* 12669 */;
+import SearchTabsFetchManagerDefault from "SearchTabsFetchManager" /* 12670 */;
 import SearchMessageStore from "SearchMessageStore" /* 8480 */;
 import MessageStore from "MessageStore" /* 6334 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
@@ -85,17 +85,17 @@ export function openChannelMediaModal(initialIndex, message, messageChannel) {
     items = [];
   } else {
     let substr = reversed.slice(0, findIndexResult);
-    const tmpResult = tmp(12614);
-    items = tmpResult.getMediaViewerSources(tmp(12614).getMedia(channelDetailsSearchContext, substr));
-    const tmpResult5 = tmp(12614);
+    const tmpResult = tmp(12625);
+    items = tmpResult.getMediaViewerSources(tmp(12625).getMedia(channelDetailsSearchContext, substr));
+    const tmpResult5 = tmp(12625);
   }
   if (hasMoreAfter) {
     let items1 = [];
   } else {
     const substr1 = reversed.slice(findIndexResult + 1);
-    const tmpResult6 = tmp(12614);
-    items1 = tmpResult6.getMediaViewerSources(tmp(12614).getMedia(channelDetailsSearchContext, substr1));
-    const tmpResult7 = tmp(12614);
+    const tmpResult6 = tmp(12625);
+    items1 = tmpResult6.getMediaViewerSources(tmp(12625).getMedia(channelDetailsSearchContext, substr1));
+    const tmpResult7 = tmp(12625);
   }
   const items2 = [...items1];
   if (hasMoreAfter) {
@@ -132,10 +132,10 @@ export function openChannelMediaModal(initialIndex, message, messageChannel) {
         const found = substr.filter((id) => message(11).compare(id.id, closure_1_7) > 0);
         const reversed = found.reverse();
         length = arr.length;
-        const obj2 = closure_0(12614);
-        const mediaViewerSources = obj2.getMediaViewerSources(closure_0(12614).getMedia(channelDetailsSearchContext, reversed));
+        const obj2 = closure_0(12625);
+        const mediaViewerSources = obj2.getMediaViewerSources(closure_0(12625).getMedia(channelDetailsSearchContext, reversed));
         items = [...items];
-        const obj3 = closure_0(12614);
+        const obj3 = closure_0(12625);
         const result = closure_0(9105).prependMediaViewerSources(mediaViewerSources);
         const MediaViewerSourcesStore = closure_0(9105).MediaViewerSourcesStore;
         const field = MediaViewerSourcesStore.getField("sources");
@@ -148,9 +148,9 @@ export function openChannelMediaModal(initialIndex, message, messageChannel) {
       items = [];
       const found = arr.filter((id) => message(11).compare(id.id, closure_1_8) < 0);
       const arraySpreadResult = HermesBuiltin.arraySpread(items2, HermesBuiltin.arraySpread(closure_1_10, 0));
-      const obj = closure_0(12614);
-      HermesBuiltin.arraySpread(obj.getMediaViewerSources(closure_0(12614).getMedia(channelDetailsSearchContext, found)), arraySpreadResult);
-      const obj2 = closure_0(12614);
+      const obj = closure_0(12625);
+      HermesBuiltin.arraySpread(obj.getMediaViewerSources(closure_0(12625).getMedia(channelDetailsSearchContext, found)), arraySpreadResult);
+      const obj2 = closure_0(12625);
       const result = closure_0(9105).updateMediaViewerSources(items);
     });
   };

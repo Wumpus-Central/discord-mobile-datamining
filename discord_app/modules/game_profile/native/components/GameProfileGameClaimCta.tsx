@@ -1,6 +1,6 @@
-// === Module 9808: GameProfileGameClaimCta ===
+// === Module 9809: GameProfileGameClaimCta ===
 
-// Module 9808 (GameProfileGameClaimCta)
+// Module 9809 (GameProfileGameClaimCta)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 
@@ -27,7 +27,7 @@ export default function GameProfileGameClaimCta(trackAction) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -41,10 +41,10 @@ export default function GameProfileGameClaimCta(trackAction) {
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            trackAction(v3(9610).GameProfileTrackActionActions.ClaimGame);
+            trackAction(v3(9611).GameProfileTrackActionActions.ClaimGame);
             v1 = 1;
             v3 = 1;
-            const obj4 = { value: v1(9809).redirectDeveloperPortalWithHandoffToken(constants.DEVELOPER_PORTAL_APPLICATIONS_GAME_IDENTITY, v3(9813).LoginHandoffSource.GAME_CLAIM), done: false };
+            const obj4 = { value: v1(9810).redirectDeveloperPortalWithHandoffToken(constants.DEVELOPER_PORTAL_APPLICATIONS_GAME_IDENTITY, v3(9814).LoginHandoffSource.GAME_CLAIM), done: false };
             return obj4;
           }
         } else if (arg0 === 1) {
@@ -56,7 +56,7 @@ export default function GameProfileGameClaimCta(trackAction) {
           return obj;
         } else {
           v3 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } catch (tmp5) {
         v3 = tmp;

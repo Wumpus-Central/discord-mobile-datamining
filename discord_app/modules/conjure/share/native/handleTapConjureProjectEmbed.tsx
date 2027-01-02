@@ -1,13 +1,13 @@
-// === Module 13049: handleTapConjureProjectEmbed ===
+// === Module 13060: handleTapConjureProjectEmbed ===
 
-// Module 13049 (handleTapConjureProjectEmbed)
+// Module 13060 (handleTapConjureProjectEmbed)
 import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
-import ConjureMobileExperiment from "ConjureMobileExperiment" /* 9927 */;
-import conjureProjectLinkExpansion from "conjureProjectLinkExpansion" /* 12590 */;
+import ConjureMobileExperiment from "ConjureMobileExperiment" /* 9928 */;
+import conjureProjectLinkExpansion from "conjureProjectLinkExpansion" /* 12601 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
-import ConjureSharedProjectStore from "ConjureSharedProjectStore" /* 12584 */;
+import ConjureSharedProjectStore from "ConjureSharedProjectStore" /* 12595 */;
 
 require = fn;
 let closure_8 = async function _handleTapConjureProjectEmbed(arg0) {
@@ -21,7 +21,7 @@ let closure_8 = async function _handleTapConjureProjectEmbed(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "Icon", done: null };
     }
   } else {
     try {
@@ -103,7 +103,7 @@ let closure_8 = async function _handleTapConjureProjectEmbed(arg0) {
         return obj;
       } else if (value.openConjureSharedProjectFrame(closure_133_3, closure_133_4, closure_133_2)) {
         c8 = 3;
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
       c8 = 3;
       const obj8 = { value, done: true };

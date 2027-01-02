@@ -1,8 +1,8 @@
-// === Module 14471: useFavoritesGuildCategoryAddAction ===
+// === Module 14475: useFavoritesGuildCategoryAddAction ===
 
-// Module 14471 (useFavoritesGuildCategoryAddAction)
+// Module 14475 (useFavoritesGuildCategoryAddAction)
 import _modDef4077 from "module_4077" /* 4077 */;
-import openFavoritesGuildAddChannelModalDefault from "openFavoritesGuildAddChannelModal" /* 14472 */;
+import openFavoritesGuildAddChannelModalDefault from "openFavoritesGuildAddChannelModal" /* 14476 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;

@@ -1,6 +1,6 @@
-// === Module 9759: useOrderSigning ===
+// === Module 9760: useOrderSigning ===
 
-// Module 9759 (useOrderSigning)
+// Module 9760 (useOrderSigning)
 import ClientBillingError2 from "ClientBillingError" /* 6159 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
@@ -66,7 +66,7 @@ export function useOrderSigning(order) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -98,7 +98,7 @@ export function useOrderSigning(order) {
             let orderSigningError;
             c5 = 1;
             c6 = 1;
-            return { value: "formatToPlainString", done: true };
+            return { value: "Set", done: true };
           }
         } else if (1 === tmp9) {
           if (arg0 === 1) {

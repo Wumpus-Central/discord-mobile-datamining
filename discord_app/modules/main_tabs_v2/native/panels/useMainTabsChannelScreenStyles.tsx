@@ -1,6 +1,6 @@
-// === Module 19560: useMainTabsChannelScreenStyles ===
+// === Module 19585: useMainTabsChannelScreenStyles ===
 
-// Module 19560 (useMainTabsChannelScreenStyles)
+// Module 19585 (useMainTabsChannelScreenStyles)
 import nativeDefault from "native" /* 575 */;
 import _mod1662 from "module_1662" /* 1662 */;
 import noop from "module_19" /* 19 */;
@@ -16,7 +16,7 @@ let closure_4 = { code: "(function useMainTabsChannelScreenStylesTsx1(){let[free
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/main_tabs_v2/native/panels/useMainTabsChannelScreenStyles.tsx");
 
-export function useMainTabsChannelScreenStyles(isDragging, translateX, maxWidth, arg3) {
+export function useMainTabsChannelScreenStyles(isDragging, derivedValue1, maxWidth, arg3) {
   let obj = arg3;
   if (arg3 == null) {
     obj = {};
@@ -29,7 +29,7 @@ export function useMainTabsChannelScreenStyles(isDragging, translateX, maxWidth,
   }
   const tmp2 = closure_3();
   ({ elevation, shadowOpacity } = tmp2.elevation);
-  items = [_undefined2, freezeValue, translateX, tmp, maxWidth, isCompletelyCovered, isDragging, shadowOpacity, elevation];
+  items = [_undefined2, freezeValue, derivedValue1, tmp, maxWidth, isCompletelyCovered, isDragging, shadowOpacity, elevation];
   c0 = undefined;
   c2 = undefined;
   c3 = undefined;

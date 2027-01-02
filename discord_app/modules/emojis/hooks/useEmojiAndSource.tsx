@@ -1,6 +1,6 @@
-// === Module 11800: useEmojiAndSource ===
+// === Module 11811: useEmojiAndSource ===
 
-// Module 11800 (useEmojiAndSource)
+// Module 11811 (useEmojiAndSource)
 import EmojiTypes from "EmojiTypes" /* 5347 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
@@ -103,7 +103,7 @@ export function useEmojiAndSource(emojiId) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -157,7 +157,7 @@ export function useEmojiAndSource(emojiId) {
             current();
           }
           v3 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         } catch (tmp34) {
           v3 = tmp;
           throw tmp34;

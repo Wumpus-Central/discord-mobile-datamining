@@ -1,11 +1,11 @@
-// === Module 20458: useTextChannelPressEvents ===
+// === Module 20471: useTextChannelPressEvents ===
 
-// Module 20458 (useTextChannelPressEvents)
+// Module 20471 (useTextChannelPressEvents)
 import transitionToChannel from "transitionToChannel" /* 5966 */;
 import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8192 */;
-import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10881 */;
-import showLongPressForumPostActionSheetDefault from "showLongPressForumPostActionSheet" /* 11693 */;
-import showThreadLongPressActionSheetDefault from "showThreadLongPressActionSheet" /* 18971 */;
+import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10882 */;
+import showLongPressForumPostActionSheetDefault from "showLongPressForumPostActionSheet" /* 11704 */;
+import showThreadLongPressActionSheetDefault from "showThreadLongPressActionSheet" /* 18976 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 

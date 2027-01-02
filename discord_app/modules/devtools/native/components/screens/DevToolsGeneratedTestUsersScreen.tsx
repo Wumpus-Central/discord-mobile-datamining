@@ -1,17 +1,17 @@
-// === Module 18348: DevToolsGeneratedTestUsersScreen ===
+// === Module 18353: DevToolsGeneratedTestUsersScreen ===
 
-// Module 18348 (DevToolsGeneratedTestUsersScreen)
+// Module 18353 (DevToolsGeneratedTestUsersScreen)
 import nativeDefault from "native" /* 575 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
 import Stack_Stack from "Stack/Stack" /* 5925 */;
 import components_Button_Button from "components/Button/Button" /* 5940 */;
 import TextInput from "TextInput" /* 7136 */;
 import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7519 */;
-import GeneratedTestUserActionCreators from "GeneratedTestUserActionCreators" /* 18370 */;
+import GeneratedTestUserActionCreators from "GeneratedTestUserActionCreators" /* 18375 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import GeneratedTestUsersStore from "GeneratedTestUsersStore" /* 18349 */;
+import GeneratedTestUsersStore from "GeneratedTestUsersStore" /* 18354 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 
 require = fn;
@@ -38,7 +38,7 @@ function PoolIdInput(onSubmit) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -165,7 +165,7 @@ get_ActivityIndicator = fn(17);
 ({ View: closure_6, ScrollView: metroImportDefault } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
-let items = [fn(11284).UserIcon, fn(11387).ShieldIcon, fn(13296).GiftIcon, fn(18350).AchievementsIcon, fn(13297).PiggyBankIcon, fn(18352).TreehouseIcon, fn(12966).SpeedometerIcon, fn(11389).CompassIcon, fn(16605).SignPostIcon, fn(18354).CarIcon, fn(18356).TrainIcon, fn(18358).TeacupIcon, fn(18360).InventoryIcon, fn(11816).FoodIcon, fn(18362).BurgerIcon, fn(18364).MagicDoorIcon, fn(18366).PawPrintIcon, fn(18368).RecordPlayerIcon, fn(10949).SettingsIcon];
+let items = [fn(11284).UserIcon, fn(11384).ShieldIcon, fn(13307).GiftIcon, fn(18355).AchievementsIcon, fn(13308).PiggyBankIcon, fn(18357).TreehouseIcon, fn(12977).SpeedometerIcon, fn(11386).CompassIcon, fn(16610).SignPostIcon, fn(18359).CarIcon, fn(18361).TrainIcon, fn(18363).TeacupIcon, fn(18365).InventoryIcon, fn(11827).FoodIcon, fn(18367).BurgerIcon, fn(18369).MagicDoorIcon, fn(18371).PawPrintIcon, fn(18373).RecordPlayerIcon, fn(10950).SettingsIcon];
 const createStyles = fn(5398);
 let obj2 = { container: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, flex: 1 }, contentContainer: null, inputContainer: null };
 let obj3 = { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, flex: 1 };
@@ -197,7 +197,7 @@ export default function DevToolsGeneratedTestUsersScreen() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -225,7 +225,7 @@ export default function DevToolsGeneratedTestUsersScreen() {
           return obj;
         } else {
           c2 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } catch (tmp9) {
         c2 = tmp;

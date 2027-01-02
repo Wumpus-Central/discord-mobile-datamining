@@ -1,17 +1,17 @@
-// === Module 9958: modules/Messages ===
+// === Module 9959: modules/Messages ===
 
-// Module 9958 (modules/Messages)
+// Module 9959 (modules/Messages)
 import LoggerDefault from "Logger" /* 3 */;
 import DatabaseDaosDefault from "DatabaseDaos" /* 5277 */;
 import _mod5278 from "module_5278" /* 5278 */;
 import requireSortedDescending from "requireSortedDescending" /* 6726 */;
-import isReadableChannel from "isReadableChannel" /* 9965 */;
-import KvMessage2 from "KvMessage" /* 9968 */;
+import isReadableChannel from "isReadableChannel" /* 9966 */;
+import KvMessage2 from "KvMessage" /* 9969 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import GatewayConnectionStore from "GatewayConnectionStore" /* 5981 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
-import SaveableChannelsStore from "SaveableChannelsStore" /* 9959 */;
+import SaveableChannelsStore from "SaveableChannelsStore" /* 9960 */;
 
 require = fn;
 let closure_8 = new LoggerDefault("Messages");
@@ -140,7 +140,7 @@ prototype2["load"] = function load(arg0, arg1, arg2) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -334,7 +334,7 @@ prototype2["updateOne"] = function updateOne(guildId, channel_id, message, datab
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {

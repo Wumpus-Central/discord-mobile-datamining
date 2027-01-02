@@ -20,7 +20,7 @@ let closure_12 = async function _joinFrameActivity(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "Icon", done: null };
     }
   } else {
     try {
@@ -67,7 +67,7 @@ let closure_12 = async function _joinFrameActivity(arg0) {
             };
             c9 = 1;
             c10 = 1;
-            return { value: "formatToPlainString", done: true };
+            return { value: "Set", done: true };
           }
         break;
         case 1:
@@ -422,7 +422,7 @@ let closure_13 = async function _getVoiceChannelAppChannelId(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "Icon", done: null };
     }
   } else {
     try {
@@ -497,7 +497,7 @@ let closure_13 = async function _getVoiceChannelAppChannelId(arg0) {
 };
 let closure_14 = async function _getActivityChannelId() {
   await UserActivityActionCreators.getMetadata(closure_0, closure_1);
-  await "JSON";
+  await "Icon";
   closure_130_0 = value;
   if (closure_130_0 != null) {
     const channel_id = closure_130_0.channel_id;

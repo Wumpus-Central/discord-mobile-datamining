@@ -1,17 +1,17 @@
-// === Module 20649: VoicePanelFloatingCTAContainer ===
+// === Module 20662: VoicePanelFloatingCTAContainer ===
 
-// Module 20649 (VoicePanelFloatingCTAContainer)
+// Module 20662 (VoicePanelFloatingCTAContainer)
 import nativeDefault from "native" /* 575 */;
 import _modDef1662 from "module_1662" /* 1662 */;
 import native from "native" /* 5431 */;
 import Stack_Stack from "Stack/Stack" /* 5925 */;
 import RowButton from "RowButton" /* 8423 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 12261 */;
-import roundToNearestPixelDefault from "roundToNearestPixel" /* 13742 */;
-import MobileVisualRefreshExperiment from "MobileVisualRefreshExperiment" /* 13854 */;
-import VoicePanelFloatingCTAUtils from "VoicePanelFloatingCTAUtils" /* 20532 */;
-import useChannelFloatingCTAContentDefault from "useChannelFloatingCTAContent" /* 20535 */;
-import useControlsHiddenPresentationDefault from "useControlsHiddenPresentation" /* 20650 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 12272 */;
+import roundToNearestPixelDefault from "roundToNearestPixel" /* 13749 */;
+import MobileVisualRefreshExperiment from "MobileVisualRefreshExperiment" /* 13861 */;
+import VoicePanelFloatingCTAUtils from "VoicePanelFloatingCTAUtils" /* 20545 */;
+import useChannelFloatingCTAContentDefault from "useChannelFloatingCTAContent" /* 20548 */;
+import useControlsHiddenPresentationDefault from "useControlsHiddenPresentation" /* 20663 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
@@ -181,8 +181,8 @@ class VoicePanelFloatingCTAContainer {
     return tmp27(tmp2(tmp3[19]).View, obj1);
   }
 }
-const UI_SHOW_HIDE_PHYSICS = fn(12262).UI_SHOW_HIDE_PHYSICS;
-const CALL_TILE_GUTTER = fn(12265).CALL_TILE_GUTTER;
+const UI_SHOW_HIDE_PHYSICS = fn(12273).UI_SHOW_HIDE_PHYSICS;
+const CALL_TILE_GUTTER = fn(12276).CALL_TILE_GUTTER;
 const ThemeTypes = fn(1082).ThemeTypes;
 let jsx = fn(21).jsx;
 const createStyles = fn(5398);

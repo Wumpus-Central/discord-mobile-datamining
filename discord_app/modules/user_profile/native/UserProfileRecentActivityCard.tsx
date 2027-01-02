@@ -1,6 +1,6 @@
-// === Module 16548: UserProfileRecentActivityCard ===
+// === Module 16553: UserProfileRecentActivityCard ===
 
-// Module 16548 (UserProfileRecentActivityCard)
+// Module 16553 (UserProfileRecentActivityCard)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import AvatarUtils from "AvatarUtils" /* 1419 */;
@@ -16,13 +16,13 @@ import UnknownGameIcon from "UnknownGameIcon" /* 8391 */;
 import utils from "utils" /* 8885 */;
 import ContentInventoryListenedMediaType from "ContentInventoryListenedMediaType" /* 8888 */;
 import ContentInventoryTypes from "ContentInventoryTypes" /* 9004 */;
-import useOpenGameProfileModalDefault from "useOpenGameProfileModal" /* 9601 */;
-import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9610 */;
-import ContentInventoryActivityImageUtils from "ContentInventoryActivityImageUtils" /* 16424 */;
-import BadgesAll from "Badges" /* 16435 */;
-import TrendingType from "TrendingType" /* 16440 */;
-import useTrackUserProfileActivityActionDefault from "useTrackUserProfileActivityAction" /* 16447 */;
-import useTrackUserProfileActivityViewDefault from "useTrackUserProfileActivityView" /* 16448 */;
+import useOpenGameProfileModalDefault from "useOpenGameProfileModal" /* 9602 */;
+import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9611 */;
+import ContentInventoryActivityImageUtils from "ContentInventoryActivityImageUtils" /* 16428 */;
+import BadgesAll from "Badges" /* 16439 */;
+import TrendingType from "TrendingType" /* 16444 */;
+import useTrackUserProfileActivityActionDefault from "useTrackUserProfileActivityAction" /* 16451 */;
+import useTrackUserProfileActivityViewDefault from "useTrackUserProfileActivityView" /* 16452 */;
 import noop from "module_19" /* 19 */;
 
 const useAnalyticsLocationsDefault = useAnalyticsLocations;
@@ -321,7 +321,7 @@ export default function UserProfileRecentActivityCard(style) {
           const obj7 = { title: entry.extra.activity_name };
           obj8 = obj7;
         } else {
-          obj8 = { title: "diversity" };
+          obj8 = { title: "DARK" };
         }
         tmpResult6 = ContentInventoryTypes;
       }

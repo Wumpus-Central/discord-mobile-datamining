@@ -1,6 +1,6 @@
-// === Module 16455: UserProfileActivityVoiceChannel ===
+// === Module 16459: UserProfileActivityVoiceChannel ===
 
-// Module 16455 (UserProfileActivityVoiceChannel)
+// Module 16459 (UserProfileActivityVoiceChannel)
 import _mod17 from "module_17" /* 17 */;
 import Constants from "Constants" /* 1082 */;
 import native from "native" /* 1189 */;
@@ -8,7 +8,7 @@ import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
 import GuildRecord from "GuildRecord" /* 5268 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 6117 */;
-import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 9326 */;
+import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 9327 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
 import jsxProd from "jsxProd" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;
@@ -116,7 +116,7 @@ export default function UserProfileActivityVoiceChannel(guild) {
   obj15.accessibilityLabel = intl3.formatToPlainString(guild(onAction[15]).t.e95u3C, { count: users.length });
   obj15.onPress = function handlePressAvatars() {
     onAction({ action: "PRESS_VOICE_CHANNEL_AVATARS" });
-    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(16457, dependencyMap.paths), "UserProfileActivityVoiceChannelUsers", {
+    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(16461, dependencyMap.paths), "UserProfileActivityVoiceChannelUsers", {
       users,
       channel,
       onPressUser(userId) {

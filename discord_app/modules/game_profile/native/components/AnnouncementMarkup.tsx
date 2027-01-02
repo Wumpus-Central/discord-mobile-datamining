@@ -1,6 +1,6 @@
-// === Module 9724: AnnouncementMarkup ===
+// === Module 9725: AnnouncementMarkup ===
 
-// Module 9724 (AnnouncementMarkup)
+// Module 9725 (AnnouncementMarkup)
 import SentryUtilsDefault from "SentryUtils" /* 1245 */;
 import _modDef2077 from "module_2077" /* 2077 */;
 import CustomMarkup from "CustomMarkup" /* 5959 */;

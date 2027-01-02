@@ -1,6 +1,6 @@
-// === Module 15443: InlinePriceTag ===
+// === Module 15447: InlinePriceTag ===
 
-// Module 15443 (InlinePriceTag)
+// Module 15447 (InlinePriceTag)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
@@ -14,11 +14,11 @@ import NitroWheelIcon from "NitroWheelIcon" /* 8917 */;
 import useCurrentUser from "useCurrentUser" /* 8925 */;
 import OrbsIcon from "OrbsIcon" /* 8958 */;
 import TagIcon from "TagIcon" /* 9064 */;
-import collectibles_CollectiblesUtils from "collectibles/CollectiblesUtils" /* 9749 */;
-import useVirtualCurrencyData from "useVirtualCurrencyData" /* 9752 */;
-import CollectiblesShopPricePlaceholder from "CollectiblesShopPricePlaceholder" /* 9763 */;
-import useProductDisableState from "useProductDisableState" /* 9770 */;
-import ExpressiveNitroUpsellDefault from "ExpressiveNitroUpsell" /* 15444 */;
+import collectibles_CollectiblesUtils from "collectibles/CollectiblesUtils" /* 9750 */;
+import useVirtualCurrencyData from "useVirtualCurrencyData" /* 9753 */;
+import CollectiblesShopPricePlaceholder from "CollectiblesShopPricePlaceholder" /* 9764 */;
+import useProductDisableState from "useProductDisableState" /* 9771 */;
+import ExpressiveNitroUpsellDefault from "ExpressiveNitroUpsell" /* 15448 */;
 import noop from "module_19" /* 19 */;
 import IAPStore from "IAPStore" /* 6205 */;
 

@@ -1,6 +1,6 @@
-// === Module 14296: WelcomeScreenActionCreators ===
+// === Module 14300: WelcomeScreenActionCreators ===
 
-// Module 14296 (WelcomeScreenActionCreators)
+// Module 14300 (WelcomeScreenActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
@@ -13,7 +13,7 @@ let closure_5 = async function _fetchWelcomeScreen() {
   const HTTP = HTTPUtils.HTTP;
   await HTTP.get({ url: Endpoints.GUILD_WELCOME_SCREEN(closure_0), oldFormErrors: true, rejectWithError: true });
   closure_130_1(closure_130_2[2]).dispatch({ type: "WELCOME_SCREEN_FETCH_FAIL" });
-  await "JSON";
+  await "Icon";
   closure_129_1 = value;
   closure_130_1(closure_130_2[2]).dispatch({ type: "WELCOME_SCREEN_FETCH_SUCCESS", guildId: closure_129_0, welcomeScreen: closure_129_1.body });
   return closure_129_1.body;

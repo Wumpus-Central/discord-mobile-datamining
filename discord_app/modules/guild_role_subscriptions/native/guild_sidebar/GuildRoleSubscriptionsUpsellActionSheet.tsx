@@ -1,12 +1,12 @@
-// === Module 19111: GuildRoleSubscriptionsUpsellActionSheet ===
+// === Module 19134: GuildRoleSubscriptionsUpsellActionSheet ===
 
-// Module 19111 (GuildRoleSubscriptionsUpsellActionSheet)
+// Module 19134 (GuildRoleSubscriptionsUpsellActionSheet)
 import util from "util" /* 1114 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import components_Button_Button from "components/Button/Button" /* 5940 */;
 import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7819 */;
-import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9448 */;
-import PremiumRoleUnavailableImage from "PremiumRoleUnavailableImage" /* 19112 */;
+import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9449 */;
+import PremiumRoleUnavailableImage from "PremiumRoleUnavailableImage" /* 19135 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

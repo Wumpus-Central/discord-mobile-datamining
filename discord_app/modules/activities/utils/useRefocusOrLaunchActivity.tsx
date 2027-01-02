@@ -1,6 +1,6 @@
-// === Module 10109: useRefocusOrLaunchActivity ===
+// === Module 10110: useRefocusOrLaunchActivity ===
 
-// Module 10109 (useRefocusOrLaunchActivity)
+// Module 10110 (useRefocusOrLaunchActivity)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import FramesStore from "FramesStore" /* 5579 */;
@@ -36,7 +36,7 @@ export default function useRefocusOrLaunchActivity(applicationId) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {

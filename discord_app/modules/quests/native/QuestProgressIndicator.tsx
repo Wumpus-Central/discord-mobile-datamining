@@ -1,6 +1,6 @@
-// === Module 17840: QuestProgressIndicator ===
+// === Module 17845: QuestProgressIndicator ===
 
-// Module 17840 (QuestProgressIndicator)
+// Module 17845 (QuestProgressIndicator)
 import nativeDefault from "native" /* 575 */;
 import timing_timing from "timing/timing" /* 5952 */;
 import inlineStyles from "inlineStyles" /* 8277 */;

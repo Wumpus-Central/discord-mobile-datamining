@@ -1,7 +1,7 @@
-// === Module 20282: SearchNavigatorPreviewHeader ===
+// === Module 20295: SearchNavigatorPreviewHeader ===
 
-// Module 20282 (SearchNavigatorPreviewHeader)
-import ChannelHeaderDefault from "ChannelHeader" /* 15316 */;
+// Module 20295 (SearchNavigatorPreviewHeader)
+import ChannelHeaderDefault from "ChannelHeader" /* 15320 */;
 import noop from "module_19" /* 19 */;
 
 const View = fn(17).View;

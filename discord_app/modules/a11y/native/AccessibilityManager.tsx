@@ -1,13 +1,13 @@
-// === Module 16986: AccessibilityManager ===
+// === Module 16991: AccessibilityManager ===
 
-// Module 16986 (AccessibilityManager)
+// Module 16991 (AccessibilityManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import ThemeActionCreators from "ThemeActionCreators" /* 5430 */;
-import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 11513 */;
-import AccessibilitySystemFeaturesDefault from "AccessibilitySystemFeatures" /* 16987 */;
-import AccessibilityPreferencesSharedValue from "AccessibilityPreferencesSharedValue" /* 16988 */;
-import updateSaturation from "updateSaturation" /* 16990 */;
+import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 11517 */;
+import AccessibilitySystemFeaturesDefault from "AccessibilitySystemFeatures" /* 16992 */;
+import AccessibilityPreferencesSharedValue from "AccessibilityPreferencesSharedValue" /* 16993 */;
+import updateSaturation from "updateSaturation" /* 16995 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 
@@ -56,7 +56,7 @@ export default {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -89,7 +89,7 @@ export default {
             closure_128_0 = value;
             const result = closure_129_0.updateScreenReaderEnabled(closure_128_0);
             c3 = 3;
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         } catch (tmp12) {
           c3 = tmp;

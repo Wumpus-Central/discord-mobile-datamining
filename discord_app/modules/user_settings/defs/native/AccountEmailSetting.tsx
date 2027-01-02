@@ -1,13 +1,13 @@
-// === Module 17373: AccountEmailSetting ===
+// === Module 17378: AccountEmailSetting ===
 
-// Module 17373 (AccountEmailSetting)
+// Module 17378 (AccountEmailSetting)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1114 */;
 import EmailVerificationModalActionCreatorsDefault from "EmailVerificationModalActionCreators" /* 7048 */;
 import UserStore from "UserStore" /* 1392 */;
 
 require = fn;
-const SettingBuilders = fn(12539);
+const SettingBuilders = fn(12550);
 const pressable = SettingBuilders.createPressable({
   useTitle() {
     const intl = util.intl;

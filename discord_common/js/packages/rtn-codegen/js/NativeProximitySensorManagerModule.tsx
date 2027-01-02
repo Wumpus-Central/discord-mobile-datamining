@@ -1,6 +1,6 @@
-// === Module 20911: NativeProximitySensorManagerModule ===
+// === Module 20924: NativeProximitySensorManagerModule ===
 
-// Module 20911 (NativeProximitySensorManagerModule)
+// Module 20924 (NativeProximitySensorManagerModule)
 import _mod17 from "module_17" /* 17 */;
 import size from "module_2" /* 2 */;
 

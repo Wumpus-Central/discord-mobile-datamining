@@ -1,6 +1,6 @@
-// === Module 10484: StorekitIAPQueue ===
+// === Module 10485: StorekitIAPQueue ===
 
-// Module 10484 (StorekitIAPQueue)
+// Module 10485 (StorekitIAPQueue)
 import utils_PriceUtils from "utils/PriceUtils" /* 6195 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
@@ -139,7 +139,7 @@ prototype["processQueue"] = function processQueue() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {

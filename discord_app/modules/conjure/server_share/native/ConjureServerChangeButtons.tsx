@@ -1,8 +1,8 @@
-// === Module 19906: ConjureServerChangeButtons ===
+// === Module 19918: ConjureServerChangeButtons ===
 
-// Module 19906 (ConjureServerChangeButtons)
-import openConjureMakePersonalAlertDefault from "openConjureMakePersonalAlert" /* 19908 */;
-import showConjureProjectServerSheetDefault from "showConjureProjectServerSheet" /* 19911 */;
+// Module 19918 (ConjureServerChangeButtons)
+import openConjureMakePersonalAlertDefault from "openConjureMakePersonalAlert" /* 19920 */;
+import showConjureProjectServerSheetDefault from "showConjureProjectServerSheet" /* 19923 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;
@@ -16,7 +16,7 @@ export default function ConjureServerChangeButtons(projectId) {
   ({ change, current, onReply } = projectId);
   dependencyMap = undefined;
   action = undefined;
-  const iter = onReply(19907)(projectId, change);
+  const iter = onReply(19919)(projectId, change);
   ({ project: c2, action } = iter);
   let done = iter.done;
   const keep_label = change.keep_label;

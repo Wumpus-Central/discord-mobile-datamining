@@ -1,9 +1,9 @@
-// === Module 10273: PlusLargeIcon ===
+// === Module 10274: PlusLargeIcon ===
 
-// Module 10273 (PlusLargeIcon)
+// Module 10274 (PlusLargeIcon)
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage from "BaseIconImage" /* 6121 */;
-import _mod10274 from "module_10274" /* 10274 */;
+import _mod10275 from "module_10275" /* 10275 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function PlusLargeIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod10274, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod10275, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

@@ -1,7 +1,7 @@
-// === Module 14956: useWebViewPlatformProps ===
+// === Module 14960: useWebViewPlatformProps ===
 
-// Module 14956 (useWebViewPlatformProps)
-import createEmbeddedAppFrameScript from "createEmbeddedAppFrameScript" /* 14957 */;
+// Module 14960 (useWebViewPlatformProps)
+import createEmbeddedAppFrameScript from "createEmbeddedAppFrameScript" /* 14961 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/embedded_apps/native/webview/useWebViewPlatformProps.android.tsx");

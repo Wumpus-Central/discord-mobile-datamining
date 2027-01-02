@@ -1,6 +1,6 @@
-// === Module 13063: useConjureRecipientFrame ===
+// === Module 13074: useConjureRecipientFrame ===
 
-// Module 13063 (useConjureRecipientFrame)
+// Module 13074 (useConjureRecipientFrame)
 import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5581 */;
 import leaveFrame from "leaveFrame" /* 8040 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
@@ -100,7 +100,7 @@ export default function useConjureRecipientFrame(channelId) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -117,7 +117,7 @@ export default function useConjureRecipientFrame(channelId) {
               const shareTicket = tmp3;
               closure_1 = tmp7;
               c4 = 1;
-              let launchFrame = guildId(10112).launchFrame;
+              let launchFrame = guildId(10113).launchFrame;
               const obj4 = { applicationId, surface, showErrorModal: false };
               if (closure_1_14) {
                 const obj5 = { shareTicket };
@@ -135,7 +135,7 @@ export default function useConjureRecipientFrame(channelId) {
               launchFrame = launchFrame(obj4);
               c5 = 2;
               applicationId = 1;
-              const tmp50 = guildId(10112);
+              const tmp50 = guildId(10113);
             }
           } else {
             if (1 === tmp7) {
@@ -143,7 +143,7 @@ export default function useConjureRecipientFrame(channelId) {
               closure_129_0 = tmp40;
               if (closure_130_0) {
                 applicationId = 3;
-                return { value: "JSON", done: null };
+                return { value: "Icon", done: null };
               } else {
                 if (!closure_1_14) {
                   if (closure_129_0 instanceof guildId(1289).HTTPResponseError) {

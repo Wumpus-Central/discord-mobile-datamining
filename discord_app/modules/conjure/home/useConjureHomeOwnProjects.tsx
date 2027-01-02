@@ -1,7 +1,7 @@
-// === Module 11554: useConjureHomeOwnProjects ===
+// === Module 11565: useConjureHomeOwnProjects ===
 
-// Module 11554 (useConjureHomeOwnProjects)
-import conjureHomeProjectOrder from "conjureHomeProjectOrder" /* 11552 */;
+// Module 11565 (useConjureHomeOwnProjects)
+import conjureHomeProjectOrder from "conjureHomeProjectOrder" /* 11563 */;
 import ConjureChatStore from "ConjureChatStore" /* 7981 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
 
@@ -12,10 +12,10 @@ const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/home/useConjureHomeOwnProjects.tsx");
 
 export default function useConjureHomeOwnProjects() {
-  const f104051 = () => ownedProjects.getOwnedProjects();
-  return f104051(504).useStateFromStoresArray(f104051(11555).CONJURE_RAIL_ACTIVITY_STORES, () => {
+  const f104149 = () => ownedProjects.getOwnedProjects();
+  return f104149(504).useStateFromStoresArray(f104149(11566).CONJURE_RAIL_ACTIVITY_STORES, () => {
     let obj = conjureHomeProjectOrder;
-    return obj.sortConjureProjectsByActivity(f104051().map((id) => {
+    return obj.sortConjureProjectsByActivity(f104149().map((id) => {
       const findOpenTurnResult = closure_1_0(dependencyMap[5]).findOpenTurn(messages.getMessages(id.id));
       const obj3 = { project: id, turnStartedAt: null, finishedAt: null, priority: null };
       let conjureTurnStartedAtResult = null;
@@ -38,7 +38,7 @@ export function useConjureProjectsByActivity(getListedConjureProjects) {
   }
   return require("initialize").useStateFromStoresArray(require("conjureRailActivity").CONJURE_RAIL_ACTIVITY_STORES, () => {
     let obj = conjureHomeProjectOrder;
-    return obj.sortConjureProjectsByActivity(f104051().map((id) => {
+    return obj.sortConjureProjectsByActivity(f104149().map((id) => {
       const findOpenTurnResult = closure_1_0(dependencyMap[5]).findOpenTurn(messages.getMessages(id.id));
       const obj3 = { project: id, turnStartedAt: null, finishedAt: null, priority: null };
       let conjureTurnStartedAtResult = null;

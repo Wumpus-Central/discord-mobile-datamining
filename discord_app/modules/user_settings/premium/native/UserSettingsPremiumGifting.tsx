@@ -1,6 +1,6 @@
-// === Module 14811: UserSettingsPremiumGifting ===
+// === Module 14815: UserSettingsPremiumGifting ===
 
-// Module 14811 (UserSettingsPremiumGifting)
+// Module 14815 (UserSettingsPremiumGifting)
 import applyDefault from "apply" /* 12 */;
 import nativeDefault from "native" /* 575 */;
 import GiftCodeUtils from "GiftCodeUtils" /* 6154 */;
@@ -8,11 +8,11 @@ import TableRowGroup from "TableRowGroup" /* 7114 */;
 import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreators" /* 7527 */;
 import UserSettingsUtils from "UserSettingsUtils" /* 7531 */;
 import EntitlementActionCreators from "EntitlementActionCreators" /* 8574 */;
-import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10328 */;
-import BillingActionCreatorsDefault from "BillingActionCreators" /* 10461 */;
-import GiftedSubscriptionUtils from "GiftedSubscriptionUtils" /* 14812 */;
-import OutboundPromotionCardDefault from "OutboundPromotionCard" /* 14817 */;
-import EntitlementGiftGroupCardDefault from "EntitlementGiftGroupCard" /* 14827 */;
+import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10329 */;
+import BillingActionCreatorsDefault from "BillingActionCreators" /* 10462 */;
+import GiftedSubscriptionUtils from "GiftedSubscriptionUtils" /* 14816 */;
+import OutboundPromotionCardDefault from "OutboundPromotionCard" /* 14821 */;
+import EntitlementGiftGroupCardDefault from "EntitlementGiftGroupCard" /* 14831 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import BadgeDirectoryStore from "BadgeDirectoryStore" /* 9096 */;

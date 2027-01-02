@@ -1,10 +1,10 @@
-// === Module 20147: MainTabsEmptyChatPanel ===
+// === Module 20160: MainTabsEmptyChatPanel ===
 
-// Module 20147 (MainTabsEmptyChatPanel)
+// Module 20160 (MainTabsEmptyChatPanel)
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
-import useDrawerWidth from "useDrawerWidth" /* 12335 */;
-import FavoritesEmptyStateDefault from "FavoritesEmptyState" /* 20148 */;
+import useDrawerWidth from "useDrawerWidth" /* 12346 */;
+import FavoritesEmptyStateDefault from "FavoritesEmptyState" /* 20161 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

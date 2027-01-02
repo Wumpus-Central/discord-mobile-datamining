@@ -1,11 +1,11 @@
-// === Module 17192: HexagonCampaignAnalytics ===
+// === Module 17197: HexagonCampaignAnalytics ===
 
-// Module 17192 (HexagonCampaignAnalytics)
+// Module 17197 (HexagonCampaignAnalytics)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import AdCreativeType from "AdCreativeType" /* 6279 */;
-import AnalyticsActions from "AnalyticsActions" /* 9938 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 9949 */;
-import getDeviceMetadataDefault from "getDeviceMetadata" /* 9955 */;
+import AnalyticsActions from "AnalyticsActions" /* 9939 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 9950 */;
+import getDeviceMetadataDefault from "getDeviceMetadata" /* 9956 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 
@@ -23,7 +23,7 @@ let closure_8 = async function _trackHexagonCampaignContentClicked(arg0) {
     obj5.properties = value;
     obj5.sourceQuestContent = closure_132_2;
     trackAdContentEvent(obj5);
-    await "JSON";
+    await "Icon";
     closure_4 = tmp2;
     content = content.content;
     closure_132_0 = content;
@@ -32,7 +32,7 @@ let closure_8 = async function _trackHexagonCampaignContentClicked(arg0) {
       sourceQuestContent = content;
     }
     closure_132_2 = sourceQuestContent;
-    return "formatToPlainString";
+    return "Set";
   })();
   iter.next();
   return iter;

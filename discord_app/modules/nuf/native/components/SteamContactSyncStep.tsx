@@ -1,6 +1,6 @@
-// === Module 15919: SteamContactSyncStep ===
+// === Module 15923: SteamContactSyncStep ===
 
-// Module 15919 (SteamContactSyncStep)
+// Module 15923 (SteamContactSyncStep)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
@@ -16,12 +16,12 @@ import TableRow from "TableRow" /* 7023 */;
 import _mod7676 from "module_7676" /* 7676 */;
 import _mod7677 from "module_7677" /* 7677 */;
 import _mod7678 from "module_7678" /* 7678 */;
-import ClydeIcon from "ClydeIcon" /* 10768 */;
-import SteamFriendMatchingExperimentDefault from "SteamFriendMatchingExperiment" /* 15892 */;
-import LocalSvgDefault from "LocalSvg" /* 15920 */;
-import _mod15921 from "module_15921" /* 15921 */;
-import SteamContactSyncUtils from "SteamContactSyncUtils" /* 15922 */;
-import useSteamContactSyncDefault from "useSteamContactSync" /* 15923 */;
+import ClydeIcon from "ClydeIcon" /* 10769 */;
+import SteamFriendMatchingExperimentDefault from "SteamFriendMatchingExperiment" /* 15896 */;
+import LocalSvgDefault from "LocalSvg" /* 15924 */;
+import _mod15925 from "module_15925" /* 15925 */;
+import SteamContactSyncUtils from "SteamContactSyncUtils" /* 15926 */;
+import useSteamContactSyncDefault from "useSteamContactSync" /* 15927 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
@@ -29,7 +29,7 @@ import RelationshipStore from "RelationshipStore" /* 5340 */;
 const AvatarUtilsDefault = tmp3(1419);
 const _modDef2240 = tmp3(2240);
 const FastImageDefault = tmp3(6122);
-const InviteButtonDefault = tmp3(10993);
+const InviteButtonDefault = tmp3(10994);
 require = fn;
 function SteamHeroMark() {
   const tmp = closure_15(0);
@@ -56,7 +56,7 @@ function EclipseHero(landing) {
   const obj = { style: flag ? tmp.introHero : tmp.hero, accessible: false, accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants", children: null };
   const obj2 = { style: tmp.eclipse, children: null };
   const obj3 = { style: tmp.discordMark, children: null };
-  const size = { asset: _mod15921, width: sum, height: sum };
+  const size = { asset: _mod15925, width: sum, height: sum };
   obj3.children = refs(LocalSvgDefault, size);
   items = [refs(timestampProducer, obj3), ];
   items[1] = refs(timestampProducer, { style: tmp.steamMask, children: refs(SteamHeroMark, {}) });
@@ -401,7 +401,7 @@ export default function SteamContactSyncStep(navigation) {
   const tmp15 = items4.includes(status) && friend_suggestions.length > 0;
   closure_11 = tmp15;
   const tmp6Result = navigation(504);
-  result1 = navigation(15922).shouldShowSteamContactSyncHeaderSkip(status, tmp15);
+  result1 = navigation(15926).shouldShowSteamContactSyncHeaderSkip(status, tmp15);
   let num = 0;
   if (!result1) {
     num = top;
@@ -529,14 +529,14 @@ export default function SteamContactSyncStep(navigation) {
         } else if ("rate_limited" === status) {
           MagnifyingGlassIcon = tmp6(6144).ClockIcon;
         } else if ("ok" === status) {
-          MagnifyingGlassIcon = tmp6(9618).SteamNeutralIcon;
+          MagnifyingGlassIcon = tmp6(9619).SteamNeutralIcon;
         } else {
           if ("synced" !== status) {
             if ("saving_settings" !== status) {
               MagnifyingGlassIcon = tmp6(7146).CircleXIcon;
             }
           }
-          MagnifyingGlassIcon = tmp6(13066).RefreshIcon;
+          MagnifyingGlassIcon = tmp6(13077).RefreshIcon;
         }
       }
       const items19 = [isScreenReaderEnabled];
@@ -728,7 +728,7 @@ export default function SteamContactSyncStep(navigation) {
         let tmp48Result4 = null;
         if (tmp15) {
           const obj25 = { style: tmp17Result.connected, children: null };
-          const items28 = [tmp50(tmp6(9618).SteamNeutralIcon, { size: "sm", accessible: false }), ];
+          const items28 = [tmp50(tmp6(9619).SteamNeutralIcon, { size: "sm", accessible: false }), ];
           const obj26 = { variant: "body-sm/medium", color: "text-muted", children: null };
           const intl13 = tmp6(1114).intl;
           obj26.children = intl13.string(tmp(2240).zRaFky);

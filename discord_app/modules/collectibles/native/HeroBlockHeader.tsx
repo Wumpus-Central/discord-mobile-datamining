@@ -1,10 +1,10 @@
-// === Module 18632: HeroBlockHeader ===
+// === Module 18637: HeroBlockHeader ===
 
-// Module 18632 (HeroBlockHeader)
+// Module 18637 (HeroBlockHeader)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import QuestContent from "QuestContent" /* 6277 */;
-import QuestUtils from "QuestUtils" /* 9929 */;
+import QuestUtils from "QuestUtils" /* 9930 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -17,7 +17,7 @@ const Constants = fn(1071);
 ({ AnalyticEvents: closure_4, UserSettingsSections: hasOwnProperty, VerticalGradient: closure_6 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, Fragment: closure_8, jsxs: closure_9 } = jsxProd);
-const result = 0.75 * fn(9732).COLLECTIBLES_SHOP_CARD_WIDTH;
+const result = 0.75 * fn(9733).COLLECTIBLES_SHOP_CARD_WIDTH;
 const createStyles = fn(5398);
 let obj2 = { heroBannerContainer: null, heroBannerImage: { width: "100%", height: "100%", resizeMode: "cover" }, orbsBackgroundGradient: { position: "absolute", top: 0, left: 0, bottom: 0, right: 0 }, fadeOutGradient: { position: "absolute", bottom: 0, height: "50%", width: "100%", zIndex: 1 }, heroInfoContainer: { display: "flex", justifyContent: "center", flex: 1, minWidth: "100%", maxHeight: 240, aspectRatio: 2.2 }, innerContainer: null, heroLogoContainer: null, heroLogo: null, heroViewAllIcon: null, orbsInnerContainer: null, orbsTitle: null };
 const rect = { position: "absolute", top: 0, left: 0, width: "100%", maxHeight: 240 + result, aspectRatio: 1.4883720930232558 };
@@ -51,7 +51,7 @@ export default function HeroBlockHeader(heroBlock) {
   const isOrbsExclusive = category.isOrbsExclusive;
   const token1 = heroBlock(5917).useToken(category(575).colors.BACKGROUND_BASE_LOWEST);
   const obj6 = heroBlock(5917);
-  let isEligibleForQuests = heroBlock(9924).getIsEligibleForQuests();
+  let isEligibleForQuests = heroBlock(9925).getIsEligibleForQuests();
   let heroBannerUrl = heroBlock.mobileHeroUrl;
   if (heroBannerUrl == null) {
     heroBannerUrl = heroBlock.heroBannerUrl;
@@ -176,11 +176,11 @@ export default function HeroBlockHeader(heroBlock) {
     return closure_9(closure_8, obj50);
   } else {
     if (tmpResult.isThemeDark(tmp4)) {
-      let tmp3Result = tmp3(18633);
+      let tmp3Result = tmp3(18638);
     } else {
-      tmp3Result = tmp3(18634);
+      tmp3Result = tmp3(18639);
     }
     tmpResult = tmp(5405);
   }
-  const obj7 = heroBlock(9924);
+  const obj7 = heroBlock(9925);
 };

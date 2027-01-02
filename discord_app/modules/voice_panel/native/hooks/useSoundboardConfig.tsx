@@ -1,10 +1,10 @@
-// === Module 19400: useSoundboardConfig ===
+// === Module 19425: useSoundboardConfig ===
 
-// Module 19400 (useSoundboardConfig)
+// Module 19425 (useSoundboardConfig)
 import dismissible_content from "dismissible_content" /* 5234 */;
 import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 7934 */;
-import canChannelUseSoundboardDefault from "canChannelUseSoundboard" /* 15065 */;
-import soundboard_SoundboardActionCreators from "soundboard/SoundboardActionCreators" /* 19402 */;
+import canChannelUseSoundboardDefault from "canChannelUseSoundboard" /* 15069 */;
+import soundboard_SoundboardActionCreators from "soundboard/SoundboardActionCreators" /* 19427 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import MediaEngineStore from "MediaEngineStore" /* 2140 */;

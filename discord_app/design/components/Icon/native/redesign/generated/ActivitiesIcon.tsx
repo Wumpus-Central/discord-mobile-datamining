@@ -1,9 +1,9 @@
-// === Module 13073: ActivitiesIcon ===
+// === Module 13084: ActivitiesIcon ===
 
-// Module 13073 (ActivitiesIcon)
+// Module 13084 (ActivitiesIcon)
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage from "BaseIconImage" /* 6121 */;
-import _mod13074 from "module_13074" /* 13074 */;
+import _mod13085 from "module_13085" /* 13085 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function ActivitiesIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod13074, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod13085, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

@@ -1,12 +1,12 @@
-// === Module 15643: UserProfileApplicationWidgetBottomConjureContentLayout ===
+// === Module 15647: UserProfileApplicationWidgetBottomConjureContentLayout ===
 
-// Module 15643 (UserProfileApplicationWidgetBottomConjureContentLayout)
+// Module 15647 (UserProfileApplicationWidgetBottomConjureContentLayout)
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import MaskedLinkUtils from "MaskedLinkUtils" /* 8155 */;
 import resolvedValuesFromUserApplicationIdentityProfile from "resolvedValuesFromUserApplicationIdentityProfile" /* 11104 */;
-import UserProfileApplicationWidgetSkeletons from "UserProfileApplicationWidgetSkeletons" /* 15634 */;
-import ApplicationWidgetMarkupUtils from "ApplicationWidgetMarkupUtils" /* 15635 */;
+import UserProfileApplicationWidgetSkeletons from "UserProfileApplicationWidgetSkeletons" /* 15638 */;
+import ApplicationWidgetMarkupUtils from "ApplicationWidgetMarkupUtils" /* 15639 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -41,9 +41,9 @@ function ConjureContentItem(showSkeletons) {
   c8 = undefined;
   const tmp = c8();
   let obj = dependencyMap;
-  closure_5 = fields(15633).useEmojiOverflowStyle("body-sm/normal");
-  let obj2 = fields(15633);
-  closure_6 = fields(15633).useEmojiOverflowStyle("body-xs/normal");
+  closure_5 = fields(15637).useEmojiOverflowStyle("body-sm/normal");
+  let obj2 = fields(15637);
+  closure_6 = fields(15637).useEmojiOverflowStyle("body-xs/normal");
   items = [fields(11104).ResolvedValueType.STRING];
   let iter = resolveFieldValue(fields.url, items);
   value = undefined;
@@ -348,7 +348,7 @@ function ConjureContentItem(showSkeletons) {
     const tmp19 = resolveFieldValue(6122);
   } else if (showSkeletons) {
     const obj16 = { style: singleThumbnail };
-    tmp11 = closure_5(tmp2(15634).ImageSkeleton, obj16);
+    tmp11 = closure_5(tmp2(15638).ImageSkeleton, obj16);
   } else if (tmp10) {
     const obj17 = { style: tmp.gridThumbnailSpacer };
     tmp11 = closure_5(showSkeletons, obj17);

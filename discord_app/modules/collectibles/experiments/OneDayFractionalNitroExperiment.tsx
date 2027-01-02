@@ -1,7 +1,7 @@
-// === Module 9771: OneDayFractionalNitroExperiment ===
+// === Module 9772: OneDayFractionalNitroExperiment ===
 
-// Module 9771 (OneDayFractionalNitroExperiment)
-import PremiumGroupExperimentDefault from "PremiumGroupExperiment" /* 9772 */;
+// Module 9772 (OneDayFractionalNitroExperiment)
+import PremiumGroupExperimentDefault from "PremiumGroupExperiment" /* 9773 */;
 import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 

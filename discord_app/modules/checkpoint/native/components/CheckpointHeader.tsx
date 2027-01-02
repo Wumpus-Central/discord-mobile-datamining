@@ -1,6 +1,6 @@
-// === Module 13615: CheckpointHeader ===
+// === Module 13624: CheckpointHeader ===
 
-// Module 13615 (CheckpointHeader)
+// Module 13624 (CheckpointHeader)
 import _mod17 from "module_17" /* 17 */;
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
@@ -12,11 +12,11 @@ import _modDef6369 from "module_6369" /* 6369 */;
 import _modDef6370 from "module_6370" /* 6370 */;
 import VoiceNormalIcon2 from "VoiceNormalIcon" /* 6992 */;
 import XSmallIcon from "XSmallIcon" /* 7107 */;
-import VoiceXIcon from "VoiceXIcon" /* 12333 */;
-import CheckpointActionCreators from "CheckpointActionCreators" /* 13327 */;
-import CheckpointHeaderButtonDefault from "CheckpointHeaderButton" /* 13347 */;
-import CheckpointApngPlayerDefault from "CheckpointApngPlayer" /* 13556 */;
-import CheckpointStore from "CheckpointStore" /* 13319 */;
+import VoiceXIcon from "VoiceXIcon" /* 12338 */;
+import CheckpointActionCreators from "CheckpointActionCreators" /* 13338 */;
+import CheckpointHeaderButtonDefault from "CheckpointHeaderButton" /* 13356 */;
+import CheckpointApngPlayerDefault from "CheckpointApngPlayer" /* 13565 */;
+import CheckpointStore from "CheckpointStore" /* 13330 */;
 import CheckpointConstants from "CheckpointConstants" /* 6339 */;
 import jsxProd from "jsxProd" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;

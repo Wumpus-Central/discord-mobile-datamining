@@ -1,6 +1,6 @@
-// === Module 13991: DoubleTapToReactActionSheet ===
+// === Module 13998: DoubleTapToReactActionSheet ===
 
-// Module 13991 (DoubleTapToReactActionSheet)
+// Module 13998 (DoubleTapToReactActionSheet)
 import nativeDefault from "native" /* 575 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;
 import _mod1662 from "module_1662" /* 1662 */;
@@ -321,7 +321,7 @@ export default function DoubleTapToReactActionSheet(emoji) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -361,7 +361,7 @@ export default function DoubleTapToReactActionSheet(emoji) {
         const _setTimeout = setTimeout;
         const timerId = setTimeout(() => closure_0(emoji[24]).showDoubleTapEmojiUpdatedToast({ emoji }), 500);
         c3 = 3;
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       } catch (tmp24) {
         c3 = tmp;
         throw tmp24;

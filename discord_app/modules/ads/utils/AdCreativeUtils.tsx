@@ -1,6 +1,6 @@
-// === Module 12352: AdCreativeUtils ===
+// === Module 12363: AdCreativeUtils ===
 
-// Module 12352 (AdCreativeUtils)
+// Module 12363 (AdCreativeUtils)
 import AdCreativeType from "AdCreativeType" /* 6279 */;
 import size from "module_2" /* 2 */;
 

@@ -1,6 +1,6 @@
-// === Module 9973: UserGuildSettings ===
+// === Module 9974: UserGuildSettings ===
 
-// Module 9973 (UserGuildSettings)
+// Module 9974 (UserGuildSettings)
 import LoggerDefault from "Logger" /* 3 */;
 import applyDefault from "apply" /* 12 */;
 import DatabaseDaosDefault from "DatabaseDaos" /* 5277 */;

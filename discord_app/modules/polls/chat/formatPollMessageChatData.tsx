@@ -1,6 +1,6 @@
-// === Module 12806: chat/formatPollMessageChatData ===
+// === Module 12817: chat/formatPollMessageChatData ===
 
-// Module 12806 (chat/formatPollMessageChatData)
+// Module 12817 (chat/formatPollMessageChatData)
 import util from "util" /* 1114 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;
 import CommunicationDisabledUtils from "CommunicationDisabledUtils" /* 5318 */;
@@ -8,8 +8,8 @@ import AutomodPermissionUtils from "AutomodPermissionUtils" /* 5336 */;
 import UnicodeEmojisDefault from "UnicodeEmojis" /* 5344 */;
 import EmojiUtilsDefault from "EmojiUtils" /* 5348 */;
 import _mod6179 from "module_6179" /* 6179 */;
-import useFormattedExpirationLabel from "useFormattedExpirationLabel" /* 9721 */;
-import PollLayoutTypes from "PollLayoutTypes" /* 12809 */;
+import useFormattedExpirationLabel from "useFormattedExpirationLabel" /* 9722 */;
+import PollLayoutTypes from "PollLayoutTypes" /* 12820 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 import EmojiStore from "EmojiStore" /* 6284 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
@@ -165,7 +165,7 @@ function computeBasicPollChatData(message, arg1, arg2) {
     return obj6;
   }
 }
-const getPollState = fn(12500).getPollState;
+const getPollState = fn(12511).getPollState;
 const Constants = fn(1071);
 ({ MessageStates: closure_10, EMPTY_STRING_SNOWFLAKE_ID } = Constants);
 const ThemeTypes = fn(1082).ThemeTypes;

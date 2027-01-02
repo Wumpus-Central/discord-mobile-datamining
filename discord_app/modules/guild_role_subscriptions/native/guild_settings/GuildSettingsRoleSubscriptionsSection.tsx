@@ -1,14 +1,14 @@
-// === Module 20972: GuildSettingsRoleSubscriptionsSection ===
+// === Module 20985: GuildSettingsRoleSubscriptionsSection ===
 
-// Module 20972 (GuildSettingsRoleSubscriptionsSection)
+// Module 20985 (GuildSettingsRoleSubscriptionsSection)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1114 */;
 import CircleInformationIcon from "CircleInformationIcon" /* 6139 */;
 import TableRow from "TableRow" /* 7023 */;
 import TableRowGroup from "TableRowGroup" /* 7114 */;
-import TagsIcon from "TagsIcon" /* 12109 */;
-import EmojiMoneyMouthFaceIcon from "EmojiMoneyMouthFaceIcon" /* 18130 */;
-import WalletIcon from "WalletIcon" /* 20973 */;
+import TagsIcon from "TagsIcon" /* 12120 */;
+import EmojiMoneyMouthFaceIcon from "EmojiMoneyMouthFaceIcon" /* 18135 */;
+import WalletIcon from "WalletIcon" /* 20986 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1392 */;
 

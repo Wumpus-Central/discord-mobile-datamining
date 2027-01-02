@@ -1,6 +1,6 @@
-// === Module 12173: useFavoritesGuildChannelActions ===
+// === Module 12184: useFavoritesGuildChannelActions ===
 
-// Module 12173 (useFavoritesGuildChannelActions)
+// Module 12184 (useFavoritesGuildChannelActions)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
@@ -48,7 +48,7 @@ export default function useFavoritesGuildChannelActions(channelId) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {

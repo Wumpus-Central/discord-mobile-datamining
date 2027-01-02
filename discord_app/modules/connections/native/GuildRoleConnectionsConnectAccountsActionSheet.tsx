@@ -1,6 +1,6 @@
-// === Module 12682: GuildRoleConnectionsConnectAccountsActionSheet ===
+// === Module 12693: GuildRoleConnectionsConnectAccountsActionSheet ===
 
-// Module 12682 (GuildRoleConnectionsConnectAccountsActionSheet)
+// Module 12693 (GuildRoleConnectionsConnectAccountsActionSheet)
 import applyDefault from "apply" /* 12 */;
 import _modDef38 from "module_38" /* 38 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
@@ -26,12 +26,12 @@ import ConnectedAccountsActionCreatorsDefault from "ConnectedAccountsActionCreat
 import ConnectionsUtils from "ConnectionsUtils" /* 7859 */;
 import getConnectionsRolesDefault from "getConnectionsRoles" /* 7861 */;
 import openUserSettings from "openUserSettings" /* 8442 */;
-import BotTagDefault from "BotTag" /* 9498 */;
-import _modDef12684 from "module_12684" /* 12684 */;
-import _modDef12685 from "module_12685" /* 12685 */;
-import OfficialConnectionIconDefault from "OfficialConnectionIcon" /* 12686 */;
-import _modDef12689 from "module_12689" /* 12689 */;
-import ConnectionsRoleActionCreators from "ConnectionsRoleActionCreators" /* 12695 */;
+import BotTagDefault from "BotTag" /* 9499 */;
+import _modDef12695 from "module_12695" /* 12695 */;
+import _modDef12696 from "module_12696" /* 12696 */;
+import OfficialConnectionIconDefault from "OfficialConnectionIcon" /* 12697 */;
+import _modDef12700 from "module_12700" /* 12700 */;
+import ConnectionsRoleActionCreators from "ConnectionsRoleActionCreators" /* 12706 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -267,7 +267,7 @@ function IdentityConnectionsCheckGroup(eligibilityState) {
     obj7.onPress = callback;
     let tmp15Result = null;
     if (null != memo) {
-      const obj8 = { style: tmp.appIcon, user: memo, size: tmp2(tmp3[21]).AvatarSizes.XSMALL, guildId: "isArray" };
+      const obj8 = { style: tmp.appIcon, user: memo, size: tmp2(tmp3[21]).AvatarSizes.XSMALL, guildId: "t" };
       tmp15Result = tmp15(tmp2(tmp3[21]).Avatar, obj8);
     }
     const items3 = [tmp15Result, , ];
@@ -453,7 +453,7 @@ function ConnectionsChecks(eligibilityStatesGroups) {
       tmp20 = tmp19 <= c8;
     }
     if (tmp3) {
-      const obj3 = { source: _modDef12684, style: closure_5.connectionsChecksGroupCheckmark };
+      const obj3 = { source: _modDef12695, style: closure_5.connectionsChecksGroupCheckmark };
       let tmp22Result = closure_1_29(tmp15(1189).Icon, obj3);
       let tmp24 = closure_1_29;
     } else if (tmp20) {
@@ -463,7 +463,7 @@ function ConnectionsChecks(eligibilityStatesGroups) {
       tmp22Result = closure_1_29(tmp15(5926).Text, obj4);
       tmp24 = closure_1_29;
     } else if (tmp8) {
-      const obj5 = { source: _modDef12685, style: closure_5.connectionsChecksGroupCaret };
+      const obj5 = { source: _modDef12696, style: closure_5.connectionsChecksGroupCaret };
       tmp22Result = closure_1_29(tmp15(1189).Icon, obj5);
       tmp24 = closure_1_29;
     } else {
@@ -558,7 +558,7 @@ function ConnectionsChecks(eligibilityStatesGroups) {
     items1[1] = tmp24Result6;
     let tmp24Result7 = null;
     if (null != tmp11) {
-      const obj13 = { style: closure_5.appIcon, user: tmp11, size: tmp15(1189).AvatarSizes.XSMALL, guildId: "isArray" };
+      const obj13 = { style: closure_5.appIcon, user: tmp11, size: tmp15(1189).AvatarSizes.XSMALL, guildId: "t" };
       tmp24Result7 = tmp24(tmp15(1189).Avatar, obj13);
     }
     items1[2] = tmp24Result7;
@@ -586,7 +586,7 @@ function ConnectionsChecks(eligibilityStatesGroups) {
           },
         children: null
       };
-      const obj17 = { source: _modDef12689, size: tmp15(1189).Icon.Sizes.SMALL_20, style: closure_5.connectionsChecksGroupTextNameInfoIcon };
+      const obj17 = { source: _modDef12700, size: tmp15(1189).Icon.Sizes.SMALL_20, style: closure_5.connectionsChecksGroupTextNameInfoIcon };
       obj16.children = tmp24(tmp15(1189).Icon, obj17);
       tmp24Result8 = tmp24(c7, obj16);
     }
@@ -782,7 +782,7 @@ class GuildRoleConnectionsConnectAccountsActionSheet {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -811,7 +811,7 @@ class GuildRoleConnectionsConnectAccountsActionSheet {
             return obj;
           } else {
             c0 = 3;
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         } catch (tmp11) {
           c0 = tmp;
@@ -1072,7 +1072,7 @@ class GuildRoleConnectionsConnectAccountsActionSheet {
                 const obj2 = { default: closure_1_40 };
                 const obj4 = { role, guildId, initialAttemptedPlatformType: platformType, initialAttemptedApplicationId: null, overrideUrl: null, onCloseModal: null };
                 let tmp7 = null;
-                const guildRoleConnectionsConnectAccountsActionSheetKey = platformType(12690).makeGuildRoleConnectionsConnectAccountsActionSheetKey(role.id);
+                const guildRoleConnectionsConnectAccountsActionSheetKey = platformType(12701).makeGuildRoleConnectionsConnectAccountsActionSheetKey(role.id);
                 if (null != platformType) {
                   tmp7 = id;
                 }
@@ -1080,7 +1080,7 @@ class GuildRoleConnectionsConnectAccountsActionSheet {
                 obj4.overrideUrl = { overrideUrl: prop }.overrideUrl;
                 obj4.onCloseModal = onCloseModal;
                 obj.openLazy(resolved, guildRoleConnectionsConnectAccountsActionSheetKey, obj4);
-                const obj3 = platformType(12690);
+                const obj3 = platformType(12701);
               },
               overrideUrl: null
             };

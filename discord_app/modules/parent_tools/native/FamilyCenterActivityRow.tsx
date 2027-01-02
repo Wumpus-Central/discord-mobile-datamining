@@ -1,6 +1,6 @@
-// === Module 17574: FamilyCenterActivityRow ===
+// === Module 17579: FamilyCenterActivityRow ===
 
-// Module 17574 (FamilyCenterActivityRow)
+// Module 17579 (FamilyCenterActivityRow)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import _modDef38 from "module_38" /* 38 */;
 import nativeDefault from "native" /* 575 */;
@@ -9,9 +9,9 @@ import UserUtilsDefault from "UserUtils" /* 5599 */;
 import GuildIconDefault from "GuildIcon" /* 6874 */;
 import GuildBadgeDefault from "GuildBadge" /* 6878 */;
 import FamilyCenterUtils from "FamilyCenterUtils" /* 8584 */;
-import FamilyCenterActivityPurchaseRowDefault from "FamilyCenterActivityPurchaseRow" /* 17575 */;
-import FamilyCenterActivityGiftRowUtils from "FamilyCenterActivityGiftRowUtils" /* 17578 */;
-import FamilyCenterActivityGiftRowDefault from "FamilyCenterActivityGiftRow" /* 17579 */;
+import FamilyCenterActivityPurchaseRowDefault from "FamilyCenterActivityPurchaseRow" /* 17580 */;
+import FamilyCenterActivityGiftRowUtils from "FamilyCenterActivityGiftRowUtils" /* 17583 */;
+import FamilyCenterActivityGiftRowDefault from "FamilyCenterActivityGiftRow" /* 17584 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1392 */;
 import FamilyCenterStore from "FamilyCenterStore" /* 8517 */;
@@ -43,7 +43,7 @@ const memoResult = noop.memo((action) => {
     const extractTimestampResult = SnowflakeUtilsDefault.extractTimestamp(action.event_id);
     const obj2 = { style: tmp.container, children: null };
     const obj3 = { style: tmp.avatarContainer, children: null };
-    const obj4 = { avatarStyle: tmp.avatar, user: stateFromStores, guildId: "JSON", disablePlaceholder: null, avatarDecoration: stateFromStores.avatarDecoration };
+    const obj4 = { avatarStyle: tmp.avatar, user: stateFromStores, guildId: "Icon", disablePlaceholder: null, avatarDecoration: stateFromStores.avatarDecoration };
     obj3.children = closure_8(tmp6(1189).Avatar, obj4);
     const items1 = [closure_8(View, obj3), ];
     const obj5 = { style: tmp.textContainer, children: null };

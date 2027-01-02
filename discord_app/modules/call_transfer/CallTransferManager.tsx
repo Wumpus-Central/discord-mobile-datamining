@@ -1,12 +1,12 @@
-// === Module 20832: CallTransferManager ===
+// === Module 20845: CallTransferManager ===
 
-// Module 20832 (CallTransferManager)
+// Module 20845 (CallTransferManager)
 import LoggerDefault from "Logger" /* 3 */;
 import StreamKeyUtils from "StreamKeyUtils" /* 5988 */;
-import CallTransferExperiment2 from "CallTransferExperiment" /* 12291 */;
-import CallTransferSession from "CallTransferSession" /* 12292 */;
-import StreamActionCreators from "StreamActionCreators" /* 12740 */;
-import CallTransferActionCreators from "CallTransferActionCreators" /* 19385 */;
+import CallTransferExperiment2 from "CallTransferExperiment" /* 12302 */;
+import CallTransferSession from "CallTransferSession" /* 12303 */;
+import StreamActionCreators from "StreamActionCreators" /* 12751 */;
+import CallTransferActionCreators from "CallTransferActionCreators" /* 19410 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5578 */;
 import SoundboardStore from "SoundboardStore" /* 5594 */;
@@ -42,7 +42,7 @@ let closure_20 = async function _playRemoteSound(arg0) {
       const obj5 = { value, done: true };
       return obj5;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "Icon", done: null };
     }
   } else {
     try {
@@ -100,7 +100,7 @@ let closure_20 = async function _playRemoteSound(arg0) {
           obj3 = closure_131_0(closure_131_2[19]);
         }
         c5 = 3;
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } catch (tmp42) {
       c5 = tmp;
@@ -305,7 +305,7 @@ class CallTransferManager extends tmp4 {
           let obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -332,7 +332,7 @@ class CallTransferManager extends tmp4 {
               let stream_key;
               c6 = 1;
               c7 = 1;
-              return { value: "formatToPlainString", done: true };
+              return { value: "Set", done: true };
             }
           } else if (1 === tmp5) {
             if (arg0 === 1) {
@@ -416,15 +416,15 @@ class CallTransferManager extends tmp4 {
                         });
                       })(self_mute, self_deaf);
                       c7 = 3;
-                      return { value: "JSON", done: null };
+                      return { value: "Icon", done: null };
                     } else {
                       c7 = 3;
-                      return { value: "JSON", done: null };
+                      return { value: "Icon", done: null };
                     }
                   }
                 }
                 c7 = 3;
-                return { value: "JSON", done: null };
+                return { value: "Icon", done: null };
               } else if (closure_0(sendRemoteDeviceInfo[23]).CallTransferCommandTypes.DISCONNECT === type) {
                 if (canObeyRemoteCommands()) {
                   closure_1(sendRemoteDeviceInfo[26]).disconnect();
@@ -433,7 +433,7 @@ class CallTransferManager extends tmp4 {
                   return obj9;
                 } else {
                   c7 = 3;
-                  return { value: "JSON", done: null };
+                  return { value: "Icon", done: null };
                 }
               } else if (closure_0(sendRemoteDeviceInfo[23]).CallTransferCommandTypes.SOUNDBOARD_PLAY === type) {
                 guild_id = payload.guild_id;
@@ -459,12 +459,12 @@ class CallTransferManager extends tmp4 {
                       return obj11;
                     } else {
                       c7 = 3;
-                      return { value: "JSON", done: null };
+                      return { value: "Icon", done: null };
                     }
                   }
                 }
                 c7 = 3;
-                return { value: "JSON", done: null };
+                return { value: "Icon", done: null };
               } else {
                 if (closure_0(sendRemoteDeviceInfo[23]).CallTransferCommandTypes.WATCHED_STREAM_STATE === type) {
                   watchedStreamCarry = closure_131_1.watchedStreamCarry;
@@ -483,10 +483,10 @@ class CallTransferManager extends tmp4 {
                     }
                   }
                   c7 = 3;
-                  return { value: "JSON", done: null };
+                  return { value: "Icon", done: null };
                 }
                 c7 = 3;
-                return { value: "JSON", done: null };
+                return { value: "Icon", done: null };
               }
             }
           } else if (2 === tmp5) {

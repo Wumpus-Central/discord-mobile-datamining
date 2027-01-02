@@ -1,10 +1,10 @@
-// === Module 20666: SoundboardButtonCoachmark ===
+// === Module 20679: SoundboardButtonCoachmark ===
 
-// Module 20666 (SoundboardButtonCoachmark)
+// Module 20679 (SoundboardButtonCoachmark)
 import util from "util" /* 1114 */;
-import _modDef14163 from "module_14163" /* 14163 */;
-import soundboard_SoundboardActionCreators from "soundboard/SoundboardActionCreators" /* 19402 */;
-import SpeakerSpotIllustration from "SpeakerSpotIllustration" /* 20667 */;
+import _modDef14170 from "module_14170" /* 14170 */;
+import soundboard_SoundboardActionCreators from "soundboard/SoundboardActionCreators" /* 19427 */;
+import SpeakerSpotIllustration from "SpeakerSpotIllustration" /* 20680 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -46,7 +46,7 @@ export default function SoundboardButtonCoachmark(isVisible) {
     obj.onDismiss = function onDismiss() {
       return markAsDismissed(constants.DISMISS);
     };
-    obj.buttonIcon = _modDef14163;
+    obj.buttonIcon = _modDef14170;
     const intl3 = util.intl;
     obj.buttonLabel = intl3.string(util.t["6EJvHt"]);
     obj.onButtonPress = onButtonPress;

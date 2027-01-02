@@ -1,6 +1,6 @@
-// === Module 11521: ConjureMentionSuggestions ===
+// === Module 11527: ConjureMentionSuggestions ===
 
-// Module 11521 (ConjureMentionSuggestions)
+// Module 11527 (ConjureMentionSuggestions)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;

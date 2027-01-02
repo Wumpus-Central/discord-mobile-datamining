@@ -1,6 +1,6 @@
-// === Module 14383: GuildInvite ===
+// === Module 14387: GuildInvite ===
 
-// Module 14383 (GuildInvite)
+// Module 14387 (GuildInvite)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5786 */;
@@ -9,16 +9,16 @@ import GroupIcon from "GroupIcon" /* 6980 */;
 import TableRow from "TableRow" /* 7023 */;
 import NavigatorHeader from "NavigatorHeader" /* 7051 */;
 import _mod7793 from "module_7793" /* 7793 */;
-import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10927 */;
-import InviteSuggestionsActionCreators from "InviteSuggestionsActionCreators" /* 10942 */;
-import InstantInviteRowDefault from "InstantInviteRow" /* 10990 */;
-import CreateGuildModalActionCreatorsDefault from "CreateGuildModalActionCreators" /* 14343 */;
+import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10928 */;
+import InviteSuggestionsActionCreators from "InviteSuggestionsActionCreators" /* 10943 */;
+import InstantInviteRowDefault from "InstantInviteRow" /* 10991 */;
+import CreateGuildModalActionCreatorsDefault from "CreateGuildModalActionCreators" /* 14347 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
-import CreateInviteModalStore from "CreateInviteModalStore" /* 10928 */;
+import CreateInviteModalStore from "CreateInviteModalStore" /* 10929 */;
 import GuildChannelStore from "GuildChannelStore" /* 5329 */;
-import InviteSuggestionsStore from "InviteSuggestionsStore" /* 10940 */;
+import InviteSuggestionsStore from "InviteSuggestionsStore" /* 10941 */;
 
 require = fn;
 function SeeMoreFooter(openInviteSheet) {
@@ -72,7 +72,7 @@ function GuildInviteSuggestionRows(openInviteSheet) {
 }
 get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, StyleSheet } = get_ActivityIndicator);
-let closure_6 = fn(10991).useInstantInviteSendStates;
+let closure_6 = fn(10992).useInstantInviteSendStates;
 const CreateGuildModalStates = fn(7518).CreateGuildModalStates;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_12, AnalyticsSections: map1, InstantInviteSources: closure_14, Permissions: closure_15, SearchTypes: closure_16 } = Constants);

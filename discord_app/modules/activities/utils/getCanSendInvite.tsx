@@ -1,11 +1,11 @@
-// === Module 15551: getCanSendInvite ===
+// === Module 15555: getCanSendInvite ===
 
-// Module 15551 (getCanSendInvite)
-import hasFlagDefault from "hasFlag" /* 9572 */;
-import isInviteActiveDefault from "isInviteActive" /* 12943 */;
-import getPartySize from "getPartySize" /* 12945 */;
-import hasPartySize from "hasPartySize" /* 12946 */;
-import isPartyFull from "isPartyFull" /* 12947 */;
+// Module 15555 (getCanSendInvite)
+import hasFlagDefault from "hasFlag" /* 9573 */;
+import isInviteActiveDefault from "isInviteActive" /* 12954 */;
+import getPartySize from "getPartySize" /* 12956 */;
+import hasPartySize from "hasPartySize" /* 12957 */;
+import isPartyFull from "isPartyFull" /* 12958 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

@@ -1,10 +1,10 @@
-// === Module 20074: SmartSearchContent ===
+// === Module 20087: SmartSearchContent ===
 
-// Module 20074 (SmartSearchContent)
-import SmartSearchTypes from "SmartSearchTypes" /* 12619 */;
-import SmartSearchSkeletonDefault from "SmartSearchSkeleton" /* 20075 */;
-import SmartSearchResults from "SmartSearchResults" /* 20076 */;
-import SuggestedSearchListDefault from "SuggestedSearchList" /* 20086 */;
+// Module 20087 (SmartSearchContent)
+import SmartSearchTypes from "SmartSearchTypes" /* 12630 */;
+import SmartSearchSkeletonDefault from "SmartSearchSkeleton" /* 20088 */;
+import SmartSearchResults from "SmartSearchResults" /* 20089 */;
+import SuggestedSearchListDefault from "SuggestedSearchList" /* 20099 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

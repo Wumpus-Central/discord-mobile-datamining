@@ -1,6 +1,6 @@
-// === Module 11531: GuildChannelSubscriptions ===
+// === Module 11537: GuildChannelSubscriptions ===
 
-// Module 11531 (GuildChannelSubscriptions)
+// Module 11537 (GuildChannelSubscriptions)
 import applyDefault from "apply" /* 12 */;
 import privDefault from "priv" /* 1460 */;
 import size from "module_2" /* 2 */;

@@ -1,11 +1,11 @@
-// === Module 21131: useAddCommandPermissions ===
+// === Module 21144: useAddCommandPermissions ===
 
-// Module 21131 (useAddCommandPermissions)
+// Module 21144 (useAddCommandPermissions)
 import GuildActionCreatorsDefault from "GuildActionCreators" /* 6801 */;
 import IntegrationPermissionUtils from "IntegrationPermissionUtils" /* 8485 */;
 import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8486 */;
-import useIntegrationPermissionChannelSearch from "useIntegrationPermissionChannelSearch" /* 21132 */;
-import useIntegrationPermissionMemberSearch from "useIntegrationPermissionMemberSearch" /* 21134 */;
+import useIntegrationPermissionChannelSearch from "useIntegrationPermissionChannelSearch" /* 21145 */;
+import useIntegrationPermissionMemberSearch from "useIntegrationPermissionMemberSearch" /* 21147 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

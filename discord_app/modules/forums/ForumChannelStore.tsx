@@ -1,6 +1,6 @@
-// === Module 13147: ForumChannelStore ===
+// === Module 13158: ForumChannelStore ===
 
-// Module 13147 (ForumChannelStore)
+// Module 13158 (ForumChannelStore)
 import _modDef38 from "module_38" /* 38 */;
 import ForumChannelAnalyticsManagerDefault from "ForumChannelAnalyticsManager" /* 8459 */;
 import getForumChannelLayoutDefault from "getForumChannelLayout" /* 8460 */;

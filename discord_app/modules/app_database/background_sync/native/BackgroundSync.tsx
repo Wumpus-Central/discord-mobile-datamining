@@ -1,22 +1,22 @@
-// === Module 20762: background_sync/BackgroundSync ===
+// === Module 20775: background_sync/BackgroundSync ===
 
-// Module 20762 (background_sync/BackgroundSync)
+// Module 20775 (background_sync/BackgroundSync)
 import LoggerDefault from "Logger" /* 3 */;
 import applyDefault from "apply" /* 12 */;
 import Storage4 from "Storage" /* 510 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;
 import DatabaseDaosDefault from "DatabaseDaos" /* 5277 */;
-import modules_Messages from "modules/Messages" /* 9958 */;
-import GuildVersionsDefault from "GuildVersions" /* 10014 */;
-import KvCacheVersionDefault from "KvCacheVersion" /* 10015 */;
-import NonGuildVersionsDefault from "NonGuildVersions" /* 10017 */;
+import modules_Messages from "modules/Messages" /* 9959 */;
+import GuildVersionsDefault from "GuildVersions" /* 10015 */;
+import KvCacheVersionDefault from "KvCacheVersion" /* 10016 */;
+import NonGuildVersionsDefault from "NonGuildVersions" /* 10018 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import "ChannelStore";
 import ReadStateStore from "ReadStateStore" /* 5577 */;
 import AppStateStore from "AppStateStore" /* 2127 */;
-import FileSystemStore from "FileSystemStore" /* 9960 */;
+import FileSystemStore from "FileSystemStore" /* 9961 */;
 
 require = fn;
 let closure_17 = async function _backgroundSync(arg0) {
@@ -35,7 +35,7 @@ let closure_17 = async function _backgroundSync(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -76,7 +76,7 @@ let closure_17 = async function _backgroundSync(arg0) {
             closure_130_7 = undefined;
             c6 = 1;
             c7 = 1;
-            return { value: "formatToPlainString", done: true };
+            return { value: "Set", done: true };
           }
         } else if (1 === tmp8) {
           if (arg0 === 1) {
@@ -272,7 +272,7 @@ let closure_20 = async function _backgroundSyncPrivateChannels(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "Icon", done: null };
     }
   } else {
     try {
@@ -403,7 +403,7 @@ let closure_22 = async function _backgroundSyncGuildData(arg0) {
       let obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "Icon", done: null };
     }
   } else {
     try {
@@ -617,7 +617,7 @@ let closure_24 = async function _backgroundSyncGuildChannels(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "Icon", done: null };
     }
   } else {
     while (true) {
@@ -920,7 +920,7 @@ let closure_26 = async function _processChannelChanges(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "Icon", done: null };
     }
   } else {
     while (true) {
@@ -979,7 +979,7 @@ let closure_26 = async function _processChannelChanges(arg0) {
             }
           }
           c12 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else if (1 === tmp4) {
         if (arg0 === 1) {

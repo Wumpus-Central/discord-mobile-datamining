@@ -1,6 +1,6 @@
-// === Module 14151: usePowerupActiveStatus ===
+// === Module 14158: usePowerupActiveStatus ===
 
-// Module 14151 (usePowerupActiveStatus)
+// Module 14158 (usePowerupActiveStatus)
 import GuildStore from "GuildStore" /* 5262 */;
 import GuildPowerupsStore from "GuildPowerupsStore" /* 8698 */;
 
@@ -49,7 +49,7 @@ export default function usePowerupActiveStatus(arg0, arg1) {
         if (hasItem) {
           let INACTIVE = constants.POWERUP_ACTIVATED;
         }
-        const obj2 = { type: INACTIVE, powerup: skuId, sourceEntitlement: "DARK", sourcePowerup: "JSON" };
+        const obj2 = { type: INACTIVE, powerup: skuId, sourceEntitlement: "DARK", sourcePowerup: "Icon" };
       }
       INACTIVE = constants.INACTIVE;
     } else {
@@ -57,7 +57,7 @@ export default function usePowerupActiveStatus(arg0, arg1) {
         if (null != stateFromStores) {
           if (null != unlockedPowerups) {
             if (null == timestampProducer[skuId.skuId]) {
-              let obj = { isActiveFromLevel: false, levelEntitlement: "exports", levelPowerup: "AnalyticEvents" };
+              let obj = { isActiveFromLevel: false, levelEntitlement: "error", levelPowerup: "AnalyticEvents" };
             } else {
               let tmp4;
               if (null != metroImportDefault[tmp22]) {
@@ -96,7 +96,7 @@ export default function usePowerupActiveStatus(arg0, arg1) {
           if (tmp10 == null) {
             tmp10 = null;
           }
-          let obj3 = { type: constants.INACTIVE, powerup: skuId, sourceEntitlement: "DARK", sourcePowerup: "JSON" };
+          let obj3 = { type: constants.INACTIVE, powerup: skuId, sourceEntitlement: "DARK", sourcePowerup: "Icon" };
           if (isActiveFromLevel) {
             const obj4 = { type: constants.LEVEL_ACTIVATED, powerup: skuId, sourceEntitlement: levelEntitlement, sourcePowerup: levelPowerup };
             obj3 = obj4;
@@ -110,11 +110,11 @@ export default function usePowerupActiveStatus(arg0, arg1) {
           return obj3;
         }
       }
-      obj = { isActiveFromLevel: false, levelEntitlement: "exports", levelPowerup: "AnalyticEvents" };
+      obj = { isActiveFromLevel: false, levelEntitlement: "error", levelPowerup: "AnalyticEvents" };
     }
   });
   if (mapped.length <= 0) {
-    let obj3 = { type: constants.INACTIVE, sourceEntitlement: "t", sourcePowerup: "default" };
+    let obj3 = { type: constants.INACTIVE, sourceEntitlement: "t", sourcePowerup: "application" };
     let first = obj3;
   } else {
     first = mapped[0];
@@ -154,7 +154,7 @@ export function usePowerupsActiveStatuses(guildId, powerups) {
         if (hasItem) {
           let INACTIVE = constants.POWERUP_ACTIVATED;
         }
-        const obj2 = { type: INACTIVE, powerup: skuId, sourceEntitlement: "DARK", sourcePowerup: "JSON" };
+        const obj2 = { type: INACTIVE, powerup: skuId, sourceEntitlement: "DARK", sourcePowerup: "Icon" };
       }
       INACTIVE = constants.INACTIVE;
     } else {
@@ -162,7 +162,7 @@ export function usePowerupsActiveStatuses(guildId, powerups) {
         if (null != stateFromStores) {
           if (null != unlockedPowerups) {
             if (null == timestampProducer[skuId.skuId]) {
-              let obj = { isActiveFromLevel: false, levelEntitlement: "exports", levelPowerup: "AnalyticEvents" };
+              let obj = { isActiveFromLevel: false, levelEntitlement: "error", levelPowerup: "AnalyticEvents" };
             } else {
               let tmp4;
               if (null != metroImportDefault[tmp22]) {
@@ -201,7 +201,7 @@ export function usePowerupsActiveStatuses(guildId, powerups) {
           if (tmp10 == null) {
             tmp10 = null;
           }
-          let obj3 = { type: constants.INACTIVE, powerup: skuId, sourceEntitlement: "DARK", sourcePowerup: "JSON" };
+          let obj3 = { type: constants.INACTIVE, powerup: skuId, sourceEntitlement: "DARK", sourcePowerup: "Icon" };
           if (isActiveFromLevel) {
             const obj4 = { type: constants.LEVEL_ACTIVATED, powerup: skuId, sourceEntitlement: levelEntitlement, sourcePowerup: levelPowerup };
             obj3 = obj4;
@@ -215,7 +215,7 @@ export function usePowerupsActiveStatuses(guildId, powerups) {
           return obj3;
         }
       }
-      obj = { isActiveFromLevel: false, levelEntitlement: "exports", levelPowerup: "AnalyticEvents" };
+      obj = { isActiveFromLevel: false, levelEntitlement: "error", levelPowerup: "AnalyticEvents" };
     }
   });
 }

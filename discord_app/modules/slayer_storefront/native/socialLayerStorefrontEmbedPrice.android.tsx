@@ -1,8 +1,8 @@
-// === Module 12579: socialLayerStorefrontEmbedPrice ===
+// === Module 12590: socialLayerStorefrontEmbedPrice ===
 
-// Module 12579 (socialLayerStorefrontEmbedPrice)
+// Module 12590 (socialLayerStorefrontEmbedPrice)
 import IAPStoreDefault from "IAPStore" /* 6205 */;
-import GPlayActionCreators from "GPlayActionCreators" /* 10332 */;
+import GPlayActionCreators from "GPlayActionCreators" /* 10333 */;
 import noop from "module_19" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import SKUStore from "SKUStore" /* 6795 */;

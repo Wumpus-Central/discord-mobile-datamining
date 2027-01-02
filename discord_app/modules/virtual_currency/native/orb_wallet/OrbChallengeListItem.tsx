@@ -1,15 +1,15 @@
-// === Module 17679: OrbChallengeListItem ===
+// === Module 17684: OrbChallengeListItem ===
 
-// Module 17679 (OrbChallengeListItem)
+// Module 17684 (OrbChallengeListItem)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import _modDef2503 from "module_2503" /* 2503 */;
 import components_Button_Button from "components/Button/Button" /* 5940 */;
 import ChevronSmallRightIcon from "ChevronSmallRightIcon" /* 7889 */;
 import OrbsIcon from "OrbsIcon" /* 8958 */;
-import _modDef10060 from "module_10060" /* 10060 */;
-import QuestDockRewardTileDefault from "QuestDockRewardTile" /* 15185 */;
-import OrbChallengeTypes from "OrbChallengeTypes" /* 16342 */;
+import _modDef10061 from "module_10061" /* 10061 */;
+import QuestDockRewardTileDefault from "QuestDockRewardTile" /* 15189 */;
+import OrbChallengeTypes from "OrbChallengeTypes" /* 16346 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -20,7 +20,7 @@ function OrbChallengeAsset(achievementStatus) {
   const tmp = closure_12();
   if (achievementStatus !== OrbChallengeTypes.UserAchievementStatus.COMPLETED) {
     if (achievementStatus !== OrbChallengeTypes.UserAchievementStatus.CLAIMED) {
-      const size = { assetUrl: _modDef10060, isAnimatedAsset, height: 40, width: 40 };
+      const size = { assetUrl: _modDef10061, isAnimatedAsset, height: 40, width: 40 };
       let tmp8 = React5(QuestDockRewardTileDefault, size);
     }
     return tmp8;
@@ -28,7 +28,7 @@ function OrbChallengeAsset(achievementStatus) {
   const obj = { style: tmp.completedRing, accessible: true, accessibilityLabel: null, children: null };
   const intl = util.intl;
   obj.accessibilityLabel = intl.string(_modDef2503.k6h2J3);
-  const size1 = { assetUrl: _modDef10060, isAnimatedAsset, height: 32, width: 32, style: tmp.completedTile };
+  const size1 = { assetUrl: _modDef10061, isAnimatedAsset, height: 32, width: 32, style: tmp.completedTile };
   obj.children = React5(QuestDockRewardTileDefault, size1);
   tmp8 = React5(metroImportDefault, obj);
 }
@@ -81,7 +81,7 @@ export function OrbChallengeListItem(achievementIdentifier) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {

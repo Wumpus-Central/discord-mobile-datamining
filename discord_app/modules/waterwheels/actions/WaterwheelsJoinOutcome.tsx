@@ -1,6 +1,6 @@
-// === Module 19167: WaterwheelsJoinOutcome ===
+// === Module 19192: WaterwheelsJoinOutcome ===
 
-// Module 19167 (WaterwheelsJoinOutcome)
+// Module 19192 (WaterwheelsJoinOutcome)
 import Constants from "Constants" /* 1071 */;
 import JoinGuildRefusedError from "JoinGuildRefusedError" /* 6805 */;
 import size from "module_2" /* 2 */;

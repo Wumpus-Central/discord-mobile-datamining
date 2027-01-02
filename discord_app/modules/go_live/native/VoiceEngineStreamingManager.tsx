@@ -1,6 +1,6 @@
-// === Module 16168: VoiceEngineStreamingManager ===
+// === Module 16172: VoiceEngineStreamingManager ===
 
-// Module 16168 (VoiceEngineStreamingManager)
+// Module 16172 (VoiceEngineStreamingManager)
 import LoggerDefault from "Logger" /* 3 */;
 import _modDef38 from "module_38" /* 38 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
@@ -11,10 +11,10 @@ import useWindowDimensions from "useWindowDimensions" /* 1503 */;
 import inject from "inject" /* 2142 */;
 import UserSettings from "UserSettings" /* 5226 */;
 import StreamKeyUtils from "StreamKeyUtils" /* 5988 */;
-import StreamActionCreators from "StreamActionCreators" /* 12740 */;
-import useScreenshareUtils from "useScreenshareUtils" /* 12959 */;
-import PushNotificationDefault from "PushNotification" /* 14025 */;
-import AndroidStopAndPauseVideoExperimentDefault from "AndroidStopAndPauseVideoExperiment" /* 16169 */;
+import StreamActionCreators from "StreamActionCreators" /* 12751 */;
+import useScreenshareUtils from "useScreenshareUtils" /* 12970 */;
+import PushNotificationDefault from "PushNotification" /* 14032 */;
+import AndroidStopAndPauseVideoExperimentDefault from "AndroidStopAndPauseVideoExperiment" /* 16173 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5987 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
@@ -48,7 +48,7 @@ let closure_16 = async function _handleThumbnailUpload() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -158,7 +158,7 @@ prototype["_initialize"] = function _initialize() {
     channel = channel.getChannel(voiceChannelId.getVoiceChannelId());
     if (null != channel) {
       const guildId = channel.getGuildId();
-      currentUserActiveStream(12740).startStream(guildId, channel.id, { sourceId: "screen:0" });
+      currentUserActiveStream(12751).startStream(guildId, channel.id, { sourceId: "screen:0" });
       currentUserActiveStream = authStore.getCurrentUserActiveStream();
       if (null != currentUserActiveStream) {
         const tmp2Result = closure_1(5970);
@@ -176,7 +176,7 @@ prototype["_initialize"] = function _initialize() {
         }
         const tmp9Result = tmp9(5988);
       }
-      obj2 = currentUserActiveStream(12740);
+      obj2 = currentUserActiveStream(12751);
       tmp9 = currentUserActiveStream;
     } else {
       const intl = currentUserActiveStream(1114).intl;

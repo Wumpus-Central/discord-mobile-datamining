@@ -1,6 +1,6 @@
-// === Module 15529: BuildOverrideEmbed ===
+// === Module 15533: BuildOverrideEmbed ===
 
-// Module 15529 (BuildOverrideEmbed)
+// Module 15533 (BuildOverrideEmbed)
 import _mod17 from "module_17" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
@@ -8,12 +8,12 @@ import ClientInfoUtilsAll from "ClientInfoUtils" /* 1382 */;
 import Constants from "Constants" /* 6038 */;
 import RowGeneratorStyleSheet from "RowGeneratorStyleSheet" /* 8593 */;
 import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 8619 */;
-import BuildOverrideStore2 from "BuildOverrideStore" /* 12495 */;
-import build_overrides_BuildOverrideUtils from "build_overrides/BuildOverrideUtils" /* 12988 */;
-import _modDef13095 from "module_13095" /* 13095 */;
-import _modDef13096 from "module_13096" /* 13096 */;
-import _modDef15528 from "module_15528" /* 15528 */;
-import validateBuildOverrideDefault from "validateBuildOverride" /* 15530 */;
+import BuildOverrideStore2 from "BuildOverrideStore" /* 12506 */;
+import build_overrides_BuildOverrideUtils from "build_overrides/BuildOverrideUtils" /* 12999 */;
+import _modDef13106 from "module_13106" /* 13106 */;
+import _modDef13107 from "module_13107" /* 13107 */;
+import _modDef15532 from "module_15532" /* 15532 */;
+import validateBuildOverrideDefault from "validateBuildOverride" /* 15534 */;
 import size from "module_2" /* 2 */;
 
 const BuildOverrideStore = BuildOverrideStore2;
@@ -90,7 +90,7 @@ export function createBuildOverrideEmbed(code, theme) {
               obj3.titleColor = colors.titleColor;
               obj3.subtitle = id;
               obj3.subtitleColor = colors.subtitleColor;
-              obj3.thumbnailUrl = Image.resolveAssetSource(_modDef15528).uri;
+              obj3.thumbnailUrl = Image.resolveAssetSource(_modDef15532).uri;
               let str2 = "primary";
               if (tmp10) {
                 str2 = "destructive";
@@ -135,9 +135,9 @@ export function createBuildOverrideEmbed(code, theme) {
     }
     obj5.subtitleColor = subtitleColor;
     if (tmp20Result.isThemeDark(theme)) {
-      let tmpResult2 = _modDef13095;
+      let tmpResult2 = _modDef13106;
     } else {
-      tmpResult2 = _modDef13096;
+      tmpResult2 = _modDef13107;
     }
     obj5.thumbnailUrl = Image.resolveAssetSource(tmpResult2).uri;
     obj5.thumbnailBackgroundColor = colors.thumbnailBackgroundColor;

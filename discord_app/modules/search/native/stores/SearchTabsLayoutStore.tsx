@@ -1,18 +1,18 @@
-// === Module 12646: SearchTabsLayoutStore ===
+// === Module 12657: SearchTabsLayoutStore ===
 
-// Module 12646 (SearchTabsLayoutStore)
+// Module 12657 (SearchTabsLayoutStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import SmartSearchUtils from "SmartSearchUtils" /* 12617 */;
-import SmartSearchResultsStoreDefault from "SmartSearchResultsStore" /* 12618 */;
-import SmartSearchTypes from "SmartSearchTypes" /* 12619 */;
-import SearchUtils from "SearchUtils" /* 12622 */;
+import SmartSearchUtils from "SmartSearchUtils" /* 12628 */;
+import SmartSearchResultsStoreDefault from "SmartSearchResultsStore" /* 12629 */;
+import SmartSearchTypes from "SmartSearchTypes" /* 12630 */;
+import SearchUtils from "SearchUtils" /* 12633 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import SearchMessageStore from "SearchMessageStore" /* 8480 */;
-import SearchGuildChannelTabStore from "SearchGuildChannelTabStore" /* 12647 */;
-import SearchMemberTabStore from "SearchMemberTabStore" /* 12648 */;
-import SearchPeopleTabStore from "SearchPeopleTabStore" /* 12649 */;
-import SearchQueryStore from "SearchQueryStore" /* 12629 */;
+import SearchGuildChannelTabStore from "SearchGuildChannelTabStore" /* 12658 */;
+import SearchMemberTabStore from "SearchMemberTabStore" /* 12659 */;
+import SearchPeopleTabStore from "SearchPeopleTabStore" /* 12660 */;
+import SearchQueryStore from "SearchQueryStore" /* 12640 */;
 
 require = fn;
 function handleSearchQuery(searchContext) {
@@ -140,11 +140,11 @@ function computeLayoutForState(value) {
           reduced[constants.MESSAGES] = null;
         }
         tmp15 = 0 === reduced[constants.MESSAGES] && found1.includes(constants.MESSAGES);
-        contextualProperties = SearchMessageStore.getContextualProperties(tmp6(12622).getSearchTabFetchId(searchContext, constants.MESSAGES, searchResultsQuery));
+        contextualProperties = SearchMessageStore.getContextualProperties(tmp6(12633).getSearchTabFetchId(searchContext, constants.MESSAGES, searchResultsQuery));
         flag2 = false;
         visibleTabCounts = reduced;
         visibleTabs = found1;
-        const tmp6Result4 = tmp6(12622);
+        const tmp6Result4 = tmp6(12633);
       } else {
         ({ visibleTabs, visibleTabCounts } = value);
         flag2 = tmp12;

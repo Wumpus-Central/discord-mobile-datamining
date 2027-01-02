@@ -127,9 +127,9 @@ export function transitionToMessageFromDirectNavigation(id, arg1, arg2) {
   const merged = Object.assign(arg2);
   obj2.transitionTo(Routes.CHANNEL(guildIdForDirectNavigation, id.id, arg1), obj3);
 }
-export function transitionToStaticChannelRoute(guildId, channelId, arg2) {
+export function transitionToStaticChannelRoute(guildId, channelId2, arg2) {
   const obj = router_utils;
   const obj2 = { openChannel: true };
   const merged = Object.assign(arg2);
-  obj.transitionTo(Routes.CHANNEL(guildId, channelId), obj2);
+  obj.transitionTo(Routes.CHANNEL(guildId, channelId2), obj2);
 }

@@ -1,18 +1,21 @@
-// === Module 19076: conjurePreviewPresenceDisplay ===
+// === Module 19081: conjurePreviewPresenceDisplay ===
 
-// Module 19076 (conjurePreviewPresenceDisplay)
+// Module 19081 (conjurePreviewPresenceDisplay)
 import util from "util" /* 1114 */;
-import hasFlagDefault from "hasFlag" /* 9572 */;
-import conjureMessageAuthors from "conjureMessageAuthors" /* 11028 */;
+import hasFlagDefault from "hasFlag" /* 9573 */;
+import conjureMessageAuthors from "conjureMessageAuthors" /* 11029 */;
 import noop from "module_19" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
+import PresenceStore from "PresenceStore" /* 5787 */;
+import SelfPresenceStore from "SelfPresenceStore" /* 7976 */;
 import UserStore from "UserStore" /* 1392 */;
-import ConjurePreviewPresenceStore from "ConjurePreviewPresenceStore" /* 19074 */;
+import ConjurePreviewPresenceStore from "ConjurePreviewPresenceStore" /* 19079 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const ActivityFlags = fn(1071).ActivityFlags;
+const Constants = fn(1071);
+({ ActivityFlags: closure_9, StatusTypes: closure_10 } = Constants);
 let size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/presence/conjurePreviewPresenceDisplay.tsx");
 
@@ -86,7 +89,7 @@ export function hasPreviewActivityJoin(activity) {
   }
   let tmp3 = null != tmp2;
   if (!tmp3) {
-    tmp3 = hasFlagDefault(activity, ActivityFlags.JOIN);
+    tmp3 = hasFlagDefault(activity, constants.JOIN);
   }
   return tmp3;
 }
@@ -115,8 +118,8 @@ export function useConjurePreviewPresences(id, previewApplicationId) {
   items = [memo];
   stateFromStores = require("initialize").useStateFromStores(items, () => memo.getId());
   let obj = require("initialize");
-  const items1 = [stateFromStoresArray];
-  const stateFromStores1 = require("initialize").useStateFromStores(items1, () => stateFromStoresArray.getCurrentUser());
+  const items1 = [UserStore];
+  const stateFromStores1 = require("initialize").useStateFromStores(items1, () => currentUser.getCurrentUser());
   const obj2 = require("initialize");
   const items2 = [ConjurePreviewPresenceStore];
   const items3 = [previewApplicationId];
@@ -140,9 +143,9 @@ export function useConjurePreviewPresences(id, previewApplicationId) {
     }
   }, items9);
   const obj5 = require("initialize");
-  const items10 = [stateFromStoresArray];
+  const items10 = [UserStore];
   const items11 = [memo];
-  stateFromStoresArray = require("initialize").useStateFromStoresArray(items10, () => memo.map((userId) => user.getUser(userId.userId)), items11);
+  const stateFromStoresArray = require("initialize").useStateFromStoresArray(items10, () => memo.map((userId) => user.getUser(userId.userId)), items11);
   const items12 = [memo, stateFromStoresArray];
   const memo1 = stateFromStores4.useMemo(() => {
     items = [];
@@ -162,4 +165,34 @@ export function useConjurePreviewPresences(id, previewApplicationId) {
   }
   obj7.hasAny = tmp9;
   return obj7;
+}
+export function useConjurePreviewTargetStatus(id, arg1, guild_id) {
+  _require = id;
+  closure_1 = arg1;
+  dependencyMap = guild_id;
+  items = [SelfPresenceStore, PresenceStore];
+  const items1 = [guild_id, arg1, id];
+  return require("initialize").useStateFromStoresObject(items, () => {
+    if (null == closure_0) {
+      return { status: null, streaming: false, isMobileOnline: false, isVROnline: false };
+    } else if (closure_1) {
+      const status = SelfPresenceStore.getStatus();
+      const activities = SelfPresenceStore.getActivities();
+      let tmp11 = null;
+      if (status !== constants2.UNKNOWN) {
+        tmp11 = status;
+      }
+      const obj2 = { status: tmp11, streaming: activities.some((type) => type.type === id(5788).ActivityTypes.STREAMING), isMobileOnline: false, isVROnline: false };
+      return obj2;
+    } else {
+      const status1 = PresenceStore.getStatus(closure_0, dependencyMap);
+      const activities1 = PresenceStore.getActivities(closure_0, dependencyMap);
+      let tmp6 = null;
+      if (status1 !== constants2.UNKNOWN) {
+        tmp6 = status1;
+      }
+      const obj3 = { status: tmp6, streaming: activities1.some((type) => type.type === id(5788).ActivityTypes.STREAMING), isMobileOnline: PresenceStore.isMobileOnline(closure_0), isVROnline: PresenceStore.isVROnline(closure_0) };
+      return obj3;
+    }
+  }, items1);
 }

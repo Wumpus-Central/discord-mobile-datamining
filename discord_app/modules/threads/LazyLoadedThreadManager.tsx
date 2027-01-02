@@ -1,6 +1,6 @@
-// === Module 11017: LazyLoadedThreadManager ===
+// === Module 11018: LazyLoadedThreadManager ===
 
-// Module 11017 (LazyLoadedThreadManager)
+// Module 11018 (LazyLoadedThreadManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import GatewayConnectionStore from "GatewayConnectionStore" /* 5981 */;
 import ChannelStore from "ChannelStore" /* 5250 */;

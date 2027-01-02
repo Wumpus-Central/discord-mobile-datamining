@@ -1,11 +1,11 @@
-// === Module 13043: prefetchGameOrganizationAccountLinkState ===
+// === Module 13054: prefetchGameOrganizationAccountLinkState ===
 
-// Module 13043 (prefetchGameOrganizationAccountLinkState)
+// Module 13054 (prefetchGameOrganizationAccountLinkState)
 import ApplicationActionCreatorsDefault from "ApplicationActionCreators" /* 7836 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
 import AuthorizedAppsStore from "AuthorizedAppsStore" /* 7775 */;
-import GameOrganizationInviteStore from "GameOrganizationInviteStore" /* 12159 */;
+import GameOrganizationInviteStore from "GameOrganizationInviteStore" /* 12170 */;
 
 const require = fn;
 let closure_9 = async function _prefetchGameOrganizationAccountLinkState(arg0) {
@@ -19,7 +19,7 @@ let closure_9 = async function _prefetchGameOrganizationAccountLinkState(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "Icon", done: null };
     }
   } else {
     try {
@@ -59,7 +59,7 @@ let closure_9 = async function _prefetchGameOrganizationAccountLinkState(arg0) {
       } else if (1 === tmp7) {
         c4 = 0;
         c6 = 3;
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       } else if (arg0 === 1) {
         c6 = 3;
         throw value;
@@ -96,7 +96,7 @@ let closure_9 = async function _prefetchGameOrganizationAccountLinkState(arg0) {
   }
 };
 const FetchState = fn(7775).FetchState;
-let closure_8 = fn(12160).GameOrganizationInviteStates;
+let closure_8 = fn(12171).GameOrganizationInviteStates;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/game_organization_invites/prefetchGameOrganizationAccountLinkState.tsx");
 

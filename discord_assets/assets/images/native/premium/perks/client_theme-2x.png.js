@@ -1,6 +1,6 @@
-// === Module 10573: ? ===
+// === Module 10574: ? ===
 
-// Module 10573
+// Module 10574
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/images/native/premium/perks/client_theme-2x.png.js");

@@ -1,6 +1,6 @@
-// === Module 17242: CustomizeBadgesSheet ===
+// === Module 17247: CustomizeBadgesSheet ===
 
-// Module 17242 (CustomizeBadgesSheet)
+// Module 17247 (CustomizeBadgesSheet)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
@@ -19,17 +19,17 @@ import EyeIcon from "EyeIcon" /* 7152 */;
 import LegacyBaseButton from "LegacyBaseButton" /* 7190 */;
 import useStableCallbackDefault from "useStableCallback" /* 7511 */;
 import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 9095 */;
-import native from "native" /* 9365 */;
-import ContextMenu from "ContextMenu" /* 10251 */;
-import ContextMenuConstants from "ContextMenuConstants" /* 10252 */;
-import ContextMenuState from "ContextMenuState" /* 10253 */;
-import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10328 */;
-import openPremiumModalDefault from "openPremiumModal" /* 10452 */;
-import BadgeCatalogIconDefault from "BadgeCatalogIcon" /* 14579 */;
-import BadgeUtils from "BadgeUtils" /* 14581 */;
-import useReorderAutoScroll from "useReorderAutoScroll" /* 15612 */;
-import PendingBadgeSettings from "PendingBadgeSettings" /* 16555 */;
-import BadgeGrid from "BadgeGrid" /* 17243 */;
+import native from "native" /* 9366 */;
+import ContextMenu from "ContextMenu" /* 10252 */;
+import ContextMenuConstants from "ContextMenuConstants" /* 10253 */;
+import ContextMenuState from "ContextMenuState" /* 10254 */;
+import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10329 */;
+import openPremiumModalDefault from "openPremiumModal" /* 10453 */;
+import BadgeCatalogIconDefault from "BadgeCatalogIcon" /* 14583 */;
+import BadgeUtils from "BadgeUtils" /* 14585 */;
+import useReorderAutoScroll from "useReorderAutoScroll" /* 15616 */;
+import PendingBadgeSettings from "PendingBadgeSettings" /* 16560 */;
+import BadgeGrid from "BadgeGrid" /* 17248 */;
 import noop from "module_19" /* 19 */;
 import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8900 */;
 import UserStore from "UserStore" /* 1392 */;
@@ -148,7 +148,7 @@ let size = { position: "absolute", top: nativeDefault.space.PX_8, end: nativeDef
 obj10.indicator = size;
 obj10.iconHidden = { opacity: 0.3 };
 let closure_18 = createStyles.createStyles(obj10);
-let items = [{ code: "(function getSlotOffset_CustomizeBadgesSheetTsx1(index,tileSize){let[BADGE_GRID_COLUMNS,BADGE_GRID_GAP]=this.__closure;const column=index%BADGE_GRID_COLUMNS;return{x:column*(tileSize+BADGE_GRID_GAP),y:Math.floor(index/BADGE_GRID_COLUMNS)*(tileSize+BADGE_GRID_GAP)};})" }, fn(17243).BADGE_GRID_COLUMNS, fn(17243).BADGE_GRID_GAP];
+let items = [{ code: "(function getSlotOffset_CustomizeBadgesSheetTsx1(index,tileSize){let[BADGE_GRID_COLUMNS,BADGE_GRID_GAP]=this.__closure;const column=index%BADGE_GRID_COLUMNS;return{x:column*(tileSize+BADGE_GRID_GAP),y:Math.floor(index/BADGE_GRID_COLUMNS)*(tileSize+BADGE_GRID_GAP)};})" }, fn(17248).BADGE_GRID_COLUMNS, fn(17248).BADGE_GRID_GAP];
 let closure_129_0;
 let closure_129_1;
 [tmp5, tmp6, tmp7] = items;
@@ -376,7 +376,7 @@ let closure_34 = noop.memo(function DraggableBadgeTile(badge) {
     CustomizeBadgesSheetTsx3.__initData = tmp23;
     const animatedReaction = tmp2(1662).useAnimatedReaction(CustomizeBadgesSheetTsx2, CustomizeBadgesSheetTsx3);
     const DRAG_AND_DROP_MOVE = tmp2(5837).HapticFeedbackTypes.DRAG_AND_DROP_MOVE;
-    let items4 = [items15, orderShared, tileSize, tmp2(17243).BADGE_GRID_GAP, tmp2(1662).clamp, sharedValue2, tmp2(17243).BADGE_GRID_COLUMNS, sharedValue3, slotOffset, tmp2(16555).moveBadgeInDisplayOrder, badge_id, tmp2(1715).scheduleOnRN, tmp2(5837).triggerHapticFeedback, DRAG_AND_DROP_MOVE];
+    let items4 = [items15, orderShared, tileSize, tmp2(17248).BADGE_GRID_GAP, tmp2(1662).clamp, sharedValue2, tmp2(17248).BADGE_GRID_COLUMNS, sharedValue3, slotOffset, tmp2(16560).moveBadgeInDisplayOrder, badge_id, tmp2(1715).scheduleOnRN, tmp2(5837).triggerHapticFeedback, DRAG_AND_DROP_MOVE];
     _require = undefined;
     importDefault = undefined;
     dependencyMap = undefined;

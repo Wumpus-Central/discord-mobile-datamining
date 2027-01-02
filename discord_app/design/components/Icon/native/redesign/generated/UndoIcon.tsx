@@ -1,9 +1,9 @@
-// === Module 12363: UndoIcon ===
+// === Module 12374: UndoIcon ===
 
-// Module 12363 (UndoIcon)
+// Module 12374 (UndoIcon)
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage from "BaseIconImage" /* 6121 */;
-import _mod12364 from "module_12364" /* 12364 */;
+import _mod12375 from "module_12375" /* 12375 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function UndoIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod12364, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod12375, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

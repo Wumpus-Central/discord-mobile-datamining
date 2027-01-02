@@ -1,6 +1,6 @@
-// === Module 21224: getGameOrganizationServerErrorMessage ===
+// === Module 21237: getGameOrganizationServerErrorMessage ===
 
-// Module 21224 (getGameOrganizationServerErrorMessage)
+// Module 21237 (getGameOrganizationServerErrorMessage)
 import V6OrEarlierAPIError from "V6OrEarlierAPIError" /* 6079 */;
 import size from "module_2" /* 2 */;
 

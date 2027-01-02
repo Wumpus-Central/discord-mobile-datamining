@@ -1,6 +1,6 @@
-// === Module 12549: UserProfileEmbedCard ===
+// === Module 12560: UserProfileEmbedCard ===
 
-// Module 12549 (UserProfileEmbedCard)
+// Module 12560 (UserProfileEmbedCard)
 import nativeDefault from "native" /* 575 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
 import CollectiblesAssetUtils from "CollectiblesAssetUtils" /* 2115 */;
@@ -14,12 +14,12 @@ import UserProfileGradientUtils from "UserProfileGradientUtils" /* 8985 */;
 import useDisplayProfile from "useDisplayProfile" /* 8999 */;
 import ProfileFrameLayerType from "ProfileFrameLayerType" /* 9049 */;
 import ProfileFrameLayerAnchor from "ProfileFrameLayerAnchor" /* 9050 */;
-import useIsUserProfileObfuscated from "useIsUserProfileObfuscated" /* 12550 */;
-import useShouldShowMutualInfo from "useShouldShowMutualInfo" /* 12551 */;
-import useUserProfileMutuals from "useUserProfileMutuals" /* 12552 */;
-import getMutualFriendsLabelDefault from "getMutualFriendsLabel" /* 12553 */;
-import getMutualGuildsLabelDefault from "getMutualGuildsLabel" /* 12554 */;
-import getUserProfileEmbedProfileFrame from "getUserProfileEmbedProfileFrame" /* 12555 */;
+import useIsUserProfileObfuscated from "useIsUserProfileObfuscated" /* 12561 */;
+import useShouldShowMutualInfo from "useShouldShowMutualInfo" /* 12562 */;
+import useUserProfileMutuals from "useUserProfileMutuals" /* 12563 */;
+import getMutualFriendsLabelDefault from "getMutualFriendsLabel" /* 12564 */;
+import getMutualGuildsLabelDefault from "getMutualGuildsLabel" /* 12565 */;
+import getUserProfileEmbedProfileFrame from "getUserProfileEmbedProfileFrame" /* 12566 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8817 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;

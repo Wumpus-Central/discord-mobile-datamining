@@ -1,9 +1,9 @@
-// === Module 15627: UserProfileWidgetContainer ===
+// === Module 15631: UserProfileWidgetContainer ===
 
-// Module 15627 (UserProfileWidgetContainer)
+// Module 15631 (UserProfileWidgetContainer)
 import nativeDefault from "native" /* 575 */;
 import UserProfileCardDefault from "UserProfileCard" /* 7887 */;
-import UserProfileWidgetReportButtonDefault from "UserProfileWidgetReportButton" /* 15628 */;
+import UserProfileWidgetReportButtonDefault from "UserProfileWidgetReportButton" /* 15632 */;
 import noop from "module_19" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 
@@ -30,8 +30,8 @@ export default function UserProfileWidgetContainer(style) {
   const obj = userId(504);
   const tmp = userId;
   if (title == null) {
-    title = tmp(11035).getWidgetTitle(widget);
-    const tmpResult = tmp(11035);
+    title = tmp(11036).getWidgetTitle(widget);
+    const tmpResult = tmp(11036);
   }
   obj2.title = title;
   obj2.titleLeadingIcon = titleLeadingIcon;

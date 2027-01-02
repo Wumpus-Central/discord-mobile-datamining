@@ -1,10 +1,10 @@
-// === Module 15440: OrbBadgePreview ===
+// === Module 15444: OrbBadgePreview ===
 
-// Module 15440 (OrbBadgePreview)
+// Module 15444 (OrbBadgePreview)
 import util from "util" /* 1114 */;
 import useCurrentUser from "useCurrentUser" /* 8925 */;
 import UserProfilePreviewDefault from "UserProfilePreview" /* 9072 */;
-import collectibles_CollectiblesUtils from "collectibles/CollectiblesUtils" /* 9749 */;
+import collectibles_CollectiblesUtils from "collectibles/CollectiblesUtils" /* 9750 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

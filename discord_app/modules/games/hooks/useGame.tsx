@@ -1,6 +1,6 @@
-// === Module 9576: useGame ===
+// === Module 9577: useGame ===
 
-// Module 9576 (useGame)
+// Module 9577 (useGame)
 import DurationsDefault from "Durations" /* 1088 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
@@ -48,7 +48,7 @@ let closure_2 = asyncGeneratorStep(async (arg0) => {
     c5 = 3;
     return { value, done: true };
   }
-  await "JSON";
+  await "Icon";
   closure_2 = tmp2;
   closure_130_0 = closure_0;
   let flag = closure_1;
@@ -56,7 +56,7 @@ let closure_2 = asyncGeneratorStep(async (arg0) => {
     flag = false;
   }
   closure_130_1 = flag;
-  return "formatToPlainString";
+  return "Set";
 });
 obj2.load = function load() {
   const self = this;

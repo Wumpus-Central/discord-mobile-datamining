@@ -1,14 +1,14 @@
-// === Module 19383: useGuardedVoiceJoin ===
+// === Module 19408: useGuardedVoiceJoin ===
 
-// Module 19383 (useGuardedVoiceJoin)
+// Module 19408 (useGuardedVoiceJoin)
 import useAlertStore from "useAlertStore" /* 5848 */;
 import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6240 */;
 import StageChannelModalActionCreators from "StageChannelModalActionCreators" /* 8178 */;
-import VoicePanelSpoilerAlert from "VoicePanelSpoilerAlert" /* 15689 */;
-import CallTransferActionCreators from "CallTransferActionCreators" /* 19385 */;
-import VoicePanelNoJoinPermissionsAlert from "VoicePanelNoJoinPermissionsAlert" /* 19386 */;
-import VoicePanelMaxCapacityAlert from "VoicePanelMaxCapacityAlert" /* 19389 */;
-import VoicePanelNsfwAlert from "VoicePanelNsfwAlert" /* 19390 */;
+import VoicePanelSpoilerAlert from "VoicePanelSpoilerAlert" /* 15693 */;
+import CallTransferActionCreators from "CallTransferActionCreators" /* 19410 */;
+import VoicePanelNoJoinPermissionsAlert from "VoicePanelNoJoinPermissionsAlert" /* 19411 */;
+import VoicePanelMaxCapacityAlert from "VoicePanelMaxCapacityAlert" /* 19414 */;
+import VoicePanelNsfwAlert from "VoicePanelNsfwAlert" /* 19415 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 

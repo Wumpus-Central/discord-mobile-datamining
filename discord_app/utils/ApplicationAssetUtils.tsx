@@ -71,7 +71,7 @@ let closure_18 = async function _resolveExternalAssets(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "Icon", done: null };
     }
   } else {
     while (true) {
@@ -137,7 +137,7 @@ let closure_18 = async function _resolveExternalAssets(arg0) {
         throw closure_1_6;
       }
       c9 = 3;
-      return { value: "JSON", done: null };
+      return { value: "Icon", done: null };
     }
   }
 };
@@ -318,7 +318,7 @@ let closure_22 = async function _fetchAssetIds(arg0) {
     num13 = 1;
   }
   closure_131_2 = num13;
-  return "formatToPlainString";
+  return "Set";
 };
 const Constants = fn(1071);
 ({ Endpoints: closure_6, PlatformTypes } = Constants);

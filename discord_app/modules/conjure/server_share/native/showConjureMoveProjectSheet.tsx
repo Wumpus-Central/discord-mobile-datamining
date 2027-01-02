@@ -1,11 +1,11 @@
-// === Module 19659: showConjureMoveProjectSheet ===
+// === Module 19097: showConjureMoveProjectSheet ===
 
-// Module 19659 (showConjureMoveProjectSheet)
+// Module 19097 (showConjureMoveProjectSheet)
 import nativeDefault from "native" /* 575 */;
 import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5835 */;
 import TableRowIcon from "TableRowIcon" /* 7035 */;
 import UserIcon from "UserIcon" /* 11284 */;
-import ConjureServerPickerSheetDefault from "ConjureServerPickerSheet" /* 11558 */;
+import ConjureServerPickerSheetDefault from "ConjureServerPickerSheet" /* 11569 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 
@@ -30,7 +30,7 @@ function ConjureMoveProjectSheet(onMakeCopy) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -70,7 +70,7 @@ function ConjureMoveProjectSheet(onMakeCopy) {
             const obj2 = tmp5(6117);
           }
           c3 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } catch (tmp17) {
         c3 = tmp;

@@ -21,7 +21,7 @@ let closure_4 = async function _copyImageToClipboard(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "Icon", done: null };
     }
   } else {
     try {
@@ -72,7 +72,7 @@ let closure_4 = async function _copyImageToClipboard(arg0) {
         return obj;
       } else {
         c4 = 3;
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
       c3 = 2;
       c4 = 1;

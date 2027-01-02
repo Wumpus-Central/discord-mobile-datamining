@@ -1,6 +1,6 @@
-// === Module 20529: useTransitionToConnectedActivityInVoice ===
+// === Module 20542: useTransitionToConnectedActivityInVoice ===
 
-// Module 20529 (useTransitionToConnectedActivityInVoice)
+// Module 20542 (useTransitionToConnectedActivityInVoice)
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1109 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
@@ -41,7 +41,7 @@ export default function useTransitionToConnectedActivityInVoice(onTransition) {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         } else {
           try {
@@ -64,7 +64,7 @@ export default function useTransitionToConnectedActivityInVoice(onTransition) {
                 closure_129_3 = undefined;
                 c3 = 1;
                 c4 = 1;
-                return { value: "formatToPlainString", done: true };
+                return { value: "Set", done: true };
               }
             } else {
               if (1 === tmp5) {
@@ -89,7 +89,7 @@ export default function useTransitionToConnectedActivityInVoice(onTransition) {
                     }
                   }
                   c4 = 3;
-                  return { value: "JSON", done: null };
+                  return { value: "Icon", done: null };
                 }
               } else if (arg0 === 1) {
                 c4 = 3;
@@ -107,7 +107,7 @@ export default function useTransitionToConnectedActivityInVoice(onTransition) {
               closure_129_3 = guild_id;
               const _setTimeout = setTimeout;
               const timerId = setTimeout(() => {
-                closure_3_1(10121)(closure_1_3, _location);
+                closure_3_1(10122)(closure_1_3, _location);
                 if (closure_0 != null) {
                   closure_0();
                 }

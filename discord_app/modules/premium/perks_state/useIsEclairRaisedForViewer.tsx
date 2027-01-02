@@ -1,7 +1,7 @@
-// === Module 10339: useIsEclairRaisedForViewer ===
+// === Module 10340: useIsEclairRaisedForViewer ===
 
-// Module 10339 (useIsEclairRaisedForViewer)
-import EclairExperiment2 from "EclairExperiment" /* 10196 */;
+// Module 10340 (useIsEclairRaisedForViewer)
+import EclairExperiment2 from "EclairExperiment" /* 10197 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/premium/perks_state/useIsEclairRaisedForViewer.tsx");

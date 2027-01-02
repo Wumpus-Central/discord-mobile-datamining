@@ -1,6 +1,6 @@
-// === Module 17302: DisplayNameStylesSeenStore ===
+// === Module 17307: DisplayNameStylesSeenStore ===
 
-// Module 17302 (DisplayNameStylesSeenStore)
+// Module 17307 (DisplayNameStylesSeenStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 

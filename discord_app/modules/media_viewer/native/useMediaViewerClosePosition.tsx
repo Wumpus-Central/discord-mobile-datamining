@@ -1,7 +1,7 @@
-// === Module 15394: useMediaViewerClosePosition ===
+// === Module 15398: useMediaViewerClosePosition ===
 
-// Module 15394 (useMediaViewerClosePosition)
-import getMediaViewerStateForScreenDefault from "getMediaViewerStateForScreen" /* 15395 */;
+// Module 15398 (useMediaViewerClosePosition)
+import getMediaViewerStateForScreenDefault from "getMediaViewerStateForScreen" /* 15399 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

@@ -1,7 +1,7 @@
-// === Module 20787: DeclarativeSystemNotifPermissionManager ===
+// === Module 20800: DeclarativeSystemNotifPermissionManager ===
 
-// Module 20787 (DeclarativeSystemNotifPermissionManager)
-import DeclarativeSystemNotifPermissionActionCreators from "DeclarativeSystemNotifPermissionActionCreators" /* 18771 */;
+// Module 20800 (DeclarativeSystemNotifPermissionManager)
+import DeclarativeSystemNotifPermissionActionCreators from "DeclarativeSystemNotifPermissionActionCreators" /* 18776 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7786 */;
 
 require = fn;

@@ -1,15 +1,15 @@
-// === Module 19238: HomeDrawerGuildRow ===
+// === Module 19263: HomeDrawerGuildRow ===
 
-// Module 19238 (HomeDrawerGuildRow)
+// Module 19263 (HomeDrawerGuildRow)
 import Text_Text from "Text/Text" /* 5926 */;
 import useChannelName from "useChannelName" /* 6023 */;
-import BellSlashIcon2 from "BellSlashIcon" /* 11576 */;
-import BellZIcon from "BellZIcon" /* 12201 */;
-import StreamingSubtitleDefault from "StreamingSubtitle" /* 19243 */;
-import VoiceSubtitleDefault from "VoiceSubtitle" /* 19244 */;
-import MentionSubtitleDefault from "MentionSubtitle" /* 19245 */;
-import TypingSubtitleDefault from "TypingSubtitle" /* 19247 */;
-import UnreadSubtitleDefault from "UnreadSubtitle" /* 19248 */;
+import BellSlashIcon2 from "BellSlashIcon" /* 11587 */;
+import BellZIcon from "BellZIcon" /* 12212 */;
+import StreamingSubtitleDefault from "StreamingSubtitle" /* 19268 */;
+import VoiceSubtitleDefault from "VoiceSubtitle" /* 19269 */;
+import MentionSubtitleDefault from "MentionSubtitle" /* 19270 */;
+import TypingSubtitleDefault from "TypingSubtitle" /* 19272 */;
+import UnreadSubtitleDefault from "UnreadSubtitle" /* 19273 */;
 import noop from "module_19" /* 19 */;
 import JoinedThreadsStore from "JoinedThreadsStore" /* 5332 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
@@ -144,7 +144,7 @@ function GuildRowWrapper(guild) {
     const tmp = unreadChannel.getMutableGuildStates()[guild.id];
     guild = tmp;
     if (null == tmp) {
-      return { mentionChannel: "exports", mentionChannelName: "AnalyticEvents", mentionChannelCount: null };
+      return { mentionChannel: "error", mentionChannelName: "AnalyticEvents", mentionChannelCount: null };
     } else {
       const keys = disableSubtitle(onActiveHookChange[25]).keys(tmp.mentionCounts);
       const found = keys.filter((item) => {
@@ -311,7 +311,7 @@ export default function HomeDrawerGuildRow(guildId) {
   ({ disableSubtitle, onActiveHookChange } = guildId);
   items = [GuildStore];
   const stateFromStores = guildId(504).useStateFromStores(items, () => GuildStore.getGuild(guildId));
-  const MobileHomeDrawerExperiment = guildId(16619).MobileHomeDrawerExperiment;
+  const MobileHomeDrawerExperiment = guildId(16624).MobileHomeDrawerExperiment;
   let tmp3 = null;
   if (null != stateFromStores) {
     tmp3 = null;

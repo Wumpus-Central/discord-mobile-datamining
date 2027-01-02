@@ -1,10 +1,10 @@
-// === Module 12909: GameOrganizationInviteSendActionCreators ===
+// === Module 12920: GameOrganizationInviteSendActionCreators ===
 
-// Module 12909 (GameOrganizationInviteSendActionCreators)
+// Module 12920 (GameOrganizationInviteSendActionCreators)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 const require = fn;
-let closure_4 = fn(12160).GameOrganizationInviteSendFailureSteps;
+let closure_4 = fn(12171).GameOrganizationInviteSendFailureSteps;
 const Endpoints = fn(1071).Endpoints;
 const MessageSendLocation = fn(5403).MessageSendLocation;
 const size = fn(2);
@@ -27,7 +27,7 @@ export default {
           let obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -122,7 +122,7 @@ export default {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -185,7 +185,7 @@ export default {
           } else {
             c3 = 0;
             c5 = 3;
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         } catch (tmp36) {
           if (tmp5 === c3) {

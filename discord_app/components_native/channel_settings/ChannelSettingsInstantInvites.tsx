@@ -1,9 +1,9 @@
-// === Module 20239: ChannelSettingsInstantInvites ===
+// === Module 20252: ChannelSettingsInstantInvites ===
 
-// Module 20239 (ChannelSettingsInstantInvites)
+// Module 20252 (ChannelSettingsInstantInvites)
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
-import InstantInvite from "InstantInvite" /* 10910 */;
+import InstantInvite from "InstantInvite" /* 10911 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ChannelSettingsStore from "ChannelSettingsStore" /* 8446 */;
@@ -13,9 +13,9 @@ const require = globalThis.__r;
 const InstantInviteDefault = InstantInvite;
 
 const FastestListDefault = tmp2(7592);
-const _modDef10997 = tmp2(10997);
 const _modDef10998 = tmp2(10998);
-const InstantInviteSelfMeasurerDefault = tmp2(20240);
+const _modDef10999 = tmp2(10999);
+const InstantInviteSelfMeasurerDefault = tmp2(20253);
 require = fn;
 const View = fn(17).View;
 const ChannelSettingsSections = fn(1071).ChannelSettingsSections;
@@ -105,7 +105,7 @@ export default function ConnectedChannelSettingsInstantInvites() {
   }, items7);
   if (!loading) {
     if (0 === memo1.length) {
-      const obj5 = { lightSource: _modDef10997, darkSource: _modDef10998, title: null, body: null };
+      const obj5 = { lightSource: _modDef10998, darkSource: _modDef10999, title: null, body: null };
       const intl = tmpResult(1114).intl;
       obj5.title = intl.string(tmpResult(1114).t["+nLJkZ"]);
       const intl2 = tmpResult(1114).intl;

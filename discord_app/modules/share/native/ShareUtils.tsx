@@ -1,6 +1,6 @@
-// === Module 15999: ShareUtils ===
+// === Module 16003: ShareUtils ===
 
-// Module 15999 (ShareUtils)
+// Module 16003 (ShareUtils)
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 6117 */;
 import CircleInformationIcon from "CircleInformationIcon" /* 6139 */;
 import UploadPlatform from "UploadPlatform" /* 6736 */;
@@ -18,7 +18,7 @@ let closure_6 = async function _sendShareMessage(arg0) {
       let obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "Icon", done: null };
     }
   } else {
     try {
@@ -44,7 +44,7 @@ let closure_6 = async function _sendShareMessage(arg0) {
           closure_130_6 = undefined;
           c4 = 1;
           c5 = 1;
-          return { value: "formatToPlainString", done: true };
+          return { value: "Set", done: true };
         }
       } else if (1 === tmp4) {
         if (arg0 === 1) {
@@ -92,8 +92,8 @@ let closure_6 = async function _sendShareMessage(arg0) {
                       const obj = { uploadError: { file, guildId: guildId.getGuildId(), code, reason } };
                       closure_1_6.reject(obj);
                       const obj2 = { file, guildId: guildId.getGuildId(), code, reason };
-                      guildId(10185).setUploads({ channelId, uploads, draftType: uploads.ChannelMessage, resetState: true });
-                      const obj3 = guildId(10185);
+                      guildId(10186).setUploads({ channelId, uploads, draftType: uploads.ChannelMessage, resetState: true });
+                      const obj3 = guildId(10186);
                       const obj4 = { channelId, uploads, draftType: uploads.ChannelMessage, resetState: true };
                       guildId(8475).saveDraft(channelId, dependencyMap, uploads.ChannelMessage);
                     }

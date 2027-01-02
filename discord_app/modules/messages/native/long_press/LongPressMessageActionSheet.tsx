@@ -1,20 +1,20 @@
-// === Module 12779: LongPressMessageActionSheet ===
+// === Module 12790: LongPressMessageActionSheet ===
 
-// Module 12779 (LongPressMessageActionSheet)
+// Module 12790 (LongPressMessageActionSheet)
 import FlagUtils from "FlagUtils" /* 1410 */;
 import MetaQuestUtils from "MetaQuestUtils" /* 1634 */;
 import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5786 */;
 import useAnalyticsLocations from "useAnalyticsLocations" /* 7835 */;
 import ActionSheet from "ActionSheet" /* 7877 */;
-import showLongPressMessageActionSheet from "showLongPressMessageActionSheet" /* 12778 */;
-import EmojiRowUtils from "EmojiRowUtils" /* 12817 */;
-import EmojiRowDefault from "EmojiRow" /* 12818 */;
+import showLongPressMessageActionSheet from "showLongPressMessageActionSheet" /* 12789 */;
+import EmojiRowUtils from "EmojiRowUtils" /* 12828 */;
+import EmojiRowDefault from "EmojiRow" /* 12829 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import GuildAutomodMessageStore from "GuildAutomodMessageStore" /* 8595 */;
-import ReportToModStore from "ReportToModStore" /* 12780 */;
-import SavedMessagesStore from "SavedMessagesStore" /* 12185 */;
+import ReportToModStore from "ReportToModStore" /* 12791 */;
+import SavedMessagesStore from "SavedMessagesStore" /* 12196 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
@@ -209,7 +209,7 @@ export default function LongPressMessageActionSheet(analyticsLocation) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {

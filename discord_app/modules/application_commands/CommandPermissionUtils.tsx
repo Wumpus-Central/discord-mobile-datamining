@@ -11,7 +11,7 @@ import ApplicationIntegrationType from "ApplicationIntegrationType" /* 8072 */;
 import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8484 */;
 import IntegrationPermissionUtils from "IntegrationPermissionUtils" /* 8485 */;
 import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8486 */;
-import CommandPermissionContext from "CommandPermissionContext" /* 10173 */;
+import CommandPermissionContext from "CommandPermissionContext" /* 10174 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import size from "module_2" /* 2 */;
 

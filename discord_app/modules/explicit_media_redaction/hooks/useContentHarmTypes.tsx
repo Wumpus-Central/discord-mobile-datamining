@@ -1,6 +1,6 @@
-// === Module 11664: useContentHarmTypes ===
+// === Module 11675: useContentHarmTypes ===
 
-// Module 11664 (useContentHarmTypes)
+// Module 11675 (useContentHarmTypes)
 import ObscuredMediaUtils from "ObscuredMediaUtils" /* 8846 */;
 import noop from "module_19" /* 19 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;

@@ -1,10 +1,10 @@
-// === Module 15733: conjureDebugConnection ===
+// === Module 15737: conjureDebugConnection ===
 
-// Module 15733 (conjureDebugConnection)
+// Module 15737 (conjureDebugConnection)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import conjureProjectSockets from "conjureProjectSockets" /* 8002 */;
 import ConjureAnalytics from "ConjureAnalytics" /* 11069 */;
-import ConjurePerfTraceLayout from "ConjurePerfTraceLayout" /* 15734 */;
+import ConjurePerfTraceLayout from "ConjurePerfTraceLayout" /* 15738 */;
 import ConjureDebugStore from "ConjureDebugStore" /* 8054 */;
 
 const require = globalThis.__r;

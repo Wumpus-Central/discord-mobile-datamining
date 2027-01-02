@@ -1,8 +1,8 @@
-// === Module 13963: GuildDirectoryTemplates ===
+// === Module 13970: GuildDirectoryTemplates ===
 
-// Module 13963 (GuildDirectoryTemplates)
+// Module 13970 (GuildDirectoryTemplates)
 import native from "native" /* 1189 */;
-import GuildDirectoryTemplatesIcons from "GuildDirectoryTemplatesIcons" /* 13965 */;
+import GuildDirectoryTemplatesIcons from "GuildDirectoryTemplatesIcons" /* 13972 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -26,9 +26,9 @@ class GuildTemplatesItem {
 }
 get_ActivityIndicator = fn(17);
 ({ View: closure_4, ScrollView: hasOwnProperty } = get_ActivityIndicator);
-const GuildDirectoryConstants = fn(13945);
+const GuildDirectoryConstants = fn(13952);
 ({ getHubGuildTemplatesMap: closure_6, HubGuildTemplateId: metroImportDefault } = GuildDirectoryConstants);
-const GuildDirectoryCreate = fn(13950).GuildDirectoryCreate;
+const GuildDirectoryCreate = fn(13957).GuildDirectoryCreate;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
 const createStyles = fn(5398);

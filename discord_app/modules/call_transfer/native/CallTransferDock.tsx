@@ -1,18 +1,18 @@
-// === Module 19370: CallTransferDock ===
+// === Module 19395: CallTransferDock ===
 
-// Module 19370 (CallTransferDock)
+// Module 19395 (CallTransferDock)
 import native from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import _modDef3651 from "module_3651" /* 3651 */;
 import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5407 */;
 import HapticUtils from "HapticUtils" /* 5837 */;
 import IconButton from "IconButton" /* 8274 */;
-import CallTransferDockedCall from "CallTransferDockedCall" /* 12287 */;
-import useDockBoxShadowDefault from "useDockBoxShadow" /* 16465 */;
-import _modDef19378 from "module_19378" /* 19378 */;
-import CallTransferDevices from "CallTransferDevices" /* 19379 */;
-import useGuardedVoiceJoinDefault from "useGuardedVoiceJoin" /* 19383 */;
-import _modDef19391 from "module_19391" /* 19391 */;
+import CallTransferDockedCall from "CallTransferDockedCall" /* 12298 */;
+import useDockBoxShadowDefault from "useDockBoxShadow" /* 16469 */;
+import _modDef19403 from "module_19403" /* 19403 */;
+import CallTransferDevices from "CallTransferDevices" /* 19404 */;
+import useGuardedVoiceJoinDefault from "useGuardedVoiceJoin" /* 19408 */;
+import _modDef19416 from "module_19416" /* 19416 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import VoicePanelStore from "VoicePanelStore" /* 8180 */;
@@ -112,7 +112,7 @@ function useCallTransferStatus(channelId) {
 }
 const View = fn(17).View;
 const jsx = fn(21).jsx;
-let obj = { browser: fn(19371).ExperimentalBrowserTransferIcon, computer: fn(19373).ExperimentalScreenTransferIcon, laptop: fn(19375).ExperimentalLaptopTransferIcon, phone: fn(19377).ExperimentalMobilePhoneTransferIcon };
+let obj = { browser: fn(19396).ExperimentalBrowserTransferIcon, computer: fn(19398).ExperimentalScreenTransferIcon, laptop: fn(19400).ExperimentalLaptopTransferIcon, phone: fn(19402).ExperimentalMobilePhoneTransferIcon };
 const createStyles = fn(5398);
 let obj3 = { button: { borderRadius: nativeDefault.modules.button.BORDER_RADIUS } };
 let closure_10 = createStyles.createStyles(obj3);
@@ -226,7 +226,7 @@ export function CallTransferButton(arg0) {
   const obj2 = { style: null, children: null };
   items = [tmp.button, { boxShadow: useDockBoxShadowDefault(require("native").Shadow.SHADOW_LOW) }];
   obj2.style = items;
-  const obj3 = { variant: "active", size: "sm", icon: _modDef19378, accessibilityLabel: null, accessibilityHint: null, onPress: null };
+  const obj3 = { variant: "active", size: "sm", icon: _modDef19403, accessibilityLabel: null, accessibilityHint: null, onPress: null };
   const intl = require("util").intl;
   obj3.accessibilityLabel = intl.string(_modDef3651["4nIedb"]);
   const intl2 = require("util").intl;
@@ -235,7 +235,7 @@ export function CallTransferButton(arg0) {
     const result = HapticUtils.triggerHapticFeedback(HapticUtils.HapticFeedbackTypes.IMPACT_MEDIUM);
     closure_0();
   };
-  obj2.children = jsx(require("IconButton").IconButton, { variant: "active", size: "sm", icon: _modDef19378, accessibilityLabel: null, accessibilityHint: null, onPress: null });
+  obj2.children = jsx(require("IconButton").IconButton, { variant: "active", size: "sm", icon: _modDef19403, accessibilityLabel: null, accessibilityHint: null, onPress: null });
   return <View style={null}>{null}</View>;
 }
 export function CallTransferRemoteControlsButton(arg0) {
@@ -251,14 +251,14 @@ export function CallTransferRemoteControlsButton(arg0) {
     const obj3 = { boxShadow: tmp4Result };
     items[1] = obj3;
     obj2.style = items;
-    const obj4 = { variant: "secondary", size: "sm", icon: _modDef19391, accessibilityLabel: null, accessibilityHint: null, onPress: null };
+    const obj4 = { variant: "secondary", size: "sm", icon: _modDef19416, accessibilityLabel: null, accessibilityHint: null, onPress: null };
     const intl = util.intl;
     obj4.accessibilityLabel = intl.string(util.t.PdRCRg);
     const intl2 = util.intl;
     const obj5 = { deviceName: tmp9 };
     obj4.accessibilityHint = intl2.formatToPlainString(_modDef3651.uWHJZf, obj5);
     obj4.onPress = onPress;
-    obj2.children = jsx(IconButton.IconButton, { variant: "secondary", size: "sm", icon: _modDef19391, accessibilityLabel: null, accessibilityHint: null, onPress: null });
+    obj2.children = jsx(IconButton.IconButton, { variant: "secondary", size: "sm", icon: _modDef19416, accessibilityLabel: null, accessibilityHint: null, onPress: null });
     tmp10 = <View style={null}>{null}</View>;
   }
   return tmp10;

@@ -22,7 +22,7 @@ function findOpenTurn(messages) {
           if (!tmp5) {
             let flag = flag2;
             if (!flag2) {
-              let hasTerminalStepResult = true === tmp.finished || true === tmp.continued || "" !== tmp.content || null != tmp.proposal || null != tmp.clarification || null != tmp.intake;
+              let hasTerminalStepResult = true === tmp.finished || true === tmp.continued || "" !== tmp.content || null != tmp.proposal || null != tmp.clarification;
               if (!hasTerminalStepResult) {
                 let obj = conjureStepTimeline;
                 hasTerminalStepResult = obj.hasTerminalStep(tmp.steps);
@@ -34,7 +34,7 @@ function findOpenTurn(messages) {
             }
             tmp4 = flag;
             if (null != tmp.turn_id) {
-              let hasTerminalStepResult1 = true === tmp.finished || true === tmp.continued || "" !== tmp.content || null != tmp.proposal || null != tmp.clarification || null != tmp.intake;
+              let hasTerminalStepResult1 = true === tmp.finished || true === tmp.continued || "" !== tmp.content || null != tmp.proposal || null != tmp.clarification;
               if (!hasTerminalStepResult1) {
                 let obj2 = conjureStepTimeline;
                 hasTerminalStepResult1 = obj2.hasTerminalStep(tmp.steps);
@@ -68,9 +68,6 @@ export function turnSettled(message) {
     hasTerminalStepResult = null != message.clarification;
   }
   if (!hasTerminalStepResult) {
-    hasTerminalStepResult = null != message.intake;
-  }
-  if (!hasTerminalStepResult) {
     hasTerminalStepResult = conjureStepTimeline.hasTerminalStep(message.steps);
   }
   return hasTerminalStepResult;
@@ -87,7 +84,7 @@ export function isStrandedSegment(arr, diff) {
     if ("assistant" === tmp.role) {
       if (null != turn_id) {
         if ("" === tmp.content) {
-          let hasTerminalStepResult = true === tmp.finished || true === tmp.continued || "" !== tmp.content || null != tmp.proposal || null != tmp.clarification || null != tmp.intake;
+          let hasTerminalStepResult = true === tmp.finished || true === tmp.continued || "" !== tmp.content || null != tmp.proposal || null != tmp.clarification;
           if (!hasTerminalStepResult) {
             hasTerminalStepResult = conjureStepTimeline.hasTerminalStep(tmp.steps);
           }
@@ -101,7 +98,7 @@ export function isStrandedSegment(arr, diff) {
                   tmp11 = tmp7.id === "" + conjureChatHistory.TURN_ENTRY_PREFIX + turn_id;
                 }
                 if (tmp11) {
-                  let hasTerminalStepResult1 = true === tmp7.finished || true === tmp7.continued || "" !== tmp7.content || null != tmp7.proposal || null != tmp7.clarification || null != tmp7.intake;
+                  let hasTerminalStepResult1 = true === tmp7.finished || true === tmp7.continued || "" !== tmp7.content || null != tmp7.proposal || null != tmp7.clarification;
                   if (!hasTerminalStepResult1) {
                     let obj2 = conjureStepTimeline;
                     hasTerminalStepResult1 = obj2.hasTerminalStep(tmp7.steps);
@@ -199,7 +196,7 @@ export function resolveTurnIndex(value, activeTurnId) {
       while (true) {
         let tmp8 = value[diff1];
         if ("assistant" === tmp8.role) {
-          let hasTerminalStepResult = true === tmp8.finished || true === tmp8.continued || "" !== tmp8.content || null != tmp8.proposal || null != tmp8.clarification || null != tmp8.intake;
+          let hasTerminalStepResult = true === tmp8.finished || true === tmp8.continued || "" !== tmp8.content || null != tmp8.proposal || null != tmp8.clarification;
           if (!hasTerminalStepResult) {
             let obj = conjureStepTimeline;
             hasTerminalStepResult = obj.hasTerminalStep(tmp8.steps);
@@ -254,9 +251,6 @@ export function stoppable(role) {
     }
     if (!hasTerminalStepResult) {
       hasTerminalStepResult = null != role.clarification;
-    }
-    if (!hasTerminalStepResult) {
-      hasTerminalStepResult = null != role.intake;
     }
     if (!hasTerminalStepResult) {
       hasTerminalStepResult = conjureStepTimeline.hasTerminalStep(role.steps);

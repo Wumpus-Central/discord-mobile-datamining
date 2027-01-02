@@ -1,8 +1,8 @@
-// === Module 14477: useShareSearchResults ===
+// === Module 14481: useShareSearchResults ===
 
-// Module 14477 (useShareSearchResults)
+// Module 14481 (useShareSearchResults)
 import formatResultsDefault from "formatResults" /* 9224 */;
-import QuickSwitcherActionCreators from "QuickSwitcherActionCreators" /* 14478 */;
+import QuickSwitcherActionCreators from "QuickSwitcherActionCreators" /* 14482 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import GatewayConnectionStore from "GatewayConnectionStore" /* 5981 */;

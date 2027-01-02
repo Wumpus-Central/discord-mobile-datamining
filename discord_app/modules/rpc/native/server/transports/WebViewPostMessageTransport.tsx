@@ -1,16 +1,16 @@
-// === Module 14928: WebViewPostMessageTransport ===
+// === Module 14932: WebViewPostMessageTransport ===
 
-// Module 14928 (WebViewPostMessageTransport)
+// Module 14932 (WebViewPostMessageTransport)
 import LoggerDefault from "Logger" /* 3 */;
-import stripSensitiveLoggingDataDefault from "stripSensitiveLoggingData" /* 14929 */;
-import WebViewWindowProxySocketFactoryDefault from "WebViewWindowProxySocketFactory" /* 14937 */;
-import PostMessageTransport from "PostMessageTransport" /* 14930 */;
+import stripSensitiveLoggingDataDefault from "stripSensitiveLoggingData" /* 14933 */;
+import WebViewWindowProxySocketFactoryDefault from "WebViewWindowProxySocketFactory" /* 14941 */;
+import PostMessageTransport from "PostMessageTransport" /* 14934 */;
 
 const tmp2 = new LoggerDefault("RPCServer:PostMessage");
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/rpc/native/server/transports/WebViewPostMessageTransport.tsx");
 
-export default new PostMessageTransport(fn(14936).validateSocketClient, new LoggerDefault("RPCServer:PostMessage"), WebViewWindowProxySocketFactoryDefault, (arg0, info, id) => {
+export default new PostMessageTransport(fn(14940).validateSocketClient, new LoggerDefault("RPCServer:PostMessage"), WebViewWindowProxySocketFactoryDefault, (arg0, info, id) => {
   const combined = "Socket Message: " + id.id;
   info.info(combined, stripSensitiveLoggingDataDefault(arg0));
 });

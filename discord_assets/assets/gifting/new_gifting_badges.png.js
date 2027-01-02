@@ -1,6 +1,6 @@
-// === Module 20383: ? ===
+// === Module 20396: ? ===
 
-// Module 20383
+// Module 20396
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/gifting/new_gifting_badges.png.js");

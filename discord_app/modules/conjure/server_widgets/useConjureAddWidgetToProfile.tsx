@@ -1,8 +1,8 @@
-// === Module 16521: useConjureAddWidgetToProfile ===
+// === Module 16525: useConjureAddWidgetToProfile ===
 
-// Module 16521 (useConjureAddWidgetToProfile)
+// Module 16525 (useConjureAddWidgetToProfile)
 import utils_FunctionUtils from "utils/FunctionUtils" /* 5490 */;
-import conjureServerWidgetConsent from "conjureServerWidgetConsent" /* 16522 */;
+import conjureServerWidgetConsent from "conjureServerWidgetConsent" /* 16526 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -23,7 +23,7 @@ function useConjureWidgetAdd(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -139,7 +139,7 @@ export default function useConjureAddWidgetToProfile(project, openOwnProfileWidg
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -161,7 +161,7 @@ export default function useConjureAddWidgetToProfile(project, openOwnProfileWidg
               if ("guild" !== tmp2.install_scope) {
                 c2 = 2;
                 c3 = 1;
-                const obj4 = { value: tmp2(16522).addOwnConjureWidgetToProfile(application_id), done: false };
+                const obj4 = { value: tmp2(16526).addOwnConjureWidgetToProfile(application_id), done: false };
                 return obj4;
               } else {
                 const promise = new Promise((arg0) => c2(closure_1_0, closure_1, id.id, arg0));
@@ -171,7 +171,7 @@ export default function useConjureAddWidgetToProfile(project, openOwnProfileWidg
                 return obj6;
               }
             }
-            obj9 = tmp2(16522);
+            obj9 = tmp2(16526);
           }
         } else {
           if (1 === tmp5) {
@@ -188,9 +188,9 @@ export default function useConjureAddWidgetToProfile(project, openOwnProfileWidg
             throw value;
           } else if (arg0 !== 2) {
             if (value) {
-              const result = tmp2(11042).setConjureCopyWidgetOffered(closure_128_0, false);
+              const result = tmp2(11043).setConjureCopyWidgetOffered(closure_128_0, false);
               closure_129_1();
-              const obj = tmp2(11042);
+              const obj = tmp2(11043);
             }
           }
           c3 = 3;

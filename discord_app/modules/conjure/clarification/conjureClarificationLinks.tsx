@@ -1,6 +1,6 @@
-// === Module 19729: conjureClarificationLinks ===
+// === Module 19741: conjureClarificationLinks ===
 
-// Module 19729 (conjureClarificationLinks)
+// Module 19741 (conjureClarificationLinks)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/clarification/conjureClarificationLinks.tsx");

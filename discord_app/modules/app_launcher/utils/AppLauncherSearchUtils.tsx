@@ -1,18 +1,18 @@
-// === Module 13725: AppLauncherSearchUtils ===
+// === Module 13732: AppLauncherSearchUtils ===
 
-// Module 13725 (AppLauncherSearchUtils)
+// Module 13732 (AppLauncherSearchUtils)
 import Server from "Server" /* 2126 */;
 import ApplicationIntegrationType from "ApplicationIntegrationType" /* 8072 */;
-import CommandPermissionContext from "CommandPermissionContext" /* 10173 */;
+import CommandPermissionContext from "CommandPermissionContext" /* 10174 */;
 import AppLauncherUtils from "AppLauncherUtils" /* 11227 */;
-import SearchAppsRequestSource from "SearchAppsRequestSource" /* 13727 */;
-import ArraySearch from "ArraySearch" /* 13728 */;
-import ApplicationDirectoryActionCreatorsAll from "ApplicationDirectoryActionCreators" /* 13729 */;
+import SearchAppsRequestSource from "SearchAppsRequestSource" /* 13734 */;
+import ArraySearch from "ArraySearch" /* 13735 */;
+import ApplicationDirectoryActionCreatorsAll from "ApplicationDirectoryActionCreators" /* 13736 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ApplicationCommandFrecencyStore from "ApplicationCommandFrecencyStore" /* 10170 */;
-import ApplicationFrecencyStore from "ApplicationFrecencyStore" /* 10169 */;
-import ApplicationDirectorySearchStore from "ApplicationDirectorySearchStore" /* 13726 */;
+import ApplicationCommandFrecencyStore from "ApplicationCommandFrecencyStore" /* 10171 */;
+import ApplicationFrecencyStore from "ApplicationFrecencyStore" /* 10170 */;
+import ApplicationDirectorySearchStore from "ApplicationDirectorySearchStore" /* 13733 */;
 
 const require = globalThis.__r;
 
@@ -30,7 +30,7 @@ function useApplicationsInContext(allowFetch) {
     channel = context.channel;
   }
   items = [onlyWithCommands(2126).ApplicationCommandType.CHAT];
-  const hasBaseAccessPermissions = onlyWithCommands(10173).usePermissionContext(channel, items).hasBaseAccessPermissions;
+  const hasBaseAccessPermissions = onlyWithCommands(10174).usePermissionContext(channel, items).hasBaseAccessPermissions;
   const tmp2 = closure_9(context, hasBaseAccessPermissions, flag);
   let tmp3 = closure_10(hasBaseAccessPermissions, flag);
   const items1 = [includeEmbeddedApps, includeBuiltIn, onlyWithCommands];
@@ -133,9 +133,9 @@ function sortApplicationAlpha(FAKE_BUILT_IN_APP, FAKE_BUILT_IN_APP) {
 function sortCommandsAlpha(displayName, displayName2) {
   return metroImportDefault(displayName.displayName, displayName2.displayName);
 }
-const ApplicationCommandIndexStore = fn(10168);
+const ApplicationCommandIndexStore = fn(10169);
 ({ appLauncherOnlyCompareNames: metroImportDefault, getSection: closure_8, useContextIndexState: closure_9, useUserIndexState: closure_10 } = ApplicationCommandIndexStore);
-const FetchState = fn(13726).FetchState;
+const FetchState = fn(13733).FetchState;
 const BuiltInSectionId = fn(6896).BuiltInSectionId;
 const COMMAND_SENTINEL = fn(6897).COMMAND_SENTINEL;
 const size = fn(2);

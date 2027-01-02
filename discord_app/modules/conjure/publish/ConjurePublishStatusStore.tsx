@@ -212,6 +212,10 @@ const conjurePublishStatusStore = new ConjurePublishStatusStore(DispatcherDefaul
     if (flag5 === undefined) {
       flag5 = false;
     }
+    let previewBot = previewDevicePermissions.previewBot;
+    if (previewBot === undefined) {
+      previewBot = null;
+    }
     let deleteResult = !flag;
     if (!flag) {
       deleteResult = map1.delete(projectId);
@@ -231,7 +235,7 @@ const conjurePublishStatusStore = new ConjurePublishStatusStore(DispatcherDefaul
     let deleteResult3 = flag;
     if (!flag) {
       deleteResult3 = null != value && value.publishedRevision !== publishedRevision;
-      const tmp17 = null != value && value.publishedRevision !== publishedRevision;
+      const tmp18 = null != value && value.publishedRevision !== publishedRevision;
     }
     if (deleteResult3) {
       deleteResult3 = map4.delete(projectId);
@@ -253,7 +257,8 @@ const conjurePublishStatusStore = new ConjurePublishStatusStore(DispatcherDefaul
       if (patchNotesSent2 == null) {
         patchNotesSent2 = closure_12;
       }
-      patchNotesSent2.length === patchNotesSent.length && patchNotesSent2.every((publishedRevision, index) => publishedRevision.publishedRevision === patchNotesSent[index].publishedRevision && publishedRevision.messageId === tmp[index].messageId);
+      previewBot = patchNotesSent;
+      patchNotesSent2.length === patchNotesSent.length && patchNotesSent2.every((publishedRevision, index) => publishedRevision.publishedRevision === previewBot[index].publishedRevision && publishedRevision.messageId === tmp[index].messageId);
     }
     if (!deleteResult) {
       if (!deleteResult1) {
@@ -265,17 +270,17 @@ const conjurePublishStatusStore = new ConjurePublishStatusStore(DispatcherDefaul
             }
             if (publishState1 === publishState) {
               if (value.surface === surface) {
-                if (obj6.areArraysShallowEqual(value.previewAppChannels, previewAppChannels)) {
+                if (obj5.areArraysShallowEqual(value.previewAppChannels, previewAppChannels)) {
                   let newAppChannels2 = value.newAppChannels;
                   if (newAppChannels2 == null) {
                     newAppChannels2 = closure_14;
                   }
-                  if (tmp28Result.areArraysShallowEqual(newAppChannels2, newAppChannels)) {
+                  if (tmp33Result.areArraysShallowEqual(newAppChannels2, newAppChannels)) {
                     let previewDevicePermissions2 = value.previewDevicePermissions;
                     if (previewDevicePermissions2 == null) {
                       previewDevicePermissions2 = closure_13;
                     }
-                    if (tmp28Result4.areArraysShallowEqual(previewDevicePermissions2, previewDevicePermissions)) {
+                    if (tmp33Result4.areArraysShallowEqual(previewDevicePermissions2, previewDevicePermissions)) {
                       if (value.publishedRevision === publishedRevision) {
                         if (value.publishedAt === publishedAt) {
                           if (value.publishing === flag) {
@@ -310,12 +315,12 @@ const conjurePublishStatusStore = new ConjurePublishStatusStore(DispatcherDefaul
                                           if (views1 == null) {
                                             views1 = null;
                                           }
-                                          if (tmp28Result5.sameConjureViewsStatus(views1, views)) {
+                                          if (tmp33Result5.sameConjureViewsStatus(views1, views)) {
                                             let pendingChangesSummary2 = value.pendingChangesSummary;
                                             if (pendingChangesSummary2 == null) {
                                               pendingChangesSummary2 = closure_15;
                                             }
-                                            if (tmp28Result6.areArraysShallowEqual(pendingChangesSummary2, pendingChangesSummary)) {
+                                            if (tmp33Result6.areArraysShallowEqual(pendingChangesSummary2, pendingChangesSummary)) {
                                               let flag8 = value.pendingChangesSummaryLoading;
                                               if (flag8 == null) {
                                                 flag8 = false;
@@ -326,13 +331,32 @@ const conjurePublishStatusStore = new ConjurePublishStatusStore(DispatcherDefaul
                                                   flag9 = false;
                                                 }
                                                 if (flag9 === flag5) {
-                                                  return false;
+                                                  let previewBot1 = value.previewBot;
+                                                  if (previewBot1 == null) {
+                                                    previewBot1 = null;
+                                                  }
+                                                  let tmp29 = previewBot1 === previewBot;
+                                                  if (!tmp29) {
+                                                    let tmp30 = null != previewBot1 && null != previewBot;
+                                                    if (tmp30) {
+                                                      let everyResult = previewBot1.hasBotSurface === previewBot.hasBotSurface && previewBot1.commands.length === previewBot.commands.length;
+                                                      if (everyResult) {
+                                                        const commands = previewBot1.commands;
+                                                        everyResult = commands.every((type, index) => type.type === previewBot.commands[index].type && type.name === previewBot.commands[index].name && type.description === previewBot.commands[index].description && type.dmCapable === previewBot.commands[index].dmCapable);
+                                                      }
+                                                      tmp30 = everyResult;
+                                                    }
+                                                    tmp29 = tmp30;
+                                                  }
+                                                  if (tmp29) {
+                                                    return false;
+                                                  }
                                                 }
                                               }
                                             }
-                                            tmp28Result6 = discord_common_shallowEqual;
+                                            tmp33Result6 = discord_common_shallowEqual;
                                           }
-                                          tmp28Result5 = conjureViewsStatus;
+                                          tmp33Result5 = conjureViewsStatus;
                                         }
                                       }
                                     }
@@ -344,18 +368,18 @@ const conjurePublishStatusStore = new ConjurePublishStatusStore(DispatcherDefaul
                         }
                       }
                     }
-                    tmp28Result4 = discord_common_shallowEqual;
+                    tmp33Result4 = discord_common_shallowEqual;
                   }
-                  tmp28Result = discord_common_shallowEqual;
+                  tmp33Result = discord_common_shallowEqual;
                 }
-                obj6 = discord_common_shallowEqual;
+                obj5 = discord_common_shallowEqual;
               }
             }
           }
         }
       }
     }
-    const result = map.set(projectId, { publishState, surface, previewAppChannels, newAppChannels, previewDevicePermissions, publishedRevision, publishedAt, publishing: flag, patchNotesSent, newUiUnpublished, safetyHold: flag2, externalApp, externalAppDisabled: flag3, externalAppTitle, externalAppBody, views, pendingChangesSummary, pendingChangesSummaryLoading: flag4, coverCleared: flag5 });
+    const result = map.set(projectId, { publishState, surface, previewAppChannels, newAppChannels, previewDevicePermissions, publishedRevision, publishedAt, publishing: flag, patchNotesSent, newUiUnpublished, safetyHold: flag2, externalApp, externalAppDisabled: flag3, externalAppTitle, externalAppBody, views, pendingChangesSummary, pendingChangesSummaryLoading: flag4, coverCleared: flag5, previewBot });
   },
   CONJURE_PROJECT_PUBLISH_START: function handleProjectPublishStart(arg0) {
     ({ projectId, adds } = arg0);
@@ -482,3 +506,20 @@ const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/publish/ConjurePublishStatusStore.tsx");
 
 export default conjurePublishStatusStore;
+export function samePreviewBot(hasBotSurface, hasBotSurface2) {
+  closure_0 = hasBotSurface2;
+  let tmp = hasBotSurface === hasBotSurface2;
+  if (!tmp) {
+    let tmp3 = null != hasBotSurface && null != hasBotSurface2;
+    if (tmp3) {
+      let everyResult = hasBotSurface.hasBotSurface === hasBotSurface2.hasBotSurface && hasBotSurface.commands.length === hasBotSurface2.commands.length;
+      if (everyResult) {
+        const commands = hasBotSurface.commands;
+        everyResult = commands.every((type, index) => type.type === previewBot.commands[index].type && type.name === previewBot.commands[index].name && type.description === previewBot.commands[index].description && type.dmCapable === previewBot.commands[index].dmCapable);
+      }
+      tmp3 = everyResult;
+    }
+    tmp = tmp3;
+  }
+  return tmp;
+}

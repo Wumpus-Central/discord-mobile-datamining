@@ -1,12 +1,12 @@
-// === Module 9456: EditGuildEventDetails ===
+// === Module 9457: EditGuildEventDetails ===
 
-// Module 9456 (EditGuildEventDetails)
+// Module 9457 (EditGuildEventDetails)
 import util from "util" /* 1114 */;
 import KeyboardManagerUtilsAll from "KeyboardManagerUtils" /* 2027 */;
 import _modDef2178 from "module_2178" /* 2178 */;
 import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5407 */;
-import ScheduleUtils from "ScheduleUtils" /* 9343 */;
-import EditGuildEventUtils from "EditGuildEventUtils" /* 9356 */;
+import ScheduleUtils from "ScheduleUtils" /* 9344 */;
+import EditGuildEventUtils from "EditGuildEventUtils" /* 9357 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

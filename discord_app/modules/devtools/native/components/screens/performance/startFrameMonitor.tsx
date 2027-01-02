@@ -1,6 +1,6 @@
-// === Module 18505: startFrameMonitor ===
+// === Module 18510: startFrameMonitor ===
 
-// Module 18505 (startFrameMonitor)
+// Module 18510 (startFrameMonitor)
 import size from "module_2" /* 2 */;
 
 let c0 = 16.666666666666668;

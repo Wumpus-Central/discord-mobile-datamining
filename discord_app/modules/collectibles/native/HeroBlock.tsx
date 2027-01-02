@@ -1,14 +1,14 @@
-// === Module 18631: HeroBlock ===
+// === Module 18636: HeroBlock ===
 
-// Module 18631 (HeroBlock)
+// Module 18636 (HeroBlock)
 import nativeDefault from "native" /* 575 */;
 import CollectiblesAnalyticsContext from "CollectiblesAnalyticsContext" /* 8941 */;
-import CollectiblesShopCardV2 from "CollectiblesShopCardV2" /* 9732 */;
-import SkeletonCardDefault from "SkeletonCard" /* 9773 */;
-import OrbsArcadeExperiment2 from "OrbsArcadeExperiment" /* 17684 */;
-import HeroBlockHeaderDefault from "HeroBlockHeader" /* 18632 */;
-import HeroBlockOrbsArcadeHeaderDefault from "HeroBlockOrbsArcadeHeader" /* 18635 */;
-import FeaturedFirstCardCoachmarkAnchorDefault from "FeaturedFirstCardCoachmarkAnchor" /* 18641 */;
+import CollectiblesShopCardV2 from "CollectiblesShopCardV2" /* 9733 */;
+import SkeletonCardDefault from "SkeletonCard" /* 9774 */;
+import OrbsArcadeExperiment2 from "OrbsArcadeExperiment" /* 17689 */;
+import HeroBlockHeaderDefault from "HeroBlockHeader" /* 18637 */;
+import HeroBlockOrbsArcadeHeaderDefault from "HeroBlockOrbsArcadeHeader" /* 18640 */;
+import FeaturedFirstCardCoachmarkAnchorDefault from "FeaturedFirstCardCoachmarkAnchor" /* 18646 */;
 import noop from "module_19" /* 19 */;
 import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8523 */;
 

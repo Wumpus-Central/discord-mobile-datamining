@@ -1,6 +1,6 @@
-// === Module 20688: useHideSelfVideo ===
+// === Module 20701: useHideSelfVideo ===
 
-// Module 20688 (useHideSelfVideo)
+// Module 20701 (useHideSelfVideo)
 import AudioActionCreatorsDefault from "AudioActionCreators" /* 5753 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import MediaEngineStore from "MediaEngineStore" /* 2140 */;

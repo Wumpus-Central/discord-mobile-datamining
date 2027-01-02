@@ -1,6 +1,6 @@
-// === Module 15603: openUserProfileAddTagActionSheet ===
+// === Module 15607: openUserProfileAddTagActionSheet ===
 
-// Module 15603 (openUserProfileAddTagActionSheet)
+// Module 15607 (openUserProfileAddTagActionSheet)
 import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
 import markAccessibilityFocusDefault from "markAccessibilityFocus" /* 5851 */;
@@ -18,6 +18,6 @@ export default function openUserProfileAddTagActionSheet(widgetEdited) {
   const obj = UserProfileAnalyticsUtils;
   const result = obj.trackUserProfileEditAction({ userId: AuthenticationStore.getId(), action: constants.PRESS_ADD_TAG, widgetEdited: widgetEdited.widgetType });
   const obj2 = { userId: AuthenticationStore.getId(), action: constants.PRESS_ADD_TAG, widgetEdited: widgetEdited.widgetType };
-  ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(15604, dependencyMap.paths), UserProfileAddTagActionSheet, widgetEdited);
+  ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(15608, dependencyMap.paths), UserProfileAddTagActionSheet, widgetEdited);
 };
 export const USER_PROFILE_ADD_TAG_ACTION_SHEET_KEY = "UserProfileAddTagActionSheet";

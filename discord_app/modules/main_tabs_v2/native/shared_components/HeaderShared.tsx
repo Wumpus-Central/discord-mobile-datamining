@@ -11,7 +11,7 @@ import Pressables from "Pressables" /* 7032 */;
 import PressableNavigatorBackIcon from "PressableNavigatorBackIcon" /* 9287 */;
 import PressableNavigatorModalIconDefault from "PressableNavigatorModalIcon" /* 9299 */;
 import ChannelActionsDefault from "ChannelActions" /* 9304 */;
-import ChannelHeaderDefault from "ChannelHeader" /* 15316 */;
+import ChannelHeaderDefault from "ChannelHeader" /* 15320 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;

@@ -1,6 +1,6 @@
-// === Module 10686: handlePremiumPurchase ===
+// === Module 10687: handlePremiumPurchase ===
 
-// Module 10686 (handlePremiumPurchase)
+// Module 10687 (handlePremiumPurchase)
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
@@ -32,7 +32,7 @@ let closure_15 = async function _validatePurchase(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "Icon", done: null };
     }
   } else {
     try {
@@ -57,7 +57,7 @@ let closure_15 = async function _validatePurchase(arg0) {
           ({ productId: closure_129_0, premiumSubscription: closure_129_1, offerId: closure_129_2, currency: closure_129_3, price: closure_129_4, isGift: closure_129_5 } = closure_0);
           c5 = 1;
           c6 = 1;
-          return { value: "formatToPlainString", done: true };
+          return { value: "Set", done: true };
         }
       } else if (1 === tmp8) {
         if (arg0 === 1) {
@@ -102,7 +102,7 @@ let closure_15 = async function _validatePurchase(arg0) {
       } else {
         c4 = 0;
         c6 = 3;
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } catch (tmp25) {
       closure_3 = tmp25;
@@ -116,7 +116,7 @@ let closure_15 = async function _validatePurchase(arg0) {
   }
 };
 let closure_3 = ["succeededOnlyFields"];
-const setGPlayAnalytics = fn(10333).setGPlayAnalytics;
+const setGPlayAnalytics = fn(10334).setGPlayAnalytics;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_11, Endpoints: closure_12 } = Constants);
 const PaymentGateways = fn(1082).PaymentGateways;
@@ -343,8 +343,8 @@ export function useHandlePremiumPurchase() {
           billingError = new premiumSubscription(6079).BillingError(message);
         }
         if (tmpResult.isSpendingLimitError(billingError)) {
-          const result = premiumSubscription(10501).showSpendingLimitReachedAlert();
-          const tmpResult2 = premiumSubscription(10501);
+          const result = premiumSubscription(10502).showSpendingLimitReachedAlert();
+          const tmpResult2 = premiumSubscription(10502);
         } else {
           const intl = premiumSubscription(1114).intl;
           let tmp8 = billingError.code !== premiumSubscription(6081).ErrorCodes.UNKNOWN;
@@ -366,7 +366,7 @@ export function useHandlePremiumPurchase() {
           price1(5833).show(obj);
           const obj2 = price1(5833);
         }
-        tmpResult = premiumSubscription(10501);
+        tmpResult = premiumSubscription(10502);
       })(closure_132_26);
       if (closure_132_26 instanceof premiumTrialOffer(premiumDiscountOffer[10])) {
         throw closure_132_26;
@@ -429,7 +429,7 @@ export function useHandlePremiumPurchase() {
       c9 = 3;
       return { value, done: true };
     }
-    yield "JSON";
+    yield "Icon";
     closure_5 = tmp4;
     ({ productId: closure_132_0, skuId: closure_132_1, analyticsLoadId: closure_132_2, analyticsLocation: closure_132_3, analyticsLocations: closure_132_4, analyticsData: closure_132_5, isGift } = premiumSubscription);
     if (isGift === undefined) {
@@ -447,7 +447,7 @@ export function useHandlePremiumPurchase() {
     }
     closure_132_8 = flag2;
     ({ applicationId: closure_132_9, giftInfoOptions: closure_132_10, googleOfferId: closure_132_11, onPurchaseComplete: closure_132_12, onPurchaseError: closure_132_13 } = premiumSubscription);
-    return "formatToPlainString";
+    return "Set";
   });
   const items1 = [null != stateFromStores, paymentGatewayPlanId, prop, id, premiumTrialOffer, premiumDiscountOffer, stateFromStores, isEligibleForBogoOffer];
   return paymentGatewayPlanId.useCallback(function() {

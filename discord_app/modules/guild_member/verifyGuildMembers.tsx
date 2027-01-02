@@ -1,6 +1,6 @@
-// === Module 12097: verifyGuildMembers ===
+// === Module 12108: verifyGuildMembers ===
 
-// Module 12097 (verifyGuildMembers)
+// Module 12108 (verifyGuildMembers)
 import BackoffDefault from "Backoff" /* 559 */;
 import FlagUtils from "FlagUtils" /* 1410 */;
 import GuildActionCreatorsDefault from "GuildActionCreators" /* 6801 */;

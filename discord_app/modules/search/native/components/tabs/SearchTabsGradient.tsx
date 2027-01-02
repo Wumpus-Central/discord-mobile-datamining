@@ -1,9 +1,9 @@
-// === Module 20129: SearchTabsGradient ===
+// === Module 20142: SearchTabsGradient ===
 
-// Module 20129 (SearchTabsGradient)
+// Module 20142 (SearchTabsGradient)
 import nativeDefault from "native" /* 575 */;
 import ColorUtils from "ColorUtils" /* 5395 */;
-import TabsGradientDefault from "TabsGradient" /* 14441 */;
+import TabsGradientDefault from "TabsGradient" /* 14445 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

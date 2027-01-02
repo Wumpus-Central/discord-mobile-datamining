@@ -1,11 +1,11 @@
-// === Module 12615: SuggestedSearchStore ===
+// === Module 12626: SuggestedSearchStore ===
 
-// Module 12615 (SuggestedSearchStore)
+// Module 12626 (SuggestedSearchStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import privDefault from "priv" /* 1460 */;
-import SmartSearchUtils from "SmartSearchUtils" /* 12617 */;
-import SmartSearchConstants from "SmartSearchConstants" /* 12616 */;
+import SmartSearchUtils from "SmartSearchUtils" /* 12628 */;
+import SmartSearchConstants from "SmartSearchConstants" /* 12627 */;
 import size from "module_2" /* 2 */;
 
 function handleReset() {

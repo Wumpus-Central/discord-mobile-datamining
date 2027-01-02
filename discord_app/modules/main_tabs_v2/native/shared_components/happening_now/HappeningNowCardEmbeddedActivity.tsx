@@ -1,6 +1,6 @@
-// === Module 18944: HappeningNowCardEmbeddedActivity ===
+// === Module 18949: HappeningNowCardEmbeddedActivity ===
 
-// Module 18944 (HappeningNowCardEmbeddedActivity)
+// Module 18949 (HappeningNowCardEmbeddedActivity)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
@@ -13,7 +13,7 @@ const require = globalThis.__r;
 
 require = fn;
 const View = fn(17).View;
-const HappeningNowConstants = fn(18041);
+const HappeningNowConstants = fn(18046);
 ({ HAPPENING_NOW_CONTENT_HEIGHT, HappeningNowCardTrackingType: metroImportDefault } = HappeningNowConstants);
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const jsxProd = fn(21);

@@ -2,7 +2,7 @@
 
 // Module 11264 (openChannelCallModalForChannelId)
 import StageChannelModalActionCreators from "StageChannelModalActionCreators" /* 8178 */;
-import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 9326 */;
+import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 9327 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 
 require = fn;

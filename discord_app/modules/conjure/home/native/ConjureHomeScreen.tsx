@@ -1,6 +1,6 @@
-// === Module 20334: ConjureHomeScreen ===
+// === Module 20347: ConjureHomeScreen ===
 
-// Module 20334 (ConjureHomeScreen)
+// Module 20347 (ConjureHomeScreen)
 import nativeDefault from "native" /* 575 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;

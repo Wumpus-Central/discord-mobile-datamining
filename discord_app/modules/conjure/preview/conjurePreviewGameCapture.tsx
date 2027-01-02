@@ -1,11 +1,11 @@
-// === Module 15727: conjurePreviewGameCapture ===
+// === Module 15731: conjurePreviewGameCapture ===
 
-// Module 15727 (conjurePreviewGameCapture)
+// Module 15731 (conjurePreviewGameCapture)
 import conjureMediaTickets from "conjureMediaTickets" /* 8036 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
-import ConjureBuilderPreviewStore from "ConjureBuilderPreviewStore" /* 12300 */;
-import ConjureGameCapturesStore from "ConjureGameCapturesStore" /* 15728 */;
+import ConjureBuilderPreviewStore from "ConjureBuilderPreviewStore" /* 12311 */;
+import ConjureGameCapturesStore from "ConjureGameCapturesStore" /* 15732 */;
 
 require = fn;
 function getGameCaptureUrl() {
@@ -61,7 +61,7 @@ let closure_10 = async function _loadGameCapture(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "Icon", done: null };
     }
   } else {
     try {
@@ -168,7 +168,7 @@ let closure_12 = async function _readConjurePreviewGameCapture(arg0) {
       const obj = { value, done: true };
       return obj;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "Icon", done: null };
     }
   } else {
     try {

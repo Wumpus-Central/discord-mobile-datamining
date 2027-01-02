@@ -1,6 +1,6 @@
-// === Module 20847: InteractionTimeoutManager ===
+// === Module 20860: InteractionTimeoutManager ===
 
-// Module 20847 (InteractionTimeoutManager)
+// Module 20860 (InteractionTimeoutManager)
 import DurationsDefault from "Durations" /* 1088 */;
 import InteractionTypes from "InteractionTypes" /* 6343 */;
 import InteractionActionCreators from "InteractionActionCreators" /* 8867 */;

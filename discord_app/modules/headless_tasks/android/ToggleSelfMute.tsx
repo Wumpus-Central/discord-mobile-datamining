@@ -1,9 +1,9 @@
-// === Module 21587: ToggleSelfMute ===
+// === Module 21600: ToggleSelfMute ===
 
-// Module 21587 (ToggleSelfMute)
-import VoiceActionUtils from "VoiceActionUtils" /* 14062 */;
-import useMuteStates from "useMuteStates" /* 14063 */;
-import HeadlessTaskUtilsDefault from "HeadlessTaskUtils" /* 21583 */;
+// Module 21600 (ToggleSelfMute)
+import VoiceActionUtils from "VoiceActionUtils" /* 14069 */;
+import useMuteStates from "useMuteStates" /* 14070 */;
+import HeadlessTaskUtilsDefault from "HeadlessTaskUtils" /* 21596 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 
 require = fn;

@@ -1,14 +1,14 @@
-// === Module 17428: TwoFASetupSuccess ===
+// === Module 17433: TwoFASetupSuccess ===
 
-// Module 17428 (TwoFASetupSuccess)
+// Module 17433 (TwoFASetupSuccess)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import components_Button_Button from "components/Button/Button" /* 5940 */;
 import FastImageDefault from "FastImage" /* 6122 */;
-import TwoFASetupModal from "TwoFASetupModal" /* 17418 */;
-import _mod17429 from "module_17429" /* 17429 */;
+import TwoFASetupModal from "TwoFASetupModal" /* 17423 */;
+import _mod17434 from "module_17434" /* 17434 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -47,7 +47,7 @@ export default function TwoFASetupSuccess() {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -67,7 +67,7 @@ export default function TwoFASetupSuccess() {
               ({ ticket: closure_129_0, credential: closure_129_1 } = closure_0);
               c5 = 1;
               c6 = 1;
-              return { value: "formatToPlainString", done: true };
+              return { value: "Set", done: true };
             }
           } else if (1 === tmp8) {
             if (arg0 === 1) {
@@ -94,9 +94,9 @@ export default function TwoFASetupSuccess() {
               c6 = 3;
               throw value;
             } else if (arg0 !== 2) {
-              setError(17417).close();
+              setError(17422).close();
               c4 = 0;
-              const obj = setError(17417);
+              const obj = setError(17422);
             }
             c4 = 0;
             c6 = 3;
@@ -134,7 +134,7 @@ export default function TwoFASetupSuccess() {
   let obj3 = { source: null, style: null };
   let obj2 = { style: tmp.flex };
   const tmp4 = _slicedToArray(noop.useState(""), 2);
-  obj3.source = _mod17429;
+  obj3.source = _mod17434;
   obj3.style = tmp.image;
   items[1] = closure_7(FastImageDefault, obj3);
   let obj4 = { style: tmp.success, variant: "body-lg/semibold", color: "mobile-text-heading-primary", children: null };

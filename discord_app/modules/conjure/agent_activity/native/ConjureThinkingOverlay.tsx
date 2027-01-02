@@ -1,10 +1,10 @@
-// === Module 19914: ConjureThinkingOverlay ===
+// === Module 19926: ConjureThinkingOverlay ===
 
-// Module 19914 (ConjureThinkingOverlay)
+// Module 19926 (ConjureThinkingOverlay)
 import nativeDefault from "native" /* 575 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import ConjureNativeMarkdownDefault from "ConjureNativeMarkdown" /* 11309 */;
-import conjureThinkingTail from "conjureThinkingTail" /* 19915 */;
+import conjureThinkingTail from "conjureThinkingTail" /* 19927 */;
 import noop from "module_19" /* 19 */;
 import ConjureChatStore from "ConjureChatStore" /* 7981 */;
 
@@ -95,7 +95,7 @@ export default function ConjureThinkingOverlay(projectId) {
   const obj5 = { style: tmp.body, children: null };
   const obj6 = { style: tmp.header, children: null };
   const obj2 = projectId(11315);
-  const items2 = [closure_7(projectId(11812).LightbulbIcon, { size: "xs", color: nativeDefault.colors.TEXT_BRAND }), ];
+  const items2 = [closure_7(projectId(11823).LightbulbIcon, { size: "xs", color: nativeDefault.colors.TEXT_BRAND }), ];
   const obj8 = { variant: "body-sm/semibold", color: "text-strong", children: null };
   const intl = tmp2(1114).intl;
   obj8.children = intl.string(_modDef4499.XXYIeI);

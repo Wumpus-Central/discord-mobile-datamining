@@ -1,9 +1,9 @@
-// === Module 12196: validateJumpWithAlert ===
+// === Module 12207: validateJumpWithAlert ===
 
-// Module 12196 (validateJumpWithAlert)
+// Module 12207 (validateJumpWithAlert)
 import util from "util" /* 1114 */;
 import AlertActionCreatorsDefault from "AlertActionCreators" /* 5833 */;
-import isSpam from "isSpam" /* 9988 */;
+import isSpam from "isSpam" /* 9989 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;

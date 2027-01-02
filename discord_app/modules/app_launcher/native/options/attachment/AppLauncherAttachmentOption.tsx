@@ -1,9 +1,9 @@
-// === Module 13842: AppLauncherAttachmentOption ===
+// === Module 13849: AppLauncherAttachmentOption ===
 
-// Module 13842 (AppLauncherAttachmentOption)
+// Module 13849 (AppLauncherAttachmentOption)
 import nativeDefault from "native" /* 575 */;
 import FileIcon from "FileIcon" /* 11212 */;
-import AttachmentPreviewDefault from "AttachmentPreview" /* 11472 */;
+import AttachmentPreviewDefault from "AttachmentPreview" /* 11469 */;
 import noop from "module_19" /* 19 */;
 import UploadAttachmentStore from "UploadAttachmentStore" /* 8457 */;
 

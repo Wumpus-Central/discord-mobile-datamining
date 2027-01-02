@@ -1,6 +1,6 @@
-// === Module 16730: GradientBorder ===
+// === Module 16735: GradientBorder ===
 
-// Module 16730 (GradientBorder)
+// Module 16735 (GradientBorder)
 import nativeDefault from "native" /* 575 */;
 import LinearGradientDefault from "LinearGradient" /* 5953 */;
 import _mod6179 from "module_6179" /* 6179 */;

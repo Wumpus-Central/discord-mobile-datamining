@@ -1,12 +1,12 @@
-// === Module 20490: conjureAppPictureInPictureActions ===
+// === Module 20503: conjureAppPictureInPictureActions ===
 
-// Module 20490 (conjureAppPictureInPictureActions)
+// Module 20503 (conjureAppPictureInPictureActions)
 import _modDef4499 from "module_4499" /* 4499 */;
 import Sheet_showSimpleActionSheet from "Sheet/showSimpleActionSheet" /* 7875 */;
-import closeFrameDefault from "closeFrame" /* 12315 */;
-import conjureBackgroundFrames from "conjureBackgroundFrames" /* 12321 */;
-import getConjureAppSoundButtonDefault from "getConjureAppSoundButton" /* 12332 */;
-import EmbeddedAppShimExperiment from "EmbeddedAppShimExperiment" /* 14497 */;
+import closeFrameDefault from "closeFrame" /* 12326 */;
+import conjureBackgroundFrames from "conjureBackgroundFrames" /* 12332 */;
+import getConjureAppSoundButtonDefault from "getConjureAppSoundButton" /* 12337 */;
+import EmbeddedAppShimExperiment from "EmbeddedAppShimExperiment" /* 14501 */;
 import FramesStore from "FramesStore" /* 5579 */;
 
 require = fn;

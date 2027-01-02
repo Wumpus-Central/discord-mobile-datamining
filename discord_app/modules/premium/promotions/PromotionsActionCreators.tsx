@@ -1,14 +1,14 @@
-// === Module 9895: PromotionsActionCreators ===
+// === Module 9896: PromotionsActionCreators ===
 
-// Module 9895 (PromotionsActionCreators)
+// Module 9896 (PromotionsActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import wrappers from "wrappers" /* 1229 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;
-import MarketingComponentPlatform from "MarketingComponentPlatform" /* 9886 */;
+import MarketingComponentPlatform from "MarketingComponentPlatform" /* 9887 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import LocaleStore from "LocaleStore" /* 2199 */;
 import UserStore from "UserStore" /* 1392 */;
-import PromotionsStore from "PromotionsStore" /* 9831 */;
+import PromotionsStore from "PromotionsStore" /* 9832 */;
 
 require = fn;
 function fetchActivePromotions() {
@@ -110,7 +110,7 @@ let closure_11 = async function _fetchClaimedOutboundPromotionCodes() {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "Icon", done: null };
     }
   } else {
     try {

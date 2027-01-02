@@ -1,17 +1,17 @@
-// === Module 18231: SettingsNotificationScreen ===
+// === Module 18236: SettingsNotificationScreen ===
 
-// Module 18231 (SettingsNotificationScreen)
+// Module 18236 (SettingsNotificationScreen)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import Card from "Card" /* 7025 */;
 import CircleErrorIcon from "CircleErrorIcon" /* 7140 */;
-import SettingBuilders from "SettingBuilders" /* 12539 */;
-import NotificationPermissionUtil from "NotificationPermissionUtil" /* 14030 */;
-import SettingLayoutDefault from "SettingLayout" /* 17348 */;
-import ContextualOptInNudgeHoldoutExperimentDefault from "ContextualOptInNudgeHoldoutExperiment" /* 18233 */;
-import SettingsNotificationUtils from "SettingsNotificationUtils" /* 18234 */;
-import NotificationPermissionSettingsHeaderDefault from "NotificationPermissionSettingsHeader" /* 18235 */;
+import SettingBuilders from "SettingBuilders" /* 12550 */;
+import NotificationPermissionUtil from "NotificationPermissionUtil" /* 14037 */;
+import SettingLayoutDefault from "SettingLayout" /* 17353 */;
+import ContextualOptInNudgeHoldoutExperimentDefault from "ContextualOptInNudgeHoldoutExperiment" /* 18238 */;
+import SettingsNotificationUtils from "SettingsNotificationUtils" /* 18239 */;
+import NotificationPermissionSettingsHeaderDefault from "NotificationPermissionSettingsHeader" /* 18240 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -51,7 +51,7 @@ function SystemNotificationsSubLabel() {
   return React5(React6, { children });
 }
 const View = fn(17).View;
-let closure_5 = fn(18232).initializeAndroidNotificationSettingsStore;
+let closure_5 = fn(18237).initializeAndroidNotificationSettingsStore;
 const MobileUserSettings = fn(8659).MobileUserSettings;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8, Fragment: closure_9 } = jsxProd);

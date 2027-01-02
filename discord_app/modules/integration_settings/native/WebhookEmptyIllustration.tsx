@@ -1,13 +1,13 @@
-// === Module 20264: WebhookEmptyIllustration ===
+// === Module 20277: WebhookEmptyIllustration ===
 
-// Module 20264 (WebhookEmptyIllustration)
+// Module 20277 (WebhookEmptyIllustration)
 import noop from "module_19" /* 19 */;
-import "module_20265";
-import "module_20266";
-import "module_20267";
-import "module_20268";
-import "module_20269";
-import metadata from "module_20270" /* 20270 */;
+import "module_20278";
+import "module_20279";
+import "module_20280";
+import "module_20281";
+import "module_20282";
+import metadata from "module_20283" /* 20283 */;
 
 const jsx = fn(21).jsx;
 let obj = { dark: null, darker: null, light: null };
@@ -34,7 +34,7 @@ export function WebhookEmptyIllustration(arg0) {
   const obj2 = {};
   const merged = Object.assign(arg0);
   const tmp = metadata(6122);
-  obj2.source = metadata(9441).getIllustrationSource(obj.useThemeContext().theme, obj);
+  obj2.source = metadata(9442).getIllustrationSource(obj.useThemeContext().theme, obj);
   obj2.width = 292;
   obj2.height = 182;
   return <tmp />;

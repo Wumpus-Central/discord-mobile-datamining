@@ -1,8 +1,8 @@
-// === Module 20945: FavoriteManager ===
+// === Module 20958: FavoriteManager ===
 
-// Module 20945 (FavoriteManager)
+// Module 20958 (FavoriteManager)
 import FavoritesUtils from "FavoritesUtils" /* 5602 */;
-import FavoritesActionCreators from "FavoritesActionCreators" /* 11002 */;
+import FavoritesActionCreators from "FavoritesActionCreators" /* 11003 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import FavoriteStore from "FavoriteStore" /* 5597 */;
@@ -127,7 +127,7 @@ let closure_18 = async function _handleThreadUpdate(arg0) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -147,7 +147,7 @@ let closure_18 = async function _handleThreadUpdate(arg0) {
             channel2 = channel.channel;
             c4 = 1;
             c5 = 1;
-            return { value: "formatToPlainString", done: true };
+            return { value: "Set", done: true };
           }
         } else {
           if (1 === tmp7) {
@@ -197,7 +197,7 @@ let closure_18 = async function _handleThreadUpdate(arg0) {
   iter.next();
   return iter;
 };
-const FavoritesGuildSuggestionsStore = fn(19054);
+const FavoritesGuildSuggestionsStore = fn(19059);
 ({ NO_SUGGESTIONS: hasOwnProperty, setFavoritesGuildSuggestions: closure_6 } = FavoritesGuildSuggestionsStore);
 const NOOP = fn(1071).NOOP;
 const prototype = function FavoriteManager() {

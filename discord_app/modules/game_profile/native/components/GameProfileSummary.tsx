@@ -1,10 +1,10 @@
-// === Module 9672: GameProfileSummary ===
+// === Module 9673: GameProfileSummary ===
 
-// Module 9672 (GameProfileSummary)
+// Module 9673 (GameProfileSummary)
 import nativeDefault from "native" /* 575 */;
-import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9610 */;
-import findTextStart from "findTextStart" /* 9674 */;
-import GameProfileSummaryUtils from "GameProfileSummaryUtils" /* 9702 */;
+import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9611 */;
+import findTextStart from "findTextStart" /* 9675 */;
+import GameProfileSummaryUtils from "GameProfileSummaryUtils" /* 9703 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

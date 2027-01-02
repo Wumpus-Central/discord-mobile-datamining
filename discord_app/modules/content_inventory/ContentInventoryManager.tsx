@@ -1,16 +1,16 @@
-// === Module 21454: ContentInventoryManager ===
+// === Module 21467: ContentInventoryManager ===
 
-// Module 21454 (ContentInventoryManager)
+// Module 21467 (ContentInventoryManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import ContentInventoryExperiments from "ContentInventoryExperiments" /* 16277 */;
-import ContentInventoryFeature from "ContentInventoryFeature" /* 21455 */;
+import ContentInventoryExperiments from "ContentInventoryExperiments" /* 16281 */;
+import ContentInventoryFeature from "ContentInventoryFeature" /* 21468 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import GatewayConnectionStore from "GatewayConnectionStore" /* 5981 */;
 import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7642 */;
 import IdleStore from "IdleStore" /* 6239 */;
 import WindowStore from "WindowStore" /* 6846 */;
-import ContentInventoryPersistedStore from "ContentInventoryPersistedStore" /* 13314 */;
+import ContentInventoryPersistedStore from "ContentInventoryPersistedStore" /* 13325 */;
 import ContentInventoryStore from "ContentInventoryStore" /* 9177 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7786 */;
 
@@ -173,7 +173,7 @@ let closure_24 = async function _fetchInventory(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "Icon", done: null };
     }
   } else {
     try {
@@ -204,7 +204,7 @@ let closure_24 = async function _fetchInventory(arg0) {
           closure_130_7 = undefined;
           c6 = 1;
           c7 = 1;
-          return { value: "formatToPlainString", done: true };
+          return { value: "Set", done: true };
         }
       } else {
         if (1 === tmp7) {
@@ -373,7 +373,7 @@ const set = new Set();
 const map1 = new Map();
 let closure_17 = null;
 let apply = fn(12);
-let closure_18 = apply.debounce(fn(16546).postTrackToContentInventory, 3000, { trailing: true });
+let closure_18 = apply.debounce(fn(16551).postTrackToContentInventory, 3000, { trailing: true });
 const prototype = function ContentInventoryManager() {
   const applyArgumentsResult = HermesBuiltin.applyArguments(new.target, new.target);
   applyArgumentsResult.actions = { POST_CONNECTION_OPEN: handlePostConnectionOpen, CONNECTION_CLOSED: handleConnectionClosed, WINDOW_FOCUS: handleUpdatePollingState, IDLE: handleUpdatePollingState, CONTENT_INVENTORY_TOGGLE_FEED_HIDDEN: handleUpdatePollingState, CONTENT_INVENTORY_MANUAL_REFRESH: handleManualRefresh, CONTENT_INVENTORY_INBOX_STALE: handleInboxStale, SPOTIFY_NEW_TRACK: handleSpotifyNewTrack, GAME_PROFILE_OPEN: handleFetchGameProfileFeed };

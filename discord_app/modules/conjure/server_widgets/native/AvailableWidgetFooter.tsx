@@ -1,6 +1,6 @@
-// === Module 16524: AvailableWidgetFooter ===
+// === Module 16528: AvailableWidgetFooter ===
 
-// Module 16524 (AvailableWidgetFooter)
+// Module 16528 (AvailableWidgetFooter)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
@@ -10,7 +10,7 @@ import Text_Text from "Text/Text" /* 5926 */;
 import components_Button_Button from "components/Button/Button" /* 5940 */;
 import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5978 */;
 import transitionToGuild from "transitionToGuild" /* 9205 */;
-import PlusSmallIcon from "PlusSmallIcon" /* 9768 */;
+import PlusSmallIcon from "PlusSmallIcon" /* 9769 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
@@ -35,7 +35,7 @@ function CreatorLine(creator) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -64,7 +64,7 @@ function CreatorLine(creator) {
           } else {
             value.default({ surface: "profile_widget", guildId: null });
             v3 = 3;
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         } catch (tmp8) {
           v3 = tmp;
@@ -97,7 +97,7 @@ function CreatorLine(creator) {
   const isRoleStyleAndRoleColorsEligibleForERC = creator(8646).useIsRoleStyleAndRoleColorsEligibleForERC(guildId, creator.id, stateFromStores, processColorStringsArray);
   const tmpResult4 = creator(8646);
   const tmp11 = guildId(11360)(null, "AvailableWidgetFooter");
-  dependencyMap = creator(9927).useIsConjureMobileEnabled(tmp11, "AvailableWidgetFooter");
+  dependencyMap = creator(9928).useIsConjureMobileEnabled(tmp11, "AvailableWidgetFooter");
   const intl = tmp(1114).intl;
   let obj2 = {
     conjureHook(children, arg1) {

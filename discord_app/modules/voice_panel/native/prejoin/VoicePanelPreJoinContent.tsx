@@ -1,6 +1,6 @@
-// === Module 20611: VoicePanelPreJoinContent ===
+// === Module 20624: VoicePanelPreJoinContent ===
 
-// Module 20611 (VoicePanelPreJoinContent)
+// Module 20624 (VoicePanelPreJoinContent)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
@@ -15,19 +15,19 @@ import NativeViewDefault from "NativeView" /* 6877 */;
 import CircleErrorIcon from "CircleErrorIcon" /* 7140 */;
 import useGetOrFetchApplicationsDefault from "useGetOrFetchApplications" /* 7841 */;
 import StageChannelModalActionCreators from "StageChannelModalActionCreators" /* 8178 */;
-import FormComponents from "FormComponents" /* 9513 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 12261 */;
-import CallTransferDockedCall from "CallTransferDockedCall" /* 12287 */;
-import StreamActionCreators from "StreamActionCreators" /* 12740 */;
-import roundToNearestPixelDefault from "roundToNearestPixel" /* 13742 */;
-import useControlsLockDefault from "useControlsLock" /* 20550 */;
-import useActivityUsersDefault from "useActivityUsers" /* 20601 */;
+import FormComponents from "FormComponents" /* 9514 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 12272 */;
+import CallTransferDockedCall from "CallTransferDockedCall" /* 12298 */;
+import StreamActionCreators from "StreamActionCreators" /* 12751 */;
+import roundToNearestPixelDefault from "roundToNearestPixel" /* 13749 */;
+import useControlsLockDefault from "useControlsLock" /* 20563 */;
+import useActivityUsersDefault from "useActivityUsers" /* 20614 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5249 */;
 import GameConsoleStore from "GameConsoleStore" /* 5589 */;
-import VoiceChannelBlockedUserStore from "VoiceChannelBlockedUserStore" /* 16332 */;
+import VoiceChannelBlockedUserStore from "VoiceChannelBlockedUserStore" /* 16336 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5987 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
@@ -168,7 +168,7 @@ function ActivityInfo(activity) {
           const obj4 = { value, done: true };
           return obj4;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -186,7 +186,7 @@ function ActivityInfo(activity) {
               if (null != inputApplication) {
                 const obj6 = { channelId, applicationId: inputApplication.id, launchId: v3.launchId, inputApplication, analyticsLocations: num3 };
                 v3 = num3;
-                const obj7 = { value: v3(14915).maybeJoinEmbeddedActivity(obj6), done: false };
+                const obj7 = { value: v3(14919).maybeJoinEmbeddedActivity(obj6), done: false };
                 return obj7;
               }
             } else {
@@ -235,7 +235,7 @@ function ActivityInfo(activity) {
     const obj9 = { style: tmp.previewImage, children: null };
     const tmp2Result = tmp2(6877);
     const obj10 = { imageBackground: tmp19, aspectRatio: 1.7777777777777777 };
-    obj9.children = closure_25(tmp2(20599), obj10);
+    obj9.children = closure_25(tmp2(20612), obj10);
     const items7 = [closure_25(tmp2(6877), obj9), ];
     const obj11 = { style: tmp.joinButtonWrapper, children: null };
     const tmp2Result3 = tmp2(6877);
@@ -494,7 +494,7 @@ function PreJoinTransitioner(arg0) {
   VoicePanelPreJoinContentTsx4.__initData = tmp6;
   preJoinContentSize = undefined;
   const animatedStyle = preJoinContentSize(1662).useAnimatedStyle(VoicePanelPreJoinContentTsx4);
-  preJoinContentSize = obj.useContext(tmp3(12261)).preJoinContentSize;
+  preJoinContentSize = obj.useContext(tmp3(12272)).preJoinContentSize;
   let items2 = [preJoinContentSize];
   const callback = obj.useCallback((nativeEvent) => {
     const result = closure_0.set(roundToNearestPixelDefault(nativeEvent.nativeEvent.layout.height));
@@ -542,10 +542,10 @@ function RemoteControlsDrawerHost(channelId) {
   return tmp8;
 }
 function VoicePanelPreJoinTransitions() {
-  const context = noop.useContext(guildId(12261));
+  const context = noop.useContext(guildId(12272));
   const channelId = context.channelId;
   guildId = context.guildId;
-  const tmp2 = guildId(19424)(channelId);
+  const tmp2 = guildId(19449)(channelId);
   dependencyMap = tmp2;
   items = [SortedVoiceStateStore, VoiceChannelBlockedUserStore, EmbeddedActivitiesStore, MediaEngineStore, ApplicationStreamingStore];
   let items1 = [tmp2, channelId, guildId];
@@ -585,21 +585,21 @@ function VoicePanelPreJoinTransitions() {
       };
       return obj;
     }
-  }, items1, channelId(20615).areVoicePanelPreJoinContentPropsEqual);
+  }, items1, channelId(20628).areVoicePanelPreJoinContentPropsEqual);
   return closure_25(channelId(5431).TransitionItem, { item: stateFromStores, renderItem });
 }
 const StyleSheet = fn(17).StyleSheet;
-const MODE_CHANGE_PHYSICS = fn(12262).MODE_CHANGE_PHYSICS;
-const EDGE_GUTTER = fn(12265).EDGE_GUTTER;
+const MODE_CHANGE_PHYSICS = fn(12273).MODE_CHANGE_PHYSICS;
+const EDGE_GUTTER = fn(12276).EDGE_GUTTER;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_20, AnalyticsSections: closure_21, Permissions: closure_22 } = Constants);
-const constants4 = fn(16336).VoiceChannelWarningSurfaces;
+const constants4 = fn(16340).VoiceChannelWarningSurfaces;
 const Features = fn(5603).Features;
 const jsxProd = fn(21);
 ({ jsx: closure_25, jsxs: closure_26, Fragment: closure_27 } = jsxProd);
 const createStyles = fn(5398);
-let obj = { contentWrapper: { paddingTop: EDGE_GUTTER + fn(12267).BASE_VOICE_PANEL_HEADER_HEIGHT + EDGE_GUTTER, gap: 24, paddingBottom: 16 }, channelInfoWrapper: { paddingHorizontal: 16 }, subheading: { textAlign: "center", paddingTop: 16, paddingBottom: 16 }, previewImageWrapper: null, previewImage: null, activityInfoWrapper: null, activityInfoHeader: null, joinButtonWrapper: null, optInChannelsContainer: null, blockedMemberWarning: null, consolePreJoinPadding: null };
-let obj3 = { paddingTop: EDGE_GUTTER + fn(12267).BASE_VOICE_PANEL_HEADER_HEIGHT + EDGE_GUTTER, gap: 24, paddingBottom: 16 };
+let obj = { contentWrapper: { paddingTop: EDGE_GUTTER + fn(12278).BASE_VOICE_PANEL_HEADER_HEIGHT + EDGE_GUTTER, gap: 24, paddingBottom: 16 }, channelInfoWrapper: { paddingHorizontal: 16 }, subheading: { textAlign: "center", paddingTop: 16, paddingBottom: 16 }, previewImageWrapper: null, previewImage: null, activityInfoWrapper: null, activityInfoHeader: null, joinButtonWrapper: null, optInChannelsContainer: null, blockedMemberWarning: null, consolePreJoinPadding: null };
+let obj3 = { paddingTop: EDGE_GUTTER + fn(12278).BASE_VOICE_PANEL_HEADER_HEIGHT + EDGE_GUTTER, gap: 24, paddingBottom: 16 };
 obj.previewImageWrapper = { position: "relative", width: "100%", aspectRatio: 1.7777777777777777, borderRadius: nativeDefault.radii.lg, overflow: "hidden", justifyContent: "center", backgroundColor: nativeDefault.colors.BLACK };
 let obj5 = {};
 let merged = Object.assign(StyleSheet.absoluteFillObject);

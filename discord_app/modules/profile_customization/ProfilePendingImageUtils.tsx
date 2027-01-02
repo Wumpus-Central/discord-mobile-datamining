@@ -1,6 +1,6 @@
-// === Module 15914: ProfilePendingImageUtils ===
+// === Module 15918: ProfilePendingImageUtils ===
 
-// Module 15914 (ProfilePendingImageUtils)
+// Module 15918 (ProfilePendingImageUtils)
 import GlobalUtils from "GlobalUtils" /* 1258 */;
 import ProfilePendingImageTypes from "ProfilePendingImageTypes" /* 7526 */;
 import size from "module_2" /* 2 */;

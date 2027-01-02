@@ -1,17 +1,17 @@
-// === Module 13998: GamePlatformBadgeRow ===
+// === Module 14005: GamePlatformBadgeRow ===
 
-// Module 13998 (GamePlatformBadgeRow)
+// Module 14005 (GamePlatformBadgeRow)
 import nativeDefault from "native" /* 575 */;
-import GamePlatformBadges from "GamePlatformBadges" /* 14000 */;
+import GamePlatformBadges from "GamePlatformBadges" /* 14007 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
 let obj = {};
-obj[fn(13999).GamePlatformAvailability.DESKTOP] = fn(9787).ScreenIcon;
-obj[fn(13999).GamePlatformAvailability.MOBILE] = fn(7507).MobilePhoneIcon;
-obj[fn(13999).GamePlatformAvailability.CONSOLE] = fn(8099).GameControllerIcon;
-obj[fn(13999).GamePlatformAvailability.ROBLOX] = fn(9622).RobloxNeutralIcon;
+obj[fn(14006).GamePlatformAvailability.DESKTOP] = fn(9788).ScreenIcon;
+obj[fn(14006).GamePlatformAvailability.MOBILE] = fn(7507).MobilePhoneIcon;
+obj[fn(14006).GamePlatformAvailability.CONSOLE] = fn(8099).GameControllerIcon;
+obj[fn(14006).GamePlatformAvailability.ROBLOX] = fn(9623).RobloxNeutralIcon;
 const createStyles = fn(5398);
 let closure_6 = createStyles.createStyles({ row: { width: "auto" } });
 const size = fn(2);

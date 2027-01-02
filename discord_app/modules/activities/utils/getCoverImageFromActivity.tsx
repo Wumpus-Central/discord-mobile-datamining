@@ -1,6 +1,6 @@
-// === Module 15552: getCoverImageFromActivity ===
+// === Module 15556: getCoverImageFromActivity ===
 
-// Module 15552 (getCoverImageFromActivity)
+// Module 15556 (getCoverImageFromActivity)
 import Constants from "Constants" /* 2153 */;
 import ApplicationAssetUtils from "ApplicationAssetUtils" /* 7973 */;
 import size from "module_2" /* 2 */;

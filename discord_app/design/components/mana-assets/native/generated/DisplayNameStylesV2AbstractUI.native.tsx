@@ -1,10 +1,10 @@
-// === Module 20377: DisplayNameStylesV2AbstractUI ===
+// === Module 20390: DisplayNameStylesV2AbstractUI ===
 
-// Module 20377 (DisplayNameStylesV2AbstractUI)
+// Module 20390 (DisplayNameStylesV2AbstractUI)
 import assetHelpers from "assetHelpers" /* 7123 */;
-import _modDef20378 from "module_20378" /* 20378 */;
-import _modDef20379 from "module_20379" /* 20379 */;
-import _modDef20380 from "module_20380" /* 20380 */;
+import _modDef20391 from "module_20391" /* 20391 */;
+import _modDef20392 from "module_20392" /* 20392 */;
+import _modDef20393 from "module_20393" /* 20393 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -39,11 +39,11 @@ class DisplayNameStylesV2AbstractUI {
   }
 }
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef20378 }, 3: null };
-let obj2 = { uri: _modDef20378 };
-obj[2] = { uri: _modDef20379 };
-const obj3 = { uri: _modDef20379 };
-obj[3] = { uri: _modDef20380 };
+let obj = { 1: null, 2: { uri: _modDef20391 }, 3: null };
+let obj2 = { uri: _modDef20391 };
+obj[2] = { uri: _modDef20392 };
+const obj3 = { uri: _modDef20392 };
+obj[3] = { uri: _modDef20393 };
 DisplayNameStylesV2AbstractUI.asset = { kind: "illustration", width: 288, height: 162 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/DisplayNameStylesV2AbstractUI.native.tsx");

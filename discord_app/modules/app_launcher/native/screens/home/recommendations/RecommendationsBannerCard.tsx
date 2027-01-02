@@ -1,12 +1,12 @@
-// === Module 13750: RecommendationsBannerCard ===
+// === Module 13757: RecommendationsBannerCard ===
 
-// Module 13750 (RecommendationsBannerCard)
+// Module 13757 (RecommendationsBannerCard)
 import nativeDefault from "native" /* 575 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;
 import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8996 */;
-import EntityBorderAppIconDefault from "EntityBorderAppIcon" /* 13712 */;
-import ActivityShelfBadgeDefault from "ActivityShelfBadge" /* 13745 */;
-import RecommendationsBannerDefault from "RecommendationsBanner" /* 13751 */;
+import EntityBorderAppIconDefault from "EntityBorderAppIcon" /* 13719 */;
+import ActivityShelfBadgeDefault from "ActivityShelfBadge" /* 13752 */;
+import RecommendationsBannerDefault from "RecommendationsBanner" /* 13758 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;
@@ -64,7 +64,7 @@ export default function RecommendationsBannerCard(application) {
   const applicationIconSource = AvatarUtilsDefault.getApplicationIconSource({ id: application.id, icon: application.icon, bot: application.bot, botIconFirst: true });
   if (isLandscape) {
     const obj5 = { application, iconSource: applicationIconSource, onPress, isFirstRow: isFirst, isLastRow: isLast };
-    let tmp12Result2 = closure_6(tmp4(13741).BaseAppRow, obj5);
+    let tmp12Result2 = closure_6(tmp4(13748).BaseAppRow, obj5);
   } else {
     const items1 = [tmp.container, , ];
     let num = 8;

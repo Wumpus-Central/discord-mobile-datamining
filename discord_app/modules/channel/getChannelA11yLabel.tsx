@@ -1,6 +1,6 @@
-// === Module 9459: getChannelA11yLabel ===
+// === Module 9460: getChannelA11yLabel ===
 
-// Module 9459 (getChannelA11yLabel)
+// Module 9460 (getChannelA11yLabel)
 import util from "util" /* 1114 */;
 import UserUtils from "UserUtils" /* 5599 */;
 import useChannelName from "useChannelName" /* 6023 */;

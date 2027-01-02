@@ -1,6 +1,6 @@
-// === Module 20144: ChannelDetailsTopic ===
+// === Module 20157: ChannelDetailsTopic ===
 
-// Module 20144 (ChannelDetailsTopic)
+// Module 20157 (ChannelDetailsTopic)
 import _modDef1662 from "module_1662" /* 1662 */;
 import UserUtilsDefault from "UserUtils" /* 5599 */;
 import ChannelUtils from "ChannelUtils" /* 6014 */;
@@ -274,7 +274,7 @@ function GroupDMChannelDetailsTopic(channel) {
 }
 get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, StyleSheet: closure_6 } = get_ActivityIndicator);
-const ChannelDetailsConstants = fn(10884);
+const ChannelDetailsConstants = fn(10885);
 ({ CHANNEL_TOPIC_LINE_CLAMP: closure_8, SPRING_CHANNEL_DETAILS: closure_9 } = ChannelDetailsConstants);
 const VerticalGradient = fn(1071).VerticalGradient;
 const jsxProd = fn(21);
@@ -284,7 +284,7 @@ let obj = { hidden: { flex: 1, flexGrow: 1, position: "absolute", opacity: 0 }, 
 const PlatformUtils = fn(1383);
 let obj3 = null;
 if (!PlatformUtils.isAndroid()) {
-  obj3 = { lineHeight: "diversity" };
+  obj3 = { lineHeight: "DARK" };
 }
 let merged = Object.assign(obj3);
 obj.topicText = { paddingVertical: 5 };

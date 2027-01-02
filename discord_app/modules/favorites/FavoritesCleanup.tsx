@@ -1,10 +1,10 @@
-// === Module 11016: FavoritesCleanup ===
+// === Module 11017: FavoritesCleanup ===
 
-// Module 11016 (FavoritesCleanup)
+// Module 11017 (FavoritesCleanup)
 import DurationsDefault from "Durations" /* 1088 */;
 import preloaded_user_settings from "preloaded_user_settings" /* 1198 */;
 import getThreadAutoArchiveTimeOnce from "getThreadAutoArchiveTimeOnce" /* 6332 */;
-import LazyLoadedThreadManagerDefault from "LazyLoadedThreadManager" /* 11017 */;
+import LazyLoadedThreadManagerDefault from "LazyLoadedThreadManager" /* 11018 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildStore from "GuildStore" /* 5262 */;
@@ -48,7 +48,7 @@ let closure_15 = async function _loadFavoriteThreadsForCleanup(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "Icon", done: null };
     }
   } else {
     try {
@@ -76,7 +76,7 @@ let closure_15 = async function _loadFavoriteThreadsForCleanup(arg0) {
         return obj;
       } else {
         c1 = 3;
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } catch (tmp9) {
       c1 = tmp;

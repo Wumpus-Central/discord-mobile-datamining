@@ -1,10 +1,10 @@
-// === Module 16313: MentionBadgeColorStore ===
+// === Module 16317: MentionBadgeColorStore ===
 
-// Module 16313 (MentionBadgeColorStore)
+// Module 16317 (MentionBadgeColorStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import UserSettings from "UserSettings" /* 5226 */;
-import MentionBadgeColorsExperiment from "MentionBadgeColorsExperiment" /* 16317 */;
+import MentionBadgeColorsExperiment from "MentionBadgeColorsExperiment" /* 16321 */;
 import RecentMentionsStore from "RecentMentionsStore" /* 9289 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
@@ -193,8 +193,8 @@ function rebuild() {
   return tmp;
 }
 const shouldBadgeMessage = fn(5577).shouldBadgeMessage;
-const mentionBadgeIndex = new fn(16314).MentionBadgeIndex();
-const mentionBadgeCache = new fn(16316).MentionBadgeCache();
+const mentionBadgeIndex = new fn(16318).MentionBadgeIndex();
+const mentionBadgeCache = new fn(16320).MentionBadgeCache();
 let c15 = false;
 let c16 = null;
 let c17 = null;

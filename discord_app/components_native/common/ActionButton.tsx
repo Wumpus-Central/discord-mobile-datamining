@@ -1,6 +1,6 @@
-// === Module 10851: ActionButton ===
+// === Module 10852: ActionButton ===
 
-// Module 10851 (ActionButton)
+// Module 10852 (ActionButton)
 import ButtonHooks from "ButtonHooks" /* 5946 */;
 import IconButton from "IconButton" /* 8274 */;
 import noop from "module_19" /* 19 */;

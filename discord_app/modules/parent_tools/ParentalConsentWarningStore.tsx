@@ -1,6 +1,6 @@
-// === Module 17537: ParentalConsentWarningStore ===
+// === Module 17542: ParentalConsentWarningStore ===
 
-// Module 17537 (ParentalConsentWarningStore)
+// Module 17542 (ParentalConsentWarningStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 

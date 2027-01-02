@@ -1,7 +1,7 @@
-// === Module 17181: useUploadAvatar ===
+// === Module 17186: useUploadAvatar ===
 
-// Module 17181 (useUploadAvatar)
-import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 10194 */;
+// Module 17186 (useUploadAvatar)
+import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 10195 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import UserStore from "UserStore" /* 1392 */;
 
@@ -41,7 +41,7 @@ export default function useUploadAvatar(guildId) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -100,13 +100,13 @@ export default function useUploadAvatar(guildId) {
           }
           const obj10 = { imageUri: base64, description: null, originalMd5: null };
           tmp22 = tmp2;
-          const obj2 = tmp2(15914);
+          const obj2 = tmp2(15918);
           obj10.description = tmp2(9080).generateAvatarDescription();
           obj10.originalMd5 = originalMd5;
           closure_128_4 = obj2.createPendingImage(obj10);
           if (closure_129_1) {
-            tmp2(10641).setTryItOutAvatar(closure_128_4);
-            const tmp28Result = tmp2(10641);
+            tmp2(10642).setTryItOutAvatar(closure_128_4);
+            const tmp28Result = tmp2(10642);
           } else {
             const obj11 = { guildId: closure_129_0, avatar: closure_128_4 };
             tmp2(8903).setPendingChanges(obj11);

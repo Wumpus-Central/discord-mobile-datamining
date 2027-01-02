@@ -1,14 +1,14 @@
-// === Module 20950: DeprecatedModalManager ===
+// === Module 20963: DeprecatedModalManager ===
 
-// Module 20950 (DeprecatedModalManager)
+// Module 20963 (DeprecatedModalManager)
 import NavigationRouteUtils from "NavigationRouteUtils" /* 5543 */;
 import RootNavigationRef from "RootNavigationRef" /* 5544 */;
 import getDeprecatedModalDataDefault from "getDeprecatedModalData" /* 5975 */;
-import isFullScreenVerificationModalRequiredDefault from "isFullScreenVerificationModalRequired" /* 15883 */;
-import constants from "constants" /* 20952 */;
-import GuildSettingsStore from "GuildSettingsStore" /* 9449 */;
-import CreateInviteModalStore from "CreateInviteModalStore" /* 10928 */;
-import NotificationSettingsModalStore from "NotificationSettingsModalStore" /* 20951 */;
+import isFullScreenVerificationModalRequiredDefault from "isFullScreenVerificationModalRequired" /* 15887 */;
+import constants from "constants" /* 20965 */;
+import GuildSettingsStore from "GuildSettingsStore" /* 9450 */;
+import CreateInviteModalStore from "CreateInviteModalStore" /* 10929 */;
+import NotificationSettingsModalStore from "NotificationSettingsModalStore" /* 20964 */;
 import UserRequiredActionStore from "UserRequiredActionStore" /* 5244 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7786 */;
 

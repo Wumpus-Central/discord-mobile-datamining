@@ -1,11 +1,11 @@
-// === Module 12638: AbstractSearchSessionAnalyticsManager ===
+// === Module 12649: AbstractSearchSessionAnalyticsManager ===
 
-// Module 12638 (AbstractSearchSessionAnalyticsManager)
+// Module 12649 (AbstractSearchSessionAnalyticsManager)
 import v1 from "v1" /* 1273 */;
-import isSupportedSearchContext from "isSupportedSearchContext" /* 12621 */;
-import SearchUtils from "SearchUtils" /* 12622 */;
-import SearchMessageResultsAnalyticsManagerDefault from "SearchMessageResultsAnalyticsManager" /* 12639 */;
-import SmartSearchExperiments from "SmartSearchExperiments" /* 12640 */;
+import isSupportedSearchContext from "isSupportedSearchContext" /* 12632 */;
+import SearchUtils from "SearchUtils" /* 12633 */;
+import SearchMessageResultsAnalyticsManagerDefault from "SearchMessageResultsAnalyticsManager" /* 12650 */;
+import SmartSearchExperiments from "SmartSearchExperiments" /* 12651 */;
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("modules/search/managers/AbstractSearchSessionAnalyticsManager.tsx");

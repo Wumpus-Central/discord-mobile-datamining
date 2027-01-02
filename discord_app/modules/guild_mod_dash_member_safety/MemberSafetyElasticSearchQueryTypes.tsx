@@ -1,6 +1,6 @@
-// === Module 9979: MemberSafetyElasticSearchQueryTypes ===
+// === Module 9980: MemberSafetyElasticSearchQueryTypes ===
 
-// Module 9979 (MemberSafetyElasticSearchQueryTypes)
+// Module 9980 (MemberSafetyElasticSearchQueryTypes)
 import DurationsDefault from "Durations" /* 1088 */;
 
 const result = 2 * DurationsDefault.Millis.DAY;

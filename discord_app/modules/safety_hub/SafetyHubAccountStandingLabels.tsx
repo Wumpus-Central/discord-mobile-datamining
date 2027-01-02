@@ -1,6 +1,6 @@
-// === Module 17400: SafetyHubAccountStandingLabels ===
+// === Module 17405: SafetyHubAccountStandingLabels ===
 
-// Module 17400 (SafetyHubAccountStandingLabels)
+// Module 17405 (SafetyHubAccountStandingLabels)
 import util from "util" /* 1114 */;
 import SafetyHubModels from "SafetyHubModels" /* 8215 */;
 import size from "module_2" /* 2 */;

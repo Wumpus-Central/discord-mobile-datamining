@@ -1,6 +1,6 @@
-// === Module 10633: createUseCollectiblesShopStyles ===
+// === Module 10634: createUseCollectiblesShopStyles ===
 
-// Module 10633 (createUseCollectiblesShopStyles)
+// Module 10634 (createUseCollectiblesShopStyles)
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import tinycolorDefault from "tinycolor" /* 8533 */;
 import UserProfileGradientUtils from "UserProfileGradientUtils" /* 8985 */;

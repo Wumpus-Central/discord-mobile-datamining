@@ -1,11 +1,11 @@
-// === Module 12645: SearchPlatformActionCreators ===
+// === Module 12656: SearchPlatformActionCreators ===
 
-// Module 12645 (SearchPlatformActionCreators)
+// Module 12656 (SearchPlatformActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import SearchUtils from "SearchUtils" /* 12622 */;
-import SearchTabsLayoutStore from "SearchTabsLayoutStore" /* 12646 */;
-import SearchQueryStore from "SearchQueryStore" /* 12629 */;
+import SearchUtils from "SearchUtils" /* 12633 */;
+import SearchTabsLayoutStore from "SearchTabsLayoutStore" /* 12657 */;
+import SearchQueryStore from "SearchQueryStore" /* 12640 */;
 import size from "module_2" /* 2 */;
 
 const SearchTypes = Constants.SearchTypes;

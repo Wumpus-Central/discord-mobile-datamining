@@ -1,8 +1,8 @@
-// === Module 19207: getGuildsBarGuildMenuItems ===
+// === Module 19232: getGuildsBarGuildMenuItems ===
 
-// Module 19207 (getGuildsBarGuildMenuItems)
+// Module 19232 (getGuildsBarGuildMenuItems)
 import NotificationSettingsModalActionCreatorsDefault from "NotificationSettingsModalActionCreators" /* 7787 */;
-import openGuildActionSheetDefault from "openGuildActionSheet" /* 16010 */;
+import openGuildActionSheetDefault from "openGuildActionSheet" /* 16014 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import GuildStore from "GuildStore" /* 5262 */;
 
@@ -30,7 +30,7 @@ export default function getGuildsBarGuildMenuItems(arg0) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -60,7 +60,7 @@ export default function getGuildsBarGuildMenuItems(arg0) {
             items = [closure_128_0];
             value.default(items, constants.GUILD_LIST);
             paths = 3;
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         } catch (tmp11) {
           paths = tmp;

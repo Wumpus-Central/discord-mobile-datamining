@@ -1,9 +1,9 @@
-// === Module 13273: AppealIngestionRequestSent ===
+// === Module 13284: AppealIngestionRequestSent ===
 
-// Module 13273 (AppealIngestionRequestSent)
+// Module 13284 (AppealIngestionRequestSent)
 import FastImageDefault from "FastImage" /* 6122 */;
-import AppealIngestionExternalLinkDefault from "AppealIngestionExternalLink" /* 13268 */;
-import _modDef13274 from "module_13274" /* 13274 */;
+import AppealIngestionExternalLinkDefault from "AppealIngestionExternalLink" /* 13279 */;
+import _modDef13285 from "module_13285" /* 13285 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -30,7 +30,7 @@ export default function AppealIngestionRequestSent() {
   const obj3 = { style: tmp.container, children: null };
   const obj4 = { source: null, style: null };
   const stringResult1 = intl2.string(require("util").t.Qdx8AP);
-  obj4.source = _modDef13274;
+  obj4.source = _modDef13285;
   obj4.style = tmp.checkboxPng;
   items = [closure_6(FastImageDefault, obj4), closure_6(require("AppealIngestionModal").AppealIngestionModalHeader, { headerText: stringResult, subHeaderText: stringResult1 }), , , ];
   const obj5 = { variant: "heading-sm/semibold", color: "mobile-text-heading-primary", style: tmp.actionsHeader, children: null };

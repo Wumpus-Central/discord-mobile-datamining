@@ -1,6 +1,6 @@
-// === Module 16334: SharedSpacesWarningStore ===
+// === Module 16338: SharedSpacesWarningStore ===
 
-// Module 16334 (SharedSpacesWarningStore)
+// Module 16338 (SharedSpacesWarningStore)
 import DurationsDefault from "Durations" /* 1088 */;
 
 const require = globalThis.__r;

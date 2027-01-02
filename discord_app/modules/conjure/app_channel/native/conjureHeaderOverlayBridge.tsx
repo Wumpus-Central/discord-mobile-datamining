@@ -1,10 +1,10 @@
-// === Module 14940: conjureHeaderOverlayBridge ===
+// === Module 14944: conjureHeaderOverlayBridge ===
 
-// Module 14940 (conjureHeaderOverlayBridge)
+// Module 14944 (conjureHeaderOverlayBridge)
 import URLUtilsDefault from "URLUtils" /* 1384 */;
 import EmbeddedAppTypes from "EmbeddedAppTypes" /* 5587 */;
 import WebView from "WebView" /* 8224 */;
-import getPostMessageJavaScriptDefault from "getPostMessageJavaScript" /* 14924 */;
+import getPostMessageJavaScriptDefault from "getPostMessageJavaScript" /* 14928 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import FramesStore from "FramesStore" /* 5579 */;
 
@@ -30,7 +30,7 @@ let closure_16 = async function _injectToFrame(arg0) {
       const obj4 = { value, done: true };
       return obj4;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "Icon", done: null };
     }
   } else {
     try {
@@ -90,7 +90,7 @@ let closure_16 = async function _injectToFrame(arg0) {
     }
   }
 };
-const ConjureAppChannelHeaderOverlayStore = fn(14941);
+const ConjureAppChannelHeaderOverlayStore = fn(14945);
 ({ getConjureHeaderInsets: hasOwnProperty, parseHeaderOverlayMode: closure_6, parseHeaderOverlayTone: metroImportDefault, sanitizeHeaderBackgroundColor: closure_8, setConjureHeaderInsets: closure_9, setConjureHeaderOverlay: closure_10 } = ConjureAppChannelHeaderOverlayStore);
 const isLaunched = fn(5580).isLaunched;
 let c12 = "conjure-header-overlay";

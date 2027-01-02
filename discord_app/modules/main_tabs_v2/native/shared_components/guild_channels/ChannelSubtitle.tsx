@@ -1,9 +1,9 @@
-// === Module 20042: guild_channels/ChannelSubtitle ===
+// === Module 20055: guild_channels/ChannelSubtitle ===
 
-// Module 20042 (guild_channels/ChannelSubtitle)
+// Module 20055 (guild_channels/ChannelSubtitle)
 import Text_Text from "Text/Text" /* 5926 */;
-import ChannelListLayout from "ChannelListLayout" /* 11630 */;
-import MessagePreviewMarkup from "MessagePreviewMarkup" /* 11635 */;
+import ChannelListLayout from "ChannelListLayout" /* 11641 */;
+import MessagePreviewMarkup from "MessagePreviewMarkup" /* 11646 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

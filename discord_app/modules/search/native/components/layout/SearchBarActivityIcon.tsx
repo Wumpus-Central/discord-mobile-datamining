@@ -1,13 +1,13 @@
-// === Module 20011: SearchBarActivityIcon ===
+// === Module 20024: SearchBarActivityIcon ===
 
-// Module 20011 (SearchBarActivityIcon)
+// Module 20024 (SearchBarActivityIcon)
 import nativeDefault from "native" /* 575 */;
 import _modDef1662 from "module_1662" /* 1662 */;
 import timing_timing from "timing/timing" /* 5952 */;
-import SearchUtils from "SearchUtils" /* 12622 */;
+import SearchUtils from "SearchUtils" /* 12633 */;
 import noop from "module_19" /* 19 */;
 import SearchMessageStore from "SearchMessageStore" /* 8480 */;
-import SearchQueryStore from "SearchQueryStore" /* 12629 */;
+import SearchQueryStore from "SearchQueryStore" /* 12640 */;
 
 const require = globalThis.__r;
 

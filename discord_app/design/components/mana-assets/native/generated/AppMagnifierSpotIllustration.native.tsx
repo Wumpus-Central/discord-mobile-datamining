@@ -1,10 +1,10 @@
-// === Module 21047: AppMagnifierSpotIllustration ===
+// === Module 21060: AppMagnifierSpotIllustration ===
 
-// Module 21047 (AppMagnifierSpotIllustration)
+// Module 21060 (AppMagnifierSpotIllustration)
 import assetHelpers from "assetHelpers" /* 7123 */;
-import _modDef21048 from "module_21048" /* 21048 */;
-import _modDef21049 from "module_21049" /* 21049 */;
-import _modDef21050 from "module_21050" /* 21050 */;
+import _modDef21061 from "module_21061" /* 21061 */;
+import _modDef21062 from "module_21062" /* 21062 */;
+import _modDef21063 from "module_21063" /* 21063 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -39,11 +39,11 @@ class AppMagnifierSpotIllustration {
   }
 }
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef21048 }, 3: null };
-let obj2 = { uri: _modDef21048 };
-obj[2] = { uri: _modDef21049 };
-const obj3 = { uri: _modDef21049 };
-obj[3] = { uri: _modDef21050 };
+let obj = { 1: null, 2: { uri: _modDef21061 }, 3: null };
+let obj2 = { uri: _modDef21061 };
+obj[2] = { uri: _modDef21062 };
+const obj3 = { uri: _modDef21062 };
+obj[3] = { uri: _modDef21063 };
 AppMagnifierSpotIllustration.asset = { kind: "illustration", width: 288, height: 162 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/AppMagnifierSpotIllustration.native.tsx");

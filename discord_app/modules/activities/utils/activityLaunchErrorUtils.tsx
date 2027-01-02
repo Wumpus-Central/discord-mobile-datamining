@@ -1,6 +1,6 @@
-// === Module 10115: activityLaunchErrorUtils ===
+// === Module 10116: activityLaunchErrorUtils ===
 
-// Module 10115 (activityLaunchErrorUtils)
+// Module 10116 (activityLaunchErrorUtils)
 import util from "util" /* 1114 */;
 import _modDef5107 from "module_5107" /* 5107 */;
 import UserSettings from "UserSettings" /* 5226 */;
@@ -8,10 +8,10 @@ import InteractionCallbackErrorDefault from "InteractionCallbackError" /* 6342 *
 import CopyRefreshV3Split from "CopyRefreshV3Split" /* 6849 */;
 import EmbeddedActivityClientErrorDefault from "EmbeddedActivityClientError" /* 8027 */;
 import InteractionUtils from "InteractionUtils" /* 8866 */;
-import fetchDeveloperApplications from "fetchDeveloperApplications" /* 10117 */;
+import fetchDeveloperApplications from "fetchDeveloperApplications" /* 10118 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import LocationMetadataStore from "LocationMetadataStore" /* 10116 */;
+import LocationMetadataStore from "LocationMetadataStore" /* 10117 */;
 import DeveloperActivityShelfStore from "DeveloperActivityShelfStore" /* 5586 */;
 
 require = fn;
@@ -26,7 +26,7 @@ let closure_10 = async function _getActivityLaunchErrorInfo(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "Icon", done: null };
     }
   } else {
     try {

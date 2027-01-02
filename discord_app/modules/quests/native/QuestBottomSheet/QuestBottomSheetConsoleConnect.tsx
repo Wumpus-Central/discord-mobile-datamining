@@ -1,6 +1,6 @@
-// === Module 17875: QuestBottomSheetConsoleConnect ===
+// === Module 17880: QuestBottomSheetConsoleConnect ===
 
-// Module 17875 (QuestBottomSheetConsoleConnect)
+// Module 17880 (QuestBottomSheetConsoleConnect)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
@@ -11,12 +11,12 @@ import TableRow from "TableRow" /* 7023 */;
 import TableRowGroup from "TableRowGroup" /* 7114 */;
 import authorizeConnectionDefault from "authorizeConnection" /* 8090 */;
 import openUserSettings from "openUserSettings" /* 8442 */;
-import XboxNeutralIcon from "XboxNeutralIcon" /* 9632 */;
-import PlaystationNeutralIcon from "PlaystationNeutralIcon" /* 9789 */;
-import captureAdUserAction from "captureAdUserAction" /* 9937 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 9949 */;
-import captureAdUserActionTypes from "captureAdUserActionTypes" /* 10039 */;
-import QuestPlatformUtils from "QuestPlatformUtils" /* 10075 */;
+import XboxNeutralIcon from "XboxNeutralIcon" /* 9633 */;
+import PlaystationNeutralIcon from "PlaystationNeutralIcon" /* 9790 */;
+import captureAdUserAction from "captureAdUserAction" /* 9938 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 9950 */;
+import captureAdUserActionTypes from "captureAdUserActionTypes" /* 10040 */;
+import QuestPlatformUtils from "QuestPlatformUtils" /* 10076 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -85,13 +85,13 @@ export default function QuestBottomSheetConsoleConnect(quest) {
   quest = quest.quest;
   ({ step: importDefault, sourceQuestContent: dependencyMap } = quest);
   function openQuestBottomSheet() {
-    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(17826, dependencyMap.paths), "QuestBottomSheet", { questId: quest.id, initialStep, sourceQuestContent });
+    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(17831, dependencyMap.paths), "QuestBottomSheet", { questId: quest.id, initialStep, sourceQuestContent });
   }
-  const xboxAndPlaystationAccounts = quest(9932).useConnectedAccounts().xboxAndPlaystationAccounts;
-  let obj = quest(9932);
-  closure_4 = quest(10073).useGetQuestImpressionId();
+  const xboxAndPlaystationAccounts = quest(9933).useConnectedAccounts().xboxAndPlaystationAccounts;
+  let obj = quest(9933);
+  closure_4 = quest(10074).useGetQuestImpressionId();
   items = [quest, xboxAndPlaystationAccounts];
-  let obj2 = quest(10073);
+  let obj2 = quest(10074);
   return closure_6(NonInlineConsoleConnection, {
     consoles: xboxAndPlaystationAccounts.useMemo(() => QuestPlatformUtils.supportedConsoles(quest).map((type) => {
       closure_0 = type;

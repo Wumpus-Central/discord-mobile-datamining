@@ -1,9 +1,9 @@
-// === Module 11555: conjureRailActivity ===
+// === Module 11566: conjureRailActivity ===
 
-// Module 11555 (conjureRailActivity)
+// Module 11566 (conjureRailActivity)
 import conjureUnread from "conjureUnread" /* 7998 */;
 import conjureProjectMute from "conjureProjectMute" /* 7999 */;
-import conjureHomeProjectOrder from "conjureHomeProjectOrder" /* 11552 */;
+import conjureHomeProjectOrder from "conjureHomeProjectOrder" /* 11563 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
@@ -129,11 +129,11 @@ export function readConjureProjectPriority(id) {
   IDLE = conjureHomeProjectOrder.ConjureProjectPriority.IDLE;
 }
 export { readConjureRailActivity };
-export function useConjureRailTabActivity(arg0) {
-  _require = arg0;
+export function useConjureRailTabActivity(id) {
+  _require = id;
   const tmp = _slicedToArray(noop.useState(false), 2);
   const first = tmp[0];
-  items = [arg0, first];
+  items = [id, first];
   const stateFromStores = require("initialize").useStateFromStores(items, () => readConjureRailActivity(closure_0, first), items);
   if (first !== "working" === stateFromStores) {
     tmp[1](tmp4);

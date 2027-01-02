@@ -1,6 +1,6 @@
-// === Module 10663: ? ===
+// === Module 10664: ? ===
 
-// Module 10663
+// Module 10664
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/virtual_currency/images/native/balancePromotion_rewards.png.js");

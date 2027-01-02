@@ -1,9 +1,9 @@
-// === Module 19750: ConjureDither ===
+// === Module 19762: ConjureDither ===
 
-// Module 19750 (ConjureDither)
+// Module 19762 (ConjureDither)
 import _modDef1662 from "module_1662" /* 1662 */;
 import inlineStyles from "inlineStyles" /* 8277 */;
-import _mod19751 from "module_19751" /* 19751 */;
+import _mod19763 from "module_19763" /* 19763 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -24,7 +24,7 @@ function BandPicture(width) {
   const size1 = { id: "cells-" + combined, patternUnits: "userSpaceOnUse", width: state(height[3]).TILE, height: state(height[3]).TILE, children: null };
   const tmp8 = width(height[4]);
   size1.children = state(height[3]).TILES[band].map((item) => {
-    const size = { x: item.x, y: item.y, width: _mod19751.CELL, height: _mod19751.CELL, rx: _mod19751.CORNER, fill, fillOpacity };
+    const size = { x: item.x, y: item.y, width: _mod19763.CELL, height: _mod19763.CELL, rx: _mod19763.CORNER, fill, fillOpacity };
     return timestampProducer(inlineStyles.Rect, size, "" + item.x + "-" + item.y);
   });
   items = [bound(state(height[4]).Pattern, size1), , , ];
@@ -40,10 +40,10 @@ function BandPicture(width) {
   items[2] = BLOBS.map((peak, index) => {
     const obj = { id: "blob-" + combined + "-" + index, children: null };
     const obj2 = { offset: null, stopColor: "#fff", stopOpacity: 1 };
-    const obj3 = _mod19751;
+    const obj3 = _mod19763;
     ({ peak, radius } = peak);
-    const blobReachResult = _mod19751.blobReach(peak, radius, closure_5 + _mod19751.FADE_HALF);
-    obj2.offset = obj3.isoStop(blobReachResult, _mod19751.blobReach(peak.peak, peak.radius, bound));
+    const blobReachResult = _mod19763.blobReach(peak, radius, closure_5 + _mod19763.FADE_HALF);
+    obj2.offset = obj3.isoStop(blobReachResult, _mod19763.blobReach(peak.peak, peak.radius, bound));
     items = [timestampProducer(inlineStyles.Stop, obj2), timestampProducer(inlineStyles.Stop, { offset: 1, stopColor: "#fff", stopOpacity: 0 })];
     obj.children = items;
     return metroImportDefault(inlineStyles.RadialGradient, obj, index);
@@ -60,7 +60,7 @@ function BandPicture(width) {
   const items2 = [tmp9Result, ];
   const BLOBS1 = tmp(tmp2[3]).BLOBS;
   items2[1] = BLOBS1.map((peak, index) => {
-    const blobReachResult = _mod19751.blobReach(peak.peak, peak.radius, bound);
+    const blobReachResult = _mod19763.blobReach(peak.peak, peak.radius, bound);
     if (blobReachResult <= 0) {
       return null;
     } else {
@@ -206,7 +206,7 @@ export default function ConjureDither(width) {
   let tmp19 = null;
   if (width > 0) {
     const obj3 = { style: absoluteFill.absoluteFill, pointerEvents: "none", children: null };
-    const LEVELS = tmp(19751).LEVELS;
+    const LEVELS = tmp(19763).LEVELS;
     obj3.children = LEVELS.map((item, index) => closure_8.map((item, state) => {
       items = [React4.absoluteFill, ];
       const obj = { style: items, renderToHardwareTextureAndroid: true, children: null };

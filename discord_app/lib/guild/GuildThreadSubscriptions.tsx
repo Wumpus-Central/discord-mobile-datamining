@@ -1,6 +1,6 @@
-// === Module 15751: GuildThreadSubscriptions ===
+// === Module 15755: GuildThreadSubscriptions ===
 
-// Module 15751 (GuildThreadSubscriptions)
+// Module 15755 (GuildThreadSubscriptions)
 import privDefault from "priv" /* 1460 */;
 import size from "module_2" /* 2 */;
 

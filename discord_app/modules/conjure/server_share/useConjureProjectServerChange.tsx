@@ -1,9 +1,9 @@
-// === Module 19071: useConjureProjectServerChange ===
+// === Module 19076: useConjureProjectServerChange ===
 
-// Module 19071 (useConjureProjectServerChange)
+// Module 19076 (useConjureProjectServerChange)
 import conjureServerProject from "conjureServerProject" /* 5554 */;
 import ConjureActionCreators from "ConjureActionCreators" /* 7990 */;
-import conjureChangeRows from "conjureChangeRows" /* 19072 */;
+import conjureChangeRows from "conjureChangeRows" /* 19077 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -146,7 +146,7 @@ export default function useConjureProjectServerChange(id) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {

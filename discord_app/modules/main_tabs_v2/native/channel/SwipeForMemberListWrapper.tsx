@@ -1,6 +1,6 @@
-// === Module 20004: SwipeForMemberListWrapper ===
+// === Module 20017: SwipeForMemberListWrapper ===
 
-// Module 20004 (SwipeForMemberListWrapper)
+// Module 20017 (SwipeForMemberListWrapper)
 import LoggerDefault from "Logger" /* 3 */;
 import nativeDefault from "native" /* 575 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1109 */;
@@ -12,12 +12,12 @@ import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5786 */;
 import useBackPressHandlerDefault from "useBackPressHandler" /* 5920 */;
 import ChatInputUtils from "ChatInputUtils" /* 5992 */;
 import useThemeDefault from "useTheme" /* 6215 */;
-import ThemedGradientDefault from "ThemedGradient" /* 10820 */;
-import useChatWidthDefault from "useChatWidth" /* 12574 */;
-import VoicePanelDockScrimDefault from "VoicePanelDockScrim" /* 14439 */;
-import useMainTabsPanelsGestureDefault from "useMainTabsPanelsGesture" /* 18855 */;
-import getJankSurfaceName from "getJankSurfaceName" /* 18866 */;
-import ChannelDetailsDefault from "ChannelDetails" /* 20006 */;
+import ThemedGradientDefault from "ThemedGradient" /* 10821 */;
+import useChatWidthDefault from "useChatWidth" /* 12585 */;
+import VoicePanelDockScrimDefault from "VoicePanelDockScrim" /* 14443 */;
+import useMainTabsPanelsGestureDefault from "useMainTabsPanelsGesture" /* 18860 */;
+import getJankSurfaceName from "getJankSurfaceName" /* 18871 */;
+import ChannelDetailsDefault from "ChannelDetails" /* 20019 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -307,12 +307,12 @@ export default function _default(channelId) {
   gesture3 = undefined;
   disallowGesture2 = undefined;
   disallowGesture3 = undefined;
-  const context = obj.useContext(tmp2(12293));
+  const context = obj.useContext(tmp2(12304));
   const gesture2 = context.gesture;
   importDefault = gesture2;
   const disallowGesture = context.disallowGesture;
   dependencyMap = disallowGesture;
-  let context1 = obj.useContext(tmp12(12293).MainTabsChannelScreenStackContext);
+  let context1 = obj.useContext(tmp12(12304).MainTabsChannelScreenStackContext);
   if (context1 == null) {
     context1 = {};
   }
@@ -470,9 +470,9 @@ export default function _default(channelId) {
   const tmp12Result15 = require("module_1662");
   let tmp63 = null;
   if (tmp12Result16.isJankScreenReportingEnabled()) {
-    let obj4 = { position: translateX, openAt: 0, closedAt: maxWidth, resolveOpenName: tmp12(18861).getBaseScreenName, resolveClosedName: tmp12(18861).getBaseScreenName, onCoveringChange: callback2 };
-    tmp63 = navigation(tmp2(18864), obj4);
-    const tmp2Result = tmp2(18864);
+    let obj4 = { position: translateX, openAt: 0, closedAt: maxWidth, resolveOpenName: tmp12(18866).getBaseScreenName, resolveClosedName: tmp12(18866).getBaseScreenName, onCoveringChange: callback2 };
+    tmp63 = navigation(tmp2(18869), obj4);
+    const tmp2Result = tmp2(18869);
   }
   const items30 = [tmp63, ];
   let obj5 = { gesture: memo2, children: null };

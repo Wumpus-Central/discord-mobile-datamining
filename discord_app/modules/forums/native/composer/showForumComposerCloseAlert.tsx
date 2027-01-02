@@ -1,6 +1,6 @@
-// === Module 11700: showForumComposerCloseAlert ===
+// === Module 11711: showForumComposerCloseAlert ===
 
-// Module 11700 (showForumComposerCloseAlert)
+// Module 11711 (showForumComposerCloseAlert)
 import util from "util" /* 1114 */;
 import KeyboardManagerUtils from "KeyboardManagerUtils" /* 2027 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;

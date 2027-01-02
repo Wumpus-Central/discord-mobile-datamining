@@ -1,6 +1,6 @@
-// === Module 15328: ChannelMemberCountStore ===
+// === Module 15332: ChannelMemberCountStore ===
 
-// Module 15328 (ChannelMemberCountStore)
+// Module 15332 (ChannelMemberCountStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;

@@ -1,6 +1,6 @@
-// === Module 21198: GameOrganizationsConstants ===
+// === Module 21211: GameOrganizationsConstants ===
 
-// Module 21198 (GameOrganizationsConstants)
+// Module 21211 (GameOrganizationsConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/game_organizations/GameOrganizationsConstants.tsx");

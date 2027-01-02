@@ -1,16 +1,16 @@
-// === Module 17089: AuthCommandsFactory ===
+// === Module 17094: AuthCommandsFactory ===
 
-// Module 17089 (AuthCommandsFactory)
+// Module 17094 (AuthCommandsFactory)
 import Storage3 from "Storage" /* 510 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import RPCErrorDefault from "RPCError" /* 7965 */;
-import socketFrameVisibility from "socketFrameVisibility" /* 17038 */;
+import socketFrameVisibility from "socketFrameVisibility" /* 17043 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
 import ApplicationRecord from "ApplicationRecord" /* 2151 */;
 import UserStore from "UserStore" /* 1392 */;
-import LeakyBucket from "LeakyBucket" /* 12308 */;
+import LeakyBucket from "LeakyBucket" /* 12319 */;
 
 const require = globalThis.__r;
 
@@ -36,7 +36,7 @@ let closure_18 = async function _authorizeWithPrompt(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "Icon", done: null };
     }
   } else {
     try {
@@ -95,7 +95,7 @@ let closure_18 = async function _authorizeWithPrompt(arg0) {
           closure_135_32 = undefined;
           c11 = 1;
           c12 = 1;
-          return { value: "formatToPlainString", done: true };
+          return { value: "Set", done: true };
         }
       } else {
         if (1 === tmp10) {
@@ -376,7 +376,7 @@ let closure_20 = async function _authenticate(arg0, arg1) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -817,7 +817,7 @@ export default function createAuthCommandHandlers(arg0, arg1) {
             const tmp36 = new closure_1(7965)(obj3, "Already authing");
             throw tmp36;
           } else {
-            let result = socket(17038).validateSocketFrameVisible(socket);
+            let result = socket(17043).validateSocketFrameVisible(socket);
             socket.authorization.authing = true;
             if ("token" === args.response_type) {
               socket.authorization.authing = false;
@@ -904,7 +904,7 @@ export default function createAuthCommandHandlers(arg0, arg1) {
               }
               scope = args.scope;
             }
-            let obj = socket(17038);
+            let obj = socket(17043);
           }
         }
       }

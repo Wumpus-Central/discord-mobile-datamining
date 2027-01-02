@@ -1,11 +1,11 @@
-// === Module 17737: BountiesModalAdvertiserCta ===
+// === Module 17742: BountiesModalAdvertiserCta ===
 
-// Module 17737 (BountiesModalAdvertiserCta)
+// Module 17742 (BountiesModalAdvertiserCta)
 import QuestContent from "QuestContent" /* 6277 */;
 import AdCreativeType from "AdCreativeType" /* 6279 */;
 import AnimatedEnterExitItemDefault from "AnimatedEnterExitItem" /* 8952 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 9949 */;
-import QuestPlatformUtils from "QuestPlatformUtils" /* 10075 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 9950 */;
+import QuestPlatformUtils from "QuestPlatformUtils" /* 10076 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 
@@ -79,8 +79,8 @@ export default function BountiesModalAdvertiserCta(visible) {
   visible = visible.visible;
   let merged = Object.assign(visible, Object.assign({ visible: 0 }));
   let animatedStyle;
-  const isBountiesModalTransitionsRefactorEnabled = animatedStyle(17700).useIsBountiesModalTransitionsRefactorEnabled(QuestsExperimentLocations.VIDEO_MODAL_MOBILE);
-  let obj = animatedStyle(17700);
+  const isBountiesModalTransitionsRefactorEnabled = animatedStyle(17705).useIsBountiesModalTransitionsRefactorEnabled(QuestsExperimentLocations.VIDEO_MODAL_MOBILE);
+  let obj = animatedStyle(17705);
   items = [c4];
   let num = 0;
   const stateFromStores = animatedStyle(504).useStateFromStores(items, () => _undefined2.useReducedMotion);
@@ -121,7 +121,7 @@ export default function BountiesModalAdvertiserCta(visible) {
     return <BountiesModalAdvertiserCtaContent />;
   }, items3);
   const tmp2Result = animatedStyle(1662);
-  const tmp2Result2 = animatedStyle(17701);
+  const tmp2Result2 = animatedStyle(17706);
   const visibilityTransition = tmp2Result2.useVisibilityTransition({ visible, entranceTiming: animatedStyle(6862).timingStandard, exitTiming: animatedStyle(6862).timingFast });
   let shouldRender = visibilityTransition.shouldRender;
   if (isBountiesModalTransitionsRefactorEnabled) {

@@ -1,13 +1,13 @@
-// === Module 21456: OrbsArcadeFetchManager ===
+// === Module 21469: OrbsArcadeFetchManager ===
 
-// Module 21456 (OrbsArcadeFetchManager)
+// Module 21469 (OrbsArcadeFetchManager)
 import DurationsDefault from "Durations" /* 1088 */;
-import OrbsArcadeRewardUtils from "OrbsArcadeRewardUtils" /* 17782 */;
-import OrbsArcadeTypes from "OrbsArcadeTypes" /* 17783 */;
-import OrbsArcadeActionCreators from "OrbsArcadeActionCreators" /* 17787 */;
+import OrbsArcadeRewardUtils from "OrbsArcadeRewardUtils" /* 17787 */;
+import OrbsArcadeTypes from "OrbsArcadeTypes" /* 17788 */;
+import OrbsArcadeActionCreators from "OrbsArcadeActionCreators" /* 17792 */;
 import FramesStore from "FramesStore" /* 5579 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import OrbsArcadeStore from "OrbsArcadeStore" /* 17781 */;
+import OrbsArcadeStore from "OrbsArcadeStore" /* 17786 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7786 */;
 
 require = fn;

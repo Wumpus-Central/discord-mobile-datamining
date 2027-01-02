@@ -1,6 +1,6 @@
-// === Module 20741: AgeGateManager ===
+// === Module 20754: AgeGateManager ===
 
-// Module 20741 (AgeGateManager)
+// Module 20754 (AgeGateManager)
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5974 */;
 import AgeGateUtils from "AgeGateUtils" /* 6069 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
@@ -57,7 +57,7 @@ prototype["handleAgeGateModalOpen"] = function handleAgeGateModalOpen(channelId)
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {

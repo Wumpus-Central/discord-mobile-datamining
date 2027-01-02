@@ -1,10 +1,10 @@
-// === Module 17895: QuestBarPreview ===
+// === Module 17900: QuestBarPreview ===
 
-// Module 17895 (QuestBarPreview)
+// Module 17900 (QuestBarPreview)
 import nativeDefault from "native" /* 575 */;
-import QuestDockExternalCoordinationContext from "QuestDockExternalCoordinationContext" /* 12348 */;
-import QuestDockVisibilityContextDefault from "QuestDockVisibilityContext" /* 17896 */;
-import QuestDock from "QuestDock" /* 17897 */;
+import QuestDockExternalCoordinationContext from "QuestDockExternalCoordinationContext" /* 12359 */;
+import QuestDockVisibilityContextDefault from "QuestDockVisibilityContext" /* 17901 */;
+import QuestDock from "QuestDock" /* 17902 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

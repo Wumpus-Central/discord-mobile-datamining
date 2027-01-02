@@ -1,17 +1,17 @@
-// === Module 12158: MessageImpressionAnalyticsHelpers ===
+// === Module 12169: MessageImpressionAnalyticsHelpers ===
 
-// Module 12158 (MessageImpressionAnalyticsHelpers)
+// Module 12169 (MessageImpressionAnalyticsHelpers)
 import InviteCodeUtils from "InviteCodeUtils" /* 6026 */;
 import CodedLink from "CodedLink" /* 6028 */;
 import InviteTypeUtils from "InviteTypeUtils" /* 6036 */;
-import MessageViewTrackingManager from "MessageViewTrackingManager" /* 12165 */;
-import getGameOrganizationInviteCtaStateDefault from "getGameOrganizationInviteCtaState" /* 12166 */;
-import canGoToGameOrganizationGuildDefault from "canGoToGameOrganizationGuild" /* 12167 */;
-import isGameOrganizationFullDefault from "isGameOrganizationFull" /* 12168 */;
-import getGameOrganizationCharacterModeNameDefault from "getGameOrganizationCharacterModeName" /* 12169 */;
+import MessageViewTrackingManager from "MessageViewTrackingManager" /* 12176 */;
+import getGameOrganizationInviteCtaStateDefault from "getGameOrganizationInviteCtaState" /* 12177 */;
+import canGoToGameOrganizationGuildDefault from "canGoToGameOrganizationGuild" /* 12178 */;
+import isGameOrganizationFullDefault from "isGameOrganizationFull" /* 12179 */;
+import getGameOrganizationCharacterModeNameDefault from "getGameOrganizationCharacterModeName" /* 12180 */;
 import noop from "module_19" /* 19 */;
-import GameOrganizationInviteStore from "GameOrganizationInviteStore" /* 12159 */;
-import GameOrganizationApplicationConfigStore from "GameOrganizationApplicationConfigStore" /* 12163 */;
+import GameOrganizationInviteStore from "GameOrganizationInviteStore" /* 12170 */;
+import GameOrganizationApplicationConfigStore from "GameOrganizationApplicationConfigStore" /* 12174 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import InviteStore from "InviteStore" /* 6025 */;
@@ -51,8 +51,8 @@ function shouldTrackVoiceInviteEmbed(state) {
 }
 const Constants = fn(1071);
 ({ ChannelTypes: closure_10, GuildFeatures: closure_11, InviteStates: closure_12, MessageFlags: map1 } = Constants);
-const LinkType = fn(12164).LinkType;
-let closure_15 = fn(12160).GameOrganizationInviteStates;
+const LinkType = fn(12175).LinkType;
+let closure_15 = fn(12171).GameOrganizationInviteStates;
 const InviteTypes = fn(6038).InviteTypes;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/messages/native/MessageImpressionAnalyticsHelpers.tsx");
@@ -376,7 +376,7 @@ export function handleGameOrganizationInviteEmbedViewTracking(visibleMessages, g
         continue;
       }
     });
-    const result = MessageViewTrackingManagerDefault.handleMessageListVisibilityChange(items, tmp(12165).MessageViewTrackingType.GAME_ORGANIZATION_INVITE_EMBED);
+    const result = MessageViewTrackingManagerDefault.handleMessageListVisibilityChange(items, tmp(12176).MessageViewTrackingType.GAME_ORGANIZATION_INVITE_EMBED);
   }
   tmp = _require;
 }

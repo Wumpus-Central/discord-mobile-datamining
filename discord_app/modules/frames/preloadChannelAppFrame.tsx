@@ -1,11 +1,11 @@
-// === Module 19089: preloadChannelAppFrame ===
+// === Module 19112: preloadChannelAppFrame ===
 
-// Module 19089 (preloadChannelAppFrame)
+// Module 19112 (preloadChannelAppFrame)
 import frameLaunchSteps from "frameLaunchSteps" /* 8015 */;
 import FrameLaunchTimingManager from "FrameLaunchTimingManager" /* 8017 */;
 import loadEmbeddedAppCSPForLaunch from "loadEmbeddedAppCSPForLaunch" /* 8019 */;
 import FrameLaunchTimingTypes from "FrameLaunchTimingTypes" /* 8028 */;
-import getChannelAppLaunchTargetDefault from "getChannelAppLaunchTarget" /* 19090 */;
+import getChannelAppLaunchTargetDefault from "getChannelAppLaunchTarget" /* 19113 */;
 import FramesStore from "FramesStore" /* 5579 */;
 
 require = fn;

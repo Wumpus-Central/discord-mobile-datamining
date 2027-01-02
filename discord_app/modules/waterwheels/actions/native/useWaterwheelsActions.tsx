@@ -1,6 +1,6 @@
-// === Module 19165: useWaterwheelsActions ===
+// === Module 19190: useWaterwheelsActions ===
 
-// Module 19165 (useWaterwheelsActions)
+// Module 19190 (useWaterwheelsActions)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 6117 */;
 import openPrivacySettingsDefault from "openPrivacySettings" /* 6763 */;
@@ -9,17 +9,17 @@ import authorizeConnectionDefault from "authorizeConnection" /* 8090 */;
 import WaterwheelsCardTypes from "WaterwheelsCardTypes" /* 9192 */;
 import DiscoverRequestDeadline from "DiscoverRequestDeadline" /* 9193 */;
 import GuildDiscoveryUtils from "GuildDiscoveryUtils" /* 9204 */;
-import GameActionCreators from "GameActionCreators" /* 9577 */;
-import NotificationUtilsDefault from "NotificationUtils" /* 14037 */;
-import DiscoverJoiningState from "DiscoverJoiningState" /* 19156 */;
-import WaterwheelsDiscoverJoinAttribution from "WaterwheelsDiscoverJoinAttribution" /* 19166 */;
+import GameActionCreators from "GameActionCreators" /* 9578 */;
+import NotificationUtilsDefault from "NotificationUtils" /* 14044 */;
+import DiscoverJoiningState from "DiscoverJoiningState" /* 19181 */;
+import WaterwheelsDiscoverJoinAttribution from "WaterwheelsDiscoverJoinAttribution" /* 19191 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import GameStore from "GameStore" /* 2149 */;
 import UserGuildJoinRequestStore from "UserGuildJoinRequestStore" /* 5769 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import GuildStore from "GuildStore" /* 5262 */;
-import PushNotificationPermissionStore from "PushNotificationPermissionStore" /* 14024 */;
+import PushNotificationPermissionStore from "PushNotificationPermissionStore" /* 14031 */;
 
 require = fn;
 function openErrorToast(text) {
@@ -46,7 +46,7 @@ let closure_18 = async function _openWaterwheelsGame(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "Icon", done: null };
     }
   } else {
     try {
@@ -112,7 +112,7 @@ let closure_18 = async function _openWaterwheelsGame(arg0) {
         c5 = 0;
         closure_130_2.dispose();
         c7 = 3;
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       } else if (4 === tmp12) {
         if (arg0 === 1) {
           c7 = 3;
@@ -181,7 +181,7 @@ let closure_18 = async function _openWaterwheelsGame(arg0) {
         c5 = 0;
         closure_130_2.dispose();
         c7 = 3;
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } catch (tmp103) {
       closure_4 = tmp103;
@@ -225,7 +225,7 @@ let closure_20 = async function _requestNotifications() {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "Icon", done: null };
     }
   } else {
     try {
@@ -255,7 +255,7 @@ let closure_20 = async function _requestNotifications() {
         return obj;
       }
       c0 = 3;
-      return { value: "JSON", done: null };
+      return { value: "Icon", done: null };
     } catch (tmp10) {
       c0 = tmp;
       throw tmp10;
@@ -355,7 +355,7 @@ let closure_24 = async function _openWaterwheelsGuild(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "Icon", done: null };
     }
   } else {
     try {
@@ -446,11 +446,11 @@ let closure_24 = async function _openWaterwheelsGuild(arg0) {
             c4 = 0;
             closure_129_1.dispose();
             c6 = 3;
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         }
         c6 = 3;
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
       c4 = 0;
       closure_129_1.dispose();
@@ -496,7 +496,7 @@ let closure_26 = async function _joinWaterwheelsGuild() {
         let obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -576,7 +576,7 @@ let closure_26 = async function _joinWaterwheelsGuild() {
                 }
               }
               c14 = 3;
-              return { value: "JSON", done: null };
+              return { value: "Icon", done: null };
             }
           break;
           case 1:
@@ -605,7 +605,7 @@ let closure_26 = async function _joinWaterwheelsGuild() {
                     const obj2 = { value, done: true };
                     return obj2;
                   } else {
-                    return { value: "JSON", done: null };
+                    return { value: "Icon", done: null };
                   }
                 } else {
                   try {
@@ -789,7 +789,7 @@ let closure_26 = async function _joinWaterwheelsGuild() {
                     const obj2 = { value, done: true };
                     return obj2;
                   } else {
-                    return { value: "JSON", done: null };
+                    return { value: "Icon", done: null };
                   }
                 } else {
                   try {
@@ -943,7 +943,7 @@ let closure_26 = async function _joinWaterwheelsGuild() {
                         const obj2 = { value, done: true };
                         return obj2;
                       } else {
-                        return { value: "JSON", done: null };
+                        return { value: "Icon", done: null };
                       }
                     } else {
                       try {
@@ -1111,7 +1111,7 @@ let closure_26 = async function _joinWaterwheelsGuild() {
                               const obj2 = { value, done: true };
                               return obj2;
                             } else {
-                              return { value: "JSON", done: null };
+                              return { value: "Icon", done: null };
                             }
                           } else {
                             try {
@@ -1296,7 +1296,7 @@ let closure_26 = async function _joinWaterwheelsGuild() {
                           const obj2 = { value, done: true };
                           return obj2;
                         } else {
-                          return { value: "JSON", done: null };
+                          return { value: "Icon", done: null };
                         }
                       } else {
                         try {
@@ -1478,7 +1478,7 @@ let closure_26 = async function _joinWaterwheelsGuild() {
               return obj61;
             } else {
               c14 = 3;
-              return { value: "JSON", done: null };
+              return { value: "Icon", done: null };
             }
           break;
           case 11:
@@ -1554,7 +1554,7 @@ let closure_26 = async function _joinWaterwheelsGuild() {
                       const obj2 = { value, done: true };
                       return obj2;
                     } else {
-                      return { value: "JSON", done: null };
+                      return { value: "Icon", done: null };
                     }
                   } else {
                     try {
@@ -1707,7 +1707,7 @@ let closure_26 = async function _joinWaterwheelsGuild() {
                         const obj2 = { value, done: true };
                         return obj2;
                       } else {
-                        return { value: "JSON", done: null };
+                        return { value: "Icon", done: null };
                       }
                     } else {
                       try {
@@ -1888,7 +1888,7 @@ let closure_26 = async function _joinWaterwheelsGuild() {
               return obj88;
             } else {
               c14 = 3;
-              return { value: "JSON", done: null };
+              return { value: "Icon", done: null };
             }
           break;
           case 25:

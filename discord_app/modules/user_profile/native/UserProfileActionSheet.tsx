@@ -1,6 +1,6 @@
-// === Module 16372: UserProfileActionSheet ===
+// === Module 16376: UserProfileActionSheet ===
 
-// Module 16372 (UserProfileActionSheet)
+// Module 16376 (UserProfileActionSheet)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
 import _mod1662 from "module_1662" /* 1662 */;
@@ -14,9 +14,9 @@ import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8996 */;
 import scaleProfileFrameDefault from "scaleProfileFrame" /* 9042 */;
 import ProfileFrameDefault from "ProfileFrame" /* 9043 */;
 import ProfileFrameLayerOrder from "ProfileFrameLayerOrder" /* 9048 */;
-import useConjureBotApplicationDefault from "useConjureBotApplication" /* 16373 */;
-import ConjureBotProfileFooterDefault from "ConjureBotProfileFooter" /* 16374 */;
-import ApplicationPresenceUtils from "ApplicationPresenceUtils" /* 16379 */;
+import useConjureBotApplicationDefault from "useConjureBotApplication" /* 16377 */;
+import ConjureBotProfileFooterDefault from "ConjureBotProfileFooter" /* 16378 */;
+import ApplicationPresenceUtils from "ApplicationPresenceUtils" /* 16383 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;

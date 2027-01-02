@@ -1,6 +1,6 @@
-// === Module 12910: GameOrganizationInviteSendError ===
+// === Module 12921: GameOrganizationInviteSendError ===
 
-// Module 12910 (GameOrganizationInviteSendError)
+// Module 12921 (GameOrganizationInviteSendError)
 import size from "module_2" /* 2 */;
 
 const prototype = function GameOrganizationInviteSendError(step, cause) {

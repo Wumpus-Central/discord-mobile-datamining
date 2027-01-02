@@ -1,13 +1,13 @@
-// === Module 9343: ScheduleUtils ===
+// === Module 9344: ScheduleUtils ===
 
-// Module 9343 (ScheduleUtils)
+// Module 9344 (ScheduleUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import apply from "apply" /* 12 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import util from "util" /* 1114 */;
 import _modDef2178 from "module_2178" /* 2178 */;
 import DateUtils from "DateUtils" /* 5223 */;
-import m from "m" /* 9345 */;
+import m from "m" /* 9346 */;
 import UserStore from "UserStore" /* 1392 */;
 
 require = fn;
@@ -90,16 +90,16 @@ function getValidWeekends(toDate) {
   }
   return tmp5;
 }
-const RecurrenceOptions = fn(9344).RecurrenceOptions;
+const RecurrenceOptions = fn(9345).RecurrenceOptions;
 const GuildScheduledEventsConstants = fn(5255);
 ({ GuildScheduledEventEntityTypes: hasOwnProperty, GuildScheduledEventStatus: closure_6 } = GuildScheduledEventsConstants);
-let items = [fn(9345).RRule.MO.weekday, fn(9345).RRule.TU.weekday, fn(9345).RRule.WE.weekday, fn(9345).RRule.TH.weekday, fn(9345).RRule.FR.weekday];
-let items1 = [fn(9345).RRule.SU.weekday, fn(9345).RRule.MO.weekday, fn(9345).RRule.TU.weekday, fn(9345).RRule.WE.weekday, fn(9345).RRule.TH.weekday];
-let items2 = [fn(9345).RRule.TU.weekday, fn(9345).RRule.WE.weekday, fn(9345).RRule.TH.weekday, fn(9345).RRule.FR.weekday, fn(9345).RRule.SA.weekday];
-let items3 = [fn(9345).RRule.SA.weekday, fn(9345).RRule.SU.weekday];
-const items4 = [fn(9345).RRule.FR.weekday, fn(9345).RRule.SA.weekday];
-const items5 = [fn(9345).RRule.SU.weekday, fn(9345).RRule.MO.weekday];
-const items6 = [fn(9345).RRule.SU.weekday, fn(9345).RRule.MO.weekday, fn(9345).RRule.TU.weekday, fn(9345).RRule.WE.weekday, fn(9345).RRule.TH.weekday, fn(9345).RRule.FR.weekday, fn(9345).RRule.SA.weekday];
+let items = [fn(9346).RRule.MO.weekday, fn(9346).RRule.TU.weekday, fn(9346).RRule.WE.weekday, fn(9346).RRule.TH.weekday, fn(9346).RRule.FR.weekday];
+let items1 = [fn(9346).RRule.SU.weekday, fn(9346).RRule.MO.weekday, fn(9346).RRule.TU.weekday, fn(9346).RRule.WE.weekday, fn(9346).RRule.TH.weekday];
+let items2 = [fn(9346).RRule.TU.weekday, fn(9346).RRule.WE.weekday, fn(9346).RRule.TH.weekday, fn(9346).RRule.FR.weekday, fn(9346).RRule.SA.weekday];
+let items3 = [fn(9346).RRule.SA.weekday, fn(9346).RRule.SU.weekday];
+const items4 = [fn(9346).RRule.FR.weekday, fn(9346).RRule.SA.weekday];
+const items5 = [fn(9346).RRule.SU.weekday, fn(9346).RRule.MO.weekday];
+const items6 = [fn(9346).RRule.SU.weekday, fn(9346).RRule.MO.weekday, fn(9346).RRule.TU.weekday, fn(9346).RRule.WE.weekday, fn(9346).RRule.TH.weekday, fn(9346).RRule.FR.weekday, fn(9346).RRule.SA.weekday];
 const set = new Set([0, 6]);
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/guild_scheduled_events/utils/ScheduleUtils.tsx");

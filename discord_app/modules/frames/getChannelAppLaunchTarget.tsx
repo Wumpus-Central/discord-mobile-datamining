@@ -1,6 +1,6 @@
-// === Module 19090: getChannelAppLaunchTarget ===
+// === Module 19113: getChannelAppLaunchTarget ===
 
-// Module 19090 (getChannelAppLaunchTarget)
+// Module 19113 (getChannelAppLaunchTarget)
 import getURLForApplicationDefault from "getURLForApplication" /* 5584 */;
 import AgeGateUtils from "AgeGateUtils" /* 6069 */;
 import SpoilerChannelUtils from "SpoilerChannelUtils" /* 6097 */;

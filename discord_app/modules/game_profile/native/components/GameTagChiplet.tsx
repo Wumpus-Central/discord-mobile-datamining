@@ -1,10 +1,10 @@
-// === Module 20610: GameTagChiplet ===
+// === Module 20623: GameTagChiplet ===
 
-// Module 20610 (GameTagChiplet)
+// Module 20623 (GameTagChiplet)
 import FastImageDefault from "FastImage" /* 6122 */;
-import GuildTag from "GuildTag" /* 9579 */;
-import useOpenGameProfileModalDefault from "useOpenGameProfileModal" /* 9601 */;
-import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9610 */;
+import GuildTag from "GuildTag" /* 9580 */;
+import useOpenGameProfileModalDefault from "useOpenGameProfileModal" /* 9602 */;
+import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9611 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

@@ -1,6 +1,6 @@
-// === Module 12737: NsfwServerInviteWarningAlert ===
+// === Module 12748: NsfwServerInviteWarningAlert ===
 
-// Module 12737 (NsfwServerInviteWarningAlert)
+// Module 12748 (NsfwServerInviteWarningAlert)
 import useAlertStore from "useAlertStore" /* 5848 */;
 import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 6063 */;
 import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8208 */;

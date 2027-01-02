@@ -1,6 +1,6 @@
-// === Module 18797: RegistrationConstants ===
+// === Module 18802: RegistrationConstants ===
 
-// Module 18797 (RegistrationConstants)
+// Module 18802 (RegistrationConstants)
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import size from "module_2" /* 2 */;
 

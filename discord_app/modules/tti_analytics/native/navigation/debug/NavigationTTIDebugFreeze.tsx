@@ -1,7 +1,7 @@
-// === Module 12918: NavigationTTIDebugFreeze ===
+// === Module 12929: NavigationTTIDebugFreeze ===
 
-// Module 12918 (NavigationTTIDebugFreeze)
-import NativeTTIManagerModule from "NativeTTIManagerModule" /* 10029 */;
+// Module 12929 (NavigationTTIDebugFreeze)
+import NativeTTIManagerModule from "NativeTTIManagerModule" /* 10030 */;
 import size from "module_2" /* 2 */;
 
 function notify() {

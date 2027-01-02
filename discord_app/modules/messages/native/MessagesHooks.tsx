@@ -1,17 +1,17 @@
-// === Module 12544: MessagesHooks ===
+// === Module 12555: MessagesHooks ===
 
-// Module 12544 (MessagesHooks)
+// Module 12555 (MessagesHooks)
 import applyDefault from "apply" /* 12 */;
 import discord_common_shallowEqual from "discord_common/shallowEqual" /* 558 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
 import InviteTypeUtils from "InviteTypeUtils" /* 6036 */;
 import ApplicationActionCreatorsDefault from "ApplicationActionCreators" /* 7836 */;
-import messages_MessagesUtils from "messages/MessagesUtils" /* 12111 */;
-import ChannelInfoActionCreators from "ChannelInfoActionCreators" /* 12545 */;
-import ChatUpdatesQueueDefault from "ChatUpdatesQueue" /* 12546 */;
+import messages_MessagesUtils from "messages/MessagesUtils" /* 12122 */;
+import ChannelInfoActionCreators from "ChannelInfoActionCreators" /* 12556 */;
+import ChatUpdatesQueueDefault from "ChatUpdatesQueue" /* 12557 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import VoiceChannelStartTimeStore from "VoiceChannelStartTimeStore" /* 12496 */;
+import VoiceChannelStartTimeStore from "VoiceChannelStartTimeStore" /* 12507 */;
 import GuildAvailabilityStore from "GuildAvailabilityStore" /* 6265 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import PresenceStore from "PresenceStore" /* 5787 */;
@@ -20,7 +20,7 @@ const require = globalThis.__r;
 
 require = fn;
 const findNodeHandle = fn(17).findNodeHandle;
-let closure_7 = fn(10141).updateShouldShowJumpToPresentButton;
+let closure_7 = fn(10142).updateShouldShowJumpToPresentButton;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/messages/native/MessagesHooks.tsx");
 

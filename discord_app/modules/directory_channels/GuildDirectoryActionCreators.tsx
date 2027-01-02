@@ -1,10 +1,10 @@
-// === Module 13956: GuildDirectoryActionCreators ===
+// === Module 13963: GuildDirectoryActionCreators ===
 
-// Module 13956 (GuildDirectoryActionCreators)
+// Module 13963 (GuildDirectoryActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5773 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import GuildDirectorySearchStore from "GuildDirectorySearchStore" /* 13943 */;
+import GuildDirectorySearchStore from "GuildDirectorySearchStore" /* 13950 */;
 import "debounce";
 import debounce_mod from "debounce" /* 551 */;
 
@@ -15,7 +15,7 @@ let closure_7 = async function _addDirectoryGuildEntry() {
   await closure_133_1(closure_133_2[7]).post(request);
   closure_132_4 = value;
   closure_133_1(closure_133_2[5]).dispatch({ type: "GUILD_DIRECTORY_ENTRY_CREATE", channelId: closure_132_0, entry: closure_132_4.body });
-  await "JSON";
+  await "Icon";
   closure_5 = tmp3;
   closure_4 = tmp2;
   closure_132_0 = closure_0;
@@ -26,7 +26,7 @@ let closure_7 = async function _addDirectoryGuildEntry() {
     UNCATEGORIZED = constants.UNCATEGORIZED;
   }
   closure_132_3 = UNCATEGORIZED;
-  return "formatToPlainString";
+  return "Set";
 };
 let closure_8 = async function _updateDirectoryEntry() {
   const HTTP = closure_133_0(closure_133_2[6]).HTTP;
@@ -34,7 +34,7 @@ let closure_8 = async function _updateDirectoryEntry() {
   await HTTP.patch(request);
   closure_132_4 = value;
   closure_133_1(closure_133_2[5]).dispatch({ type: "GUILD_DIRECTORY_ENTRY_UPDATE", channelId: closure_132_0, entry: closure_132_4.body });
-  await "JSON";
+  await "Icon";
   closure_5 = tmp3;
   closure_4 = tmp2;
   closure_132_0 = closure_0;
@@ -45,7 +45,7 @@ let closure_8 = async function _updateDirectoryEntry() {
     UNCATEGORIZED = constants.UNCATEGORIZED;
   }
   closure_132_3 = UNCATEGORIZED;
-  return "formatToPlainString";
+  return "Set";
 };
 let closure_9 = async function _fetchGuildEntriesForIds(arg0) {
   closure_0 = arg0;
@@ -73,7 +73,7 @@ let closure_9 = async function _fetchGuildEntriesForIds(arg0) {
     return value;
   })();
 };
-const DirectoryEntryCategories = fn(13945).DirectoryEntryCategories;
+const DirectoryEntryCategories = fn(13952).DirectoryEntryCategories;
 let Endpoints = fn(1071).Endpoints;
 asyncGeneratorStep(async (arg0, category_id) => {
   closure_0 = arg0;
@@ -149,7 +149,7 @@ let closure_0 = asyncGeneratorStep(async (channelId, query) => {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {

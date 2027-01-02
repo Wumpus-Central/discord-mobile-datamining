@@ -1,9 +1,9 @@
-// === Module 11462: generated/SpoilerIcon ===
+// === Module 11459: generated/SpoilerIcon ===
 
-// Module 11462 (generated/SpoilerIcon)
+// Module 11459 (generated/SpoilerIcon)
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage from "BaseIconImage" /* 6121 */;
-import _mod11463 from "module_11463" /* 11463 */;
+import _mod11460 from "module_11460" /* 11460 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function SpoilerIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod11463, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod11460, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

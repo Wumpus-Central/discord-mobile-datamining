@@ -1,6 +1,6 @@
-// === Module 14087: ChatWarningIcon ===
+// === Module 14094: ChatWarningIcon ===
 
-// Module 14087 (ChatWarningIcon)
+// Module 14094 (ChatWarningIcon)
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage from "BaseIconImage" /* 6121 */;
 import _mod8715 from "module_8715" /* 8715 */;

@@ -1,6 +1,6 @@
-// === Module 12502: PendingReplyStore ===
+// === Module 12513: PendingReplyStore ===
 
-// Module 12502 (PendingReplyStore)
+// Module 12513 (PendingReplyStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;

@@ -1,6 +1,6 @@
-// === Module 18671: appendSearchPageSkus ===
+// === Module 18676: appendSearchPageSkus ===
 
-// Module 18671 (appendSearchPageSkus)
+// Module 18676 (appendSearchPageSkus)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/collectibles/utils/appendSearchPageSkus.tsx");

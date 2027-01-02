@@ -1,10 +1,10 @@
-// === Module 9488: useGuildEventRecurrences ===
+// === Module 9489: useGuildEventRecurrences ===
 
-// Module 9488 (useGuildEventRecurrences)
+// Module 9489 (useGuildEventRecurrences)
 import applyDefault from "apply" /* 12 */;
-import ScheduleUtils from "ScheduleUtils" /* 9343 */;
-import GuildScheduledEventManagerDefault from "GuildScheduledEventManager" /* 9471 */;
-import usePrevValueDefault from "usePrevValue" /* 9489 */;
+import ScheduleUtils from "ScheduleUtils" /* 9344 */;
+import GuildScheduledEventManagerDefault from "GuildScheduledEventManager" /* 9472 */;
+import usePrevValueDefault from "usePrevValue" /* 9490 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import GuildScheduledEventStore from "GuildScheduledEventStore" /* 6037 */;
@@ -25,12 +25,12 @@ export default function useGuildEventRecurrences(arg0, arg1, byWeekday) {
   closure_4 = tmp4;
   if (null != byWeekday) {
     if (null != stateFromStores) {
-      const tmpResult = tmp(9343);
+      const tmpResult = tmp(9344);
       let _Date = Date;
-      let rRule = tmp(9343).getRRule(byWeekday);
+      let rRule = tmp(9344).getRRule(byWeekday);
       let date = new Date(stateFromStores.scheduled_start_time);
       const nextRecurrences = tmpResult.generateNextRecurrences(4, rRule, date);
-      const tmpResult2 = tmp(9343);
+      const tmpResult2 = tmp(9344);
     }
     const tmp14 = stateFromStores(tmp5([]), 2);
     recurrenceStartTimes = tmp14[0];

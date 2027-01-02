@@ -1,9 +1,9 @@
-// === Module 19008: FavoritesGuildAddCategoryActionSheet ===
+// === Module 19013: FavoritesGuildAddCategoryActionSheet ===
 
-// Module 19008 (FavoritesGuildAddCategoryActionSheet)
+// Module 19013 (FavoritesGuildAddCategoryActionSheet)
 import nativeDefault from "native" /* 575 */;
 import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5835 */;
-import FavoritesActionCreators from "FavoritesActionCreators" /* 11002 */;
+import FavoritesActionCreators from "FavoritesActionCreators" /* 11003 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

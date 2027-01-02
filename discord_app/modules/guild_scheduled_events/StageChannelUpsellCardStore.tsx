@@ -1,6 +1,6 @@
-// === Module 9395: StageChannelUpsellCardStore ===
+// === Module 9396: StageChannelUpsellCardStore ===
 
-// Module 9395 (StageChannelUpsellCardStore)
+// Module 9396 (StageChannelUpsellCardStore)
 import Storage2 from "Storage" /* 510 */;
 import ReactBatchUpdates from "ReactBatchUpdates" /* 1266 */;
 import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5255 */;

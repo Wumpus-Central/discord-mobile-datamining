@@ -1,6 +1,6 @@
-// === Module 19689: ConjureEditorReplyPreview ===
+// === Module 19699: ConjureEditorReplyPreview ===
 
-// Module 19689 (ConjureEditorReplyPreview)
+// Module 19699 (ConjureEditorReplyPreview)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import _mod1662 from "module_1662" /* 1662 */;
@@ -9,7 +9,7 @@ import shared from "shared" /* 5405 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import conjureChatTurns from "conjureChatTurns" /* 7982 */;
 import conjureFileMentions from "conjureFileMentions" /* 11204 */;
-import conjureMentions from "conjureMentions" /* 11488 */;
+import conjureMentions from "conjureMentions" /* 11485 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ConjureChatStore from "ConjureChatStore" /* 7981 */;
@@ -42,46 +42,57 @@ function isSettledReadableAssistantMessage(role) {
   }
   return turnSettledResult;
 }
-function ReplyToast(bottomOffset) {
-  ({ item, onOpenChat } = bottomOffset);
-  const tmp = closure_9(bottomOffset.bottomOffset);
+function ReplyBubble(depthFromNewest) {
+  depthFromNewest = depthFromNewest.depthFromNewest;
+  let newest;
+  ({ item, onOpenChat } = depthFromNewest);
+  const tmp = closure_10(depthFromNewest.bottomOffset);
   closure_0 = tmp;
   const conjureMentionNames = conjureMentions.useConjureMentionNames(item.text);
+  if (0 === depthFromNewest) {
+    newest = tmp.newest;
+  } else {
+    newest = 1 === depthFromNewest ? tmp.olderOne : tmp.olderTwo;
+  }
   const obj2 = { entering: null, exiting: null, layout: null, style: null, children: null };
   const FadeInDown = _mod1662.FadeInDown;
   obj2.entering = FadeInDown.duration(180);
   const FadeOutDown = _mod1662.FadeOutDown;
   obj2.exiting = FadeOutDown.duration(140);
   obj2.layout = _mod1662.LinearTransition;
-  obj2.style = tmp.toastWrap;
+  obj2.style = tmp.bubbleWrap;
   const obj3 = { onPress: onOpenChat, accessibilityRole: "button", accessibilityLabel: conjureMentionNames, accessibilityHint: null, style: null, children: null };
   const intl = util.intl;
   obj3.accessibilityHint = intl.string(_modDef4499.Xgqbtc);
   obj3.style = function style(pressed) {
-    let toastPressed = pressed.pressed;
-    items = [closure_0.toast, ];
-    if (toastPressed) {
-      toastPressed = closure_0.toastPressed;
+    let bubblePressed = pressed.pressed;
+    items = [closure_0.bubble, newest, ];
+    if (bubblePressed) {
+      bubblePressed = closure_0.bubblePressed;
     }
-    items[1] = toastPressed;
+    items[2] = bubblePressed;
     return items;
   };
-  obj3.children = jsx(Text_Text.Text, { variant: "body-md/normal", color: "text-default", lineClamp: 2, children: conjureMentionNames });
+  obj3.children = jsx(Text_Text.Text, { variant: "body-md/normal", color: "text-overlay-light", lineClamp: 2, children: conjureMentionNames });
   obj2.children = <hasOwnProperty onPress={onOpenChat} accessibilityRole="button" accessibilityLabel={conjureMentionNames} accessibilityHint={null} style={null}>{null}</hasOwnProperty>;
   return jsx(_modDef1662.View, { entering: null, exiting: null, layout: null, style: null, children: null });
 }
 get_ActivityIndicator = fn(17);
 ({ Pressable: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
 const jsx = fn(21).jsx;
+const dependencyMap = [1, 0.78, 0.56];
 const createStyles = fn(5398);
-let closure_9 = createStyles.createStyles((bottom) => {
-  const obj = { stack: null, toastWrap: null, toastPressed: null, toast: null };
-  const rect = { position: "absolute", left: nativeDefault.space.PX_32, right: nativeDefault.space.PX_32, bottom, alignItems: "center" };
+let closure_10 = createStyles.createStyles((bottom) => {
+  const obj = { stack: null, bubbleWrap: null, bubblePressed: null, bubble: null, newest: null, olderOne: null, olderTwo: null };
+  const rect = { position: "absolute", left: nativeDefault.space.PX_32, right: nativeDefault.space.PX_32, bottom, alignItems: "center", gap: nativeDefault.space.PX_6 };
   obj.stack = rect;
-  obj.toastWrap = { width: "100%" };
-  obj.toastPressed = { opacity: 0.85 };
+  obj.bubbleWrap = { maxWidth: "100%", alignItems: "center" };
+  obj.bubblePressed = { opacity: 0.85 };
   const merged = Object.assign(nativeDefault.shadows.SHADOW_MEDIUM);
-  obj.toast = { width: "100%", backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH, borderWidth: 1, borderColor: nativeDefault.colors.BORDER_SUBTLE, borderRadius: nativeDefault.radii.lg, paddingHorizontal: nativeDefault.space.PX_12, paddingVertical: nativeDefault.space.PX_10 };
+  obj.bubble = { maxWidth: "100%", backgroundColor: nativeDefault.colors.BACKGROUND_BRAND, borderRadius: nativeDefault.radii.lg, paddingHorizontal: nativeDefault.space.PX_12, paddingVertical: nativeDefault.space.PX_10 };
+  obj.newest = { opacity: 32 };
+  obj.olderOne = { opacity: 19 };
+  obj.olderTwo = { opacity: 17 };
   return obj;
 });
 const size = fn(2);
@@ -95,8 +106,9 @@ export default function ConjureEditorReplyPreview(projectId) {
   let id;
   let num;
   let first;
+  let memo;
   let user;
-  const tmp = first(bottomOffset);
+  const tmp = memo(bottomOffset);
   items = [id];
   let items1 = [projectId];
   const stateFromStores = projectId(hidden[14]).useStateFromStores(items, () => ConjureChatStore.getMessages(projectId), items1);
@@ -163,7 +175,7 @@ export default function ConjureEditorReplyPreview(projectId) {
       let items4 = [hidden, isConjureProjectUnread, stateFromStores, , , ];
       ({ seenId: arr5[3], summaryNonce: arr5[4] } = first);
       items4[5] = stateFromStores1;
-      const memo = obj5.useMemo(() => {
+      memo = obj5.useMemo(() => {
         if (hidden) {
           items = [];
         } else {
@@ -211,7 +223,7 @@ export default function ConjureEditorReplyPreview(projectId) {
             }
           }
           if (found.length > 0) {
-            const substr3 = found.slice(-1);
+            const substr3 = found.slice(-3);
             items = substr3.map((id) => {
               const obj = { id: id.id, text: null };
               const str2 = id.content.replace(seenId(hidden[7]).CONJURE_FILE_MENTION, "");
@@ -261,7 +273,7 @@ export default function ConjureEditorReplyPreview(projectId) {
       }, items5);
       let tmp16 = null;
       if (0 !== memo.length) {
-        const obj2 = { style: tmp.stack, pointerEvents: "box-none", children: memo.map((item) => <ReplyToast key={item.id} item={item} bottomOffset={bottomOffset} onOpenChat={onOpenChat} />) };
+        const obj2 = { style: tmp.stack, pointerEvents: "box-none", children: memo.map((item, index) => <ReplyBubble key={item.id} item={item} depthFromNewest={memo.length - 1 - index} bottomOffset={bottomOffset} onOpenChat={onOpenChat} />) };
         tmp16 = num(isConjureProjectUnread, obj2);
       }
       return tmp16;

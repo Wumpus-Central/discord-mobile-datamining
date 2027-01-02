@@ -1,6 +1,6 @@
-// === Module 15580: useProfileSortedGames ===
+// === Module 15584: useProfileSortedGames ===
 
-// Module 15580 (useProfileSortedGames)
+// Module 15584 (useProfileSortedGames)
 import applyDefault from "apply" /* 12 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
 import noop from "module_19" /* 19 */;
@@ -8,7 +8,7 @@ import noop from "module_19" /* 19 */;
 const require = globalThis.__r;
 
 require = fn;
-const GuildProfileConstants = fn(9582);
+const GuildProfileConstants = fn(9583);
 ({ HOISTED_SEARCH_GAME_IDS: closure_4, HOISTED_SEARCH_GAME_IDS_BY_PRIORITY: hasOwnProperty } = GuildProfileConstants);
 let closure_6 = [];
 const size = fn(2);

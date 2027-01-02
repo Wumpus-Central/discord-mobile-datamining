@@ -1,9 +1,9 @@
-// === Module 12335: useDrawerWidth ===
+// === Module 12346: useDrawerWidth ===
 
-// Module 12335 (useDrawerWidth)
+// Module 12346 (useDrawerWidth)
 import useChatLayoutDefault from "useChatLayout" /* 5547 */;
 import useBaseAppContainerDimensionsDefault from "useBaseAppContainerDimensions" /* 5549 */;
-import useFoldSeamDefault from "useFoldSeam" /* 12336 */;
+import useFoldSeamDefault from "useFoldSeam" /* 12347 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5768 */;
 
 const require = fn;

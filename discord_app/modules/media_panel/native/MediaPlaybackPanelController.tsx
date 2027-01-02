@@ -1,7 +1,7 @@
-// === Module 20698: MediaPlaybackPanelController ===
+// === Module 20711: MediaPlaybackPanelController ===
 
-// Module 20698 (MediaPlaybackPanelController)
-import MediaPlayerManagerDefault from "MediaPlayerManager" /* 17119 */;
+// Module 20711 (MediaPlaybackPanelController)
+import MediaPlayerManagerDefault from "MediaPlayerManager" /* 17124 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
@@ -9,9 +9,9 @@ import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5249 */;
 import VoicePanelStore from "VoicePanelStore" /* 8180 */;
 
 const require = fn;
-const MediaPlaybackPanelModes = fn(17120).MediaPlaybackPanelModes;
+const MediaPlaybackPanelModes = fn(17125).MediaPlaybackPanelModes;
 const ActivityPanelModes = fn(5582).ActivityPanelModes;
-const MorphablePanelModes = fn(12263).MorphablePanelModes;
+const MorphablePanelModes = fn(12274).MorphablePanelModes;
 const jsx = fn(21).jsx;
 let closure_12 = { code: "(function MediaPlaybackPanelControllerTsx1(){let[mode,workletMediaPlaybackPanelModesPip,workletMorphablePanelModesPip,workletMorphablePanelModesUndefined]=this.__closure;switch(mode.get()){case workletMediaPlaybackPanelModesPip:{return workletMorphablePanelModesPip;}default:{return workletMorphablePanelModesUndefined;}}})" };
 const size = fn(2);

@@ -1,17 +1,17 @@
-// === Module 17987: SettingsVoiceScreen ===
+// === Module 17992: SettingsVoiceScreen ===
 
-// Module 17987 (SettingsVoiceScreen)
+// Module 17992 (SettingsVoiceScreen)
 import util from "util" /* 1114 */;
 import shared from "shared" /* 5405 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import FastImageDefault from "FastImage" /* 6122 */;
 import useThemeDefault from "useTheme" /* 6215 */;
 import LegacyBaseButton from "LegacyBaseButton" /* 7190 */;
-import SettingBuilders from "SettingBuilders" /* 12539 */;
-import KrispLogo2 from "KrispLogo" /* 15074 */;
-import _modDef15075 from "module_15075" /* 15075 */;
-import _modDef15076 from "module_15076" /* 15076 */;
-import SettingLayoutDefault from "SettingLayout" /* 17348 */;
+import SettingBuilders from "SettingBuilders" /* 12550 */;
+import KrispLogo2 from "KrispLogo" /* 15078 */;
+import _modDef15079 from "module_15079" /* 15079 */;
+import _modDef15080 from "module_15080" /* 15080 */;
+import SettingLayoutDefault from "SettingLayout" /* 17353 */;
 import noop from "module_19" /* 19 */;
 import MediaEngineStore from "MediaEngineStore" /* 2140 */;
 import HelpdeskUtils from "HelpdeskUtils" /* 2198 */;
@@ -21,9 +21,9 @@ function KrispLogo() {
   const tmp = closure_12();
   const tmp4 = useThemeDefault();
   if (obj.isThemeLight(tmp4)) {
-    let tmp2Result = _modDef15075;
+    let tmp2Result = _modDef15079;
   } else {
-    tmp2Result = _modDef15076;
+    tmp2Result = _modDef15080;
   }
   const obj2 = { style: tmp.krisp, children: null };
   const obj3 = { style: tmp.logo, source: tmp2Result, accessibilityLabel: null };

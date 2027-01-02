@@ -33,7 +33,7 @@ function withSpring(_undefined2, Reanimated3DefaultSpringConfig, arg2) {
   } else {
     tmp3 = c1;
   }
-  return _undefined(_undefined2, tmp3, AppChannelTsx1);
+  return _undefined(_undefined2, tmp3, BalanceCounterTsx1);
 }
 const items1 = [tmp3, tmp4, tmp5, tmp6];
 withSpring.__closure = items1;

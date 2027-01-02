@@ -1,6 +1,6 @@
-// === Module 15764: orderMarketablePerksForDisplay ===
+// === Module 15768: orderMarketablePerksForDisplay ===
 
-// Module 15764 (orderMarketablePerksForDisplay)
+// Module 15768 (orderMarketablePerksForDisplay)
 import Powerups from "Powerups" /* 8618 */;
 import _slicedToArray from "module_32" /* 32 */;
 

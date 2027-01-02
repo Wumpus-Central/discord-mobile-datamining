@@ -1,6 +1,6 @@
-// === Module 11699: useGetThreadDraftSettings ===
+// === Module 11710: useGetThreadDraftSettings ===
 
-// Module 11699 (useGetThreadDraftSettings)
+// Module 11710 (useGetThreadDraftSettings)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import DraftStore from "DraftStore" /* 8450 */;
 

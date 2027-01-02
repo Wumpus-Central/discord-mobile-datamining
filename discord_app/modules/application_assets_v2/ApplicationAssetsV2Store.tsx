@@ -1,6 +1,6 @@
-// === Module 15645: ApplicationAssetsV2Store ===
+// === Module 15649: ApplicationAssetsV2Store ===
 
-// Module 15645 (ApplicationAssetsV2Store)
+// Module 15649 (ApplicationAssetsV2Store)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ApplicationWidgetConfigStore from "ApplicationWidgetConfigStore" /* 7991 */;

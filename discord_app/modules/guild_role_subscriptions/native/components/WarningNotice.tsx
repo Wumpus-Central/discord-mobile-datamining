@@ -1,6 +1,6 @@
-// === Module 21303: WarningNotice ===
+// === Module 21316: WarningNotice ===
 
-// Module 21303 (WarningNotice)
+// Module 21316 (WarningNotice)
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import components_Button_Button from "components/Button/Button" /* 5940 */;

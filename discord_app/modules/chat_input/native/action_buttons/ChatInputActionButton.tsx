@@ -1,6 +1,6 @@
-// === Module 11502: ChatInputActionButton ===
+// === Module 11506: ChatInputActionButton ===
 
-// Module 11502 (ChatInputActionButton)
+// Module 11506 (ChatInputActionButton)
 import nativeDefault from "native" /* 575 */;
 import useToken from "useToken" /* 5917 */;
 import Pressables from "Pressables" /* 7032 */;

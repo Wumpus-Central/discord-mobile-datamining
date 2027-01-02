@@ -1,6 +1,6 @@
-// === Module 12517: useSocialLayerStorefrontMobileAccountLinkingDisabled ===
+// === Module 12528: useSocialLayerStorefrontMobileAccountLinkingDisabled ===
 
-// Module 12517 (useSocialLayerStorefrontMobileAccountLinkingDisabled)
+// Module 12528 (useSocialLayerStorefrontMobileAccountLinkingDisabled)
 import SocialLayerStorefrontStore from "SocialLayerStorefrontStore" /* 7924 */;
 
 const require = globalThis.__r;

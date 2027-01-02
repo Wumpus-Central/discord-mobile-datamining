@@ -1,16 +1,16 @@
-// === Module 12321: conjureBackgroundFrames ===
+// === Module 12332: conjureBackgroundFrames ===
 
-// Module 12321 (conjureBackgroundFrames)
+// Module 12332 (conjureBackgroundFrames)
 import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5581 */;
 import getChannelIdForEmbeddedSurfaceDefault from "getChannelIdForEmbeddedSurface" /* 5588 */;
 import conjureDMAppChannel from "conjureDMAppChannel" /* 7908 */;
 import leaveFrame from "leaveFrame" /* 8040 */;
-import FramesActionCreatorsDefault from "FramesActionCreators" /* 10110 */;
-import conjurePinnedUseModeFrame from "conjurePinnedUseModeFrame" /* 12301 */;
-import validateConjureAppFrame from "validateConjureAppFrame" /* 12302 */;
-import conjureBackgroundFrameRules from "conjureBackgroundFrameRules" /* 12309 */;
-import frameRunsInBackgroundDefault from "frameRunsInBackground" /* 12310 */;
-import conjureBackgroundFramePlatformDefault from "conjureBackgroundFramePlatform" /* 12312 */;
+import FramesActionCreatorsDefault from "FramesActionCreators" /* 10111 */;
+import conjurePinnedUseModeFrame from "conjurePinnedUseModeFrame" /* 12312 */;
+import validateConjureAppFrame from "validateConjureAppFrame" /* 12313 */;
+import conjureBackgroundFrameRules from "conjureBackgroundFrameRules" /* 12320 */;
+import frameRunsInBackgroundDefault from "frameRunsInBackground" /* 12321 */;
+import conjureBackgroundFramePlatformDefault from "conjureBackgroundFramePlatform" /* 12323 */;
 import noop from "module_19" /* 19 */;
 import FramesStore from "FramesStore" /* 5579 */;
 import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1196 */;

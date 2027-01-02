@@ -1,14 +1,14 @@
-// === Module 13543: useCheckpointCharacterReferencedAssets ===
+// === Module 13552: useCheckpointCharacterReferencedAssets ===
 
-// Module 13543 (useCheckpointCharacterReferencedAssets)
-import CheckpointCharacterTextureUtils from "CheckpointCharacterTextureUtils" /* 13374 */;
-import CheckpointCharacterTextureAssets from "CheckpointCharacterTextureAssets" /* 13375 */;
+// Module 13552 (useCheckpointCharacterReferencedAssets)
+import CheckpointCharacterTextureUtils from "CheckpointCharacterTextureUtils" /* 13383 */;
+import CheckpointCharacterTextureAssets from "CheckpointCharacterTextureAssets" /* 13384 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const tex_wireframe_spritesheet = "tex_wireframe_spritesheet";
 let set = new Set([1, 9]);
-const keys = Object.keys(fn(13375).CHECKPOINT_CHARACTER_TEXTURE_NAME_TO_ASSET);
+const keys = Object.keys(fn(13384).CHECKPOINT_CHARACTER_TEXTURE_NAME_TO_ASSET);
 let closure_5 = keys.map((name) => {
   const obj = { name, role: CheckpointCharacterTextureUtils.getCheckpointCharacterTextureRole(name), swapKey: null };
   let combined = name;

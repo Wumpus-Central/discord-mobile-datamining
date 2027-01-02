@@ -1,7 +1,7 @@
-// === Module 17177: useProfileEditorBadges ===
+// === Module 17182: useProfileEditorBadges ===
 
-// Module 17177 (useProfileEditorBadges)
-import PendingBadgeSettings from "PendingBadgeSettings" /* 16555 */;
+// Module 17182 (useProfileEditorBadges)
+import PendingBadgeSettings from "PendingBadgeSettings" /* 16560 */;
 import noop from "module_19" /* 19 */;
 import BadgeDirectoryStore from "BadgeDirectoryStore" /* 9096 */;
 

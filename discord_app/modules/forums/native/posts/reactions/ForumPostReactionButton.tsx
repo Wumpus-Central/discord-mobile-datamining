@@ -1,6 +1,6 @@
-// === Module 11690: ForumPostReactionButton ===
+// === Module 11701: ForumPostReactionButton ===
 
-// Module 11690 (ForumPostReactionButton)
+// Module 11701 (ForumPostReactionButton)
 import nativeDefault from "native" /* 575 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
 import util from "util" /* 1114 */;
@@ -11,11 +11,11 @@ import Text_Text from "Text/Text" /* 5926 */;
 import Pressables from "Pressables" /* 7032 */;
 import EmojiDefault from "Emoji" /* 7799 */;
 import MessageReactionsTypes from "MessageReactionsTypes" /* 8631 */;
-import useNativeForumPostHandlersDefault from "useNativeForumPostHandlers" /* 11691 */;
-import reactions_ReactionUtils from "reactions/ReactionUtils" /* 12112 */;
-import useEmojiColorPalette from "useEmojiColorPalette" /* 12136 */;
-import useReactionPermissionsDefault from "useReactionPermissions" /* 12175 */;
-import AnimatedCounterDefault from "AnimatedCounter" /* 12177 */;
+import useNativeForumPostHandlersDefault from "useNativeForumPostHandlers" /* 11702 */;
+import reactions_ReactionUtils from "reactions/ReactionUtils" /* 12123 */;
+import useEmojiColorPalette from "useEmojiColorPalette" /* 12147 */;
+import useReactionPermissionsDefault from "useReactionPermissions" /* 12186 */;
+import AnimatedCounterDefault from "AnimatedCounter" /* 12188 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

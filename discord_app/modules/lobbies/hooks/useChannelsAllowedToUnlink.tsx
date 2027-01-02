@@ -1,6 +1,6 @@
-// === Module 20971: useChannelsAllowedToUnlink ===
+// === Module 20984: useChannelsAllowedToUnlink ===
 
-// Module 20971 (useChannelsAllowedToUnlink)
+// Module 20984 (useChannelsAllowedToUnlink)
 import GuildChannelStore from "GuildChannelStore" /* 5329 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
 

@@ -1,9 +1,9 @@
-// === Module 10020: UserSearchUtils ===
+// === Module 10021: UserSearchUtils ===
 
-// Module 10020 (UserSearchUtils)
+// Module 10021 (UserSearchUtils)
 import StringUtils from "StringUtils" /* 2162 */;
 import UserUtilsDefault from "UserUtils" /* 5599 */;
-import FriendSuggestionStore from "FriendSuggestionStore" /* 10021 */;
+import FriendSuggestionStore from "FriendSuggestionStore" /* 10022 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
 

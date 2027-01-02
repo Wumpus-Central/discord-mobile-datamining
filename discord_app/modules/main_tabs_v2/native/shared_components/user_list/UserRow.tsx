@@ -1,6 +1,6 @@
-// === Module 10823: UserRow ===
+// === Module 10824: UserRow ===
 
-// Module 10823 (UserRow)
+// Module 10824 (UserRow)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
@@ -15,20 +15,20 @@ import ChatIcon from "ChatIcon" /* 6962 */;
 import CheckmarkLargeIcon from "CheckmarkLargeIcon" /* 7046 */;
 import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8192 */;
 import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 8195 */;
-import PhoneCallIcon from "PhoneCallIcon" /* 9312 */;
-import FriendSuggestionActionCreatorsDefault from "FriendSuggestionActionCreators" /* 10022 */;
-import BoostGemIcon from "BoostGemIcon" /* 10344 */;
-import PeopleUtilsDefault from "PeopleUtils" /* 10825 */;
-import GameRelationshipActionCreatorsDefault from "GameRelationshipActionCreators" /* 10826 */;
-import ActivityStatusDefault from "ActivityStatus" /* 10830 */;
-import ActionButtonDefault from "ActionButton" /* 10851 */;
-import XLargeIcon from "XLargeIcon" /* 10852 */;
-import CrownIcon from "CrownIcon" /* 10855 */;
+import PhoneCallIcon from "PhoneCallIcon" /* 9313 */;
+import FriendSuggestionActionCreatorsDefault from "FriendSuggestionActionCreators" /* 10023 */;
+import BoostGemIcon from "BoostGemIcon" /* 10345 */;
+import PeopleUtilsDefault from "PeopleUtils" /* 10826 */;
+import GameRelationshipActionCreatorsDefault from "GameRelationshipActionCreators" /* 10827 */;
+import ActivityStatusDefault from "ActivityStatus" /* 10831 */;
+import ActionButtonDefault from "ActionButton" /* 10852 */;
+import XLargeIcon from "XLargeIcon" /* 10853 */;
+import CrownIcon from "CrownIcon" /* 10856 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
-import FriendSuggestionStore from "FriendSuggestionStore" /* 10021 */;
+import FriendSuggestionStore from "FriendSuggestionStore" /* 10022 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import PresenceStore from "PresenceStore" /* 5787 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
@@ -62,7 +62,7 @@ let closure_25 = async function _handleCall(arg0) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -204,7 +204,7 @@ const jsxProd = fn(21);
 ({ jsx: closure_16, jsxs: closure_17, Fragment: closure_18 } = jsxProd);
 const PlatformUtils = fn(1363);
 if (PlatformUtils.isIOS()) {
-  let obj = { lineHeight: "diversity" };
+  let obj = { lineHeight: "DARK" };
 }
 let closure_20 = { CALL: "call", MESSAGE: "message", ACCEPT: "accept", DECLINE: "decline", CANCEL: "cancel", ACCEPT_SUGGESTION: "accept-suggestion", IGNORE_SUGGESTION: "ignore-suggestion", TOGGLE: "toggle" };
 let createStyles = fn(5398);
@@ -425,7 +425,7 @@ export default noop.memo(function UserRow(type) {
         const intl3 = util.intl;
         obj27.text = utils_StringUtils.truncateText(intl3.string(util.t.OYkgVk), 8);
         obj27.onPress = function onPress() {
-          const obj2 = { userId: closure_1_26.current.id, context: { location: status }, type: "JSON", fromFriendSuggestion: null };
+          const obj2 = { userId: closure_1_26.current.id, context: { location: status }, type: "Icon", fromFriendSuggestion: null };
           user(NONE[22]).addRelationship(obj2);
           obj = user(NONE[22]);
           const obj3 = { location: status };
@@ -514,7 +514,7 @@ export default noop.memo(function UserRow(type) {
       if (constants.DECLINE !== actionName) {
         if (constants.CANCEL !== actionName) {
           if (constants.ACCEPT_SUGGESTION === actionName) {
-            const obj4 = { userId: user.id, context: null, type: "JSON", fromFriendSuggestion: null };
+            const obj4 = { userId: user.id, context: null, type: "Icon", fromFriendSuggestion: null };
             const obj7 = { location: Friends_v2 };
             obj4.context = obj7;
             RelationshipActionCreatorsDefault.addRelationship(obj4);

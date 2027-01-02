@@ -1,6 +1,6 @@
-// === Module 14817: OutboundPromotionCard ===
+// === Module 14821: OutboundPromotionCard ===
 
-// Module 14817 (OutboundPromotionCard)
+// Module 14821 (OutboundPromotionCard)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5834 */;

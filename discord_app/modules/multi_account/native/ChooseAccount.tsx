@@ -1,6 +1,6 @@
-// === Module 18801: ChooseAccount ===
+// === Module 18806: ChooseAccount ===
 
-// Module 18801 (ChooseAccount)
+// Module 18806 (ChooseAccount)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
@@ -12,8 +12,8 @@ const require = globalThis.__r;
 
 require = fn;
 const View = fn(17).View;
-const MultiAccountTokenStatus = fn(14032).MultiAccountTokenStatus;
-let Constants = fn(14033);
+const MultiAccountTokenStatus = fn(14039).MultiAccountTokenStatus;
+let Constants = fn(14040);
 ({ MAX_ACCOUNTS: metroImportDefault, MultiAccountSwitchLocation: closure_8 } = Constants);
 Constants = fn(1071);
 ({ AnalyticEvents: closure_9, AuthStates: closure_10 } = Constants);
@@ -41,7 +41,7 @@ export default function ChooseAccount() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -94,11 +94,11 @@ export default function ChooseAccount() {
           if (value) {
             tmp2(5835).hideActionSheet();
             const obj = tmp2(5835);
-            tmp5(14036).removeAccount(closure_129_0.id);
-            const obj2 = tmp5(14036);
+            tmp5(14043).removeAccount(closure_129_0.id);
+            const obj2 = tmp5(14043);
           }
           c4 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } catch (tmp23) {
         c4 = tmp;
@@ -131,8 +131,8 @@ export default function ChooseAccount() {
             multiAccountUsers(1259).track(constants3.LOGIN_VIEWED, { source: "choose_account_user_invalid" });
             const obj2 = multiAccountUsers(1259);
           } else {
-            closure_1_2(14036).switchAccount(tmp.id, undefined, constants2.CHOOSE_ACCOUNT);
-            const obj = closure_1_2(14036);
+            closure_1_2(14043).switchAccount(tmp.id, undefined, constants2.CHOOSE_ACCOUNT);
+            const obj = closure_1_2(14043);
           }
           return tmp4;
         },
@@ -153,8 +153,8 @@ export default function ChooseAccount() {
               closure_1_1(1259).track(constants3.LOGIN_VIEWED, { source: "choose_account_user_invalid" });
               const obj2 = closure_1_1(1259);
             } else {
-              closure_1_2(14036).switchAccount(tmp.id, undefined, constants2.CHOOSE_ACCOUNT);
-              const obj = closure_1_2(14036);
+              closure_1_2(14043).switchAccount(tmp.id, undefined, constants2.CHOOSE_ACCOUNT);
+              const obj = closure_1_2(14043);
             }
             return tmp4;
           };
@@ -180,8 +180,8 @@ export default function ChooseAccount() {
         },
         children: null
       };
-      const tmp = multiAccountUsers(16007);
-      obj2.children = closure_1_11(user(1189).Icon, { size: user(1189).Icon.Sizes.SMALL_20, source: multiAccountUsers(9491), disableColor: true });
+      const tmp = multiAccountUsers(16011);
+      obj2.children = closure_1_11(user(1189).Icon, { size: user(1189).Icon.Sizes.SMALL_20, source: multiAccountUsers(9492), disableColor: true });
       obj.trailing = closure_1_11(user(7032).PressableOpacity, obj2);
       return closure_1_11(tmp, obj, user.id);
     }),
@@ -189,7 +189,7 @@ export default function ChooseAccount() {
   ];
   let obj6 = { leading: null, label: null, labelStyle: null, onPress: null };
   const tmp2 = multiAccountUsers(7513);
-  obj6.leading = closure_11(require("Form").FormRow.Icon, { themedColor: multiAccountUsers(575).colors.TEXT_LINK, size: require("native").Icon.Sizes.SMALL_20, source: multiAccountUsers(18802) });
+  obj6.leading = closure_11(require("Form").FormRow.Icon, { themedColor: multiAccountUsers(575).colors.TEXT_LINK, size: require("native").Icon.Sizes.SMALL_20, source: multiAccountUsers(18807) });
   let intl3 = require("util").intl;
   obj6.label = intl3.string(require("util").t.bPP34Q);
   obj6.labelStyle = tmp.addAccountLabel;

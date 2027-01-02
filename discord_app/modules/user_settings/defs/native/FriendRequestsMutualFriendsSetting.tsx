@@ -1,16 +1,16 @@
-// === Module 17651: FriendRequestsMutualFriendsSetting ===
+// === Module 17656: FriendRequestsMutualFriendsSetting ===
 
-// Module 17651 (FriendRequestsMutualFriendsSetting)
+// Module 17656 (FriendRequestsMutualFriendsSetting)
 import util from "util" /* 1114 */;
 import FlagUtilsAll from "FlagUtils" /* 1410 */;
 import UserSettings from "UserSettings" /* 5226 */;
 import UserSettingsUtils from "UserSettingsUtils" /* 7531 */;
-import useParentalControlSettings from "useParentalControlSettings" /* 17487 */;
+import useParentalControlSettings from "useParentalControlSettings" /* 17492 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const FriendSourceFlags = fn(1071).FriendSourceFlags;
-const SettingBuilders = fn(12539);
+const SettingBuilders = fn(12550);
 const toggle = SettingBuilders.createToggle({
   useTitle() {
     const intl = util.intl;

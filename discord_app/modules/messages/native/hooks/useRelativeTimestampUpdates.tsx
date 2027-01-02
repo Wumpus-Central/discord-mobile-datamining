@@ -1,10 +1,10 @@
-// === Module 12605: useRelativeTimestampUpdates ===
+// === Module 12616: useRelativeTimestampUpdates ===
 
-// Module 12605 (useRelativeTimestampUpdates)
+// Module 12616 (useRelativeTimestampUpdates)
 import DurationsDefault from "Durations" /* 1088 */;
 import MarkupTypes from "MarkupTypes" /* 5960 */;
 import TimestampUtils from "TimestampUtils" /* 6916 */;
-import useFormattedTimestamp from "useFormattedTimestamp" /* 11642 */;
+import useFormattedTimestamp from "useFormattedTimestamp" /* 11653 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

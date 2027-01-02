@@ -1,8 +1,8 @@
-// === Module 17142: useRequestGatewaySocket ===
+// === Module 17147: useRequestGatewaySocket ===
 
-// Module 17142 (useRequestGatewaySocket)
-import DiscordAppStateDefault from "DiscordAppState" /* 10064 */;
-import RequestGatewaySocketAll from "RequestGatewaySocket" /* 11712 */;
+// Module 17147 (useRequestGatewaySocket)
+import DiscordAppStateDefault from "DiscordAppState" /* 10065 */;
+import RequestGatewaySocketAll from "RequestGatewaySocket" /* 11723 */;
 import noop from "module_19" /* 19 */;
 
 const size = fn(2);

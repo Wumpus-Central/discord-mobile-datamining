@@ -1,6 +1,6 @@
-// === Module 20084: Search ===
+// === Module 20097: Search ===
 
-// Module 20084 (Search)
+// Module 20097 (Search)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/Search.tsx");

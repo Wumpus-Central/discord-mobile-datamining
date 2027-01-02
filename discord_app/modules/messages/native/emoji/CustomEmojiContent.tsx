@@ -1,6 +1,6 @@
-// === Module 11801: CustomEmojiContent ===
+// === Module 11812: CustomEmojiContent ===
 
-// Module 11801 (CustomEmojiContent)
+// Module 11812 (CustomEmojiContent)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
@@ -10,11 +10,11 @@ import RoleSubscriptionEmojiUtilsAll from "RoleSubscriptionEmojiUtils" /* 5352 *
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 6117 */;
 import openUserSettings from "openUserSettings" /* 8442 */;
-import StarOutlineIcon from "StarOutlineIcon" /* 10086 */;
-import StarIcon from "StarIcon" /* 10088 */;
-import openPremiumModalDefault from "openPremiumModal" /* 10452 */;
-import EmojiActionCreators from "EmojiActionCreators" /* 11799 */;
-import guild_GuildUtils from "guild/GuildUtils" /* 11804 */;
+import StarOutlineIcon from "StarOutlineIcon" /* 10087 */;
+import StarIcon from "StarIcon" /* 10089 */;
+import openPremiumModalDefault from "openPremiumModal" /* 10453 */;
+import EmojiActionCreators from "EmojiActionCreators" /* 11810 */;
+import guild_GuildUtils from "guild/GuildUtils" /* 11815 */;
 import noop from "module_19" /* 19 */;
 import SubscriptionRoleStore from "SubscriptionRoleStore" /* 5353 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5768 */;
@@ -208,7 +208,7 @@ export default function CustomEmojiContent(emojiNode) {
     if (sourceType !== isFavoriteEmoji.PACK) {
       const obj17 = { accessibilityLabel: null, style: null, onPress: null, children: null };
       function handleOpenEmojiOptionsMenu() {
-        ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(11803, dependencyMap.paths), "EmojiOptionsActionSheet", { emojiSrc: emojiNode.src }, "stack");
+        ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(11814, dependencyMap.paths), "EmojiOptionsActionSheet", { emojiSrc: emojiNode.src }, "stack");
       }
       const intl4 = tmp2(nonce[27]).intl;
       obj17.accessibilityLabel = intl4.string(tmp2(nonce[27]).t.PdRCRg);

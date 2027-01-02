@@ -1,20 +1,20 @@
-// === Module 12585: conjureProjectLinkCard ===
+// === Module 12596: conjureProjectLinkCard ===
 
-// Module 12585 (conjureProjectLinkCard)
+// Module 12596 (conjureProjectLinkCard)
 import ConjureProjectTypes from "ConjureProjectTypes" /* 5553 */;
 import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8645 */;
 import enhanced_role_colors_EnhancedRoleColorUtils from "enhanced_role_colors/EnhancedRoleColorUtils" /* 8646 */;
 import createDisplayNameStylesMobile from "createDisplayNameStylesMobile" /* 8648 */;
-import ConjureMobileExperiment from "ConjureMobileExperiment" /* 9927 */;
-import conjureShareApplicationDefault from "conjureShareApplication" /* 12586 */;
-import conjureSharedProjectSurfaces from "conjureSharedProjectSurfaces" /* 12587 */;
+import ConjureMobileExperiment from "ConjureMobileExperiment" /* 9928 */;
+import conjureShareApplicationDefault from "conjureShareApplication" /* 12597 */;
+import conjureSharedProjectSurfaces from "conjureSharedProjectSurfaces" /* 12598 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import UserStore from "UserStore" /* 1392 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
-import ConjureSharedProjectStore from "ConjureSharedProjectStore" /* 12584 */;
+import ConjureSharedProjectStore from "ConjureSharedProjectStore" /* 12595 */;
 
 require = fn;
 function readConjureProjectLinkCard(applicationId, ticket, memo2) {

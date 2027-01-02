@@ -1,6 +1,6 @@
-// === Module 20893: AppStoreConsentReinstatement ===
+// === Module 20906: AppStoreConsentReinstatement ===
 
-// Module 20893 (AppStoreConsentReinstatement)
+// Module 20906 (AppStoreConsentReinstatement)
 import LoggerDefault from "Logger" /* 3 */;
 import AppStoreAgeSignalReport from "AppStoreAgeSignalReport" /* 8395 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
@@ -83,7 +83,7 @@ let closure_9 = async function _settleAppStoreConsentReinstatement() {
       let obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "Icon", done: null };
     }
   } else {
     try {
@@ -157,7 +157,7 @@ let closure_9 = async function _settleAppStoreConsentReinstatement() {
                                         const obj2 = { value, done: true };
                                         return obj2;
                                       } else {
-                                        return { value: "JSON", done: null };
+                                        return { value: "Icon", done: null };
                                       }
                                     } else {
                                       try {
@@ -210,7 +210,7 @@ let closure_9 = async function _settleAppStoreConsentReinstatement() {
                                             return obj;
                                           }
                                           c3 = 3;
-                                          return { value: "JSON", done: null };
+                                          return { value: "Icon", done: null };
                                         }
                                       } catch (tmp15) {
                                         c3 = tmp;
@@ -333,7 +333,7 @@ export function beginAppStoreConsentReinstatement() {
                 let obj2 = { value, done: true };
                 return obj2;
               } else {
-                return { value: "JSON", done: null };
+                return { value: "Icon", done: null };
               }
             } else {
               try {
@@ -364,7 +364,7 @@ export function beginAppStoreConsentReinstatement() {
                                     const obj2 = { value, done: true };
                                     return obj2;
                                   } else {
-                                    return { value: "JSON", done: null };
+                                    return { value: "Icon", done: null };
                                   }
                                 } else {
                                   try {

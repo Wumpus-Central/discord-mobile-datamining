@@ -1,11 +1,11 @@
-// === Module 16000: ShareAttachments ===
+// === Module 16004: ShareAttachments ===
 
-// Module 16000 (ShareAttachments)
+// Module 16004 (ShareAttachments)
 import nativeDefault from "native" /* 575 */;
 import ColorUtils from "ColorUtils" /* 5395 */;
 import LinearGradientDefault from "LinearGradient" /* 5953 */;
 import utils_UploadUtils from "utils/UploadUtils" /* 6747 */;
-import AttachmentPreviewDefault from "AttachmentPreview" /* 11472 */;
+import AttachmentPreviewDefault from "AttachmentPreview" /* 11469 */;
 import noop from "module_19" /* 19 */;
 import module_1662 from "module_1662" /* 1662 */;
 

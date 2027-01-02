@@ -1,6 +1,6 @@
-// === Module 17620: ConnectedAccount ===
+// === Module 17625: ConnectedAccount ===
 
-// Module 17620 (ConnectedAccount)
+// Module 17625 (ConnectedAccount)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native2 from "native" /* 1189 */;
@@ -20,11 +20,11 @@ import TableSwitchRow from "TableSwitchRow" /* 7880 */;
 import authorizeConnectionDefault from "authorizeConnection" /* 8090 */;
 import InlineNotice from "InlineNotice" /* 8271 */;
 import IconButton from "IconButton" /* 8274 */;
-import XLargeBoldIcon from "XLargeBoldIcon" /* 9565 */;
-import InfoBoxDefault from "InfoBox" /* 12524 */;
-import shouldWarnConnectedAccountTwoWayDefault from "shouldWarnConnectedAccountTwoWay" /* 17621 */;
-import XboxTwoWayLinkUpsell from "XboxTwoWayLinkUpsell" /* 17622 */;
-import PlayStationTwoWayLinkUpsell from "PlayStationTwoWayLinkUpsell" /* 17625 */;
+import XLargeBoldIcon from "XLargeBoldIcon" /* 9566 */;
+import InfoBoxDefault from "InfoBox" /* 12535 */;
+import shouldWarnConnectedAccountTwoWayDefault from "shouldWarnConnectedAccountTwoWay" /* 17626 */;
+import XboxTwoWayLinkUpsell from "XboxTwoWayLinkUpsell" /* 17627 */;
+import PlayStationTwoWayLinkUpsell from "PlayStationTwoWayLinkUpsell" /* 17630 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -480,36 +480,36 @@ prototype["renderMetadata"] = function renderMetadata() {
     const createdAtDate = account(7859).getCreatedAtDate(metadata[MetadataFields.CREATED_AT], tmp2);
     const type = account.type;
     if (constants2.REDDIT === type) {
-      let redditMetadataItems = tmp3(12697).generateRedditMetadataItems(metadata);
-      const tmp3Result = tmp3(12697);
+      let redditMetadataItems = tmp3(12708).generateRedditMetadataItems(metadata);
+      const tmp3Result = tmp3(12708);
     } else if (constants2.STEAM === type) {
-      redditMetadataItems = tmp3(12697).generateSteamMetadataItems(metadata);
-      const tmp3Result7 = tmp3(12697);
+      redditMetadataItems = tmp3(12708).generateSteamMetadataItems(metadata);
+      const tmp3Result7 = tmp3(12708);
     } else if (constants2.LETTERBOXD === type) {
-      redditMetadataItems = tmp3(12697).generateLetterboxdMetadataItems(metadata);
-      const tmp3Result8 = tmp3(12697);
+      redditMetadataItems = tmp3(12708).generateLetterboxdMetadataItems(metadata);
+      const tmp3Result8 = tmp3(12708);
     } else {
       if (constants2.BLUESKY !== type) {
         if (constants2.TWITTER !== type) {
           if (constants2.MASTODON !== type) {
             if (constants2.EBAY === type) {
-              redditMetadataItems = tmp3(12697).generateEbayMetadataItems(metadata);
-              const tmp3Result9 = tmp3(12697);
+              redditMetadataItems = tmp3(12708).generateEbayMetadataItems(metadata);
+              const tmp3Result9 = tmp3(12708);
             } else if (constants2.PAYPAL === type) {
-              redditMetadataItems = tmp3(12697).generatePaypalMetadataItems(metadata);
-              const tmp3Result10 = tmp3(12697);
+              redditMetadataItems = tmp3(12708).generatePaypalMetadataItems(metadata);
+              const tmp3Result10 = tmp3(12708);
             } else {
               redditMetadataItems = [];
               if (constants2.TIKTOK === type) {
-                redditMetadataItems = tmp3(12697).generateTikTokMetadataItems(metadata);
-                const tmp3Result11 = tmp3(12697);
+                redditMetadataItems = tmp3(12708).generateTikTokMetadataItems(metadata);
+                const tmp3Result11 = tmp3(12708);
               }
             }
           }
         }
       }
-      redditMetadataItems = tmp3(12697).generateTwitterMetadataItems(metadata);
-      const tmp3Result12 = tmp3(12697);
+      redditMetadataItems = tmp3(12708).generateTwitterMetadataItems(metadata);
+      const tmp3Result12 = tmp3(12708);
     }
     if (null !== createdAtDate) {
       let obj = { variant: "body-xs/normal", color: "interactive-text-default", children: null };
@@ -587,7 +587,7 @@ prototype["renderMetadata"] = function renderMetadata() {
       if (self.state.metadataAlreadyRefreshed) {
         let tmp20Result = closure_15(tmp3(9013).CheckmarkLargeBoldIcon, { size: "sm" });
       } else {
-        tmp20Result = closure_15(tmp3(13066).RefreshIcon, { size: "sm" });
+        tmp20Result = closure_15(tmp3(13077).RefreshIcon, { size: "sm" });
       }
       const obj12 = { size: "sm", variant: "icon-only", icon: tmp20Result, accessibilityLabel: null, onPress: null, disabled: null };
       const intl3 = tmp3(1114).intl;

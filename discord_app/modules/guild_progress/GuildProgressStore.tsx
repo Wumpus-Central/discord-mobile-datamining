@@ -1,6 +1,6 @@
-// === Module 14110: GuildProgressStore ===
+// === Module 14117: GuildProgressStore ===
 
-// Module 14110 (GuildProgressStore)
+// Module 14117 (GuildProgressStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
@@ -23,7 +23,7 @@ function completeStep(guild_id, CHANNEL) {
   }
   return tmp;
 }
-const Steps = fn(14103).Steps;
+const Steps = fn(14110).Steps;
 const dependencyMap = {};
 const PersistedStore = initializeDefault.PersistedStore;
 class GuildProgressStore extends PersistedStore {

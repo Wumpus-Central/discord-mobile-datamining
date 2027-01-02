@@ -1,8 +1,8 @@
-// === Module 16484: UserProfileEditNoteModal ===
+// === Module 16488: UserProfileEditNoteModal ===
 
-// Module 16484 (UserProfileEditNoteModal)
+// Module 16488 (UserProfileEditNoteModal)
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5974 */;
-import UserProfileEditNote from "UserProfileEditNote" /* 16485 */;
+import UserProfileEditNote from "UserProfileEditNote" /* 16489 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

@@ -147,9 +147,6 @@ function newMessageFromHistory(ts) {
   if (null != ts.settings_request) {
     tmp.settingsRequest = ts.settings_request;
   }
-  if (tmp14) {
-    tmp.intake = ts.intake;
-  }
   let steps = ts.steps;
   if (steps == null) {
     steps = [];
@@ -157,21 +154,21 @@ function newMessageFromHistory(ts) {
   const iter = steps[Symbol.iterator]();
   const nextResult = iter.next();
   while (iter !== undefined) {
-    let tmp16 = nextResult;
-    let tmp17 = "publish_schedule_proposal" === nextResult.kind;
-    if (tmp17) {
-      tmp17 = null != tmp16.publish_schedule_proposal;
+    let tmp15 = nextResult;
+    let tmp16 = "publish_schedule_proposal" === nextResult.kind;
+    if (tmp16) {
+      tmp16 = null != tmp15.publish_schedule_proposal;
     }
-    if (tmp17) {
-      tmp.publishScheduleProposal = tmp16.publish_schedule_proposal;
+    if (tmp16) {
+      tmp.publishScheduleProposal = tmp15.publish_schedule_proposal;
     }
-    let tmp21 = "awaiting_user" === tmp16.kind;
-    if (tmp21) {
-      tmp21 = "secrets" === tmp16.action;
+    let tmp20 = "awaiting_user" === tmp15.kind;
+    if (tmp20) {
+      tmp20 = "secrets" === tmp15.action;
     }
-    if (tmp21) {
+    if (tmp20) {
       let obj3 = { action: null };
-      obj3.action = tmp16.action;
+      obj3.action = tmp15.action;
       tmp.awaitingUser = obj3;
     }
     continue;

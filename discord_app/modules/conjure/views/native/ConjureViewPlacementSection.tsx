@@ -1,6 +1,6 @@
-// === Module 19718: ConjureViewPlacementSection ===
+// === Module 19730: ConjureViewPlacementSection ===
 
-// Module 19718 (ConjureViewPlacementSection)
+// Module 19730 (ConjureViewPlacementSection)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
@@ -10,8 +10,8 @@ import TrashIcon from "TrashIcon" /* 6142 */;
 import TextInput from "TextInput" /* 7136 */;
 import ConjureViewsTypes from "ConjureViewsTypes" /* 8008 */;
 import IconButton from "IconButton" /* 8274 */;
-import ChevronLargeDownIcon from "ChevronLargeDownIcon" /* 15779 */;
-import ConjurePrivateAppChannelCheckboxDefault from "ConjurePrivateAppChannelCheckbox" /* 19716 */;
+import ChevronLargeDownIcon from "ChevronLargeDownIcon" /* 15783 */;
+import ConjurePrivateAppChannelCheckboxDefault from "ConjurePrivateAppChannelCheckbox" /* 19728 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -72,7 +72,7 @@ function ViewPicker(label) {
   }
   const items1 = [
     label(label(5926).Text, { variant: "body-sm/medium", color: str, style: tmp.pickerLabel, children: label }),
-    label(label(10251).ContextMenu, {
+    label(label(10252).ContextMenu, {
       items: memo,
       title: label,
       enabled: !disabled,

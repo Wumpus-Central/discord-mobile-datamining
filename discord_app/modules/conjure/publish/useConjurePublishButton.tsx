@@ -1,6 +1,6 @@
-// === Module 19640: useConjurePublishButton ===
+// === Module 19665: useConjurePublishButton ===
 
-// Module 19640 (useConjurePublishButton)
+// Module 19665 (useConjurePublishButton)
 import util from "util" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import useConjurePublishActionDefault from "useConjurePublishAction" /* 11090 */;

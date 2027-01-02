@@ -1,10 +1,10 @@
-// === Module 10748: PremiumGiftWishlistBanner ===
+// === Module 10749: PremiumGiftWishlistBanner ===
 
-// Module 10748 (PremiumGiftWishlistBanner)
+// Module 10749 (PremiumGiftWishlistBanner)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5978 */;
-import WishlistBannerUtils from "WishlistBannerUtils" /* 10753 */;
+import WishlistBannerUtils from "WishlistBannerUtils" /* 10754 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 
@@ -116,7 +116,7 @@ export function PremiumGiftWishlistBanner(giftRecipient) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {

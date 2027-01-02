@@ -1,6 +1,6 @@
-// === Module 15715: GuildSelector ===
+// === Module 15719: GuildSelector ===
 
-// Module 15715 (GuildSelector)
+// Module 15719 (GuildSelector)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
@@ -41,8 +41,8 @@ export default function GuildSelector(disabled) {
       onGuildChange(dependencyMap[6]).hideActionSheet(GuildSelector);
     };
     obj2.selectedItem = selectedGuildId;
-    obj.openLazy(asyncRequireImpl(9375, dependencyMap.paths), GuildSelector, obj2);
-    const tmp = asyncRequireImpl(9375, dependencyMap.paths);
+    obj.openLazy(asyncRequireImpl(9376, dependencyMap.paths), GuildSelector, obj2);
+    const tmp = asyncRequireImpl(9376, dependencyMap.paths);
   }, items);
   let found = guilds.find((id) => id.id === selectedGuildId);
   let obj = { style: tmp.selectorGroup, children: null };

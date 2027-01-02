@@ -1,17 +1,17 @@
-// === Module 17232: UserProfileEditorV2MainPage ===
+// === Module 17237: UserProfileEditorV2MainPage ===
 
-// Module 17232 (UserProfileEditorV2MainPage)
+// Module 17237 (UserProfileEditorV2MainPage)
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7519 */;
 import UserProfileSettingsActionCreators from "UserProfileSettingsActionCreators" /* 8903 */;
-import useSafeAreaAvoidingInputsDefault from "useSafeAreaAvoidingInputs" /* 11469 */;
-import useProfileEditorBadgesDefault from "useProfileEditorBadges" /* 17177 */;
-import useScrollToUserProfileEditFormSectionDefault from "useScrollToUserProfileEditFormSection" /* 17233 */;
-import UserProfileEditFormTextFieldDefault from "UserProfileEditFormTextField" /* 17234 */;
-import UserProfilePrimaryGuildEditButtonDefault from "UserProfilePrimaryGuildEditButton" /* 17235 */;
-import UserProfileBadgesEditButtonDefault from "UserProfileBadgesEditButton" /* 17240 */;
+import useSafeAreaAvoidingInputsDefault from "useSafeAreaAvoidingInputs" /* 11466 */;
+import useProfileEditorBadgesDefault from "useProfileEditorBadges" /* 17182 */;
+import useScrollToUserProfileEditFormSectionDefault from "useScrollToUserProfileEditFormSection" /* 17238 */;
+import UserProfileEditFormTextFieldDefault from "UserProfileEditFormTextField" /* 17239 */;
+import UserProfilePrimaryGuildEditButtonDefault from "UserProfilePrimaryGuildEditButton" /* 17240 */;
+import UserProfileBadgesEditButtonDefault from "UserProfileBadgesEditButton" /* 17245 */;
 import noop from "module_19" /* 19 */;
-import ProfileCustomizationNavigationStore from "ProfileCustomizationNavigationStore" /* 10646 */;
+import ProfileCustomizationNavigationStore from "ProfileCustomizationNavigationStore" /* 10647 */;
 import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8900 */;
 import UserProfileStore from "UserProfileStore" /* 8042 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
@@ -199,8 +199,8 @@ function GuildProfileFields(user) {
   const items1 = [UserProfileStore];
   const stateFromStores1 = user(504).useStateFromStores(items1, () => UserProfileStore.getGuildMemberProfile(user.id, id));
   const obj3 = user(504);
-  const canEditNickname = user(16068).useGuildActionSheetPermissions(guild).canEditNickname;
-  const obj4 = user(16068);
+  const canEditNickname = user(16072).useGuildActionSheetPermissions(guild).canEditNickname;
+  const obj4 = user(16072);
   const obj6 = { style: tmp.fields, children: null };
   const result = id(2183).canUsePremiumGuildMemberProfile(user);
   const obj7 = { inputRef: nameRef, label: null, errorMessage: null, value: null, onFocus: null, onChange: null, placeholder: null, maxLength: null, disabled: null };
@@ -222,7 +222,7 @@ function GuildProfileFields(user) {
   obj7.onChange = function onChange(nickname) {
     return UserProfileSettingsActionCreators.setPendingChanges({ guildId: id, nickname });
   };
-  const tmp13 = id(17234);
+  const tmp13 = id(17239);
   obj7.placeholder = id(5599).getName(user);
   obj7.maxLength = maxLength;
   let tmp15 = !canEditNickname;
@@ -269,7 +269,7 @@ function GuildProfileFields(user) {
   obj8.placeholder = str2;
   obj8.maxLength = maxLength2;
   obj8.disabled = disabled;
-  items2[1] = closure_15(id(17234), obj8);
+  items2[1] = closure_15(id(17239), obj8);
   let tmp12Result = null;
   if (result) {
     const obj9 = { inputRef: bioRef, label: null, errorMessage: null, description: null, value: null, onFocus: null, onChange: null, placeholder: null, maxLength: null, numberOfLines: 5, disabled: null };
@@ -309,8 +309,8 @@ function GuildProfileFields(user) {
     obj9.placeholder = str4;
     obj9.maxLength = bioMaxLength;
     obj9.disabled = disabled;
-    tmp12Result = closure_15(tmp8(17234), obj9);
-    const tmp8Result4 = tmp8(17234);
+    tmp12Result = closure_15(tmp8(17239), obj9);
+    const tmp8Result4 = tmp8(17239);
   }
   items2[2] = tmp12Result;
   obj6.children = items2;
@@ -385,5 +385,5 @@ export default function UserProfileEditorV2MainPage(arg0) {
     }
     return tmp14;
   }
-  tmp6 = stateFromStores1(17246)(stateFromStores1);
+  tmp6 = stateFromStores1(17251)(stateFromStores1);
 };

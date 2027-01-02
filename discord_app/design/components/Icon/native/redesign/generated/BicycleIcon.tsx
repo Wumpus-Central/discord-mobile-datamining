@@ -1,9 +1,9 @@
-// === Module 11818: BicycleIcon ===
+// === Module 11829: BicycleIcon ===
 
-// Module 11818 (BicycleIcon)
+// Module 11829 (BicycleIcon)
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage from "BaseIconImage" /* 6121 */;
-import _mod11819 from "module_11819" /* 11819 */;
+import _mod11830 from "module_11830" /* 11830 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function BicycleIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod11819, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod11830, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

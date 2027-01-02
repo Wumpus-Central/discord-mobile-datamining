@@ -1,6 +1,6 @@
-// === Module 19766: askConjureToRemoveBotPermissions ===
+// === Module 19778: askConjureToRemoveBotPermissions ===
 
-// Module 19766 (askConjureToRemoveBotPermissions)
+// Module 19778 (askConjureToRemoveBotPermissions)
 import util from "util" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import conjureBotPermissions from "conjureBotPermissions" /* 7993 */;

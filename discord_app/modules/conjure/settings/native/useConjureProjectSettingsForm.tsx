@@ -135,7 +135,7 @@ export default function useConjureProjectSettingsForm(projectId, arg1) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -163,7 +163,7 @@ export default function useConjureProjectSettingsForm(projectId, arg1) {
         } else if (1 === tmp7) {
           sharingMode = 0;
           c3 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         } else if (arg0 === 1) {
           c3 = 3;
           throw value;
@@ -174,7 +174,7 @@ export default function useConjureProjectSettingsForm(projectId, arg1) {
             v2(sharingMode[19])(obj);
           } else {
             c3 = 3;
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         }
         sharingMode = 0;

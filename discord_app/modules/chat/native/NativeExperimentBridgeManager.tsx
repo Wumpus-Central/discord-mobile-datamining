@@ -1,14 +1,14 @@
-// === Module 21461: NativeExperimentBridgeManager ===
+// === Module 21474: NativeExperimentBridgeManager ===
 
-// Module 21461 (NativeExperimentBridgeManager)
+// Module 21474 (NativeExperimentBridgeManager)
 import initialize from "initialize" /* 504 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
-import IOSAnchoredChatScrollerExperiment from "IOSAnchoredChatScrollerExperiment" /* 10034 */;
-import NativeUserDefaultsModuleDefault from "NativeUserDefaultsModule" /* 10035 */;
-import YYTextReplacementExperiment from "YYTextReplacementExperiment" /* 12226 */;
-import NotificationLoadMessagesExperimentDefault from "NotificationLoadMessagesExperiment" /* 21462 */;
+import IOSAnchoredChatScrollerExperiment from "IOSAnchoredChatScrollerExperiment" /* 10035 */;
+import NativeUserDefaultsModuleDefault from "NativeUserDefaultsModule" /* 10036 */;
+import YYTextReplacementExperiment from "YYTextReplacementExperiment" /* 12237 */;
+import NotificationLoadMessagesExperimentDefault from "NotificationLoadMessagesExperiment" /* 21475 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ApexExperimentStore from "ApexExperimentStore" /* 1249 */;
 import LocaleStore from "LocaleStore" /* 2199 */;
@@ -44,7 +44,7 @@ let closure_11 = async function _initializeExperiments() {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "Icon", done: null };
     }
   } else {
     try {
@@ -75,7 +75,7 @@ let closure_11 = async function _initializeExperiments() {
         closure_128_9 = true;
         closure_128_10();
         c2 = 3;
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } catch (tmp10) {
       c2 = tmp;

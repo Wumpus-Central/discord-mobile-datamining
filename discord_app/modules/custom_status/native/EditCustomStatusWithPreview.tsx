@@ -1,6 +1,6 @@
-// === Module 15407: EditCustomStatusWithPreview ===
+// === Module 15411: EditCustomStatusWithPreview ===
 
-// Module 15407 (EditCustomStatusWithPreview)
+// Module 15411 (EditCustomStatusWithPreview)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
@@ -14,11 +14,11 @@ import ChatInputUtils from "ChatInputUtils" /* 5992 */;
 import Pressables from "Pressables" /* 7032 */;
 import NavigatorHeader from "NavigatorHeader" /* 7051 */;
 import _modDef7487 from "module_7487" /* 7487 */;
-import openEmojiPickerActionSheet from "openEmojiPickerActionSheet" /* 12124 */;
-import setCustomStatusDefault from "setCustomStatus" /* 15411 */;
-import removeCustomStatusDefault from "removeCustomStatus" /* 15413 */;
-import maybeShowUnsavedChangesAlertDefault from "maybeShowUnsavedChangesAlert" /* 15414 */;
-import CustomStatusPreviewDefault from "CustomStatusPreview" /* 15415 */;
+import openEmojiPickerActionSheet from "openEmojiPickerActionSheet" /* 12135 */;
+import setCustomStatusDefault from "setCustomStatus" /* 15415 */;
+import removeCustomStatusDefault from "removeCustomStatus" /* 15417 */;
+import maybeShowUnsavedChangesAlertDefault from "maybeShowUnsavedChangesAlert" /* 15418 */;
+import CustomStatusPreviewDefault from "CustomStatusPreview" /* 15419 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1392 */;
@@ -268,7 +268,7 @@ function EditCustomStatusWithPreview(navigation) {
     obj18.label = intl3.string(tmp6(tmp7[11]).t["+14vvU"]);
     obj18.onPress = function handlePressClearAfter() {
       ChatInputUtils.dismissKeyboard();
-      ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(15427, dependencyMap.paths), "ClearAfterOptionsActionSheet", { initialValue: first2, onChange });
+      ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(15431, dependencyMap.paths), "ClearAfterOptionsActionSheet", { initialValue: first2, onChange });
     };
     const obj19 = { variant: "body-sm/medium", children: tmp10(tmp7[39])(first2) };
     obj18.trailing = callback1(tmp6(tmp7[30]).Text, obj19);
@@ -306,7 +306,7 @@ function EditCustomStatusWithPreview(navigation) {
 }
 get_ActivityIndicator = fn(17);
 ({ ScrollView: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
-const STATUS_MAX_LENGTH = fn(15408).STATUS_MAX_LENGTH;
+const STATUS_MAX_LENGTH = fn(15412).STATUS_MAX_LENGTH;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_9, AnalyticsSections: closure_10, NOOP: closure_11, Fonts } = Constants);
 const EmojiIntention = fn(1395).EmojiIntention;

@@ -1,6 +1,6 @@
-// === Module 14869: VideoSpinnerTimer ===
+// === Module 14873: VideoSpinnerTimer ===
 
-// Module 14869 (VideoSpinnerTimer)
+// Module 14873 (VideoSpinnerTimer)
 import LoggerDefault from "Logger" /* 3 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import TimeUtils from "TimeUtils" /* 5607 */;

@@ -1,10 +1,10 @@
-// === Module 19466: ContactSuggestionActions ===
+// === Module 19491: ContactSuggestionActions ===
 
-// Module 19466 (ContactSuggestionActions)
+// Module 19491 (ContactSuggestionActions)
 import nativeDefault from "native" /* 575 */;
 import _modDef1662 from "module_1662" /* 1662 */;
-import AddFriendsScreenUtils from "AddFriendsScreenUtils" /* 18900 */;
-import _modDef19467 from "module_19467" /* 19467 */;
+import AddFriendsScreenUtils from "AddFriendsScreenUtils" /* 18905 */;
+import _modDef19492 from "module_19492" /* 19492 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -312,7 +312,7 @@ export function ContactSuggestionActions(user) {
   const items10 = [tmp.icon, animatedStyle];
   obj8.style = items10;
   const tmp2Result2 = require("module_1662");
-  obj8.children = c5(require("native").Icon, { source: _modDef19467, color: tmp.icon.color });
+  obj8.children = c5(require("native").Icon, { source: _modDef19492, color: tmp.icon.color });
   const items11 = [c5(_modDef1662.View, obj8), ];
   const obj10 = { style: animatedStyle1, children: null };
   const obj11 = { variant: "secondary", size: str, grow: false, text: null, onPress: null };

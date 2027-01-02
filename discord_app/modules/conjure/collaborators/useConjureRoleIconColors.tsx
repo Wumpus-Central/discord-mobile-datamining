@@ -1,8 +1,8 @@
-// === Module 19695: useConjureRoleIconColors ===
+// === Module 19705: useConjureRoleIconColors ===
 
-// Module 19695 (useConjureRoleIconColors)
+// Module 19705 (useConjureRoleIconColors)
 import _modDef671 from "module_671" /* 671 */;
-import conjureRoleDisplayColor2 from "conjureRoleDisplayColor" /* 19696 */;
+import conjureRoleDisplayColor2 from "conjureRoleDisplayColor" /* 19706 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 

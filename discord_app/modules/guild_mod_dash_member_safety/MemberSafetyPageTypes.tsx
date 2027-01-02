@@ -1,6 +1,6 @@
-// === Module 19606: MemberSafetyPageTypes ===
+// === Module 19631: MemberSafetyPageTypes ===
 
-// Module 19606 (MemberSafetyPageTypes)
+// Module 19631 (MemberSafetyPageTypes)
 import MemberVerificationTypes from "MemberVerificationTypes" /* 5771 */;
 import size from "module_2" /* 2 */;
 

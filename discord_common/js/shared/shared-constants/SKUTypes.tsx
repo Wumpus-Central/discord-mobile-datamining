@@ -1,6 +1,6 @@
-// === Module 17022: SKUTypes ===
+// === Module 17027: SKUTypes ===
 
-// Module 17022 (SKUTypes)
+// Module 17027 (SKUTypes)
 import size from "module_2" /* 2 */;
 
 const obj = { SKU_CREATE_CHOICES: new Set([2, 3, 5]), GIFTABLE: null, BUNDLES: null, SUBSCRIPTIONS: null };

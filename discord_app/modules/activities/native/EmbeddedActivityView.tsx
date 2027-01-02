@@ -1,11 +1,11 @@
-// === Module 14916: EmbeddedActivityView ===
+// === Module 14920: EmbeddedActivityView ===
 
-// Module 14916 (EmbeddedActivityView)
+// Module 14920 (EmbeddedActivityView)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5970 */;
-import leaveEmbeddedActivity from "leaveEmbeddedActivity" /* 10114 */;
-import doesOrientationMatchLockStateDefault from "doesOrientationMatchLockState" /* 14917 */;
-import activityWebViewController from "activityWebViewController" /* 14921 */;
+import leaveEmbeddedActivity from "leaveEmbeddedActivity" /* 10115 */;
+import doesOrientationMatchLockStateDefault from "doesOrientationMatchLockState" /* 14921 */;
+import activityWebViewController from "activityWebViewController" /* 14925 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -102,7 +102,7 @@ function EmbeddedActivityWebView(applicationId) {
   const merged = Object.assign(applicationId, Object.assign({ deepLinkQueryParams: 0, applicationId: 0 }));
   ({ iframeId, shellBridgeSecret } = _slicedToArray(noop.useState(() => activityWebViewController.getOrCreateActivityWebViewController(applicationId)), 1)[0]);
   const merged1 = Object.assign(merged);
-  return closure_13(applicationId(14943).BaseEmbeddedAppWebView, { iframeId, shellBridgeSecret, deepLinkQueryParams: applicationId.deepLinkQueryParams, applicationId });
+  return closure_13(applicationId(14947).BaseEmbeddedAppWebView, { iframeId, shellBridgeSecret, deepLinkQueryParams: applicationId.deepLinkQueryParams, applicationId });
 }
 let closure_3 = ["ui_density"];
 get_ActivityIndicator = fn(17);

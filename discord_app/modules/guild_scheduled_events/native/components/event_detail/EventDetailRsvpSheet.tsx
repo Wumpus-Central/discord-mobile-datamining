@@ -1,6 +1,6 @@
-// === Module 9492: EventDetailRsvpSheet ===
+// === Module 9493: EventDetailRsvpSheet ===
 
-// Module 9492 (EventDetailRsvpSheet)
+// Module 9493 (EventDetailRsvpSheet)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import Text_Text from "Text/Text" /* 5926 */;
@@ -8,8 +8,8 @@ import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 59
 import FastImageDefault from "FastImage" /* 6122 */;
 import BottomSheetModal from "BottomSheetModal" /* 7162 */;
 import Form from "Form" /* 8421 */;
-import StageSparkleDefault from "StageSparkle" /* 9493 */;
-import _modDef9496 from "module_9496" /* 9496 */;
+import StageSparkleDefault from "StageSparkle" /* 9494 */;
+import _modDef9497 from "module_9497" /* 9497 */;
 import noop from "module_19" /* 19 */;
 import PresenceStore from "PresenceStore" /* 5787 */;
 import UserStore from "UserStore" /* 1392 */;
@@ -21,7 +21,7 @@ function EmptyDisplay(arg0) {
   const obj = { style: null, children: null };
   items = [closure_9().emptyDisplayContainer, style];
   obj.style = items;
-  const obj2 = { icon: _modDef9496 };
+  const obj2 = { icon: _modDef9497 };
   const items1 = [metroImportDefault(StageSparkleDefault, obj2), children];
   obj.children = items1;
   return React5(View, obj);
@@ -46,7 +46,7 @@ function RemainingUsersRow(remainingUsersGroup) {
   const tmp = closure_9();
   const obj = { DEPRECATED_style: tmp.userListRow, leading: null, label: null };
   const obj2 = { style: tmp.remainingUsersIconContainer, children: null };
-  const obj3 = { source: _modDef9496, style: tmp.remainingUsersIcon };
+  const obj3 = { source: _modDef9497, style: tmp.remainingUsersIcon };
   obj2.children = metroImportDefault(FastImageDefault, obj3);
   obj.leading = metroImportDefault(View, obj2);
   const intl = util.intl;
@@ -109,7 +109,7 @@ const memoResult = noop.memo(function UserRow(eventUser) {
   }
   obj6.nick = nick;
   ({ userName: obj5.usernameStyle, userName: obj5.nicknameStyle } = tmp);
-  obj3.label = closure_7(analyticsLocations(9497), obj6);
+  obj3.label = closure_7(analyticsLocations(9498), obj6);
   obj3.onPress = function onPress() {
     showUserProfileActionSheetDefault({ userId: eventUser.user_id, sourceAnalyticsLocations: analyticsLocations });
   };

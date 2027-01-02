@@ -1,6 +1,6 @@
-// === Module 13084: conjureShareLinkMaxAges ===
+// === Module 13095: conjureShareLinkMaxAges ===
 
-// Module 13084 (conjureShareLinkMaxAges)
+// Module 13095 (conjureShareLinkMaxAges)
 import util from "util" /* 1114 */;
 import size from "module_2" /* 2 */;
 

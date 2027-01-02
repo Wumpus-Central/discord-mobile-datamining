@@ -1,13 +1,13 @@
-// === Module 15839: PoggermodeStore ===
+// === Module 15843: PoggermodeStore ===
 
-// Module 15839 (PoggermodeStore)
+// Module 15843 (PoggermodeStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1109 */;
-import PoggermodeUtils from "PoggermodeUtils" /* 15840 */;
+import PoggermodeUtils from "PoggermodeUtils" /* 15844 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;
-import PoggermodeSettingsStore from "PoggermodeSettingsStore" /* 15827 */;
+import PoggermodeSettingsStore from "PoggermodeSettingsStore" /* 15831 */;
 
 require = fn;
 function updateCombo(userId) {
@@ -82,7 +82,7 @@ function updateCombo(userId) {
     }
   }
 }
-const PoggermodeConstants = fn(15828);
+const PoggermodeConstants = fn(15832);
 ({ ShakeLevel: hasOwnProperty, ShakeLocation: closure_6 } = PoggermodeConstants);
 const ComponentActions = fn(1071).ComponentActions;
 const set = new Set();

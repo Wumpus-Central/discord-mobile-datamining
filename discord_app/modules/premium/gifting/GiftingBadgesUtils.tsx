@@ -1,6 +1,6 @@
-// === Module 10704: GiftingBadgesUtils ===
+// === Module 10705: GiftingBadgesUtils ===
 
-// Module 10704 (GiftingBadgesUtils)
+// Module 10705 (GiftingBadgesUtils)
 import util from "util" /* 1114 */;
 import _modDef3031 from "module_3031" /* 3031 */;
 import BadgeId from "BadgeId" /* 8981 */;

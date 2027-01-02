@@ -1,16 +1,16 @@
-// === Module 11636: MarkupMessagePreviewReactRules ===
+// === Module 11647: MarkupMessagePreviewReactRules ===
 
-// Module 11636 (MarkupMessagePreviewReactRules)
+// Module 11647 (MarkupMessagePreviewReactRules)
 import utils_PlatformUtils from "utils/PlatformUtils" /* 1363 */;
 import SpoilerDefault from "Spoiler" /* 5962 */;
 import FastImageDefault from "FastImage" /* 6122 */;
 import MarkupRulesDefault from "MarkupRules" /* 6895 */;
 import MarkupRulesUtils from "MarkupRulesUtils" /* 7016 */;
 import IconSize from "IconSize" /* 7155 */;
-import ChannelListLayout from "ChannelListLayout" /* 11630 */;
-import MarkupReactGameMentionRule from "MarkupReactGameMentionRule" /* 11637 */;
-import HighlightTextDefault from "HighlightText" /* 11639 */;
-import TimestampDefault from "Timestamp" /* 11641 */;
+import ChannelListLayout from "ChannelListLayout" /* 11641 */;
+import MarkupReactGameMentionRule from "MarkupReactGameMentionRule" /* 11648 */;
+import HighlightTextDefault from "HighlightText" /* 11650 */;
+import TimestampDefault from "Timestamp" /* 11652 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -162,7 +162,7 @@ function createMessagePreviewReactRules(customEmojiSize) {
   obj[num(5960).AST_KEY.MENTION] = obj15;
   const obj16 = {};
   const merged13 = Object.assign(MarkupRulesDefault.RULES[num(undefined, 5960).AST_KEY.CHANNEL_MENTION]);
-  obj16.react = num(11640).inlineChannelMentionReact;
+  obj16.react = num(11651).inlineChannelMentionReact;
   obj[num(5960).AST_KEY.CHANNEL_MENTION] = obj16;
   const obj17 = {};
   const merged14 = Object.assign(MarkupRulesDefault.RULES[num(undefined, 5960).AST_KEY.ATTACHMENT_LINK]);
@@ -178,7 +178,7 @@ function createMessagePreviewReactRules(customEmojiSize) {
   obj18.react = defaultReactFn;
   obj[num(5960).AST_KEY.SOUNDBOARD] = obj18;
   obj[num(5960).AST_KEY.GUILD] = { react: defaultReactFn };
-  const obj19 = { react: num(11640).createInlineChannelReact("\u{1F4AC}") };
+  const obj19 = { react: num(11651).createInlineChannelReact("\u{1F4AC}") };
   obj[num(5960).AST_KEY.CHANNEL] = obj19;
   const obj21 = {};
   const merged16 = Object.assign(MarkupRulesDefault.RULES[num(undefined, 5960).AST_KEY.COMMAND_MENTION]);

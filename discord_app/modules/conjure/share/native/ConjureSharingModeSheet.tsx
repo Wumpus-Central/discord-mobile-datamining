@@ -10,7 +10,7 @@ import noop from "module_19" /* 19 */;
 require = fn;
 const jsx = fn(21).jsx;
 const ConjureSharingModeSheet = "ConjureSharingModeSheet";
-let obj = { collaborators: fn(6986).LockIcon, link: fn(6131).LinkIcon, public: fn(9422).GlobeEarthIcon };
+let obj = { collaborators: fn(6986).LockIcon, link: fn(6131).LinkIcon, public: fn(9423).GlobeEarthIcon };
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/share/native/ConjureSharingModeSheet.tsx");
 

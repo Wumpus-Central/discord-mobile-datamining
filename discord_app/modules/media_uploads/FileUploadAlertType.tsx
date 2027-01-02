@@ -1,6 +1,6 @@
-// === Module 10193: FileUploadAlertType ===
+// === Module 10194: FileUploadAlertType ===
 
-// Module 10193 (FileUploadAlertType)
+// Module 10194 (FileUploadAlertType)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/media_uploads/FileUploadAlertType.tsx");

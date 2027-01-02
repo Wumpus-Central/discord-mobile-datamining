@@ -1,6 +1,6 @@
-// === Module 12305: RPCHelpers ===
+// === Module 12316: RPCHelpers ===
 
-// Module 12305 (RPCHelpers)
+// Module 12316 (RPCHelpers)
 import applyDefault from "apply" /* 12 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;
@@ -12,8 +12,8 @@ import MessageActionCreatorsDefault from "MessageActionCreators" /* 6229 */;
 import transformUserDefault from "transformUser" /* 7963 */;
 import transformAvatarDecorationDefault from "transformAvatarDecoration" /* 7964 */;
 import RPCErrorDefault from "RPCError" /* 7965 */;
-import transformMessage from "transformMessage" /* 12306 */;
-import LeakyBucketDefault from "LeakyBucket" /* 12308 */;
+import transformMessage from "transformMessage" /* 12317 */;
+import LeakyBucketDefault from "LeakyBucket" /* 12319 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
 import ApplicationRecord from "ApplicationRecord" /* 2151 */;
@@ -59,7 +59,7 @@ let closure_27 = async function _validateSocketApplication(arg0, arg1, arg2) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -184,7 +184,7 @@ let closure_28 = async function _processSocketThrottlers(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "Icon", done: null };
     }
   } else {
     try {
@@ -231,7 +231,7 @@ let closure_28 = async function _processSocketThrottlers(arg0) {
       } else {
         c6 = 0;
         c7 = 3;
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } catch (tmp26) {
       closure_5 = tmp26;

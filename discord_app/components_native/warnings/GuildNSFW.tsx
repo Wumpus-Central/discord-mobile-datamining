@@ -1,9 +1,9 @@
-// === Module 12257: GuildNSFW ===
+// === Module 12268: GuildNSFW ===
 
-// Module 12257 (GuildNSFW)
+// Module 12268 (GuildNSFW)
 import GuildActionCreatorsDefault from "GuildActionCreators" /* 6801 */;
 import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8208 */;
-import GatedContentDefault from "GatedContent" /* 12258 */;
+import GatedContentDefault from "GatedContent" /* 12269 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import noop from "module_19" /* 19 */;
 import GuildStore from "GuildStore" /* 5262 */;

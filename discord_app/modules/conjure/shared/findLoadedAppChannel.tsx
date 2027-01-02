@@ -1,6 +1,6 @@
-// === Module 13052: findLoadedAppChannel ===
+// === Module 13063: findLoadedAppChannel ===
 
-// Module 13052 (findLoadedAppChannel)
+// Module 13063 (findLoadedAppChannel)
 import ChannelStore from "ChannelStore" /* 5250 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
 

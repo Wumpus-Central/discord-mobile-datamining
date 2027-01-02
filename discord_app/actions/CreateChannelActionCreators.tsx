@@ -1,6 +1,6 @@
-// === Module 9401: CreateChannelActionCreators ===
+// === Module 9402: CreateChannelActionCreators ===
 
-// Module 9401 (CreateChannelActionCreators)
+// Module 9402 (CreateChannelActionCreators)
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1267 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;
 import TypeUtils from "TypeUtils" /* 5261 */;

@@ -1,6 +1,6 @@
-// === Module 19055: SearchableDestinationListRow ===
+// === Module 19060: SearchableDestinationListRow ===
 
-// Module 19055 (SearchableDestinationListRow)
+// Module 19060 (SearchableDestinationListRow)
 import formatResults from "formatResults" /* 9224 */;
 import sortByMatchScore from "sortByMatchScore" /* 9226 */;
 import noop from "module_19" /* 19 */;
@@ -26,8 +26,8 @@ export default function SearchableDestinationListRow(result) {
       const obj = {};
       const merged1 = Object.assign(merged);
       obj.user = record;
-      const tmp18 = onPressDestination(10823);
-      obj.type = tmp2(10020).getRelationshipType(record.id);
+      const tmp18 = onPressDestination(10824);
+      obj.type = tmp2(10021).getRelationshipType(record.id);
       obj.onPress = fn;
       return <tmp18 />;
     } else if (tmp2(9226).AutocompleterResultTypes.GROUP_DM === type) {
@@ -35,7 +35,7 @@ export default function SearchableDestinationListRow(result) {
       const merged2 = Object.assign(merged);
       obj2.channel = record;
       obj2.onPress = fn;
-      return jsx(onPressDestination(10878), {});
+      return jsx(onPressDestination(10879), {});
     } else {
       if (tmp2(9226).AutocompleterResultTypes.TEXT_CHANNEL !== type) {
         if (tmp2(9226).AutocompleterResultTypes.VOICE_CHANNEL !== type) {
@@ -46,7 +46,7 @@ export default function SearchableDestinationListRow(result) {
       const merged3 = Object.assign(merged);
       obj3.channel = record;
       obj3.onPress = fn;
-      return jsx(onPressDestination(10880), {});
+      return jsx(onPressDestination(10881), {});
     }
   }
 };

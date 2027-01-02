@@ -1,7 +1,7 @@
-// === Module 13676: CustomTypingIndicatorGlyph ===
+// === Module 13683: CustomTypingIndicatorGlyph ===
 
-// Module 13676 (CustomTypingIndicatorGlyph)
-import CustomTypingIndicatorAnimatedEmojiDefault from "CustomTypingIndicatorAnimatedEmoji" /* 13677 */;
+// Module 13683 (CustomTypingIndicatorGlyph)
+import CustomTypingIndicatorAnimatedEmojiDefault from "CustomTypingIndicatorAnimatedEmoji" /* 13684 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;

@@ -1,6 +1,6 @@
-// === Module 19804: conjureSecretsRequests ===
+// === Module 19816: conjureSecretsRequests ===
 
-// Module 19804 (conjureSecretsRequests)
+// Module 19816 (conjureSecretsRequests)
 import util from "util" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import conjureWorkerFetch from "conjureWorkerFetch" /* 8035 */;
@@ -23,7 +23,7 @@ let closure_7 = async function _submitProjectSecrets(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -63,7 +63,7 @@ let closure_7 = async function _submitProjectSecrets(arg0) {
                 throw new closure_131_5("secret request expired");
               } else if (closure_130_0.ok) {
                 c6 = 3;
-                return { value: "JSON", done: null };
+                return { value: "Icon", done: null };
               } else {
                 closure_130_1 = null;
                 c4 = 1;

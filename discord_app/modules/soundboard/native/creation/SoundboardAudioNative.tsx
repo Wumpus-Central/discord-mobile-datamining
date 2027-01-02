@@ -1,6 +1,6 @@
-// === Module 21085: SoundboardAudioNative ===
+// === Module 21098: SoundboardAudioNative ===
 
-// Module 21085 (SoundboardAudioNative)
+// Module 21098 (SoundboardAudioNative)
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import DeviceUtils from "DeviceUtils" /* 5355 */;
 import _slicedToArray from "module_32" /* 32 */;
@@ -34,7 +34,7 @@ let closure_8 = async function _checkOpusEncoderAvailable(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -107,7 +107,7 @@ let closure_11 = async function _isSoundboardSoundCreationSupported() {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "Icon", done: null };
     }
   } else {
     try {
@@ -206,7 +206,7 @@ export function useIsSoundboardSoundCreationSupported() {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -240,7 +240,7 @@ export function useIsSoundboardSoundCreationSupported() {
               tmp2(closure_128_0);
             }
             c3 = 3;
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         } catch (tmp13) {
           c3 = tmp;

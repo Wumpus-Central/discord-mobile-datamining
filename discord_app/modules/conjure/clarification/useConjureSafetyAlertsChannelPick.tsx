@@ -1,10 +1,10 @@
-// === Module 19893: useConjureSafetyAlertsChannelPick ===
+// === Module 19905: useConjureSafetyAlertsChannelPick ===
 
-// Module 19893 (useConjureSafetyAlertsChannelPick)
+// Module 19905 (useConjureSafetyAlertsChannelPick)
 import GuildActionCreatorsDefault from "GuildActionCreators" /* 6801 */;
 import ConjureUtils from "ConjureUtils" /* 7906 */;
 import conjureAppInServer from "conjureAppInServer" /* 8041 */;
-import ConjureClarification from "ConjureClarification" /* 19728 */;
+import ConjureClarification from "ConjureClarification" /* 19740 */;
 import noop from "module_19" /* 19 */;
 import GuildChannelStore from "GuildChannelStore" /* 5329 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;

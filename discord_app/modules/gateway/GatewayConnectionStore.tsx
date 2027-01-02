@@ -6,11 +6,11 @@ import applyDefault from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
-import DiscordAppStateDefault from "DiscordAppState" /* 10064 */;
-import GatewaySocketSingleton from "GatewaySocketSingleton" /* 16188 */;
-import ConnectionStateDefault from "ConnectionState" /* 16200 */;
-import PauseGatewaySocketAll from "PauseGatewaySocket" /* 16221 */;
-import dispatchSocketMessageDefault from "dispatchSocketMessage" /* 16231 */;
+import DiscordAppStateDefault from "DiscordAppState" /* 10065 */;
+import GatewaySocketSingleton from "GatewaySocketSingleton" /* 16192 */;
+import ConnectionStateDefault from "ConnectionState" /* 16204 */;
+import PauseGatewaySocketAll from "PauseGatewaySocket" /* 16225 */;
+import dispatchSocketMessageDefault from "dispatchSocketMessage" /* 16235 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import PassTheControllerStore from "PassTheControllerStore" /* 5982 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
@@ -41,7 +41,7 @@ let closure_28 = async function _handleConnectionOpen(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -186,7 +186,7 @@ const Constants = fn(1071);
 ({ RTCConnectionStates: closure_17, AppStates: closure_18 } = Constants);
 const UserSettingsTypes = fn(1081).UserSettingsTypes;
 const MediaEngineContextTypes = fn(5603).MediaEngineContextTypes;
-fn(16188).socket.dispatcher.getDispatchHandler = dispatchSocketMessageDefault;
+fn(16192).socket.dispatcher.getDispatchHandler = dispatchSocketMessageDefault;
 let closure_22 = new LoggerDefault("ConnectionStore");
 let closure_23 = 0;
 let c24 = null;
@@ -530,9 +530,9 @@ const gatewayConnectionStore = new GatewayConnectionStore(DispatcherDefault, {
         const allActiveStreamKeys1 = StreamRTCConnectionStore.getAllActiveStreamKeys();
         const found = allActiveStreamKeys1.filter((item) => item !== closure_0);
         const item = found.forEach((item) => {
-          const socket = closure_0(16188).socket;
+          const socket = closure_0(16192).socket;
           if (socket.isSessionEstablished()) {
-            const socket2 = closure_0(16188).socket;
+            const socket2 = closure_0(16192).socket;
             socket2.streamDelete(item);
           }
         });

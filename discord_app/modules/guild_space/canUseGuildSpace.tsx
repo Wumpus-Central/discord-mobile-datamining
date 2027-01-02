@@ -1,7 +1,7 @@
-// === Module 10859: canUseGuildSpace ===
+// === Module 10860: canUseGuildSpace ===
 
-// Module 10859 (canUseGuildSpace)
-import GuildSpaceTypes from "GuildSpaceTypes" /* 10860 */;
+// Module 10860 (canUseGuildSpace)
+import GuildSpaceTypes from "GuildSpaceTypes" /* 10861 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
 

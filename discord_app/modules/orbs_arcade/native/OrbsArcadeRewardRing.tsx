@@ -1,6 +1,6 @@
-// === Module 17795: OrbsArcadeRewardRing ===
+// === Module 17800: OrbsArcadeRewardRing ===
 
-// Module 17795 (OrbsArcadeRewardRing)
+// Module 17800 (OrbsArcadeRewardRing)
 import _mod1662 from "module_1662" /* 1662 */;
 import noop from "module_19" /* 19 */;
 

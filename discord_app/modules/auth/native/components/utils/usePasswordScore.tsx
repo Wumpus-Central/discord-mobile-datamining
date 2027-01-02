@@ -1,6 +1,6 @@
-// === Module 18818: usePasswordScore ===
+// === Module 18823: usePasswordScore ===
 
-// Module 18818 (usePasswordScore)
+// Module 18823 (usePasswordScore)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -27,7 +27,7 @@ export function usePasswordScore(password) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {

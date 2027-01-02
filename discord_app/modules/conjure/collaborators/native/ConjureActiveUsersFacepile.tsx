@@ -1,6 +1,6 @@
-// === Module 19073: ConjureActiveUsersFacepile ===
+// === Module 19078: ConjureActiveUsersFacepile ===
 
-// Module 19073 (ConjureActiveUsersFacepile)
+// Module 19078 (ConjureActiveUsersFacepile)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
@@ -10,12 +10,12 @@ import _modDef4499 from "module_4499" /* 4499 */;
 import UserUtils from "UserUtils" /* 5599 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import timing_timing from "timing/timing" /* 5952 */;
-import useConjureOtherActiveUsers from "useConjureOtherActiveUsers" /* 11527 */;
-import AnimatedPressableOpacityDefault from "AnimatedPressableOpacity" /* 15332 */;
-import ConjurePreviewActivityProfileCardDefault from "ConjurePreviewActivityProfileCard" /* 19075 */;
+import useConjureOtherActiveUsers from "useConjureOtherActiveUsers" /* 11533 */;
+import AnimatedPressableOpacityDefault from "AnimatedPressableOpacity" /* 15336 */;
+import ConjurePreviewActivityProfileCardDefault from "ConjurePreviewActivityProfileCard" /* 19080 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
-import ConjurePreviewPresenceStore from "ConjurePreviewPresenceStore" /* 19074 */;
+import ConjurePreviewPresenceStore from "ConjurePreviewPresenceStore" /* 19079 */;
 
 const _modDef1662 = _mod1662;
 
@@ -279,7 +279,7 @@ export default function ConjureActiveUsersFacepile(projectId) {
     num = 3;
   }
   let stateFromStores;
-  const tmp = stateFromStores(11527)(projectId, guildId);
+  const tmp = stateFromStores(11533)(projectId, guildId);
   items = [ConjurePreviewPresenceStore];
   const items1 = [projectId];
   stateFromStores = projectId(504).useStateFromStores(items, () => ConjurePreviewPresenceStore.getRemoteEntries(projectId), items1);

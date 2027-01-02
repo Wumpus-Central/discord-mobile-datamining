@@ -1,11 +1,11 @@
-// === Module 18172: UserSettingsLocale ===
+// === Module 18177: UserSettingsLocale ===
 
-// Module 18172 (UserSettingsLocale)
+// Module 18177 (UserSettingsLocale)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import FastImageDefault from "FastImage" /* 6122 */;
 import TableRadioRow from "TableRadioRow" /* 7115 */;
-import flags from "flags" /* 18173 */;
+import flags from "flags" /* 18178 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import LocaleStore from "LocaleStore" /* 2199 */;
@@ -34,7 +34,7 @@ let closure_10 = async function _handleLanguageChange(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "Icon", done: null };
     }
   } else {
     try {
@@ -66,7 +66,7 @@ let closure_10 = async function _handleLanguageChange(arg0) {
       } else {
         closure_130_1(closure_130_2[8]).updateLocale(closure_129_0);
         c4 = 3;
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } catch (tmp14) {
       c4 = tmp;

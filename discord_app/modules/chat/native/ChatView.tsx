@@ -1,22 +1,22 @@
-// === Module 12250: ChatView ===
+// === Module 12261: ChatView ===
 
-// Module 12250 (ChatView)
+// Module 12261 (ChatView)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import ChatInputUtils from "ChatInputUtils" /* 5992 */;
-import LazyLoadedThreadManagerDefault from "LazyLoadedThreadManager" /* 11017 */;
-import SummaryActionCreators from "SummaryActionCreators" /* 12275 */;
-import ChatViewWrapperDefault from "ChatViewWrapper" /* 12280 */;
-import ChatViewStickyHeaderDefault from "ChatViewStickyHeader" /* 12389 */;
-import MessagesDefault from "Messages" /* 12494 */;
-import ChatInputDefault from "ChatInput" /* 13656 */;
-import JumpToPresentButtonDefault from "JumpToPresentButton" /* 13917 */;
-import ChatBeginningRowDefault from "ChatBeginningRow" /* 14102 */;
-import PortalKeyboardInlineComponentDefault from "PortalKeyboardInlineComponent" /* 14276 */;
-import ChatPlaceholderDefault from "ChatPlaceholder" /* 14277 */;
-import ChannelSafeAreaBottomDefault from "ChannelSafeAreaBottom" /* 14281 */;
-import VoiceMessageOverlayDefault from "VoiceMessageOverlay" /* 14284 */;
+import LazyLoadedThreadManagerDefault from "LazyLoadedThreadManager" /* 11018 */;
+import SummaryActionCreators from "SummaryActionCreators" /* 12286 */;
+import ChatViewWrapperDefault from "ChatViewWrapper" /* 12291 */;
+import ChatViewStickyHeaderDefault from "ChatViewStickyHeader" /* 12400 */;
+import MessagesDefault from "Messages" /* 12505 */;
+import ChatInputDefault from "ChatInput" /* 13665 */;
+import JumpToPresentButtonDefault from "JumpToPresentButton" /* 13924 */;
+import ChatBeginningRowDefault from "ChatBeginningRow" /* 14109 */;
+import PortalKeyboardInlineComponentDefault from "PortalKeyboardInlineComponent" /* 14283 */;
+import ChatPlaceholderDefault from "ChatPlaceholder" /* 14284 */;
+import ChannelSafeAreaBottomDefault from "ChannelSafeAreaBottom" /* 14288 */;
+import VoiceMessageOverlayDefault from "VoiceMessageOverlay" /* 14291 */;
 import noop from "module_19" /* 19 */;
 import GatewayConnectionStore from "GatewayConnectionStore" /* 5981 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
@@ -88,14 +88,14 @@ export default noop.memo(function ChatView(alwaysRespectKeyboard) {
   if (stateFromStores == null) {
     stateFromStores = null;
   }
-  const channelContentGate = flag(12251).useChannelContentGate(guildId, stateFromStores);
+  const channelContentGate = flag(12262).useChannelContentGate(guildId, stateFromStores);
   closure_12 = chatInputRef.useRef(channelId);
   chatInputRef.useRef(null);
   ref = chatInputRef.useRef(null);
   channelId(6885)(() => new channelId(isActive[15])());
-  const tmp10 = channelId(12273)(channelId);
+  const tmp10 = channelId(12284)(channelId);
   isResourceChannel = tmp10;
-  let obj3 = flag(12251);
+  let obj3 = flag(12262);
   const items3 = [MessageStore];
   const items4 = [channelId, tmp10];
   const stateFromStoresObject = flag(504).useStateFromStoresObject(items3, () => {
@@ -158,17 +158,17 @@ export default noop.memo(function ChatView(alwaysRespectKeyboard) {
   let obj4 = { profile: null, children: null };
   const tmp16 = stateFromStores;
   const tmp3Result = flag(504);
-  obj4.profile = flag(12591).Profiles.ChatView;
+  obj4.profile = flag(12602).Profiles.ChatView;
   let setInterstitial = closure_9;
-  const items10 = [closure_9(channelId(14288), { channelId, guildId }), , ];
+  const items10 = [closure_9(channelId(14292), { channelId, guildId }), , ];
   let setInterstitialResult = null;
   if (!flag2) {
-    setInterstitialResult = setInterstitial(tmp9(10820), { absolute: true });
+    setInterstitialResult = setInterstitial(tmp9(10821), { absolute: true });
   }
   items10[1] = setInterstitialResult;
   if (null != channelContentGate) {
-    let result = tmp3(12251).renderChannelContentGate(channelContentGate);
-    const tmp3Result2 = tmp3(12251);
+    let result = tmp3(12262).renderChannelContentGate(channelContentGate);
+    const tmp3Result2 = tmp3(12262);
     tmp9(9).setInterstitial(channelContentGate.kind);
     const tmp9Result = tmp9(9);
   } else {
@@ -236,12 +236,12 @@ export default noop.memo(function ChatView(alwaysRespectKeyboard) {
       setInterstitial("EmptyState");
     } else if (channel.isDirectory()) {
       let obj6 = { channel, guildId };
-      setInterstitialResult2 = setInterstitial(tmp9(14302), obj6);
+      setInterstitialResult2 = setInterstitial(tmp9(14306), obj6);
       tmp9(9).setInterstitial("GuildDirectory");
       const tmp9Result3 = tmp9(9);
     } else if (channel.isForumLikeChannel()) {
       let obj7 = { channel };
-      setInterstitialResult2 = setInterstitial(tmp9(14442), obj7);
+      setInterstitialResult2 = setInterstitial(tmp9(14446), obj7);
       tmp9(9).setInterstitial("ForumChannel");
       const tmp9Result4 = tmp9(9);
     } else {
@@ -250,5 +250,5 @@ export default noop.memo(function ChatView(alwaysRespectKeyboard) {
   }
   items10[2] = result;
   obj4.children = items10;
-  return tmp16(channelId(12591), obj4);
+  return tmp16(channelId(12602), obj4);
 });

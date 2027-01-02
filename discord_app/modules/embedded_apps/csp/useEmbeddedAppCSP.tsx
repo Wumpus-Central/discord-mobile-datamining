@@ -1,6 +1,6 @@
-// === Module 14944: useEmbeddedAppCSP ===
+// === Module 14948: useEmbeddedAppCSP ===
 
-// Module 14944 (useEmbeddedAppCSP)
+// Module 14948 (useEmbeddedAppCSP)
 import getURLForApplication from "getURLForApplication" /* 5584 */;
 import EmbeddedAppFramePolicyExperiment from "EmbeddedAppFramePolicyExperiment" /* 8021 */;
 import EmbeddedAppCSPActionCreators from "EmbeddedAppCSPActionCreators" /* 8022 */;
@@ -38,7 +38,7 @@ let closure_2 = asyncGeneratorStep(async (arg0) => {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "Icon", done: null };
     }
   } else {
     try {
@@ -66,7 +66,7 @@ let closure_2 = asyncGeneratorStep(async (arg0) => {
         return obj;
       }
       c1 = 3;
-      return { value: "JSON", done: null };
+      return { value: "Icon", done: null };
     } catch (tmp9) {
       c1 = tmp;
       throw tmp9;

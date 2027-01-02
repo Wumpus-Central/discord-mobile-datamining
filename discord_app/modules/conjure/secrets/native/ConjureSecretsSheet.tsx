@@ -1,6 +1,6 @@
-// === Module 19803: ConjureSecretsSheet ===
+// === Module 19815: ConjureSecretsSheet ===
 
-// Module 19803 (ConjureSecretsSheet)
+// Module 19815 (ConjureSecretsSheet)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
@@ -72,7 +72,7 @@ export default function ConjureSecretsSheet(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {

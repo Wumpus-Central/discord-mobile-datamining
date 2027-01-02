@@ -1,11 +1,11 @@
-// === Module 19633: useConjurePreviewBot ===
+// === Module 19658: useConjurePreviewBot ===
 
-// Module 19633 (useConjurePreviewBot)
+// Module 19658 (useConjurePreviewBot)
 import util from "util" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import conjureBotPermissions from "conjureBotPermissions" /* 7993 */;
 import useConjurePublishAction from "useConjurePublishAction" /* 11090 */;
-import conjurePreviewBotConnection from "conjurePreviewBotConnection" /* 15740 */;
+import conjurePreviewBotConnection from "conjurePreviewBotConnection" /* 15744 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
@@ -26,7 +26,7 @@ let closure_11 = async function _retryConjurePreviewBot(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "Icon", done: null };
     }
   } else {
     try {

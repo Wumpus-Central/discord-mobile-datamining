@@ -1,13 +1,13 @@
-// === Module 13175: ForumPostListFooter ===
+// === Module 13186: ForumPostListFooter ===
 
-// Module 13175 (ForumPostListFooter)
+// Module 13186 (ForumPostListFooter)
 import nativeDefault from "native" /* 575 */;
-import ForumPostReactions from "ForumPostReactions" /* 12485 */;
-import useTypingUsersIds from "useTypingUsersIds" /* 13164 */;
-import ForumPostMessageCountDefault from "ForumPostMessageCount" /* 13166 */;
-import ForumPostTypingUsersDefault from "ForumPostTypingUsers" /* 13167 */;
-import GameInvitesChannelUtils from "GameInvitesChannelUtils" /* 13172 */;
-import GameInviteVoiceCountDefault from "GameInviteVoiceCount" /* 13176 */;
+import ForumPostReactions from "ForumPostReactions" /* 12496 */;
+import useTypingUsersIds from "useTypingUsersIds" /* 13175 */;
+import ForumPostMessageCountDefault from "ForumPostMessageCount" /* 13177 */;
+import ForumPostTypingUsersDefault from "ForumPostTypingUsers" /* 13178 */;
+import GameInvitesChannelUtils from "GameInvitesChannelUtils" /* 13183 */;
+import GameInviteVoiceCountDefault from "GameInviteVoiceCount" /* 13187 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

@@ -1,6 +1,6 @@
-// === Module 14442: ForumChannel ===
+// === Module 14446: ForumChannel ===
 
-// Module 14442 (ForumChannel)
+// Module 14446 (ForumChannel)
 import TTITrackerDefault from "TTITracker" /* 9 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
@@ -13,13 +13,13 @@ import MemberVerificationModalActionCreators from "MemberVerificationModalAction
 import Tracking from "Tracking" /* 8449 */;
 import DraftActionCreatorsDefault from "DraftActionCreators" /* 8475 */;
 import ClientThemesOverrides from "ClientThemesOverrides" /* 9301 */;
-import GameProfileActionCreatorsDefault from "GameProfileActionCreators" /* 9605 */;
-import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9610 */;
-import ForumComposerModalActionCreators from "ForumComposerModalActionCreators" /* 11697 */;
-import ForumPostDataLoader from "ForumPostDataLoader" /* 12172 */;
-import ForumPostDefault from "ForumPost" /* 13146 */;
-import ForumPostPlaceholderDefault from "ForumPostPlaceholder" /* 13177 */;
-import CreateGameInvitePostModalActionCreators from "CreateGameInvitePostModalActionCreators" /* 14451 */;
+import GameProfileActionCreatorsDefault from "GameProfileActionCreators" /* 9606 */;
+import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9611 */;
+import ForumComposerModalActionCreators from "ForumComposerModalActionCreators" /* 11708 */;
+import ForumPostDataLoader from "ForumPostDataLoader" /* 12183 */;
+import ForumPostDefault from "ForumPost" /* 13157 */;
+import ForumPostPlaceholderDefault from "ForumPostPlaceholder" /* 13188 */;
+import CreateGameInvitePostModalActionCreators from "CreateGameInvitePostModalActionCreators" /* 14455 */;
 import noop from "module_19" /* 19 */;
 import LurkingStore from "LurkingStore" /* 5331 */;
 import ActiveThreadsStore from "ActiveThreadsStore" /* 6331 */;
@@ -132,7 +132,7 @@ function SortAndViewOptions(channel) {
   items = [id];
   const callback = noop.useCallback(() => {
     const combined = "ForumDisplaySettingsActionSheet-" + id;
-    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(14445, dependencyMap.paths), combined, {
+    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(14449, dependencyMap.paths), combined, {
       channelId: id,
       onClose() {
         ActionSheetActionCreatorsDefault.hideActionSheet(combined);
@@ -148,7 +148,7 @@ function SortAndViewOptions(channel) {
     stringResult = string(t.xyYt8A);
   }
   isMediaChannelResult = channel.isMediaChannel();
-  return closure_15(id(5940).Button, { variant: "secondary", text: stringResult, onPress: callback, size: "sm", icon: closure_15(id(13814).ArrowsUpDownIcon, { size: "xxs" }) });
+  return closure_15(id(5940).Button, { variant: "secondary", text: stringResult, onPress: callback, size: "sm", icon: closure_15(id(13821).ArrowsUpDownIcon, { size: "xxs" }) });
 }
 function TagFilter(channel) {
   channel = channel.channel;
@@ -156,7 +156,7 @@ function TagFilter(channel) {
   const intl = channel(1114).intl;
   obj.text = intl.string(channel(1114).t["112vVE"]);
   obj.onPress = function handlePress() {
-    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(14446, dependencyMap.paths), "ForumTagFilterActionSheet", { channel });
+    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(14450, dependencyMap.paths), "ForumTagFilterActionSheet", { channel });
   };
   obj.icon = closure_15(channel(9064).TagIcon, { size: "xxs" });
   return closure_15(channel(5940).Button, obj);
@@ -414,10 +414,10 @@ function onCreatePostWithoutPermission() {
   ToastActionCreatorsDefault.open("FORUM_NO_POST_PERMISSION_HELP", obj2);
 }
 const View = fn(17).View;
-const useForumChannelStore = fn(13147).useForumChannelStore;
+const useForumChannelStore = fn(13158).useForumChannelStore;
 const Constants = fn(1071);
 ({ AnalyticsObjects: closure_11, AnalyticsPages: closure_12, AnalyticsSections: map1 } = Constants);
-let closure_14 = fn(12285).getVoicePanelDockButtonsTop;
+let closure_14 = fn(12296).getVoicePanelDockButtonsTop;
 const Fonts = fn(1082).Fonts;
 const jsxProd = fn(21);
 ({ jsx: closure_15, Fragment: closure_16, jsxs: closure_17 } = jsxProd);

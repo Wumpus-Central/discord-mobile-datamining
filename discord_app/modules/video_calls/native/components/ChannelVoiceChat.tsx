@@ -1,13 +1,13 @@
-// === Module 11583: ChannelVoiceChat ===
+// === Module 11594: ChannelVoiceChat ===
 
-// Module 11583 (ChannelVoiceChat)
+// Module 11594 (ChannelVoiceChat)
 import nativeDefault from "native" /* 575 */;
 import MessageManagerDefault from "MessageManager" /* 9247 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;
 const View = fn(17).View;
-const useIsVoiceChatFocused = fn(10122).useIsVoiceChatFocused;
+const useIsVoiceChatFocused = fn(10123).useIsVoiceChatFocused;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
 const createStyles = fn(5398);
@@ -42,7 +42,7 @@ export default noop.memo(function ChannelVoice(channel) {
   const tmp6 = guild_id(1637)();
   const top = tmp6.top;
   ({ left, right } = tmp6);
-  const voiceChatNavigationContext = id(11584).useVoiceChatNavigationContext();
+  const voiceChatNavigationContext = id(11595).useVoiceChatNavigationContext();
   let openVoice;
   if (voiceChatNavigationContext != null) {
     openVoice = voiceChatNavigationContext.openVoice;
@@ -50,9 +50,9 @@ export default noop.memo(function ChannelVoice(channel) {
   if (openVoice == null) {
     openVoice = tmp4(12).noop;
   }
-  const obj2 = id(11584);
-  const isConnectedToVoiceChannel = id(10126).useIsConnectedToVoiceChannel(channel.channel);
-  const tmp7Result = id(10126);
+  const obj2 = id(11595);
+  const isConnectedToVoiceChannel = id(10127).useIsConnectedToVoiceChannel(channel.channel);
+  const tmp7Result = id(10127);
   let str = "no-hide-descendants";
   guild_id(6215)();
   if (tmp2) {
@@ -67,7 +67,7 @@ export default noop.memo(function ChannelVoice(channel) {
   }
   items1[1] = tmp15;
   obj3.style = items1;
-  const items2 = [closure_6(guild_id(10820), { absolute: true, tall: true }), ];
+  const items2 = [closure_6(guild_id(10821), { absolute: true, tall: true }), ];
   const obj5 = { guildId: guild_id, channelId: id, children: null };
   let tmp16Result = null;
   if (!flag) {
@@ -79,9 +79,9 @@ export default noop.memo(function ChannelVoice(channel) {
       str2 = "dark-content";
     }
     obj6.barStyle = str2;
-    tmp16Result = closure_6(tmp4(10137), obj6);
+    tmp16Result = closure_6(tmp4(10138), obj6);
     const tmp19 = !tmp2;
-    const tmp4Result = tmp4(10137);
+    const tmp4Result = tmp4(10138);
   }
   const items3 = [tmp16Result, , , , ];
   const items4 = [tmp.safeAreaTop, ];
@@ -100,7 +100,7 @@ export default noop.memo(function ChannelVoice(channel) {
   }
   items5[1] = { display: str4 };
   items3[2] = closure_6(View, { style: items5 });
-  items3[3] = closure_6(guild_id(12250), { guildId: guild_id, channelId: id, chatInputRef: noop.useRef(null), screenIndex: "voice-panel" });
+  items3[3] = closure_6(guild_id(12261), { guildId: guild_id, channelId: id, chatInputRef: noop.useRef(null), screenIndex: "voice-panel" });
   const items6 = [tmp.chatHeader, ];
   const obj8 = { top, display: null };
   let str5;
@@ -115,14 +115,14 @@ export default noop.memo(function ChannelVoice(channel) {
   obj10.accessibilityLabel = intl.string(id(1114).t["13/7kX"]);
   obj10.style = tmp.chatHeaderBackIconContainer;
   const ref = noop.useRef(null);
-  obj10.children = closure_6(id(1189).Icon, { source: guild_id(12701), size: id(1189).Icon.Sizes.MEDIUM });
+  obj10.children = closure_6(id(1189).Icon, { source: guild_id(12712), size: id(1189).Icon.Sizes.MEDIUM });
   const items7 = [closure_6(id(7032).PressableOpacity, obj10), ];
-  const obj11 = { source: guild_id(12701), size: id(1189).Icon.Sizes.MEDIUM };
-  items7[1] = closure_6(View, { style: tmp.chatHeaderTitleContainer, children: closure_6(id(14455).ChannelTitle, { guildId: guild_id, channelId: id }) });
+  const obj11 = { source: guild_id(12712), size: id(1189).Icon.Sizes.MEDIUM };
+  items7[1] = closure_6(View, { style: tmp.chatHeaderTitleContainer, children: closure_6(id(14459).ChannelTitle, { guildId: guild_id, channelId: id }) });
   obj9.children = items7;
   items3[4] = closure_7(View, obj9);
   obj5.children = items3;
-  items2[1] = closure_7(id(11585).ChannelContainer, obj5);
+  items2[1] = closure_7(id(11596).ChannelContainer, obj5);
   obj3.children = items2;
   return closure_7(View, obj3);
 });

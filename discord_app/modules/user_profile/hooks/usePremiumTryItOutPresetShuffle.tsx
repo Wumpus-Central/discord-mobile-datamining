@@ -1,13 +1,13 @@
-// === Module 17256: usePremiumTryItOutPresetShuffle ===
+// === Module 17261: usePremiumTryItOutPresetShuffle ===
 
-// Module 17256 (usePremiumTryItOutPresetShuffle)
+// Module 17261 (usePremiumTryItOutPresetShuffle)
 import util from "util" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import shared from "shared" /* 5405 */;
 import ProfilePendingImageTypes from "ProfilePendingImageTypes" /* 7526 */;
-import UserProfileActionCreators from "UserProfileActionCreators" /* 10641 */;
-import ProfilePendingImageUtils from "ProfilePendingImageUtils" /* 15914 */;
-import TryItOutPresets from "TryItOutPresets" /* 17257 */;
+import UserProfileActionCreators from "UserProfileActionCreators" /* 10642 */;
+import ProfilePendingImageUtils from "ProfilePendingImageUtils" /* 15918 */;
+import TryItOutPresets from "TryItOutPresets" /* 17262 */;
 import noop from "module_19" /* 19 */;
 import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8900 */;
 
@@ -26,7 +26,7 @@ export default function usePremiumTryItOutPresetShuffle() {
     const obj2 = { banner: null, themeColors: null, displayNameStyles: null, lastPreset: null };
     const obj3 = UserProfileActionCreators;
     const obj5 = ProfilePendingImageUtils;
-    obj2.banner = obj5.createPendingImage({ assetOrigin: ProfilePendingImageTypes.AssetOriginTypes.NEW_ASSET, imageUri: tryItOutPresetConfig.getBannerSrc(false), staticImageUri: tryItOutPresetConfig.getBannerSrc(true), description: tryItOutPresetConfig.getBannerAltText(), originalAsset: "getGuild" });
+    obj2.banner = obj5.createPendingImage({ assetOrigin: ProfilePendingImageTypes.AssetOriginTypes.NEW_ASSET, imageUri: tryItOutPresetConfig.getBannerSrc(false), staticImageUri: tryItOutPresetConfig.getBannerSrc(true), description: tryItOutPresetConfig.getBannerAltText(), originalAsset: "t" });
     const themeColors = tryItOutPresetConfig.themeColors;
     obj2.themeColors = isThemeLightResult ? themeColors.light : themeColors.dark;
     obj2.displayNameStyles = tryItOutPresetConfig.displayNameStyles;

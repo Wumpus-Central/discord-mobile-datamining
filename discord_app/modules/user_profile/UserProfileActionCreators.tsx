@@ -1,6 +1,6 @@
-// === Module 10641: UserProfileActionCreators ===
+// === Module 10642: UserProfileActionCreators ===
 
-// Module 10641 (UserProfileActionCreators)
+// Module 10642 (UserProfileActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1109 */;
 import util from "util" /* 1114 */;
@@ -10,7 +10,7 @@ import shared from "shared" /* 5405 */;
 import InlineUploaderDefault from "InlineUploader" /* 6780 */;
 import safetyScannedUploadSurfaces from "safetyScannedUploadSurfaces" /* 7523 */;
 import MessageParserDefault from "MessageParser" /* 8829 */;
-import useShouldConvertBioEmoji from "useShouldConvertBioEmoji" /* 10642 */;
+import useShouldConvertBioEmoji from "useShouldConvertBioEmoji" /* 10643 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import UserStore from "UserStore" /* 1392 */;
 
@@ -26,7 +26,7 @@ let closure_11 = async function _saveProfileChanges(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "Icon", done: null };
     }
   } else {
     try {
@@ -85,7 +85,7 @@ let closure_11 = async function _saveProfileChanges(arg0) {
             c9 = 1;
           } else {
             c9 = 3;
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         }
       } else if (1 === tmp7) {

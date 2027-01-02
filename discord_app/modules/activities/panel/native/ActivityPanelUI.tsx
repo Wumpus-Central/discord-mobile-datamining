@@ -1,17 +1,17 @@
-// === Module 20498: ActivityPanelUI ===
+// === Module 20511: ActivityPanelUI ===
 
-// Module 20498 (ActivityPanelUI)
-import useIsConnectedToVoiceChannelDefault from "useIsConnectedToVoiceChannel" /* 19424 */;
-import ActivityPanelStateContextDefault from "ActivityPanelStateContext" /* 20497 */;
-import ActivityPanelSystemUIManagerDefault from "ActivityPanelSystemUIManager" /* 20517 */;
+// Module 20511 (ActivityPanelUI)
+import useIsConnectedToVoiceChannelDefault from "useIsConnectedToVoiceChannel" /* 19449 */;
+import ActivityPanelStateContextDefault from "ActivityPanelStateContext" /* 20510 */;
+import ActivityPanelSystemUIManagerDefault from "ActivityPanelSystemUIManager" /* 20530 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;
 function renderActivityOrPIP(id, arg1, transitionState, transitionCleanUp) {
   if ("pip" === arg1) {
-    let tmp4 = 20499;
+    let tmp4 = 20512;
   } else {
-    tmp4 = 20504;
+    tmp4 = 20517;
   }
   return metroImportDefault(importDefault(tmp4), { transitionState, transitionCleanUp }, id);
 }

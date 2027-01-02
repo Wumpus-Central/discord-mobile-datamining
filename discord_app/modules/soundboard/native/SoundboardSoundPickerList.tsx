@@ -1,6 +1,6 @@
-// === Module 19410: SoundboardSoundPickerList ===
+// === Module 19435: SoundboardSoundPickerList ===
 
-// Module 19410 (SoundboardSoundPickerList)
+// Module 19435 (SoundboardSoundPickerList)
 import apply from "apply" /* 12 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
@@ -11,14 +11,14 @@ import GuildIcon from "GuildIcon" /* 6874 */;
 import SoundboardTypes from "SoundboardTypes" /* 6913 */;
 import Badge from "Badge" /* 7039 */;
 import FastListDefault from "FastList" /* 7609 */;
-import TrophyIcon from "TrophyIcon" /* 9648 */;
-import PremiumFeatureUpsellUtils from "PremiumFeatureUpsellUtils" /* 10294 */;
-import PremiumUpsellSectionDivider from "PremiumUpsellSectionDivider" /* 11766 */;
-import PremiumUpsellGradientBackground from "PremiumUpsellGradientBackground" /* 11767 */;
-import chunkDefault from "chunk" /* 11807 */;
-import _modDef11861 from "module_11861" /* 11861 */;
-import SoundButton from "SoundButton" /* 19411 */;
-import _modDef19419 from "module_19419" /* 19419 */;
+import TrophyIcon from "TrophyIcon" /* 9649 */;
+import PremiumFeatureUpsellUtils from "PremiumFeatureUpsellUtils" /* 10295 */;
+import PremiumUpsellSectionDivider from "PremiumUpsellSectionDivider" /* 11777 */;
+import PremiumUpsellGradientBackground from "PremiumUpsellGradientBackground" /* 11778 */;
+import chunkDefault from "chunk" /* 11818 */;
+import _modDef11872 from "module_11872" /* 11872 */;
+import SoundButton from "SoundButton" /* 19436 */;
+import _modDef19444 from "module_19444" /* 19444 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1392 */;
@@ -68,13 +68,13 @@ function SoundPickerButtonRow(section) {
   } else {
     let result = !stateFromStores;
     if (!stateFromStores) {
-      result = tmp2(10294).isSoundboardSectionNitroLocked(channel.guild_id, section.category.categoryInfo);
-      const tmp2Result = tmp2(10294);
+      result = tmp2(10295).isSoundboardSectionNitroLocked(channel.guild_id, section.category.categoryInfo);
+      const tmp2Result = tmp2(10295);
     }
     c6 = result;
     const obj2 = { style: tmp.row, children: null };
     if (result) {
-      result = closure_8(tmp2(11767).PremiumUpsellGradientBackground, {});
+      result = closure_8(tmp2(11778).PremiumUpsellGradientBackground, {});
     }
     const items1 = [
       result,
@@ -111,7 +111,7 @@ function SoundPickerButtonRow(section) {
   let obj = section(504);
 }
 const View = fn(17).View;
-const SoundboardStyleConstants = fn(19405);
+const SoundboardStyleConstants = fn(19430);
 ({ SOUND_ROW_HORIZONTAL_PADDING, SOUNDS_PER_ROW: metroImportDefault, SOUND_BUTTON_HEIGHT, SOUND_ROW_SPACING } = SoundboardStyleConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
@@ -569,7 +569,7 @@ export const SoundboardSoundPickerList = noop.memo(function SoundboardSoundPicke
               return !closure_1_0.includes(tmp);
             }));
           });
-        }, channel(19411).NEW_SOUND_SHEEN_TOTAL_MS));
+        }, channel(19436).NEW_SOUND_SHEEN_TOTAL_MS));
       }
     }
   });
@@ -646,10 +646,10 @@ export const SoundboardSoundPickerList = noop.memo(function SoundboardSoundPicke
         const obj3 = { size: GuildIcon.GuildIconSizes.XXSMALL_12, guild: tmp2.category.categoryInfo.guild, style: sectionHeader.sectionIcon };
         let tmp12Result = React5(GuildIconDefault, obj3);
       } else if (SoundboardTypes.SoundboardSoundGridSectionType.DEFAULTS === type) {
-        const obj4 = { source: _modDef19419, style: sectionHeader.sectionIcon };
+        const obj4 = { source: _modDef19444, style: sectionHeader.sectionIcon };
         tmp12Result = React5(native.Icon, obj4);
       } else if (SoundboardTypes.SoundboardSoundGridSectionType.FAVORITES === type) {
-        const obj5 = { source: _modDef11861, style: sectionHeader.sectionIcon };
+        const obj5 = { source: _modDef11872, style: sectionHeader.sectionIcon };
         tmp12Result = React5(native.Icon, obj5);
       } else if (SoundboardTypes.SoundboardSoundGridSectionType.FREQUENTLY_USED === type) {
         const obj6 = { style: sectionHeader.sectionIcon };

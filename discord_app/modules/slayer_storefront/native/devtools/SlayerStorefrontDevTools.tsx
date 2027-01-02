@@ -1,8 +1,8 @@
-// === Module 18491: SlayerStorefrontDevTools ===
+// === Module 18496: SlayerStorefrontDevTools ===
 
-// Module 18491 (SlayerStorefrontDevTools)
+// Module 18496 (SlayerStorefrontDevTools)
 import nativeDefault from "native" /* 575 */;
-import GPlayActionCreators from "GPlayActionCreators" /* 10332 */;
+import GPlayActionCreators from "GPlayActionCreators" /* 10333 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
@@ -24,7 +24,7 @@ let closure_16 = async function _describeStorefrontSkuFailure(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "Icon", done: null };
     }
   } else {
     try {
@@ -177,7 +177,7 @@ export default function SlayerStorefrontDevTools() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {

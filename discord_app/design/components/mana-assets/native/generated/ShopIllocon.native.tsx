@@ -1,11 +1,11 @@
-// === Module 20387: ShopIllocon ===
+// === Module 20400: ShopIllocon ===
 
-// Module 20387 (ShopIllocon)
+// Module 20400 (ShopIllocon)
 import FastImageDefault from "FastImage" /* 6122 */;
 import assetHelpers from "assetHelpers" /* 7123 */;
-import _modDef20388 from "module_20388" /* 20388 */;
-import _modDef20389 from "module_20389" /* 20389 */;
-import _modDef20390 from "module_20390" /* 20390 */;
+import _modDef20401 from "module_20401" /* 20401 */;
+import _modDef20402 from "module_20402" /* 20402 */;
+import _modDef20403 from "module_20403" /* 20403 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -35,11 +35,11 @@ class ShopIllocon {
   }
 }
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef20388 }, 3: null };
-const obj2 = { uri: _modDef20388 };
-obj[2] = { uri: _modDef20389 };
-const obj3 = { uri: _modDef20389 };
-obj[3] = { uri: _modDef20390 };
+let obj = { 1: null, 2: { uri: _modDef20401 }, 3: null };
+const obj2 = { uri: _modDef20401 };
+obj[2] = { uri: _modDef20402 };
+const obj3 = { uri: _modDef20402 };
+obj[3] = { uri: _modDef20403 };
 ShopIllocon.asset = { kind: "illocon", width: 64, height: 64 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/ShopIllocon.native.tsx");

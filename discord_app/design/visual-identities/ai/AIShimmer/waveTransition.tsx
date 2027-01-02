@@ -1,6 +1,6 @@
-// === Module 11545: waveTransition ===
+// === Module 11551: waveTransition ===
 
-// Module 11545 (waveTransition)
+// Module 11551 (waveTransition)
 import size from "module_2" /* 2 */;
 
 function shiftChar(str, arg1) {

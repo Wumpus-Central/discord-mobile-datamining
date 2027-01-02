@@ -263,7 +263,7 @@ class MediaEngineNative extends tmp4 {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -721,7 +721,7 @@ prototype["setAudioInputDeviceByIndex"] = function setAudioInputDeviceByIndex(au
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -764,7 +764,7 @@ prototype["setAudioInputDeviceByIndex"] = function setAudioInputDeviceByIndex(au
             const obj = audioInputDeviceId(tmp5[9]);
           }
           c4 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } catch (tmp19) {
         c4 = tmp;
@@ -801,7 +801,7 @@ prototype["setAudioOutputDeviceByIndex"] = function setAudioOutputDeviceByIndex(
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -844,7 +844,7 @@ prototype["setAudioOutputDeviceByIndex"] = function setAudioOutputDeviceByIndex(
             const obj = audioOutputDeviceId(tmp5[9]);
           }
           c4 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } catch (tmp19) {
         c4 = tmp;
@@ -870,7 +870,7 @@ prototype["setVideoInputDevice"] = function setVideoInputDevice(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -911,7 +911,7 @@ prototype["setVideoInputDevice"] = function setVideoInputDevice(arg0) {
           closure_128_1 = id;
           if (closure_128_1 === closure_129_1.videoInputDeviceId) {
             c3 = 3;
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           } else {
             closure_129_1.videoInputDeviceId = closure_128_1;
             if (!obj9.supportsFeature(constants.SET_VIDEO_DEVICE_BY_ID)) {
@@ -1081,7 +1081,7 @@ prototype["startSnapshotCapture"] = function startSnapshotCapture(width, arg1) {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         } else {
           try {
@@ -1162,7 +1162,7 @@ prototype["startSnapshotCapture"] = function startSnapshotCapture(width, arg1) {
                 const result3 = signalSnapshotProcessed3(closure_133_0);
               }
               c10 = 3;
-              return { value: "JSON", done: null };
+              return { value: "Icon", done: null };
             }
           } catch (tmp51) {
             closure_7 = tmp51;
@@ -1667,7 +1667,7 @@ prototype["getSingleWindowPreview"] = function getSingleWindowPreview(arg0, arg1
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -1998,17 +1998,23 @@ prototype["stopLocalAudioRecording"] = function stopLocalAudioRecording(arg0) {
     const tmpResult2 = inject;
   }
 };
-prototype["startMicrophoneStream"] = function startMicrophoneStream(arg0) {
-  const voiceEngine = inject.getVoiceEngine();
-  if (voiceEngine.setMicrophoneStreamCallback != null) {
-    const result = setMicrophoneStreamCallback(arg0);
+prototype["startMicrophoneStream"] = function startMicrophoneStream(arg0, arg1) {
+  if (null != arg1) {
+    const voiceEngine = inject.getVoiceEngine();
+    const obj2 = {};
+    const merged = Object.assign(arg1);
+    voiceEngine.setTransportOptions(obj2);
   }
   const voiceEngine1 = inject.getVoiceEngine();
-  const startMicrophoneStream = voiceEngine1.startMicrophoneStream;
+  if (voiceEngine1.setMicrophoneStreamCallback != null) {
+    const result = setMicrophoneStreamCallback(arg0);
+  }
+  const voiceEngine2 = inject.getVoiceEngine();
+  const startMicrophoneStream = voiceEngine2.startMicrophoneStream;
   if (startMicrophoneStream != null) {
     const result1 = startMicrophoneStream();
   }
-  const tmpResult = inject;
+  const tmp7Result = inject;
 };
 prototype["stopMicrophoneStream"] = function stopMicrophoneStream() {
   return new Promise((fn) => {
@@ -2224,7 +2230,7 @@ prototype["emitCurrentDevices"] = function emitCurrentDevices(deviceChangeGenera
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -2267,7 +2273,7 @@ prototype["emitCurrentDevices"] = function emitCurrentDevices(deviceChangeGenera
             closure_129_1.emit(tmp2(c2[10]).MediaEngineEvent.DeviceChange, closure_128_2, closure_128_3, closure_128_4);
           }
           c3 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } catch (tmp17) {
         c3 = tmp;

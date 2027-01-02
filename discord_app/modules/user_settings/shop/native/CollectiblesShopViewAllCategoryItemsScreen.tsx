@@ -1,9 +1,9 @@
-// === Module 18682: CollectiblesShopViewAllCategoryItemsScreen ===
+// === Module 18687: CollectiblesShopViewAllCategoryItemsScreen ===
 
-// Module 18682 (CollectiblesShopViewAllCategoryItemsScreen)
+// Module 18687 (CollectiblesShopViewAllCategoryItemsScreen)
 import useNavigation from "useNavigation" /* 1509 */;
 import useSettingNavigationRoute from "useSettingNavigationRoute" /* 7530 */;
-import CollectiblesShopViewAllCategoryItemsDefault from "CollectiblesShopViewAllCategoryItems" /* 18683 */;
+import CollectiblesShopViewAllCategoryItemsDefault from "CollectiblesShopViewAllCategoryItems" /* 18688 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

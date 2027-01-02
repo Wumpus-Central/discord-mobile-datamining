@@ -1,12 +1,12 @@
-// === Module 21539: CapGuildDescriptor ===
+// === Module 21552: CapGuildDescriptor ===
 
-// Module 21539 (CapGuildDescriptor)
-import CapGuildViewStore from "CapGuildViewStore" /* 21540 */;
+// Module 21552 (CapGuildDescriptor)
+import CapGuildViewStore from "CapGuildViewStore" /* 21553 */;
 
 const SearchTypes = fn(1071).SearchTypes;
 let obj = {
   identity: {
-    id: fn(21541).CAP_GUILD_ID,
+    id: fn(21554).CAP_GUILD_ID,
     aliases: [],
     getGuildRecord() {
       const model = CapGuildViewStore.getModel();

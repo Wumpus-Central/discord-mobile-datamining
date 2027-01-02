@@ -1,6 +1,6 @@
-// === Module 18798: Welcome ===
+// === Module 18803: Welcome ===
 
-// Module 18798 (Welcome)
+// Module 18803 (Welcome)
 import _modDef38 from "module_38" /* 38 */;
 import Storage2 from "Storage" /* 510 */;
 import nativeDefault from "native" /* 575 */;
@@ -12,18 +12,18 @@ import UserUtilsDefault from "UserUtils" /* 5599 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import FastImageDefault from "FastImage" /* 6122 */;
 import useIsWindowLargeDefault from "useIsWindowLarge" /* 7492 */;
-import TTIAnalyticsUtils from "TTIAnalyticsUtils" /* 9956 */;
-import GuildInviteIconDefault from "GuildInviteIcon" /* 14299 */;
-import _modDef15528 from "module_15528" /* 15528 */;
-import _mod15865 from "module_15865" /* 15865 */;
-import RegistrationStepsUtils from "RegistrationStepsUtils" /* 18795 */;
+import TTIAnalyticsUtils from "TTIAnalyticsUtils" /* 9957 */;
+import GuildInviteIconDefault from "GuildInviteIcon" /* 14303 */;
+import _modDef15532 from "module_15532" /* 15532 */;
+import _mod15869 from "module_15869" /* 15869 */;
+import RegistrationStepsUtils from "RegistrationStepsUtils" /* 18800 */;
 import noop from "module_19" /* 19 */;
-import AgeGateStore from "AgeGateStore" /* 18799 */;
+import AgeGateStore from "AgeGateStore" /* 18804 */;
 import ExperimentStore from "ExperimentStore" /* 5824 */;
 import GuildTemplateStore from "GuildTemplateStore" /* 6232 */;
 import UserRecord from "UserRecord" /* 1411 */;
 import InviteStore from "InviteStore" /* 6025 */;
-import DisplayedInviteStore from "DisplayedInviteStore" /* 9716 */;
+import DisplayedInviteStore from "DisplayedInviteStore" /* 9717 */;
 
 const require = globalThis.__r;
 
@@ -89,7 +89,7 @@ function GuildTemplateCard(arg0) {
   const obj = { style: null, children: null };
   items = [tmp.container, style];
   obj.style = items;
-  const obj2 = { source: _modDef15528 };
+  const obj2 = { source: _modDef15532 };
   const items1 = [closure_1_19(FastImageDefault, obj2), ];
   const obj3 = { style: tmp.text, children: null };
   const obj4 = { variant: "body-sm/medium", color: "text-subtle", children: null };
@@ -111,7 +111,7 @@ function Centerpiece(inlineButtons) {
   }
   const obj = { style: tmp4.centerpieceContainer, children: null };
   const obj2 = { alwaysBounceVertical: false, contentContainerStyle: tmp4.scrollViewContainer, children: null };
-  items = [closure_1_19(FastImageDefault, { style: tmp4.logo, source: _mod15865 }), , ];
+  items = [closure_1_19(FastImageDefault, { style: tmp4.logo, source: _mod15869 }), , ];
   const obj4 = { style: tmp4.header, lineClamp: null, variant: "display-md", color: "text-overlay-light", maxFontSizeMultiplier: 1, children: null };
   let num = 2;
   if (tmp3) {

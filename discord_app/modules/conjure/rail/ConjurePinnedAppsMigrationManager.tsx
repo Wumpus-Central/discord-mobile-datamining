@@ -1,6 +1,6 @@
-// === Module 20781: ConjurePinnedAppsMigrationManager ===
+// === Module 20794: ConjurePinnedAppsMigrationManager ===
 
-// Module 20781 (ConjurePinnedAppsMigrationManager)
+// Module 20794 (ConjurePinnedAppsMigrationManager)
 import conjureLegacyPinnedApps from "conjureLegacyPinnedApps" /* 7996 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
@@ -21,7 +21,7 @@ let closure_10 = async function _deferNotifyLegacyUpdated() {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "Icon", done: null };
     }
   } else {
     try {
@@ -51,7 +51,7 @@ let closure_10 = async function _deferNotifyLegacyUpdated() {
       } else {
         closure_128_1(closure_128_2[6]).dispatch({ type: "CONJURE_RAIL_LEGACY_PINS_UPDATED" });
         c2 = 3;
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } catch (tmp10) {
       c2 = tmp;
@@ -143,7 +143,7 @@ let closure_13 = async function _deferMigrateForUser(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "Icon", done: null };
     }
   } else {
     try {
@@ -177,7 +177,7 @@ let closure_13 = async function _deferMigrateForUser(arg0) {
           closure_130_11();
         }
         c4 = 3;
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } catch (tmp15) {
       c4 = tmp;
@@ -216,7 +216,7 @@ let closure_15 = async function _deferUnpinForUser() {
       closure_132_0(closure_132_2[9]);
     }
   }
-  await "JSON";
+  await "Icon";
   closure_3 = tmp2;
   closure_131_0 = closure_0;
   closure_131_1 = closure_1;
@@ -225,7 +225,7 @@ let closure_15 = async function _deferUnpinForUser() {
     flag = false;
   }
   closure_131_2 = flag;
-  return "formatToPlainString";
+  return "Set";
 };
 function handlePostConnectionOpen() {
   const id = AuthenticationStore.getId();

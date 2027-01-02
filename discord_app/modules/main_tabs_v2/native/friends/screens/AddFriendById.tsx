@@ -1,6 +1,6 @@
-// === Module 15859: AddFriendById ===
+// === Module 15863: AddFriendById ===
 
-// Module 15859 (AddFriendById)
+// Module 15863 (AddFriendById)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;

@@ -1,8 +1,8 @@
-// === Module 17230: UserProfileEditorV2ContentSection ===
+// === Module 17235: UserProfileEditorV2ContentSection ===
 
-// Module 17230 (UserProfileEditorV2ContentSection)
+// Module 17235 (UserProfileEditorV2ContentSection)
 import nativeDefault from "native" /* 575 */;
-import UserProfileEditorV2ContentTabPages from "UserProfileEditorV2ContentTabPages" /* 17231 */;
+import UserProfileEditorV2ContentTabPages from "UserProfileEditorV2ContentTabPages" /* 17236 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

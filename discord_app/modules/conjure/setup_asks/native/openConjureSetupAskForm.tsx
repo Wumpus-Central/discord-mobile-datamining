@@ -1,9 +1,9 @@
-// === Module 19802: openConjureSetupAskForm ===
+// === Module 19814: openConjureSetupAskForm ===
 
-// Module 19802 (openConjureSetupAskForm)
+// Module 19814 (openConjureSetupAskForm)
 import ConjureSettingsSheetDefault from "ConjureSettingsSheet" /* 11074 */;
-import conjureSettingsAsks from "conjureSettingsAsks" /* 19733 */;
-import ConjureSecretsSheetDefault from "ConjureSecretsSheet" /* 19803 */;
+import conjureSettingsAsks from "conjureSettingsAsks" /* 19745 */;
+import ConjureSecretsSheetDefault from "ConjureSecretsSheet" /* 19815 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -31,7 +31,7 @@ export default function openConjureSetupAskForm(projectId, kind) {
     const obj6 = { content: null, key: null };
     const obj10 = { projectId, request: kind.request };
     obj6.content = jsx(ConjureSecretsSheetDefault, { projectId, request: kind.request });
-    obj6.key = askId(19803).CONJURE_SECRETS_SHEET_KEY;
+    obj6.key = askId(19815).CONJURE_SECRETS_SHEET_KEY;
     askId(5835).showActionSheet(obj6);
     const obj = askId(5835);
   }

@@ -1,9 +1,9 @@
-// === Module 16266: TestLabs ===
+// === Module 16270: TestLabs ===
 
-// Module 16266 (TestLabs)
+// Module 16270 (TestLabs)
 import _modDef2238 from "module_2238" /* 2238 */;
-import _modDef16268 from "module_16268" /* 16268 */;
-import createLab_mod from "createLab" /* 16267 */;
+import _modDef16272 from "module_16272" /* 16272 */;
+import createLab_mod from "createLab" /* 16271 */;
 
 const obj = {};
 const obj2 = { labId: "test-image", experiment: null, isTreatment: null };
@@ -18,7 +18,7 @@ obj2.isTreatment = function isTreatment(enabled) {
   return enabled.enabled;
 };
 const merged = Object.assign(createLab(obj2));
-const obj6 = { name: _modDef2238.xRffm6, description: _modDef2238.VRqob5, visual: { type: "image", src: _modDef16268, alt: _modDef2238.ipB042, caption: _modDef2238["k2/+lR"] }, changes: _modDef2238.zmk81A, learnMoreUrl: "https://support.discord.com", details: _modDef2238["z8EBS/"], platforms: ["desktop"] };
+const obj6 = { name: _modDef2238.xRffm6, description: _modDef2238.VRqob5, visual: { type: "image", src: _modDef16272, alt: _modDef2238.ipB042, caption: _modDef2238["k2/+lR"] }, changes: _modDef2238.zmk81A, learnMoreUrl: "https://support.discord.com", details: _modDef2238["z8EBS/"], platforms: ["desktop"] };
 obj.content = obj6;
 const items = [obj, ];
 const obj8 = {};
@@ -34,7 +34,7 @@ obj9.isTreatment = function isTreatment(enabled) {
   return enabled.enabled;
 };
 const merged1 = Object.assign(createLab(obj9));
-const obj7 = { type: "image", src: _modDef16268, alt: _modDef2238.ipB042, caption: _modDef2238["k2/+lR"] };
+const obj7 = { type: "image", src: _modDef16272, alt: _modDef2238.ipB042, caption: _modDef2238["k2/+lR"] };
 obj8.content = { name: _modDef2238.DJFf84, description: _modDef2238.lWLqMp, changes: _modDef2238.nDFUWV, details: _modDef2238["032RyX"], platforms: ["desktop"] };
 items[1] = obj8;
 const size = fn(2);

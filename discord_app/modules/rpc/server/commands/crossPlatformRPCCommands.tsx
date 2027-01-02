@@ -1,38 +1,38 @@
-// === Module 17026: crossPlatformRPCCommands ===
+// === Module 17031: crossPlatformRPCCommands ===
 
-// Module 17026 (crossPlatformRPCCommands)
+// Module 17031 (crossPlatformRPCCommands)
 import Constants from "Constants" /* 1071 */;
-import unavailableCommand from "unavailableCommand" /* 17027 */;
-import applicationDefault from "application" /* 17028 */;
-import certifiedDevicesDefault from "certifiedDevices" /* 17032 */;
-import channelsDefault from "channels" /* 17034 */;
-import commands_configDefault from "commands/config" /* 17035 */;
-import commands_confirmModalDefault from "commands/confirmModal" /* 17036 */;
-import contextDefault from "context" /* 17040 */;
-import gameProfileDefault from "gameProfile" /* 17041 */;
-import guildsDefault from "guilds" /* 17044 */;
-import imagesDefault from "images" /* 17045 */;
-import invitesDefault from "invites" /* 17046 */;
-import linksDefault from "links" /* 17048 */;
-import logsDefault from "logs" /* 17057 */;
-import networkingDefault from "networking" /* 17058 */;
-import providersDefault from "providers" /* 17059 */;
-import relationshipsDefault from "relationships" /* 17060 */;
-import setActivityDefault from "setActivity" /* 17061 */;
-import setOrientationLockStateDefault from "setOrientationLockState" /* 17062 */;
-import merged17Default from "merged17" /* 17063 */;
-import subscriptionsDefault from "subscriptions" /* 17070 */;
-import commands_userProfileDefault from "commands/userProfile" /* 17072 */;
-import usersDefault from "users" /* 17075 */;
-import userSettingsDefault from "userSettings" /* 17076 */;
-import platformBehaviorsDefault from "platformBehaviors" /* 17077 */;
-import soundboardDefault from "soundboard" /* 17078 */;
-import commands_conjureDevicePermissionsDefault from "commands/conjureDevicePermissions" /* 17079 */;
-import conjureLivePreviewDefault from "conjureLivePreview" /* 17080 */;
-import conjureVoiceDefault from "conjureVoice" /* 17081 */;
-import activitiesDefault from "activities" /* 17082 */;
-import questsDefault from "quests" /* 17083 */;
-import voiceChannelChatDefault from "voiceChannelChat" /* 17084 */;
+import unavailableCommand from "unavailableCommand" /* 17032 */;
+import applicationDefault from "application" /* 17033 */;
+import certifiedDevicesDefault from "certifiedDevices" /* 17037 */;
+import channelsDefault from "channels" /* 17039 */;
+import commands_configDefault from "commands/config" /* 17040 */;
+import commands_confirmModalDefault from "commands/confirmModal" /* 17041 */;
+import contextDefault from "context" /* 17045 */;
+import gameProfileDefault from "gameProfile" /* 17046 */;
+import guildsDefault from "guilds" /* 17049 */;
+import imagesDefault from "images" /* 17050 */;
+import invitesDefault from "invites" /* 17051 */;
+import linksDefault from "links" /* 17053 */;
+import logsDefault from "logs" /* 17062 */;
+import networkingDefault from "networking" /* 17063 */;
+import providersDefault from "providers" /* 17064 */;
+import relationshipsDefault from "relationships" /* 17065 */;
+import setActivityDefault from "setActivity" /* 17066 */;
+import setOrientationLockStateDefault from "setOrientationLockState" /* 17067 */;
+import merged17Default from "merged17" /* 17068 */;
+import subscriptionsDefault from "subscriptions" /* 17075 */;
+import commands_userProfileDefault from "commands/userProfile" /* 17077 */;
+import usersDefault from "users" /* 17080 */;
+import userSettingsDefault from "userSettings" /* 17081 */;
+import platformBehaviorsDefault from "platformBehaviors" /* 17082 */;
+import soundboardDefault from "soundboard" /* 17083 */;
+import commands_conjureDevicePermissionsDefault from "commands/conjureDevicePermissions" /* 17084 */;
+import conjureLivePreviewDefault from "conjureLivePreview" /* 17085 */;
+import conjureVoiceDefault from "conjureVoice" /* 17086 */;
+import activitiesDefault from "activities" /* 17087 */;
+import questsDefault from "quests" /* 17088 */;
+import voiceChannelChatDefault from "voiceChannelChat" /* 17089 */;
 import size from "module_2" /* 2 */;
 
 ({ GET_LOCAL_CLIPS, REQUEST_LOCAL_CLIPS_ACCESS, READ_LOCAL_CLIP_VIDEO, CREATE_LOCAL_CLIP, END_LOCAL_CLIPS_SESSION, SAVE_LOCAL_CLIP_EXPORT } = Constants.RPCCommands);

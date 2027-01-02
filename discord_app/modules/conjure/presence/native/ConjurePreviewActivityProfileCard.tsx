@@ -1,17 +1,17 @@
-// === Module 19075: ConjurePreviewActivityProfileCard ===
+// === Module 19080: ConjurePreviewActivityProfileCard ===
 
-// Module 19075 (ConjurePreviewActivityProfileCard)
+// Module 19080 (ConjurePreviewActivityProfileCard)
 import nativeDefault from "native" /* 575 */;
 import components_Button_Button from "components/Button/Button" /* 5940 */;
 import MaskedLinkUtils from "MaskedLinkUtils" /* 8155 */;
-import LinkExternalSmallIcon from "LinkExternalSmallIcon" /* 13185 */;
-import joinConjurePreviewActivityDefault from "joinConjurePreviewActivity" /* 19077 */;
+import LinkExternalSmallIcon from "LinkExternalSmallIcon" /* 13196 */;
+import joinConjurePreviewActivityDefault from "joinConjurePreviewActivity" /* 19082 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
-import ConjurePreviewPauseStore from "ConjurePreviewPauseStore" /* 11050 */;
+import ConjurePreviewPauseStore from "ConjurePreviewPauseStore" /* 11051 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
-import ConjurePreviewPresenceStore from "ConjurePreviewPresenceStore" /* 19074 */;
+import ConjurePreviewPresenceStore from "ConjurePreviewPresenceStore" /* 19079 */;
 
 require = fn;
 function MaybeLink(href) {
@@ -321,7 +321,7 @@ function ConjurePreviewActivityProfileCardContent(projectId) {
             if (!tmp9) {
               const obj30 = { variant: "body-xs/normal", color: "text-muted", style: tmp.hint, children: null };
               const intl3 = tmp3(onClose[20]).intl;
-              obj30.children = intl3.string(previewApplicationId(onClose[22]).WWGzqz);
+              obj30.children = intl3.string(previewApplicationId(onClose[22]).y6yM5N);
               tmp25Result15 = closure_10(tmp3(onClose[25]).Text, obj30);
             }
             const obj31 = { children: null };

@@ -1,6 +1,6 @@
-// === Module 15515: invite/GuildInvite ===
+// === Module 15519: invite/GuildInvite ===
 
-// Module 15515 (invite/GuildInvite)
+// Module 15519 (invite/GuildInvite)
 import _mod17 from "module_17" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
@@ -18,15 +18,15 @@ import GuildInviteFlags from "GuildInviteFlags" /* 8177 */;
 import RowGeneratorStyleSheet from "RowGeneratorStyleSheet" /* 8593 */;
 import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 8619 */;
 import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8621 */;
-import GuildBadgeImageSource from "GuildBadgeImageSource" /* 9595 */;
-import _modDef13095 from "module_13095" /* 13095 */;
-import _modDef13096 from "module_13096" /* 13096 */;
-import CodedLinksConstants from "CodedLinksConstants" /* 13636 */;
-import InviteErrorUtils from "InviteErrorUtils" /* 14397 */;
-import _modDef14400 from "module_14400" /* 14400 */;
-import GuestUtilsDefault from "GuestUtils" /* 15516 */;
-import getChannelAndRecipientsFromInviteDefault from "getChannelAndRecipientsFromInvite" /* 15517 */;
-import getHeaderTextForInvite from "getHeaderTextForInvite" /* 15518 */;
+import GuildBadgeImageSource from "GuildBadgeImageSource" /* 9596 */;
+import _modDef13106 from "module_13106" /* 13106 */;
+import _modDef13107 from "module_13107" /* 13107 */;
+import CodedLinksConstants from "CodedLinksConstants" /* 13645 */;
+import InviteErrorUtils from "InviteErrorUtils" /* 14401 */;
+import _modDef14404 from "module_14404" /* 14404 */;
+import GuestUtilsDefault from "GuestUtils" /* 15520 */;
+import getChannelAndRecipientsFromInviteDefault from "getChannelAndRecipientsFromInvite" /* 15521 */;
+import getHeaderTextForInvite from "getHeaderTextForInvite" /* 15522 */;
 import GuildRecord from "GuildRecord" /* 5268 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5987 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
@@ -95,9 +95,9 @@ export function createExpiredGuildInvite(author, arg1, theme) {
   obj.titleText = intl5.string(tmp6(1114).t["Jhx/ud"]);
   const tmp6Result = tmp6(8593);
   if (tmp6Result2.isThemeDark(theme)) {
-    let tmpResult2 = _modDef13095;
+    let tmpResult2 = _modDef13106;
   } else {
-    tmpResult2 = _modDef13096;
+    tmpResult2 = _modDef13107;
   }
   obj.thumbnailUrl = Image.resolveAssetSource(tmpResult2).uri;
   ({ thumbnailBackgroundColor: obj.thumbnailBackgroundColor, subtitleColor: obj.subtitleColor } = tmp3.colors);
@@ -150,7 +150,7 @@ export function createDisabledGuildInvite(invite, theme) {
   obj2.helpCenterArticleURL = HelpdeskUtilsDefault.getArticleURL(constants.INVITE_DISABLED);
   obj2.guildIcon = tmp11;
   const tmpResult = HelpdeskUtilsDefault;
-  obj2.thumbnailUrl = renderer_EmbedUtils.getAssetUriForEmbed(_modDef14400);
+  obj2.thumbnailUrl = renderer_EmbedUtils.getAssetUriForEmbed(_modDef14404);
   let tmp17;
   if (null == tmp11) {
     let tmp18;
@@ -208,9 +208,9 @@ export function createErroredGuildInvite(code, arg1, theme) {
   obj3.titleText = title;
   const tmp5Result = RowGeneratorStyleSheet;
   if (tmp5Result2.isThemeDark(theme)) {
-    let tmpResult = _modDef13095;
+    let tmpResult = _modDef13106;
   } else {
-    tmpResult = _modDef13096;
+    tmpResult = _modDef13107;
   }
   obj3.thumbnailUrl = Image.resolveAssetSource(tmpResult).uri;
   ({ thumbnailBackgroundColor: obj2.thumbnailBackgroundColor, subtitleColor: obj2.subtitleColor } = colors);

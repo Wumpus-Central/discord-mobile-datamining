@@ -1,14 +1,14 @@
-// === Module 15762: GuildPowerupsMarketingHeader ===
+// === Module 15766: GuildPowerupsMarketingHeader ===
 
-// Module 15762 (GuildPowerupsMarketingHeader)
+// Module 15766 (GuildPowerupsMarketingHeader)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import _modDef2967 from "module_2967" /* 2967 */;
 import Text_Text from "Text/Text" /* 5926 */;
-import GuildPowerupsActionCreators from "GuildPowerupsActionCreators" /* 14126 */;
-import useHasAllocateBoostPermissionDefault from "useHasAllocateBoostPermission" /* 14145 */;
-import useMarketablePowerupPerksDefault from "useMarketablePowerupPerks" /* 15763 */;
-import orderMarketablePerksForDisplayDefault from "orderMarketablePerksForDisplay" /* 15764 */;
+import GuildPowerupsActionCreators from "GuildPowerupsActionCreators" /* 14133 */;
+import useHasAllocateBoostPermissionDefault from "useHasAllocateBoostPermission" /* 14152 */;
+import useMarketablePowerupPerksDefault from "useMarketablePowerupPerks" /* 15767 */;
+import orderMarketablePerksForDisplayDefault from "orderMarketablePerksForDisplay" /* 15768 */;
 import noop from "module_19" /* 19 */;
 import GuildPowerupsStore from "GuildPowerupsStore" /* 8698 */;
 

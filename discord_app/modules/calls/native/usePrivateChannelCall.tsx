@@ -1,8 +1,8 @@
-// === Module 16601: usePrivateChannelCall ===
+// === Module 16606: usePrivateChannelCall ===
 
-// Module 16601 (usePrivateChannelCall)
+// Module 16606 (usePrivateChannelCall)
 import util from "util" /* 1114 */;
-import getPrivateChannelCallDefault from "getPrivateChannelCall" /* 10824 */;
+import getPrivateChannelCallDefault from "getPrivateChannelCall" /* 10825 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
@@ -62,7 +62,7 @@ export default function usePrivateChannelCall(arg0, arg1, arg2) {
         const obj5 = { value, done: true };
         return obj5;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -104,14 +104,14 @@ export default function usePrivateChannelCall(arg0, arg1, arg2) {
           isPrivateResult = channel.isPrivate();
         }
         if (isPrivateResult) {
-          tmp3(10824)(channel, closure_129_1).onPress();
-          const obj3 = tmp3(10824)(channel, closure_129_1);
+          tmp3(10825)(channel, closure_129_1).onPress();
+          const obj3 = tmp3(10825)(channel, closure_129_1);
         }
         if (closure_129_2 != null) {
           closure_129_2();
         }
         c3 = 3;
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       } catch (tmp25) {
         c3 = tmp;
         throw tmp25;

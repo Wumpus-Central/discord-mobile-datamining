@@ -1,6 +1,6 @@
-// === Module 10670: UsernameWithEffects ===
+// === Module 10671: UsernameWithEffects ===
 
-// Module 10670 (UsernameWithEffects)
+// Module 10671 (UsernameWithEffects)
 import nativeDefault from "native" /* 575 */;
 import utils_PlatformUtils from "utils/PlatformUtils" /* 1363 */;
 import DisplayNameEffect from "DisplayNameEffect" /* 1403 */;
@@ -102,7 +102,7 @@ export default noop.memo(function UsernameWithEffects(userName) {
   let STATIC = userName.effectDisplayType;
   ({ userId, guildId } = userName);
   if (STATIC === undefined) {
-    STATIC = userName(10671).EffectDisplayType.STATIC;
+    STATIC = userName(10672).EffectDisplayType.STATIC;
   }
   ({ defaultColor, containerStyle, ignoreDisabledStylesSetting, pendingDisplayNameStyles } = userName);
   if (ignoreDisabledStylesSetting === undefined) {
@@ -113,7 +113,7 @@ export default noop.memo(function UsernameWithEffects(userName) {
   const tmp6 = num2(6713)({ userId, guildId, pendingDisplayNameStyles, ignoreDisabledStylesSetting });
   obj = userName(6714);
   const displayNameStylesEnabled = obj.useDisplayNameStylesEnabled({ location: "UsernameWithEffects" });
-  const displayNameStylesFont = userName(9568).useDisplayNameStylesFont({ displayNameStyles: tmp6, ignoreDisabledStylesSetting });
+  const displayNameStylesFont = userName(9569).useDisplayNameStylesFont({ displayNameStyles: tmp6, ignoreDisabledStylesSetting });
   let tmp10;
   if (null != displayNameStylesFont) {
     const obj3 = { fontFamily: displayNameStylesFont, lineHeight: "DARK" };
@@ -132,12 +132,12 @@ export default noop.memo(function UsernameWithEffects(userName) {
     }
     tmp11 = tmp12;
   }
-  const obj2 = userName(9568);
+  const obj2 = userName(9569);
   const token = userName(5917).useToken(tmp4(575).colors.BACKGROUND_BASE_LOW);
   const tmp7Result = userName(5917);
   const token1 = userName(5917).useToken(tmp4(575).colors.WHITE);
   const tmp7Result6 = userName(5917);
-  const displayNameStylesAccessibleColors = userName(10672).useDisplayNameStylesAccessibleColors({ displayNameStyles: tmp6, backgroundColor: token });
+  const displayNameStylesAccessibleColors = userName(10673).useDisplayNameStylesAccessibleColors({ displayNameStyles: tmp6, backgroundColor: token });
   let first;
   if (displayNameStylesAccessibleColors.length > 0) {
     first = displayNameStylesAccessibleColors[0];
@@ -209,14 +209,14 @@ export default noop.memo(function UsernameWithEffects(userName) {
   const tmp26Result = closure_12(str, num2);
   if (displayNameStylesEnabled) {
     if (null != tmp6) {
-      if (STATIC !== tmp7(10671).EffectDisplayType.PLAIN) {
+      if (STATIC !== tmp7(10672).EffectDisplayType.PLAIN) {
         if (null != colorVariants) {
           const items1 = [merged.style, tmp11];
           if (tmp7Result9.doesEffectImpactLayout(effectId)) {
             const layoutImpact = tmp26Result.layoutImpact;
           }
           if (effectId === tmp7(1403).DisplayNameEffect.GUMMY) {
-            const tmp4Result = tmp4(10675);
+            const tmp4Result = tmp4(10676);
             let str3 = tmp7(5533).getNodeText(userName);
             if (str3 == null) {
               str3 = "";

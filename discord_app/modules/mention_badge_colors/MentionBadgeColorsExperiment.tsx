@@ -1,6 +1,6 @@
-// === Module 16317: MentionBadgeColorsExperiment ===
+// === Module 16321: MentionBadgeColorsExperiment ===
 
-// Module 16317 (MentionBadgeColorsExperiment)
+// Module 16321 (MentionBadgeColorsExperiment)
 import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 

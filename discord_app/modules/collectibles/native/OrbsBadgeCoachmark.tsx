@@ -1,10 +1,10 @@
-// === Module 15423: OrbsBadgeCoachmark ===
+// === Module 15427: OrbsBadgeCoachmark ===
 
-// Module 15423 (OrbsBadgeCoachmark)
+// Module 15427 (OrbsBadgeCoachmark)
 import util from "util" /* 1114 */;
 import FastImageDefault from "FastImage" /* 6122 */;
-import useCoachmark from "useCoachmark" /* 12130 */;
-import _modDef15424 from "module_15424" /* 15424 */;
+import useCoachmark from "useCoachmark" /* 12141 */;
+import _modDef15428 from "module_15428" /* 15428 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -12,7 +12,7 @@ function OrbsBadgeCoachmarkImg() {
   const tmp = closure_6();
   const obj = { style: tmp.coachmarkImageContainer, children: null };
   const obj2 = { source: null, style: null };
-  const obj3 = { uri: _modDef15424 };
+  const obj3 = { uri: _modDef15428 };
   obj2.source = obj3;
   obj2.style = tmp.coachmarkImage;
   obj.children = jsx(FastImageDefault, { source: null, style: null });

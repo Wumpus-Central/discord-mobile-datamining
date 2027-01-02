@@ -1,6 +1,6 @@
-// === Module 16626: AppLauncherBadgeUtils ===
+// === Module 16631: AppLauncherBadgeUtils ===
 
-// Module 16626 (AppLauncherBadgeUtils)
+// Module 16631 (AppLauncherBadgeUtils)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/app_launcher/utils/AppLauncherBadgeUtils.tsx");

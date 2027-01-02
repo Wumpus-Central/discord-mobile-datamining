@@ -1,6 +1,6 @@
-// === Module 17182: ChangeAvatarActionSheet ===
+// === Module 17187: ChangeAvatarActionSheet ===
 
-// Module 17182 (ChangeAvatarActionSheet)
+// Module 17187 (ChangeAvatarActionSheet)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
@@ -12,10 +12,10 @@ import useAnalyticsLocations from "useAnalyticsLocations" /* 7835 */;
 import ActionSheet from "ActionSheet" /* 7877 */;
 import Form from "Form" /* 8421 */;
 import NitroWheelIcon from "NitroWheelIcon" /* 8917 */;
-import ProfileEditSheetNitroUpdatesExperiment from "ProfileEditSheetNitroUpdatesExperiment" /* 17168 */;
-import UserProfileUpsellButtonDefault from "UserProfileUpsellButton" /* 17169 */;
-import ProfileEditNitroSubLabelDefault from "ProfileEditNitroSubLabel" /* 17170 */;
-import ProfileEditNitroUpsellRowDefault from "ProfileEditNitroUpsellRow" /* 17171 */;
+import ProfileEditSheetNitroUpdatesExperiment from "ProfileEditSheetNitroUpdatesExperiment" /* 17173 */;
+import UserProfileUpsellButtonDefault from "UserProfileUpsellButton" /* 17174 */;
+import ProfileEditNitroSubLabelDefault from "ProfileEditNitroSubLabel" /* 17175 */;
+import ProfileEditNitroUpsellRowDefault from "ProfileEditNitroUpsellRow" /* 17176 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1392 */;
 

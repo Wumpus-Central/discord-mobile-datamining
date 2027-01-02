@@ -1,6 +1,6 @@
-// === Module 15490: formatSharedClientThemeData ===
+// === Module 15494: formatSharedClientThemeData ===
 
-// Module 15490 (formatSharedClientThemeData)
+// Module 15494 (formatSharedClientThemeData)
 import _mod17 from "module_17" /* 17 */;
 import util from "util" /* 1114 */;
 import _modDef3299 from "module_3299" /* 3299 */;

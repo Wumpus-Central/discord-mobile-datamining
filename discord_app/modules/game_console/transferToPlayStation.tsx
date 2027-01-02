@@ -1,10 +1,10 @@
-// === Module 15093: transferToPlayStation ===
+// === Module 15097: transferToPlayStation ===
 
-// Module 15093 (transferToPlayStation)
+// Module 15097 (transferToPlayStation)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;
-import GameConsoleAlertUtilsDefault from "GameConsoleAlertUtils" /* 15094 */;
-import ConsoleCommands from "ConsoleCommands" /* 15098 */;
+import GameConsoleAlertUtilsDefault from "GameConsoleAlertUtils" /* 15098 */;
+import ConsoleCommands from "ConsoleCommands" /* 15102 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
@@ -19,7 +19,7 @@ let closure_5 = async function _transferToPlayStation(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "Icon", done: null };
     }
   } else {
     try {
@@ -109,7 +109,7 @@ let closure_5 = async function _transferToPlayStation(arg0) {
       } else {
         closure_132_1(closure_132_2[4])(closure_131_2.id, closure_131_0);
         c6 = 3;
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } catch (tmp29) {
       c6 = tmp;
@@ -134,7 +134,7 @@ let closure_6 = async function _sendConnectVoiceCommand() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {

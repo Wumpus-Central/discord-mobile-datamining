@@ -1,6 +1,6 @@
-// === Module 12567: useApexExperiments ===
+// === Module 12578: useApexExperiments ===
 
-// Module 12567 (useApexExperiments)
+// Module 12578 (useApexExperiments)
 import apex_ApexTypes from "apex/ApexTypes" /* 1459 */;
 import ExperimentManager from "ExperimentManager" /* 5828 */;
 import experiment from "experiment" /* 6033 */;

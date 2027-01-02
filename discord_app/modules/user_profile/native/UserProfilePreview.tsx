@@ -254,11 +254,11 @@ export default function UserProfilePreview(compact) {
   if (tmp28Result5) {
     const obj16 = { customStatusActivity, themeType: constants.PREVIEW, hasCustomProfileTheme: tmp7, style: null, emojiOnlyStyle: null };
     ({ customStatusBubble: obj20.style, emojiOnlyCustomStatusBubble: obj20.emojiOnlyStyle } = tmp9);
-    tmp28Result5 = closure_9(tmp4(15405), obj16);
+    tmp28Result5 = closure_9(tmp4(15409), obj16);
   }
   const items8 = [tmp28Result5, , ];
   const obj17 = { user, themeType: constants.PREVIEW, displayName: null, pronouns: null, badges: null, badgeContainerBackground: null, showBadgeToastOnPress: false, pendingDisplayNameStyles: null, primaryGuildOverride: null, guildId: null, hideBadges: null, stableDisplayNameHeight: null };
-  const tmp4Result9 = isPremiumTryItOut(15403);
+  const tmp4Result9 = isPremiumTryItOut(15407);
   if (displayName == null) {
     displayName = pendingGlobalName;
   }
@@ -286,7 +286,7 @@ export default function UserProfilePreview(compact) {
   obj17.guildId = guildId;
   obj17.hideBadges = flag3;
   obj17.stableDisplayNameHeight = flag6;
-  items8[1] = closure_9(isPremiumTryItOut(15418), obj17);
+  items8[1] = closure_9(isPremiumTryItOut(15422), obj17);
   let tmp28Result6 = !flag;
   if (!flag) {
     const obj18 = { userId: user.id, displayProfile: tmp5, themeType: constants.PREVIEW, style: null, bioLineClamp: 1 };
@@ -294,7 +294,7 @@ export default function UserProfilePreview(compact) {
     const obj19 = { backgroundColor: containerBackground };
     items9[2] = obj19;
     obj18.style = items9;
-    tmp28Result6 = closure_9(tmp4(15430), obj18);
+    tmp28Result6 = closure_9(tmp4(15434), obj18);
   }
   items8[2] = tmp28Result6;
   obj13.children = items8;
@@ -329,5 +329,5 @@ export default function UserProfilePreview(compact) {
     closure_9(tmp4(9021), obj22, skuId);
     const tmp4Result12 = tmp4(9021);
   }
-  const tmp4Result10 = isPremiumTryItOut(15418);
+  const tmp4Result10 = isPremiumTryItOut(15422);
 };

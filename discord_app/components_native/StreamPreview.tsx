@@ -1,14 +1,14 @@
-// === Module 15153: StreamPreview ===
+// === Module 15157: StreamPreview ===
 
-// Module 15153 (StreamPreview)
+// Module 15157 (StreamPreview)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import FastImageDefault from "FastImage" /* 6122 */;
 import Pressables from "Pressables" /* 7032 */;
-import _modDef15154 from "module_15154" /* 15154 */;
-import _modDef15155 from "module_15155" /* 15155 */;
-import useFetchStreamPreviewDefault from "useFetchStreamPreview" /* 15156 */;
+import _modDef15158 from "module_15158" /* 15158 */;
+import _modDef15159 from "module_15159" /* 15159 */;
+import useFetchStreamPreviewDefault from "useFetchStreamPreview" /* 15160 */;
 import noop from "module_19" /* 19 */;
 import ThemeStore from "ThemeStore" /* 1194 */;
 
@@ -38,9 +38,9 @@ DefaultFallback.prototype["render"] = function render() {
   const obj2 = { resizeMode: "contain", style: tmp.fallbackImage, source: null };
   const tmp6 = FastImageDefault;
   if (obj3.isThemeDark(this.props.theme)) {
-    let tmp4Result = _modDef15154;
+    let tmp4Result = _modDef15158;
   } else {
-    tmp4Result = _modDef15155;
+    tmp4Result = _modDef15159;
   }
   obj2.source = tmp4Result;
   obj.children = hasOwnProperty(tmp6, obj2);
@@ -49,7 +49,7 @@ DefaultFallback.prototype["render"] = function render() {
 DefaultFallback.contextType = fn(5431).ThemeContext;
 createStyles = fn(5398);
 const obj6 = { touchable: null, imageContainer: null, image: null };
-let size = { flex: 1, width: "100%", height: "_desired", aspectRatio: true, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST };
+let size = { flex: 1, width: "100%", height: "__packager_asset", aspectRatio: true, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST };
 obj6.touchable = size;
 let obj4 = { textAlign: "center", fontSize: 14, lineHeight: 18, marginTop: 16, color: nativeDefault.colors.TEXT_MUTED };
 obj6.imageContainer = { flex: 1, backgroundColor: nativeDefault.unsafe_rawColors.BLACK };

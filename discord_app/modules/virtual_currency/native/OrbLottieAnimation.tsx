@@ -1,10 +1,10 @@
-// === Module 10651: OrbLottieAnimation ===
+// === Module 10652: OrbLottieAnimation ===
 
-// Module 10651 (OrbLottieAnimation)
+// Module 10652 (OrbLottieAnimation)
 import shared from "shared" /* 5405 */;
 import useTheme from "useTheme" /* 6215 */;
-import SpendEarnOrbsLightThemeLottie from "SpendEarnOrbsLightThemeLottie" /* 10652 */;
-import SpendEarnOrbsLottie2 from "SpendEarnOrbsLottie" /* 10655 */;
+import SpendEarnOrbsLightThemeLottie from "SpendEarnOrbsLightThemeLottie" /* 10653 */;
+import SpendEarnOrbsLottie2 from "SpendEarnOrbsLottie" /* 10656 */;
 import "module_19";
 
 require = fn;

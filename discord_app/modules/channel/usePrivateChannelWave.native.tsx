@@ -1,6 +1,6 @@
-// === Module 18894: usePrivateChannelWave ===
+// === Module 18899: usePrivateChannelWave ===
 
-// Module 18894 (usePrivateChannelWave)
+// Module 18899 (usePrivateChannelWave)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -30,7 +30,7 @@ export default function usePrivateChannelWave(id, arg1) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {

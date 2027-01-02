@@ -1,16 +1,16 @@
-// === Module 14037: NotificationUtils ===
+// === Module 14044: NotificationUtils ===
 
-// Module 14037 (NotificationUtils)
+// Module 14044 (NotificationUtils)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import NativePermissionManagerModuleDefault from "NativePermissionManagerModule" /* 6762 */;
-import SoundUtils from "SoundUtils" /* 11613 */;
-import PushNotificationDefault from "PushNotification" /* 14025 */;
+import SoundUtils from "SoundUtils" /* 11624 */;
+import PushNotificationDefault from "PushNotification" /* 14032 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const PermissionStateType = fn(14024).PermissionStateType;
+const PermissionStateType = fn(14031).PermissionStateType;
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const size = fn(2);
 let result = size.fileFinishedImporting("utils/native/NotificationUtils.tsx");
@@ -74,7 +74,7 @@ export default {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -88,7 +88,7 @@ export default {
             return obj;
           } else {
             c0 = 3;
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         } catch (tmp4) {
           c0 = tmp;

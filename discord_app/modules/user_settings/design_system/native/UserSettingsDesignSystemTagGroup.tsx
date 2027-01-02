@@ -1,6 +1,6 @@
-// === Module 18582: UserSettingsDesignSystemTagGroup ===
+// === Module 18587: UserSettingsDesignSystemTagGroup ===
 
-// Module 18582 (UserSettingsDesignSystemTagGroup)
+// Module 18587 (UserSettingsDesignSystemTagGroup)
 import nativeDefault from "native" /* 575 */;
 import useToken from "useToken" /* 5917 */;
 import Stack_Stack from "Stack/Stack" /* 5925 */;

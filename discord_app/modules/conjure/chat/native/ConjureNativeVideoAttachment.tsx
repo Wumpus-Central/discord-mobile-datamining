@@ -1,6 +1,6 @@
-// === Module 19789: ConjureNativeVideoAttachment ===
+// === Module 19801: ConjureNativeVideoAttachment ===
 
-// Module 19789 (ConjureNativeVideoAttachment)
+// Module 19801 (ConjureNativeVideoAttachment)
 import nativeDefault from "native" /* 575 */;
 import openConjureNativeImages from "openConjureNativeImages" /* 11215 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
@@ -63,7 +63,7 @@ export default function ConjureNativeVideoAttachment(projectId) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -95,7 +95,7 @@ export default function ConjureNativeVideoAttachment(projectId) {
             closure_128_4(true);
           }
           c2 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } catch (tmp10) {
         c2 = tmp;

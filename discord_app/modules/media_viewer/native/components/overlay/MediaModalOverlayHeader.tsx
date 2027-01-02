@@ -1,6 +1,6 @@
-// === Module 15369: MediaModalOverlayHeader ===
+// === Module 15373: MediaModalOverlayHeader ===
 
-// Module 15369 (MediaModalOverlayHeader)
+// Module 15373 (MediaModalOverlayHeader)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
@@ -12,10 +12,10 @@ import XSmallIcon from "XSmallIcon" /* 7107 */;
 import MediaShareActions from "MediaShareActions" /* 9175 */;
 import MediaModalOverlayHeaderWrapper from "MediaModalOverlayHeaderWrapper" /* 9216 */;
 import MediaViewerOverlayButtonDefault from "MediaViewerOverlayButton" /* 9217 */;
-import ContextMenu from "ContextMenu" /* 10251 */;
-import useShouldHideMediaOptionsDefault from "useShouldHideMediaOptions" /* 12782 */;
-import useOverlayLayoutDriver from "useOverlayLayoutDriver" /* 15366 */;
-import MediaViewerOverlayButtonFavoriteGIFDefault from "MediaViewerOverlayButtonFavoriteGIF" /* 15370 */;
+import ContextMenu from "ContextMenu" /* 10252 */;
+import useShouldHideMediaOptionsDefault from "useShouldHideMediaOptions" /* 12793 */;
+import useOverlayLayoutDriver from "useOverlayLayoutDriver" /* 15370 */;
+import MediaViewerOverlayButtonFavoriteGIFDefault from "MediaViewerOverlayButtonFavoriteGIF" /* 15374 */;
 import noop from "module_19" /* 19 */;
 
 const _modDef1662 = _mod1662;
@@ -117,7 +117,7 @@ export function MediaModalOverlayHeader(arg0) {
               obj.accessibilityLabel = intl.string(_undefined(1114).t.PdRCRg);
               const tmp4 = _undefined2(9217);
               if (obj2.isAndroid()) {
-                let tmp2Result = closure_1_6(_undefined(15371).MoreVerticalIcon, { size: "md", color: "interactive-text-active" });
+                let tmp2Result = closure_1_6(_undefined(15375).MoreVerticalIcon, { size: "md", color: "interactive-text-active" });
               } else {
                 tmp2Result = closure_1_6(_undefined(8088).MoreHorizontalIcon, { size: "md", color: "interactive-text-active" });
               }

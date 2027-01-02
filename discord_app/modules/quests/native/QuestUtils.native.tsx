@@ -1,6 +1,6 @@
-// === Module 9929: QuestUtils ===
+// === Module 9930: QuestUtils ===
 
-// Module 9929 (QuestUtils)
+// Module 9930 (QuestUtils)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import Link from "Link" /* 1510 */;
@@ -14,28 +14,28 @@ import LinkingDefault from "Linking" /* 6114 */;
 import QuestTypes from "QuestTypes" /* 6275 */;
 import GameControllerIcon from "GameControllerIcon" /* 8099 */;
 import openUserSettings from "openUserSettings" /* 8442 */;
-import getQuestLogger from "getQuestLogger" /* 9907 */;
-import QuestActionCreators from "QuestActionCreators" /* 9935 */;
-import utils_QuestUtils from "utils/QuestUtils" /* 9944 */;
-import QuestRewardUtils from "QuestRewardUtils" /* 10053 */;
-import QuestOrbsRewardModal from "QuestOrbsRewardModal" /* 15194 */;
-import openQuestCollectibleRewardModal from "openQuestCollectibleRewardModal" /* 15202 */;
-import CloudIcon from "CloudIcon" /* 15203 */;
+import getQuestLogger from "getQuestLogger" /* 9908 */;
+import QuestActionCreators from "QuestActionCreators" /* 9936 */;
+import utils_QuestUtils from "utils/QuestUtils" /* 9945 */;
+import QuestRewardUtils from "QuestRewardUtils" /* 10054 */;
+import QuestOrbsRewardModal from "QuestOrbsRewardModal" /* 15198 */;
+import openQuestCollectibleRewardModal from "openQuestCollectibleRewardModal" /* 15206 */;
+import CloudIcon from "CloudIcon" /* 15207 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import QuestHomeNavigationStore from "QuestHomeNavigationStore" /* 9930 */;
+import QuestHomeNavigationStore from "QuestHomeNavigationStore" /* 9931 */;
 
 require = fn;
 function openRewardClaimBottomSheet(arg0) {
   ({ questId, questContent, questContentPosition, sourceQuestContent } = arg0);
-  return ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(15186, dependencyMap.paths), timestampProducer, { questId, questContent, questContentPosition, sourceQuestContent });
+  return ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(15190, dependencyMap.paths), timestampProducer, { questId, questContent, questContentPosition, sourceQuestContent });
 }
 function viewReward(quest) {
   quest = quest.quest;
   ({ product, questContent, questContentPosition, onSuccess, sourceQuestContent } = quest);
   if (obj.hasQuestRewardCode(quest.config)) {
     const obj2 = { questId: quest.id, questContent, questContentPosition, sourceQuestContent };
-    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(15186, dependencyMap.paths), timestampProducer, obj2);
+    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(15190, dependencyMap.paths), timestampProducer, obj2);
   } else {
     if (tmpResult.hasVirtualCurrencyReward(quest.config)) {
       const obj3 = { quest };
@@ -61,7 +61,7 @@ let closure_15 = async function _handleRewardClaim(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "Icon", done: null };
     }
   } else {
     try {
@@ -132,7 +132,7 @@ let closure_16 = async function _handleRewardClaimThenView(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "Icon", done: null };
     }
   } else {
     try {
@@ -161,7 +161,7 @@ let closure_16 = async function _handleRewardClaimThenView(arg0) {
           closure_129_9 = undefined;
           c3 = 1;
           c4 = 1;
-          return { value: "formatToPlainString", done: true };
+          return { value: "Set", done: true };
         }
       } else if (1 === tmp4) {
         if (arg0 === 1) {
@@ -248,7 +248,7 @@ const size = fn(2);
 let result = size.fileFinishedImporting("modules/quests/native/QuestUtils.native.tsx");
 
 export function openRewardDetailsBottomSheet(questId) {
-  return ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(9931, dependencyMap.paths), metroImportDefault, { questId: questId.questId });
+  return ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(9932, dependencyMap.paths), metroImportDefault, { questId: questId.questId });
 }
 export { viewReward };
 export function handleRewardClaimThenView() {

@@ -1,8 +1,8 @@
-// === Module 19706: showConjurePublishSheet ===
+// === Module 19718: showConjurePublishSheet ===
 
-// Module 19706 (showConjurePublishSheet)
+// Module 19718 (showConjurePublishSheet)
 import useConjurePublishAction from "useConjurePublishAction" /* 11090 */;
-import publishConjureChanges from "publishConjureChanges" /* 19701 */;
+import publishConjureChanges from "publishConjureChanges" /* 19713 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ConjureManagedCopyStore from "ConjureManagedCopyStore" /* 8062 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
@@ -28,7 +28,7 @@ let closure_11 = async function _showConjurePublishSheet(arg0) {
       obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "Icon", done: null };
     }
   } else {
     try {
@@ -58,7 +58,7 @@ let closure_11 = async function _showConjurePublishSheet(arg0) {
           closure_132_6 = undefined;
           c8 = 1;
           c9 = 1;
-          return { value: "formatToPlainString", done: true };
+          return { value: "Set", done: true };
         }
       } else if (1 === tmp8) {
         if (arg0 === 1) {

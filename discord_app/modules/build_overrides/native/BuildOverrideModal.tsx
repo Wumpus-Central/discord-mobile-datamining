@@ -1,10 +1,10 @@
-// === Module 15877: BuildOverrideModal ===
+// === Module 15881: BuildOverrideModal ===
 
-// Module 15877 (BuildOverrideModal)
+// Module 15881 (BuildOverrideModal)
 import nativeDefault from "native" /* 575 */;
-import build_overrides_BuildOverrideUtils from "build_overrides/BuildOverrideUtils" /* 12988 */;
+import build_overrides_BuildOverrideUtils from "build_overrides/BuildOverrideUtils" /* 12999 */;
 import noop from "module_19" /* 19 */;
-import BuildOverrideStore from "BuildOverrideStore" /* 12495 */;
+import BuildOverrideStore from "BuildOverrideStore" /* 12506 */;
 
 require = fn;
 const View = fn(17).View;
@@ -33,9 +33,9 @@ export default function BuildOverrideModal(overrideUrl) {
   const tmp = closure_8();
   const tmp4 = stateFromStores(6215)();
   if (obj.isThemeDark(tmp4)) {
-    let tmp2Result = tmp2(15878);
+    let tmp2Result = tmp2(15882);
   } else {
-    tmp2Result = tmp2(15879);
+    tmp2Result = tmp2(15883);
   }
   obj = str(5405);
   items = [BuildOverrideStore];
@@ -46,7 +46,7 @@ export default function BuildOverrideModal(overrideUrl) {
   if (override != null) {
     const targetBuildOverride = override.targetBuildOverride;
     if (targetBuildOverride != null) {
-      const tmp9 = targetBuildOverride[tmp5(undefined, 12988).DEVICE_FIELD];
+      const tmp9 = targetBuildOverride[tmp5(undefined, 12999).DEVICE_FIELD];
       if (tmp9 != null) {
         id = tmp9.id;
       }

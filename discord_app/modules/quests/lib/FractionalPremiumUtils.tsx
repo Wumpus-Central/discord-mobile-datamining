@@ -1,11 +1,11 @@
-// === Module 10057: FractionalPremiumUtils ===
+// === Module 10058: FractionalPremiumUtils ===
 
-// Module 10057 (FractionalPremiumUtils)
+// Module 10058 (FractionalPremiumUtils)
 import DurationsDefault from "Durations" /* 1088 */;
 import util from "util" /* 1114 */;
 import PremiumUtils from "PremiumUtils" /* 2183 */;
 import DateUtils from "DateUtils" /* 5223 */;
-import QuestRewardTypes from "QuestRewardTypes" /* 9904 */;
+import QuestRewardTypes from "QuestRewardTypes" /* 9905 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/quests/lib/FractionalPremiumUtils.tsx");

@@ -1,12 +1,12 @@
-// === Module 10176: ApplicationCommandBuiltIns ===
+// === Module 10177: ApplicationCommandBuiltIns ===
 
-// Module 10176 (ApplicationCommandBuiltIns)
+// Module 10177 (ApplicationCommandBuiltIns)
 import UserSettings from "UserSettings" /* 5226 */;
 import MessageActionCreatorsDefault from "MessageActionCreators" /* 6229 */;
 import DiceRollActionCreators from "DiceRollActionCreators" /* 7904 */;
 import ThreadHooks from "ThreadHooks" /* 7949 */;
 import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8486 */;
-import ChangeNicknameActionCreatorsDefault from "ChangeNicknameActionCreators" /* 10180 */;
+import ChangeNicknameActionCreatorsDefault from "ChangeNicknameActionCreators" /* 10181 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
@@ -27,7 +27,7 @@ function getOptionValue(arr, arg1) {
 const BuiltInSectionId = fn(6896).BuiltInSectionId;
 const Constants = fn(1071);
 ({ Permissions: metroImportDefault, MARKDOWN_SPOILER_WRAPPER: closure_8, ME: closure_9, DISPLAY_NAME_MAX_LENGTH, MAX_CHANNEL_NAME_LENGTH } = Constants);
-const DiceRollConstants = fn(10177);
+const DiceRollConstants = fn(10178);
 ({ ALLOWED_DICE_SIDES, MAX_DICE_COUNT } = DiceRollConstants);
 let closure_11 = fn(5313).getDisableCommunicationDurationOptions;
 const MessageSendLocation = fn(5403).MessageSendLocation;
@@ -50,7 +50,7 @@ Object.defineProperty(obj3, "name", {
   set: undefined
 });
 obj[BuiltInSectionId.FRECENCY] = obj3;
-let items = [...fn(10178).default];
+let items = [...fn(10179).default];
 let obj4 = { id: "-1", untranslatedName: "shrug", displayName: "shrug", type: fn(2126).ApplicationCommandType.CHAT, inputType: fn(8486).ApplicationCommandInputType.BUILT_IN_TEXT, applicationId: BuiltInSectionId.BUILT_IN };
 Object.defineProperty(obj4, "untranslatedDescription", {
   get: () => {
@@ -496,11 +496,11 @@ let closure_14 = asyncGeneratorStep(async (arg0, arg1) => {
     closure_133_0(closure_133_2[17]);
     const id = closure_132_4.id;
     closure_133_1(closure_133_2[20]).sendMessage(id, closure_133_1(closure_133_2[21]).parse(closure_132_4, closure_132_3), true, { location: closure_133_12.THREAD_CREATION });
-    await "JSON";
+    await "Icon";
     closure_4 = tmp2;
     closure_132_0 = closure_0;
     channel2 = channel.channel;
-    return "formatToPlainString";
+    return "Set";
   })();
   iter.next();
   return iter;
@@ -586,7 +586,7 @@ obj21.execute = function execute(arr, guild) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -830,7 +830,7 @@ obj24.execute = function execute(arr, guild) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -1038,7 +1038,7 @@ obj28.execute = function execute(arr, guild) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -1223,7 +1223,7 @@ obj32.execute = function execute(arr, channel) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -1262,7 +1262,7 @@ obj32.execute = function execute(arr, channel) {
           const obj9 = { location: constants.PRIVATE_MESSAGE_COMMAND };
           obj7.sendMessage(id, tmp2(8829).parse(channel2, closure_129_2), true, obj9);
           c3 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } catch (tmp9) {
         c3 = tmp;
@@ -1398,7 +1398,7 @@ const found = items.filter((untranslatedName) => {
 let size = fn(2);
 const result = size.fileFinishedImporting("modules/application_commands/ApplicationCommandBuiltIns.tsx");
 
-export const PLATFORM_COMMANDS = fn(10178).default;
+export const PLATFORM_COMMANDS = fn(10179).default;
 export const BUILT_IN_SECTIONS = obj;
 export const BUILT_IN_COMMANDS = items;
 export const BUILT_IN_COMMANDS_ORIGINAL = found;

@@ -1,8 +1,8 @@
-// === Module 13257: AutomatedUnderageAppealModalActionCreators ===
+// === Module 13268: AutomatedUnderageAppealModalActionCreators ===
 
-// Module 13257 (AutomatedUnderageAppealModalActionCreators)
+// Module 13268 (AutomatedUnderageAppealModalActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import SafetyHubActionCreators from "SafetyHubActionCreators" /* 13255 */;
+import SafetyHubActionCreators from "SafetyHubActionCreators" /* 13266 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
@@ -27,7 +27,7 @@ export default {
           let obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -75,12 +75,12 @@ export default {
                   },
                   onComplete() {
                     closure_0 = closure_1_1;
-                    closure_2_0(13255).resetAgeCheckStatus();
-                    const obj = closure_2_0(13255);
+                    closure_2_0(13266).resetAgeCheckStatus();
+                    const obj = closure_2_0(13266);
                     closure_2_1(572).dispatch({ type: "SAFETY_HUB_EXPRESSIVE_MODAL_V2_VERIFICATION_SUBMITTED" });
                     const obj2 = closure_2_1(572);
                     closure_2_1(572).dispatch({ type: "SAFETY_HUB_AUTOMATED_UNDERAGE_APPEAL_START_POLL" });
-                    const timerId = setTimeout(/* F151162 */ function() { ... }, closure_2_4);
+                    const timerId = setTimeout(/* F151315 */ function() { ... }, closure_2_4);
                   }
                 });
               }), obj8, closure_1_5);

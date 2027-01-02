@@ -1,6 +1,6 @@
-// === Module 15182: QuestHomeHeroFeatures ===
+// === Module 15186: QuestHomeHeroFeatures ===
 
-// Module 15182 (QuestHomeHeroFeatures)
+// Module 15186 (QuestHomeHeroFeatures)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/QuestHomeHeroFeatures.tsx");

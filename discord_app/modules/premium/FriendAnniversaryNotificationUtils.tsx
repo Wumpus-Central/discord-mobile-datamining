@@ -1,6 +1,6 @@
-// === Module 18261: FriendAnniversaryNotificationUtils ===
+// === Module 18266: FriendAnniversaryNotificationUtils ===
 
-// Module 18261 (FriendAnniversaryNotificationUtils)
+// Module 18266 (FriendAnniversaryNotificationUtils)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import UserSettings from "UserSettings" /* 5226 */;

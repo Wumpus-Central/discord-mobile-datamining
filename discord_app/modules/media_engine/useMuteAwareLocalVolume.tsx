@@ -1,6 +1,6 @@
-// === Module 15112: useMuteAwareLocalVolume ===
+// === Module 15116: useMuteAwareLocalVolume ===
 
-// Module 15112 (useMuteAwareLocalVolume)
+// Module 15116 (useMuteAwareLocalVolume)
 import AudioActionCreatorsDefault from "AudioActionCreators" /* 5753 */;
 import noop from "module_19" /* 19 */;
 import MediaEngineStore from "MediaEngineStore" /* 2140 */;

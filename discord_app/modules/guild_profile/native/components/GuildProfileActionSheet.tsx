@@ -1,6 +1,6 @@
-// === Module 9580: GuildProfileActionSheet ===
+// === Module 9581: GuildProfileActionSheet ===
 
-// Module 9580 (GuildProfileActionSheet)
+// Module 9581 (GuildProfileActionSheet)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import LinearGradientDefault from "LinearGradient" /* 5953 */;
@@ -8,9 +8,9 @@ import useThemeDefault from "useTheme" /* 6215 */;
 import BottomSheetModal from "BottomSheetModal" /* 7162 */;
 import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7819 */;
 import ActionSheetHeaderBar from "ActionSheetHeaderBar" /* 7824 */;
-import GuildProfileSheetBodyDefault from "GuildProfileSheetBody" /* 9581 */;
-import GuildProfileCreateTagUpsellDefault from "GuildProfileCreateTagUpsell" /* 15245 */;
-import GuildProfileCTADefault from "GuildProfileCTA" /* 15252 */;
+import GuildProfileSheetBodyDefault from "GuildProfileSheetBody" /* 9582 */;
+import GuildProfileCreateTagUpsellDefault from "GuildProfileCreateTagUpsell" /* 15249 */;
+import GuildProfileCTADefault from "GuildProfileCTA" /* 15256 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

@@ -1,6 +1,6 @@
-// === Module 12329: useScreenNameSharedValue ===
+// === Module 12344: useScreenNameSharedValue ===
 
-// Module 12329 (useScreenNameSharedValue)
+// Module 12344 (useScreenNameSharedValue)
 import RootNavigationRef from "RootNavigationRef" /* 5544 */;
 import noop from "module_19" /* 19 */;
 

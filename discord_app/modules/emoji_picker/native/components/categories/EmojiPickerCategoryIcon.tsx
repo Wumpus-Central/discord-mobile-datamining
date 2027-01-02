@@ -1,19 +1,19 @@
-// === Module 11811: EmojiPickerCategoryIcon ===
+// === Module 11822: EmojiPickerCategoryIcon ===
 
-// Module 11811 (EmojiPickerCategoryIcon)
+// Module 11822 (EmojiPickerCategoryIcon)
 import ClockIcon from "ClockIcon" /* 6144 */;
 import GameControllerIcon from "GameControllerIcon" /* 8099 */;
 import NitroWheelIcon from "NitroWheelIcon" /* 8917 */;
 import HeartIcon from "HeartIcon" /* 8976 */;
-import TrophyIcon from "TrophyIcon" /* 9648 */;
-import ReactionIcon from "ReactionIcon" /* 9725 */;
-import StarIcon from "StarIcon" /* 10088 */;
-import LightbulbIcon from "LightbulbIcon" /* 11812 */;
-import NatureIcon from "NatureIcon" /* 11814 */;
-import FoodIcon from "FoodIcon" /* 11816 */;
-import BicycleIcon from "BicycleIcon" /* 11818 */;
-import ObjectIcon from "ObjectIcon" /* 11820 */;
-import FlagIcon from "FlagIcon" /* 11822 */;
+import TrophyIcon from "TrophyIcon" /* 9649 */;
+import ReactionIcon from "ReactionIcon" /* 9726 */;
+import StarIcon from "StarIcon" /* 10089 */;
+import LightbulbIcon from "LightbulbIcon" /* 11823 */;
+import NatureIcon from "NatureIcon" /* 11825 */;
+import FoodIcon from "FoodIcon" /* 11827 */;
+import BicycleIcon from "BicycleIcon" /* 11829 */;
+import ObjectIcon from "ObjectIcon" /* 11831 */;
+import FlagIcon from "FlagIcon" /* 11833 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

@@ -1,6 +1,6 @@
-// === Module 12256: AdminRestrictedServerUtils ===
+// === Module 12267: AdminRestrictedServerUtils ===
 
-// Module 12256 (AdminRestrictedServerUtils)
+// Module 12267 (AdminRestrictedServerUtils)
 import Constants from "Constants" /* 1071 */;
 import _modDef3751 from "module_3751" /* 3751 */;
 import GuildRecord from "GuildRecord" /* 5268 */;

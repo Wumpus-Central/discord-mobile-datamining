@@ -1,12 +1,12 @@
-// === Module 15333: useConjureProjectInteractiveTargets ===
+// === Module 15337: useConjureProjectInteractiveTargets ===
 
-// Module 15333 (useConjureProjectInteractiveTargets)
+// Module 15337 (useConjureProjectInteractiveTargets)
 import util from "util" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import shared from "shared" /* 5405 */;
 import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5581 */;
 import conjurePreviewTargets from "conjurePreviewTargets" /* 8012 */;
-import conjurePinnableProject from "conjurePinnableProject" /* 11052 */;
+import conjurePinnableProject from "conjurePinnableProject" /* 9312 */;
 import conjurePreviewConnection from "conjurePreviewConnection" /* 11154 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;

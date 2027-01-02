@@ -1,6 +1,6 @@
-// === Module 19724: useConjureSpendLimitNotice ===
+// === Module 19736: useConjureSpendLimitNotice ===
 
-// Module 19724 (useConjureSpendLimitNotice)
+// Module 19736 (useConjureSpendLimitNotice)
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2198 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import ConjureSpendLimitStore from "ConjureSpendLimitStore" /* 8068 */;

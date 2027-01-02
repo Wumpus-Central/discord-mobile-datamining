@@ -1,6 +1,6 @@
-// === Module 10847: StageChannelRichPresenceUtils ===
+// === Module 10848: StageChannelRichPresenceUtils ===
 
-// Module 10847 (StageChannelRichPresenceUtils)
+// Module 10848 (StageChannelRichPresenceUtils)
 import _slicedToArray from "module_32" /* 32 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5250 */;

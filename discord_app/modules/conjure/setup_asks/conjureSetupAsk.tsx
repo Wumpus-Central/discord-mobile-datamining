@@ -1,10 +1,10 @@
-// === Module 19732: conjureSetupAsk ===
+// === Module 19744: conjureSetupAsk ===
 
-// Module 19732 (conjureSetupAsk)
+// Module 19744 (conjureSetupAsk)
 import conjureChatTurns from "conjureChatTurns" /* 7982 */;
 import conjureSettingsRequest from "conjureSettingsRequest" /* 11192 */;
-import ConjureSecretRequestState from "ConjureSecretRequestState" /* 19731 */;
-import conjureSettingsAsks from "conjureSettingsAsks" /* 19733 */;
+import ConjureSecretRequestState from "ConjureSecretRequestState" /* 19743 */;
+import conjureSettingsAsks from "conjureSettingsAsks" /* 19745 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import ConjureSettingsStore from "ConjureSettingsStore" /* 8067 */;
@@ -177,7 +177,7 @@ export function useConjureSetupAskBar(projectId, memo) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {

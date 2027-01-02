@@ -1,6 +1,6 @@
-// === Module 13288: FamilyCenterModalRequestRouting ===
+// === Module 13299: FamilyCenterModalRequestRouting ===
 
-// Module 13288 (FamilyCenterModalRequestRouting)
+// Module 13299 (FamilyCenterModalRequestRouting)
 import FamilyCenterActionCreatorsDefault from "FamilyCenterActionCreators" /* 8520 */;
 import FamilyCenterUtils from "FamilyCenterUtils" /* 8584 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
@@ -55,7 +55,7 @@ let closure_10 = async function _resolveConnectionPrereqTarget(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "Icon", done: null };
     }
   } else {
     try {

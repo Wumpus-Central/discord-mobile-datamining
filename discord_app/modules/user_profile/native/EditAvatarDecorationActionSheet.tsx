@@ -1,8 +1,8 @@
-// === Module 15476: EditAvatarDecorationActionSheet ===
+// === Module 15480: EditAvatarDecorationActionSheet ===
 
-// Module 15476 (EditAvatarDecorationActionSheet)
+// Module 15480 (EditAvatarDecorationActionSheet)
 import useShopProductItems from "useShopProductItems" /* 8907 */;
-import EditAvatarDecorationSection from "EditAvatarDecorationSection" /* 15478 */;
+import EditAvatarDecorationSection from "EditAvatarDecorationSection" /* 15482 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 8539 */;
@@ -136,7 +136,7 @@ function AvatarDecorationSectionPreview(previewSkuId) {
   const obj3 = { user, guildId, pendingAvatarSrc, pendingAvatarDecoration: memo, size: null };
   const tmp = closure_13();
   obj3.size = tmp10(1189).AvatarSizes.EDIT_AVATAR_DECORATION;
-  const items1 = [closure_10(purchase(9092), obj3), closure_10(purchase(15484), { user, guildId, pendingAvatarSrc, pendingAvatarDecoration: memo })];
+  const items1 = [closure_10(purchase(9092), obj3), closure_10(purchase(15488), { user, guildId, pendingAvatarSrc, pendingAvatarDecoration: memo })];
   obj.children = items1;
   return closure_11(View, obj);
 }
@@ -153,7 +153,7 @@ const result = size.fileFinishedImporting("modules/user_profile/native/EditAvata
 export default function EditAvatarDecorationActionSheet(arg0) {
   ({ user, guildId, currentAvatarDecoration, isTryItOut, analyticsLocations } = arg0);
   let selectedAvatarDecoration;
-  const tmp4 = selectedAvatarDecoration(10669)({ analyticsLocations, isTryItOut, guildId });
+  const tmp4 = selectedAvatarDecoration(10670)({ analyticsLocations, isTryItOut, guildId });
   const setPendingAvatarDecoration = tmp4.setPendingAvatarDecoration;
   const tmp = closure_13();
   const pendingAvatarSrc = setPendingAvatarDecoration(9080).getPendingAvatarSrc({ userId: user.id, image: tmp4.pendingAvatar });

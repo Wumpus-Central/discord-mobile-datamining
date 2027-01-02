@@ -1,6 +1,6 @@
-// === Module 10513: PremiumSubscriptionDetails ===
+// === Module 10514: PremiumSubscriptionDetails ===
 
-// Module 10513 (PremiumSubscriptionDetails)
+// Module 10514 (PremiumSubscriptionDetails)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import PremiumUtilsDefault from "PremiumUtils" /* 2183 */;
@@ -8,10 +8,9 @@ import Text_Text from "Text/Text" /* 5926 */;
 import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7835 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7862 */;
 import _modDef8813 from "module_8813" /* 8813 */;
-import PremiumBundledPlansUtils from "PremiumBundledPlansUtils" /* 10348 */;
-import PremiumAnalyticsUtils from "PremiumAnalyticsUtils" /* 10493 */;
-import _modDef10495 from "module_10495" /* 10495 */;
-import _modDef10514 from "module_10514" /* 10514 */;
+import PremiumBundledPlansUtils from "PremiumBundledPlansUtils" /* 10349 */;
+import PremiumAnalyticsUtils from "PremiumAnalyticsUtils" /* 10494 */;
+import _modDef10496 from "module_10496" /* 10496 */;
 import _modDef10515 from "module_10515" /* 10515 */;
 import _modDef10516 from "module_10516" /* 10516 */;
 import _modDef10517 from "module_10517" /* 10517 */;
@@ -23,10 +22,11 @@ import _modDef10522 from "module_10522" /* 10522 */;
 import _modDef10523 from "module_10523" /* 10523 */;
 import _modDef10524 from "module_10524" /* 10524 */;
 import _modDef10525 from "module_10525" /* 10525 */;
-import PremiumPlanWhatYouLoseActionSheet from "PremiumPlanWhatYouLoseActionSheet" /* 10527 */;
-import PremiumSubscriptionInvoice from "PremiumSubscriptionInvoice" /* 10548 */;
-import SubscriptionRenewalMutationsNoticeDefault from "SubscriptionRenewalMutationsNotice" /* 10549 */;
-import SubscriptionAccountHoldNoticeDefault from "SubscriptionAccountHoldNotice" /* 10551 */;
+import _modDef10526 from "module_10526" /* 10526 */;
+import PremiumPlanWhatYouLoseActionSheet from "PremiumPlanWhatYouLoseActionSheet" /* 10528 */;
+import PremiumSubscriptionInvoice from "PremiumSubscriptionInvoice" /* 10549 */;
+import SubscriptionRenewalMutationsNoticeDefault from "SubscriptionRenewalMutationsNotice" /* 10550 */;
+import SubscriptionAccountHoldNoticeDefault from "SubscriptionAccountHoldNotice" /* 10552 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
@@ -35,7 +35,7 @@ import IAPStore from "IAPStore" /* 6205 */;
 
 const require = globalThis.__r;
 
-const openPremiumPlanWhatYouLoseActionSheetDefault = tmp4(10526);
+const openPremiumPlanWhatYouLoseActionSheetDefault = tmp4(10527);
 require = fn;
 function handleCancelSubscription() {
   const self = this;
@@ -61,7 +61,7 @@ let closure_27 = async function _handleCancelSubscription() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -107,7 +107,7 @@ let closure_27 = async function _handleCancelSubscription() {
           return obj;
         }
         c3 = 3;
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       } catch (tmp9) {
         c3 = tmp;
         throw tmp9;
@@ -207,7 +207,7 @@ let closure_30 = async function _onResubscribeClick(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -273,7 +273,7 @@ let closure_30 = async function _onResubscribeClick(arg0) {
           return obj;
         }
         c3 = 3;
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       } catch (tmp19) {
         c3 = tmp;
         throw tmp19;
@@ -442,7 +442,7 @@ class PremiumSubscriptionHeader {
               const obj2 = { value, done: true };
               return obj2;
             } else {
-              return { value: "JSON", done: null };
+              return { value: "Icon", done: null };
             }
           } else {
             try {
@@ -481,7 +481,7 @@ class PremiumSubscriptionHeader {
                 c3 = 0;
                 closure_128_2(false);
                 c4 = 3;
-                return { value: "JSON", done: null };
+                return { value: "Icon", done: null };
               }
             } catch (tmp23) {
               closure_2 = tmp23;
@@ -630,82 +630,82 @@ const collapsedCategories = createStyles.createStyles(obj3);
 let obj8 = { ACTIVE: "active", RESUB: "resub", ERROR: "error" };
 let obj9 = {};
 let obj10 = {};
-obj10[obj8.ACTIVE] = _modDef10495;
-obj10[obj8.ERROR] = fn(10356).PremiumImages.errorHeaderBackground;
-obj10[obj8.RESUB] = fn(10356).PremiumImages.resubHeaderBackground;
+obj10[obj8.ACTIVE] = _modDef10496;
+obj10[obj8.ERROR] = fn(10357).PremiumImages.errorHeaderBackground;
+obj10[obj8.RESUB] = fn(10357).PremiumImages.resubHeaderBackground;
 obj9[fn(2183).Branding.BUNDLE] = obj10;
 let obj11 = {};
-obj11[obj8.ACTIVE] = fn(10356).PremiumImages.tier0HeaderBackground;
-obj11[obj8.ERROR] = fn(10356).PremiumImages.errorHeaderBackground;
-obj11[obj8.RESUB] = fn(10356).PremiumImages.resubHeaderBackground;
+obj11[obj8.ACTIVE] = fn(10357).PremiumImages.tier0HeaderBackground;
+obj11[obj8.ERROR] = fn(10357).PremiumImages.errorHeaderBackground;
+obj11[obj8.RESUB] = fn(10357).PremiumImages.resubHeaderBackground;
 obj9[fn(2183).Branding.TIER_0] = obj11;
 let obj12 = {};
-obj12[obj8.ACTIVE] = fn(10356).PremiumImages.tier1HeaderBackground;
-obj12[obj8.ERROR] = fn(10356).PremiumImages.errorHeaderBackground;
-obj12[obj8.RESUB] = fn(10356).PremiumImages.resubHeaderBackground;
+obj12[obj8.ACTIVE] = fn(10357).PremiumImages.tier1HeaderBackground;
+obj12[obj8.ERROR] = fn(10357).PremiumImages.errorHeaderBackground;
+obj12[obj8.RESUB] = fn(10357).PremiumImages.resubHeaderBackground;
 obj9[fn(2183).Branding.TIER_1] = obj12;
 let obj13 = {};
-obj13[obj8.ACTIVE] = fn(10356).PremiumImages.tier2HeaderBackground;
-obj13[obj8.ERROR] = fn(10356).PremiumImages.errorHeaderBackground;
-obj13[obj8.RESUB] = fn(10356).PremiumImages.resubHeaderBackground;
+obj13[obj8.ACTIVE] = fn(10357).PremiumImages.tier2HeaderBackground;
+obj13[obj8.ERROR] = fn(10357).PremiumImages.errorHeaderBackground;
+obj13[obj8.RESUB] = fn(10357).PremiumImages.resubHeaderBackground;
 obj9[fn(2183).Branding.TIER_2] = obj13;
 let obj14 = {};
-obj14[obj8.ACTIVE] = fn(10356).PremiumImages.boostHeaderBackground;
-obj14[obj8.ERROR] = fn(10356).PremiumImages.boostErrorHeaderBackground;
-obj14[obj8.RESUB] = fn(10356).PremiumImages.boostResubHeaderBackground;
+obj14[obj8.ACTIVE] = fn(10357).PremiumImages.boostHeaderBackground;
+obj14[obj8.ERROR] = fn(10357).PremiumImages.boostErrorHeaderBackground;
+obj14[obj8.RESUB] = fn(10357).PremiumImages.boostResubHeaderBackground;
 obj9[fn(2183).Branding.PREMIUM_GUILD] = obj14;
 let obj15 = {};
 let obj16 = {};
-obj16[obj8.ACTIVE] = fn(10356).PremiumImages.bundleIcon;
-obj16[obj8.ERROR] = fn(10356).PremiumImages.bundleIcon;
-obj16[obj8.RESUB] = fn(10356).PremiumImages.bundleIcon;
+obj16[obj8.ACTIVE] = fn(10357).PremiumImages.bundleIcon;
+obj16[obj8.ERROR] = fn(10357).PremiumImages.bundleIcon;
+obj16[obj8.RESUB] = fn(10357).PremiumImages.bundleIcon;
 obj15[fn(2183).Branding.BUNDLE] = obj16;
 let obj17 = {};
-obj17[obj8.ACTIVE] = fn(10356).PremiumImages.tier0Wumpus;
-obj17[obj8.ERROR] = _modDef10514;
-obj17[obj8.RESUB] = _modDef10515;
+obj17[obj8.ACTIVE] = fn(10357).PremiumImages.tier0Wumpus;
+obj17[obj8.ERROR] = _modDef10515;
+obj17[obj8.RESUB] = _modDef10516;
 obj15[fn(2183).Branding.TIER_0] = obj17;
 let obj18 = {};
-obj18[obj8.ACTIVE] = _modDef10516;
-obj18[obj8.ERROR] = _modDef10517;
-obj18[obj8.RESUB] = _modDef10518;
+obj18[obj8.ACTIVE] = _modDef10517;
+obj18[obj8.ERROR] = _modDef10518;
+obj18[obj8.RESUB] = _modDef10519;
 obj15[fn(2183).Branding.TIER_1] = obj18;
 let obj19 = {};
-obj19[obj8.ACTIVE] = fn(10356).PremiumImages.tier2Wumpus;
-obj19[obj8.ERROR] = _modDef10519;
-obj19[obj8.RESUB] = _modDef10520;
+obj19[obj8.ACTIVE] = fn(10357).PremiumImages.tier2Wumpus;
+obj19[obj8.ERROR] = _modDef10520;
+obj19[obj8.RESUB] = _modDef10521;
 obj15[fn(2183).Branding.TIER_2] = obj19;
 let obj20 = {};
-obj20[obj8.ACTIVE] = _modDef10521;
-obj20[obj8.ERROR] = _modDef10522;
-obj20[obj8.RESUB] = _modDef10523;
+obj20[obj8.ACTIVE] = _modDef10522;
+obj20[obj8.ERROR] = _modDef10523;
+obj20[obj8.RESUB] = _modDef10524;
 obj15[fn(2183).Branding.PREMIUM_GUILD] = obj20;
 const experimental_accessibilityOrder = { [fn(2183).Branding.BUNDLE]: { [obj8.ACTIVE]: size, [obj8.ERROR]: size, [obj8.RESUB]: size }, [fn(2183).Branding.TIER_0]: { [obj8.ACTIVE]: { height: 35, width: 29 }, [obj8.ERROR]: size1, [obj8.RESUB]: size1 }, [fn(2183).Branding.TIER_1]: { [obj8.ACTIVE]: { height: 35, width: 49 }, [obj8.ERROR]: size1, [obj8.RESUB]: size1 }, [fn(2183).Branding.TIER_2]: { [obj8.ACTIVE]: { height: 37, width: 49 }, [obj8.ERROR]: size1, [obj8.RESUB]: size1 }, [fn(2183).Branding.PREMIUM_GUILD]: { [obj8.ACTIVE]: { width: 51, height: 36 }, [obj8.ERROR]: size2, [obj8.RESUB]: size2 } };
 let obj21 = {};
 let obj22 = {};
-obj22[obj8.ACTIVE] = fn(10356).PremiumImages.bundleLogo;
-obj22[obj8.ERROR] = fn(10356).PremiumImages.bundleLogo;
-obj22[obj8.RESUB] = fn(10356).PremiumImages.bundleLogoBlack;
+obj22[obj8.ACTIVE] = fn(10357).PremiumImages.bundleLogo;
+obj22[obj8.ERROR] = fn(10357).PremiumImages.bundleLogo;
+obj22[obj8.RESUB] = fn(10357).PremiumImages.bundleLogoBlack;
 obj21[fn(2183).Branding.BUNDLE] = obj22;
 let obj23 = {};
-obj23[obj8.ACTIVE] = fn(10356).PremiumImages.tier0Logo;
-obj23[obj8.ERROR] = fn(10356).PremiumImages.tier0Logo;
-obj23[obj8.RESUB] = fn(10356).PremiumImages.tier0LogoBlack;
+obj23[obj8.ACTIVE] = fn(10357).PremiumImages.tier0Logo;
+obj23[obj8.ERROR] = fn(10357).PremiumImages.tier0Logo;
+obj23[obj8.RESUB] = fn(10357).PremiumImages.tier0LogoBlack;
 obj21[fn(2183).Branding.TIER_0] = obj23;
 let obj24 = {};
-obj24[obj8.ACTIVE] = fn(10356).PremiumImages.tier1LogoHorizontal;
-obj24[obj8.ERROR] = fn(10356).PremiumImages.tier1LogoHorizontal;
-obj24[obj8.RESUB] = fn(10356).PremiumImages.tier1LogoHorizontalBlack;
+obj24[obj8.ACTIVE] = fn(10357).PremiumImages.tier1LogoHorizontal;
+obj24[obj8.ERROR] = fn(10357).PremiumImages.tier1LogoHorizontal;
+obj24[obj8.RESUB] = fn(10357).PremiumImages.tier1LogoHorizontalBlack;
 obj21[fn(2183).Branding.TIER_1] = obj24;
 let obj25 = {};
 obj25[obj8.ACTIVE] = _modDef8813;
 obj25[obj8.ERROR] = _modDef8813;
-obj25[obj8.RESUB] = fn(10356).PremiumImages.tier2LogoBlack;
+obj25[obj8.RESUB] = fn(10357).PremiumImages.tier2LogoBlack;
 obj21[fn(2183).Branding.TIER_2] = obj25;
 let obj26 = {};
-obj26[obj8.ACTIVE] = _modDef10524;
-obj26[obj8.ERROR] = _modDef10524;
-obj26[obj8.RESUB] = _modDef10525;
+obj26[obj8.ACTIVE] = _modDef10525;
+obj26[obj8.ERROR] = _modDef10525;
+obj26[obj8.RESUB] = _modDef10526;
 obj21[fn(2183).Branding.PREMIUM_GUILD] = obj26;
 { [fn(2183).Branding.BUNDLE]: { height: 33, width: 205 }, [fn(2183).Branding.TIER_0]: { height: 32, width: 59 }, [fn(2183).Branding.TIER_1]: { height: 16, width: 156 }, [fn(2183).Branding.TIER_2]: { height: 32, width: 78 }, [fn(2183).Branding.PREMIUM_GUILD]: { height: 17, width: 184 } };
 let closure_25 = { [obj8.ACTIVE]: obj, [obj8.ERROR]: obj, [obj8.RESUB]: obj2 };
@@ -762,7 +762,7 @@ export function onCancelClick(subscription, analyticsLocations) {
   } else {
     const obj3 = {
       subscription,
-      mode: tmp(10527).WhatYouLoseMode.CANCEL,
+      mode: tmp(10528).WhatYouLoseMode.CANCEL,
       onContinue(arg0) {
           return handleCancelSubscription(closure_0, closure_1, arg0);
         }

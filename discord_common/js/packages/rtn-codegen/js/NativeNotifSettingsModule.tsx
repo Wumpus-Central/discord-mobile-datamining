@@ -1,6 +1,6 @@
-// === Module 17005: NativeNotifSettingsModule ===
+// === Module 17010: NativeNotifSettingsModule ===
 
-// Module 17005 (NativeNotifSettingsModule)
+// Module 17010 (NativeNotifSettingsModule)
 import _mod17 from "module_17" /* 17 */;
 import size from "module_2" /* 2 */;
 

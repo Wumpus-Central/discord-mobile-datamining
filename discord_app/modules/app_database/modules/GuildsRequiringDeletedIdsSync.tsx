@@ -1,6 +1,6 @@
-// === Module 10012: GuildsRequiringDeletedIdsSync ===
+// === Module 10013: GuildsRequiringDeletedIdsSync ===
 
-// Module 10012 (GuildsRequiringDeletedIdsSync)
+// Module 10013 (GuildsRequiringDeletedIdsSync)
 import DatabaseDaosDefault from "DatabaseDaos" /* 5277 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
@@ -38,7 +38,7 @@ prototype["getAll"] = function getAll() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {

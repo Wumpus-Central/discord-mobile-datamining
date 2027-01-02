@@ -1,18 +1,18 @@
-// === Module 15996: ShareScreen ===
+// === Module 16000: ShareScreen ===
 
-// Module 15996 (ShareScreen)
+// Module 16000 (ShareScreen)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
 import Pressables from "Pressables" /* 7032 */;
-import EditableShareAttachmentsDefault from "EditableShareAttachments" /* 15998 */;
-import ShareAttachmentsDefault from "ShareAttachments" /* 16000 */;
-import ShareEmbedDefault from "ShareEmbed" /* 16004 */;
+import EditableShareAttachmentsDefault from "EditableShareAttachments" /* 16002 */;
+import ShareAttachmentsDefault from "ShareAttachments" /* 16004 */;
+import ShareEmbedDefault from "ShareEmbed" /* 16008 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import MultiAccountStore from "MultiAccountStore" /* 14032 */;
-import MultiAccountSwitchStore from "MultiAccountSwitchStore" /* 15997 */;
+import MultiAccountStore from "MultiAccountStore" /* 14039 */;
+import MultiAccountSwitchStore from "MultiAccountSwitchStore" /* 16001 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
 import UserStore from "UserStore" /* 1392 */;
@@ -205,7 +205,7 @@ function ShareScreenContent(appEntryKey) {
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -293,7 +293,7 @@ function ShareScreenContent(appEntryKey) {
                                   const obj2 = { value, done: true };
                                   return obj2;
                                 } else {
-                                  return { value: "JSON", done: null };
+                                  return { value: "Icon", done: null };
                                 }
                               } else {
                                 try {
@@ -315,7 +315,7 @@ function ShareScreenContent(appEntryKey) {
                                       let channel2;
                                       c5 = 1;
                                       c6 = 1;
-                                      return { value: "formatToPlainString", done: true };
+                                      return { value: "Set", done: true };
                                     }
                                   } else if (1 === tmp7) {
                                     if (arg0 === 1) {
@@ -446,7 +446,7 @@ function ShareScreenContent(appEntryKey) {
             closure_129_12(false);
             closure_129_13.current = false;
             React = 3;
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         } else if (arg0 === 1) {
           React = 3;

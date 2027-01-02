@@ -1,13 +1,13 @@
-// === Module 19920: ConjurePublishEvalCard ===
+// === Module 19932: ConjurePublishEvalCard ===
 
-// Module 19920 (ConjurePublishEvalCard)
+// Module 19932 (ConjurePublishEvalCard)
 import nativeDefault from "native" /* 575 */;
 import _mod1662 from "module_1662" /* 1662 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import useA11yRolesNative from "useA11yRolesNative" /* 5432 */;
 import timing_timing from "timing/timing" /* 5952 */;
-import StarOutlineIcon2 from "StarOutlineIcon" /* 10086 */;
-import StarIcon from "StarIcon" /* 10088 */;
+import StarOutlineIcon2 from "StarOutlineIcon" /* 10087 */;
+import StarIcon from "StarIcon" /* 10089 */;
 import conjurePublishEval from "conjurePublishEval" /* 11093 */;
 import noop from "module_19" /* 19 */;
 
@@ -46,7 +46,7 @@ function ScoreRow(dimension) {
   const obj2 = { style: tmp.scoreRow, children: null };
   items = [closure_6(dimension(5926).Text, { variant: "body-sm/medium", color: "text-default", children: result }), ];
   const obj3 = { style: tmp.stars, accessibilityRole: "radiogroup", accessibilityLabel: result, children: null };
-  const prop = dimension(19921).CONJURE_PUBLISH_RATINGS;
+  const prop = dimension(19933).CONJURE_PUBLISH_RATINGS;
   obj3.children = prop.map((score) => timestampProducer(ScoreStar, { dimension, score, value, disabled, onChange }, score));
   items[1] = closure_6(closure_5, obj3);
   obj2.children = items;

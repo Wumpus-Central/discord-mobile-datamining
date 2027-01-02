@@ -1,6 +1,6 @@
-// === Module 13610: FriendsAnimation ===
+// === Module 13619: FriendsAnimation ===
 
-// Module 13610 (FriendsAnimation)
+// Module 13619 (FriendsAnimation)
 import _mod17 from "module_17" /* 17 */;
 import jsxProd from "jsxProd" /* 21 */;
 import initialize from "initialize" /* 504 */;

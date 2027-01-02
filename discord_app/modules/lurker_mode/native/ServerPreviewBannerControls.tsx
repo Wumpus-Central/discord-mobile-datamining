@@ -1,12 +1,12 @@
-// === Module 19029: ServerPreviewBannerControls ===
+// === Module 19034: ServerPreviewBannerControls ===
 
-// Module 19029 (ServerPreviewBannerControls)
+// Module 19034 (ServerPreviewBannerControls)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import _modDef7056 from "module_7056" /* 7056 */;
 import IconButton from "IconButton" /* 8274 */;
 import transitionToGuild from "transitionToGuild" /* 9205 */;
-import ServerPreviewPillDefault from "ServerPreviewPill" /* 19030 */;
+import ServerPreviewPillDefault from "ServerPreviewPill" /* 19035 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

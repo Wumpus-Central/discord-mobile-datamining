@@ -1,16 +1,16 @@
-// === Module 9642: GameProfileHeader ===
+// === Module 9643: GameProfileHeader ===
 
-// Module 9642 (GameProfileHeader)
+// Module 9643 (GameProfileHeader)
 import nativeDefault from "native" /* 575 */;
 import _mod1662 from "module_1662" /* 1662 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import LinearGradientDefault from "LinearGradient" /* 5953 */;
 import FastImageDefault from "FastImage" /* 6122 */;
-import SKUUtils from "SKUUtils" /* 9643 */;
-import useGameProfileHeroBackgroundURLDefault from "useGameProfileHeroBackgroundURL" /* 9644 */;
-import GameCoverArt from "GameCoverArt" /* 9645 */;
-import GameProfileRankPillDefault from "GameProfileRankPill" /* 9647 */;
-import _modDef9649 from "module_9649" /* 9649 */;
+import SKUUtils from "SKUUtils" /* 9644 */;
+import useGameProfileHeroBackgroundURLDefault from "useGameProfileHeroBackgroundURL" /* 9645 */;
+import GameCoverArt from "GameCoverArt" /* 9646 */;
+import GameProfileRankPillDefault from "GameProfileRankPill" /* 9648 */;
+import _modDef9650 from "module_9650" /* 9650 */;
 import noop from "module_19" /* 19 */;
 
 const _modDef1662 = _mod1662;
@@ -18,7 +18,7 @@ const GameCoverArtDefault = GameCoverArt;
 
 require = fn;
 const View = fn(17).View;
-const GameProfileConstants = fn(9640);
+const GameProfileConstants = fn(9641);
 ({ DISCORD_APP_GAME_ID: hasOwnProperty, MOBILE_GAME_PROFILE_MAX_WIDTH } = GameProfileConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
@@ -123,7 +123,7 @@ export default function GameProfileHeader(arg0) {
   const items10 = [timestampProducer(Text_Text.Text, obj14), ];
   let tmp15Result3 = game.id === hasOwnProperty;
   if (tmp15Result3) {
-    const obj15 = { source: _modDef9649, style: tmp.wavingWumpus, accessible: false, importantForAccessibility: "no" };
+    const obj15 = { source: _modDef9650, style: tmp.wavingWumpus, accessible: false, importantForAccessibility: "no" };
     tmp15Result3 = timestampProducer(FastImageDefault, obj15);
     const tmp9Result2 = FastImageDefault;
   }

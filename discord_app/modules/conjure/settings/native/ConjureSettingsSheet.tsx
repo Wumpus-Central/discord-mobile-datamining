@@ -5,7 +5,7 @@ import nativeDefault from "native" /* 575 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5835 */;
-import openConjureHomeScreenDefault from "openConjureHomeScreen" /* 11047 */;
+import openConjureHomeScreenDefault from "openConjureHomeScreen" /* 11048 */;
 import askConjureToConnectAppDefault from "askConjureToConnectApp" /* 11289 */;
 import openConjureProject from "openConjureProject" /* 11291 */;
 import ConjureHistorySheet from "ConjureHistorySheet" /* 11292 */;
@@ -275,7 +275,7 @@ class ConjureSettingsSheet {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {

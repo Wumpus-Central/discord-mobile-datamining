@@ -1,9 +1,9 @@
-// === Module 19386: VoicePanelNoJoinPermissionsAlert ===
+// === Module 19411: VoicePanelNoJoinPermissionsAlert ===
 
-// Module 19386 (VoicePanelNoJoinPermissionsAlert)
+// Module 19411 (VoicePanelNoJoinPermissionsAlert)
 import util from "util" /* 1114 */;
 import AlertModal from "AlertModal" /* 5852 */;
-import VoicePanelLockedIconDefault from "VoicePanelLockedIcon" /* 19387 */;
+import VoicePanelLockedIconDefault from "VoicePanelLockedIcon" /* 19412 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

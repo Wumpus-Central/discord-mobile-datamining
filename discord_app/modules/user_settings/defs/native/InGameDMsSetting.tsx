@@ -1,13 +1,13 @@
-// === Module 18731: InGameDMsSetting ===
+// === Module 18736: InGameDMsSetting ===
 
-// Module 18731 (InGameDMsSetting)
+// Module 18736 (InGameDMsSetting)
 import util from "util" /* 1114 */;
 import preloaded_user_settings from "preloaded_user_settings" /* 1198 */;
 import UserSettings from "UserSettings" /* 5226 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
-const SettingBuilders = fn(12539);
+const SettingBuilders = fn(12550);
 const radio = SettingBuilders.createRadio({
   useTitle() {
     const intl = util.intl;

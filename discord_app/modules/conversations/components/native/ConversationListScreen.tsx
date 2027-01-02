@@ -1,15 +1,15 @@
-// === Module 12722: ConversationListScreen ===
+// === Module 12733: ConversationListScreen ===
 
-// Module 12722 (ConversationListScreen)
+// Module 12733 (ConversationListScreen)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import Text_Text from "Text/Text" /* 5926 */;
-import ConversationsAnalytics2 from "ConversationsAnalytics" /* 12710 */;
-import ConversationListItemDefault from "ConversationListItem" /* 12723 */;
+import ConversationsAnalytics2 from "ConversationsAnalytics" /* 12721 */;
+import ConversationListItemDefault from "ConversationListItem" /* 12734 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ChannelConversationsStore from "ChannelConversationsStore" /* 12708 */;
+import ChannelConversationsStore from "ChannelConversationsStore" /* 12719 */;
 
 const require = globalThis.__r;
 
@@ -111,7 +111,7 @@ export default function ConversationListScreen() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -151,7 +151,7 @@ export default function ConversationListScreen() {
           c2 = 0;
           if (ref.current !== current) {
             c4 = 3;
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           } else {
             current.fail(closure_129_1);
             closure_1_5(true);
@@ -175,7 +175,7 @@ export default function ConversationListScreen() {
           closure_1_5(false);
         }
         c4 = 3;
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       } catch (tmp34) {
         if (tmp4 === c2) {
           c4 = tmp2;

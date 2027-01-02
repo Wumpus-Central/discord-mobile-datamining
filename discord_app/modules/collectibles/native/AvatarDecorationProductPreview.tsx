@@ -1,6 +1,6 @@
-// === Module 15435: AvatarDecorationProductPreview ===
+// === Module 15439: AvatarDecorationProductPreview ===
 
-// Module 15435 (AvatarDecorationProductPreview)
+// Module 15439 (AvatarDecorationProductPreview)
 import util from "util" /* 1114 */;
 import native from "native" /* 1189 */;
 import useShopProductItems from "useShopProductItems" /* 8907 */;

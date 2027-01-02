@@ -1,6 +1,6 @@
-// === Module 10771: StorefrontPlatform ===
+// === Module 10772: StorefrontPlatform ===
 
-// Module 10771 (StorefrontPlatform)
+// Module 10772 (StorefrontPlatform)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/StorefrontPlatform.tsx");

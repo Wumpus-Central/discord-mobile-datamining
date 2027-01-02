@@ -1,12 +1,12 @@
-// === Module 20890: NotifSettingsProtoManager ===
+// === Module 20903: NotifSettingsProtoManager ===
 
-// Module 20890 (NotifSettingsProtoManager)
+// Module 20903 (NotifSettingsProtoManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ApexExperiment from "ApexExperiment" /* 1456 */;
-import DeclarativeNotificationSettingsRedesignExperiment from "DeclarativeNotificationSettingsRedesignExperiment" /* 16248 */;
-import EffectiveNotifSettingsActionCreators from "EffectiveNotifSettingsActionCreators" /* 18773 */;
-import NotifSettingsActionCreators from "NotifSettingsActionCreators" /* 18781 */;
-import NotifSettingsProtoStore from "NotifSettingsProtoStore" /* 16234 */;
+import DeclarativeNotificationSettingsRedesignExperiment from "DeclarativeNotificationSettingsRedesignExperiment" /* 16252 */;
+import EffectiveNotifSettingsActionCreators from "EffectiveNotifSettingsActionCreators" /* 18778 */;
+import NotifSettingsActionCreators from "NotifSettingsActionCreators" /* 18786 */;
+import NotifSettingsProtoStore from "NotifSettingsProtoStore" /* 16238 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7786 */;
 
 require = fn;
@@ -74,7 +74,7 @@ function handleAssignmentChange() {
   }
   set = new Set(mapped.filter((item) => null != item));
 }
-const NOTIF_SETTINGS = fn(16998).NOTIF_SETTINGS;
+const NOTIF_SETTINGS = fn(17003).NOTIF_SETTINGS;
 class NotifSettingsProtoManager extends tmp2 {
   constructor() {
     applyArgumentsResult = HermesBuiltin.applyArguments(new.target, new.target);

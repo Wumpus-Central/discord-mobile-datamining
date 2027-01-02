@@ -1,8 +1,8 @@
-// === Module 11030: useConjureRemixPermissions ===
+// === Module 11031: useConjureRemixPermissions ===
 
-// Module 11030 (useConjureRemixPermissions)
+// Module 11031 (useConjureRemixPermissions)
 import conjureBotPermissions from "conjureBotPermissions" /* 7993 */;
-import conjureRemixApprovablePermissions from "conjureRemixApprovablePermissions" /* 11031 */;
+import conjureRemixApprovablePermissions from "conjureRemixApprovablePermissions" /* 11032 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;

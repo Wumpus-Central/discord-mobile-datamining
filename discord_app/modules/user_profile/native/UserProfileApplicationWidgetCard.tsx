@@ -1,16 +1,16 @@
-// === Module 15631: UserProfileApplicationWidgetCard ===
+// === Module 15635: UserProfileApplicationWidgetCard ===
 
-// Module 15631 (UserProfileApplicationWidgetCard)
+// Module 15635 (UserProfileApplicationWidgetCard)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
-import ContextMenu from "ContextMenu" /* 10251 */;
+import ContextMenu from "ContextMenu" /* 10252 */;
 import resolvedValuesFromUserApplicationIdentityProfile from "resolvedValuesFromUserApplicationIdentityProfile" /* 11104 */;
 import ApplicationWidgetLayoutName from "ApplicationWidgetLayoutName" /* 11110 */;
 import MagicWandIcon from "MagicWandIcon" /* 11172 */;
-import FlagIcon from "FlagIcon" /* 11822 */;
-import UserProfileApplicationWidgetTopHeroLayoutDefault from "UserProfileApplicationWidgetTopHeroLayout" /* 15632 */;
-import UserProfileApplicationWidgetTopContainedLayoutDefault from "UserProfileApplicationWidgetTopContainedLayout" /* 15638 */;
-import UserProfileApplicationWidgetTopConjureHeroLayoutDefault from "UserProfileApplicationWidgetTopConjureHeroLayout" /* 15639 */;
+import FlagIcon from "FlagIcon" /* 11833 */;
+import UserProfileApplicationWidgetTopHeroLayoutDefault from "UserProfileApplicationWidgetTopHeroLayout" /* 15636 */;
+import UserProfileApplicationWidgetTopContainedLayoutDefault from "UserProfileApplicationWidgetTopContainedLayout" /* 15642 */;
+import UserProfileApplicationWidgetTopConjureHeroLayoutDefault from "UserProfileApplicationWidgetTopConjureHeroLayout" /* 15643 */;
 import noop from "module_19" /* 19 */;
 import LocaleStore from "LocaleStore" /* 2199 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;

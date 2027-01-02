@@ -1,11 +1,11 @@
-// === Module 14350: ControllerIllocon ===
+// === Module 14354: ControllerIllocon ===
 
-// Module 14350 (ControllerIllocon)
+// Module 14354 (ControllerIllocon)
 import FastImageDefault from "FastImage" /* 6122 */;
 import assetHelpers from "assetHelpers" /* 7123 */;
-import _modDef14351 from "module_14351" /* 14351 */;
-import _modDef14352 from "module_14352" /* 14352 */;
-import _modDef14353 from "module_14353" /* 14353 */;
+import _modDef14355 from "module_14355" /* 14355 */;
+import _modDef14356 from "module_14356" /* 14356 */;
+import _modDef14357 from "module_14357" /* 14357 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -35,11 +35,11 @@ class ControllerIllocon {
   }
 }
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef14351 }, 3: null };
-const obj2 = { uri: _modDef14351 };
-obj[2] = { uri: _modDef14352 };
-const obj3 = { uri: _modDef14352 };
-obj[3] = { uri: _modDef14353 };
+let obj = { 1: null, 2: { uri: _modDef14355 }, 3: null };
+const obj2 = { uri: _modDef14355 };
+obj[2] = { uri: _modDef14356 };
+const obj3 = { uri: _modDef14356 };
+obj[3] = { uri: _modDef14357 };
 ControllerIllocon.asset = { kind: "illocon", width: 64, height: 64 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/ControllerIllocon.native.tsx");

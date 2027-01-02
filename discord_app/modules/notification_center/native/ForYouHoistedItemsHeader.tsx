@@ -1,6 +1,6 @@
-// === Module 19460: ForYouHoistedItemsHeader ===
+// === Module 19485: ForYouHoistedItemsHeader ===
 
-// Module 19460 (ForYouHoistedItemsHeader)
+// Module 19485 (ForYouHoistedItemsHeader)
 import nativeDefault from "native" /* 575 */;
 import noop from "module_19" /* 19 */;
 

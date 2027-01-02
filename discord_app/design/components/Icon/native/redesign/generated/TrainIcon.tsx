@@ -1,9 +1,9 @@
-// === Module 18356: TrainIcon ===
+// === Module 18361: TrainIcon ===
 
-// Module 18356 (TrainIcon)
+// Module 18361 (TrainIcon)
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage from "BaseIconImage" /* 6121 */;
-import _mod18357 from "module_18357" /* 18357 */;
+import _mod18362 from "module_18362" /* 18362 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function TrainIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod18357, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod18362, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

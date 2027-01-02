@@ -4,7 +4,7 @@
 import util from "util" /* 1114 */;
 import retryAsyncDefault from "retryAsync" /* 1495 */;
 import _modDef4499 from "module_4499" /* 4499 */;
-import createNonce from "createNonce" /* 11026 */;
+import createNonce from "createNonce" /* 11027 */;
 import conjureUserMessageLimit from "conjureUserMessageLimit" /* 11347 */;
 import conjureSendToProject from "conjureSendToProject" /* 11349 */;
 import openConjureProjectInBuilderDefault from "openConjureProjectInBuilder" /* 11351 */;
@@ -33,7 +33,7 @@ let closure_9 = async function _sendWithRetry(arg0) {
       obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "Icon", done: null };
     }
   } else {
     try {

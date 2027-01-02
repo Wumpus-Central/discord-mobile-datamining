@@ -1,11 +1,11 @@
-// === Module 20905: GiftIntentReconcilingManager ===
+// === Module 20918: GiftIntentReconcilingManager ===
 
-// Module 20905 (GiftIntentReconcilingManager)
+// Module 20918 (GiftIntentReconcilingManager)
 import BackoffDefault from "Backoff" /* 559 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import MessageActionCreatorsDefault from "MessageActionCreators" /* 6229 */;
-import PremiumGiftingIntentActionCreators from "PremiumGiftingIntentActionCreators" /* 10700 */;
+import PremiumGiftingIntentActionCreators from "PremiumGiftingIntentActionCreators" /* 10701 */;
 import EphemeralMessageStore from "EphemeralMessageStore" /* 6335 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
 import ChannelStore from "ChannelStore" /* 5250 */;

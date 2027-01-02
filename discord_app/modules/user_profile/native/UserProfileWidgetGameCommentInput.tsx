@@ -1,8 +1,8 @@
-// === Module 15598: UserProfileWidgetGameCommentInput ===
+// === Module 15602: UserProfileWidgetGameCommentInput ===
 
-// Module 15598 (UserProfileWidgetGameCommentInput)
+// Module 15602 (UserProfileWidgetGameCommentInput)
 import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 9095 */;
-import WidgetUtils from "WidgetUtils" /* 11035 */;
+import WidgetUtils from "WidgetUtils" /* 11036 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;

@@ -1,8 +1,8 @@
-// === Module 20665: useSoundboardCoachmark ===
+// === Module 20678: useSoundboardCoachmark ===
 
-// Module 20665 (useSoundboardCoachmark)
+// Module 20678 (useSoundboardCoachmark)
 import dismissible_content from "dismissible_content" /* 5234 */;
-import useControlsLockDefault from "useControlsLock" /* 20550 */;
+import useControlsLockDefault from "useControlsLock" /* 20563 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
@@ -16,7 +16,7 @@ require = fn;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/video_calls/native/useSoundboardCoachmark.tsx");
 
-export default function useSoundboardCoachmark(arg0, selectedIndex) {
+export default function useSoundboardCoachmark(arg0, derivedValue) {
   _require = arg0;
   closure_129_0 = arg0;
   let enabled = require("SoundboardMobileNUXExperiment").useSoundboardMobileNUXConfig({ location: "useIsSoundboardNuxEligible" }).enabled;
@@ -67,7 +67,7 @@ export default function useSoundboardCoachmark(arg0, selectedIndex) {
   const floatingCTAProps = require("VoicePanelFloatingCTAUtils").useFloatingCTAProps(stateFromStores4);
   const tmpResult6 = require("VoicePanelFloatingCTAUtils");
   if (enabled) {
-    enabled = tmpResult7.useDerivedStateFromSharedValue(selectedIndex, (hidden) => {
+    enabled = tmpResult7.useDerivedStateFromSharedValue(derivedValue, (hidden) => {
       hidden = hidden.hidden;
       let tmp = !hidden;
       if (!hidden) {

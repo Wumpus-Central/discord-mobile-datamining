@@ -1,6 +1,6 @@
-// === Module 18858: ChannelScreenAnimatedFrame ===
+// === Module 18863: ChannelScreenAnimatedFrame ===
 
-// Module 18858 (ChannelScreenAnimatedFrame)
+// Module 18863 (ChannelScreenAnimatedFrame)
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
 import _mod1662 from "module_1662" /* 1662 */;

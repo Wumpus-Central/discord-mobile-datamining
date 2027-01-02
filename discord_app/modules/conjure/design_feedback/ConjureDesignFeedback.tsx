@@ -1,6 +1,6 @@
-// === Module 11520: ConjureDesignFeedback ===
+// === Module 11526: ConjureDesignFeedback ===
 
-// Module 11520 (ConjureDesignFeedback)
+// Module 11526 (ConjureDesignFeedback)
 import size from "module_2" /* 2 */;
 
 function labelConjureDesignTarget(target) {

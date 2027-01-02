@@ -1,9 +1,9 @@
-// === Module 18064: useLatestChannelMessage ===
+// === Module 18069: useLatestChannelMessage ===
 
-// Module 18064 (useLatestChannelMessage)
-import MessagePreviewManagerDefault from "MessagePreviewManager" /* 18065 */;
+// Module 18069 (useLatestChannelMessage)
+import MessagePreviewManagerDefault from "MessagePreviewManager" /* 18070 */;
 import _slicedToArray from "module_32" /* 32 */;
-import MessagePreviewStore from "message_previews/MessagePreviewStore" /* 16318 */;
+import MessagePreviewStore from "message_previews/MessagePreviewStore" /* 16322 */;
 
 const require = fn;
 const useEffect = fn(19).useEffect;

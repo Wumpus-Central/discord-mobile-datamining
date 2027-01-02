@@ -1,23 +1,23 @@
-// === Module 9639: GameProfileView ===
+// === Module 9640: GameProfileView ===
 
-// Module 9639 (GameProfileView)
+// Module 9640 (GameProfileView)
 import nativeDefault from "native" /* 575 */;
 import useAnalyticsLocations from "useAnalyticsLocations" /* 7835 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7862 */;
-import useGameProfileInvite from "useGameProfileInvite" /* 9641 */;
-import GameProfileHeaderDefault from "GameProfileHeader" /* 9642 */;
-import GameProfileMediaDefault from "GameProfileMedia" /* 9650 */;
-import GameProfileStoreLinksDefault from "GameProfileStoreLinks" /* 9657 */;
-import GameProfileReviewsDefault from "GameProfileReviews" /* 9658 */;
-import GameProfileSummaryDefault from "GameProfileSummary" /* 9672 */;
-import GameProfileLinkAccountDefault from "GameProfileLinkAccount" /* 9707 */;
-import GameProfileCommunityDefault from "GameProfileCommunity" /* 9713 */;
-import GameProfileAnnouncementsDefault from "GameProfileAnnouncements" /* 9717 */;
-import GameProfileShopCarouselDefault from "GameProfileShopCarousel" /* 9731 */;
-import GameProfileSimilarGamesDefault from "GameProfileSimilarGames" /* 9783 */;
-import GameProfileDetailsDefault from "GameProfileDetails" /* 9786 */;
-import GameProfileGameClaimCtaDefault from "GameProfileGameClaimCta" /* 9808 */;
-import GameProfileReportButtonDefault from "GameProfileReportButton" /* 9814 */;
+import useGameProfileInvite from "useGameProfileInvite" /* 9642 */;
+import GameProfileHeaderDefault from "GameProfileHeader" /* 9643 */;
+import GameProfileMediaDefault from "GameProfileMedia" /* 9651 */;
+import GameProfileStoreLinksDefault from "GameProfileStoreLinks" /* 9658 */;
+import GameProfileReviewsDefault from "GameProfileReviews" /* 9659 */;
+import GameProfileSummaryDefault from "GameProfileSummary" /* 9673 */;
+import GameProfileLinkAccountDefault from "GameProfileLinkAccount" /* 9708 */;
+import GameProfileCommunityDefault from "GameProfileCommunity" /* 9714 */;
+import GameProfileAnnouncementsDefault from "GameProfileAnnouncements" /* 9718 */;
+import GameProfileShopCarouselDefault from "GameProfileShopCarousel" /* 9732 */;
+import GameProfileSimilarGamesDefault from "GameProfileSimilarGames" /* 9784 */;
+import GameProfileDetailsDefault from "GameProfileDetails" /* 9787 */;
+import GameProfileGameClaimCtaDefault from "GameProfileGameClaimCta" /* 9809 */;
+import GameProfileReportButtonDefault from "GameProfileReportButton" /* 9815 */;
 import noop from "module_19" /* 19 */;
 
 const useAnalyticsLocationsDefault = useAnalyticsLocations;
@@ -29,8 +29,8 @@ const jsxProd = fn(21);
 const createStyles = fn(5398);
 let obj2 = { container: { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST, paddingBottom: nativeDefault.space.PX_16 }, body: null, buttonsContainer: null };
 let obj3 = { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST, paddingBottom: nativeDefault.space.PX_16 };
-obj2.body = { flexDirection: "column", paddingVertical: nativeDefault.space.PX_16, paddingHorizontal: nativeDefault.space.PX_16, gap: nativeDefault.space.PX_32, maxWidth: fn(9640).MOBILE_GAME_PROFILE_MAX_WIDTH, alignSelf: "center", width: "100%" };
-let obj4 = { flexDirection: "column", paddingVertical: nativeDefault.space.PX_16, paddingHorizontal: nativeDefault.space.PX_16, gap: nativeDefault.space.PX_32, maxWidth: fn(9640).MOBILE_GAME_PROFILE_MAX_WIDTH, alignSelf: "center", width: "100%" };
+obj2.body = { flexDirection: "column", paddingVertical: nativeDefault.space.PX_16, paddingHorizontal: nativeDefault.space.PX_16, gap: nativeDefault.space.PX_32, maxWidth: fn(9641).MOBILE_GAME_PROFILE_MAX_WIDTH, alignSelf: "center", width: "100%" };
+let obj4 = { flexDirection: "column", paddingVertical: nativeDefault.space.PX_16, paddingHorizontal: nativeDefault.space.PX_16, gap: nativeDefault.space.PX_32, maxWidth: fn(9641).MOBILE_GAME_PROFILE_MAX_WIDTH, alignSelf: "center", width: "100%" };
 obj2.buttonsContainer = { flexDirection: "column", gap: nativeDefault.space.PX_8 };
 let closure_7 = createStyles.createStyles(obj2);
 const size = fn(2);

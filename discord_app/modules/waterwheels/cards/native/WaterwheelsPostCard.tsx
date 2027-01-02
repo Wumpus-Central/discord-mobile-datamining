@@ -1,6 +1,6 @@
-// === Module 19164: WaterwheelsPostCard ===
+// === Module 19189: WaterwheelsPostCard ===
 
-// Module 19164 (WaterwheelsPostCard)
+// Module 19189 (WaterwheelsPostCard)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import AvatarUtils from "AvatarUtils" /* 1419 */;
@@ -12,7 +12,7 @@ import FastImageDefault from "FastImage" /* 6122 */;
 import LinkIcon from "LinkIcon" /* 6131 */;
 import PlatformsDefault from "Platforms" /* 7644 */;
 import WaterwheelsCardTypes from "WaterwheelsCardTypes" /* 9192 */;
-import WaterwheelsSectionLabelDefault from "WaterwheelsSectionLabel" /* 19162 */;
+import WaterwheelsSectionLabelDefault from "WaterwheelsSectionLabel" /* 19187 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

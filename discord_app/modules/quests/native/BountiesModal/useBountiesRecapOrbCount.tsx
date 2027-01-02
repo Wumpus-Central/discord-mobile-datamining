@@ -1,9 +1,9 @@
-// === Module 17704: useBountiesRecapOrbCount ===
+// === Module 17709: useBountiesRecapOrbCount ===
 
-// Module 17704 (useBountiesRecapOrbCount)
+// Module 17709 (useBountiesRecapOrbCount)
 import _mod1662 from "module_1662" /* 1662 */;
 import _mod1715 from "module_1715" /* 1715 */;
-import useBountiesRecapScroll from "useBountiesRecapScroll" /* 17703 */;
+import useBountiesRecapScroll from "useBountiesRecapScroll" /* 17708 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

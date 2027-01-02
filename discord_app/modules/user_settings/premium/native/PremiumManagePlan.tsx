@@ -1,6 +1,6 @@
-// === Module 14742: PremiumManagePlan ===
+// === Module 14746: PremiumManagePlan ===
 
-// Module 14742 (PremiumManagePlan)
+// Module 14746 (PremiumManagePlan)
 import LoggerDefault from "Logger" /* 3 */;
 import nativeDefault from "native" /* 575 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
@@ -21,14 +21,14 @@ import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreat
 import UserSettingsUtils from "UserSettingsUtils" /* 7531 */;
 import useFractionalPremiumInfoDefault from "useFractionalPremiumInfo" /* 8570 */;
 import _modDef8791 from "module_8791" /* 8791 */;
-import PremiumFeaturesCardDefault from "PremiumFeaturesCard" /* 10329 */;
-import PremiumSubscriptionDetails from "PremiumSubscriptionDetails" /* 10513 */;
-import PremiumManagementUtils from "PremiumManagementUtils" /* 10555 */;
-import PremiumAccountCreditDefault from "PremiumAccountCredit" /* 10559 */;
-import PremiumNitroHomeUtils from "PremiumNitroHomeUtils" /* 10623 */;
-import useFPDurationLeftDefault from "useFPDurationLeft" /* 14691 */;
-import PremiumFeaturesTableDefault from "PremiumFeaturesTable" /* 14721 */;
-import DuplicatePremiumSubscriptionsNoticeDefault from "DuplicatePremiumSubscriptionsNotice" /* 14745 */;
+import PremiumFeaturesCardDefault from "PremiumFeaturesCard" /* 10330 */;
+import PremiumSubscriptionDetails from "PremiumSubscriptionDetails" /* 10514 */;
+import PremiumManagementUtils from "PremiumManagementUtils" /* 10556 */;
+import PremiumAccountCreditDefault from "PremiumAccountCredit" /* 10560 */;
+import PremiumNitroHomeUtils from "PremiumNitroHomeUtils" /* 10624 */;
+import useFPDurationLeftDefault from "useFPDurationLeft" /* 14695 */;
+import PremiumFeaturesTableDefault from "PremiumFeaturesTable" /* 14725 */;
+import DuplicatePremiumSubscriptionsNoticeDefault from "DuplicatePremiumSubscriptionsNotice" /* 14749 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -372,7 +372,7 @@ function SubscriptionAndBillingInfo(subscription) {
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         } else {
           try {
@@ -410,7 +410,7 @@ function SubscriptionAndBillingInfo(subscription) {
               c3 = 0;
               closure_128_8(false);
               c4 = 3;
-              return { value: "JSON", done: null };
+              return { value: "Icon", done: null };
             }
           } catch (tmp24) {
             if (tmp4 === c3) {
@@ -652,8 +652,8 @@ export default function PremiumManagePlan() {
   const tmp = closure_31();
   const rect = useSafeAreaInsetsDefault();
   const top = rect.top;
-  const youBarSettingsOutsideSafeAreaTop = navigation(14688).useYouBarSettingsOutsideSafeAreaTop();
-  let obj = navigation(14688);
+  const youBarSettingsOutsideSafeAreaTop = navigation(14692).useYouBarSettingsOutsideSafeAreaTop();
+  let obj = navigation(14692);
   navigation = navigation(1509).useNavigation();
   items = [navigation];
   const layoutEffect = noop.useLayoutEffect(() => {
@@ -694,7 +694,7 @@ export default function PremiumManagePlan() {
   const obj6 = navigation(504);
   let isInReverseTrial = navigation(8811).useIsInReverseTrial();
   const obj8 = navigation(8811);
-  const tmp15Result = useFPDurationLeftDefault(tmp12.endsAt, navigation(14691).CountDownMessageTypes.SHORT_TIME);
+  const tmp15Result = useFPDurationLeftDefault(tmp12.endsAt, navigation(14695).CountDownMessageTypes.SHORT_TIME);
   const unactivatedFractionalPremiumDurationString = navigation(2183).getUnactivatedFractionalPremiumDurationString(tmp12);
   if (null !== tmp10) {
     if (!tmp10.isPurchasedExternally) {
@@ -771,7 +771,7 @@ export default function PremiumManagePlan() {
   items9[1] = tmp29Result;
   if (isInReverseTrial) {
     const obj13 = { premiumType: closure_26.TIER_2, forFractionalPremium: true, hideButton: true };
-    isInReverseTrial = closure_28(tmp2(10329), obj13);
+    isInReverseTrial = closure_28(tmp2(10330), obj13);
   }
   items9[2] = isInReverseTrial;
   let tmp29Result3 = result;
@@ -780,7 +780,7 @@ export default function PremiumManagePlan() {
   }
   if (tmp29Result3) {
     const obj14 = { premiumType: closure_26.TIER_2, hideButton: true, hidePrice: true, isPremiumGroup: true, premiumGroupRole };
-    tmp29Result3 = closure_28(tmp2(10329), obj14);
+    tmp29Result3 = closure_28(tmp2(10330), obj14);
   }
   items9[3] = tmp29Result3;
   if (tmp29Result4) {
@@ -806,9 +806,9 @@ export default function PremiumManagePlan() {
         },
       subscription: tmp10
     };
-    const items10 = [closure_28(tmp2(10513), obj17), ];
+    const items10 = [closure_28(tmp2(10514), obj17), ];
     const obj18 = { style: tmp.billingInfo, subscription: tmp10 };
-    items10[1] = closure_28(tmp2(10553), obj18);
+    items10[1] = closure_28(tmp2(10554), obj18);
     obj16.children = items10;
     tmp27Result = closure_29(closure_7, obj16);
   }

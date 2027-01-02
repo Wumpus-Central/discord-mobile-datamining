@@ -1,8 +1,8 @@
-// === Module 12153: computeScrollData ===
+// === Module 12164: computeScrollData ===
 
-// Module 12153 (computeScrollData)
+// Module 12164 (computeScrollData)
 import Client from "Client" /* 6725 */;
-import NativeChatUtils from "NativeChatUtils" /* 12154 */;
+import NativeChatUtils from "NativeChatUtils" /* 12165 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 
 require = fn;

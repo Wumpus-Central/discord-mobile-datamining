@@ -1,6 +1,6 @@
-// === Module 16478: UserProfileModeratorActions ===
+// === Module 16482: UserProfileModeratorActions ===
 
-// Module 16478 (UserProfileModeratorActions)
+// Module 16482 (UserProfileModeratorActions)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
 import FlagUtils from "FlagUtils" /* 1410 */;
@@ -11,11 +11,11 @@ import ModalActionCreatorsDefault from "ModalActionCreators" /* 5974 */;
 import GuildActionCreatorsDefault from "GuildActionCreators" /* 6801 */;
 import TableRow from "TableRow" /* 7023 */;
 import StageChannelActionCreators from "StageChannelActionCreators" /* 8184 */;
-import GuildMemberUtils from "GuildMemberUtils" /* 13203 */;
-import GuildDisableCommunicationActionCreators from "GuildDisableCommunicationActionCreators" /* 13208 */;
-import showKickConfirmModalDefault from "showKickConfirmModal" /* 13228 */;
-import showBanConfirmModalDefault from "showBanConfirmModal" /* 13232 */;
-import UserProfileAlertUtils from "UserProfileAlertUtils" /* 14257 */;
+import GuildMemberUtils from "GuildMemberUtils" /* 13214 */;
+import GuildDisableCommunicationActionCreators from "GuildDisableCommunicationActionCreators" /* 13219 */;
+import showKickConfirmModalDefault from "showKickConfirmModal" /* 13239 */;
+import showBanConfirmModalDefault from "showBanConfirmModal" /* 13243 */;
+import UserProfileAlertUtils from "UserProfileAlertUtils" /* 14264 */;
 import noop from "module_19" /* 19 */;
 import StageChannelRoleStore from "StageChannelRoleStore" /* 6248 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
@@ -339,7 +339,7 @@ export default function UserProfileModeratorActions(user) {
         obj11.onPress = function onPress() {
           trackUserProfileAction({ action: "PRESS_MANAGE_USER" });
           hideActionSheet();
-          ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(13205, dependencyMap.paths), {
+          ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(13216, dependencyMap.paths), {
             userId: user.id,
             guildId: stateFromStores.id,
             onClose() {

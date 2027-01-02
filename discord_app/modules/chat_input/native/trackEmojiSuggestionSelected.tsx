@@ -1,6 +1,6 @@
-// === Module 11762: trackEmojiSuggestionSelected ===
+// === Module 11773: trackEmojiSuggestionSelected ===
 
-// Module 11762 (trackEmojiSuggestionSelected)
+// Module 11773 (trackEmojiSuggestionSelected)
 import Constants from "Constants" /* 1071 */;
 import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5786 */;
 import size from "module_2" /* 2 */;

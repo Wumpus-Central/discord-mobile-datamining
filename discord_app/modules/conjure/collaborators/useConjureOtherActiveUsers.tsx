@@ -1,11 +1,11 @@
-// === Module 11527: useConjureOtherActiveUsers ===
+// === Module 11533: useConjureOtherActiveUsers ===
 
-// Module 11527 (useConjureOtherActiveUsers)
+// Module 11533 (useConjureOtherActiveUsers)
 import util from "util" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import conjureProjectMute from "conjureProjectMute" /* 7999 */;
-import conjureMessageAuthors from "conjureMessageAuthors" /* 11028 */;
-import ListUtils from "ListUtils" /* 11528 */;
+import conjureMessageAuthors from "conjureMessageAuthors" /* 11029 */;
+import ListUtils from "ListUtils" /* 11534 */;
 import noop from "module_19" /* 19 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
 import UserStore from "UserStore" /* 1392 */;
@@ -137,10 +137,10 @@ export function formatConjureActiveUsersLabel(users) {
   }
   return listSummaryLabel;
 }
-export function formatConjureActiveUsersAriaLabel(arr2) {
+export function formatConjureActiveUsersAriaLabel(arr) {
   let listSummaryLabel = null;
-  if (arr2.length > 0) {
-    listSummaryLabel = ListUtils.getListSummaryLabel(arr2.map((item) => require("UserUtils").getName(item)), arr2.length);
+  if (arr.length > 0) {
+    listSummaryLabel = ListUtils.getListSummaryLabel(arr.map((item) => require("UserUtils").getName(item)), arr.length);
   }
   let combined = null;
   if (null != listSummaryLabel) {

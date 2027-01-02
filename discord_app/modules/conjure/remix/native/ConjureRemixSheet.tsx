@@ -1,16 +1,16 @@
-// === Module 11022: ConjureRemixSheet ===
+// === Module 11023: ConjureRemixSheet ===
 
-// Module 11022 (ConjureRemixSheet)
+// Module 11023 (ConjureRemixSheet)
 import nativeDefault from "native" /* 575 */;
 import _mod1662 from "module_1662" /* 1662 */;
 import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5407 */;
 import timing_timing from "timing/timing" /* 5952 */;
 import ConjureActionCreators from "ConjureActionCreators" /* 7990 */;
 import ExpressiveGradient from "ExpressiveGradient" /* 8217 */;
-import useConjureRemixDestination from "useConjureRemixDestination" /* 11023 */;
-import ConjureRemix from "ConjureRemix" /* 11024 */;
-import conjureCopyDefaultName from "conjureCopyDefaultName" /* 11029 */;
-import openConjureDestination from "openConjureDestination" /* 11032 */;
+import useConjureRemixDestination from "useConjureRemixDestination" /* 11024 */;
+import ConjureRemix from "ConjureRemix" /* 11025 */;
+import conjureCopyDefaultName from "conjureCopyDefaultName" /* 11030 */;
+import openConjureDestination from "openConjureDestination" /* 11033 */;
 import conjureCopyPlan from "conjureCopyPlan" /* 11346 */;
 import conjureTarget from "conjureTarget" /* 11357 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
@@ -339,7 +339,7 @@ export default function ConjureRemixSheet(project) {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         } else {
           try {

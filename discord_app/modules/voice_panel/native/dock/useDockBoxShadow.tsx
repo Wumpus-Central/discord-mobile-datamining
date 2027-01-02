@@ -1,6 +1,6 @@
-// === Module 16465: useDockBoxShadow ===
+// === Module 16469: useDockBoxShadow ===
 
-// Module 16465 (useDockBoxShadow)
+// Module 16469 (useDockBoxShadow)
 import ColorUtils from "ColorUtils" /* 5395 */;
 import noop from "module_19" /* 19 */;
 

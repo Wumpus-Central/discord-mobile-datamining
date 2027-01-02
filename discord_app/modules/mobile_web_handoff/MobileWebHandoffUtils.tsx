@@ -1,6 +1,6 @@
-// === Module 9812: MobileWebHandoffUtils ===
+// === Module 9813: MobileWebHandoffUtils ===
 
-// Module 9812 (MobileWebHandoffUtils)
+// Module 9813 (MobileWebHandoffUtils)
 import v1 from "v1" /* 1273 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
@@ -17,7 +17,7 @@ let closure_4 = async function _createHandoffToken(key) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "Icon", done: null };
     }
   } else {
     try {

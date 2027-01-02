@@ -1,6 +1,6 @@
-// === Module 20700: MediaPlaybackPanelUI ===
+// === Module 20713: MediaPlaybackPanelUI ===
 
-// Module 20700 (MediaPlaybackPanelUI)
+// Module 20713 (MediaPlaybackPanelUI)
 import nativeDefault from "native" /* 575 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1503 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
@@ -9,25 +9,25 @@ import spring_spring from "spring/spring" /* 5937 */;
 import timing_timing from "timing/timing" /* 5952 */;
 import timingPresets from "timingPresets" /* 6862 */;
 import LayerScope from "LayerScope" /* 7827 */;
-import cheapWorkletShallowEqual from "cheapWorkletShallowEqual" /* 10151 */;
-import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 11513 */;
-import MorphablePanelUtils from "MorphablePanelUtils" /* 20500 */;
-import useMorphablePanelGesture from "useMorphablePanelGesture" /* 20502 */;
-import MediaPlaybackPanelStateContextDefault from "MediaPlaybackPanelStateContext" /* 20699 */;
-import MediaPlaybackPipDefault from "MediaPlaybackPip" /* 20701 */;
+import cheapWorkletShallowEqual from "cheapWorkletShallowEqual" /* 10152 */;
+import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 11517 */;
+import MorphablePanelUtils from "MorphablePanelUtils" /* 20513 */;
+import useMorphablePanelGesture from "useMorphablePanelGesture" /* 20515 */;
+import MediaPlaybackPanelStateContextDefault from "MediaPlaybackPanelStateContext" /* 20712 */;
+import MediaPlaybackPipDefault from "MediaPlaybackPip" /* 20714 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import SafeAreaDisabledStore from "SafeAreaDisabledStore" /* 14967 */;
+import SafeAreaDisabledStore from "SafeAreaDisabledStore" /* 14971 */;
 
 const _modDef1662 = _mod1662;
 const useMorphablePanelGestureDefault = useMorphablePanelGesture;
 
 require = fn;
 const useContext = fn(19).useContext;
-const MediaPlaybackPanelConstants = fn(17120);
+const MediaPlaybackPanelConstants = fn(17125);
 ({ MEDIA_PLAYBACK_PANEL_LAYOUT_PHYSICS: metroImportDefault, MediaPlaybackPanelModes: closure_8 } = MediaPlaybackPanelConstants);
-const IS_IOS = fn(12263).IS_IOS;
-const BORDER_RADIUS_PHYSICS = fn(12262).BORDER_RADIUS_PHYSICS;
+const IS_IOS = fn(12274).IS_IOS;
+const BORDER_RADIUS_PHYSICS = fn(12273).BORDER_RADIUS_PHYSICS;
 const jsx = fn(21).jsx;
 const createStyles = fn(5398);
 const obj2 = { wrapperAnimationPresets: { opacity: 0 }, wrapper: { position: "absolute", top: 0, left: 0, zIndex: 1 }, mask: null, maskElevation: null, maskEmptyElevation: null, content: null };

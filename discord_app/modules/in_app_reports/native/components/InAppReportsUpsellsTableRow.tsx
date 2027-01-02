@@ -1,6 +1,6 @@
-// === Module 15671: InAppReportsUpsellsTableRow ===
+// === Module 15675: InAppReportsUpsellsTableRow ===
 
-// Module 15671 (InAppReportsUpsellsTableRow)
+// Module 15675 (InAppReportsUpsellsTableRow)
 import TableRow from "TableRow" /* 7023 */;
 import noop from "module_19" /* 19 */;
 

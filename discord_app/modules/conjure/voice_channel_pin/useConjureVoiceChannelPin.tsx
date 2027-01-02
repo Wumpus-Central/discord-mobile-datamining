@@ -1,6 +1,6 @@
-// === Module 19799: useConjureVoiceChannelPin ===
+// === Module 19811: useConjureVoiceChannelPin ===
 
-// Module 19799 (useConjureVoiceChannelPin)
+// Module 19811 (useConjureVoiceChannelPin)
 import useChannelName from "useChannelName" /* 6023 */;
 import conjureVoiceChannelPin from "conjureVoiceChannelPin" /* 11067 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
@@ -109,7 +109,7 @@ export function useConjureVoiceChannelPinForm(projectId) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {

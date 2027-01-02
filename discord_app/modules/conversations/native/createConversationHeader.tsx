@@ -1,11 +1,11 @@
-// === Module 13652: createConversationHeader ===
+// === Module 13661: createConversationHeader ===
 
-// Module 13652 (createConversationHeader)
+// Module 13661 (createConversationHeader)
 import util from "util" /* 1114 */;
 import _modDef4371 from "module_4371" /* 4371 */;
 import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8621 */;
 import _modDef11314 from "module_11314" /* 11314 */;
-import computeScrollData from "computeScrollData" /* 12153 */;
+import computeScrollData from "computeScrollData" /* 12164 */;
 import RowGeneratorConstants from "RowGeneratorConstants" /* 8590 */;
 import size from "module_2" /* 2 */;
 

@@ -1,10 +1,10 @@
-// === Module 12342: ConnectionIndicatorExperiment ===
+// === Module 12353: ConnectionIndicatorExperiment ===
 
-// Module 12342 (ConnectionIndicatorExperiment)
+// Module 12353 (ConnectionIndicatorExperiment)
 import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 
-const obj = { name: "2025-12-connection-indicator", kind: "user", defaultConfig: { timeoutMs: "JSON", hidden: null }, variations: null };
+const obj = { name: "2025-12-connection-indicator", kind: "user", defaultConfig: { timeoutMs: "Icon", hidden: null }, variations: null };
 const obj2 = { 1: null, 2: { timeoutMs: 10000, hidden: false }, 3: { timeoutMs: 15000, hidden: false }, 4: { timeoutMs: 20000, hidden: false } };
 obj2[4] = { timeoutMs: 10000, hidden: true };
 obj.variations = obj2;

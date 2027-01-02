@@ -99,7 +99,7 @@ const navigation_history = async function _submitHeadlessReport(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "Icon", done: null };
     }
   } else {
     try {
@@ -155,7 +155,7 @@ const navigation_history = async function _submitHeadlessReport(arg0) {
         return obj;
       } else {
         c5 = 3;
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } catch (tmp10) {
       c5 = tmp;
@@ -231,7 +231,7 @@ function genSubmitData(version, name, arr, email_token) {
   if (str == null) {
     str = "en";
   }
-  let obj2 = { channel_id: "code", message_id: "id", stage_instance_id: "skuId", guild_id: "accessibilityLabel", guild_scheduled_event_id: "backgroundColor", user_id: "entries", email_token: "hash", application_id: "t", entrypoint: "AnalyticEvents", widget_id: "unicodeVersion" };
+  let obj2 = { channel_id: "application", message_id: "container", stage_instance_id: "Boolean", guild_id: "isArray", guild_scheduled_event_id: "AnalyticEvents", user_id: "t", email_token: "id", application_id: "some", entrypoint: "getGuild", widget_id: "application" };
   obj.language = str;
   obj.breadcrumbs = arr.map((nodeRef) => nodeRef.nodeRef);
   obj.elements = arr.reduce((acc, item) => {
@@ -460,7 +460,7 @@ export function submitReport(language, name, arr) {
       }, {});
       let tmp14 = null;
       if (name.name === tmp4(8495).ModeratorReportNames.MESSAGE) {
-        let obj2 = { channel_id: "exports", message_id: "AnalyticEvents", guild_id: "AnalyticEvents" };
+        let obj2 = { channel_id: "t", message_id: "application", guild_id: "Error" };
         obj4 = {};
         ({ channel_id, id } = name.record);
         let merged = Object.assign(obj);

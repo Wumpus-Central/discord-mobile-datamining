@@ -1,6 +1,6 @@
-// === Module 9451: GuildSettingsServerTagUtils ===
+// === Module 9452: GuildSettingsServerTagUtils ===
 
-// Module 9451 (GuildSettingsServerTagUtils)
+// Module 9452 (GuildSettingsServerTagUtils)
 import GuildTagUtils from "GuildTagUtils" /* 8904 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import PermissionStore from "PermissionStore" /* 5330 */;

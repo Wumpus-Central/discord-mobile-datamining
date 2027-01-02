@@ -1,6 +1,6 @@
-// === Module 16567: useUserProfileApplicationRoleConnections ===
+// === Module 16572: useUserProfileApplicationRoleConnections ===
 
-// Module 16567 (useUserProfileApplicationRoleConnections)
+// Module 16572 (useUserProfileApplicationRoleConnections)
 import _mod19 from "module_19" /* 19 */;
 import UserProfileStore from "UserProfileStore" /* 8042 */;
 import size from "module_2" /* 2 */;

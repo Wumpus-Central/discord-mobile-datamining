@@ -20,7 +20,7 @@ let closure_10 = async function _collectAgeSignal() {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "Icon", done: null };
     }
   } else {
     try {
@@ -86,7 +86,7 @@ let closure_11 = async function _performAgeCheck() {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "Icon", done: null };
     }
   } else {
     try {
@@ -157,7 +157,7 @@ let closure_11 = async function _performAgeCheck() {
               c3 = 0;
               const result3 = closure_129_0(closure_129_2[11]).trackAgeSignalReported("app_start", closure_128_1, closure_128_0);
               c5 = 3;
-              return { value: "JSON", done: null };
+              return { value: "Icon", done: null };
             } else {
               if (!(function hasAgeSignalToSubmit(ageLower) {
                 let tmp = null != ageLower.ageLower || null != ageLower.ageUpper;
@@ -183,7 +183,7 @@ let closure_11 = async function _performAgeCheck() {
                   c3 = 0;
                   const result4 = closure_129_0(closure_129_2[11]).trackAgeSignalReported("app_start", closure_128_1, closure_128_0);
                   c5 = 3;
-                  return { value: "JSON", done: null };
+                  return { value: "Icon", done: null };
                 }
                 obj16 = closure_129_0(closure_129_2[7]);
               }
@@ -192,7 +192,7 @@ let closure_11 = async function _performAgeCheck() {
                 c3 = 0;
                 const result5 = closure_129_0(closure_129_2[11]).trackAgeSignalReported("app_start", closure_128_1, closure_128_0);
                 c5 = 3;
-                return { value: "JSON", done: null };
+                return { value: "Icon", done: null };
               } else {
                 const result6 = closure_129_0(closure_129_2[9]).warmAgeSignalAttestation();
                 const obj19 = closure_129_0(closure_129_2[9]);
@@ -318,7 +318,7 @@ export function queueAppStoreAgeSignalSubmit(submitUserInitiatedAgeSignal) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -351,7 +351,7 @@ export function queueAppStoreAgeSignalSubmit(submitUserInitiatedAgeSignal) {
             c8 = null;
           }
           c2 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } catch (tmp11) {
         c2 = tmp;
@@ -371,7 +371,7 @@ export function queueAppStoreAgeSignalSubmit(submitUserInitiatedAgeSignal) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -483,7 +483,7 @@ export function startPendingAppStoreAgeSignalReport() {
               const obj2 = { value, done: true };
               return obj2;
             } else {
-              return { value: "JSON", done: null };
+              return { value: "Icon", done: null };
             }
           } else {
             try {
@@ -531,7 +531,7 @@ export function startPendingAppStoreAgeSignalReport() {
                     c8 = null;
                   }
                   c5 = 3;
-                  return { value: "JSON", done: null };
+                  return { value: "Icon", done: null };
                 } else if (mustWaitForForeground()) {
                   { connection: null, until: "foreground" }.connection = closure_129_0;
                   c3 = 0;
@@ -559,7 +559,7 @@ export function startPendingAppStoreAgeSignalReport() {
                   c8 = null;
                 }
                 c5 = 3;
-                return { value: "JSON", done: null };
+                return { value: "Icon", done: null };
               }
               c4 = 3;
               c5 = 1;
@@ -637,7 +637,7 @@ export function resumeAppStoreAgeSignalReport() {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         } else {
           try {
@@ -685,7 +685,7 @@ export function resumeAppStoreAgeSignalReport() {
                   c8 = null;
                 }
                 c5 = 3;
-                return { value: "JSON", done: null };
+                return { value: "Icon", done: null };
               } else if (mustWaitForForeground()) {
                 { connection: null, until: "foreground" }.connection = closure_129_0;
                 c3 = 0;
@@ -713,7 +713,7 @@ export function resumeAppStoreAgeSignalReport() {
                 c8 = null;
               }
               c5 = 3;
-              return { value: "JSON", done: null };
+              return { value: "Icon", done: null };
             }
             c4 = 3;
             c5 = 1;

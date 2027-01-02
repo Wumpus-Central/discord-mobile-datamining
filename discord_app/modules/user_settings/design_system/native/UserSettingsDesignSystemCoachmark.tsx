@@ -1,9 +1,9 @@
-// === Module 18567: UserSettingsDesignSystemCoachmark ===
+// === Module 18572: UserSettingsDesignSystemCoachmark ===
 
-// Module 18567 (UserSettingsDesignSystemCoachmark)
+// Module 18572 (UserSettingsDesignSystemCoachmark)
 import common_SafeAreaView from "common/SafeAreaView" /* 7791 */;
 import LayerScope from "LayerScope" /* 7827 */;
-import _modDef18568 from "module_18568" /* 18568 */;
+import _modDef18573 from "module_18573" /* 18573 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -53,7 +53,7 @@ function Content() {
       buttonVariant: null,
       gradientColor: null
     };
-    const obj2 = { type: "image", src: { uri: _modDef18568 }, aspectRatio: first5 };
+    const obj2 = { type: "image", src: { uri: _modDef18573 }, aspectRatio: first5 };
     obj.graphic = obj2;
     obj.experimental_withBlurBackground = first1;
     let str2;

@@ -1,6 +1,6 @@
-// === Module 19627: conjureBuilderPresence ===
+// === Module 19652: conjureBuilderPresence ===
 
-// Module 19627 (conjureBuilderPresence)
+// Module 19652 (conjureBuilderPresence)
 import RootNavigationRef from "RootNavigationRef" /* 5544 */;
 import AppStateStore from "AppStateStore" /* 2127 */;
 

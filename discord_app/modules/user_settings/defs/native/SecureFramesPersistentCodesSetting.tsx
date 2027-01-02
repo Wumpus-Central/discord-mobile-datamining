@@ -1,13 +1,13 @@
-// === Module 18691: SecureFramesPersistentCodesSetting ===
+// === Module 18696: SecureFramesPersistentCodesSetting ===
 
-// Module 18691 (SecureFramesPersistentCodesSetting)
+// Module 18696 (SecureFramesPersistentCodesSetting)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1114 */;
-import updatePersistentCodesEnabled from "updatePersistentCodesEnabled" /* 18692 */;
+import updatePersistentCodesEnabled from "updatePersistentCodesEnabled" /* 18697 */;
 import SecureFramesPersistedStore from "SecureFramesPersistedStore" /* 5617 */;
 
 require = fn;
-const SettingBuilders = fn(12539);
+const SettingBuilders = fn(12550);
 const toggle = SettingBuilders.createToggle({
   useTitle() {
     const intl = util.intl;

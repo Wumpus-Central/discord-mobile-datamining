@@ -1,6 +1,6 @@
-// === Module 19504: GuildSettingsDiscoveryConstants ===
+// === Module 19529: GuildSettingsDiscoveryConstants ===
 
-// Module 19504 (GuildSettingsDiscoveryConstants)
+// Module 19529 (GuildSettingsDiscoveryConstants)
 import util from "util" /* 1114 */;
 import size from "module_2" /* 2 */;
 
@@ -619,12 +619,12 @@ export function calculateLocaleOptions() {
   const mapped = availableLocales.map((value) => {
     value = value.value;
     if ("en-US" === value) {
-      const obj2 = { id: value, value, label: null, image: "isArray" };
+      const obj2 = { id: value, value, label: null, image: "t" };
       const intl = util.intl;
       obj2.label = intl.string(util.t.WKEPHR);
       let obj = obj2;
     } else {
-      obj = { id: value, value, label: tmp, image: "isArray" };
+      obj = { id: value, value, label: tmp, image: "t" };
     }
     return obj;
   });

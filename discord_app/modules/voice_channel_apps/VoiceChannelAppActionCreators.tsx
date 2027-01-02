@@ -1,6 +1,6 @@
-// === Module 12311: VoiceChannelAppActionCreators ===
+// === Module 12322: VoiceChannelAppActionCreators ===
 
-// Module 12311 (VoiceChannelAppActionCreators)
+// Module 12322 (VoiceChannelAppActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import leaveFrame from "leaveFrame" /* 8040 */;
 import voiceChannelAppSession from "voiceChannelAppSession" /* 11266 */;

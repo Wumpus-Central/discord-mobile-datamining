@@ -1,6 +1,6 @@
-// === Module 14333: ContactSyncSuggestions ===
+// === Module 14337: ContactSyncSuggestions ===
 
-// Module 14333 (ContactSyncSuggestions)
+// Module 14337 (ContactSyncSuggestions)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1114 */;
@@ -57,7 +57,7 @@ function SuggestionRow(suggestion) {
 }
 const View = fn(17).View;
 const AnalyticEvents = fn(1071).AnalyticEvents;
-const SuggestedFriendSource = fn(14334).SuggestedFriendSource;
+const SuggestedFriendSource = fn(14338).SuggestedFriendSource;
 const jsxProd = fn(21);
 ({ jsx: closure_8, Fragment: closure_9, jsxs: closure_10 } = jsxProd);
 const createStyles = fn(5398);

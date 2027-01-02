@@ -1,19 +1,19 @@
-// === Module 20980: AssetChooserGradientImage ===
+// === Module 20993: AssetChooserGradientImage ===
 
-// Module 20980 (AssetChooserGradientImage)
+// Module 20993 (AssetChooserGradientImage)
 import FastImageDefault from "FastImage" /* 6122 */;
 import assetHelpers from "assetHelpers" /* 7123 */;
-import _modDef20981 from "module_20981" /* 20981 */;
-import _modDef20982 from "module_20982" /* 20982 */;
+import _modDef20994 from "module_20994" /* 20994 */;
+import _modDef20995 from "module_20995" /* 20995 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef20981 }, 3: null };
-const obj2 = { uri: _modDef20981 };
-obj[2] = { uri: _modDef20981 };
-const obj3 = { uri: _modDef20981 };
-obj[3] = { uri: _modDef20982 };
+let obj = { 1: null, 2: { uri: _modDef20994 }, 3: null };
+const obj2 = { uri: _modDef20994 };
+obj[2] = { uri: _modDef20994 };
+const obj3 = { uri: _modDef20994 };
+obj[3] = { uri: _modDef20995 };
 let closure_5 = { width: 343, height: 193 };
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/guild_settings/native/AssetChooserGradientImage.tsx");

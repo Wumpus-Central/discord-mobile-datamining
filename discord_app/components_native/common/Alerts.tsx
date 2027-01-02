@@ -1,6 +1,6 @@
-// === Module 20357: Alerts ===
+// === Module 20370: Alerts ===
 
-// Module 20357 (Alerts)
+// Module 20370 (Alerts)
 import discord_common_shallowEqualDefault from "discord_common/shallowEqual" /* 558 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef1662 from "module_1662" /* 1662 */;
@@ -9,12 +9,12 @@ import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 
 import OverlayViewDefault from "OverlayView" /* 5853 */;
 import useBackPressHandlerDefault from "useBackPressHandler" /* 5920 */;
 import KeyboardAwareViewDefault from "KeyboardAwareView" /* 6869 */;
-import ModalRegistryDefault from "ModalRegistry" /* 20358 */;
+import ModalRegistryDefault from "ModalRegistry" /* 20371 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
-import PermissionSpeakStore from "PermissionSpeakStore" /* 16356 */;
-import PermissionVADStore from "PermissionVADStore" /* 16981 */;
-import AlertStore from "AlertStore" /* 12608 */;
+import PermissionSpeakStore from "PermissionSpeakStore" /* 16360 */;
+import PermissionVADStore from "PermissionVADStore" /* 16986 */;
+import AlertStore from "AlertStore" /* 12619 */;
 
 const require = globalThis.__r;
 
@@ -261,7 +261,7 @@ let closure_18 = { code: "(function AlertsTsx3(){let[useReducedMotion,visible,wi
 function renderAlertItem(arg0, item, transitionState, cleanUp) {
   return closure_1_11(AlertWrapper, { item, transitionState, cleanUp }, arg0);
 }
-let closure_23 = Object.freeze({ renderAlert: "exports", renderKey: "AnalyticEvents", props: "AnalyticEvents" });
+let closure_23 = Object.freeze({ renderAlert: "t", renderKey: "application", props: "Error" });
 const tmp6 = new ModalRegistryDefault(items1);
 const size = fn(2);
 let result = size.fileFinishedImporting("components_native/common/Alerts.tsx");
@@ -293,7 +293,7 @@ export default noop.memo(function Alerts() {
           return <openModal.component />;
         };
       } else {
-        return { renderAlert: "exports", renderKey: "AnalyticEvents", props: "AnalyticEvents" };
+        return { renderAlert: "t", renderKey: "application", props: "Error" };
       }
     }
   });

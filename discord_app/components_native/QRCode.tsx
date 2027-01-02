@@ -1,12 +1,12 @@
-// === Module 10960: components_native/QRCode ===
+// === Module 10961: components_native/QRCode ===
 
-// Module 10960 (components_native/QRCode)
+// Module 10961 (components_native/QRCode)
 import nativeDefault from "native" /* 575 */;
 import VisualEffectViewDefault from "VisualEffectView" /* 5912 */;
 import FastImageDefault from "FastImage" /* 6122 */;
-import QRCodeDefault from "QRCode" /* 10961 */;
-import _mod10975 from "module_10975" /* 10975 */;
-import VisualEffectViewThemedDefault from "VisualEffectViewThemed" /* 10976 */;
+import QRCodeDefault from "QRCode" /* 10962 */;
+import _mod10976 from "module_10976" /* 10976 */;
+import VisualEffectViewThemedDefault from "VisualEffectViewThemed" /* 10977 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import noop from "module_19" /* 19 */;
 
@@ -67,7 +67,7 @@ QRCodeWithOverlay.prototype["render"] = function render() {
   const obj3 = { style: null, children: null };
   const items1 = [tmp.qrCodeOverlay, timestampProducer.absoluteFill];
   obj3.style = items1;
-  obj4 = { style: tmp[frozen[SIZE_40]], source: _mod10975 };
+  obj4 = { style: tmp[frozen[SIZE_40]], source: _mod10976 };
   obj3.children = metroImportDefault(FastImageDefault, obj4);
   items[1] = metroImportDefault(hasOwnProperty, obj3);
   let tmp6Result = null;

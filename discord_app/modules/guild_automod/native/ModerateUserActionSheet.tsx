@@ -1,13 +1,13 @@
-// === Module 13202: ModerateUserActionSheet ===
+// === Module 13213: ModerateUserActionSheet ===
 
-// Module 13202 (ModerateUserActionSheet)
+// Module 13213 (ModerateUserActionSheet)
 import asyncRequireImpl from "asyncRequireImpl" /* 2128 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5974 */;
-import GuildMemberUtils from "GuildMemberUtils" /* 13203 */;
-import useCanToggleCommunicationDisableOnUser from "useCanToggleCommunicationDisableOnUser" /* 13204 */;
-import GuildDisableCommunicationActionCreators from "GuildDisableCommunicationActionCreators" /* 13208 */;
-import showKickConfirmModalDefault from "showKickConfirmModal" /* 13228 */;
-import showBanConfirmModalDefault from "showBanConfirmModal" /* 13232 */;
+import GuildMemberUtils from "GuildMemberUtils" /* 13214 */;
+import useCanToggleCommunicationDisableOnUser from "useCanToggleCommunicationDisableOnUser" /* 13215 */;
+import GuildDisableCommunicationActionCreators from "GuildDisableCommunicationActionCreators" /* 13219 */;
+import showKickConfirmModalDefault from "showKickConfirmModal" /* 13239 */;
+import showBanConfirmModalDefault from "showBanConfirmModal" /* 13243 */;
 import noop from "module_19" /* 19 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
 import GuildStore from "GuildStore" /* 5262 */;
@@ -103,7 +103,7 @@ export default noop.memo(function ModerateUserActionSheet(user) {
         obj2.icon = closure_9(tmp2(tmp3[13]).ActionSheetRow.Icon, obj3);
         obj2.onPress = function onPress() {
           hideActionSheet();
-          ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(13205, dependencyMap.paths), {
+          ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(13216, dependencyMap.paths), {
             userId: user.id,
             guildId: guild.id,
             onClose() {
